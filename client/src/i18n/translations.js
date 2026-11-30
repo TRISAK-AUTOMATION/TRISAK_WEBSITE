@@ -66,8 +66,7 @@ export const translations = {
         },
       ],
       productsEyebrow: "Product Portfolio",
-      productsTitle: "Our Products",
-      productTags: ["PLC", "HMI", "Inverter", "Servo", "Robot", "Sensor", "Safety"],
+      productsTitle: "Our Brands",
       solutionsEyebrow: "Engineering Business",
       solutionsTitle: "Automation Solutions",
       solutionsLede:
@@ -857,8 +856,7 @@ export const translations = {
         },
       ],
       productsEyebrow: "สินค้าของเรา",
-      productsTitle: "สินค้าของเรา",
-      productTags: ["PLC", "HMI", "อินเวอร์เตอร์", "เซอร์โว", "หุ่นยนต์", "เซนเซอร์", "ระบบเซฟตี้"],
+      productsTitle: "แบรนด์ของเรา",
       solutionsEyebrow: "ธุรกิจด้านวิศวกรรม",
       solutionsTitle: "โซลูชันระบบอัตโนมัติ",
       solutionsLede:
