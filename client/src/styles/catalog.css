@@ -208,12 +208,19 @@
 .brand-logo-grid:not(:has(> :nth-child(4))) .brand-logo-cell__image {
   max-width: 300px; /* fixed, not %, so each cell is as wide as its logo looks */
 }
+/* Yaskawa's wordmark is wider, so at the shared width its letters look shorter than Omron's */
+.brand-logo-grid:not(:has(> :nth-child(4))) .brand-logo-cell__image[alt="yaskawa" i] {
+  max-width: 366px;
+}
 @media (max-width: 600px) {
   .brand-logo-grid:not(:has(> :nth-child(4))) > .brand-logo-cell {
     padding: 12px;
   }
   .brand-logo-grid:not(:has(> :nth-child(4))) .brand-logo-cell__image {
     max-width: 84px;
+  }
+  .brand-logo-grid:not(:has(> :nth-child(4))) .brand-logo-cell__image[alt="yaskawa" i] {
+    max-width: 103px;
   }
 }
 
