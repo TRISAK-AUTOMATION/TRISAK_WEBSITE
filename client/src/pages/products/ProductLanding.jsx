@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { api } from "../../api/client.js";
+import ContactIcon from "../../components/contactIcons.jsx";
 import Breadcrumb from "../../components/Breadcrumb.jsx";
 import HeroSlideshow from "../../components/HeroSlideshow.jsx";
 import Reveal from "../../components/Reveal.jsx";
@@ -36,6 +37,7 @@ export default function ProductLanding({ page, data, crumbs }) {
   const p = data || PRODUCT_LANDINGS[page];
   const L = (v) => lt(v, lang);
   const [heroImages, setHeroImages] = useState([]);
+  const [logos, setLogos] = useState({}); // brand slug → logo_url (admin Brands)
 
   // same hero photos as the other product pages
   useEffect(() => {
@@ -48,6 +50,11 @@ export default function ProductLanding({ page, data, crumbs }) {
         setHeroImages(imgs);
       })
       .catch(() => {});
+    if (p.brands)
+      api
+        .getBrands()
+        .then((rows) => alive && Array.isArray(rows) && setLogos(Object.fromEntries(rows.map((r) => [r.slug, r.logo_url]))))
+        .catch(() => {});
     return () => {
       alive = false;
     };
@@ -147,34 +154,62 @@ export default function ProductLanding({ page, data, crumbs }) {
               {p.brands.map((b) => (
                 <Reveal as="article" className="landing-brand" id={b.id} key={b.id}>
                   <header className="landing-brand__head">
-                    <h3 className="landing-brand__name">{b.name}</h3>
-                    <span className="landing-brand__team">
-                      {L(UI.managedBy)} <b>{b.team}</b>
-                    </span>
+                    <h3 className="landing-brand__name">
+                      {logos[b.id] ? <img className="landing-brand__logo" src={logos[b.id]} alt={b.name} /> : b.name}
+                    </h3>
+                    {b.team && (
+                      <span className="landing-brand__team">
+                        {L(UI.managedBy)} <b>{b.team}</b>
+                      </span>
+                    )}
                   </header>
                   <div className="landing-brand__body">
                     <div className="landing-brand__aside">
-                      <ul>
-                        {b.points.map((pt, i) => (
-                          <li key={i}>{L(pt)}</li>
-                        ))}
-                      </ul>
-                      <Link to={quoteHref(`${b.name} ${p.quoteTopic}`)} className="btn btn-primary">
-                        {L(UI.askBrand)} {b.name} {title}
-                      </Link>
+                      <div className="landing-brand__aside-in">
+                        {b.intro && <p>{L(b.intro)}</p>}
+                        <ul>
+                          {b.points.map((pt, i) => (
+                            <li key={i}>{L(pt)}</li>
+                          ))}
+                        </ul>
+                        {p.brandAsk !== false && (
+                          <Link to={quoteHref(`${b.name} ${p.quoteTopic}`)} className="btn btn-primary">
+                            {L(UI.askBrand)} {b.name} {p.quoteTopic}
+                          </Link>
+                        )}
+                      </div>
                     </div>
                     <div className="landing-brand__series">
                       {b.groups.map((g, gi) => (
                         <div key={gi}>
                           {g.label && <p className="landing-brand__group">{L(g.label)}</p>}
+                          {g.text && <p className="landing-brand__gtext">{L(g.text)}</p>}
+                          {g.cards ? (
+                            <ul className="landing-acards">
+                              {g.items.map((it) => (
+                                <li key={it.name}>
+                                  <div className="landing-acards__img">
+                                    {it.img && <img src={it.img} alt="" loading="lazy" onError={(e) => e.currentTarget.remove()} />}
+                                  </div>
+                                  <b>{it.name}</b>
+                                  <span>{L(it.use)}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          ) : (
                           <dl className="landing-slist">
-                            {g.items.map((it) => (
-                              <div key={it.name}>
+                            {g.items.map((it, ii) => (
+                              <div key={ii}>
                                 <dt>{it.name}</dt>
-                                <dd>{L(it.use)}</dd>
+                                <dd>
+                                  {it.models && <span className="landing-slist__models">{it.models}</span>}
+                                  {L(it.use)}
+                                </dd>
                               </div>
                             ))}
                           </dl>
+                          )}
+                          {g.note && <p className="landing-brand__note">{L(g.note)}</p>}
                         </div>
                       ))}
                     </div>
@@ -214,28 +249,53 @@ export default function ProductLanding({ page, data, crumbs }) {
                 <h2 id="landing-pick-title">{L(p.pick.title)}</h2>
                 <p>{L(p.pick.text)}</p>
               </div>
-              <ul className="landing-why">
-                {p.pick.why.map((w, i) => (
-                  <li key={i}>
-                    <b>{L(w.title)}</b>
-                    <span>{L(w.text)}</span>
-                  </li>
-                ))}
-              </ul>
+              {p.pick.whyTitle ? (
+                // brand trust card, same look as the Contacts page "Authorized distributor" box
+                <div className="contact-trust landing-trust">
+                  <p className="contact-trust__head">
+                    <ContactIcon name="badge" size={18} />
+                    {L(p.pick.whyTitle)}
+                  </p>
+                  <ul className="landing-trust__list">
+                    {p.pick.why.map((w, i) => (
+                      <li key={i}>
+                        <span className="landing-trust__logo">
+                          {logos[w.brand] ? <img src={logos[w.brand]} alt={w.brand.toUpperCase()} /> : <b>{w.brand?.toUpperCase()}</b>}
+                        </span>
+                        {w.title && <b>{L(w.title)}</b>}
+                        <span>{L(w.text)}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ) : (
+                <ul className="landing-why">
+                  {p.pick.why.map((w, i) => (
+                    <li key={i}>
+                      <b>{L(w.title)}</b>
+                      <span>{L(w.text)}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
             </div>
             <div className="landing-table">
               <table>
                 <thead>
                   <tr>
                     <th scope="col">{L(UI.need)}</th>
-                    <th scope="col">{L(UI.suggested)}</th>
+                    {(p.pick.cols || [UI.suggested]).map((c) => (
+                      <th scope="col" key={L(c)}>{L(c)}</th>
+                    ))}
                   </tr>
                 </thead>
                 <tbody>
-                  {p.pick.rows.map(([need, series]) => (
-                    <tr key={series + L(need)}>
+                  {p.pick.rows.map(([need, ...series]) => (
+                    <tr key={L(need)}>
                       <td>{L(need)}</td>
-                      <td>{series}</td>
+                      {series.map((s, i) => (
+                        <td key={i}>{L(s)}</td>
+                      ))}
                     </tr>
                   ))}
                 </tbody>

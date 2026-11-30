@@ -365,41 +365,6 @@ const POWER = landing({
   ],
 });
 
-const ROBOTICS = landing({
-  name: "Robotics",
-  brand: "OMRON · YASKAWA",
-  word: { a: "a robot", many: "Robots", th: "หุ่นยนต์" },
-  tagline: ["Robots for welding, handling, palletizing and working beside people", "หุ่นยนต์งานเชื่อม หยิบจับ จัดเรียง และทำงานร่วมกับคน"],
-  intro: [
-    "YASKAWA MOTOMAN industrial robots, OMRON TM collaborative robots and OMRON mobile robots. Tell us the part, weight and cycle time.",
-    "หุ่นยนต์อุตสาหกรรม YASKAWA MOTOMAN หุ่นยนต์ทำงานร่วมกับคน OMRON TM และหุ่นยนต์เคลื่อนที่ OMRON บอกชิ้นงาน น้ำหนัก และรอบเวลาที่ต้องการ",
-  ],
-  catsText: ["Industrial arms, collaborative robots or mobile robots that move goods.", "แขนกลอุตสาหกรรม หุ่นยนต์ทำงานร่วมกับคน หรือหุ่นยนต์เคลื่อนที่ขนของ"],
-  categories: [
-    c("articulated", "Articulated Robots", ["Fast industrial arms", "แขนกลอุตสาหกรรมความเร็วสูง"], ["Handling, welding and machine tending.", "งานหยิบจับ งานเชื่อม และป้อนชิ้นงานเข้าเครื่อง"], ["YASKAWA GP", "YASKAWA AR", "YASKAWA MA"]),
-    c("collaborative", "Collaborative Robots", ["Work beside people", "ทำงานข้างคนได้"], ["Quick to set up, with built-in vision on OMRON TM.", "ติดตั้งเร็ว OMRON TM มีกล้องในตัว"], ["OMRON TM", "YASKAWA HC"]),
-    c("palletizing", "Palletizing & Delta", ["Stacking and fast picking", "จัดเรียงและหยิบเร็ว"], ["Palletizing robots and delta robots for packing lines.", "หุ่นยนต์จัดเรียงพาเลทและ Delta สำหรับไลน์บรรจุ"], ["YASKAWA MPL", "YASKAWA MPP"]),
-    c("mobile", "Mobile Robots", ["Move goods without tracks", "ขนของโดยไม่ต้องวางราง"], ["Autonomous mobile robots that map the plant.", "AMR นำทางเองด้วยแผนที่โรงงาน"], ["OMRON LD", "OMRON HD"]),
-    c("robot-controllers", "Robot Controllers", ["Control the robot cell", "ควบคุมเซลล์หุ่นยนต์"], ["Robot controllers and Sysmac robot control.", "Robot Controller และการควบคุมหุ่นยนต์ผ่าน Sysmac"], ["YASKAWA YRC1000", "OMRON NJ / NY"]),
-  ],
-  apps: [
-    a("Arc Welding", "Repeatable welds", "งานเชื่อมคุณภาพสม่ำเสมอ"),
-    a("Palletizing", "Stack boxes and bags", "จัดเรียงกล่องและกระสอบ"),
-    a("Pick & Place", "Fast picking", "หยิบวางความเร็วสูง"),
-    a("Machine Tending", "Load CNC machines", "ป้อนชิ้นงานเข้าเครื่อง CNC"),
-    a("Intralogistics", "Move goods in the plant", "ขนส่งของภายในโรงงาน"),
-    a("Assembly", "Screwing and inserting", "ขันสกรูและประกอบชิ้นงาน"),
-  ],
-  rows: [
-    r("Arc welding", "งานเชื่อม", "YASKAWA AR"),
-    r("General handling, heavy parts", "หยิบจับทั่วไป ชิ้นงานหนัก", "YASKAWA GP"),
-    r("Working next to operators", "ทำงานข้างพนักงาน", "OMRON TM / YASKAWA HC"),
-    r("Stacking boxes on pallets", "จัดเรียงกล่องบนพาเลท", "YASKAWA MPL"),
-    r("Very fast light picking", "หยิบชิ้นงานเบาเร็วมาก", "YASKAWA MPP"),
-    r("Moving carts between stations", "ขนรถเข็นระหว่างสถานี", "OMRON LD / HD"),
-  ],
-});
-
 const SOFTWARE = landing({
   name: "Software",
   brand: "OMRON · YASKAWA",
@@ -564,7 +529,7 @@ const ENCLOSURES = landing({
   ],
 });
 
-/** By admin type slug (Control Components is RELAY in productLandings.js). */
+/** By admin type slug (Control Components and Robotics are in productLandings.js). */
 export const MORE_TYPE_LANDINGS = {
   "sensors-identification": SENSORS,
   "plc-controllers": PLC,
@@ -575,7 +540,6 @@ export const MORE_TYPE_LANDINGS = {
   safety: SAFETY,
   "level-control": LEVEL,
   "power-energy": POWER,
-  robotics: ROBOTICS,
   software: SOFTWARE,
   "industrial-electrical": ELECTRICAL,
   "industrial-it-iiot": IT,
