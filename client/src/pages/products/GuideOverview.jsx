@@ -71,6 +71,8 @@ export default function GuideOverview({ landing = false }) {
 
   // a type's "pick for the job" page: sections like the product sales pages (hand-written content wins)
   const landingData = focus && (TYPE_LANDINGS[focus.slug] || typeLanding(focus, guide.subcategories || [], t, lang));
+  // the landing page's heading: categories (relay-style) or brands (robot-style)
+  const landingTitle = landingData && lt((landingData.categoriesHead || landingData.brandsHead).title, lang);
   if (focus && landing) {
     return (
       <ProductLanding
@@ -81,7 +83,7 @@ export default function GuideOverview({ landing = false }) {
           { label: t("nav.products"), to: "/products" },
           { label: t("nav.productSeries"), to: GUIDE_BASE },
           { label: typeName(focus, lang), to: typeHref(focus.slug) },
-          { label: lt(landingData.categoriesHead.title, lang) },
+          { label: landingTitle },
         ]}
       />
     );
@@ -136,7 +138,7 @@ export default function GuideOverview({ landing = false }) {
           )}
           {focus && (
             <Link to={landingHref(focus.slug)} className="guide-bar__pick">
-              {lt(landingData.categoriesHead.title, lang)} <span aria-hidden="true">→</span>
+              {landingTitle} <span aria-hidden="true">→</span>
             </Link>
           )}
         </div>
