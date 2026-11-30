@@ -124,9 +124,6 @@ export default function GroupSlider({ slides, certificatePlaceholder = "Certific
                     />
                   </span>
                 ) : null}
-                <span className="group-slide__index">
-                  {String(i + 1).padStart(2, "0")} / {String(n).padStart(2, "0")}
-                </span>
                 <h3>{s.title}</h3>
                 <p>{s.body}</p>
               </div>
