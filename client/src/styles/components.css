@@ -629,16 +629,10 @@
 .products-cta-row {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   flex-wrap: wrap;
   gap: 24px;
   margin-top: 40px;
-}
-
-.products-cta-row .tag-list {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
 }
 
 .tag {
@@ -649,21 +643,6 @@
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
   color: var(--text-muted);
-}
-
-/* Home > Our Products: each tag opens the product list searched by that keyword. */
-.tag--link {
-  display: inline-block;
-  text-decoration: none;
-  cursor: pointer;
-  transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
-}
-
-.tag--link:hover,
-.tag--link:focus-visible {
-  color: #ffffff;
-  border-color: var(--accent-signal);
-  background: var(--accent-signal);
 }
 
 /* =========================================================
@@ -7003,7 +6982,9 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 }
 
 .group-slide__text {
-  flex: 1 1 0;
+  /* Stay inside the blue panel (its diagonal edge sits at ~50–58% of the
+     card), so long names wrap instead of running onto the white side. */
+  flex: 0 1 46%;
   min-width: 0;
   display: flex;
   flex-direction: column;
@@ -7036,7 +7017,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 
 .group-slide__text h3 {
   margin: 0;
-  font-size: 26px;
+  font-size: 24px; /* keeps "HYTRON-TRISAK CO., LTD." on one line in the blue panel */
   line-height: 1.3;
   color: #ffffff;
 }
@@ -7067,7 +7048,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 }
 
 .group-slide__cert {
-  margin: 0;
+  margin: 0 0 0 auto; /* sit in the white side, right of the blue panel */
   flex: 0 1 auto;
   max-width: 46%;
   min-width: 0;
@@ -7155,8 +7136,12 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   .group-slide {
     --gs-cert-max-h: 240px;
   }
+  .group-slide__text {
+    flex: 0 0 auto;
+  }
   .group-slide__cert {
     flex: 1 1 auto;
+    margin: 0;
     max-width: 100%;
     min-height: 0;
     transform: none;
@@ -7221,7 +7206,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 /* Desktop: fit heading + carousel in one screen (below the sticky header). */
 @media (min-width: 1025px) {
   .group-section {
-    padding: 48px 0;
+    padding: 32px 0;
     min-height: calc(100vh - var(--header-offset, var(--header-height)));
     min-height: calc(100svh - var(--header-offset, var(--header-height)));
     display: flex;
@@ -7236,20 +7221,21 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
     margin-bottom: 0;
   }
   .group-section .group-wordmark {
-    font-size: clamp(36px, 4vw, 52px);
+    font-size: clamp(36px, 3.6vw, 48px);
   }
   .group-section .section-head .lede {
     font-size: 1.05rem;
   }
   .group-section .group-slider {
-    --gs-h: clamp(320px, 42vh, 420px);
+    --gs-w: 840px;
+    --gs-h: clamp(340px, 46vh, 460px);
   }
   .group-section .group-slide {
     --gs-cert-max-h: calc(var(--gs-h) - 100px);
   }
   .group-section .group-slider__viewport {
     height: calc(var(--gs-h) + 24px);
-    margin: 16px 0;
+    margin: 12px 0;
   }
 }
 

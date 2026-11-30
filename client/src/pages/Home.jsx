@@ -10,7 +10,6 @@ import GroupSlider, { GroupWordmark } from "../components/GroupSlider.jsx";
 import IndustriesSlider, { buildFallbackIndustries } from "../components/IndustriesSlider.jsx";
 import { translations } from "../i18n/translations.js";
 import { useLanguage } from "../i18n/LanguageContext.jsx";
-import { LISTING_BASE_PATH } from "../utils/productFilterUrl.js";
 import trisakLogo from "../assets/logos/trisak.png";
 import faccoLogo from "../assets/logos/facco.png";
 import htcLogo from "../assets/logos/htc.png";
@@ -95,7 +94,6 @@ export default function Home() {
     title: hc(`strength${i + 1}_title`, s.title),
     body: hc(`strength${i + 1}_body`, s.body),
   }));
-  const productTags = t("home.productTags");
   const fallbackIndustries = t("industries");
   // Both languages' plain-name lists, for the one case where the API has
   // no industries at all — keeps the fallback switching languages
@@ -196,7 +194,8 @@ export default function Home() {
       </section>
 
       {/* 03 — PRODUCTS */}
-      <section className="section">
+      {/* products-brands: same brand-logo hover lift as the Products page */}
+      <section className="section products-brands">
         <Reveal className="container">
           <SectionLabel eyebrow={t("home.productsEyebrow")} title={t("home.productsTitle")} />
           <BrandLogoGrid
@@ -204,17 +203,6 @@ export default function Home() {
             getHref={(b) => `/products/${b.slug}`}
           />
           <div className="products-cta-row">
-            <div className="tag-list">
-              {productTags.map((tag) => (
-                <Link
-                  className="tag tag--link"
-                  key={tag}
-                  to={`${LISTING_BASE_PATH}?q=${encodeURIComponent(tag)}`}
-                >
-                  {tag}
-                </Link>
-              ))}
-            </div>
             <Link to="/products" className="btn btn-primary">
               {t("common.viewProducts")} <span className="btn-arrow">→</span>
             </Link>
