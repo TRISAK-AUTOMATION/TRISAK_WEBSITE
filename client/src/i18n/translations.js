@@ -43,7 +43,13 @@ export const translations = {
       heroSub:
         "TRISAK GROUP supplies genuine automation products and delivers engineering solutions built to keep your production running.",
       heroStatsLabel: "Trusted By",
-      strengthEyebrow: "Why TRISAK",
+      strengthEyebrow: "TRISAK GROUP",
+      groupTitlePre: "Your ",
+      groupTitleAccent: "Trusted",
+      groupTitlePost: " Partner",
+      groupTitleLine2: "Authorized Distributor",
+      groupLede:
+        "Officially appointed by leading manufacturers, ensuring genuine products, professional support, and reliable after-sales service.",
       strengthTitle: "Our Strength",
       strengths: [
         {
@@ -828,7 +834,13 @@ export const translations = {
       heroSub:
         "TRISAK GROUP จำหน่ายสินค้าออโตเมชันของแท้ พร้อมให้บริการโซลูชันวิศวกรรมที่ออกแบบมาเพื่อให้สายการผลิตของคุณเดินเครื่องได้อย่างต่อเนื่อง",
       heroStatsLabel: "Trusted By",
-      strengthEyebrow: "ทำไมต้อง TRISAK",
+      strengthEyebrow: "TRISAK GROUP",
+      groupTitlePre: "พันธมิตรที่",
+      groupTitleAccent: "ไว้วางใจ",
+      groupTitlePost: "",
+      groupTitleLine2: "ตัวแทนจำหน่ายอย่างเป็นทางการ",
+      groupLede:
+        "ได้รับการแต่งตั้งอย่างเป็นทางการจากผู้ผลิตชั้นนำ มั่นใจได้ทั้งสินค้าของแท้ การสนับสนุนอย่างมืออาชีพ และบริการหลังการขายที่เชื่อถือได้",
       strengthTitle: "จุดแข็งของเรา",
       strengths: [
         {
