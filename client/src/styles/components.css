@@ -6823,7 +6823,54 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
    smaller and faded, peeking out left and right. Press and drag
    (mouse or touch) to move between slides.
    ========================================================= */
+/* Blurred factory photo on the right, fading out toward the heading. */
+.group-section::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 0 35%;
+  background: url("../assets/solutions/smart-factory.webp") center / cover no-repeat;
+  filter: blur(4px) saturate(0.7);
+  opacity: 0.35;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 55%);
+  mask-image: linear-gradient(to right, transparent, #000 55%);
+  pointer-events: none;
+}
+
+/* Soft light-blue diagonal stripes in the top-left and bottom-right
+   corners, drawn above the photo but under the content. */
+.group-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    transparent 8%,
+    rgba(96, 150, 240, 0.16) 10%,
+    rgba(96, 150, 240, 0.1) 16%,
+    rgba(255, 255, 255, 0.5) 17%,
+    transparent 18.5%,
+    rgba(96, 150, 240, 0.18) 20%,
+    rgba(96, 150, 240, 0.08) 25%,
+    transparent 26.5%,
+    transparent 73.5%,
+    rgba(96, 150, 240, 0.08) 75%,
+    rgba(96, 150, 240, 0.18) 80%,
+    transparent 81.5%,
+    rgba(255, 255, 255, 0.5) 83%,
+    rgba(96, 150, 240, 0.1) 84%,
+    rgba(96, 150, 240, 0.16) 90%,
+    transparent 92%
+  );
+  pointer-events: none;
+}
+
+.group-section > .container {
+  position: relative;
+  z-index: 1;
+}
+
 .group-section {
+  position: relative;
   overflow: hidden; /* side slides extend past the container */
   /* Subtle silver low-poly background: a soft diagonal sheen over a
      light faceted pattern, kept pale so the slides stay in front. */
@@ -6834,19 +6881,6 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
       rgba(255, 255, 255, 0.15) 40%,
       rgba(255, 255, 255, 0.6) 55%,
       rgba(255, 255, 255, 0.2) 100%
-    ),
-    /* blue diagonal light beams across the top-right */
-    linear-gradient(
-      120deg,
-      transparent 58%,
-      rgba(59, 130, 246, 0.12) 61%,
-      transparent 64%,
-      transparent 70%,
-      rgba(37, 99, 235, 0.22) 76%,
-      rgba(37, 99, 235, 0.06) 82%,
-      transparent 84%,
-      rgba(29, 78, 216, 0.18) 90%,
-      transparent 96%
     ),
     /* faint brand-blue glows in opposite corners */
     radial-gradient(ellipse 55% 60% at 0% 100%, rgba(30, 64, 175, 0.14), transparent 70%),
@@ -6893,10 +6927,9 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   display: flex;
   align-items: center;
   gap: 40px;
-  /* Split card: see-through brand-blue panel (faint polygon facets) on the
+  /* Split card: see-through brand-blue panel on the
      left with a diagonal edge, frosted white on the right for the certificate. */
-  background: url("../assets/patterns/card-polygon.svg") left center / 58% 100% no-repeat,
-    linear-gradient(100deg, rgba(13, 40, 146, 0.86) 0%, rgba(29, 78, 216, 0.8) 54%, transparent 54.1%),
+  background: linear-gradient(100deg, rgba(13, 40, 146, 0.86) 0%, rgba(29, 78, 216, 0.8) 54%, transparent 54.1%),
     linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(235, 241, 255, 0.82));
   -webkit-backdrop-filter: blur(6px);
   backdrop-filter: blur(6px);
@@ -6925,7 +6958,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 .group-slide--right {
   --gs-scale: var(--gs-side-scale);
   z-index: 1;
-  opacity: 0.35;
+  opacity: 0.5;
   filter: saturate(0.6);
   box-shadow: 0 8px 24px rgba(11, 27, 90, 0.18);
   cursor: pointer;
@@ -7106,13 +7139,12 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   }
   .group-slide--left,
   .group-slide--right {
-    opacity: 0.25;
+    opacity: 0.35;
     --gs-rot: 0deg;
   }
   /* Stacked layout: no side-by-side split, the whole card is the blue panel. */
   .group-slide {
-    background: url("../assets/patterns/card-polygon.svg") center / 100% 100% no-repeat,
-      linear-gradient(160deg, rgba(13, 40, 146, 0.86), rgba(29, 78, 216, 0.8));
+    background: linear-gradient(160deg, rgba(13, 40, 146, 0.86), rgba(29, 78, 216, 0.8));
   }
   .group-slide__text h3 {
     font-size: 21px;
