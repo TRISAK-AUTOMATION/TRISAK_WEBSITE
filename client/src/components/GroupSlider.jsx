@@ -108,13 +108,15 @@ export default function GroupSlider({ slides, certificatePlaceholder = "Certific
             >
               <div className="group-slide__text">
                 {s.logo ? (
-                  <img
-                    className="group-slide__logo"
-                    src={s.logo}
-                    alt={s.title}
-                    style={{ height: s.logoHeight }}
-                    draggable="false"
-                  />
+                  <span className="group-slide__logo-box">
+                    <img
+                      className="group-slide__logo"
+                      src={s.logo}
+                      alt={s.title}
+                      style={{ height: s.logoHeight }}
+                      draggable="false"
+                    />
+                  </span>
                 ) : null}
                 <span className="group-slide__index">
                   {String(i + 1).padStart(2, "0")} / {String(n).padStart(2, "0")}

@@ -6876,8 +6876,20 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   display: flex;
   align-items: center;
   gap: 40px;
-  background: var(--bg);
-  border: 1px solid var(--line);
+  /* Brand-blue glass: a slightly see-through navy gradient with a soft
+     light glow bottom-right; whatever is behind it is lightly blurred. */
+  background: radial-gradient(ellipse 55% 60% at 92% 78%, rgba(70, 90, 160, 0.45) 0%, rgba(70, 90, 160, 0) 70%),
+    linear-gradient(
+      160deg,
+      rgba(13, 40, 146, 0.88) 0%,
+      rgba(12, 36, 131, 0.88) 35%,
+      rgba(11, 29, 102, 0.88) 75%,
+      rgba(11, 27, 90, 0.88) 100%
+    );
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: calc(var(--radius) + 2px);
   transform: translate(-50%, -50%) translateX(calc(var(--gs-offset) * var(--gs-step) + var(--gs-drag, 0px)))
     scale(var(--gs-scale, 1));
@@ -6894,7 +6906,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   --gs-scale: 1;
   z-index: 3;
   opacity: 1;
-  box-shadow: 0 24px 60px rgba(13, 41, 151, 0.16);
+  box-shadow: 0 24px 60px rgba(11, 27, 90, 0.35);
 }
 
 .group-slide--left,
@@ -6903,7 +6915,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   z-index: 1;
   opacity: 0.55;
   filter: saturate(0.6);
-  box-shadow: 0 8px 24px rgba(13, 41, 151, 0.08);
+  box-shadow: 0 8px 24px rgba(11, 27, 90, 0.18);
   cursor: pointer;
 }
 
@@ -6946,10 +6958,25 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   gap: 18px;
 }
 
+/* White tile behind the company logo so it reads on the blue card. */
+.group-slide__logo-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 72px;
+  min-width: 180px;
+  box-sizing: border-box;
+  padding: 12px 24px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(5, 15, 60, 0.25);
+}
+
 .group-slide__logo {
   display: block;
   width: auto;
   max-width: 220px;
+  max-height: 48px;
   object-fit: contain;
 }
 
@@ -6957,13 +6984,14 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   font-family: var(--font-mono);
   font-size: 12px;
   letter-spacing: 0.12em;
-  color: var(--text-muted);
+  color: rgba(255, 255, 255, 0.75);
 }
 
 .group-slide__text h3 {
   margin: 0;
   font-size: 26px;
   line-height: 1.3;
+  color: #ffffff;
 }
 
 .group-slide__text p {
@@ -6971,6 +6999,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   font-size: 16px;
   line-height: 1.7;
   max-width: 36ch;
+  color: #ffffff;
 }
 
 /* The frame follows the uploaded image's own shape (portrait or landscape),
