@@ -6835,9 +6835,25 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
       rgba(255, 255, 255, 0.6) 55%,
       rgba(255, 255, 255, 0.2) 100%
     ),
+    /* blue diagonal light beams across the top-right */
+    linear-gradient(
+      120deg,
+      transparent 58%,
+      rgba(59, 130, 246, 0.12) 61%,
+      transparent 64%,
+      transparent 70%,
+      rgba(37, 99, 235, 0.22) 76%,
+      rgba(37, 99, 235, 0.06) 82%,
+      transparent 84%,
+      rgba(29, 78, 216, 0.18) 90%,
+      transparent 96%
+    ),
+    /* faint brand-blue glows in opposite corners */
+    radial-gradient(ellipse 55% 60% at 0% 100%, rgba(30, 64, 175, 0.14), transparent 70%),
+    radial-gradient(ellipse 50% 55% at 100% 0%, rgba(30, 64, 175, 0.16), transparent 70%),
     url("../assets/patterns/silver-polygon.svg");
-  background-size: cover, cover;
-  background-position: center, center;
+  background-size: cover;
+  background-position: center;
   background-repeat: no-repeat;
 }
 
@@ -7114,25 +7130,71 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   }
 }
 
-/* "TRISAK / GROUP" heading of the TRISAK GROUP section. */
+/* TRISAK GROUP section heading: filled-badge eyebrow, two-line headline, lede. */
+.strength-grid .section-head {
+  max-width: 820px;
+}
+
 .group-wordmark {
   display: inline-flex;
   flex-direction: column;
   font-family: "Montserrat", var(--font-display);
   font-style: italic;
-  font-weight: 900;
-  font-size: clamp(44px, 6vw, 72px);
-  line-height: 0.95;
-  letter-spacing: 0.01em;
-  text-transform: uppercase;
+  font-weight: 800;
+  font-size: clamp(36px, 5vw, 64px);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  text-transform: none;
 }
 
 .group-wordmark__top {
   color: #111111;
 }
 
+.group-wordmark__accent,
 .group-wordmark__bottom {
   color: #1d3caf;
+}
+
+.group-section .section-head .lede {
+  color: #1f2937;
+  max-width: 60ch;
+  line-height: 1.6;
+}
+
+/* Desktop: fit heading + carousel in one screen (below the sticky header). */
+@media (min-width: 1025px) {
+  .group-section {
+    padding: 48px 0;
+    min-height: calc(100vh - var(--header-offset, var(--header-height)));
+    min-height: calc(100svh - var(--header-offset, var(--header-height)));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .group-section > .container {
+    width: 100%;
+  }
+  .group-section .section-head {
+    gap: 12px;
+    margin-bottom: 0;
+  }
+  .group-section .group-wordmark {
+    font-size: clamp(36px, 4vw, 52px);
+  }
+  .group-section .section-head .lede {
+    font-size: 1.05rem;
+  }
+  .group-section .group-slider {
+    --gs-h: clamp(320px, 42vh, 420px);
+  }
+  .group-section .group-slide {
+    --gs-cert-max-h: calc(var(--gs-h) - 100px);
+  }
+  .group-section .group-slider__viewport {
+    height: calc(var(--gs-h) + 24px);
+    margin: 16px 0;
+  }
 }
 
 /* =========================================================

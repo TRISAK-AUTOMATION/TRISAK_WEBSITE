@@ -179,8 +179,8 @@ export default function Home() {
       <section className="section strength-grid group-section">
         <Reveal className="container">
           <SectionLabel
-            eyebrow={hc("strength_eyebrow", t("home.strengthEyebrow"))}
             title={<GroupWordmark />}
+            lede={t("home.groupLede")}
           />
           <GroupSlider
             ariaLabel="TRISAK GROUP"

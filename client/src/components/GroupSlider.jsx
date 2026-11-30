@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Chevron from "./Chevron.jsx";
+import { useLanguage } from "../i18n/LanguageContext.jsx";
 
 // How far (px) a mouse/touch drag has to travel before it counts as
 // "go to the next/previous slide" when released.
@@ -13,13 +14,18 @@ function relativeOffset(i, active, n) {
   return diff;
 }
 
-/** Two-line "TRISAK / GROUP" heading of the TRISAK GROUP section
- *  (Montserrat black italic; GROUP in the brand blue). */
+/** Two-line "Your Trusted Partner / Authorized Distributor" heading of the
+ *  TRISAK GROUP section (heavy italic; accent word and line 2 in brand blue). */
 export function GroupWordmark() {
+  const { t } = useLanguage();
   return (
-    <span className="group-wordmark" aria-label="TRISAK GROUP">
-      <span className="group-wordmark__top" aria-hidden="true">TRISAK</span>
-      <span className="group-wordmark__bottom" aria-hidden="true">GROUP</span>
+    <span className="group-wordmark">
+      <span className="group-wordmark__top">
+        {t("home.groupTitlePre")}
+        <span className="group-wordmark__accent">{t("home.groupTitleAccent")}</span>
+        {t("home.groupTitlePost")}
+      </span>{" "}
+      <span className="group-wordmark__bottom">{t("home.groupTitleLine2")}</span>
     </span>
   );
 }

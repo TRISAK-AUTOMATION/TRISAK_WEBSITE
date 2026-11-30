@@ -236,13 +236,11 @@ export default function AdminHomeEditor() {
         <section className="section strength-grid">
           <div className="container">
             <div className="section-head">
-              <span className="eyebrow">
-                <InlineInput {...bind("strength_eyebrow", t.strengthEyebrow, "ข้อความเล็กเหนือหัวข้อ (Eyebrow)")} />
-              </span>
               {/* Fixed brand heading — same as the public Home page. */}
               <h2>
                 <GroupWordmark />
               </h2>
+              <p className="lede">{t.groupLede}</p>
             </div>
             <div className="strength-signal">
               <SignalLine nodes={3} orientation="horizontal" />
