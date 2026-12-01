@@ -833,3 +833,105 @@
   max-height: min(70vh, 560px);
   overflow-y: auto;
 }
+
+/* ---------- right-side section nav: ↑, a dot per section, ↓ (components/SectionNav.jsx) ---------- */
+.section-nav {
+  position: fixed;
+  top: 50%;
+  right: clamp(12px, 1.6vw, 24px);
+  z-index: 55;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 6px;
+  border: 1px solid rgba(13, 41, 151, 0.1);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.82);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 12px 28px -16px rgba(11, 27, 63, 0.4);
+  transform: translateY(-50%);
+}
+
+.section-nav__arrow {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--accent-signal);
+  color: #ffffff;
+  cursor: pointer;
+  transition: background 0.2s ease, opacity 0.2s ease;
+}
+
+.section-nav__arrow:hover:not(:disabled) {
+  background: #15379e;
+}
+
+.section-nav__arrow:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.section-nav__dots {
+  list-style: none;
+  margin: 0;
+  padding: 2px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 24px hit area around a small dot */
+.section-nav__dot {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.section-nav__dot::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #c3cbe0;
+  transition: height 0.3s ease, background 0.3s ease;
+}
+
+.section-nav__dot:hover::before {
+  background: #8f9bbd;
+}
+
+.section-nav__dot.is-active::before {
+  height: 20px;
+  background: var(--accent-signal);
+}
+
+.section-nav__arrow:focus-visible,
+.section-nav__dot:focus-visible {
+  outline: 2px solid var(--accent-signal);
+  outline-offset: 2px;
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .section-nav__dot::before {
+    transition: none;
+  }
+}
+
+/* small screens: no room beside the content */
+@media (max-width: 760px) {
+  .section-nav {
+    display: none;
+  }
+}

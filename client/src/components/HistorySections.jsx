@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import Reveal from "./Reveal.jsx";
-import ExpGallery from "./ExpGallery.jsx";
+import { Icon } from "./WhyTrisak.jsx";
 
 /** Counts up to `to` the first time it scrolls into view (instant with reduced motion). */
 function CountUp({ to, duration = 1400 }) {
@@ -85,21 +85,129 @@ export function TodaySection({ eyebrow, years, yearsLabel, body, stats, unitSep,
   );
 }
 
-/** "Our work": heading + lede, then the photo slider full width (no HUD). */
-export function WorkSection({ eyebrow, title, lede, photos, galleryLabels }) {
+/**
+ * "Our Experience": one slide at a time (copy on the left, photo fading in
+ * on the right). Advances on its own every AUTOPLAY_MS (paused while hovered
+ * or focused, and off with reduced motion); also the arrows, dots, a swipe or ←/→.
+ * Photo i is the i-th uploaded Experience photo (cycling when there are
+ * fewer photos than slides). `logos` shows on a slide with `brands: true`.
+ */
+const AUTOPLAY_MS = 6000;
+
+export function WorkSection({ label, slides, photos, labels, logos }) {
+  const [index, setIndex] = useState(0);
+  const [paused, setPaused] = useState(false);
+  const touchX = useRef(null);
+  const count = slides.length;
+
+  // one timer per slide, so a manual change restarts the countdown
+  useEffect(() => {
+    if (paused || count < 2 || window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return undefined;
+    const id = setTimeout(() => setIndex((i) => (i + 1) % count), AUTOPLAY_MS);
+    return () => clearTimeout(id);
+  }, [index, paused, count]);
+
+  const go = (step) => setIndex((i) => (i + step + count) % count);
+  const pad = (n) => String(n).padStart(2, "0");
+  const slideLabel = (i) => labels.slide.replace("{n}", i + 1).replace("{total}", count);
+
   return (
     <section className="work">
-      <Reveal className="container">
-        <div className="work__head">
-          <div>
-            <span className="story__eyebrow">{eyebrow}</span>
-            <h2 className="work__title">{title}</h2>
+      <div
+        className="xp"
+        role="region"
+        aria-roledescription="carousel"
+        aria-label={labels.region}
+        onMouseEnter={() => setPaused(true)}
+        onMouseLeave={() => setPaused(false)}
+        onFocus={() => setPaused(true)}
+        onBlur={(e) => !e.currentTarget.contains(e.relatedTarget) && setPaused(false)}
+        onKeyDown={(e) => {
+          if (e.key === "ArrowRight") go(1);
+          else if (e.key === "ArrowLeft") go(-1);
+        }}
+        onTouchStart={(e) => (touchX.current = e.touches[0].clientX)}
+        onTouchEnd={(e) => {
+          const dx = e.changedTouches[0].clientX - (touchX.current ?? 0);
+          if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1);
+          touchX.current = null;
+        }}
+      >
+        <div className="xp__viewport">
+          <div className="xp__track" style={{ transform: `translateX(${-index * 100}%)` }}>
+            {slides.map((s, i) => (
+              <article
+                key={i}
+                className={`xp__slide${i === index ? " is-active" : ""}`}
+                aria-roledescription="slide"
+                aria-label={slideLabel(i)}
+                aria-hidden={i === index ? undefined : "true"}
+                inert={i === index ? undefined : ""}
+              >
+                {photos.length > 0 && (
+                  <img className="xp__photo" src={photos[i % photos.length]} alt="" loading="lazy" decoding="async" />
+                )}
+                <div className="container xp__copy">
+                  <span className="xp__eyebrow">{label}</span>
+                  <span className="xp__count">
+                    {pad(i + 1)} / {pad(count)}
+                  </span>
+                  <h2 className="xp__title">
+                    {s.title[0]}
+                    <em>{s.title[1]}</em>
+                  </h2>
+                  <p className="xp__tagline">{s.tagline}</p>
+                  <p className="xp__body">{s.body}</p>
+                  {s.features?.length > 0 && (
+                    <ul className="xp__features">
+                      {s.features.map((f, k) => (
+                        <li key={k}>
+                          <Icon name={f.icon} />
+                          <span>{f.label}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  {s.brands && logos && <div className="xp__logos">{logos}</div>}
+                  {s.cta && (
+                    <Link to={s.cta.to} className="xp__cta">
+                      {s.cta.label} <span className="btn-arrow" aria-hidden="true">→</span>
+                    </Link>
+                  )}
+                </div>
+              </article>
+            ))}
           </div>
-          {lede && <p className="work__lede">{lede}</p>}
         </div>
-        <ExpGallery photos={photos} labels={galleryLabels} plain />
-      </Reveal>
+
+        <div className="xp__nav">
+          <button type="button" className="xp__arrow" onClick={() => go(-1)} aria-label={labels.prev}>
+            <Chevron dir="left" />
+          </button>
+          {slides.map((_, i) => (
+            <button
+              type="button"
+              key={i}
+              className={`xp__dot${i === index ? " is-active" : ""}`}
+              onClick={() => setIndex(i)}
+              aria-label={slideLabel(i)}
+              aria-current={i === index ? "true" : undefined}
+            />
+          ))}
+          <button type="button" className="xp__arrow" onClick={() => go(1)} aria-label={labels.next}>
+            <Chevron dir="right" />
+          </button>
+        </div>
+      </div>
     </section>
+  );
+}
+
+function Chevron({ dir }) {
+  return (
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+      <path d={dir === "left" ? "M15 5l-7 7 7 7" : "M9 5l7 7-7 7"} />
+    </svg>
   );
 }
 
