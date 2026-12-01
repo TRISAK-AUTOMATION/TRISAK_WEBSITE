@@ -1,11 +1,13 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import SectionLabel from "../components/SectionLabel.jsx";
 import { useLanguage } from "../i18n/LanguageContext.jsx";
 import { cachedHistoryData, loadHistoryData } from "../api/historyData.js";
 import WhyTrisak, { localizeIconList } from "../components/WhyTrisak.jsx";
+import BusinessFields from "../components/BusinessFields.jsx";
 import { expPhotos } from "../components/ExpGallery.jsx";
 import HistoryStory from "../components/HistoryStory.jsx";
+import SectionNav from "../components/SectionNav.jsx";
 import { TodaySection, WorkSection, ClosingSection } from "../components/HistorySections.jsx";
 
 export const BRANDS = ["OMRON", "YASKAWA", "NITTO"];
@@ -120,6 +122,7 @@ export default function History() {
   // A previous visit (or the header's hover prefetch) may already hold the
   // data; it is shown at once and refreshed in the background.
   const [data, setData] = useState(cachedHistoryData);
+  const pageRef = useRef(null);
   const loaded = data !== null;
   const aboutContent = data?.about ?? null;
   const historyContent = data?.history ?? null;
@@ -186,7 +189,8 @@ export default function History() {
   const yearsActive = founded ? new Date().getFullYear() - founded : null;
 
   return (
-    <>
+    <div className="history-page" ref={pageRef}>
+      <SectionNav rootRef={pageRef} labels={t("history.sectionNav")} />
       <HistoryStory
         photo={loaded ? aboutContent?.intro_image || INTRO_IMAGE_DEFAULT : null}
         eyebrow={founded ? "TRISAK GROUP · " + t("history.factSince") + " " + founded : "TRISAK GROUP"}
@@ -210,6 +214,14 @@ export default function History() {
             unitSep={unitSep}
           />
 
+          <BusinessFields
+            title={t("history.bizTitle")}
+            lede={t("history.bizLede")}
+            fields={t("history.bizFields")}
+            badges={t("history.bizBadges")}
+            logos={<PartnerBrands brands={brands} />}
+          />
+
           <WhyTrisak
             title={ac("why_title", t("history.whyTitle"))}
             lede={ac("why_lede", t("history.whyLede"))}
@@ -229,11 +241,11 @@ export default function History() {
           )}
 
           <WorkSection
-            eyebrow={ac("exp_eyebrow", t("history.experienceEyebrow"))}
-            title={ac("exp_title", t("history.experienceTitle"))}
-            lede={ac("exp_lede", t("history.experienceLede"))}
+            label={ac("exp_title", t("history.experienceTitle"))}
+            slides={t("history.expSlides")}
             photos={expPhotos(aboutContent)}
-            galleryLabels={t("history.expGallery")}
+            labels={t("history.expSlider")}
+            logos={<PartnerBrands brands={brands} />}
           />
 
           <ClosingSection
@@ -246,6 +258,6 @@ export default function History() {
           />
         </>
       )}
-    </>
+    </div>
   );
 }

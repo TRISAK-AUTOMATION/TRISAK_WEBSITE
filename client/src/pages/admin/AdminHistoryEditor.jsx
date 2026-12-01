@@ -369,20 +369,20 @@ export default function AdminHistoryEditor() {
           </div>
         </section>
 
-        {/* 5. OUR WORK: heading, lede and the photo slider */}
+        {/* 5. OUR EXPERIENCE: five slides; the label and photos are edited here,
+            the slide copy lives in translations (history.expSlides) */}
         <WorkSection
-          eyebrow={<InlineInput {...bind("exp_eyebrow", t.experienceEyebrow, "ข้อความเล็กเหนือหัวข้อ")} />}
-          title={<InlineInput multiline rows={1} {...bind("exp_title", t.experienceTitle, "หัวข้อผลงาน")} />}
-          lede={<InlineInput multiline rows={2} {...bind("exp_lede", t.experienceLede, "คำอธิบายใต้หัวข้อ")} />}
+          label={<InlineInput {...bind("exp_title", t.experienceTitle, "ป้ายกำกับเหนือสไลด์")} />}
+          slides={t.expSlides}
           photos={form.exp_images.length ? form.exp_images : EXP_PHOTOS_DEFAULT}
-          galleryLabels={t.expGallery}
+          labels={t.expSlider}
         />
         <div className="container history-admin__under">
           <div className="panel home-admin__hero-bg">
-            <span className="admin-edit-sidebar__label">รูปผลงาน (ใช้ร่วมกันทั้งสองภาษา · สูงสุด 12 รูป)</span>
-            <ImageListField max={12} value={form.exp_images} onChange={(urls) => setPhotos({ exp_images: urls })} />
+            <span className="admin-edit-sidebar__label">รูปสไลด์ Our Experience (ใช้ร่วมกันทั้งสองภาษา · สูงสุด 5 รูป)</span>
+            <ImageListField max={5} value={form.exp_images} onChange={(urls) => setPhotos({ exp_images: urls })} />
             <p className="contact-admin__hint">
-              แสดงเป็นสไลด์ เริ่มจากรูปที่ 1 · ใช้ลูกศรสลับลำดับ · ว่าง = ใช้รูปเริ่มต้น · ภาพแนวนอนคมชัดจะดูดีที่สุด
+              รูปที่ 1–5 ใช้กับสไลด์ 1–5 ตามลำดับ (ทีมขาย · ทีมวิศวกร · บริการ · คลังสินค้า · สินค้าและแบรนด์) · ใช้ลูกศรสลับลำดับ · ว่าง = ใช้รูปเริ่มต้น · ภาพแนวนอนคมชัดจะดูดีที่สุด
             </p>
           </div>
         </div>
