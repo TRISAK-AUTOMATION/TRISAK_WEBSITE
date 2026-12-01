@@ -2002,7 +2002,7 @@
 
 .why__intro h2 {
   margin: 0;
-  font-size: clamp(2.2rem, 4.4vw, 3.6rem);
+  font-size: clamp(1.9rem, 3.7vw, 3rem);
   font-weight: 800;
   line-height: 1.05;
   color: var(--accent-signal);
@@ -2544,7 +2544,7 @@
 .exp-banner__text h2 {
   margin: 16px 0 0;
   font-weight: 800;
-  font-size: clamp(2.3rem, 4vw, 3.5rem);
+  font-size: clamp(1.95rem, 3.4vw, 3rem);
   line-height: 1.08;
   text-transform: uppercase;
   color: #0b1b3f;
@@ -3140,7 +3140,7 @@
 .history-cta h2 {
   margin-bottom: 0;
   max-width: 26ch;
-  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  font-size: clamp(1.45rem, 2.6vw, 2.1rem);
   color: #0b1b3f;
   text-wrap: balance;
 }
@@ -3184,7 +3184,7 @@
 
 .exp-partners .section-head h2 {
   margin-top: 12px;
-  font-size: clamp(1.6rem, 2.4vw, 2.1rem);
+  font-size: clamp(1.4rem, 2vw, 1.8rem);
   font-weight: 700;
   line-height: 1.15;
   text-wrap: balance;
@@ -3598,7 +3598,7 @@
 
 .solution-block h2 {
   color: #0b1b3f;
-  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-size: clamp(1.55rem, 2.6vw, 2.2rem);
   text-wrap: balance;
 }
 
@@ -7240,10 +7240,8 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 }
 
 /* =========================================================
-   History — scroll story, in the site's light palette. Pinned: the
-   company photo zooms in while brightening to white, the first year
-   arrives, then one chapter per timeline entry (year rolls, text left,
-   photo card right). --hp (0–1) is the opening's progress (HistoryStory).
+   History — scroll story, in the site's light palette. Pinned: one
+   chapter per timeline entry (year rolls, text left, photo card right).
    ========================================================= */
 .story {
   position: relative;
@@ -7251,8 +7249,17 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   color: #0b1b3f;
 }
 
+/* page title kept for screen readers only */
+.story__page-title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 .story__sticky {
-  --hp: 0;
   position: sticky;
   top: var(--header-height);
   height: calc(100vh - var(--header-height));
@@ -7260,11 +7267,9 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   isolation: isolate;
 }
 
-/* Like the other pages' heroes, the opening photo runs up under the fixed
-   header (transparent at the top of the page) instead of leaving a white
-   band above it; the text and the chapters keep to the area below it.
-   (Pinned / large screens only: on a phone the dark menu button would sit
-   on the building and be hard to see.) */
+/* The story's background runs up under the fixed header (transparent at the
+   top of the page) instead of leaving a band above it; the chapters keep to
+   the area below it. (Pinned / large screens only.) */
 .site-header ~ .story--pinned:first-of-type {
   margin-top: calc(-1 * var(--header-offset));
 }
@@ -7272,60 +7277,8 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   top: 0;
   height: 100vh;
 }
-.site-header ~ .story--pinned:first-of-type .story__hero-text {
-  top: calc(50% + var(--header-offset) / 2);
-}
 .site-header ~ .story--pinned:first-of-type .story__stage {
   top: var(--header-offset);
-}
-
-/* 1. company photo, pushed in by scroll */
-.story__photo {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  /* shows only if the photo is still on its way when the entrance starts */
-  background: linear-gradient(160deg, #eef2fc 0%, #dfe7fb 100%);
-}
-
-.story__photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  /* zoom target: the TRISAK sign on the building photo (prototype) */
-  transform-origin: 57% 46%;
-  transform: scale(calc(1 + var(--hp) * var(--hp) * 7));
-  will-change: transform;
-}
-
-/* white fade on the left for the title, like the old intro */
-.story__photo::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(90deg, rgba(255, 255, 255, 0.94) 0%, rgba(255, 255, 255, 0.82) 30%, rgba(255, 255, 255, 0.2) 58%, rgba(255, 255, 255, 0) 72%);
-  opacity: clamp(0, calc(1 - var(--hp) * 2.5), 1);
-}
-
-/* the photo brightens into the page's white */
-.story__veil {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  background:
-    radial-gradient(ellipse 50% 55% at 75% 50%, rgba(37, 99, 235, 0.1), transparent 70%),
-    linear-gradient(180deg, #ffffff 0%, #f4f7ff 100%);
-  opacity: clamp(0, calc((var(--hp) - 0.35) / 0.45), 1);
-}
-
-.story__hero-text {
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  z-index: 3;
-  opacity: clamp(0, calc(1 - var(--hp) * 3), 1);
-  transform: translateY(calc(-50% - var(--hp) * 80px));
 }
 
 .story__eyebrow {
@@ -7347,7 +7300,6 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   background: currentColor;
 }
 
-.story__hero-text h1,
 .story__flow-intro h1 {
   margin: 16px 0 0;
   max-width: 14ch;
@@ -7358,7 +7310,6 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   text-wrap: balance;
 }
 
-.story__hero-text p,
 .story__flow-intro p {
   margin: 20px 0 0;
   max-width: 46ch;
@@ -7368,56 +7319,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   text-wrap: pretty;
 }
 
-/* "scroll" cue, bottom centre */
-.story__cue {
-  position: absolute;
-  left: 50%;
-  bottom: 22px;
-  z-index: 3;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-  padding: 10px 16px 12px;
-  border-radius: 999px;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: #0b1b3f;
-  background: rgba(255, 255, 255, 0.88);
-  backdrop-filter: blur(8px);
-  box-shadow: 0 10px 30px -12px rgba(11, 27, 63, 0.4);
-  transform: translateX(-50%);
-  opacity: clamp(0, calc(1 - var(--hp) * 8), 1);
-}
-
-.story__cue i {
-  position: relative;
-  width: 1px;
-  height: 28px;
-  overflow: hidden;
-  background: rgba(13, 41, 151, 0.18);
-}
-
-.story__cue i::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: -40%;
-  width: 1px;
-  height: 40%;
-  background: var(--accent-signal);
-  animation: story-cue 1.8s cubic-bezier(0.65, 0, 0.35, 1) infinite;
-}
-
-@keyframes story-cue {
-  to {
-    top: 100%;
-  }
-}
-
-/* 2–3. chapters: copy left, photo card right */
+/* chapters: copy left, photo card right */
 .story__stage {
   position: absolute;
   inset: 0;
@@ -7426,11 +7328,6 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
   align-items: center;
   gap: clamp(40px, 5vw, 88px);
-  pointer-events: none;
-}
-
-.is-chapters .story__stage {
-  pointer-events: auto;
 }
 
 .story__copy {
@@ -7448,10 +7345,6 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   letter-spacing: -0.04em;
   font-variant-numeric: tabular-nums;
   color: var(--accent-signal);
-  transform-origin: left center;
-  opacity: clamp(0, calc((var(--hp) - 0.5) / 0.3), 1);
-  transform: scale(calc(1 + (1 - clamp(0, calc((var(--hp) - 0.5) / 0.5), 1)) * 1.4));
-  will-change: transform, opacity;
 }
 
 .odo {
@@ -7479,7 +7372,6 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   display: grid;
   width: 100%;
   margin-top: clamp(12px, 2.4vh, 24px);
-  opacity: clamp(0, calc((var(--hp) - 0.92) * 12.5), 1);
 }
 
 .story__chapter {
@@ -7540,7 +7432,6 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   flex-wrap: wrap;
   gap: 6px;
   margin: clamp(20px, 4vh, 36px) 0 0 -12px;
-  opacity: clamp(0, calc((var(--hp) - 0.95) * 20), 1);
 }
 
 .story__years-item {
@@ -7601,8 +7492,6 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   box-shadow:
     0 0 0 1px rgba(13, 41, 151, 0.06),
     0 40px 80px -44px rgba(11, 27, 63, 0.55);
-  opacity: clamp(0, calc((var(--hp) - 0.88) * 9), 1);
-  transform: translateY(calc((1 - clamp(0, calc((var(--hp) - 0.88) * 9), 1)) * 40px));
 }
 
 .story__shot {
@@ -7661,95 +7550,8 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 }
 
 /* ---- flow version (mobile, tablet, reduced motion) ---- */
-.story__flow-hero {
-  aspect-ratio: 16 / 10;
-  max-height: 62svh;
-  overflow: hidden;
-  background: linear-gradient(160deg, #eef2fc 0%, #dfe7fb 100%);
-}
-
-.story__flow-photo {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
 .story__flow-intro {
   padding-top: 40px;
-}
-
-/* page entrance: the opening photo slides up into place behind a rising
-   edge, then the title lines and the scroll cue follow. Runs once on load;
-   the scroll-driven zoom (transform) is untouched — the entrance uses the
-   wrapper's own transform and the image's separate `scale` property. */
-@media (prefers-reduced-motion: no-preference) {
-  .story__photo,
-  .story__flow-hero {
-    animation: story-enter-photo 1.2s cubic-bezier(0.16, 1, 0.3, 1) both;
-  }
-  .story__photo img,
-  .story__flow-photo {
-    animation: story-enter-zoom 1.8s cubic-bezier(0.16, 1, 0.3, 1) both;
-  }
-  .story__hero-text > *,
-  .story__flow-intro > * {
-    animation: story-enter-text 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
-  }
-  .story__hero-text > :nth-child(1),
-  .story__flow-intro > :nth-child(1) {
-    animation-delay: 0.45s;
-  }
-  .story__hero-text > :nth-child(2),
-  .story__flow-intro > :nth-child(2) {
-    animation-delay: 0.55s;
-  }
-  .story__hero-text > :nth-child(3),
-  .story__flow-intro > :nth-child(3) {
-    animation-delay: 0.65s;
-  }
-  .story__cue {
-    animation: story-enter-fade 0.8s ease 1s both;
-  }
-  /* held on the first frame (hidden) until the data and photo are ready */
-  .story__sticky.is-waiting :is(.story__photo, .story__photo img, .story__hero-text > *, .story__cue),
-  .story__flow-hero.is-waiting,
-  .story__flow-hero.is-waiting .story__flow-photo,
-  .story__flow-intro.is-waiting > * {
-    animation-play-state: paused;
-  }
-}
-
-@keyframes story-enter-photo {
-  from {
-    opacity: 0;
-    transform: translateY(70px);
-    clip-path: inset(18% 0 0 0);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-    clip-path: inset(0 0 0 0);
-  }
-}
-
-@keyframes story-enter-zoom {
-  from {
-    scale: 1.12;
-  }
-}
-
-@keyframes story-enter-text {
-  from {
-    opacity: 0;
-    transform: translateY(28px);
-  }
-}
-
-@keyframes story-enter-fade {
-  from {
-    opacity: 0;
-  }
 }
 
 .story__flow-list {
@@ -7791,7 +7593,6 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .story__cue i::after,
   .story__shot.is-active > img {
     animation: none;
   }
@@ -7881,7 +7682,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 
 /* Why TRISAK heading in the same navy as the rest of the History page */
 .why__intro h2 {
-  font-size: clamp(2.4rem, 4.8vw, 4rem);
+  font-size: clamp(2rem, 4vw, 3.4rem);
   letter-spacing: -0.02em;
   color: #0b1b3f;
 }
@@ -7927,7 +7728,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 .work__title,
 .closing__title {
   margin: 14px 0 0;
-  font-size: clamp(2rem, 3.6vw, 3rem);
+  font-size: clamp(1.7rem, 3vw, 2.55rem);
   font-weight: 800;
   line-height: 1.1;
   color: #0b1b3f;

@@ -7,7 +7,7 @@ import BrandLogoGrid from "../../components/BrandLogoGrid.jsx";
 import HeroSlideshow from "../../components/HeroSlideshow.jsx";
 import Reveal from "../../components/Reveal.jsx";
 import AvailabilityBadge from "../../components/AvailabilityBadge.jsx";
-import Pagination, { PRODUCTS_PER_PAGE } from "../../components/Pagination.jsx";
+import Pagination from "../../components/Pagination.jsx";
 import { useLanguage } from "../../i18n/LanguageContext.jsx";
 import useSyncedQuery from "../../hooks/useSyncedQuery.js";
 import { normalizeQuery } from "../../utils/productFilterUrl.js";
@@ -16,6 +16,7 @@ import { productHref } from "../../utils/productAvailability.js";
 // id of the product finder section: brand logos link here (/products?brand=…#products-finder)
 const FINDER_ID = "products-finder";
 const STATUSES = ["available", "discontinued"];
+const FINDER_PER_PAGE = 5; // short pages: filters, rows and pager fit on one screen
 
 // "discontinued" also covers discontinued products that have a replacement
 const matchesStatus = (p, status) =>
@@ -133,9 +134,9 @@ export default function ProductsOverview() {
 
   // (a filter change drops ?page= from the URL, so it always starts on page 1)
   const rows = (hasActiveFilters && results ? results : []).filter((p) => matchesStatus(p, status));
-  const totalPages = Math.max(1, Math.ceil(rows.length / PRODUCTS_PER_PAGE));
+  const totalPages = Math.max(1, Math.ceil(rows.length / FINDER_PER_PAGE));
   const currentPage = Math.min(requestedPage, totalPages);
-  const pageRows = rows.slice((currentPage - 1) * PRODUCTS_PER_PAGE, currentPage * PRODUCTS_PER_PAGE);
+  const pageRows = rows.slice((currentPage - 1) * FINDER_PER_PAGE, currentPage * FINDER_PER_PAGE);
 
   const goToPage = (n) => {
     pageChanged.current = true;
@@ -145,7 +146,8 @@ export default function ProductsOverview() {
     if (!pageChanged.current) return;
     pageChanged.current = false;
     const el = finderRef.current;
-    if (el) window.scrollTo({ top: Math.max(0, el.getBoundingClientRect().top + window.scrollY - 110), behavior: "smooth" });
+    // section top lands just under the fixed header (scroll-margin-top in catalog.css)
+    el?.scrollIntoView({ behavior: "smooth", block: "start" });
   }, [currentPage]);
 
   return (
@@ -246,7 +248,8 @@ export default function ProductsOverview() {
             )}
           </div>
 
-          {loading && !results && <p className="empty-state">{t("products.loadingProducts")}</p>}
+          {!hasActiveFilters && <p className="empty-state">{t("products.finderPrompt")}</p>}
+          {loading && !results &&<p className="empty-state">{t("products.loadingProducts")}</p>}
           {results && rows.length === 0 && !loading && <p className="empty-state">{t("products.emptyState")}</p>}
           {rows.length > 0 && (
             <div className={`products-finder__scroll${loading ? " is-loading" : ""}`}>
