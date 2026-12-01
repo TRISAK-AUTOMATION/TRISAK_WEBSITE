@@ -2288,6 +2288,13 @@
   opacity: 0.55;
 }
 
+/* pager sits right under the table (its last row already draws the line) */
+.products-finder .pagination {
+  margin-top: 24px;
+  padding-top: 0;
+  border-top: 0;
+}
+
 .products-finder__table {
   width: 100%;
   min-width: 600px;
