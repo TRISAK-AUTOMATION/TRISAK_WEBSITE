@@ -105,6 +105,12 @@ export default function ProductsOverview() {
   // brand / category / keywords are filtered by the server (a category includes its
   // subcategories); status is filtered here
   useEffect(() => {
+    // no table until the customer searches or picks a filter
+    if (!hasActiveFilters) {
+      setResults(null);
+      setLoading(false);
+      return undefined;
+    }
     // Ignore a response that arrives after the filters have changed again, so a
     // slow earlier request can't overwrite the results of the current search.
     let cancelled = false;
@@ -123,10 +129,10 @@ export default function ProductsOverview() {
     return () => {
       cancelled = true;
     };
-  }, [brand, category, urlQuery]);
+  }, [brand, category, urlQuery, hasActiveFilters]);
 
   // (a filter change drops ?page= from the URL, so it always starts on page 1)
-  const rows = (results || []).filter((p) => matchesStatus(p, status));
+  const rows = (hasActiveFilters && results ? results : []).filter((p) => matchesStatus(p, status));
   const totalPages = Math.max(1, Math.ceil(rows.length / PRODUCTS_PER_PAGE));
   const currentPage = Math.min(requestedPage, totalPages);
   const pageRows = rows.slice((currentPage - 1) * PRODUCTS_PER_PAGE, currentPage * PRODUCTS_PER_PAGE);
