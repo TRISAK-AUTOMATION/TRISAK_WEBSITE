@@ -77,10 +77,26 @@ function ScrollToTop() {
     if (target) {
       // layout position (offsetTop), not getBoundingClientRect: a scroll-reveal
       // section is still translated down when the page opens
-      let y = 0;
-      for (let n = target; n; n = n.offsetParent) y += n.offsetTop;
-      window.scrollTo(0, y - (parseFloat(getComputedStyle(target).scrollMarginTop) || 0));
-      return;
+      const place = () => {
+        let y = 0;
+        for (let n = target; n; n = n.offsetParent) y += n.offsetTop;
+        window.scrollTo(0, y - (parseFloat(getComputedStyle(target).scrollMarginTop) || 0));
+      };
+      place();
+      // Content above the section can still be arriving (data, pictures) and push
+      // it down after that first move. For a moment, follow it as the page grows,
+      // unless the visitor starts scrolling themselves.
+      if (typeof ResizeObserver === "undefined") return undefined;
+      const ro = new ResizeObserver(place);
+      ro.observe(document.body);
+      const stop = () => {
+        ro.disconnect();
+        clearTimeout(timer);
+        ["wheel", "touchstart", "keydown", "pointerdown"].forEach((ev) => window.removeEventListener(ev, stop));
+      };
+      const timer = setTimeout(stop, 2000);
+      ["wheel", "touchstart", "keydown", "pointerdown"].forEach((ev) => window.addEventListener(ev, stop, { passive: true }));
+      return stop;
     }
     if (prev) {
       // query-only change (e.g. ?page=2, ?category=…): same page, keep the scroll position
