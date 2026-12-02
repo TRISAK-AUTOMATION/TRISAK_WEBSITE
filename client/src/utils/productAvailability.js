@@ -8,7 +8,7 @@
 
 // Item Status choices, as stored and sent to the API
 export const ITEM_STATUS_OPTIONS = [
-  { value: "Active", label: "Available" },
+  { value: "Active", label: "Active" },
   { value: "Discontinued", label: "Discontinued" },
 ];
 
