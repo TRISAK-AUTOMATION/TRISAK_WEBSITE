@@ -6650,21 +6650,8 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
    smaller and faded, peeking out left and right. Press and drag
    (mouse or touch) to move between slides.
    ========================================================= */
-/* Blurred factory photo on the right, fading out toward the heading. */
-.group-section::before {
-  content: "";
-  position: absolute;
-  inset: 0 0 0 35%;
-  background: url("../assets/solutions/smart-factory.webp") center / cover no-repeat;
-  filter: blur(4px) saturate(0.7);
-  opacity: 0.35;
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 55%);
-  mask-image: linear-gradient(to right, transparent, #000 55%);
-  pointer-events: none;
-}
-
 /* Soft light-blue diagonal stripes in the top-left and bottom-right
-   corners, drawn above the photo but under the content. */
+   corners, under the content. */
 .group-section::after {
   content: "";
   position: absolute;
@@ -6754,14 +6741,9 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   display: flex;
   align-items: center;
   gap: 40px;
-  /* Split card: see-through brand-blue panel on the
-     left with a diagonal edge, frosted white on the right for the certificate. */
-  background: linear-gradient(100deg, rgba(13, 40, 146, 0.86) 0%, rgba(29, 78, 216, 0.8) 54%, transparent 54.1%),
-    linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(235, 241, 255, 0.82));
-  -webkit-backdrop-filter: blur(6px);
-  backdrop-filter: blur(6px);
-  color: #ffffff;
-  border: 1px solid rgba(255, 255, 255, 0.9);
+  background: #ffffff;
+  color: var(--text);
+  border: 1px solid var(--line);
   border-radius: 16px;
   transform: translate(-50%, -50%) translateX(calc(var(--gs-offset) * var(--gs-step) + var(--gs-drag, 0px)))
     perspective(1400px) rotateY(var(--gs-rot, 0deg)) scale(var(--gs-scale, 1));
@@ -6830,8 +6812,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 }
 
 .group-slide__text {
-  /* Stay inside the blue panel (its diagonal edge sits at ~50–58% of the
-     card), so long names wrap instead of running onto the white side. */
+  /* Text takes the left ~half; long names wrap rather than crowd the certificate. */
   flex: 0 1 46%;
   min-width: 0;
   display: flex;
@@ -6865,19 +6846,19 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 
 .group-slide__text h3 {
   margin: 0;
-  font-size: 24px; /* keeps "HYTRON-TRISAK CO., LTD." on one line in the blue panel */
+  font-size: 24px; /* keeps "HYTRON-TRISAK CO., LTD." on one line */
   line-height: 1.3;
-  color: #ffffff;
+  color: #0b1b5a;
 }
 
-/* Short white rule under the company name. */
+/* Short blue rule under the company name. */
 .group-slide__text h3::after {
   content: "";
   display: block;
   width: 56px;
   height: 2px;
   margin-top: 16px;
-  background: #ffffff;
+  background: #1d4ed8;
 }
 
 .group-slide__text p {
@@ -6885,7 +6866,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   font-size: 16px;
   line-height: 1.7;
   max-width: 36ch;
-  color: #ffffff;
+  color: var(--text-muted);
 }
 
 /* The frame follows the uploaded image's own shape (portrait or landscape),
@@ -6896,7 +6877,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 }
 
 .group-slide__cert {
-  margin: 0 0 0 auto; /* sit in the white side, right of the blue panel */
+  margin: 0 0 0 auto; /* push the certificate to the right */
   flex: 0 1 auto;
   max-width: 46%;
   min-width: 0;
@@ -6970,10 +6951,6 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   .group-slide--right {
     opacity: 0.35;
     --gs-rot: 0deg;
-  }
-  /* Stacked layout: no side-by-side split, the whole card is the blue panel. */
-  .group-slide {
-    background: linear-gradient(160deg, rgba(13, 40, 146, 0.86), rgba(29, 78, 216, 0.8));
   }
   .group-slide__text h3 {
     font-size: 21px;
