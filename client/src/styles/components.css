@@ -693,16 +693,42 @@
   --pc-grad-to: #e9f1ff; /* … to light blue */
   --pc-icon: #62729a; /* resting icon colour */
   --pc-ease: 0.3s ease;
+  position: relative;
+  isolation: isolate;
+  background: #f6f8fc;
 }
 
-/* wider than the site container so the pillar grid spans most of the viewport */
-.solutions-section > .container {
-  max-width: calc(1660px + 2 * var(--gutter));
+/* In the wide side margins, faint engineering drawings of the work itself:
+   a PLC ladder diagram on the left, a terminal strip wired into a cable duct
+   on the right. Drawn like a technical drawing (thin navy lines, monospace
+   labels), faded out at the top and bottom. Hidden where there's no margin. */
+.solutions-section::before,
+.solutions-section::after {
+  content: "";
+  position: absolute;
+  top: clamp(96px, 10vw, 150px);
+  z-index: -1;
+  width: 240px;
+  height: 760px;
+  background-repeat: no-repeat;
+  background-size: 240px 760px;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 14%, #000 72%, transparent 100%);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 14%, #000 72%, transparent 100%);
+  pointer-events: none;
 }
-
-/* keep the heading on the normal site-container left edge, only the grid is wide */
-.solutions-section .section-head {
-  margin-left: max(0px, calc((100% - (var(--page-max) - 2 * var(--gutter))) / 2));
+.solutions-section::before {
+  left: calc(50% - var(--page-max) / 2 + var(--gutter) - 290px);
+  background-image: url("../assets/patterns/ladder-diagram.svg");
+}
+.solutions-section::after {
+  right: calc(50% - var(--page-max) / 2 + var(--gutter) - 290px);
+  background-image: url("../assets/patterns/terminal-wiring.svg");
+}
+@media (max-width: 1279px) {
+  .solutions-section::before,
+  .solutions-section::after {
+    display: none;
+  }
 }
 
 /* heading colour for this section only (the header markup itself is unchanged) */
@@ -714,92 +740,88 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   grid-auto-rows: 1fr; /* all four cards the same height */
-  gap: 1px;
-  background: var(--line);
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  overflow: clip; /* clip, not hidden: hidden would make it a scroll container and freeze the scroll-driven effects inside */
+  gap: clamp(16px, 2vw, 24px);
 }
 
+/* one card: the picture (its own layer, so it can zoom), a white scrim on
+   the text side, then the text */
 .pillar-card {
-  display: block;
   position: relative;
+  isolation: isolate;
+  display: block;
   container: pillar / inline-size;
   overflow: clip; /* clip, not hidden: hidden would make it a scroll container and freeze the scroll-driven effects inside */
+  border: 1px solid rgba(13, 41, 151, 0.08);
+  border-radius: 20px;
   background: linear-gradient(135deg, var(--pc-grad-from) 0%, var(--pc-grad-to) 100%);
-  transition: filter var(--pc-ease);
+  box-shadow:
+    0 1px 2px rgba(11, 22, 64, 0.04),
+    0 18px 40px -30px rgba(11, 22, 64, 0.4);
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+.pillar-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(13, 41, 151, 0.18);
+  box-shadow:
+    0 1px 2px rgba(11, 22, 64, 0.04),
+    0 34px 60px -30px rgba(13, 41, 151, 0.45);
+}
+.pillar-card:focus-visible {
+  outline-offset: 3px;
 }
 
-/* soft light-blue glow behind the product, so it sits "in" the card */
+.pillar-card__photo {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image: var(--pc-bg);
+  background-size: cover;
+  background-position: var(--pc-pos, center);
+  background-repeat: no-repeat;
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.pillar-card:hover .pillar-card__photo {
+  transform: scale(1.06);
+}
+
+/* soft light-blue glow (no picture), or the readability scrim (picture) */
 .pillar-card::before {
   content: "";
   position: absolute;
   inset: 0;
+  z-index: 1;
   pointer-events: none;
   background: radial-gradient(60% 70% at 85% 55%, rgba(120, 168, 255, 0.22) 0%, rgba(120, 168, 255, 0) 70%);
-  transition: opacity var(--pc-ease);
 }
-
-.pillar-card:hover::before {
-  opacity: 1.6;
-}
-
-/* Full-card background picture (uploaded in the admin). The gradient underneath shows while it loads. */
-.pillar-card--bg {
-  background-image: var(--pc-bg), linear-gradient(135deg, var(--pc-grad-from) 0%, var(--pc-grad-to) 100%);
-  background-size: cover, cover;
-  background-position: center, center;
-  background-repeat: no-repeat, no-repeat;
-}
-
-/* readability scrim: strongest behind the text (left), fading away over the picture (right) */
 .pillar-card--bg::before {
-  opacity: 1;
   background: linear-gradient(
     90deg,
-    rgba(255, 255, 255, 0.94) 0%,
-    rgba(255, 255, 255, 0.84) 38%,
-    rgba(255, 255, 255, 0.35) 66%,
-    rgba(255, 255, 255, 0) 100%
+    rgba(255, 255, 255, 0.97) 0%,
+    rgba(255, 255, 255, 0.94) 48%,
+    rgba(255, 255, 255, 0.6) 66%,
+    rgba(255, 255, 255, 0) 86%
   );
-}
-
-.pillar-card--bg:hover::before {
-  opacity: 1;
-}
-
-.pillar-card--bg h3,
-.pillar-card--bg p,
-.pillar-card--bg .pillar-card__label {
-  text-shadow: 0 0 10px rgba(255, 255, 255, 0.85);
-}
-
-.pillar-card:hover {
-  filter: saturate(1.08);
-}
-
-.pillar-card:focus-visible {
-  outline-offset: -3px; /* the grid clips anything drawn outside the card */
 }
 
 .pillar-card__inner {
   position: relative;
+  z-index: 2;
   display: flex;
   flex-direction: column;
-  gap: 0;
   height: 100%;
-  min-height: 300px;
-  padding: 28px;
+  min-height: 340px;
+  padding: 30px 30px 26px;
 }
 
 .pillar-card__body {
-  position: relative;
-  z-index: 1; /* text always above the faded picture */
   display: flex;
   flex-direction: column;
   gap: 12px;
   flex: 1 1 auto;
-  max-width: 62%; /* text stays on the left, the picture shows on the right */
+  max-width: 56%; /* text stays on the left, the picture shows on the right */
 }
 
 .pillar-card__num {
@@ -811,7 +833,6 @@
   letter-spacing: 0.04em;
   color: var(--pc-blue);
 }
-
 .pillar-card__num::after {
   content: "";
   width: 36px;
@@ -820,7 +841,7 @@
 }
 
 .pillar-card h3 {
-  font-size: clamp(1.1rem, 1.6vw, 1.4rem);
+  font-size: clamp(1.15rem, 1.6vw, 1.45rem);
   font-weight: 700;
   line-height: 1.2;
   color: var(--pc-navy);
@@ -829,35 +850,46 @@
 .pillar-card p {
   font-size: 15px;
   line-height: 1.55;
+  color: #4a5272;
 }
 
+.pillar-card--bg h3,
+.pillar-card--bg p,
+.pillar-card--bg .pillar-card__label {
+  text-shadow: 0 0 12px rgba(255, 255, 255, 0.9);
+}
+
+/* what the solution covers: icon + label, one per line */
 .pillar-card__features {
   list-style: none;
-  margin: auto 0 0;
-  padding: 10px 0 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px 6px;
-}
-
-.pillar-card__features li {
+  margin: 6px 0 0;
+  padding: 0;
   display: flex;
   flex-direction: column;
-  align-items: flex-start; /* icons line up with the number and title above */
-  gap: 7px;
-  width: 76px;
+  gap: 10px;
+}
+.pillar-card__features li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
 
-/* keeps the section's height steady while the cards load */
-.pillar-grid-placeholder {
-  min-height: 300px;
+.pillar-card__icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid #d5ddf0;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--pc-blue);
+  transition: color var(--pc-ease), background var(--pc-ease), border-color var(--pc-ease);
 }
-
 .pillar-card__icon .feature-icon {
-  width: 20px;
-  height: 20px;
+  width: 18px;
+  height: 18px;
 }
-
 /* an uploaded icon is drawn as a mask, so it takes the same colours as the built-in ones */
 .pillar-card__icon .feature-icon--image {
   display: block;
@@ -869,38 +901,60 @@
   -webkit-mask-size: contain;
   mask-size: contain;
 }
-
-.pillar-card__icon {
-  display: grid;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  border: 1px solid #d5ddf0;
-  background: rgba(255, 255, 255, 0.85);
-  color: var(--pc-icon);
-  transition: color var(--pc-ease), background var(--pc-ease), border-color var(--pc-ease);
-}
-
 .pillar-card:hover .pillar-card__icon {
-  color: var(--pc-blue);
-  background: #eaf0ff;
-  border-color: #b7c7f2;
+  color: #ffffff;
+  background: var(--pc-blue);
+  border-color: var(--pc-blue);
+}
+.pillar-card:hover li:nth-child(2) .pillar-card__icon {
+  transition-delay: 60ms;
+}
+.pillar-card:hover li:nth-child(3) .pillar-card__icon {
+  transition-delay: 120ms;
 }
 
 .pillar-card__label {
-  font-size: 11.5px;
-  line-height: 1.3;
-  color: var(--text-muted);
-  overflow-wrap: break-word;
-  max-width: 100%;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: #2a3360;
+}
+
+/* "Learn more →" at the foot of the card */
+.pillar-card__more {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 22px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--pc-blue);
+}
+.pillar-card__more span {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #eaf0ff;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), background 0.3s ease, color 0.3s ease;
+}
+.pillar-card:hover .pillar-card__more span {
+  transform: translateX(4px);
+  background: var(--pc-blue);
+  color: #ffffff;
+}
+
+/* keeps the section's height steady while the cards load */
+.pillar-grid-placeholder {
+  min-height: 340px;
 }
 
 .pillar-card--preview {
   cursor: default;
 }
 
-/* Tablet and below: one card per row, so every card is wide enough for the 55 / 45 split. */
+/* Tablet and below: one card per row */
 @media (max-width: 860px) {
   .pillar-grid {
     grid-template-columns: 1fr;
@@ -912,20 +966,26 @@
 @container pillar (max-width: 459px) {
   .pillar-card__inner {
     padding: 22px;
-    min-height: 340px;
+    min-height: 360px;
   }
-
   .pillar-card__body {
     max-width: 100%;
   }
-
   .pillar-card--bg::before {
     background: linear-gradient(
       180deg,
-      rgba(255, 255, 255, 0.94) 0%,
-      rgba(255, 255, 255, 0.86) 55%,
-      rgba(255, 255, 255, 0.6) 100%
+      rgba(255, 255, 255, 0.95) 0%,
+      rgba(255, 255, 255, 0.88) 60%,
+      rgba(255, 255, 255, 0.65) 100%
     );
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pillar-card:hover,
+  .pillar-card:hover .pillar-card__photo,
+  .pillar-card:hover .pillar-card__more span {
+    transform: none;
   }
 }
 
