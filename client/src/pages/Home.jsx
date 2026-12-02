@@ -124,7 +124,13 @@ export default function Home() {
             <br />
             <span className="hero__title-accent">{hc("hero_title_line2", t("home.heroTitleLine2"))}</span>
           </h1>
-          <p className="hero__sub">{hc("hero_sub", t("home.heroSub"))}</p>
+          <div className="hero-brands">
+            {(brands || BRANDS.map((name) => ({ slug: name.toLowerCase(), name, logo_url: null }))).map((b) => (
+              <Link key={b.slug} to={`/products/${b.slug}`} className="hero-brands__item">
+                {b.logo_url ? <img src={b.logo_url} alt={b.name} /> : <span>{b.name}</span>}
+              </Link>
+            ))}
+          </div>
           <div className="hero__actions">
             <Link to="/products" className="btn btn-primary">
               {t("common.viewProducts")} <span className="btn-arrow">→</span>

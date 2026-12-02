@@ -195,9 +195,8 @@ export default function AdminHomeEditor() {
               <InlineInput {...bind("hero_title_line1", t.heroTitleLine1, "หัวข้อ บรรทัดที่ 1")} />
               <InlineInput {...bind("hero_title_line2", t.heroTitleLine2, "หัวข้อ บรรทัดที่ 2")} />
             </h1>
-            <p className="hero__sub">
-              <InlineInput multiline rows={3} {...bind("hero_sub", t.heroSub, "คำอธิบายใต้หัวข้อ")} />
-            </p>
+            {/* Home hero shows brand logos here (managed in Admin → Brands) */}
+            <p className="hero__sub">โลโก้แบรนด์ (แก้ไขที่ Brands)</p>
             <div className="hero__actions">
               <span className="btn btn-primary home-admin__static-btn">
                 {common.viewProducts} <span className="btn-arrow">→</span>
