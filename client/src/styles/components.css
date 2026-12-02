@@ -7063,14 +7063,6 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   transition: opacity 0.7s ease 0.2s, transform 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.2s;
 }
 
-.story__index {
-  font-family: ui-monospace, "SFMono-Regular", Consolas, monospace;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  color: #1d4ed8;
-}
-
 .story__logo {
   display: block;
   height: 26px;
@@ -7268,9 +7260,6 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 }
 .story--pinned .story__year {
   color: #0d2997;
-}
-.story--pinned .story__index {
-  color: #8fa6ff;
 }
 .story--pinned .story__title {
   color: #ffffff;
