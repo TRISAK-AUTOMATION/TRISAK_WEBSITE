@@ -560,8 +560,6 @@ export const translations = {
       },
       relatedProducts: "Related products",
       brochure: "Download brochure (PDF)",
-      industriesTitle: "Industries we serve",
-      industriesLede: "The same engineering team brings these solutions to production lines across many sectors.",
       ctaTitle: "Have an automation project in mind?",
       ctaSub: "Tell us about your line, machine or upgrade. Our engineers will help you scope it — from design and authorized hardware through commissioning.",
       solutions: [
@@ -1360,8 +1358,6 @@ export const translations = {
       },
       relatedProducts: "สินค้าที่เกี่ยวข้อง",
       brochure: "ดาวน์โหลดโบรชัวร์ (PDF)",
-      industriesTitle: "อุตสาหกรรมที่เราให้บริการ",
-      industriesLede: "ทีมวิศวกรชุดเดียวกันนำโซลูชันเหล่านี้ไปใช้กับสายการผลิตในหลากหลายอุตสาหกรรม",
       ctaTitle: "มีโปรเจกต์ระบบอัตโนมัติอยู่ในใจ?",
       ctaSub: "เล่าให้เราฟังเกี่ยวกับไลน์ผลิต เครื่องจักร หรือระบบที่อยากอัปเกรด วิศวกรของเราจะช่วยวางขอบเขตงาน ตั้งแต่ออกแบบ จัดหาอุปกรณ์ของแท้ ไปจนถึงทดสอบระบบ",
       solutions: [

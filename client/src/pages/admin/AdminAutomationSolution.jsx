@@ -7,9 +7,7 @@ import ImageUploadField from "../../components/ImageUploadField.jsx";
 import ImagePositionField from "../../components/ImagePositionField.jsx";
 import SuccessModal from "../../components/SuccessModal.jsx";
 import HeroBgMedia from "../../components/HeroBgMedia.jsx";
-import SectionLabel from "../../components/SectionLabel.jsx";
 import ContactIcon from "../../components/contactIcons.jsx";
-import IndustriesSlider from "../../components/IndustriesSlider.jsx";
 import { Icon as StepIcon } from "../../components/WhyTrisak.jsx";
 import IconPicker from "../../components/IconPicker.jsx";
 import { translations } from "../../i18n/translations.js";
@@ -22,7 +20,7 @@ import { STEP_ICONS, parseProcessSteps } from "../AutomationSolution.jsx";
  * place; one Save button stores the hero and every changed block.
  * Each solution's own page (/automation-solution/:slug) is edited in
  * AdminSolutionPage (/admin/automation-solution/:id).
- * The engineering process, industries and closing CTA are preview only.
+ * The engineering process and closing CTA are preview only.
  */
 
 const HERO_SUFFIXES = ["hero_meta", "hero_title", "hero_sub", "process_title", "process_lede"];
@@ -213,7 +211,6 @@ export default function AdminAutomationSolution() {
   const [hero, setHero] = useState(emptyHeroForm);
   const [savedHero, setSavedHero] = useState("");
   const [blocks, setBlocks] = useState([]);
-  const [industries, setIndustries] = useState(null);
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState("");
@@ -239,15 +236,10 @@ export default function AdminAutomationSolution() {
     ])
       .catch((err) => setError(err.message))
       .finally(() => setLoading(false));
-    api
-      .getIndustries()
-      .then((rows) => setIndustries(rows && rows.length ? rows : null))
-      .catch(() => setIndustries(null));
   }, []);
 
   const t = translations[lang]?.automationSolution || translations.en.automationSolution;
   const common = translations[lang]?.common || translations.en.common;
-  const exploreMore = translations[lang]?.exploreMore || translations.en.exploreMore;
   const th = lang === "th";
 
   // ── hero ──
@@ -783,21 +775,6 @@ export default function AdminAutomationSolution() {
             </div>
           </div>
         </section>
-
-        {/* INDUSTRIES — managed elsewhere */}
-        {industries && (
-          <>
-            <ManagedNote>
-              อุตสาหกรรม — แก้ไขรายการได้ที่ <Link to="/admin/industries">สไลด์อุตสาหกรรม (Industries Slider)</Link>
-            </ManagedNote>
-            <section className="section industries-section sol-industries" inert="">
-              <div className="container">
-                <SectionLabel title={t.industriesTitle} lede={t.industriesLede} />
-                <IndustriesSlider industries={industries} exploreLabel={exploreMore} lang={lang} />
-              </div>
-            </section>
-          </>
-        )}
 
         {/* CTA — preview only */}
         <ManagedNote>แถบปิดท้ายหน้า — แสดงตัวอย่างเท่านั้น</ManagedNote>
