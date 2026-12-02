@@ -8105,11 +8105,21 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 .hero-brands__item:hover {
   opacity: 0.8;
 }
+.hero-brands__item {
+  --logo-h: 40px;
+}
 .hero-brands__item img {
-  height: 40px;
+  height: var(--logo-h);
   width: auto;
-  max-width: 200px;
-  object-fit: contain;
+  /* no max-width: it shrank wide logos (YASKAWA); all share one height */
+}
+/* NITTO: the letter "N" (rows 149–522 of the 647px file) matches the other
+   logos' height; the dot above and the "NITTO KOGYO" line below hang past it.
+   shortcut: rows fit the current uploaded file, re-measure if the logo is replaced. */
+.hero-brands__item--nitto img {
+  height: calc(var(--logo-h) * 647 / 374);
+  margin-top: calc(var(--logo-h) * -149 / 374);
+  margin-bottom: calc(var(--logo-h) * -124 / 374);
 }
 .hero-brands__item span {
   font-family: var(--font-display);
@@ -8129,10 +8139,9 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 }
 @media (max-width: 560px) {
   .hero-brands__item {
-    padding: 4px 16px;
+    padding: 4px 12px;
   }
-  .hero-brands__item img {
-    height: 28px;
-    max-width: 110px;
+  .hero-brands__item {
+    --logo-h: 22px; /* 3 logos fit one row at 375px */
   }
 }

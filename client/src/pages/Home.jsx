@@ -126,7 +126,7 @@ export default function Home() {
           </h1>
           <div className="hero-brands">
             {(brands || BRANDS.map((name) => ({ slug: name.toLowerCase(), name, logo_url: null }))).map((b) => (
-              <Link key={b.slug} to={`/products/${b.slug}`} className="hero-brands__item">
+              <Link key={b.slug} to={`/products/${b.slug}`} className={`hero-brands__item hero-brands__item--${b.slug}`}>
                 {b.logo_url ? <img src={b.logo_url} alt={b.name} /> : <span>{b.name}</span>}
               </Link>
             ))}
