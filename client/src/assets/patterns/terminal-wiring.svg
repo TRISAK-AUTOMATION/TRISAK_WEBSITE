@@ -1,0 +1,80 @@
+<!-- Terminal strip wired into a cable duct, drawn as a faint technical-drawing decoration (Home: solutions section, right margin) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="760" viewBox="0 0 240 760" fill="none" stroke="#0d2997" stroke-width="1" stroke-linecap="round" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9">
+<g opacity="0.22">
+<rect x="8" y="34" width="180" height="14" rx="2"/>
+<path d="M8 41H188" stroke-dasharray="2 4"/>
+<rect x="12" y="18" width="20" height="62" rx="2"/>
+<circle cx="22" cy="30" r="5"/><path d="M19 33l6-6"/>
+<circle cx="22" cy="66" r="5"/><path d="M19 69l6-6"/>
+<text x="19" y="94">1</text>
+<path d="M22 80V128q0 8 8 8H200"/>
+<text x="34" y="130">+24V</text>
+<rect x="36" y="18" width="20" height="62" rx="2"/>
+<circle cx="46" cy="30" r="5"/><path d="M43 33l6-6"/>
+<circle cx="46" cy="66" r="5"/><path d="M43 69l6-6"/>
+<text x="43" y="94">2</text>
+<path d="M46 80V212q0 8 8 8H200"/>
+<text x="58" y="214">0V</text>
+<rect x="60" y="18" width="20" height="62" rx="2"/>
+<circle cx="70" cy="30" r="5"/><path d="M67 33l6-6"/>
+<circle cx="70" cy="66" r="5"/><path d="M67 69l6-6"/>
+<text x="67" y="94">3</text>
+<path d="M70 80V296q0 8 8 8H200"/>
+<text x="82" y="298">DI0</text>
+<rect x="84" y="18" width="20" height="62" rx="2"/>
+<circle cx="94" cy="30" r="5"/><path d="M91 33l6-6"/>
+<circle cx="94" cy="66" r="5"/><path d="M91 69l6-6"/>
+<text x="91" y="94">4</text>
+<path d="M94 80V380q0 8 8 8H200"/>
+<text x="106" y="382">DI1</text>
+<rect x="108" y="18" width="20" height="62" rx="2"/>
+<circle cx="118" cy="30" r="5"/><path d="M115 33l6-6"/>
+<circle cx="118" cy="66" r="5"/><path d="M115 69l6-6"/>
+<text x="115" y="94">5</text>
+<path d="M118 80V464q0 8 8 8H200"/>
+<text x="130" y="466">DI2</text>
+<rect x="132" y="18" width="20" height="62" rx="2"/>
+<circle cx="142" cy="30" r="5"/><path d="M139 33l6-6"/>
+<circle cx="142" cy="66" r="5"/><path d="M139 69l6-6"/>
+<text x="139" y="94">6</text>
+<path d="M142 80V548q0 8 8 8H200"/>
+<text x="154" y="550">DO0</text>
+<rect x="156" y="18" width="20" height="62" rx="2"/>
+<circle cx="166" cy="30" r="5"/><path d="M163 33l6-6"/>
+<circle cx="166" cy="66" r="5"/><path d="M163 69l6-6"/>
+<text x="163" y="94">7</text>
+<path d="M166 80V632q0 8 8 8H200"/>
+<text x="178" y="634">PE</text>
+<path d="M200 112V760M230 112V760M200 112H230"/>
+<path d="M206 126H224"/>
+<path d="M206 148H224"/>
+<path d="M206 170H224"/>
+<path d="M206 192H224"/>
+<path d="M206 214H224"/>
+<path d="M206 236H224"/>
+<path d="M206 258H224"/>
+<path d="M206 280H224"/>
+<path d="M206 302H224"/>
+<path d="M206 324H224"/>
+<path d="M206 346H224"/>
+<path d="M206 368H224"/>
+<path d="M206 390H224"/>
+<path d="M206 412H224"/>
+<path d="M206 434H224"/>
+<path d="M206 456H224"/>
+<path d="M206 478H224"/>
+<path d="M206 500H224"/>
+<path d="M206 522H224"/>
+<path d="M206 544H224"/>
+<path d="M206 566H224"/>
+<path d="M206 588H224"/>
+<path d="M206 610H224"/>
+<path d="M206 632H224"/>
+<path d="M206 654H224"/>
+<path d="M206 676H224"/>
+<path d="M206 698H224"/>
+<path d="M206 720H224"/>
+<path d="M206 742H224"/>
+</g>
+<style>text{fill:#0d2997;stroke:none;letter-spacing:.04em}</style>
+</svg>

@@ -92,6 +92,7 @@ export const translations = {
       },
       solutionsEyebrow: "Engineering Business",
       solutionsTitle: "Automation Solutions",
+      pillarMore: "Learn more",
       solutionsLede:
         "Four solution pillars covering control, motion, robotics, and connected production.",
       pillars: [
@@ -923,6 +924,7 @@ export const translations = {
       },
       solutionsEyebrow: "ธุรกิจด้านวิศวกรรม",
       solutionsTitle: "โซลูชันระบบอัตโนมัติ",
+      pillarMore: "ดูรายละเอียด",
       solutionsLede:
         "โซลูชัน 4 ด้านหลัก ครอบคลุมระบบควบคุม ระบบขับเคลื่อน หุ่นยนต์อุตสาหกรรม และโรงงานอัจฉริยะ",
       pillars: [

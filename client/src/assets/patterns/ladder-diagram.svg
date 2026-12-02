@@ -1,0 +1,60 @@
+<!-- PLC ladder diagram, drawn as a faint technical-drawing decoration (Home: solutions section, left margin) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="760" viewBox="0 0 240 760" fill="none" stroke="#0d2997" stroke-width="1" stroke-linecap="round" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9">
+<g opacity="0.22">
+<line x1="12" y1="0" x2="12" y2="760"/>
+<line x1="228" y1="0" x2="228" y2="760"/>
+<path d="M12 44H58M58 35v18M70 35v18M70 44H112"/>
+<text x="52" y="29">X0.00</text>
+<path d="M112 44H170"/>
+<path d="M170 44H178M182 35q-7 9 0 18M196 35q7 9 0 18M200 44H228"/>
+<text x="174" y="29">Y1.00</text>
+<path d="M12 124H58M58 115v18M70 115v18M70 124H112"/>
+<text x="52" y="109">X0.01</text>
+<path d="M112 115v18M124 115v18M109 133L127 115M124 124H170"/>
+<text x="104" y="109">X1.04</text>
+<path d="M170 124H178M182 115q-7 9 0 18M196 115q7 9 0 18M200 124H228"/>
+<text x="174" y="109">Y1.01</text>
+<path d="M38 124V154H58M58 145v18M70 145v18M70 154H92V124"/><text x="52" y="174">Y1.01</text>
+<path d="M12 204H58M58 195v18M70 195v18M70 204H112"/>
+<text x="52" y="189">X0.02</text>
+<path d="M112 204H170"/>
+<path d="M170 204H178M182 195q-7 9 0 18M196 195q7 9 0 18M200 204H228"/>
+<text x="174" y="189">M2.10</text>
+<path d="M12 284H58M58 275v18M70 275v18M70 284H112"/>
+<text x="52" y="269">X0.03</text>
+<path d="M112 275v18M124 275v18M109 293L127 275M124 284H170"/>
+<text x="104" y="269">X1.06</text>
+<path d="M170 284H178M182 275q-7 9 0 18M196 275q7 9 0 18M200 284H228"/>
+<text x="174" y="269">Y1.02</text>
+<path d="M12 364H58M58 355v18M70 355v18M70 364H112"/>
+<text x="52" y="349">X0.04</text>
+<path d="M112 364H170"/>
+<path d="M170 364H178M182 355q-7 9 0 18M196 355q7 9 0 18M200 364H228"/>
+<text x="174" y="349">T0005</text>
+<path d="M38 364V394H58M58 385v18M70 385v18M70 394H92V364"/><text x="52" y="414">T0005</text>
+<path d="M12 444H58M58 435v18M70 435v18M70 444H112"/>
+<text x="52" y="429">X0.05</text>
+<path d="M112 444H170"/>
+<path d="M170 444H178M182 435q-7 9 0 18M196 435q7 9 0 18M200 444H228"/>
+<text x="174" y="429">Y1.03</text>
+<path d="M12 524H58M58 515v18M70 515v18M70 524H112"/>
+<text x="52" y="509">X0.06</text>
+<path d="M112 515v18M124 515v18M109 533L127 515M124 524H170"/>
+<text x="104" y="509">X1.00</text>
+<path d="M170 524H178M182 515q-7 9 0 18M196 515q7 9 0 18M200 524H228"/>
+<text x="174" y="509">M2.11</text>
+<path d="M38 524V554H58M58 545v18M70 545v18M70 554H92V524"/><text x="52" y="574">M2.11</text>
+<path d="M12 604H58M58 595v18M70 595v18M70 604H112"/>
+<text x="52" y="589">X0.07</text>
+<path d="M112 604H170"/>
+<path d="M170 604H178M182 595q-7 9 0 18M196 595q7 9 0 18M200 604H228"/>
+<text x="174" y="589">Y1.04</text>
+<path d="M12 684H58M58 675v18M70 675v18M70 684H112"/>
+<text x="52" y="669">X0.08</text>
+<path d="M112 675v18M124 675v18M109 693L127 675M124 684H170"/>
+<text x="104" y="669">X1.02</text>
+<path d="M170 684H178M182 675q-7 9 0 18M196 675q7 9 0 18M200 684H228"/>
+<text x="174" y="669">C0002</text>
+</g>
+<style>text{fill:#0d2997;stroke:none;letter-spacing:.04em}</style>
+</svg>

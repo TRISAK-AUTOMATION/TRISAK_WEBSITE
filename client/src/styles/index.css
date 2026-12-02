@@ -45,6 +45,14 @@
   --gutter: clamp(20px, 5vw, 64px);
 }
 
+/* Wide screens: a wider page, so the content doesn't sit in a narrow column
+   with large empty margins (every section follows: they all use --page-max) */
+@media (min-width: 1600px) {
+  :root {
+    --page-max: 1400px;
+  }
+}
+
 * {
   box-sizing: border-box;
 }
