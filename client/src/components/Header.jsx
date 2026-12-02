@@ -5,7 +5,7 @@ import { useSiteSettings } from "../contexts/SiteSettingsContext.jsx";
 import { useMenu } from "../contexts/MenuContext.jsx";
 import MenuLink from "./MenuLink.jsx";
 import { prefetchHistory } from "../api/historyData.js";
-import { cachedGuide, loadGuide, typeHref, typeName } from "../utils/guide.js";
+import { cachedGuide, loadGuide, seriesHref, typeHref, typeName } from "../utils/guide.js";
 
 // Pointer, keyboard focus or a touch reaching a menu link to /history starts
 // loading that page's data and opening photo before the click lands.
@@ -38,9 +38,8 @@ const FALLBACK_NAV_ITEMS = [
 
 // Menu items with a small dropdown (matched by URL, so they work with the
 // admin-managed menu). An item is active when its path is the longest one
-// matching the current page, e.g. /products/series/x → "Product series".
+// matching the current page, e.g. /products/series/plc/x → that category.
 const PRODUCTS_URL = "/products";
-const SERIES_URL = "/products/series";
 const SOLUTIONS_URL = "/automation-solution";
 
 // types: the products guide's main categories, listed beside "Product series"
@@ -48,12 +47,12 @@ function dropdownItems(url, t, types = [], lang = "en") {
   if (url === PRODUCTS_URL)
     return [
       { to: PRODUCTS_URL, title: t("nav.productsAll"), hint: t("nav.productsAllHint") },
-      {
-        to: SERIES_URL,
-        title: t("nav.productSeries"),
-        hint: t("nav.productSeriesHint"),
-        children: types.map((tp) => ({ to: typeHref(tp.slug), title: typeName(tp, lang) })),
-      },
+      // every main category at top level, its series in the hover submenu
+      ...types.map((tp) => ({
+        to: typeHref(tp.slug),
+        title: typeName(tp, lang),
+        children: (tp.series || []).map((s) => ({ to: seriesHref(s), title: s.name })),
+      })),
     ];
   if (url === SOLUTIONS_URL)
     return [
@@ -70,7 +69,18 @@ function dropdownItems(url, t, types = [], lang = "en") {
 
 const matches = (pathname, to) => pathname === to || pathname.startsWith(`${to}/`);
 
-function NavDropdown({ label, to, items }) {
+// Mega menu: the submenu anchors to the panel (so the scrolling list can't clip
+// it); line it up with the hovered row, kept on screen at the bottom.
+function alignSub(e) {
+  const li = e.currentTarget;
+  const sub = li.querySelector(".nav-drop__sub");
+  const panelTop = li.offsetParent.getBoundingClientRect().top;
+  const rowTop = li.offsetTop - li.parentElement.scrollTop - 6;
+  const maxTop = window.innerHeight - panelTop - sub.offsetHeight - 8;
+  sub.style.top = `${Math.max(0, Math.min(rowTop, maxTop))}px`;
+}
+
+function NavDropdown({ label, to, items, mega }) {
   const { pathname } = useLocation();
   const [closed, setClosed] = useState(false); // shut right after a pick, until the pointer leaves
   const activeTo = items
@@ -82,7 +92,7 @@ function NavDropdown({ label, to, items }) {
     e.currentTarget.blur();
   };
   return (
-    <div className={`nav-drop${closed ? " is-closed" : ""}`} onPointerLeave={() => setClosed(false)}>
+    <div className={`nav-drop${mega ? " nav-drop--mega" : ""}${closed ? " is-closed" : ""}`} onPointerLeave={() => setClosed(false)}>
       <NavLink
         to={to}
         className={({ isActive }) => `site-header__link nav-drop__trigger${isActive ? " is-active" : ""}`}
@@ -99,7 +109,12 @@ function NavDropdown({ label, to, items }) {
           {items.map((it) => {
             const sub = it.children?.length > 0;
             return (
-              <li key={it.to} className={sub ? "nav-drop__has-sub" : undefined}>
+              <li
+                key={it.to}
+                className={sub ? "nav-drop__has-sub" : undefined}
+                onPointerEnter={mega && sub ? alignSub : undefined}
+                onFocus={mega && sub ? alignSub : undefined}
+              >
                 <Link
                   to={it.to}
                   className={`nav-drop__item${it.to === activeTo ? " is-active" : ""}`}
@@ -203,6 +218,7 @@ export default function Header() {
                 to={item.url}
                 label={lang === "en" ? item.label_en : item.label_th}
                 items={dropdownItems(item.url, t, guideTypes, lang)}
+                mega={item.url === PRODUCTS_URL}
               />
             ) : (
               <MenuLink
