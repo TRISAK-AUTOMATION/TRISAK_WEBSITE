@@ -190,9 +190,6 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
                   className={`story__chapter${i === chapter ? " is-active" : ""}`}
                   aria-hidden={i === chapter ? undefined : "true"}
                 >
-                  <span className="story__index">
-                    {String(i + 1).padStart(2, "0")} / {String(count).padStart(2, "0")}
-                  </span>
                   <ChapterText m={m} />
                 </div>
               ))}
