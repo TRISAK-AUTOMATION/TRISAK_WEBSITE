@@ -834,6 +834,20 @@
   overflow-y: auto;
 }
 
+/* Products: the category list itself is long, so it scrolls too. Its submenus
+   anchor to the panel (li static) so the scrolling list does not clip them;
+   Header.jsx alignSub sets each one's top to its row. */
+.nav-drop--mega .nav-drop__panel > .nav-drop__list {
+  max-height: min(70vh, 560px);
+  overflow-y: auto;
+}
+.nav-drop--mega .nav-drop__has-sub {
+  position: static;
+}
+.nav-drop--mega .nav-drop__sub {
+  top: 8px; /* fallback before alignSub runs */
+}
+
 /* ---------- right-side section nav: ↑, a dot per section, ↓ (components/SectionNav.jsx) ---------- */
 .section-nav {
   position: fixed;
