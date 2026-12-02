@@ -3994,126 +3994,79 @@ a.admin-edit-tab {
   flex: 1;
 }
 
-/* ---- Admin > History: "Our Business Fields" edited in place (pages/admin/HistoryBizEditor.jsx) ---- */
-.biz-admin__list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-}
-
-.biz-admin__item {
-  display: flex;
-  flex-direction: column;
-  overflow: visible;
-  border: 1px solid var(--bf-line);
-  border-radius: calc(var(--radius) * 2);
-  background: #ffffff;
-  box-shadow: 0 18px 40px -28px rgba(11, 27, 63, 0.45);
-}
-
-.biz-admin__photo {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  padding: 14px 14px 0;
-}
-
-.biz-admin__photo img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  border-radius: calc(var(--radius) * 1.5);
-}
-
-.biz-admin__text {
-  padding: 16px 18px 20px;
-}
-
-.biz-admin__head {
+/* ---- Admin > History: "Our Business Fields" laid out as on the site (pages/admin/HistoryBizEditor.jsx) ---- */
+.biz-admin__row {
   display: flex;
   align-items: center;
-  gap: 14px;
-  margin-bottom: 12px;
+  gap: 8px;
+  cursor: pointer;
 }
 
-.biz-admin__head .bf__stage-icon {
-  margin: 0;
+.biz-admin__row .bf__tab {
+  flex: 1;
+  min-width: 0;
+  cursor: default;
 }
 
-.biz-admin__head .why-admin__tools {
-  margin-left: auto;
+.biz-admin__row .bf__tab-title .home-admin__input {
+  width: 100%;
 }
 
-.biz-admin .bf__stage-title .home-admin__input,
+/* the active row stays lit (on the site that follows the pointer) */
+.biz-admin__row.is-active .bf__tab::before {
+  transform: scaleX(1);
+}
+
+/* the stage grows with its form instead of clipping it */
+.biz-admin .bf__slide {
+  position: relative;
+  min-height: 100%;
+}
+
 .biz-admin .bf__stage-body .home-admin__input,
 .biz-admin .bf__title .home-admin__input,
 .biz-admin .bf__lede .home-admin__input {
   width: 100%;
 }
 
+.biz-admin__upload {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px dashed rgba(13, 41, 151, 0.18);
+}
+
 .biz-admin > .container > .contact-admin__hint {
   margin-top: 10px;
 }
 
+/* small screens: the list stacks over the stage */
 @media (max-width: 860px) {
-  .biz-admin__list {
-    grid-template-columns: 1fr;
+  .biz-admin .bf__stage {
+    display: block;
   }
 }
 
-/* ---- Admin > History: "Our Experience" slides edited as a list (pages/admin/HistoryExpEditor.jsx) ---- */
+/* ---- Admin > History: "Our Experience" laid out as on the site, one slide at a time (pages/admin/HistoryExpEditor.jsx) ---- */
 .exp-admin {
   min-height: 0;
-  padding: clamp(40px, 5vw, 64px) 0;
+  padding: 0 0 clamp(32px, 4vw, 48px);
 }
 
-.exp-admin__label {
-  margin-bottom: 20px;
+/* the slide grows with its form instead of clipping it */
+.exp-admin .xp__slide {
+  min-height: 600px;
+  padding: 32px 0;
 }
 
-.exp-admin__label .home-admin__input {
-  min-width: 220px;
+.exp-admin .xp__copy > * {
+  max-width: min(520px, 46%);
 }
 
-.exp-admin__list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-
-.exp-admin__slide {
-  display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-  gap: 24px;
-  padding: 18px;
-  border: 1px solid rgba(13, 41, 151, 0.12);
-  border-radius: calc(var(--radius) * 2);
-  background: #ffffff;
-  box-shadow: 0 18px 40px -28px rgba(11, 27, 63, 0.45);
-}
-
-.exp-admin__photo {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.exp-admin__photo img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
-  border-radius: calc(var(--radius) * 1.5);
-}
-
-.exp-admin__copy .home-admin__input {
+.exp-admin .xp__copy .home-admin__input,
+.exp-admin .exp-admin__label {
   width: 100%;
 }
 
@@ -4122,14 +4075,12 @@ a.admin-edit-tab {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-}
-
-.exp-admin__bar .xp__count {
-  margin: 0;
+  width: 100%;
 }
 
 .exp-admin__features {
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  width: 100%;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
   row-gap: 14px;
 }
 
@@ -4164,9 +4115,12 @@ a.admin-edit-tab {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px 16px;
+  width: 100%;
   margin-top: 18px;
-  padding-top: 16px;
-  border-top: 1px dashed rgba(13, 41, 151, 0.15);
+  padding: 16px;
+  border: 1px dashed rgba(13, 41, 151, 0.18);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.92);
 }
 
 .exp-admin__field {
@@ -4188,8 +4142,12 @@ a.admin-edit-tab {
   background: #ffffff;
 }
 
-.exp-admin__check {
+.exp-admin__check,
+.exp-admin__photo-field {
   grid-column: 1 / -1;
+}
+
+.exp-admin__check {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -4197,12 +4155,19 @@ a.admin-edit-tab {
   color: #0b1b3f;
 }
 
+.exp-admin .xp__arrow:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
 .exp-admin > .container > .contact-admin__hint {
   margin-top: 10px;
 }
 
 @media (max-width: 860px) {
-  .exp-admin__slide,
+  .exp-admin .xp__copy > * {
+    max-width: 100%;
+  }
   .exp-admin__extras {
     grid-template-columns: 1fr;
   }

@@ -152,9 +152,7 @@ export default function History() {
       <SectionNav rootRef={pageRef} labels={t("history.sectionNav")} />
       <HistoryStory
         photo={loaded ? aboutContent?.intro_image || INTRO_IMAGE_DEFAULT : null}
-        eyebrow={founded ? "TRISAK GROUP · " + t("history.factSince") + " " + founded : "TRISAK GROUP"}
         title={ac("intro_title", t("history.introTitle"))}
-        lede={ac("intro_lede", t("history.introLede"))}
         entries={storyEntries(timeline, brands)}
         labels={t("history.story")}
       />

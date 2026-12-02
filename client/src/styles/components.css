@@ -6844,8 +6844,9 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 }
 
 /* =========================================================
-   History — scroll story, in the site's light palette. Pinned: one
-   chapter per timeline entry (year rolls, text left, photo card right).
+   History — scroll story. Pinned: one chapter per timeline entry (year
+   rolls, text left) over that chapter's photo, full screen and darkened like
+   the home hero. The flow version (small screens) keeps the light palette.
    ========================================================= */
 .story {
   position: relative;
@@ -6874,14 +6875,14 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 /* The story's background runs up under the fixed header (transparent at the
    top of the page) instead of leaving a band above it; the chapters keep to
    the area below it. (Pinned / large screens only.) */
-.site-header ~ .story--pinned:first-of-type {
+.site-header ~ .history-page > .story--pinned:first-of-type {
   margin-top: calc(-1 * var(--header-offset));
 }
-.site-header ~ .story--pinned:first-of-type .story__sticky {
+.site-header ~ .history-page > .story--pinned:first-of-type .story__sticky {
   top: 0;
   height: 100vh;
 }
-.site-header ~ .story--pinned:first-of-type .story__stage {
+.site-header ~ .history-page > .story--pinned:first-of-type .story__stage {
   top: var(--header-offset);
 }
 
@@ -6904,34 +6905,14 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   background: currentColor;
 }
 
-.story__flow-intro h1 {
-  margin: 16px 0 0;
-  max-width: 14ch;
-  font-size: clamp(2.6rem, 5.4vw, 4.6rem);
-  font-weight: 800;
-  line-height: 1.05;
-  color: #0b1b3f;
-  text-wrap: balance;
-}
-
-.story__flow-intro p {
-  margin: 20px 0 0;
-  max-width: 46ch;
-  font-size: clamp(1rem, 1.3vw, 1.15rem);
-  line-height: 1.75;
-  color: #2a3558;
-  text-wrap: pretty;
-}
-
-/* chapters: copy left, photo card right */
+/* chapters: copy on the left, over the photo */
 .story__stage {
   position: absolute;
   inset: 0;
   z-index: 4;
   display: grid;
-  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  grid-template-columns: minmax(0, 720px);
   align-items: center;
-  gap: clamp(40px, 5vw, 88px);
 }
 
 .story__copy {
@@ -7105,16 +7086,27 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 
 /* photo card: crossfades per chapter, slow push-in */
 .story__media {
-  position: relative;
-  aspect-ratio: 4 / 3;
-  max-height: calc(100vh - var(--header-height) - 120px);
-  width: 100%;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
   overflow: hidden;
-  border-radius: calc(var(--radius) * 3);
-  background: #dfe7fb;
-  box-shadow:
-    0 0 0 1px rgba(13, 41, 151, 0.06),
-    0 40px 80px -44px rgba(11, 27, 63, 0.55);
+  background: #0a1a52;
+}
+
+/* light tint so the photo shows through, a little heavier on the left behind the text */
+.story__scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(90deg, rgba(10, 14, 32, 0.3) 0%, rgba(10, 14, 32, 0.1) 70%, rgba(10, 14, 32, 0) 100%),
+    linear-gradient(180deg, rgba(10, 14, 32, 0.28) 0%, rgba(10, 14, 32, 0.18) 45%, rgba(10, 14, 32, 0.3) 100%);
+}
+
+.story__grid {
+  z-index: 2;
+  opacity: 0.15;
+  mix-blend-mode: screen;
 }
 
 .story__shot {
@@ -7149,34 +7141,85 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   }
 }
 
-/* entry without a photo: its brand logo on a soft plate */
+/* entry without a photo: a brand-blue backdrop with its logo (white) on the right */
 .story__shot-plate {
   display: grid;
-  place-items: center;
+  place-items: center end;
   height: 100%;
+  padding-right: 10vw;
   background:
-    radial-gradient(circle at 50% 45%, #ffffff 0%, transparent 60%),
-    linear-gradient(145deg, #eef3ff, #dfe7fb);
+    radial-gradient(ellipse 60% 70% at 75% 40%, rgba(79, 123, 255, 0.45), transparent 70%),
+    linear-gradient(135deg, #0d2997 0%, #071547 100%);
 }
 
 .story__shot-plate img {
-  max-width: 50%;
-  max-height: 72px;
+  max-width: 30vw;
+  max-height: 96px;
+  filter: brightness(0) invert(1);
+  opacity: 0.85;
 }
 
 .story__shot-plate b {
   font-family: var(--font-display);
-  font-size: clamp(2rem, 3.4vw, 3rem);
+  font-size: clamp(3rem, 6vw, 5.5rem);
   font-weight: 800;
   letter-spacing: 0.06em;
-  color: var(--accent-signal);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Admin preview: the same view, standing still (years switch chapters) */
+.story--preview .story__sticky {
+  position: relative;
+  top: auto;
+  height: clamp(560px, 78vh, 760px);
+}
+
+/* pinned: white text over the darkened photo, light brand blue accents */
+.story--pinned {
+  background: #0a1a52;
+}
+.story--pinned .story__year {
+  color: #0d2997;
+}
+.story--pinned .story__index {
+  color: #8fa6ff;
+}
+.story--pinned .story__title {
+  color: #ffffff;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45);
+}
+.story--pinned .story__body {
+  color: rgba(255, 255, 255, 0.88);
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.35);
+}
+.story--pinned .story__logo {
+  filter: brightness(0) invert(1);
+}
+.story--pinned .story__years-item {
+  color: rgba(255, 255, 255, 0.7);
+}
+.story--pinned .story__years-item:hover,
+.story--pinned .story__years-item.is-active {
+  color: #ffffff;
+}
+.story--pinned .story__years-item:not(:last-child)::after {
+  background: rgba(255, 255, 255, 0.25);
+}
+.story--pinned .story__years-item::before {
+  background: rgba(255, 255, 255, 0.45);
+}
+.story--pinned .story__years-item:hover::before {
+  background: rgba(255, 255, 255, 0.75);
+}
+.story--pinned .story__years-item.is-active::before {
+  background: #8fa6ff;
+  box-shadow: 0 0 0 2px #0a1a52, 0 0 0 4px #8fa6ff;
+}
+.story--pinned .story__years-item:focus-visible {
+  outline-color: #8fa6ff;
 }
 
 /* ---- flow version (mobile, tablet, reduced motion) ---- */
-.story__flow-intro {
-  padding-top: 40px;
-}
-
 .story__flow-list {
   display: grid;
   gap: 56px;

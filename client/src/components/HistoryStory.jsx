@@ -16,14 +16,14 @@ const SETTLE_DELAY = 140; // ms of quiet before settling
 const NUDGE = 0.12;
 
 /**
- * History opening as one scroll story, in the site's light palette: each
- * timeline entry is a chapter — the year rolls to the next one (odometer),
- * its text fades in on the left, its photo as a card on the right. The page
- * continues normally after the last chapter.
+ * History opening as one scroll story: each timeline entry is a chapter —
+ * the year rolls to the next one (odometer), its text fades in on the left,
+ * over its photo filling the screen. The page continues normally after the
+ * last chapter. Small screens get a plain vertical list.
  */
-// `flow` forces the plain vertical layout (Admin > History edits the text in
-// place, which the pinned scroll version can't hold still for).
-export default function HistoryStory({ photo, eyebrow, title, lede, entries, labels, flow = false }) {
+// `preview` (Admin > History): the same chapter view, standing still — the
+// years below it switch chapters instead of scrolling the page.
+export default function HistoryStory({ photo, title, entries, labels, preview = false }) {
   const outerRef = useRef(null);
   const stickyRef = useRef(null);
   const geo = useRef({ h: 0 });
@@ -45,7 +45,7 @@ export default function HistoryStory({ photo, eyebrow, title, lede, entries, lab
   }, []);
 
   useEffect(() => {
-    if (flow || mode !== "pinned" || !count) return undefined;
+    if (preview || mode !== "pinned" || !count) return undefined;
     const outer = outerRef.current;
     const sticky = stickyRef.current;
     let frame = 0;
@@ -115,9 +115,13 @@ export default function HistoryStory({ photo, eyebrow, title, lede, entries, lab
       clearTimeout(settleTimer);
       outer.style.height = "";
     };
-  }, [flow, mode, count]);
+  }, [preview, mode, count]);
 
   const goTo = (i) => {
+    if (preview) {
+      setChapter(i);
+      return;
+    }
     const sticky = stickyRef.current;
     const top = parseFloat(getComputedStyle(sticky).top) || 0;
     const outerTop = outerRef.current.getBoundingClientRect().top + window.scrollY;
@@ -129,18 +133,10 @@ export default function HistoryStory({ photo, eyebrow, title, lede, entries, lab
   const current = entries[Math.min(chapter, count - 1)];
 
   // flow on small screens, and when the loaded timeline turns out empty
-  if (flow || mode === "flow" || (ready && !count)) {
+  if (!preview && (mode === "flow" || (ready && !count))) {
     return (
       <section className="story story--flow" aria-label={typeof title === "string" ? title : undefined} aria-busy={!ready}>
-        {flow ? (
-          <div className="container story__flow-intro">
-            {eyebrow && <span className="story__eyebrow">{eyebrow}</span>}
-            <h1>{title}</h1>
-            {lede && <p>{lede}</p>}
-          </div>
-        ) : (
-          <h1 className="story__page-title">{title}</h1>
-        )}
+        <h1 className="story__page-title">{title}</h1>
         <ol className="container story__flow-list">
           {entries.map((m) => (
             <li key={m.id} className="story__flow-item">
@@ -155,11 +151,33 @@ export default function HistoryStory({ photo, eyebrow, title, lede, entries, lab
   }
 
   return (
-    <section className="story story--pinned" ref={outerRef} aria-label={title} aria-busy={!ready}>
+    <section className={`story story--pinned${preview ? " story--preview" : ""}`} ref={outerRef}
+      aria-label={title}
+      aria-busy={!ready}
+      data-header-over={preview ? undefined : "dark"}
+    >
       <div className="story__sticky" ref={stickyRef}>
         <h1 className="story__page-title">{title}</h1>
 
-        {/* year + text on the left, the chapter photo on the right */}
+        {/* the chapter photo fills the screen behind the text, darkened like
+            the home hero (scrim + faint grid) */}
+        <div className="story__media" aria-hidden="true">
+          {entries.map((m, i) => (
+            <figure key={m.id} className={`story__shot${i === chapter ? " is-active" : ""}`}>
+              {m.image ? (
+                ready && <img src={m.image} alt="" decoding="async" />
+              ) : (
+                <span className="story__shot-plate">
+                  {m.logo ? <img src={m.logo} alt="" /> : <b>TRISAK</b>}
+                </span>
+              )}
+            </figure>
+          ))}
+        </div>
+        <div className="story__scrim" aria-hidden="true" />
+        <div className="hero__grid-overlay story__grid" aria-hidden="true" />
+
+        {/* year + text on the left */}
         <div className="container story__stage">
           <div className="story__copy">
             <div className="story__year" aria-live="polite" aria-label={current?.year}>
@@ -194,19 +212,6 @@ export default function HistoryStory({ photo, eyebrow, title, lede, entries, lab
             </nav>
           </div>
 
-          <div className="story__media" aria-hidden="true">
-            {entries.map((m, i) => (
-              <figure key={m.id} className={`story__shot${i === chapter ? " is-active" : ""}`}>
-                {m.image ? (
-                  ready && <img src={m.image} alt="" decoding="async" />
-                ) : (
-                  <span className="story__shot-plate">
-                    {m.logo ? <img src={m.logo} alt="" /> : <b>TRISAK</b>}
-                  </span>
-                )}
-              </figure>
-            ))}
-          </div>
         </div>
       </div>
     </section>
