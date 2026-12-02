@@ -718,14 +718,14 @@
   background: var(--line);
   border: 1px solid var(--line);
   border-radius: 12px;
-  overflow: hidden;
+  overflow: clip; /* clip, not hidden: hidden would make it a scroll container and freeze the scroll-driven effects inside */
 }
 
 .pillar-card {
   display: block;
   position: relative;
   container: pillar / inline-size;
-  overflow: hidden;
+  overflow: clip; /* clip, not hidden: hidden would make it a scroll container and freeze the scroll-driven effects inside */
   background: linear-gradient(135deg, var(--pc-grad-from) 0%, var(--pc-grad-to) 100%);
   transition: filter var(--pc-ease);
 }
@@ -946,7 +946,7 @@
    Industries — center-focused slider (components/IndustriesSlider.jsx)
    ========================================================= */
 .industries-section {
-  overflow: hidden; /* side slides sit outside the container on purpose */
+  overflow: clip; /* side slides sit outside the container on purpose; clip (not hidden) keeps the scroll-driven entrance inside working */
 }
 
 .industries-slider {
@@ -6466,342 +6466,370 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 }
 
 /* =========================================================
-   TRISAK GROUP — 3-slide carousel (components/GroupSlider.jsx)
-   Center slide in front; the previous/next slides sit behind it,
-   smaller and faded, peeking out left and right. Press and drag
-   (mouse or touch) to move between slides.
+   Home — "Why TRISAK" banner (components/GroupBanner.jsx)
+   Deep-blue band: TRISAK GROUP title + Learn more on the left, one white
+   card per group company (logo, n / total, name, certificate) on the
+   right, changed with the side arrows / dots. A soft factory photo sits in
+   the upper right and a white sweep closes the band into the next section.
    ========================================================= */
-/* Soft light-blue diagonal stripes in the top-left and bottom-right
-   corners, under the content. */
-.group-section::after {
+.group-banner {
+  --gb-ink: #0b1a5c;
+  --gb-blue: #1d4ed8;
+  position: relative;
+  isolation: isolate;
+  overflow: clip; /* clip, not hidden: hidden would make it a scroll container and freeze the scroll-driven effects inside */
+  color: #ffffff;
+  padding: clamp(64px, 8vw, 112px) 0 calc(var(--brands-overlap) + 56px);
+  background:
+    radial-gradient(ellipse 45% 60% at 82% 18%, rgba(120, 170, 255, 0.35), transparent 70%),
+    linear-gradient(118deg, #071a63 0%, #0c2ba0 46%, #1f57da 100%);
+}
+
+.group-banner__photo {
+  position: absolute;
+  inset: 0 0 0 38%;
+  z-index: -2;
+  opacity: 0.3;
+  mix-blend-mode: luminosity;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 40%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 40%);
+}
+
+.group-banner__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(1.5px) saturate(0.7);
+}
+
+/* white sweep into the page below, with a faint light streak above it */
+.group-banner::before,
+.group-banner::after {
   content: "";
   position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    135deg,
-    transparent 8%,
-    rgba(96, 150, 240, 0.16) 10%,
-    rgba(96, 150, 240, 0.1) 16%,
-    rgba(255, 255, 255, 0.5) 17%,
-    transparent 18.5%,
-    rgba(96, 150, 240, 0.18) 20%,
-    rgba(96, 150, 240, 0.08) 25%,
-    transparent 26.5%,
-    transparent 73.5%,
-    rgba(96, 150, 240, 0.08) 75%,
-    rgba(96, 150, 240, 0.18) 80%,
-    transparent 81.5%,
-    rgba(255, 255, 255, 0.5) 83%,
-    rgba(96, 150, 240, 0.1) 84%,
-    rgba(96, 150, 240, 0.16) 90%,
-    transparent 92%
-  );
+  left: -10%;
+  right: -10%;
+  z-index: -1;
+  transform: rotate(-3deg);
+  transform-origin: 50% 50%;
   pointer-events: none;
 }
-
-.group-section > .container {
-  position: relative;
-  z-index: 1;
+.group-banner::before {
+  bottom: 40px;
+  height: 90px;
+  background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.12) 70%, rgba(255, 255, 255, 0.35));
+  filter: blur(6px);
+}
+.group-banner::after {
+  bottom: -110px;
+  height: 170px;
+  background: #f5f8fe; /* the brands section below */;
 }
 
-.group-section {
-  position: relative;
-  overflow: hidden; /* side slides extend past the container */
-  /* Subtle silver low-poly background: a soft diagonal sheen over a
-     light faceted pattern, kept pale so the slides stay in front. */
-  background-color: #f3f4f7;
-  background-image: linear-gradient(
-      120deg,
-      rgba(255, 255, 255, 0.55) 0%,
-      rgba(255, 255, 255, 0.15) 40%,
-      rgba(255, 255, 255, 0.6) 55%,
-      rgba(255, 255, 255, 0.2) 100%
-    ),
-    /* faint brand-blue glows in opposite corners */
-    radial-gradient(ellipse 55% 60% at 0% 100%, rgba(30, 64, 175, 0.14), transparent 70%),
-    radial-gradient(ellipse 50% 55% at 100% 0%, rgba(30, 64, 175, 0.16), transparent 70%),
-    url("../assets/patterns/silver-polygon.svg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-
-.group-slider {
-  --gs-w: 760px;
-  --gs-h: 420px;
-  /* center-to-center distance: half a full slide + half a side slide + 24px gap, so slides never overlap */
-  --gs-step: calc(var(--gs-w) * (1 + var(--gs-side-scale)) / 2 + 24px);
-  --gs-side-scale: 0.8;
-  --gs-duration: 0.6s;
-  --gs-easing: cubic-bezier(0.65, 0, 0.35, 1);
-}
-
-.group-slider__viewport {
-  position: relative;
-  height: calc(var(--gs-h) + 40px);
-  margin: 40px 0 32px;
-  cursor: grab;
-  touch-action: pan-y;
-  user-select: none;
-  outline: none;
-}
-
-.group-slider__viewport.is-dragging {
-  cursor: grabbing;
-}
-
-.group-slide {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: var(--gs-w);
-  max-width: calc(100vw - 48px);
-  height: var(--gs-h);
-  box-sizing: border-box;
-  padding: 44px 48px;
-  display: flex;
+.group-banner__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.25fr);
   align-items: center;
-  gap: 40px;
-  background: #ffffff;
-  color: var(--text);
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  transform: translate(-50%, -50%) translateX(calc(var(--gs-offset) * var(--gs-step) + var(--gs-drag, 0px)))
-    perspective(1400px) rotateY(var(--gs-rot, 0deg)) scale(var(--gs-scale, 1));
-  transition: transform var(--gs-duration) var(--gs-easing), opacity var(--gs-duration) ease,
-    box-shadow var(--gs-duration) ease, filter var(--gs-duration) ease;
-  will-change: transform, opacity;
+  gap: clamp(40px, 5vw, 80px);
 }
 
-.is-dragging .group-slide {
-  transition: none;
-}
-
-.group-slide--center {
-  --gs-scale: 1;
-  z-index: 3;
-  opacity: 1;
-  box-shadow: 0 24px 60px rgba(29, 78, 216, 0.28);
-}
-
-.group-slide--left,
-.group-slide--right {
-  --gs-scale: var(--gs-side-scale);
-  z-index: 1;
-  opacity: 0.5;
-  filter: saturate(0.6);
-  box-shadow: 0 8px 24px rgba(11, 27, 90, 0.18);
-  cursor: pointer;
-}
-
-/* Side cards turn away from the center, like panels on either side. */
-.group-slide--left {
-  --gs-rot: 22deg;
-}
-
-.group-slide--right {
-  --gs-rot: -22deg;
-}
-
-.group-slide--hidden {
-  --gs-scale: 0.6;
-  z-index: 0;
-  opacity: 0;
-  pointer-events: none;
-}
-
-/* Center slide content eases in a beat after the card arrives. */
-.group-slide__text,
-.group-slide__cert {
-  transition: opacity var(--gs-duration) ease, transform var(--gs-duration) var(--gs-easing);
-}
-
-.group-slide--center .group-slide__text,
-.group-slide--center .group-slide__cert {
-  transition-delay: 0.1s;
-}
-
-.group-slide--left .group-slide__text,
-.group-slide--right .group-slide__text {
-  opacity: 0.7;
-  transform: translateY(8px);
-}
-
-.group-slide--left .group-slide__cert,
-.group-slide--right .group-slide__cert {
-  transform: translateY(8px);
-}
-
-.group-slide__text {
-  /* Text takes the left ~half; long names wrap rather than crowd the certificate. */
-  flex: 0 1 46%;
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  text-align: left;
-  gap: 18px;
-}
-
-/* White tile behind the company logo so it reads on the blue card. */
-.group-slide__logo-box {
-  display: flex;
+/* ---- intro ---- */
+.group-banner__eyebrow {
+  display: inline-flex;
   align-items: center;
-  justify-content: center;
-  height: 72px;
-  min-width: 180px;
-  box-sizing: border-box;
-  padding: 12px 24px;
-  background: #ffffff;
-  border-radius: 10px;
-  box-shadow: 0 6px 16px rgba(5, 15, 60, 0.25);
+  gap: 12px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.88);
 }
-
-.group-slide__logo {
-  display: block;
-  width: auto;
-  max-width: 220px;
-  max-height: 48px;
-  object-fit: contain;
-}
-
-.group-slide__text h3 {
-  margin: 0;
-  font-size: 24px; /* keeps "HYTRON-TRISAK CO., LTD." on one line */
-  line-height: 1.3;
-  color: #0b1b5a;
-}
-
-/* Short blue rule under the company name. */
-.group-slide__text h3::after {
+.group-banner__eyebrow::before {
   content: "";
-  display: block;
-  width: 56px;
+  width: 28px;
   height: 2px;
-  margin-top: 16px;
-  background: #1d4ed8;
+  border-radius: 1px;
+  background: currentColor;
 }
 
-.group-slide__text p {
-  margin: 0;
-  font-size: 16px;
-  line-height: 1.7;
-  max-width: 36ch;
-  color: var(--text-muted);
+.group-banner__title {
+  margin: 18px 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(48px, 6.2vw, 92px);
+  font-weight: 800;
+  font-style: italic;
+  line-height: 0.94;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+.group-banner__title span {
+  display: block;
 }
 
-/* The frame follows the uploaded image's own shape (portrait or landscape),
-   so there are never empty bands around it — the image is only scaled
-   down to fit inside --gs-cert-max-w × --gs-cert-max-h. */
-.group-slide {
-  --gs-cert-max-h: 320px;
+.group-banner__sub {
+  max-width: 30ch;
+  margin: 22px 0 30px;
+  font-size: 17px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.86);
 }
 
-.group-slide__cert {
-  margin: 0 0 0 auto; /* push the certificate to the right */
-  flex: 0 1 auto;
-  max-width: 46%;
-  min-width: 0;
+.group-banner__more {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 24px;
+  border: 1.5px solid rgba(255, 255, 255, 0.78);
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.group-banner__more-arrow {
+  transition: transform 0.2s ease;
+}
+.group-banner__more:hover,
+.group-banner__more:focus-visible {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: var(--gb-ink);
+}
+.group-banner__more:hover .group-banner__more-arrow {
+  transform: translateX(3px);
+}
+
+.group-banner__nav {
   display: flex;
   align-items: center;
-  justify-content: center;
+  gap: 18px;
+  margin-top: clamp(32px, 5vw, 56px);
+}
+.group-banner__dots {
+  display: flex;
+  gap: 10px;
+}
+.group-banner__dot {
+  width: 11px;
+  height: 11px;
+  padding: 0;
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.group-banner__dot:hover {
+  transform: scale(1.15);
+}
+.group-banner__dot.is-active {
+  background: #ffffff;
+}
+.group-banner__progress {
+  width: 110px;
+  height: 2px;
+  border-radius: 1px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.25);
+}
+.group-banner__progress i {
+  display: block;
+  height: 100%;
+  background: #ffffff;
+  transform: scaleX(0);
+  transform-origin: left;
+}
+.group-banner__progress i.is-running {
+  animation: gb-progress linear forwards;
+}
+@keyframes gb-progress {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* ---- company cards ---- */
+.group-banner__stage {
+  position: relative;
+  border-radius: 20px;
+  outline-offset: 6px;
+}
+
+.group-banner__cards {
+  display: grid;
+}
+
+.group-card {
+  grid-area: 1 / 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(22px, 3vw, 40px);
+  padding: clamp(26px, 3.2vw, 44px);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.97);
+  color: var(--gb-ink);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.5),
+    0 40px 80px -36px rgba(2, 10, 48, 0.75);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(28px);
+  transition:
+    opacity 0.45s ease,
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0s linear 0.55s;
+}
+.group-card.is-active {
+  opacity: 1;
+  visibility: visible;
   transform: none;
+  transition:
+    opacity 0.45s ease 0.08s,
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.08s,
+    visibility 0s;
 }
 
-.group-slide__cert img,
-.group-slide__cert-placeholder {
-  box-sizing: border-box;
-  border: 1px solid var(--line-strong);
-  border-radius: 6px;
-  box-shadow: 0 12px 28px rgba(13, 41, 151, 0.12);
-}
-
-.group-slide__cert img {
+.group-card__logo {
   display: block;
   width: auto;
-  height: auto;
   max-width: 100%;
-  max-height: var(--gs-cert-max-h);
-  background: #fff;
+  height: 36px;
+  margin-bottom: 22px;
+  object-fit: contain;
+  object-position: left center;
 }
 
-.group-slide__cert-placeholder {
-  width: 236px;
-  height: var(--gs-cert-max-h);
-  max-width: 100%;
+.group-card__count {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--gb-blue);
+}
+
+.group-card__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(20px, 1.9vw, 26px);
+  font-weight: 700;
+  line-height: 1.18;
+  text-transform: uppercase;
+  color: var(--gb-ink);
+}
+
+.group-card__body {
+  margin: 14px 0 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #4a5272;
+}
+
+.group-card__cert {
+  margin: 0;
+  padding: 10px;
+  border: 1px solid #e3e8f5;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 16px 32px -20px rgba(11, 22, 64, 0.45);
+}
+.group-card__cert img {
+  display: block;
+  width: 100%;
+  max-height: 280px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+.group-card__cert-empty {
   display: grid;
   place-items: center;
-  padding: 20px;
-  text-align: center;
-  font-size: 13px;
-  color: var(--text-muted);
-  background: var(--bg-panel);
+  aspect-ratio: 4 / 3;
+  border: 1.5px dashed #c9d3ee;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #7a83a3;
+}
+
+.group-banner__arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #1d3caf;
+  box-shadow: 0 10px 24px -10px rgba(2, 10, 48, 0.55);
+  cursor: pointer;
+  transform: translateY(-50%);
+  transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+.group-banner__arrow--prev {
+  left: -24px;
+}
+.group-banner__arrow--next {
+  right: -24px;
+}
+.group-banner__arrow:hover {
+  background: #1d3caf;
+  color: #ffffff;
+  transform: translateY(-50%) scale(1.06);
 }
 
 @media (max-width: 1024px) {
-  .group-slider {
-    --gs-w: 640px;
-    --gs-h: 380px;
+  .group-banner__inner {
+    grid-template-columns: minmax(0, 1fr);
   }
-  .group-slide {
-    padding: 36px;
-    gap: 28px;
+  .group-banner__sub {
+    max-width: 44ch;
   }
-  .group-slide {
-    --gs-cert-max-h: 260px;
+  .group-banner__nav {
+    margin-top: 28px;
   }
-  .group-slide__cert-placeholder {
-    width: 190px;
+  .group-banner__stage {
+    margin-inline: 12px;
   }
 }
 
-/* Phone: stack text over the certificate; side slides fade further back. */
 @media (max-width: 640px) {
-  .group-slider {
-    --gs-w: 86vw;
-    --gs-h: 540px;
-    --gs-side-scale: 0.85;
+  .group-card {
+    grid-template-columns: minmax(0, 1fr);
   }
-  .group-slide {
-    flex-direction: column;
-    align-items: stretch;
-    padding: 28px 24px;
-    gap: 20px;
+  .group-card__cert img {
+    max-height: 220px;
   }
-  .group-slide--left,
-  .group-slide--right {
-    opacity: 0.35;
-    --gs-rot: 0deg;
+  .group-banner__stage {
+    margin-inline: 6px;
   }
-  .group-slide__text h3 {
-    font-size: 21px;
-  }
-  .group-slide__text p {
-    font-size: 15px;
-  }
-  .group-slide {
-    --gs-cert-max-h: 240px;
-  }
-  .group-slide__text {
-    flex: 0 0 auto;
-  }
-  .group-slide__cert {
-    flex: 1 1 auto;
-    margin: 0;
-    max-width: 100%;
-    min-height: 0;
+  .group-banner__arrow {
+    top: auto;
+    bottom: -22px;
+    width: 44px;
+    height: 44px;
     transform: none;
   }
-  .group-slide__cert-placeholder {
-    width: 100%;
+  .group-banner__arrow:hover {
+    transform: scale(1.06);
+  }
+  .group-banner__arrow--prev {
+    left: calc(50% - 52px);
+  }
+  .group-banner__arrow--next {
+    right: calc(50% - 52px);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .group-slide,
-  .group-slide__text,
-  .group-slide__cert {
-    transition: none;
+  .group-card,
+  .group-card.is-active {
+    transform: none;
+    transition: opacity 0.2s ease, visibility 0s;
   }
 }
 
@@ -6841,48 +6869,6 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 .group-wordmark__accent,
 .group-wordmark__bottom {
   color: #1d3caf;
-}
-
-.group-section .section-head .lede {
-  color: #4b5563;
-  max-width: 60ch;
-  line-height: 1.6;
-}
-
-/* Desktop: fit heading + carousel in one screen (below the sticky header). */
-@media (min-width: 1025px) {
-  .group-section {
-    padding: 32px 0;
-    min-height: calc(100vh - var(--header-offset, var(--header-height)));
-    min-height: calc(100svh - var(--header-offset, var(--header-height)));
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-  }
-  .group-section > .container {
-    width: 100%;
-  }
-  .group-section .section-head {
-    gap: 12px;
-    margin-bottom: 0;
-  }
-  .group-section .group-wordmark {
-    font-size: clamp(36px, 3.6vw, 48px);
-  }
-  .group-section .section-head .lede {
-    font-size: 1.05rem;
-  }
-  .group-section .group-slider {
-    --gs-w: 840px;
-    --gs-h: clamp(340px, 46vh, 460px);
-  }
-  .group-section .group-slide {
-    --gs-cert-max-h: calc(var(--gs-h) - 100px);
-  }
-  .group-section .group-slider__viewport {
-    height: calc(var(--gs-h) + 24px);
-    margin: 12px 0;
-  }
 }
 
 /* =========================================================
@@ -8143,5 +8129,814 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   }
   .hero-brands__item {
     --logo-h: 22px; /* 3 logos fit one row at 375px */
+  }
+}
+
+/* =========================================================
+   Home — "Our brands" (components/BrandShowcase.jsx)
+   Soft blue band with a faint dot grid; one white card per brand. A glow in
+   the brand's colour follows the pointer, the card lifts on hover, cards
+   rise in one after another.
+   ========================================================= */
+/* how far the brand cards reach up into the blue band */
+.group-banner,
+.brands-home {
+  --brands-overlap: clamp(150px, 16vw, 210px);
+}
+
+/* the brands heading, at the bottom of the band (GroupBanner "next") */
+.group-banner__next {
+  margin-top: clamp(72px, 9vw, 120px);
+}
+.brands-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: clamp(24px, 5vw, 72px);
+  padding-top: clamp(28px, 4vw, 44px);
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+.brands-head__title {
+  margin: 14px 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(30px, 3.4vw, 44px);
+  font-weight: 700;
+  line-height: 1.1;
+  color: #ffffff;
+}
+.brands-head__text p {
+  max-width: 56ch;
+  margin: 12px 0 0;
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.82);
+}
+.brands-head .group-banner__more {
+  flex-shrink: 0;
+}
+.group-banner__more--solid {
+  border-color: #ffffff;
+  background: #ffffff;
+  color: #0b1a5c;
+}
+.group-banner__more--solid:hover,
+.group-banner__more--solid:focus-visible {
+  background: transparent;
+  color: #ffffff;
+}
+
+/* the cards' section: pulled up so the cards straddle the band's edge; the
+   dot grid fades in below them, so there is no seam at the edge */
+.brands-home {
+  position: relative;
+  display: flow-root; /* keeps the cards' negative margin inside (no collapse) */
+  padding: 0 0 clamp(72px, 8vw, 104px);
+  background: #f5f8fe;
+}
+.brands-home::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(13, 41, 151, 0.09) 1px, transparent 1.3px);
+  background-size: 22px 22px;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 260px);
+  mask-image: linear-gradient(180deg, transparent 0, #000 260px);
+  pointer-events: none;
+}
+.brands-home > .container {
+  position: relative;
+  z-index: 2;
+}
+.brands-home .brand-showcase {
+  margin-top: calc(-1 * var(--brands-overlap));
+}
+
+/* a company card's "distributor for" brands */
+.group-card__brands {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  font-size: 12.5px;
+  color: #6b7393;
+}
+.group-card__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(29, 60, 175, 0.08);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #1d3caf;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.group-card__brand span {
+  transition: transform 0.2s ease;
+}
+.group-card__brand:hover,
+.group-card__brand:focus-visible {
+  background: #1d3caf;
+  color: #ffffff;
+}
+.group-card__brand:hover span {
+  transform: translateY(2px);
+}
+
+/* a brand card reached from a company card: a ring and glow in its colour */
+.brand-card {
+  scroll-margin-top: calc(var(--header-height) + 24px);
+}
+.brand-card__ring {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 2px var(--brand);
+  opacity: 0;
+  pointer-events: none;
+}
+.brand-card__ring.is-flash {
+  animation: brand-flash 2s ease;
+}
+.brand-card:has(.brand-card__ring.is-flash) .brand-card__glow {
+  opacity: 1;
+}
+@keyframes brand-flash {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  12%,
+  60% {
+    opacity: 1;
+  }
+}
+
+.brand-showcase {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: clamp(16px, 2vw, 28px);
+}
+
+.brand-card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 30px 28px 30px;
+  overflow: hidden;
+  border: 1px solid rgba(13, 41, 151, 0.08);
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow:
+    0 1px 2px rgba(11, 22, 64, 0.04),
+    0 18px 40px -30px rgba(11, 22, 64, 0.4);
+  opacity: 0;
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+/* entrance uses `translate`, so hover can keep using `transform` */
+.brand-card.is-in {
+  animation: brand-card-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(var(--i, 0) * 110ms);
+}
+@keyframes brand-card-in {
+  from {
+    opacity: 0;
+    translate: 0 28px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+.brand-card:hover {
+  transform: translateY(-6px);
+  border-color: color-mix(in srgb, var(--brand) 22%, transparent);
+  box-shadow:
+    0 1px 2px rgba(11, 22, 64, 0.04),
+    0 34px 60px -30px color-mix(in srgb, var(--brand) 50%, rgba(11, 22, 64, 0.5));
+}
+.brand-card:has(.brand-card__main:focus-visible) {
+  outline: 2px solid var(--accent-tech);
+  outline-offset: 3px;
+}
+
+/* the glow that follows the pointer */
+.brand-card__glow {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(
+    340px circle at var(--mx, 50%) var(--my, 0%),
+    color-mix(in srgb, var(--brand) 13%, transparent),
+    transparent 65%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+.brand-card:hover .brand-card__glow {
+  opacity: 1;
+}
+
+.brand-card__logo {
+  display: flex;
+  align-items: center;
+  height: 84px;
+}
+.brand-card__logo:focus-visible {
+  outline: none; /* the card shows the focus ring */
+}
+.brand-card__logo img {
+  display: block;
+  width: auto;
+  max-width: 210px;
+  max-height: 76px;
+  object-fit: contain;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  transform-origin: left center;
+}
+.brand-card:hover .brand-card__logo img {
+  transform: scale(1.05);
+}
+.brand-card__wordmark {
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--brand);
+}
+
+.brand-card__badge {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 6px;
+  padding: 5px 11px 5px 8px;
+  border-radius: 999px;
+  background: rgba(29, 60, 175, 0.07);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #1d3caf;
+}
+.brand-card__badge svg {
+  width: 15px;
+  height: 15px;
+}
+
+.brand-card__blurb {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: #4a5272;
+}
+
+.brand-card__types {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.brand-card__chip {
+  position: relative;
+  z-index: 2; /* above the card-wide link */
+  display: inline-block;
+  padding: 6px 12px;
+  border: 1px solid #dfe5f4;
+  border-radius: 999px;
+  background: #ffffff;
+  font-size: 13px;
+  line-height: 1.3;
+  color: #2a3360;
+  transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+}
+a.brand-card__chip:hover,
+a.brand-card__chip:focus-visible {
+  border-color: var(--brand);
+  background: color-mix(in srgb, var(--brand) 6%, #ffffff);
+  color: var(--brand);
+}
+.brand-card__chip--more {
+  border-style: dashed;
+  color: #7a83a3;
+}
+
+/* the whole card is this link */
+.brand-card__main::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+}
+@media (max-width: 900px) {
+  .brands-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .group-banner,
+  .brands-home {
+    --brands-overlap: 120px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-card,
+  .brand-card.is-in {
+    opacity: 1;
+    animation: none;
+  }
+  .brand-card:hover,
+  .brand-card:hover .brand-card__logo img {
+    transform: none;
+  }
+}
+
+/* ---- brand cards: corner arrow and series tiles ---- */
+.brand-card__go {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #eef2fb;
+  color: #0b1a5c;
+  transform: rotate(-45deg);
+  transition:
+    transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    background 0.3s ease,
+    color 0.3s ease;
+  pointer-events: none;
+}
+.brand-card__go svg {
+  width: 18px;
+  height: 18px;
+}
+.brand-card:hover .brand-card__go,
+.brand-card:has(.brand-card__main:focus-visible) .brand-card__go {
+  transform: rotate(0deg);
+  background: var(--brand);
+  color: #ffffff;
+}
+
+.brand-card__shots {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: auto 0 0;
+  padding: 18px 0 0;
+  border-top: 1px solid #edf0f8;
+  list-style: none;
+}
+.brand-shot {
+  position: relative;
+  z-index: 2; /* above the card-wide link */
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.brand-shot__media {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #f4f6fb;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+.brand-shot__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 8px;
+  mix-blend-mode: multiply; /* white photo backgrounds melt into the tile */
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.brand-shot--icon .brand-shot__media {
+  background: color-mix(in srgb, var(--brand) 6%, #ffffff);
+  color: var(--brand);
+}
+.brand-shot__icon {
+  width: 46%;
+  height: 46%;
+}
+.brand-shot__name {
+  overflow: hidden;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #2a3360;
+}
+/* hovering the card lifts the tiles one after another */
+.brand-card:hover .brand-shot {
+  transform: translateY(-4px);
+  transition-delay: calc(var(--k, 0) * 60ms);
+}
+.brand-shot:hover .brand-shot__media,
+.brand-shot:focus-visible .brand-shot__media {
+  box-shadow: 0 0 0 1.5px var(--brand);
+}
+.brand-shot:hover .brand-shot__media img {
+  transform: scale(1.08);
+}
+.brand-shot:hover .brand-shot__name {
+  color: var(--brand);
+}
+
+/* =========================================================
+   Home — motion while scrolling. Scroll-driven only (CSS scroll timelines):
+   where they aren't supported, or with reduced motion, the page is simply
+   still, as before.
+   ========================================================= */
+.home-progress {
+  position: fixed;
+  top: var(--header-height);
+  left: 0;
+  right: 0;
+  z-index: 99;
+  height: 3px;
+  background: linear-gradient(90deg, #1d4ed8, #60a5fa);
+  transform: scaleX(0);
+  transform-origin: left;
+  pointer-events: none;
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    /* reading progress, under the header */
+    .home-progress {
+      animation: home-grow linear both;
+      animation-timeline: scroll(root);
+    }
+
+    /* section headings: the eyebrow's rule draws, the title wipes in */
+    :is(.solutions-section, .industries-section) .section-head .eyebrow::before,
+    .brands-head .group-banner__eyebrow::before {
+      transform-origin: left;
+      animation: home-grow linear both;
+      animation-timeline: view();
+      animation-range: entry 20% cover 35%;
+    }
+    :is(.solutions-section, .industries-section) .section-head h2,
+    .brands-head__title {
+      animation: home-wipe linear both;
+      animation-timeline: view();
+      animation-range: entry 15% cover 35%;
+    }
+
+    /* "TRISAK" slides in from the left, "GROUP" from the right */
+    .group-banner__title span {
+      animation: home-slide linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 30%;
+    }
+    .group-banner__title span:first-child {
+      --from-x: -60px;
+    }
+    .group-banner__title span:last-child {
+      --from-x: 60px;
+    }
+    /* the company cards tip up into place */
+    .group-banner__stage {
+      animation: home-tilt linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 35%;
+    }
+    /* the factory photo drifts slower than the page */
+    .group-banner__photo img {
+      animation: home-drift linear both;
+      animation-timeline: view();
+      animation-range: cover;
+    }
+
+    /* the dot grid under the brand cards drifts */
+    .brands-home::before {
+      animation: home-dots linear both;
+      animation-timeline: view();
+      animation-range: cover;
+    }
+
+    /* solutions: each card's content rises */
+    .solutions-section .pillar-card__inner {
+      animation: home-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 5% cover 30%;
+    }
+
+    /* industries: the slider opens out as it arrives */
+    .industries-section .industries-slider {
+      animation: home-open linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 30%;
+    }
+
+  }
+}
+
+@keyframes home-grow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@keyframes home-wipe {
+  from {
+    clip-path: inset(0 100% 0 0);
+    translate: -12px 0;
+  }
+  to {
+    clip-path: inset(0 -2% 0 0);
+    translate: 0 0;
+  }
+}
+@keyframes home-slide {
+  from {
+    opacity: 0;
+    translate: var(--from-x, 0) 0;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+@keyframes home-tilt {
+  from {
+    opacity: 0.2;
+    transform: perspective(1200px) translateY(70px) rotateX(14deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes home-drift {
+  from {
+    translate: 0 -8%;
+    scale: 1.12;
+  }
+  to {
+    translate: 0 8%;
+    scale: 1.12;
+  }
+}
+@keyframes home-dots {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 0 -66px;
+  }
+}
+@keyframes home-rise {
+  from {
+    opacity: 0;
+    translate: 0 48px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+@keyframes home-open {
+  from {
+    opacity: 0.3;
+    scale: 0.9;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+
+/* =========================================================
+   Home — closing section (components/HomeClosing.jsx)
+   A blue card in its own soft section above the footer, in the same world
+   as the "Why TRISAK" band: photo, light and white sweep.
+   ========================================================= */
+.home-closing {
+  padding: clamp(48px, 6vw, 88px) 0;
+  background: linear-gradient(180deg, #ffffff 0%, #f5f8fe 100%);
+}
+.home-closing__card {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  padding: clamp(32px, 4.4vw, 60px) clamp(24px, 4.4vw, 64px) clamp(24px, 3vw, 36px);
+  border-radius: 24px;
+  color: #ffffff;
+  background:
+    radial-gradient(ellipse 50% 80% at 85% 10%, rgba(120, 170, 255, 0.35), transparent 70%),
+    linear-gradient(118deg, #071a63 0%, #0c2ba0 50%, #1f57da 100%);
+  box-shadow: 0 40px 80px -40px rgba(4, 16, 70, 0.6);
+}
+
+.home-closing__photo {
+  position: absolute;
+  inset: 0 0 0 45%;
+  z-index: -2;
+  opacity: 0.25;
+  mix-blend-mode: luminosity;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 45%);
+  mask-image: linear-gradient(90deg, transparent, #000 45%);
+}
+.home-closing__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(1px) saturate(0.7);
+}
+/* a soft diagonal light across the card */
+.home-closing__sweep {
+  position: absolute;
+  top: -40%;
+  bottom: -40%;
+  left: 0;
+  z-index: -1;
+  width: 38%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.1) 45%, rgba(255, 255, 255, 0.16) 50%, transparent 62%);
+  transform: skewX(-18deg);
+  translate: -120% 0;
+  pointer-events: none;
+}
+
+.home-closing__main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(24px, 4vw, 64px);
+}
+.home-closing__text h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(28px, 3.4vw, 46px);
+  font-weight: 700;
+  line-height: 1.12;
+  color: #ffffff;
+}
+.home-closing__text p {
+  max-width: 48ch;
+  margin: 14px 0 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.home-closing__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  flex-shrink: 0;
+}
+.home-closing__btn {
+  position: relative;
+  overflow: clip;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 26px;
+  border: 1.5px solid rgba(255, 255, 255, 0.75);
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+.home-closing__btn:hover,
+.home-closing__btn:focus-visible {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #ffffff;
+}
+.home-closing__btn--primary {
+  border-color: #ffffff;
+  background: #ffffff;
+  color: #0b1a5c;
+}
+.home-closing__btn--primary:hover,
+.home-closing__btn--primary:focus-visible {
+  background: #ffffff;
+  transform: translateY(-2px);
+}
+.home-closing__btn--primary span {
+  transition: transform 0.2s ease;
+}
+.home-closing__btn--primary:hover span {
+  transform: translateX(3px);
+}
+/* a light glints across the main button */
+.home-closing__btn--primary::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 30%, rgba(29, 78, 216, 0.18) 50%, transparent 70%);
+  translate: -110% 0;
+  pointer-events: none;
+}
+
+.home-closing__channels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+  margin: clamp(28px, 3.5vw, 40px) 0 0;
+  padding: clamp(18px, 2.4vw, 24px) 0 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  list-style: none;
+}
+.home-closing__channel {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #ffffff;
+}
+.home-closing__channel-icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+.home-closing__channel:hover .home-closing__channel-icon,
+.home-closing__channel:focus-visible .home-closing__channel-icon {
+  background: #ffffff;
+  color: #0b1a5c;
+  transform: scale(1.06);
+}
+.home-closing__channel-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.3;
+}
+.home-closing__channel-label {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.7);
+}
+.home-closing__channel-value {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+@media (max-width: 860px) {
+  .home-closing__main {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* scroll: the card rises into place, the light sweeps across, the
+   main button glints once */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .home-closing__card {
+      animation: home-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 30%;
+    }
+    .home-closing__sweep {
+      animation: closing-sweep linear both;
+      animation-timeline: view();
+      animation-range: entry 20% cover 70%;
+    }
+    .home-closing__btn--primary::after {
+      animation: closing-glint linear both;
+      animation-timeline: view();
+      animation-range: entry 60% cover 50%;
+    }
+  }
+}
+@keyframes closing-sweep {
+  from {
+    translate: -120% 0;
+  }
+  to {
+    translate: 320% 0;
+  }
+}
+@keyframes closing-glint {
+  from {
+    translate: -110% 0;
+  }
+  to {
+    translate: 110% 0;
   }
 }

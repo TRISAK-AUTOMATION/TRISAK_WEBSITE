@@ -2,11 +2,12 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { api } from "../api/client.js";
 import SectionLabel from "../components/SectionLabel.jsx";
-import BrandLogoGrid from "../components/BrandLogoGrid.jsx";
+import BrandShowcase from "../components/BrandShowcase.jsx";
 import Reveal from "../components/Reveal.jsx";
 import { unitSep } from "./History.jsx";
 import SolutionPillars from "../components/SolutionPillars.jsx";
-import GroupSlider, { GroupWordmark } from "../components/GroupSlider.jsx";
+import GroupBanner from "../components/GroupBanner.jsx";
+import HomeClosing from "../components/HomeClosing.jsx";
 import IndustriesSlider, { buildFallbackIndustries } from "../components/IndustriesSlider.jsx";
 import { translations } from "../i18n/translations.js";
 import { useLanguage } from "../i18n/LanguageContext.jsx";
@@ -27,11 +28,52 @@ const GROUP_LOGOS = [
 
 const BRANDS = ["OMRON", "YASKAWA", "NITTO"];
 
+// soft factory photo behind the "Why TRISAK" banner
+const groupPhoto = "/images/solutions/robotics.webp";
+
 // The marquee loops by rendering two back-to-back copies of this list and
 // animating exactly -50% — so however many logos there are, the loop is
 // seamless. With very few logos that copy would look sparse (a couple of
 // logos, then a big gap before they repeat), so pad it out first.
 const MIN_MARQUEE_ITEMS = 8;
+/**
+ * A stat like "1000+" or "40" rolls up from 0 once, when the page opens; the
+ * text after the number ("+", "%") stays put. Anything that doesn't start
+ * with a number, and reduced motion, shows as is.
+ */
+function CountUpText({ value }) {
+  const text = String(value ?? "");
+  const match = text.match(/^(\d[\d,]*)(.*)$/s);
+  const target = match ? Number(match[1].replace(/,/g, "")) : NaN;
+  const [shown, setShown] = useState(() =>
+    Number.isFinite(target) && !window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ? 0 : null
+  );
+  useEffect(() => {
+    if (shown === null || !Number.isFinite(target)) return undefined;
+    let frame = 0;
+    const start = performance.now();
+    const duration = 1400;
+    const tick = (now) => {
+      const p = Math.min(1, (now - start) / duration);
+      setShown(Math.round(target * (1 - Math.pow(1 - p, 3))));
+      if (p < 1) frame = requestAnimationFrame(tick);
+      else setShown(null); // done: back to the exact text
+    };
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+    // runs once per value
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [target]);
+  if (shown === null || !match) return text;
+  const grouped = match[1].includes(",") ? shown.toLocaleString("en-US") : String(shown);
+  return (
+    <>
+      {grouped}
+      {match[2]}
+    </>
+  );
+}
+
 function padLogos(logos) {
   if (!logos.length) return logos;
   let padded = logos;
@@ -103,13 +145,17 @@ export default function Home() {
     th: translations.th.industries,
   };
 
+  const brandList = brands || BRANDS.map((name) => ({ slug: name.toLowerCase(), name, logo_url: null }));
   const heroBgImage = homeContent?.hero_bg_image || "";
   const marqueeLogos = customers ? padLogos(customers) : [];
 
   return (
     <>
+      {/* reading progress, under the header (scroll-driven CSS) */}
+      <div className="home-progress" aria-hidden="true" />
+
       {/* 01 — HERO */}
-      <section className={`hero hero--home ${heroBgImage ? "hero--has-bg" : ""}`}>
+      <section className={`hero hero--home hero--parallax ${heroBgImage ? "hero--has-bg" : ""}`}>
         {heroBgImage && (
           <>
             <HeroBgMedia src={heroBgImage} />
@@ -148,7 +194,7 @@ export default function Home() {
                 {stats.map((s) => (
                   <div className="hero-stats__cell" key={s.id}>
                     <span className="hero-stats__num">
-                      {s.value}
+                      <CountUpText value={s.value} />
                       {pick(s, "unit") ? unitSep(pick(s, "unit")) + pick(s, "unit") : ""}
                     </span>
                     <span className="hero-stats__name">{pick(s, "label")}</span>
@@ -179,41 +225,41 @@ export default function Home() {
         </section>
       )}
 
-      {/* 02 — OUR STRENGTH */}
-      <section className="section strength-grid group-section">
-        <Reveal className="container">
-          <SectionLabel
-            title={<GroupWordmark />}
-            lede={t("home.groupLede")}
-          />
-          <GroupSlider
-            ariaLabel="TRISAK GROUP"
-            certificatePlaceholder={lang === "th" ? "รูปใบ Certificate" : "Certificate"}
-            slides={strengths.map((s, i) => ({
-              ...s,
-              logo: GROUP_LOGOS[i]?.src,
-              logoHeight: GROUP_LOGOS[i]?.height,
-              certificate: homeContent?.[`strength${i + 1}_cert_image`] || null,
-            }))}
-          />
-        </Reveal>
-      </section>
-
-      {/* 03 — PRODUCTS */}
-      {/* products-brands: same brand-logo hover lift as the Products page */}
-      <section className="section products-brands">
-        <Reveal className="container">
-          <SectionLabel eyebrow={t("home.productsEyebrow")} title={t("home.productsTitle")} />
-          <BrandLogoGrid
-            brands={brands || BRANDS.map((name) => ({ slug: name.toLowerCase(), name, logo_url: null }))}
-            getHref={(b) => `/products/${b.slug}`}
-          />
-          <div className="products-cta-row">
-            <Link to="/products" className="btn btn-primary">
-              {t("common.viewProducts")} <span className="btn-arrow">→</span>
+      {/* 02 — OUR STRENGTH, then 03 — the brands that appointed us: one
+          story. The brands heading sits at the bottom of the blue band and
+          the brand cards straddle its edge; each company card links to the
+          brands it represents. */}
+      <GroupBanner
+        labels={t("home.groupBanner")}
+        photo={groupPhoto}
+        slides={strengths.map((s, i) => ({
+          ...s,
+          logo: GROUP_LOGOS[i]?.src,
+          logoHeight: GROUP_LOGOS[i]?.height,
+          certificate: homeContent?.[`strength${i + 1}_cert_image`] || null,
+          // the brands named in the company's own text
+          brands: brandList.filter((b) => `${s.title} ${s.body}`.toUpperCase().includes(b.name.toUpperCase())),
+        }))}
+        next={
+          <Reveal className="brands-head">
+            <div className="brands-head__text">
+              <span className="group-banner__eyebrow">{t("home.brandShowcase.eyebrow")}</span>
+              <h2 className="brands-head__title">{t("home.productsTitle")}</h2>
+              <p>{t("home.productsLede")}</p>
+            </div>
+            <Link to="/products" className="group-banner__more group-banner__more--solid">
+              {t("common.viewProducts")}
+              <span className="group-banner__more-arrow" aria-hidden="true">→</span>
             </Link>
-          </div>
-        </Reveal>
+          </Reveal>
+        }
+      />
+
+      {/* brand cards: what we carry from each brand, with its catalog and series */}
+      <section className="brands-home" aria-label={t("home.productsTitle")}>
+        <div className="container">
+          <BrandShowcase brands={brandList} />
+        </div>
       </section>
 
       {/* 04 — AUTOMATION SOLUTIONS */}
@@ -254,18 +300,11 @@ export default function Home() {
       </section>
 
       {/* 06 — CTA */}
-      <section className="cta-band">
-        <Reveal className="container cta-band__wrap">
-          <h2>
-            {hc("cta_title_line1", t("home.ctaTitleLine1"))}
-            <br />
-            {hc("cta_title_line2", t("home.ctaTitleLine2"))}
-          </h2>
-          <Link to="/contacts" className="btn btn-primary">
-            {t("common.contactUs")} <span className="btn-arrow">→</span>
-          </Link>
-        </Reveal>
-      </section>
+      <HomeClosing
+        title={[hc("cta_title_line1", t("home.ctaTitleLine1")), hc("cta_title_line2", t("home.ctaTitleLine2"))]}
+        labels={t("home.closing")}
+        photo="/images/solutions/smart-factory.webp"
+      />
     </>
   );
 }
