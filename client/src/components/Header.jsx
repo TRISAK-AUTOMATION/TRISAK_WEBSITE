@@ -91,13 +91,17 @@ function NavDropdown({ label, to, items, mega }) {
     setClosed(true);
     e.currentTarget.blur();
   };
-  // mega: the long list scrolls with a ↓ button (no scrollbar), shown while more is below
+  // mega: the long list scrolls with ↑/↓ buttons (no scrollbar), each shown while there is more that way
   const listRef = useRef(null);
   const [more, setMore] = useState(false);
+  const [less, setLess] = useState(false);
   const checkMore = () => {
     const l = listRef.current;
-    if (l) setMore(l.scrollTop + l.clientHeight < l.scrollHeight - 2);
+    if (!l) return;
+    setMore(l.scrollTop + l.clientHeight < l.scrollHeight - 2);
+    setLess(l.scrollTop > 2);
   };
+  const scrollList = (dir) => listRef.current.scrollBy({ top: dir * listRef.current.clientHeight * 0.6, behavior: "smooth" });
   useEffect(() => {
     if (mega) checkMore();
   }, [mega, items]);
@@ -161,13 +165,15 @@ function NavDropdown({ label, to, items, mega }) {
             );
           })}
         </ul>
+        {mega && less && (
+          <button type="button" className="nav-drop__more nav-drop__more--up" aria-label="Scroll up" onClick={() => scrollList(-1)}>
+            <svg viewBox="0 0 12 12" aria-hidden="true">
+              <path d="M3 7.5 6 4.5 9 7.5" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </button>
+        )}
         {mega && more && (
-          <button
-            type="button"
-            className="nav-drop__more"
-            aria-label="Scroll down"
-            onClick={() => listRef.current.scrollBy({ top: listRef.current.clientHeight * 0.6, behavior: "smooth" })}
-          >
+          <button type="button" className="nav-drop__more" aria-label="Scroll down" onClick={() => scrollList(1)}>
             <svg viewBox="0 0 12 12" aria-hidden="true">
               <path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
             </svg>

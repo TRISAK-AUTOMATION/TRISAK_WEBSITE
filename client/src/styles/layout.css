@@ -875,6 +875,18 @@
 .nav-drop__more:focus-visible svg {
   transform: translateY(2px);
 }
+.nav-drop__more--up {
+  top: 15px; /* panel's hover-bridge padding + list border */
+  bottom: auto;
+  align-items: flex-start;
+  padding: 8px 0 0;
+  border-radius: calc(var(--radius) * 1.5) calc(var(--radius) * 1.5) 0 0;
+  background: linear-gradient(#ffffff 45%, rgba(255, 255, 255, 0));
+}
+.nav-drop__more--up:hover svg,
+.nav-drop__more--up:focus-visible svg {
+  transform: translateY(-2px);
+}
 .nav-drop--mega .nav-drop__has-sub {
   position: static;
 }
