@@ -189,7 +189,15 @@ export default function Header() {
   }, []);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 8);
+    // a dark full-screen section under the header (History timeline) keeps it
+    // transparent with white text until that section has scrolled past
+    const overDark = () => {
+      const el = document.querySelector("[data-header-over=\"dark\"]");
+      if (!el) return false;
+      const r = el.getBoundingClientRect();
+      return r.top <= 0 && r.bottom > (headerRef.current?.offsetHeight || 0);
+    };
+    const onScroll = () => setScrolled(window.scrollY > 8 && !overDark());
     window.addEventListener("scroll", onScroll);
     return () => window.removeEventListener("scroll", onScroll);
   }, []);

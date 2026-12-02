@@ -7,19 +7,23 @@ import { translations } from "../../i18n/translations.js";
 import { InlineInput, ItemTools, builtInWhyList } from "./HistoryWhyEditor.jsx";
 
 /**
- * Admin > History: the "Our Business Fields" section (components/BusinessFields.jsx)
- * — heading, lede and each field's icon, title, text, photo and order.
+ * Admin > History: the "Our Business Fields" section laid out as on the site
+ * (components/BusinessFields.jsx) — heading and lede, the numbered list on the
+ * left (title, icon, order) and the stage on the right showing the chosen
+ * field's photo and text. Click a row to edit that field in the stage.
  * Fields live in about_content.biz_fields as JSON text
  * ([{icon,title_en,title_th,body_en,body_th,image}]). The first field also
  * shows the brand logos on the page.
  */
 
 const MAX_FIELDS = 8;
+const pad = (n) => String(n).padStart(2, "0");
 
 /** The built-in fields in both languages, as stored in the DB (no photos). */
 export const builtInBizFields = () => builtInWhyList("bizFields").map((f) => ({ ...f, image: "" }));
 
 export default function HistoryBizEditor({ form, lang, onChange }) {
+  const [active, setActive] = useState(0);
   const [picker, setPicker] = useState(null); // index whose icon picker is open
   const t = translations[lang]?.history || translations.en.history;
   const other = lang === "th" ? "en" : "th";
@@ -32,18 +36,33 @@ export default function HistoryBizEditor({ form, lang, onChange }) {
   });
 
   const fields = parseIconList(form.biz_fields);
+  const count = fields.length;
+  const cur = Math.min(active, count - 1);
+  const f = fields[cur];
   const setFields = (list) => onChange("biz_fields", JSON.stringify(list));
-  const update = (i, patch) => setFields(fields.map((f, idx) => (idx === i ? { ...f, ...patch } : f)));
+  const update = (i, patch) => setFields(fields.map((x, idx) => (idx === i ? { ...x, ...patch } : x)));
   const move = (i, dir) => {
     const next = [...fields];
     [next[i], next[i + dir]] = [next[i + dir], next[i]];
     setFields(next);
+    setActive(i + dir);
     setPicker(null);
   };
   const remove = (i) => {
     setFields(fields.filter((_, idx) => idx !== i));
+    setActive(Math.max(0, i - 1));
     setPicker(null);
   };
+  const text = (i, key, hint, rows) => (
+    <InlineInput
+      multiline
+      rows={rows}
+      value={fields[i][`${key}_${lang}`] || ""}
+      placeholder={fields[i][`${key}_${other}`] || hint}
+      aria-label={`${hint}ที่ ${i + 1}`}
+      onChange={(e) => update(i, { [`${key}_${lang}`]: e.target.value })}
+    />
+  );
 
   return (
     <section className="bf biz-admin">
@@ -57,72 +76,68 @@ export default function HistoryBizEditor({ form, lang, onChange }) {
           </div>
         </header>
 
-        <ol className="biz-admin__list">
-          {fields.map((f, i) => (
-            <li className="biz-admin__item" key={i}>
-              <div className="biz-admin__photo">
-                <img src={f.image || FIELD_IMAGES[i % FIELD_IMAGES.length]} alt="" />
-                <ImageUploadField value={f.image || ""} onChange={(url) => update(i, { image: url })} hidePreview />
-              </div>
-              <div className="biz-admin__text">
-                <div className="biz-admin__head">
-                  <span className="bf__num">{String(i + 1).padStart(2, "0")}</span>
+        <div className="bf__body">
+          <ol className="bf__list">
+            {fields.map((x, i) => (
+              <li key={i} className={`bf__item biz-admin__row${i === cur ? " is-active" : ""}`} onClick={() => setActive(i)}>
+                <div className="bf__tab">
+                  <span className="bf__num">{pad(i + 1)}</span>
+                  <span className="bf__tab-title">{text(i, "title", "ชื่อธุรกิจ", 2)}</span>
                   <span className="why-admin__icon-wrap">
                     <button
                       type="button"
-                      className="bf__stage-icon why-admin__icon-btn"
+                      className="bf__tab-icon why-admin__icon-btn"
                       data-icon-trigger=""
-                      aria-label="เปลี่ยนไอคอน"
+                      aria-label={`เปลี่ยนไอคอนธุรกิจที่ ${i + 1}`}
                       aria-expanded={picker === i}
                       title="คลิกเพื่อเปลี่ยนไอคอน"
                       onClick={() => setPicker(picker === i ? null : i)}
                     >
-                      <Icon name={f.icon || "check"} />
-                      <span className="sol-admin__ring-edit" aria-hidden="true">✎</span>
+                      <Icon name={x.icon || "check"} />
                     </button>
                     {picker === i && (
-                      <IconPicker
-                        value={f.icon || "check"}
-                        align="start"
-                        onChange={(icon) => update(i, { icon })}
-                        onClose={() => setPicker(null)}
-                      />
+                      <IconPicker value={x.icon || "check"} align="start" onChange={(icon) => update(i, { icon })} onClose={() => setPicker(null)} />
                     )}
                   </span>
-                  <ItemTools index={i} count={fields.length} min={1} label="ธุรกิจ" onMove={(dir) => move(i, dir)} onRemove={() => remove(i)} />
                 </div>
-                <h3 className="bf__stage-title">
-                  <InlineInput
-                    multiline
-                    rows={2}
-                    value={f[`title_${lang}`] || ""}
-                    placeholder={f[`title_${other}`] || "ชื่อธุรกิจ"}
-                    aria-label={`ชื่อธุรกิจที่ ${i + 1}`}
-                    onChange={(e) => update(i, { [`title_${lang}`]: e.target.value })}
-                  />
-                </h3>
-                <div className="bf__stage-body">
-                  <InlineInput
-                    multiline
-                    rows={5}
-                    value={f[`body_${lang}`] || ""}
-                    placeholder={f[`body_${other}`] || "รายละเอียด"}
-                    aria-label={`รายละเอียดธุรกิจที่ ${i + 1}`}
-                    onChange={(e) => update(i, { [`body_${lang}`]: e.target.value })}
-                  />
+                <ItemTools index={i} count={count} min={1} label="ธุรกิจ" onMove={(dir) => move(i, dir)} onRemove={() => remove(i)} />
+              </li>
+            ))}
+          </ol>
+
+          {f && (
+            <div className="bf__stage">
+              <div className="bf__slide is-active">
+                <img className="bf__photo" src={f.image || FIELD_IMAGES[cur % FIELD_IMAGES.length]} alt="" />
+                <div className="bf__stage-copy">
+                  <span className="bf__stage-num">
+                    {pad(cur + 1)} / {pad(count)}
+                  </span>
+                  <span className="bf__stage-icon">
+                    <Icon name={f.icon || "check"} />
+                  </span>
+                  <h3 className="bf__stage-title">{f[`title_${lang}`] || f[`title_${other}`] || "ชื่อธุรกิจ"}</h3>
+                  <div className="bf__stage-body">{text(cur, "body", "รายละเอียด", 5)}</div>
+                  {cur === 0 && <p className="contact-admin__hint">ลำดับที่ 1 แสดงโลโก้แบรนด์ (จาก Admin &gt; Brands) ใต้รายละเอียด</p>}
+                  <div className="biz-admin__upload">
+                    <span className="admin-edit-sidebar__label">รูปของธุรกิจนี้ (ว่าง = รูปเริ่มต้น)</span>
+                    <ImageUploadField value={f.image || ""} onChange={(url) => update(cur, { image: url })} hidePreview />
+                  </div>
                 </div>
-                {i === 0 && <p className="contact-admin__hint">ลำดับที่ 1 แสดงโลโก้แบรนด์ (จาก Admin &gt; Brands) ใต้รายละเอียด</p>}
               </div>
-            </li>
-          ))}
-        </ol>
+            </div>
+          )}
+        </div>
 
         <div className="sol-admin__list-actions why-admin__actions">
           <button
             type="button"
             className="btn contact-admin__small-btn"
-            disabled={fields.length >= MAX_FIELDS}
-            onClick={() => setFields([...fields, { icon: "check", title_en: "", title_th: "", body_en: "", body_th: "", image: "" }])}
+            disabled={count >= MAX_FIELDS}
+            onClick={() => {
+              setFields([...fields, { icon: "check", title_en: "", title_th: "", body_en: "", body_th: "", image: "" }]);
+              setActive(count);
+            }}
           >
             + เพิ่มธุรกิจ
           </button>
@@ -131,7 +146,7 @@ export default function HistoryBizEditor({ form, lang, onChange }) {
           </button>
         </div>
         <p className="contact-admin__hint">
-          คลิกไอคอนเพื่อเปลี่ยน · รูปว่าง = ใช้รูปเริ่มต้น (ใช้ร่วมกันทั้งสองภาษา) · ข้อความที่ยังไม่แปลจะแสดงอีกภาษาแทน (ตัวจาง)
+          คลิกแถวทางซ้ายเพื่อแก้รายละเอียดและรูปทางขวา · คลิกไอคอนเพื่อเปลี่ยน · รูปใช้ร่วมกันทั้งสองภาษา · ข้อความที่ยังไม่แปลจะแสดงอีกภาษาแทน (ตัวจาง)
         </p>
       </div>
     </section>

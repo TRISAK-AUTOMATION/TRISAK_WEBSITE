@@ -6,14 +6,13 @@ import {
   HISTORY_TIMELINE_PATH,
   HISTORY_STATS_PATH,
 } from "../../components/HistoryAdmin.jsx";
-import ImageUploadField from "../../components/ImageUploadField.jsx";
 import { expPhotos, EXP_PHOTOS_DEFAULT } from "../../components/ExpGallery.jsx";
 import SuccessModal from "../../components/SuccessModal.jsx";
 import { parseIconList } from "../../components/WhyTrisak.jsx";
 import HistoryWhyEditor, { builtInWhyList } from "./HistoryWhyEditor.jsx";
 import HistoryBizEditor, { builtInBizFields } from "./HistoryBizEditor.jsx";
 import HistoryExpEditor, { builtInExpSlides } from "./HistoryExpEditor.jsx";
-import { PartnerBrands, INTRO_IMAGE_DEFAULT, foundedYear, storyEntries, unitSep } from "../History.jsx";
+import { PartnerBrands, foundedYear, storyEntries, unitSep } from "../History.jsx";
 import HistoryStory from "../../components/HistoryStory.jsx";
 import { TodaySection, ClosingSection } from "../../components/HistorySections.jsx";
 import { translations } from "../../i18n/translations.js";
@@ -247,10 +246,6 @@ export default function AdminHistoryEditor() {
   };
   const founded = foundedYear(timeline);
   const previewLoading = !historyContent;
-  const setPhotos = (patch) => {
-    setSuccess(false);
-    setForm((f) => ({ ...f, ...patch }));
-  };
 
   return (
     <form onSubmit={handleSubmit}>
@@ -280,32 +275,19 @@ export default function AdminHistoryEditor() {
       <div className="admin-edit-notice">
         🔔 กำลังแก้ไขเวอร์ชัน <strong>{lang === "th" ? "ภาษาไทย 🇹🇭" : "English 🇬🇧"}</strong> — หน้าด้านล่างเรียงเหมือนหน้าประวัติบริษัทจริง
         คลิกที่ข้อความเพื่อพิมพ์แก้ได้ทันที ช่องที่เว้นว่างจะใช้ข้อความเริ่มต้น (ตัวจาง) ระบบจะบันทึกทั้งสองภาษาพร้อมกันตอนกด
-        “บันทึก” ส่วนไทม์ไลน์ / โครงสร้างองค์กร แก้ไขได้จากแท็บด้านบน (ช่วงเปิดหน้าแสดงแบบเลื่อนลงธรรมดาเพื่อให้แก้ได้
-        ส่วนหน้าเว็บจริงบนจอใหญ่เป็นแบบเลื่อนดูทีละปี)
+        “บันทึก” ส่วนไทม์ไลน์ แก้ไขได้จากแท็บด้านบน (ช่วงเปิดหน้าคลิกปีเพื่อดูทีละปี ส่วนหน้าเว็บจริงบนจอใหญ่เลื่อนดูทีละปี)
       </div>
 
       <div className="home-admin__page history-admin__page">
-        {/* 1. OPENING: photo, title, lede + the timeline as chapters */}
+        {/* 1. OPENING: the timeline as chapters over each year's photo, as on the
+            site (click a year to switch); its text and photos are in the Timeline tab */}
         <div className="container history-admin__under">
           <div className="panel home-admin__hero-bg">
-            <span className="admin-edit-sidebar__label">รูปเปิดหน้า (ใช้ร่วมกันทั้งสองภาษา · ว่าง = รูปเริ่มต้น)</span>
-            <ImageUploadField
-              accept="image/*"
-              maxSizeMB={10}
-              value={form.intro_image || ""}
-              onChange={(url) => setPhotos({ intro_image: url })}
-            />
+            <span className="admin-edit-sidebar__label">ชื่อหน้า (ไม่แสดงบนจอ · ใช้กับ Google และโปรแกรมอ่านหน้าจอ)</span>
+            <InlineInput {...bind("intro_title", t.introTitle, "ชื่อหน้า")} />
           </div>
         </div>
-        <HistoryStory
-          flow
-          photo={form.intro_image || INTRO_IMAGE_DEFAULT}
-          eyebrow={founded ? "TRISAK GROUP · " + t.factSince + " " + founded : "TRISAK GROUP"}
-          title={<InlineInput multiline rows={1} {...bind("intro_title", t.introTitle, "หัวข้อ")} />}
-          lede={<InlineInput multiline rows={2} {...bind("intro_lede", t.introLede, "ข้อความเกริ่นนำ (Lede)")} />}
-          entries={storyEntries(timeline, brands)}
-          labels={t.story}
-        />
+        <HistoryStory preview photo="" title={form[`intro_title_${lang}`] || t.introTitle} entries={storyEntries(timeline, brands)} labels={t.story} />
         <div className="container history-admin__under">
           <ManagedBar
             note={
