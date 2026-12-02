@@ -294,6 +294,39 @@
   color: rgba(255, 255, 255, 0.75);
 }
 
+/* Automation Solution hero: the same row as links to each solution section */
+.hero-stats--links {
+  max-width: 820px;
+}
+.hero-stats--links .hero-stats__cell {
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+.hero-stats--links .hero-stats__cell:hover,
+.hero-stats--links .hero-stats__cell:focus-visible {
+  transform: translateY(-3px);
+}
+.hero-stats--links .hero-stats__cell:hover .hero-stats__num,
+.hero-stats--links .hero-stats__cell:focus-visible .hero-stats__num {
+  color: var(--accent-signal);
+}
+.hero--has-bg .hero-stats--links .hero-stats__cell:hover .hero-stats__num,
+.hero--has-bg .hero-stats--links .hero-stats__cell:focus-visible .hero-stats__num {
+  color: #8fa6ff;
+}
+@media (max-width: 640px) {
+  .hero-stats--links .hero-stats__row {
+    flex-wrap: wrap;
+    row-gap: 16px;
+  }
+  .hero-stats--links .hero-stats__cell {
+    flex: 1 1 50%;
+  }
+  .hero-stats--links .hero-stats__cell:nth-child(odd) {
+    border-left: 0;
+  }
+}
+
 .hero__scroll {
   position: absolute;
   left: 50%;
@@ -3479,8 +3512,7 @@
   background: linear-gradient(180deg, #ffffff 0%, #f3f5fc 100%);
 }
 
-.sol-process .section-head h2,
-.sol-industries .section-head h2 {
+.sol-process .section-head h2 {
   color: #0b1b3f;
 }
 

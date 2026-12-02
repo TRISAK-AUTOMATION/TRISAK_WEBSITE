@@ -7,7 +7,6 @@ import HeroBgMedia from "../components/HeroBgMedia.jsx";
 import Reveal from "../components/Reveal.jsx";
 import ContactIcon from "../components/contactIcons.jsx";
 import { Icon as StepIcon } from "../components/WhyTrisak.jsx";
-import IndustriesSlider from "../components/IndustriesSlider.jsx";
 
 // One icon per engineering-process step, in order (same set as History's
 // "How we work").
@@ -41,7 +40,6 @@ export default function AutomationSolution() {
 
   const [heroContent, setHeroContent] = useState(null);
   const [dbSolutions, setDbSolutions] = useState(null);
-  const [industries, setIndustries] = useState(null);
   const [brokenImages, setBrokenImages] = useState({});
   const [active, setActive] = useState("");
 
@@ -54,10 +52,6 @@ export default function AutomationSolution() {
       .getSolutions()
       .then((rows) => setDbSolutions(rows && rows.length ? rows : null))
       .catch(() => setDbSolutions(null));
-    api
-      .getIndustries()
-      .then((rows) => setIndustries(rows && rows.length ? rows : null))
-      .catch(() => setIndustries(null));
   }, []);
 
   // Reads `${field}_${lang}` from the admin-editable
@@ -151,7 +145,7 @@ export default function AutomationSolution() {
 
   return (
     <>
-      <section className={`hero hero--compact hero--centered hero--parallax ${heroBgImage ? "hero--has-bg" : ""}`}>
+      <section className={`hero hero--home ${heroBgImage ? "hero--has-bg" : ""}`}>
         {heroBgImage && (
           <>
             <HeroBgMedia src={heroBgImage} />
@@ -159,11 +153,31 @@ export default function AutomationSolution() {
           </>
         )}
         <div className="hero__grid-overlay" aria-hidden="true" />
+        {/* Same layout as the Home hero; the stats row becomes an index of the solutions below */}
         <div className="container hero__content">
           <span className="hero__meta">{hc("hero_meta", t("automationSolution.heroMeta"))}</span>
           <h1>{hc("hero_title", t("automationSolution.heroTitle"))}</h1>
           <p className="hero__sub">{hc("hero_sub", t("automationSolution.heroSub"))}</p>
+          <div className="hero__actions">
+            <Link to={discussHref(t("automationSolution.heroTitle"))} className="btn btn-primary">
+              {t("automationSolution.discuss")} <span className="btn-arrow">→</span>
+            </Link>
+          </div>
+          {solutions.length > 0 && (
+            <nav className="hero-stats hero-stats--links" aria-label={t("automationSolution.navLabel")}>
+              <span className="hero-stats__label">{t("automationSolution.navLabel")}</span>
+              <div className="hero-stats__row">
+                {solutions.map((s, i) => (
+                  <a key={s.slug} href={`#${s.slug}`} className="hero-stats__cell" onClick={(e) => jumpTo(e, s.slug)}>
+                    <span className="hero-stats__num">{String(i + 1).padStart(2, "0")}</span>
+                    <span className="hero-stats__name">{solutionText(s, "name")}</span>
+                  </a>
+                ))}
+              </div>
+            </nav>
+          )}
         </div>
+        <span className="hero__scroll" aria-hidden="true">Scroll</span>
       </section>
 
       <nav className="sol-nav" ref={navRef} aria-label={t("automationSolution.navLabel")}>
@@ -289,15 +303,6 @@ export default function AutomationSolution() {
           </ol>
         </Reveal>
       </section>
-
-      {industries && (
-        <section className="section industries-section sol-industries">
-          <Reveal className="container">
-            <SectionLabel title={t("automationSolution.industriesTitle")} lede={t("automationSolution.industriesLede")} />
-            <IndustriesSlider industries={industries} exploreLabel={t("exploreMore")} lang={lang} />
-          </Reveal>
-        </section>
-      )}
 
       <section className="cta-band history-cta">
         <Reveal className="container cta-band__wrap">
