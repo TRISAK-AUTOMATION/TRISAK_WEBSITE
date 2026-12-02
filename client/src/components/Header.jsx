@@ -91,8 +91,22 @@ function NavDropdown({ label, to, items, mega }) {
     setClosed(true);
     e.currentTarget.blur();
   };
+  // mega: the long list scrolls with a ↓ button (no scrollbar), shown while more is below
+  const listRef = useRef(null);
+  const [more, setMore] = useState(false);
+  const checkMore = () => {
+    const l = listRef.current;
+    if (l) setMore(l.scrollTop + l.clientHeight < l.scrollHeight - 2);
+  };
+  useEffect(() => {
+    if (mega) checkMore();
+  }, [mega, items]);
   return (
-    <div className={`nav-drop${mega ? " nav-drop--mega" : ""}${closed ? " is-closed" : ""}`} onPointerLeave={() => setClosed(false)}>
+    <div
+      className={`nav-drop${mega ? " nav-drop--mega" : ""}${closed ? " is-closed" : ""}`}
+      onPointerLeave={() => setClosed(false)}
+      onPointerEnter={mega ? checkMore : undefined}
+    >
       <NavLink
         to={to}
         className={({ isActive }) => `site-header__link nav-drop__trigger${isActive ? " is-active" : ""}`}
@@ -105,7 +119,7 @@ function NavDropdown({ label, to, items, mega }) {
         </svg>
       </NavLink>
       <div className="nav-drop__panel">
-        <ul className="nav-drop__list">
+        <ul className="nav-drop__list" ref={listRef} onScroll={mega ? checkMore : undefined}>
           {items.map((it) => {
             const sub = it.children?.length > 0;
             return (
@@ -147,6 +161,18 @@ function NavDropdown({ label, to, items, mega }) {
             );
           })}
         </ul>
+        {mega && more && (
+          <button
+            type="button"
+            className="nav-drop__more"
+            aria-label="Scroll down"
+            onClick={() => listRef.current.scrollBy({ top: listRef.current.clientHeight * 0.6, behavior: "smooth" })}
+          >
+            <svg viewBox="0 0 12 12" aria-hidden="true">
+              <path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </button>
+        )}
       </div>
     </div>
   );
