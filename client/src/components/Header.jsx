@@ -5,7 +5,7 @@ import { useSiteSettings } from "../contexts/SiteSettingsContext.jsx";
 import { useMenu } from "../contexts/MenuContext.jsx";
 import MenuLink from "./MenuLink.jsx";
 import { prefetchHistory } from "../api/historyData.js";
-import { cachedGuide, loadGuide, seriesHref, typeHref, typeName } from "../utils/guide.js";
+import { cachedGuide, GUIDE_BASE, loadGuide, seriesHref, typeHref, typeName } from "../utils/guide.js";
 
 // Pointer, keyboard focus or a touch reaching a menu link to /history starts
 // loading that page's data and opening photo before the click lands.
@@ -47,6 +47,7 @@ function dropdownItems(url, t, types = [], lang = "en") {
   if (url === PRODUCTS_URL)
     return [
       { to: PRODUCTS_URL, title: t("nav.productsAll"), hint: t("nav.productsAllHint") },
+      { to: GUIDE_BASE, title: t("nav.productSeries"), hint: t("nav.productSeriesHint") },
       // every main category at top level, its series in the hover submenu
       ...types.map((tp) => ({
         to: typeHref(tp.slug),
