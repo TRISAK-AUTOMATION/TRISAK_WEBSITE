@@ -27,7 +27,7 @@ export function builtInWhyList(key) {
 }
 
 /** Text box that takes the look of the element it sits in. */
-function InlineInput({ multiline = false, rows = 2, ...props }) {
+export function InlineInput({ multiline = false, rows = 2, ...props }) {
   return multiline ? (
     <textarea className="home-admin__input" rows={rows} {...props} />
   ) : (
@@ -36,7 +36,7 @@ function InlineInput({ multiline = false, rows = 2, ...props }) {
 }
 
 /** ↑ ↓ × for one reason / step. */
-function ItemTools({ index, count, min, onMove, onRemove, label }) {
+export function ItemTools({ index, count, min, onMove, onRemove, label }) {
   return (
     <div className="why-admin__tools">
       <button type="button" className="contact-admin__remove" disabled={index === 0} onClick={() => onMove(-1)} aria-label={`เลื่อน${label}ที่ ${index + 1} ขึ้น`} title="เลื่อนขึ้น">

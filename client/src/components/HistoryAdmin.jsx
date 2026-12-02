@@ -7,8 +7,8 @@ import { ConfirmModal, useToast } from "./AdminModal.jsx";
 import { AdminEditLayout, AdminLanguageSelect, AdminStatusToggle } from "./AdminEditSidebar.jsx";
 
 /**
- * Shared pieces for the History page's admin editors (Timeline, Statistics,
- * Organization Structure). All three follow the Industries list + form
+ * Shared pieces for the History page's admin editors (Timeline, Statistics).
+ * Both follow the Industries list + form
  * convention: a management list (status toggle, reorder arrows, edit,
  * delete — each destructive action behind a ConfirmModal) and a dedicated
  * Add/Edit page with the EN/TH dropdown, status toggle and SuccessModal.
@@ -17,16 +17,14 @@ import { AdminEditLayout, AdminLanguageSelect, AdminStatusToggle } from "./Admin
 export const HISTORY_ADMIN_BASE = "/admin/history";
 export const HISTORY_TIMELINE_PATH = `${HISTORY_ADMIN_BASE}/timeline`;
 export const HISTORY_STATS_PATH = `${HISTORY_ADMIN_BASE}/statistics`;
-export const HISTORY_ORG_PATH = `${HISTORY_ADMIN_BASE}/organization`;
 
 const TABS = [
   { to: HISTORY_ADMIN_BASE, label: "ข้อความหน้า (Content)", end: true },
   { to: HISTORY_TIMELINE_PATH, label: "ไทม์ไลน์ (Timeline)" },
   { to: HISTORY_STATS_PATH, label: "สถิติ (Statistics)" },
-  { to: HISTORY_ORG_PATH, label: "โครงสร้างองค์กร (Organization)" },
 ];
 
-/** Tab strip linking the four History editors (it lives inside the existing History menu item). */
+/** Tab strip linking the History editors (it lives inside the existing History menu item). */
 export function AdminHistoryTabs() {
   return (
     <nav className="admin-edit-tabs" aria-label="History sections">
@@ -69,7 +67,7 @@ export function HistoryPageHeader({ crumbs = [], actions = null }) {
 
 /**
  * Props:
- *  section      API segment: "timeline" | "statistics" | "organization"
+ *  section      API segment: "timeline" | "statistics"
  *  tabLabel     breadcrumb label for this list
  *  basePath     route of this list (add = `${basePath}/new`, edit = `${basePath}/:id/edit`)
  *  noun         "entry" | "statistic" | "node" — used in messages

@@ -89,10 +89,36 @@ export function TodaySection({ eyebrow, years, yearsLabel, body, stats, unitSep,
  * "Our Experience": one slide at a time (copy on the left, photo fading in
  * on the right). Advances on its own every AUTOPLAY_MS (paused while hovered
  * or focused, and off with reduced motion); also the arrows, dots, a swipe or ←/→.
- * Photo i is the i-th uploaded Experience photo (cycling when there are
- * fewer photos than slides). `logos` shows on a slide with `brands: true`.
+ * A slide without its own photo takes the i-th Experience photo (cycling
+ * when there are fewer photos than slides). `logos` shows on a slide with `brands: true`.
  */
 const AUTOPLAY_MS = 6000;
+
+/**
+ * The admin-edited slides (about_content.exp_slides, see migration 063) in the
+ * shape WorkSection takes, for one language — each text falls back to the
+ * other language. With nothing saved, `fallback` (the built-in slides) is used.
+ */
+export function localizeExpSlides(text, lang, fallback) {
+  let list;
+  try {
+    list = JSON.parse(text || "[]");
+  } catch {
+    list = [];
+  }
+  if (!Array.isArray(list) || !list.length) return fallback;
+  const other = lang === "th" ? "en" : "th";
+  const tr = (o, key) => o?.[`${key}_${lang}`] || o?.[`${key}_${other}`] || "";
+  return list.map((s) => ({
+    title: [tr(s, "title1"), tr(s, "title2")],
+    tagline: tr(s, "tagline"),
+    body: tr(s, "body"),
+    features: (s.features || []).map((f) => ({ icon: f.icon, label: tr(f, "label") })),
+    cta: s.cta_to && tr(s, "cta_label") ? { label: tr(s, "cta_label"), to: s.cta_to } : null,
+    brands: !!s.brands,
+    image: s.image || "",
+  }));
+}
 
 export function WorkSection({ label, slides, photos, labels, logos }) {
   const [index, setIndex] = useState(0);
@@ -144,8 +170,8 @@ export function WorkSection({ label, slides, photos, labels, logos }) {
                 aria-hidden={i === index ? undefined : "true"}
                 inert={i === index ? undefined : ""}
               >
-                {photos.length > 0 && (
-                  <img className="xp__photo" src={photos[i % photos.length]} alt="" loading="lazy" decoding="async" />
+                {(s.image || photos.length > 0) && (
+                  <img className="xp__photo" src={s.image || photos[i % photos.length]} alt="" loading="lazy" decoding="async" />
                 )}
                 <div className="container xp__copy">
                   <span className="xp__eyebrow">{label}</span>
@@ -169,11 +195,16 @@ export function WorkSection({ label, slides, photos, labels, logos }) {
                     </ul>
                   )}
                   {s.brands && logos && <div className="xp__logos">{logos}</div>}
-                  {s.cta && (
-                    <Link to={s.cta.to} className="xp__cta">
-                      {s.cta.label} <span className="btn-arrow" aria-hidden="true">→</span>
-                    </Link>
-                  )}
+                  {s.cta &&
+                    (/^https?:\/\//i.test(s.cta.to) ? (
+                      <a href={s.cta.to} className="xp__cta" target="_blank" rel="noopener noreferrer">
+                        {s.cta.label} <span className="btn-arrow" aria-hidden="true">→</span>
+                      </a>
+                    ) : (
+                      <Link to={s.cta.to} className="xp__cta">
+                        {s.cta.label} <span className="btn-arrow" aria-hidden="true">→</span>
+                      </Link>
+                    ))}
                 </div>
               </article>
             ))}

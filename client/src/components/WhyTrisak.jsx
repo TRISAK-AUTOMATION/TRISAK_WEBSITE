@@ -232,8 +232,8 @@ export function parseIconList(text) {
 }
 
 /**
- * The admin-edited reasons/steps ([{icon,title_en,title_th,body_en,body_th}])
- * as {icon,title,body} for one language — each text falls back to the other
+ * The admin-edited reasons/steps/fields ([{icon,title_en,title_th,body_en,body_th,image?}])
+ * as {icon,title,body,image} for one language — each text falls back to the other
  * language. With nothing saved, the built-in list is used.
  */
 export function localizeIconList(text, lang, fallback) {
@@ -244,6 +244,7 @@ export function localizeIconList(text, lang, fallback) {
     icon: item.icon,
     title: item[`title_${lang}`] || item[`title_${other}`] || "",
     body: item[`body_${lang}`] || item[`body_${other}`] || "",
+    image: item.image || "",
   }));
 }
 
