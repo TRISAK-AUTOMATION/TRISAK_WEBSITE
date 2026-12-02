@@ -7996,3 +7996,58 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
     transition: none;
   }
 }
+
+/* Home hero: brand logo row (replaces the sub text), split by hairlines */
+.hero-brands {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  row-gap: 16px;
+  margin-bottom: 40px;
+}
+.hero-brands__item {
+  display: flex;
+  align-items: center;
+  padding: 4px 32px;
+  transition: opacity 0.2s;
+}
+.hero-brands__item:first-child {
+  padding-left: 0;
+}
+.hero-brands__item + .hero-brands__item {
+  border-left: 1px solid var(--line-strong);
+}
+.hero-brands__item:hover {
+  opacity: 0.8;
+}
+.hero-brands__item img {
+  height: 40px;
+  width: auto;
+  max-width: 200px;
+  object-fit: contain;
+}
+.hero-brands__item span {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.hero--has-bg .hero-brands__item + .hero-brands__item {
+  border-left-color: rgba(255, 255, 255, 0.4);
+}
+/* logos are colored on white; render them white on the photo */
+.hero--has-bg .hero-brands__item img {
+  filter: brightness(0) invert(1);
+}
+.hero--has-bg .hero-brands__item span {
+  color: #ffffff;
+}
+@media (max-width: 560px) {
+  .hero-brands__item {
+    padding: 4px 16px;
+  }
+  .hero-brands__item img {
+    height: 28px;
+    max-width: 110px;
+  }
+}
