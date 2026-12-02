@@ -1,9 +1,8 @@
 import { useRef, useState } from "react";
 import { Icon } from "./WhyTrisak.jsx";
 
-// shortcut: stock photos stand in for each field; swap in real ones
-// (products, robot, technician, warehouse / truck) when they're available.
-const FIELD_IMAGES = [
+// Built-in photo per field, used when Admin > History has none for it.
+export const FIELD_IMAGES = [
   "/images/solutions/hmi-plc.webp",
   "/images/solutions/robotics.webp",
   "/images/solutions/drive-motion.webp",
@@ -11,16 +10,17 @@ const FIELD_IMAGES = [
 ];
 
 const pad = (n) => String(n).padStart(2, "0");
+const photo = (f, i) => f.image || FIELD_IMAGES[i % FIELD_IMAGES.length];
 
 /**
  * History page: "Our Business Fields" on a navy band. Desktop: the four
  * fields as a numbered list (tabs) beside one large photo stage that shows
  * the chosen field — hover, focus, click or ↑/↓ picks one. Small screens:
- * each field opens out under its own row instead. A strip of advantages
- * closes the section. Copy comes from translations (history.biz*);
+ * each field opens out under its own row instead. Copy comes from
+ * translations (history.biz*);
  * `logos` shows with the first field.
  */
-export default function BusinessFields({ title, lede, fields, badges, logos }) {
+export default function BusinessFields({ title, lede, fields, logos }) {
   const [active, setActive] = useState(0);
   const tabs = useRef([]);
   const count = fields.length;
@@ -84,7 +84,7 @@ export default function BusinessFields({ title, lede, fields, badges, logos }) {
                 </button>
                 {/* small screens: the field opens out right here */}
                 <div className="bf__inline">
-                  {FIELD_IMAGES[i] && <img className="bf__inline-photo" src={FIELD_IMAGES[i]} alt="" loading="lazy" />}
+                  {photo(f, i) && <img className="bf__inline-photo" src={photo(f, i)} alt="" loading="lazy" />}
                   <p className="bf__stage-body">{f.body}</p>
                   {i === 0 && logos && <div className="bf__logos">{logos}</div>}
                 </div>
@@ -95,7 +95,7 @@ export default function BusinessFields({ title, lede, fields, badges, logos }) {
           <div className="bf__stage" id="bf-stage" role="tabpanel" aria-labelledby={`bf-tab-${active}`}>
             {fields.map((f, i) => (
               <div key={i} className={`bf__slide${i === active ? " is-active" : ""}`} aria-hidden={i === active ? undefined : "true"} inert={i === active ? undefined : ""}>
-                {FIELD_IMAGES[i] && <img className="bf__photo" src={FIELD_IMAGES[i]} alt="" loading="lazy" decoding="async" />}
+                {photo(f, i) && <img className="bf__photo" src={photo(f, i)} alt="" loading="lazy" decoding="async" />}
                 <div className="bf__stage-copy">
                   <span className="bf__stage-num">
                     {pad(i + 1)} / {pad(count)}
@@ -107,17 +107,6 @@ export default function BusinessFields({ title, lede, fields, badges, logos }) {
           </div>
         </div>
 
-        <ul className="bf__badges">
-          {badges.map((b, i) => (
-            <li key={i}>
-              <Icon name={b.icon} />
-              <span>
-                {b.label}
-                {b.sub && <small>{b.sub}</small>}
-              </span>
-            </li>
-          ))}
-        </ul>
       </div>
     </section>
   );

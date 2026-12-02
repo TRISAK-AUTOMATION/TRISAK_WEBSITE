@@ -70,12 +70,17 @@ const ABOUT_FIELDS = [
   "why_reasons",
   "why_steps",
   "why_bg_image",
+  // "Our Business Fields" section (migration 062)
+  "biz_title_en", "biz_title_th",
+  "biz_lede_en", "biz_lede_th",
+  "biz_fields",
   // "Our Experience" banner + "Partners & Brands" heading (migration 052)
   "exp_eyebrow_en", "exp_eyebrow_th",
   "exp_title_en", "exp_title_th",
   "exp_lede_en", "exp_lede_th",
   "exp_image",
   "exp_images",
+  "exp_slides", // migration 063
   "partners_eyebrow_en", "partners_eyebrow_th",
   "partners_title_en", "partners_title_th",
 ];
@@ -101,6 +106,8 @@ export async function updateAboutContent(req, res) {
     body.exp_image = cleanHeroBg(body.exp_image);
     body.why_reasons = cleanIconList(body.why_reasons, "why_reasons", ["title", "body"]);
     body.why_steps = cleanIconList(body.why_steps, "why_steps", ["title", "body"]);
+    body.biz_fields = cleanIconList(body.biz_fields, "biz_fields", ["title", "body"], 8, true);
+    body.exp_slides = cleanExpSlides(body.exp_slides);
     const row = await upsertSingleton("about_content", ABOUT_FIELDS, body);
     logActivity("about_updated", "อัปเดตเนื้อหาหน้าประวัติบริษัท (History)");
     res.json(row);
@@ -251,12 +258,50 @@ function cleanStepIcon(value) {
   return "check";
 }
 /**
+ * "Our Experience" slides stored as JSON text (see migration 063): at most 8
+ * slides and 4 features each, trimmed strings, a safe icon / photo / button
+ * link (same-site path or http(s), else ""), and drop slides without text.
+ * Empty -> NULL so the public page falls back to its built-in slides.
+ */
+function cleanExpSlides(raw) {
+  if (raw === undefined || raw === null || raw === "") return null;
+  let list;
+  try {
+    list = typeof raw === "string" ? JSON.parse(raw) : raw;
+  } catch {
+    throw new Error("exp_slides must be valid JSON");
+  }
+  if (!Array.isArray(list)) throw new Error("exp_slides must be a list");
+  const str = (v, n) => (typeof v === "string" ? v.trim().slice(0, n) : "");
+  const both = (item, key, n) => ({ [`${key}_en`]: str(item?.[`${key}_en`], n), [`${key}_th`]: str(item?.[`${key}_th`], n) });
+  const slides = list
+    .slice(0, 8)
+    .map((s) => ({
+      ...both(s, "title1", 80),
+      ...both(s, "title2", 80),
+      ...both(s, "tagline", 160),
+      ...both(s, "body", 500),
+      features: (Array.isArray(s?.features) ? s.features : [])
+        .slice(0, 4)
+        .map((f) => ({ icon: cleanStepIcon(f?.icon), ...both(f, "label", 60) }))
+        .filter((f) => f.label_en || f.label_th),
+      ...both(s, "cta_label", 60),
+      cta_to: cleanHeroBg(s?.cta_to) || "",
+      brands: s?.brands === true,
+      image: cleanHeroBg(s?.image) || "",
+    }))
+    .filter((s) => ["title1", "title2", "tagline", "body"].some((k) => s[`${k}_en`] || s[`${k}_th`]));
+  return slides.length ? JSON.stringify(slides) : null;
+}
+
+/**
  * A list of icon items stored as JSON text (process steps, "why" reasons):
  * keep at most `max` items, a valid icon, the given text fields as trimmed
  * strings (heading max 120, body max 400 chars), and drop items without text.
  * Empty -> NULL so the public page falls back to its built-in list.
  */
-function cleanIconList(raw, name, [headKey, bodyKey], max = 8) {
+// withImage keeps a per-item photo (same-site path or http(s) URL, else "").
+function cleanIconList(raw, name, [headKey, bodyKey], max = 8, withImage = false) {
   if (raw === undefined || raw === null || raw === "") return null;
   let list;
   try {
@@ -274,6 +319,7 @@ function cleanIconList(raw, name, [headKey, bodyKey], max = 8) {
       [`${headKey}_th`]: str(item?.[`${headKey}_th`], 120),
       [`${bodyKey}_en`]: str(item?.[`${bodyKey}_en`], 400),
       [`${bodyKey}_th`]: str(item?.[`${bodyKey}_th`], 400),
+      ...(withImage ? { image: cleanHeroBg(item?.image) || "" } : {}),
     }))
     .filter((item) => Object.entries(item).some(([k, v]) => k !== "icon" && v));
   return items.length ? JSON.stringify(items) : null;

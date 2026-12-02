@@ -5,28 +5,27 @@ import {
   HistoryPageHeader,
   HISTORY_TIMELINE_PATH,
   HISTORY_STATS_PATH,
-  HISTORY_ORG_PATH,
 } from "../../components/HistoryAdmin.jsx";
 import ImageUploadField from "../../components/ImageUploadField.jsx";
-import ImageListField from "../../components/ImageListField.jsx";
 import { expPhotos, EXP_PHOTOS_DEFAULT } from "../../components/ExpGallery.jsx";
 import SuccessModal from "../../components/SuccessModal.jsx";
-import SectionLabel from "../../components/SectionLabel.jsx";
 import { parseIconList } from "../../components/WhyTrisak.jsx";
 import HistoryWhyEditor, { builtInWhyList } from "./HistoryWhyEditor.jsx";
-import { PartnerBrands, OrgChart, INTRO_IMAGE_DEFAULT, foundedYear, storyEntries, unitSep } from "../History.jsx";
+import HistoryBizEditor, { builtInBizFields } from "./HistoryBizEditor.jsx";
+import HistoryExpEditor, { builtInExpSlides } from "./HistoryExpEditor.jsx";
+import { PartnerBrands, INTRO_IMAGE_DEFAULT, foundedYear, storyEntries, unitSep } from "../History.jsx";
 import HistoryStory from "../../components/HistoryStory.jsx";
-import { TodaySection, WorkSection, ClosingSection } from "../../components/HistorySections.jsx";
+import { TodaySection, ClosingSection } from "../../components/HistorySections.jsx";
 import { translations } from "../../i18n/translations.js";
 
 /**
  * Admin > ประวัติบริษัท (History) > Content — built from the same sections as
- * the public History page (pages/History.jsx): opening story, Today, Why,
- * Organization, Our work, Closing. Text is edited in place; empty fields fall
+ * the public History page (pages/History.jsx): opening story, Today, Business
+ * Fields, Why, Our Experience, Closing. Text is edited in place; empty fields fall
  * back to the built-in translation (shown as a faded placeholder), the same
  * rule the public page uses. The opening uses its plain (flow) layout so it
- * holds still for editing. Timeline and Organization are previews with a link
- * to their tab; statistics are edited in place.
+ * holds still for editing. Timeline is a preview with a link to its tab;
+ * statistics are edited in place.
  */
 
 const FIELD_SUFFIXES = [
@@ -37,6 +36,8 @@ const FIELD_SUFFIXES = [
   "intro_title",
   "intro_lede",
   "intro_body",
+  "biz_title",
+  "biz_lede",
   "why_title",
   "why_lede",
   "why_process_title",
@@ -48,7 +49,7 @@ const FIELD_SUFFIXES = [
 ];
 
 function emptyForm() {
-  const form = { hero_bg_image: "", intro_image: "", why_bg_image: "", why_reasons: "", why_steps: "", exp_image: "", exp_images: [] };
+  const form = { hero_bg_image: "", intro_image: "", why_bg_image: "", biz_fields: "", why_reasons: "", why_steps: "", exp_image: "", exp_images: [], exp_slides: "" };
   for (const base of FIELD_SUFFIXES) {
     form[`${base}_en`] = "";
     form[`${base}_th`] = "";
@@ -110,6 +111,8 @@ export default function AdminHistoryEditor() {
         const next = withPhotoList({ ...emptyForm(), ...(d || {}) });
         // start from the built-in reasons/steps so they can be edited in place;
         // counted as saved, so this alone does not enable the Save button
+        if (!parseIconList(next.exp_slides).length) next.exp_slides = JSON.stringify(builtInExpSlides(next.exp_images));
+        if (!parseIconList(next.biz_fields).length) next.biz_fields = JSON.stringify(builtInBizFields());
         if (!parseIconList(next.why_reasons).length) next.why_reasons = JSON.stringify(builtInWhyList("whyReasons"));
         if (!parseIconList(next.why_steps).length) next.why_steps = JSON.stringify(builtInWhyList("whySteps"));
         setForm(next);
@@ -242,19 +245,8 @@ export default function AdminHistoryEditor() {
       </>
     );
   };
-  const toNode = (n) => ({
-    id: n.id,
-    name: pick(n, "name"),
-    person: pick(n, "person"),
-    image: n.image_url,
-    children: (n.children || []).map(toNode),
-  });
-  const orgRoots = (historyContent?.org || []).map(toNode);
   const founded = foundedYear(timeline);
   const previewLoading = !historyContent;
-  const emptyNote = (text) => (
-    <p className="empty-state history-admin__empty">{previewLoading ? "กำลังโหลด…" : text}</p>
-  );
   const setPhotos = (patch) => {
     setSuccess(false);
     setForm((f) => ({ ...f, ...patch }));
@@ -350,6 +342,16 @@ export default function AdminHistoryEditor() {
           />
         </div>
 
+        {/* OUR BUSINESS FIELDS — edited in place */}
+        <HistoryBizEditor
+          form={form}
+          lang={lang}
+          onChange={(field, val) => {
+            setSuccess(false);
+            setForm((f) => ({ ...f, [field]: val }));
+          }}
+        />
+
         {/* 3. WHY TRISAK GROUP — edited in place */}
         <HistoryWhyEditor
           form={form}
@@ -360,32 +362,15 @@ export default function AdminHistoryEditor() {
           }}
         />
 
-        {/* 4. ORGANIZATION — preview, edited in its tab */}
-        <section className="section history-section history-org history-admin__managed">
-          <div className="container">
-            <ManagedBar note="โครงสร้างองค์กรแก้ไขได้จากแท็บ “โครงสร้างองค์กร”" to={HISTORY_ORG_PATH} linkLabel="แก้ไขโครงสร้าง" />
-            <SectionLabel title={t.structureTitle} />
-            {orgRoots.length ? <OrgChart roots={orgRoots} /> : emptyNote("ยังไม่มีโครงสร้างองค์กร (หน้าเว็บจะซ่อนส่วนนี้)")}
-          </div>
-        </section>
-
-        {/* 5. OUR EXPERIENCE: five slides; the label and photos are edited here,
-            the slide copy lives in translations (history.expSlides) */}
-        <WorkSection
-          label={<InlineInput {...bind("exp_title", t.experienceTitle, "ป้ายกำกับเหนือสไลด์")} />}
-          slides={t.expSlides}
-          photos={form.exp_images.length ? form.exp_images : EXP_PHOTOS_DEFAULT}
-          labels={t.expSlider}
+        {/* 5. OUR EXPERIENCE: label + slides, edited as a list */}
+        <HistoryExpEditor
+          form={form}
+          lang={lang}
+          onChange={(field, val) => {
+            setSuccess(false);
+            setForm((f) => ({ ...f, [field]: val }));
+          }}
         />
-        <div className="container history-admin__under">
-          <div className="panel home-admin__hero-bg">
-            <span className="admin-edit-sidebar__label">รูปสไลด์ Our Experience (ใช้ร่วมกันทั้งสองภาษา · สูงสุด 5 รูป)</span>
-            <ImageListField max={5} value={form.exp_images} onChange={(urls) => setPhotos({ exp_images: urls })} />
-            <p className="contact-admin__hint">
-              รูปที่ 1–5 ใช้กับสไลด์ 1–5 ตามลำดับ (ทีมขาย · ทีมวิศวกร · บริการ · คลังสินค้า · สินค้าและแบรนด์) · ใช้ลูกศรสลับลำดับ · ว่าง = ใช้รูปเริ่มต้น · ภาพแนวนอนคมชัดจะดูดีที่สุด
-            </p>
-          </div>
-        </div>
 
         {/* 6. CLOSING: partners + call to action (logos come from Admin > Brands) */}
         <ClosingSection

@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import SectionLabel from "../components/SectionLabel.jsx";
 import { useLanguage } from "../i18n/LanguageContext.jsx";
 import { cachedHistoryData, loadHistoryData } from "../api/historyData.js";
 import WhyTrisak, { localizeIconList } from "../components/WhyTrisak.jsx";
@@ -8,7 +7,7 @@ import BusinessFields from "../components/BusinessFields.jsx";
 import { expPhotos } from "../components/ExpGallery.jsx";
 import HistoryStory from "../components/HistoryStory.jsx";
 import SectionNav from "../components/SectionNav.jsx";
-import { TodaySection, WorkSection, ClosingSection } from "../components/HistorySections.jsx";
+import { TodaySection, WorkSection, ClosingSection, localizeExpSlides } from "../components/HistorySections.jsx";
 
 export const BRANDS = ["OMRON", "YASKAWA", "NITTO"];
 
@@ -83,40 +82,9 @@ export const storyEntries = (items, brands) => {
     .sort((a, b) => yearNum(a.year) - yearNum(b.year));
 };
 
-// Organization chart (Admin > History > Organization): a node, then its
-// children joined by one bracket line, recursively.
-function OrgNode({ node, root = false }) {
-  return (
-    <li className="org-tree__item">
-      <div className={`org-tree__node${root ? " org-tree__node--root" : ""}`}>
-        {node.image && <img className="org-tree__img" src={node.image} alt="" loading="lazy" />}
-        <span className="org-tree__name">{node.name}</span>
-        {node.person && <span className="org-tree__person">{node.person}</span>}
-      </div>
-      {node.children.length > 0 && (
-        <ul className="org-tree__children">
-          {node.children.map((child) => (
-            <OrgNode key={child.id} node={child} />
-          ))}
-        </ul>
-      )}
-    </li>
-  );
-}
-
-export function OrgChart({ roots }) {
-  return (
-    <ul className="org-tree">
-      {roots.map((node) => (
-        <OrgNode key={node.id} node={node} root />
-      ))}
-    </ul>
-  );
-}
-
 export default function History() {
   const { t, lang } = useLanguage();
-  // Timeline / statistics / organization chart come from the database
+  // Timeline / statistics come from the database
   // (Admin → History). The built-in translations below are only a safety
   // net for when that request fails, so the page never renders empty.
   // A previous visit (or the header's hover prefetch) may already hold the
@@ -146,16 +114,7 @@ export default function History() {
 
   let timeline = [];
   let stats = [];
-  let orgRoots = [];
   if (historyContent) {
-    const toNode = (n) => ({
-      id: n.id,
-      name: pick(n, "name"),
-      person: pick(n, "person"),
-      image: n.image_url,
-      children: (n.children || []).map(toNode),
-    });
-    orgRoots = (historyContent.org || []).map(toNode);
     timeline = historyContent.timeline.map((m) => ({
       id: m.id,
       year: pick(m, "year"),
@@ -215,10 +174,9 @@ export default function History() {
           />
 
           <BusinessFields
-            title={t("history.bizTitle")}
-            lede={t("history.bizLede")}
-            fields={t("history.bizFields")}
-            badges={t("history.bizBadges")}
+            title={ac("biz_title", t("history.bizTitle"))}
+            lede={ac("biz_lede", t("history.bizLede"))}
+            fields={localizeIconList(aboutContent?.biz_fields, lang, t("history.bizFields"))}
             logos={<PartnerBrands brands={brands} />}
           />
 
@@ -231,18 +189,9 @@ export default function History() {
             bgImage={aboutContent?.why_bg_image}
           />
 
-          {orgRoots.length > 0 && (
-            <section className="section history-section history-org">
-              <div className="container">
-                <SectionLabel title={t("history.structureTitle")} />
-                <OrgChart roots={orgRoots} />
-              </div>
-            </section>
-          )}
-
           <WorkSection
             label={ac("exp_title", t("history.experienceTitle"))}
-            slides={t("history.expSlides")}
+            slides={localizeExpSlides(aboutContent?.exp_slides, lang, t("history.expSlides"))}
             photos={expPhotos(aboutContent)}
             labels={t("history.expSlider")}
             logos={<PartnerBrands brands={brands} />}

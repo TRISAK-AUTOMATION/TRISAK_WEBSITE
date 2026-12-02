@@ -33,8 +33,6 @@ import AdminHistoryTimeline from "./pages/admin/AdminHistoryTimeline.jsx";
 import AdminHistoryTimelineForm from "./pages/admin/AdminHistoryTimelineForm.jsx";
 import AdminHistoryStats from "./pages/admin/AdminHistoryStats.jsx";
 import AdminHistoryStatForm from "./pages/admin/AdminHistoryStatForm.jsx";
-import AdminHistoryOrg from "./pages/admin/AdminHistoryOrg.jsx";
-import AdminHistoryOrgForm from "./pages/admin/AdminHistoryOrgForm.jsx";
 import AdminProductsPageEditor from "./pages/admin/AdminProductsPageEditor.jsx";
 import AdminContactsPageEditor from "./pages/admin/AdminContactsPageEditor.jsx";
 import AdminCareerJobs from "./pages/admin/AdminCareerJobs.jsx";
@@ -215,9 +213,6 @@ export default function App() {
           <Route path="history/statistics" element={<AdminHistoryStats />} />
           <Route path="history/statistics/new" element={<AdminHistoryStatForm />} />
           <Route path="history/statistics/:id/edit" element={<AdminHistoryStatForm />} />
-          <Route path="history/organization" element={<AdminHistoryOrg />} />
-          <Route path="history/organization/new" element={<AdminHistoryOrgForm />} />
-          <Route path="history/organization/:id/edit" element={<AdminHistoryOrgForm />} />
           {/* Old /admin/about URLs (the History editor's previous path) */}
           <Route path="about/*" element={<AdminAboutRedirect />} />
           <Route path="products-page" element={<AdminProductsPageEditor />} />

@@ -402,6 +402,13 @@ CREATE TABLE about_content (
   why_reasons          TEXT,
   why_steps            TEXT,
   why_bg_image         VARCHAR(255),
+  -- "Our Business Fields" section (migration 062); fields = JSON
+  -- [{icon,title_en,title_th,body_en,body_th,image}]
+  biz_title_en         VARCHAR(255),
+  biz_title_th         VARCHAR(255),
+  biz_lede_en          TEXT,
+  biz_lede_th          TEXT,
+  biz_fields           TEXT,
   -- "Our Experience" banner + "Partners & Brands" heading (migration 052)
   exp_eyebrow_en       VARCHAR(255),
   exp_eyebrow_th       VARCHAR(255),
@@ -411,6 +418,7 @@ CREATE TABLE about_content (
   exp_lede_th          TEXT,
   exp_image            VARCHAR(255),
   exp_images           TEXT,
+  exp_slides           TEXT,         -- migration 063: Our Experience slides (JSON)
   partners_eyebrow_en  VARCHAR(255),
   partners_eyebrow_th  VARCHAR(255),
   partners_title_en    VARCHAR(255),

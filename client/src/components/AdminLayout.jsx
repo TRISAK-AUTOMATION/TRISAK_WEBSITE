@@ -6,73 +6,73 @@ import { SOLUTION_ADMIN_PATH, SOLUTIONS_CHANGED_EVENT } from "../pages/admin/Adm
 const NAV_SECTIONS = [
   {
     key: "dashboard",
-    label: "แดชบอร์ด",
+    label: "Dashboard",
     icon: "📊",
     to: "/admin",
     end: true,
   },
   {
     key: "edit",
-    label: "แก้ไข (Edit)",
+    label: "Edit",
     icon: "✎",
     children: [
-      { label: "หน้าแรก (Home)", to: "/admin/home" },
-      { label: "ประวัติบริษัท (History)", to: "/admin/history" },
-      { label: "สินค้า (Products)", to: "/admin/products-page" },
-      { label: "ติดต่อเรา (Contact Us)", to: "/admin/contact" },
-      { label: "ลูกค้าของเรา (Our Customers)", to: "/admin/customers" },
-      { label: "สไลด์อุตสาหกรรม (Industries Slider)", to: "/admin/industries" },
+      { label: "Home", to: "/admin/home" },
+      { label: "History", to: "/admin/history" },
+      { label: "Products", to: "/admin/products-page" },
+      { label: "Contact Us", to: "/admin/contact" },
+      { label: "Our Customers", to: "/admin/customers" },
+      { label: "Industries Slider", to: "/admin/industries" },
       { label: "Footer", to: "/admin/footer" },
-      { label: "ป๊อปอัพ (Pop-up)", to: "/admin/popups" },
+      { label: "Pop-up", to: "/admin/popups" },
     ],
   },
   {
     key: "automation-solution",
-    label: "โซลูชันระบบอัตโนมัติ (Automation Solution)",
+    label: "Automation Solution",
     icon: "🤖",
     // one link per solution is appended at runtime (see solutionLinks)
-    children: [{ label: "ภาพรวมทั้งหมด (Overview)", to: SOLUTION_ADMIN_PATH, end: true }],
+    children: [{ label: "Overview", to: SOLUTION_ADMIN_PATH, end: true }],
   },
   {
     key: "menu",
-    label: "เมนู",
+    label: "Menu",
     icon: "🧭",
     to: "/admin/menu",
   },
   {
     key: "contact-requests",
-    label: "คำขอติดต่อ (Contact Requests)",
+    label: "Contact Requests",
     icon: "📩",
     to: "/admin/contact-requests",
   },
   {
     key: "career",
-    label: "ตำแหน่งงาน (Career)",
+    label: "Career",
     icon: "💼",
     children: [
-      { label: "จัดการตำแหน่งงาน", to: "/admin/career", end: true },
-      { label: "คำขอสมัครงาน", to: "/admin/career/applications" },
+      { label: "Job Positions", to: "/admin/career", end: true },
+      { label: "Job Applications", to: "/admin/career/applications" },
     ],
   },
   {
     key: "product",
-    label: "สินค้า",
+    label: "Products",
     icon: "🛒",
     children: [
-      { label: "แบรนด์", to: "/admin/brands" },
-      { label: "หมวดหมู่", to: "/admin/categories" },
-      { label: "ซีรีย์", to: "/admin/series" },
-      { label: "ตารางสินค้า (Catalog)", to: "/admin/products" },
-      { label: "หน้าสินค้าใหม่", to: "/admin/product-pages" },
+      { label: "Brands", to: "/admin/brands" },
+      { label: "Categories", to: "/admin/categories" },
+      { label: "Series", to: "/admin/series" },
+      { label: "Catalog", to: "/admin/products" },
+      { label: "New Product Pages", to: "/admin/product-pages" },
     ],
   },
   {
     key: "settings",
-    label: "การตั้งค่า",
+    label: "Settings",
     icon: "⚙️",
     children: [
-      { label: "เว็บไซต์", to: "/admin/settings/website" },
-      { label: "ผู้ใช้งาน", to: "/admin/settings/users", superadminOnly: true },
+      { label: "Website", to: "/admin/settings/website" },
+      { label: "Users", to: "/admin/settings/users", superadminOnly: true },
     ],
   },
 ];
@@ -101,7 +101,7 @@ export default function AdminLayout() {
         .then((rows) =>
           setSolutionLinks(
             (rows || []).map((r) => ({
-              label: r.name_th || r.name || `Solution #${r.id}`,
+              label: r.name || r.name_th || `Solution #${r.id}`,
               to: `${SOLUTION_ADMIN_PATH}/${r.id}`,
             }))
           )
@@ -217,9 +217,9 @@ export default function AdminLayout() {
             </button>
             {userMenuOpen && (
               <div className="admin-user-menu__panel">
-                <Link to="/admin/account">บัญชีของฉัน / เปลี่ยนรหัสผ่าน</Link>
-                {isSuperadmin && <Link to="/admin/settings/users">จัดการผู้ใช้งาน</Link>}
-                <button onClick={handleLogout}>ออกจากระบบ</button>
+                <Link to="/admin/account">My Account / Change Password</Link>
+                {isSuperadmin && <Link to="/admin/settings/users">Manage Users</Link>}
+                <button onClick={handleLogout}>Log Out</button>
               </div>
             )}
           </div>

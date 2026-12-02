@@ -2309,7 +2309,7 @@
 
 /* =========================================================
    History — Our Business Fields: white band, numbered field list beside a
-   photo stage, advantages strip (components/BusinessFields.jsx)
+   photo stage (components/BusinessFields.jsx)
    ========================================================= */
 .bf {
   --bf-ink: #0b1b3f;
@@ -2620,48 +2620,6 @@
   display: none;
 }
 
-/* ---- advantages strip ---- */
-.bf__badges {
-  list-style: none;
-  margin: clamp(40px, 5vw, 64px) 0 0;
-  padding: clamp(18px, 2vw, 24px) 0 0;
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  border-top: 1px solid var(--bf-line);
-}
-
-.bf__badges li {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 6px clamp(12px, 1.6vw, 24px);
-  border-left: 1px solid var(--bf-line);
-  font-size: 14px;
-  font-weight: 700;
-  line-height: 1.25;
-  color: var(--bf-ink);
-}
-
-.bf__badges li:first-child {
-  padding-left: 0;
-  border-left: 0;
-}
-
-.bf__badges small {
-  display: block;
-  margin-top: 3px;
-  font-size: 12px;
-  font-weight: 500;
-  color: var(--bf-muted);
-}
-
-.bf__badges .why__icon {
-  flex: none;
-  width: 30px;
-  height: 30px;
-  color: var(--bf-glow);
-}
-
 @media (prefers-reduced-motion: reduce) {
   .bf__tab::before,
   .bf__slide,
@@ -2670,18 +2628,6 @@
   }
   .bf__photo {
     transform: none;
-  }
-}
-
-/* tablet: badges wrap 3 + 2 */
-@media (max-width: 1100px) {
-  .bf__badges {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    row-gap: 14px;
-  }
-  .bf__badges li:nth-child(3n + 1) {
-    padding-left: 0;
-    border-left: 0;
   }
 }
 
@@ -2719,170 +2665,6 @@
     aspect-ratio: 16 / 9;
     object-fit: cover;
     border-radius: calc(var(--radius) * 2);
-  }
-  .bf__badges {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .bf__badges li,
-  .bf__badges li:nth-child(3n + 1) {
-    padding: 4px 0;
-    border-left: 0;
-  }
-}
-
-/* Organization chart (History). Classic tree: each parent drops a stem,
-   its children share one horizontal bracket, each child rises from it. */
-.org-tree,
-.org-tree__children {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  justify-content: center;
-}
-
-.org-tree {
-  margin-top: 8px;
-  padding: 8px 0 16px;
-  overflow-x: auto;
-}
-
-.org-tree__children {
-  position: relative;
-  padding-top: 36px;
-}
-
-/* stem down from the parent */
-.org-tree__children::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 50%;
-  height: 18px;
-  border-left: 1.5px solid rgba(13, 41, 151, 0.35);
-}
-
-.org-tree__item {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 0 12px;
-}
-
-/* bracket segments + riser into each child */
-.org-tree__children > .org-tree__item::before,
-.org-tree__children > .org-tree__item::after {
-  content: "";
-  position: absolute;
-  top: -18px;
-  width: 50%;
-  height: 18px;
-  border-top: 1.5px solid rgba(13, 41, 151, 0.35);
-}
-
-.org-tree__children > .org-tree__item::before {
-  right: 50%;
-}
-
-.org-tree__children > .org-tree__item::after {
-  left: 50%;
-  border-left: 1.5px solid rgba(13, 41, 151, 0.35);
-}
-
-.org-tree__children > .org-tree__item:first-child::before,
-.org-tree__children > .org-tree__item:last-child::after {
-  border-top: 0;
-}
-
-.org-tree__children > .org-tree__item:only-child::after {
-  border-top: 0;
-}
-
-.org-tree__children > .org-tree__item:last-child::before {
-  border-right: 1.5px solid rgba(13, 41, 151, 0.35);
-  right: calc(50% - 0.75px);
-}
-
-.org-tree__children > .org-tree__item:last-child::after {
-  border-left: 0;
-}
-
-.org-tree__node {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 6px;
-  min-width: 168px;
-  max-width: 220px;
-  padding: 16px 20px;
-  border: 1px solid rgba(13, 41, 151, 0.16);
-  border-radius: calc(var(--radius) * 1.5);
-  background: var(--bg);
-  text-align: center;
-  box-shadow: 0 12px 28px -20px rgba(13, 41, 151, 0.45);
-}
-
-.org-tree__node--root {
-  background: linear-gradient(160deg, #0d2997 0%, #0b1640 100%);
-  border-color: transparent;
-  box-shadow: 0 20px 40px -22px rgba(11, 22, 64, 0.8);
-}
-
-.org-tree__img {
-  width: 52px;
-  height: 52px;
-  border-radius: 50%;
-  object-fit: cover;
-}
-
-.org-tree__name {
-  font-size: 15px;
-  font-weight: 600;
-  line-height: 1.35;
-  color: #0b1b3f;
-}
-
-.org-tree__node--root .org-tree__name {
-  color: #ffffff;
-  font-size: 16px;
-  letter-spacing: 0.04em;
-}
-
-.org-tree__person {
-  font-size: 13px;
-  color: var(--text-muted);
-}
-
-.org-tree__node--root .org-tree__person {
-  color: rgba(255, 255, 255, 0.8);
-}
-
-/* narrow screens: an indented list instead of a wide tree */
-@media (max-width: 760px) {
-  .org-tree,
-  .org-tree__children {
-    flex-direction: column;
-    align-items: stretch;
-  }
-  .org-tree__children {
-    padding: 12px 0 0 22px;
-    margin-left: 14px;
-    border-left: 1.5px solid rgba(13, 41, 151, 0.25);
-  }
-  .org-tree__children::before,
-  .org-tree__children > .org-tree__item::before,
-  .org-tree__children > .org-tree__item::after {
-    display: none;
-  }
-  .org-tree__item {
-    align-items: stretch;
-    padding: 0 0 12px;
-  }
-  .org-tree__node {
-    max-width: none;
-    align-items: flex-start;
-    text-align: left;
   }
 }
 
@@ -3020,10 +2802,6 @@
 .history-section .section-head h2,
 .exp-banner__after .section-head h2 {
   color: #0b1b3f;
-}
-
-.history-org .org-tree {
-  margin-top: -8px;
 }
 
 /* closing call to action */
@@ -7657,19 +7435,21 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   color: #9aa3c0;
 }
 
+/* same type as the home hero title (global h1: display face, 600, upright) */
 .xp__title {
   margin: 6px 0 0;
+  font-family: var(--font-display);
   font-size: clamp(1.9rem, 3.2vw, 2.9rem);
-  font-weight: 800;
-  font-style: italic;
-  line-height: 1;
-  letter-spacing: -0.01em;
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: 0.01em;
   text-transform: uppercase;
-  color: #0b1b3f;
+  color: var(--text);
 }
 
 .xp__title em {
   display: block;
+  font-style: normal;
   color: var(--accent-signal);
 }
 
