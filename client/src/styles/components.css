@@ -7018,13 +7018,13 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 .group-wordmark {
   display: inline-flex;
   flex-direction: column;
-  font-family: "Montserrat", var(--font-display);
+  font-family: var(--font-display); /* same type as the home hero heading (h1) */
   align-items: center;
-  font-weight: 800;
+  font-weight: 600;
   font-size: clamp(36px, 5vw, 64px);
-  line-height: 1.1;
-  letter-spacing: -0.01em;
-  text-transform: none;
+  line-height: 1.08;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
 }
 
 .group-wordmark__top {
