@@ -110,9 +110,6 @@ export default function HistoryBizEditor({ form, lang, onChange }) {
               <div className="bf__slide is-active">
                 <img className="bf__photo" src={f.image || FIELD_IMAGES[cur % FIELD_IMAGES.length]} alt="" />
                 <div className="bf__stage-copy">
-                  <span className="bf__stage-num">
-                    {pad(cur + 1)} / {pad(count)}
-                  </span>
                   <span className="bf__stage-icon">
                     <Icon name={f.icon || "check"} />
                   </span>
