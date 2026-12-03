@@ -319,7 +319,7 @@ export const translations = {
       modelNumber: "Model",
       replacementModel: "Replacement model",
       availability: {
-        available: "Available",
+        available: "Active",
         discontinued: "Discontinued",
         replacement_available: "Replacement Available",
       },

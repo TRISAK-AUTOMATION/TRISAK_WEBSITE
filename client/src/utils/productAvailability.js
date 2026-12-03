@@ -14,7 +14,7 @@ export const ITEM_STATUS_OPTIONS = [
 
 // Derived website statuses (availability_status)
 export const STATUS_OPTIONS = [
-  { value: "available", label: "Available" },
+  { value: "available", label: "Active" },
   { value: "discontinued", label: "Discontinued" },
   { value: "replacement_available", label: "Replacement Available" },
 ];
