@@ -2,32 +2,10 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { api } from "../../api/client.js";
 import AdminBreadcrumb from "../../components/AdminBreadcrumb.jsx";
+import { flattenCategoryTree } from "../../utils/flattenCategoryTree.js";
 
 const PAGE_SIZE = 20;
 
-// Flattens the parent_id tree into a depth-ordered list (parents
-// immediately followed by their children, sorted by sort_order at each
-// level) so the table can render it with "- " / "-- " indentation like
-// the reference screenshot.
-function flattenTree(categories) {
-  const byParent = new Map();
-  for (const c of categories) {
-    const key = c.parent_id ?? "root";
-    if (!byParent.has(key)) byParent.set(key, []);
-    byParent.get(key).push(c);
-  }
-  for (const list of byParent.values()) list.sort((a, b) => a.sort_order - b.sort_order);
-
-  const result = [];
-  function walk(parentKey, depth) {
-    for (const child of byParent.get(parentKey) || []) {
-      result.push({ ...child, depth });
-      walk(child.id, depth + 1);
-    }
-  }
-  walk("root", 0);
-  return result;
-}
 
 export default function AdminCategoryList() {
   const [categories, setCategories] = useState([]);
@@ -47,7 +25,7 @@ export default function AdminCategoryList() {
 
   useEffect(load, []);
 
-  const tree = flattenTree(categories);
+  const tree = flattenCategoryTree(categories);
   const filtered = tree.filter((c) => c.name.toLowerCase().includes(search.toLowerCase()));
   const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const pageItems = filtered.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);

@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { api } from "../../api/client.js";
+import { flattenCategoryTree } from "../../utils/flattenCategoryTree.js";
 import AdminBreadcrumb from "../../components/AdminBreadcrumb.jsx";
 import ImageUploadField from "../../components/ImageUploadField.jsx";
 
@@ -680,8 +681,9 @@ export default function AdminSeriesForm() {
             <span className="admin-edit-sidebar__label">หมวดหมู่</span>
             <select required value={categoryId} onChange={(e) => setCategoryId(e.target.value)}>
               <option value="">กรุณาเลือก หมวดหมู่</option>
-              {categories.map((c) => (
+              {flattenCategoryTree(categories).map((c) => (
                 <option key={c.id} value={c.id}>
+                  {"- ".repeat(c.depth)}
                   {c.name}
                 </option>
               ))}

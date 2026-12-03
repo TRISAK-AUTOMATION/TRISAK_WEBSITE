@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useParams, useSearchParams, Link } from "react-router-dom";
 import { api } from "../../api/client.js";
+import { flattenCategoryTree } from "../../utils/flattenCategoryTree.js";
 import ImageUploadField from "../../components/ImageUploadField.jsx";
 import AdminBreadcrumb from "../../components/AdminBreadcrumb.jsx";
 import AdminModal, { ModalButton } from "../../components/AdminModal.jsx";
@@ -307,9 +308,9 @@ export default function AdminProductForm({ productId, onClose, onSaved } = {}) {
                 onChange={(e) => updateField("categoryId", e.target.value)}
               >
                 <option value="">Select category</option>
-                {categories.map((c) => (
+                {flattenCategoryTree(categories).map((c) => (
                   <option key={c.id} value={c.id}>
-                    {c.name}
+                    {"- ".repeat(c.depth)}{c.name}
                   </option>
                 ))}
               </select>
