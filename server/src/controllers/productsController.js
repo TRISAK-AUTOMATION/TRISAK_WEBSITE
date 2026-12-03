@@ -224,7 +224,7 @@ export async function getSeries(req, res) {
 }
 
 const PRODUCT_LIST_SELECT = `
-  SELECT p.id, p.name, p.slug, p.item_no, p.model, p.short_description, p.image_url, p.is_new, p.has_page,
+  SELECT p.id, p.name, p.slug, p.item_no, p.model, p.short_description, p.short_description_th, p.image_url, p.is_new, p.has_page,
          p.availability_status,
          b.name AS brand, b.slug AS brand_slug,
          c.id AS category_id, c.name AS category, c.slug AS category_slug,

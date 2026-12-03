@@ -886,8 +886,9 @@ export async function createProduct(req, res) {
     const { rows } = await client.query(
       `INSERT INTO products
         (name, slug, brand_id, category_id, series_id, model, short_description, description, features, image_url, is_new, sort_order,
-         item_status, status_note, replacement_product_id, status_updated_at, item_no, has_page)
-       VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,now(),$16,$17)
+         item_status, status_note, replacement_product_id, status_updated_at, item_no, has_page,
+         short_description_th, description_th, features_th)
+       VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,now(),$16,$17,$18,$19,$20)
        RETURNING id`,
       [
         body.name,
@@ -907,6 +908,9 @@ export async function createProduct(req, res) {
         avail.provided ? avail.replacementId : null,
         identity.itemNo,
         Boolean(body.hasPage),
+        body.shortDescriptionTh || null,
+        body.descriptionTh || null,
+        body.featuresTh || [],
       ]
     );
     const productId = rows[0].id;
@@ -966,7 +970,8 @@ export async function updateProduct(req, res) {
         item_status = $14, status_note = $15, replacement_product_id = $16,
         status_updated_at = CASE WHEN $17 THEN now() ELSE status_updated_at END,
         item_no = $18,
-        has_page = COALESCE($19, has_page)
+        has_page = COALESCE($19, has_page),
+        short_description_th = $20, description_th = $21, features_th = $22
        WHERE id = $13`,
       [
         body.name,
@@ -988,6 +993,9 @@ export async function updateProduct(req, res) {
         statusChanged,
         identity.itemNo,
         typeof body.hasPage === "boolean" ? body.hasPage : null, // not sent → keep
+        body.shortDescriptionTh || null,
+        body.descriptionTh || null,
+        body.featuresTh || [],
       ]
     );
     if (result.rowCount === 0) {

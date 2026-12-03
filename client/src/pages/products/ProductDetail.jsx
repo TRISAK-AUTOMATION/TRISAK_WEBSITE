@@ -7,12 +7,13 @@ import AvailabilityBadge from "../../components/AvailabilityBadge.jsx";
 import { productHref } from "../../utils/productAvailability.js";
 import { useLanguage } from "../../i18n/LanguageContext.jsx";
 import { categoryBreadcrumbItems } from "../../utils/categoryBreadcrumb.js";
+import { tx } from "../../utils/guide.js";
 
 const ALL_TABS = ["overview", "specifications", "documents", "related"];
 
 export default function ProductDetail() {
   const { brandSlug, categorySlug, seriesSlug, productSlug } = useParams();
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
 
   const [product, setProduct] = useState(null);
   const [categoryCrumb, setCategoryCrumb] = useState([]);
@@ -67,6 +68,7 @@ export default function ProductDetail() {
   }
 
   const images = product.images?.length ? product.images : [{ image_url: null }];
+  const features = (lang === "th" && product.features_th?.length ? product.features_th : product.features) || [];
   // Hide the Documents tab entirely when the product has no PDF documents.
   const TABS = ALL_TABS.filter((tab) => tab !== "documents" || (product.documents || []).length > 0);
 
@@ -120,7 +122,7 @@ export default function ProductDetail() {
                 {t("products.modelNumber")}: <strong>{product.model}</strong>
               </p>
             )}
-            {product.short_description && <p className="lede">{product.short_description}</p>}
+            {tx(product, "short_description", lang) && <p className="lede">{tx(product, "short_description", lang)}</p>}
 
             <div className="product-detail__status">
               <AvailabilityBadge status={product.availability_status} />
@@ -166,10 +168,10 @@ export default function ProductDetail() {
         <div className="product-detail__tab-panel">
           {activeTab === "overview" && (
             <div className="product-detail__overview">
-              {product.description && <p>{product.description}</p>}
-              {product.features?.length > 0 && (
+              {tx(product, "description", lang) && <p>{tx(product, "description", lang)}</p>}
+              {features.length > 0 && (
                 <div className="feature-grid">
-                  {product.features.map((f) => (
+                  {features.map((f) => (
                     <div className="feature-chip" key={f}>
                       {f}
                     </div>

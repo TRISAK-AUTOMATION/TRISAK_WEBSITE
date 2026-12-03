@@ -97,8 +97,11 @@ CREATE TABLE products (
   series_id          INTEGER REFERENCES series(id),
   model              VARCHAR(100),
   short_description  VARCHAR(255),
+  short_description_th VARCHAR(255),
   description        TEXT,
   features           TEXT[],
+  description_th     TEXT,
+  features_th        TEXT[],
   image_url          VARCHAR(255),
   is_new             BOOLEAN NOT NULL DEFAULT false,
   has_page           BOOLEAN NOT NULL DEFAULT false, -- own product page (false = finder table only)
