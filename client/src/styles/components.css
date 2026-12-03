@@ -202,6 +202,12 @@
   text-align: left;
 }
 
+/* waiting for the admin text (Home.jsx) — visibility, not opacity, so the
+   scroll-driven hero-leave animation does not override it */
+.hero__content--pending {
+  visibility: hidden;
+}
+
 .hero--home .hero__meta {
   letter-spacing: 0.32em;
 }

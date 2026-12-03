@@ -45,7 +45,11 @@ const FIELD_SUFFIXES = [
 ];
 
 function emptyForm() {
-  const form = { hero_bg_image: "", strength1_cert_image: "", strength2_cert_image: "", strength3_cert_image: "" };
+  const form = { hero_bg_image: "" };
+  for (const n of [1, 2, 3]) {
+    form[`strength${n}_cert_image`] = "";
+    form[`strength${n}_brands`] = "";
+  }
   for (const base of FIELD_SUFFIXES) {
     form[`${base}_en`] = "";
     form[`${base}_th`] = "";
@@ -92,8 +96,13 @@ export default function AdminHomeEditor() {
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState("");
   const [success, setSuccess] = useState(false);
+  const [brands, setBrands] = useState([]);
 
   useEffect(() => {
+    api
+      .getBrands()
+      .then((d) => setBrands(Array.isArray(d) ? d : []))
+      .catch(() => setBrands([]));
     api
       .getHomeContent()
       .then((d) => {
@@ -119,6 +128,15 @@ export default function AdminHomeEditor() {
     "aria-label": label,
     onChange: (e) => update(base, e.target.value),
   });
+
+  // strengthN_brands is a comma-separated list of brand slugs
+  const pickedBrands = (n) => (form[`strength${n}_brands`] || "").split(",").filter(Boolean);
+  const toggleBrand = (n, slug, on) => {
+    setSuccess(false);
+    const next = pickedBrands(n).filter((s) => s !== slug);
+    if (on) next.push(slug);
+    setForm((f) => ({ ...f, [`strength${n}_brands`]: next.join(",") }));
+  };
 
   const hasChanges = savedForm && JSON.stringify(form) !== JSON.stringify(savedForm);
 
@@ -266,6 +284,21 @@ export default function AdminHomeEditor() {
                       {...bind(`strength${n}_body`, t.strengths[i]?.body, `จุดแข็งข้อที่ ${n} — รายละเอียด`)}
                     />
                   </p>
+                  {brands.length > 0 && (
+                    <fieldset className="home-admin__alt home-admin__brands">
+                      <legend>แบรนด์ที่ลิงก์จากการ์ดนี้ (ไม่เลือก = ใช้แบรนด์ที่มีชื่ออยู่ในข้อความ)</legend>
+                      {brands.map((b) => (
+                        <label key={b.slug}>
+                          <input
+                            type="checkbox"
+                            checked={pickedBrands(n).includes(b.slug)}
+                            onChange={(e) => toggleBrand(n, b.slug, e.target.checked)}
+                          />
+                          {b.name}
+                        </label>
+                      ))}
+                    </fieldset>
+                  )}
                   <div className="home-admin__alt">
                     <span>รูปใบ Certificate (แสดงด้านขวาของสไลด์ — ใช้ร่วมกันทั้งสองภาษา)</span>
                     <ImageUploadField

@@ -43,6 +43,8 @@ export const translations = {
       heroSub:
         "TRISAK GROUP supplies genuine automation products and delivers engineering solutions built to keep your production running.",
       heroStatsLabel: "Trusted By",
+      heroScroll: "Scroll",
+      customersLabel: "Our customers",
       strengthEyebrow: "TRISAK GROUP",
       groupBanner: {
         eyebrow: "Why TRISAK",
@@ -882,6 +884,8 @@ export const translations = {
       heroSub:
         "TRISAK GROUP จำหน่ายสินค้าออโตเมชันของแท้ พร้อมให้บริการโซลูชันวิศวกรรมที่ออกแบบมาเพื่อให้สายการผลิตของคุณเดินเครื่องได้อย่างต่อเนื่อง",
       heroStatsLabel: "Trusted By",
+      heroScroll: "เลื่อนลง",
+      customersLabel: "ลูกค้าของเรา",
       strengthEyebrow: "TRISAK GROUP",
       groupBanner: {
         eyebrow: "ทำไมต้อง TRISAK",

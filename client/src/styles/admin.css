@@ -2907,6 +2907,26 @@ a.admin-edit-tab {
   font-weight: 600;
   color: var(--text);
 }
+.home-admin__brands {
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.home-admin__brands legend {
+  width: 100%;
+  padding: 0;
+  margin-bottom: 4px;
+}
+.home-admin__brands label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--text);
+}
 .strength-block p .home-admin__input {
   margin-left: 0;
 }
