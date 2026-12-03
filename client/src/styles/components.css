@@ -7547,15 +7547,6 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   background: currentColor;
 }
 
-.xp__count {
-  margin-top: 14px;
-  font-size: 18px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  font-variant-numeric: tabular-nums;
-  color: #9aa3c0;
-}
-
 /* same type as the home hero title (global h1: display face, 600, upright) */
 .xp__title {
   margin: 6px 0 0;

@@ -58,8 +58,6 @@ const emptySlide = () => ({
   features: [], cta_label_en: "", cta_label_th: "", cta_to: "", brands: false, image: "",
 });
 
-const pad = (n) => String(n).padStart(2, "0");
-
 export default function HistoryExpEditor({ form, lang, onChange }) {
   const [active, setActive] = useState(0);
   const [picker, setPicker] = useState(null); // feature index whose icon picker is open
@@ -118,9 +116,6 @@ export default function HistoryExpEditor({ form, lang, onChange }) {
                   />
                 </span>
                 <div className="exp-admin__bar">
-                  <span className="xp__count">
-                    {pad(i + 1)} / {pad(count)}
-                  </span>
                   <ItemTools index={i} count={count} min={1} label="สไลด์" onMove={move} onRemove={remove} />
                 </div>
                 <h2 className="xp__title">
