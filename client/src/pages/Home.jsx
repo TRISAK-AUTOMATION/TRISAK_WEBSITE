@@ -166,9 +166,9 @@ export default function Home() {
         <div className="container hero__content">
           <span className="hero__meta">{hc("hero_meta", t("home.heroMeta"))}</span>
           <h1>
-            {hc("hero_title_line1", t("home.heroTitleLine1"))}
+            <span className="hero__line">{hc("hero_title_line1", t("home.heroTitleLine1"))}</span>
             <br />
-            <span className="hero__title-accent">{hc("hero_title_line2", t("home.heroTitleLine2"))}</span>
+            <span className="hero__line hero__title-accent">{hc("hero_title_line2", t("home.heroTitleLine2"))}</span>
           </h1>
           <div className="hero-brands">
             {(brands || BRANDS.map((name) => ({ slug: name.toLowerCase(), name, logo_url: null }))).map((b) => (
@@ -280,7 +280,7 @@ export default function Home() {
       {/* 05 — INDUSTRIES */}
       <section className="section industries-section">
         <Reveal className="container">
-          <SectionLabel eyebrow={t("home.industriesEyebrow")} title={t("home.industriesTitle")} />
+          <SectionLabel eyebrow={t("home.industriesEyebrow")} title={t("home.industriesTitle")} lede={t("home.industriesLede")} />
           <IndustriesSlider
             industries={
               // each slide now carries both languages (name/nameTh,
@@ -303,7 +303,6 @@ export default function Home() {
       <HomeClosing
         title={[hc("cta_title_line1", t("home.ctaTitleLine1")), hc("cta_title_line2", t("home.ctaTitleLine2"))]}
         labels={t("home.closing")}
-        photo="/images/solutions/smart-factory.webp"
       />
     </>
   );

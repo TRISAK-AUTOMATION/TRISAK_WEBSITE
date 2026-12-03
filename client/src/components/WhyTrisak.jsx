@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { Link } from "react-router-dom";
 
 /**
  * History page: "Why TRISAK Group" — the reasons to choose TRISAK on the
@@ -274,10 +275,112 @@ function useNearViewport(ref) {
   return near;
 }
 
-export default function WhyTrisak({ title, lede, reasons, processTitle, steps, bgImage }) {
+const STEP_IN_MS = 420; // the chain lights one step at a time, this far apart
+const FOCUS_MS = 1700; // then the focus moves on through the steps, this slowly
+
+/**
+ * The steps play by themselves once the list is on screen: they light one
+ * by one (1 → last), then every step stays lit and the focus (the step in
+ * front) keeps moving down the chain, round again after the last. Pointing
+ * at a step brings that one to the front and holds it there. Leaving the
+ * section resets it, so it plays from step 1 on the way back.
+ *
+ * reached: steps lit (-1 until it runs: no script, or reduced motion, leaves
+ * every step lit and still); current: the step in front (-1 = none; equal
+ * to count = the whole chain at once).
+ */
+function useStepsAutoplay(listRef, count) {
+  const [reached, setReached] = useState(-1);
+  const [current, setCurrent] = useState(-1);
+  const [inView, setInView] = useState(false);
+  const [held, setHeld] = useState(-1); // the step under the pointer
+
+  useEffect(() => {
+    const list = listRef.current;
+    if (!list || typeof IntersectionObserver === "undefined") return undefined;
+    if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return undefined;
+    setReached(0);
+    const io = new IntersectionObserver(([entry]) => setInView(entry.isIntersecting), { threshold: 0.35 });
+    io.observe(list);
+    return () => io.disconnect();
+  }, [listRef]);
+
+  useEffect(() => {
+    if (reached < 0) return undefined;
+    if (!inView) {
+      // off screen: back to the start, to play again next time
+      setReached(0);
+      setCurrent(-1);
+      return undefined;
+    }
+    if (held >= 0) return undefined;
+    if (reached < count) {
+      const id = setTimeout(() => {
+        setReached(reached + 1);
+        setCurrent(reached);
+      }, reached === 0 ? 250 : STEP_IN_MS);
+      return () => clearTimeout(id);
+    }
+    // the loop has one beat more than there are steps: index `count` is the
+    // whole chain at once (the "one-stop" beat), then back to step 1
+    const id = setTimeout(() => setCurrent((c) => (c + 1) % (count + 1)), FOCUS_MS);
+    return () => clearTimeout(id);
+  }, [reached, current, inView, held, count]);
+
+  const hold = (i) => {
+    if (reached < 0) return;
+    setHeld(i);
+    if (i >= 0) {
+      setReached(count);
+      setCurrent(i);
+    }
+  };
+  return { reached, current: held >= 0 ? held : current, hold };
+}
+
+// Which reason (by its icon) each step (by its icon) shows the reader: the
+// step on the right lights the "why" behind it on the left. Matched by icon
+// so it follows the admin's own lists; a step or reason with another icon
+// simply has no partner. The whole-chain beat lights ONE_STOP.
+const REASON_FOR_STEP = {
+  consult: "gear",
+  design: "gear",
+  box: "globe",
+  wrench: "team",
+  gear: "team", // Installation on the live site uses the gear icon
+  check: "team",
+  headset: "headset",
+};
+const ONE_STOP = "handshake";
+
+export default function WhyTrisak({ title, lede, reasons, processTitle, steps, bgImage, ctaLabel, ctaHref = "/contacts" }) {
   const bg = (bgImage || WHY_BG_IMAGE).replace(/["\\]/g, "");
   const sectionRef = useRef(null);
   const near = useNearViewport(sectionRef);
+  const stepsRef = useRef(null);
+  const { reached, current, hold } = useStepsAutoplay(stepsRef, steps.length);
+  const tracking = reached >= 0;
+  const whole = tracking && current === steps.length;
+  const linked = whole ? ONE_STOP : tracking ? REASON_FOR_STEP[steps[current]?.icon] : undefined;
+  const hasLink = !!linked && reasons.some((r) => r.icon === linked);
+  // The reasons are listed in the order the steps reach them, so the light
+  // on the left moves down with the focus on the right: each reason sits at
+  // its first step; the one-stop reason (the whole-chain beat, played after
+  // the last step) and any reason with no step keep their order at the end.
+  const rank = (icon) => {
+    const i = steps.findIndex((s) => REASON_FOR_STEP[s.icon] === icon);
+    if (i >= 0) return i;
+    return icon === ONE_STOP ? steps.length : steps.length + 1;
+  };
+  const ordered = reasons
+    .map((r, i) => ({ r, i, at: rank(r.icon) }))
+    .sort((a, b) => a.at - b.at || a.i - b.i);
+  // pointing at a reason brings its step (or the whole chain) to the front
+  const holdReason = (icon) => {
+    if (icon === ONE_STOP) return hold(steps.length);
+    const i = steps.findIndex((s) => REASON_FOR_STEP[s.icon] === icon);
+    if (i >= 0) hold(i);
+  };
   return (
     <section className="section why" ref={sectionRef}>
       <div className="why__bg" aria-hidden="true" style={near ? { backgroundImage: `url("${bg}")` } : undefined} />
@@ -285,9 +388,14 @@ export default function WhyTrisak({ title, lede, reasons, processTitle, steps, b
         <div className="why__intro">
           <h2>{title}</h2>
           <p className="why__lede">{lede}</p>
-          <ul className="why__reasons">
-            {reasons.map((r, i) => (
-              <li className="why__reason" key={i}>
+          <ul className={`why__reasons${hasLink ? " has-link" : ""}`}>
+            {ordered.map(({ r, i }) => (
+              <li
+                className={`why__reason${hasLink && r.icon === linked ? " is-linked" : ""}`}
+                key={i}
+                onPointerEnter={(e) => e.pointerType === "mouse" && holdReason(r.icon)}
+                onPointerLeave={() => hold(-1)}
+              >
                 <span className="why__disc">
                   <Icon name={r.icon} />
                 </span>
@@ -302,9 +410,15 @@ export default function WhyTrisak({ title, lede, reasons, processTitle, steps, b
 
         <div className="why__process">
           <h3 className="why__process-title">{processTitle}</h3>
-          <ol className="why__steps">
+          <ol ref={stepsRef} className={`why__steps${tracking ? " is-tracking" : ""}${whole ? " is-whole" : ""}`}>
             {steps.map((s, i) => (
-              <li className="why__step" key={i} style={{ "--i": i }}>
+              <li
+                className={`why__step${tracking && i < reached ? " is-lit" : ""}${tracking && i === current ? " is-current" : ""}`}
+                key={i}
+                style={{ "--i": i }}
+                onPointerEnter={(e) => e.pointerType === "mouse" && hold(i)}
+                onPointerLeave={() => hold(-1)}
+              >
                 <span className="why__ring">
                   <Icon name={s.icon} />
                 </span>
@@ -316,6 +430,15 @@ export default function WhyTrisak({ title, lede, reasons, processTitle, steps, b
               </li>
             ))}
           </ol>
+          {ctaLabel && (
+            <Link
+              to={ctaHref}
+              className={`why__cta${tracking && reached >= steps.length ? " is-ready" : ""}`}
+            >
+              {ctaLabel}
+              <span aria-hidden="true">→</span>
+            </Link>
+          )}
         </div>
       </div>
     </section>
