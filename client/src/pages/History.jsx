@@ -31,6 +31,9 @@ const brandRows = (brands) =>
   );
 
 // Logos evenly spaced, normalised to one optical height (see .partner-logos).
+// YASKAWA is a flatter wordmark than OMRON, so at the same width it looks smaller.
+const LOGO_SCALE = { YASKAWA: 1.16 };
+
 export function PartnerBrands({ brands }) {
   return (
     <ul className="partner-logos">
@@ -38,7 +41,13 @@ export function PartnerBrands({ brands }) {
         <li key={b.slug}>
           <Link to={`/products/${b.slug}`} className="partner-logos__cell" title={b.name}>
             {b.logo_url ? (
-              <img className="partner-logos__img" src={b.logo_url} alt={b.name} loading="lazy" />
+              <img
+                className="partner-logos__img"
+                src={b.logo_url}
+                alt={b.name}
+                loading="lazy"
+                style={LOGO_SCALE[b.name.trim().toUpperCase()] ? { "--logo-scale": LOGO_SCALE[b.name.trim().toUpperCase()] } : undefined}
+              />
             ) : (
               <span className="partner-logos__name">{b.name}</span>
             )}
