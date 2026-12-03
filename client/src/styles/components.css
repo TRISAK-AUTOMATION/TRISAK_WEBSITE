@@ -2640,20 +2640,6 @@
   box-shadow: 0 18px 40px -24px rgba(11, 27, 63, 0.5);
 }
 
-.bf__stage-num {
-  display: inline-block;
-  margin-bottom: 16px;
-  padding: 4px 12px;
-  border: 1px solid rgba(13, 41, 151, 0.16);
-  border-radius: 999px;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  font-variant-numeric: tabular-nums;
-  color: var(--bf-glow);
-  background: #f2f5fe;
-}
-
 .bf__stage-icon {
   display: grid;
   place-items: center;

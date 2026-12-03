@@ -97,9 +97,6 @@ export default function BusinessFields({ title, lede, fields, logos }) {
               <div key={i} className={`bf__slide${i === active ? " is-active" : ""}`} aria-hidden={i === active ? undefined : "true"} inert={i === active ? undefined : ""}>
                 {photo(f, i) && <img className="bf__photo" src={photo(f, i)} alt="" loading="lazy" decoding="async" />}
                 <div className="bf__stage-copy">
-                  <span className="bf__stage-num">
-                    {pad(i + 1)} / {pad(count)}
-                  </span>
                   {detail(f, i)}
                 </div>
               </div>
