@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import { flattenCategoryTree } from "../utils/flattenCategoryTree.js";
 
 // ---------------------------------------------------------------------------
 // Filter model + rules for Admin > Products.
@@ -62,30 +63,6 @@ export function categoryScope(categories, categoryId) {
     }
   }
   return ids;
-}
-
-// Depth-ordered category list so subcategories show indented under parents.
-function flattenCategories(categories) {
-  const byParent = new Map();
-  for (const c of categories) {
-    const key = c.parent_id ?? "root";
-    if (!byParent.has(key)) byParent.set(key, []);
-    byParent.get(key).push(c);
-  }
-  const out = [];
-  const seen = new Set();
-  const walk = (key, depth) => {
-    for (const c of byParent.get(key) || []) {
-      if (seen.has(c.id)) continue;
-      seen.add(c.id);
-      out.push({ ...c, depth });
-      walk(c.id, depth + 1);
-    }
-  };
-  walk("root", 0);
-  // orphans (parent missing) still get listed
-  for (const c of categories) if (!seen.has(c.id)) out.push({ ...c, depth: 0 });
-  return out;
 }
 
 const STATUS_OPTIONS = [
@@ -183,7 +160,7 @@ export default function AdminProductFilter({ applied, brands, categories, onAppl
   const categoryOptions = useMemo(
     () => [
       ["", "All categories"],
-      ...flattenCategories(categories).map((c) => [
+      ...flattenCategoryTree(categories).map((c) => [
         String(c.id),
         `${"\u00A0\u00A0".repeat(c.depth)}${c.depth ? "↳ " : ""}${c.name}`,
       ]),

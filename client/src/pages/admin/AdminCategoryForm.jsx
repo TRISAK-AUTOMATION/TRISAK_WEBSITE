@@ -5,6 +5,7 @@ import AdminBreadcrumb from "../../components/AdminBreadcrumb.jsx";
 import ImageUploadField from "../../components/ImageUploadField.jsx";
 import SuccessModal from "../../components/SuccessModal.jsx";
 import CategoryLineIcon, { CATEGORY_ICON_OPTIONS } from "../../components/categoryIcons.jsx";
+import { flattenCategoryTree } from "../../utils/flattenCategoryTree.js";
 
 function slugify(text) {
   return text
@@ -14,26 +15,6 @@ function slugify(text) {
     .replace(/(^-|-$)/g, "");
 }
 
-// Depth-ordered flat list (for the "- " / "-- " indented dropdown), same
-// logic as the list page.
-function flattenTree(categories) {
-  const byParent = new Map();
-  for (const c of categories) {
-    const key = c.parent_id ?? "root";
-    if (!byParent.has(key)) byParent.set(key, []);
-    byParent.get(key).push(c);
-  }
-  for (const list of byParent.values()) list.sort((a, b) => a.sort_order - b.sort_order);
-  const result = [];
-  function walk(parentKey, depth) {
-    for (const child of byParent.get(parentKey) || []) {
-      result.push({ ...child, depth });
-      walk(child.id, depth + 1);
-    }
-  }
-  walk("root", 0);
-  return result;
-}
 
 function getDescendantIds(categories, rootId) {
   const ids = new Set();
@@ -157,7 +138,7 @@ export default function AdminCategoryForm() {
   // this is just so the UI doesn't offer an invalid choice in the first place)
   const excludedIds = isEdit ? getDescendantIds(allCategories, Number(id)) : new Set();
   if (isEdit) excludedIds.add(Number(id));
-  const parentOptions = flattenTree(allCategories).filter((c) => !excludedIds.has(c.id));
+  const parentOptions = flattenCategoryTree(allCategories).filter((c) => !excludedIds.has(c.id));
 
   return (
     <form onSubmit={handleSubmit}>
