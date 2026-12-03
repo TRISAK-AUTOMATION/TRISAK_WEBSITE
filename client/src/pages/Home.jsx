@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { api } from "../api/client.js";
+import { cachedHomeData, loadHomeData } from "../api/homeData.js";
 import SectionLabel from "../components/SectionLabel.jsx";
 import BrandShowcase from "../components/BrandShowcase.jsx";
 import Reveal from "../components/Reveal.jsx";
@@ -83,69 +83,51 @@ function padLogos(logos) {
 
 export default function Home() {
   const { t, lang } = useLanguage();
-  const [industries, setIndustries] = useState(null);
-  const [homeContent, setHomeContent] = useState(null);
-  const [brands, setBrands] = useState(null);
-  const [customers, setCustomers] = useState(null);
-  // Automation Solutions cards: undefined = loading, null = request failed
-  // (SolutionPillars shows its built-in fallback), array = the active cards.
-  const [pillars, setPillars] = useState(undefined);
-  const [stats, setStats] = useState([]);
+  // null until the first load (or the session cache) is in
+  const [data, setData] = useState(cachedHomeData);
 
   useEffect(() => {
-    api
-      .getHistoryContent()
-      .then((data) => setStats(Array.isArray(data?.stats) ? data.stats : []))
-      .catch(() => setStats([]));
-    api
-      .getAutomationPillars()
-      .then((data) => setPillars(Array.isArray(data) ? data : null))
-      .catch(() => setPillars(null));
-    api
-      .getIndustries()
-      .then((data) => setIndustries(data?.length ? data : null))
-      .catch(() => setIndustries(null));
-    api
-      .getHomeContent()
-      .then(setHomeContent)
-      .catch(() => setHomeContent(null));
-    api
-      .getBrands()
-      .then((data) => setBrands(data?.length ? data : null))
-      .catch(() => setBrands(null));
-    api
-      .getCustomers()
-      .then((data) => setCustomers(data?.length ? data : null))
-      .catch(() => setCustomers(null));
+    let alive = true;
+    loadHomeData().then((d) => alive && setData(d));
+    return () => {
+      alive = false;
+    };
   }, []);
 
-  // Reads `${field}_${lang}` from the admin-editable home_content row,
-  // falling back to the built-in translation if the DB row isn't
-  // loaded yet (or hasn't been edited from its seeded default).
+  const loaded = data !== null;
+  const homeContent = data?.content ?? null;
+  const stats = data?.stats ?? [];
+  const customers = data?.customers ?? null;
+  // Automation Solutions cards: undefined = loading, null = request failed
+  // (SolutionPillars shows its built-in fallback), array = the active cards.
+  const pillars = loaded ? data.pillars : undefined;
+
   // `${base}_${lang}`, English when that translation is blank (as on History).
   const pick = (row, base) => row[`${base}_${lang}`] || row[`${base}_en`] || "";
 
-  const hc = (field, fallback) => {
-    if (!homeContent) return fallback;
-    const value = homeContent[`${field}_${lang}`];
-    return value || fallback;
-  };
+  // Admin-edited home_content text, else the built-in translation.
+  const hc = (field, fallback) => homeContent?.[`${field}_${lang}`] || fallback;
 
-  const strengthsFallback = t("home.strengths");
-  const strengths = strengthsFallback.map((s, i) => ({
+  const strengths = t("home.strengths").map((s, i) => ({
     title: hc(`strength${i + 1}_title`, s.title),
     body: hc(`strength${i + 1}_body`, s.body),
   }));
-  const fallbackIndustries = t("industries");
-  // Both languages' plain-name lists, for the one case where the API has
-  // no industries at all — keeps the fallback switching languages
-  // correctly too, same as real data would (see buildFallbackIndustries).
-  const fallbackIndustriesBothLangs = {
-    en: translations.en.industries,
-    th: translations.th.industries,
+
+  // Built-in names only when the request failed — not while it is loading,
+  // or the plain names would flash before the real logos.
+  const brandList = !loaded
+    ? []
+    : data.brands || BRANDS.map((name) => ({ slug: name.toLowerCase(), name, logo_url: null }));
+
+  // Brands linked from each company card: the ones the admin picked
+  // (strengthN_brands, comma-separated slugs), else the brands its text names.
+  const strengthBrands = (i, s) => {
+    const picked = (homeContent?.[`strength${i + 1}_brands`] || "").split(",").filter(Boolean);
+    return picked.length
+      ? brandList.filter((b) => picked.includes(b.slug))
+      : brandList.filter((b) => `${s.title} ${s.body}`.toUpperCase().includes(b.name.toUpperCase()));
   };
 
-  const brandList = brands || BRANDS.map((name) => ({ slug: name.toLowerCase(), name, logo_url: null }));
   const heroBgImage = homeContent?.hero_bg_image || "";
   const marqueeLogos = customers ? padLogos(customers) : [];
 
@@ -163,7 +145,8 @@ export default function Home() {
           </>
         )}
         <div className="hero__grid-overlay" aria-hidden="true" />
-        <div className="container hero__content">
+        {/* hidden until the admin's text is in, so the defaults never flash */}
+        <div className={`container hero__content${loaded ? "" : " hero__content--pending"}`}>
           <span className="hero__meta">{hc("hero_meta", t("home.heroMeta"))}</span>
           <h1>
             <span className="hero__line">{hc("hero_title_line1", t("home.heroTitleLine1"))}</span>
@@ -171,7 +154,7 @@ export default function Home() {
             <span className="hero__line hero__title-accent">{hc("hero_title_line2", t("home.heroTitleLine2"))}</span>
           </h1>
           <div className="hero-brands">
-            {(brands || BRANDS.map((name) => ({ slug: name.toLowerCase(), name, logo_url: null }))).map((b) => (
+            {brandList.map((b) => (
               <Link key={b.slug} to={`/products/${b.slug}`} className={`hero-brands__item hero-brands__item--${b.slug}`}>
                 {b.logo_url ? <img src={b.logo_url} alt={b.name} /> : <span>{b.name}</span>}
               </Link>
@@ -204,19 +187,26 @@ export default function Home() {
             </div>
           )}
         </div>
-        <span className="hero__scroll" aria-hidden="true">Scroll</span>
+        <span className="hero__scroll" aria-hidden="true">
+          {t("home.heroScroll")}
+        </span>
       </section>
 
       {/* 02 — OUR CUSTOMERS */}
       {customers && customers.length > 0 && (
-        <section className="section customers-section">
+        <section className="section customers-section" aria-label={t("home.customersLabel")}>
           <div className="customers-marquee">
             <div
               className="customers-marquee__track"
               style={{ "--marquee-duration": `${Math.min(30, Math.max(20, marqueeLogos.length * 3))}s` }}
             >
               {[...marqueeLogos, ...marqueeLogos].map((c, i) => (
-                <span className="customers-marquee__item" key={`${c.id}-${i}`}>
+                // the second copy only exists for the seamless loop
+                <span
+                  className="customers-marquee__item"
+                  key={`${c.id}-${i}`}
+                  aria-hidden={i >= marqueeLogos.length || undefined}
+                >
                   <img src={c.image_url} alt="" className="customers-marquee__logo" loading="lazy" />
                 </span>
               ))}
@@ -225,7 +215,7 @@ export default function Home() {
         </section>
       )}
 
-      {/* 02 — OUR STRENGTH, then 03 — the brands that appointed us: one
+      {/* 03 — OUR STRENGTH, then 04 — the brands that appointed us: one
           story. The brands heading sits at the bottom of the blue band and
           the brand cards straddle its edge; each company card links to the
           brands it represents. */}
@@ -237,8 +227,7 @@ export default function Home() {
           logo: GROUP_LOGOS[i]?.src,
           logoHeight: GROUP_LOGOS[i]?.height,
           certificate: homeContent?.[`strength${i + 1}_cert_image`] || null,
-          // the brands named in the company's own text
-          brands: brandList.filter((b) => `${s.title} ${s.body}`.toUpperCase().includes(b.name.toUpperCase())),
+          brands: strengthBrands(i, s),
         }))}
         next={
           <Reveal className="brands-head">
@@ -262,7 +251,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 04 — AUTOMATION SOLUTIONS */}
+      {/* 05 — AUTOMATION SOLUTIONS */}
       {/* hidden only when an admin has disabled every card */}
       {!(Array.isArray(pillars) && pillars.length === 0) && (
         <section className="section solutions-section">
@@ -277,29 +266,24 @@ export default function Home() {
         </section>
       )}
 
-      {/* 05 — INDUSTRIES */}
+      {/* 06 — INDUSTRIES */}
       <section className="section industries-section">
         <Reveal className="container">
           <SectionLabel eyebrow={t("home.industriesEyebrow")} title={t("home.industriesTitle")} lede={t("home.industriesLede")} />
-          <IndustriesSlider
-            industries={
-              // each slide now carries both languages (name/nameTh,
-              // description/descriptionTh) from a single fetch — the
-              // slider itself picks the right one via `lang` and falls
-              // back to English, so switching languages needs no refetch.
-              // The fallback list only kicks in if the API returned
-              // nothing at all (e.g. a request failure).
-              industries && industries.length
-                ? industries
-                : buildFallbackIndustries(fallbackIndustriesBothLangs.en, fallbackIndustriesBothLangs.th)
-            }
-            exploreLabel={t("exploreMore")}
-            lang={lang}
-          />
+          {/* Each slide carries both languages; the slider picks one via
+              `lang`. The built-in list is only for a failed/empty API —
+              never shown while loading, so it can't flash before the real one. */}
+          {loaded && (
+            <IndustriesSlider
+              industries={data.industries || buildFallbackIndustries(translations.en.industries, translations.th.industries)}
+              exploreLabel={t("exploreMore")}
+              lang={lang}
+            />
+          )}
         </Reveal>
       </section>
 
-      {/* 06 — CTA */}
+      {/* 07 — CTA */}
       <HomeClosing
         title={[hc("cta_title_line1", t("home.ctaTitleLine1")), hc("cta_title_line2", t("home.ctaTitleLine2"))]}
         labels={t("home.closing")}
