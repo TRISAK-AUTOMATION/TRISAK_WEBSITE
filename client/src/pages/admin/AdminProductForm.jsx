@@ -17,6 +17,9 @@ const emptyForm = {
   model: "",
   shortDescription: "",
   description: "",
+  shortDescriptionTh: "",
+  descriptionTh: "",
+  featuresTh: [],
   imageUrl: "",
   isNew: false,
   hasPage: false, // own product page; false = /products finder-table row only
@@ -92,6 +95,9 @@ export default function AdminProductForm({ productId, onClose, onSaved } = {}) {
           model: p.model || "",
           shortDescription: p.short_description || "",
           description: p.description || "",
+          shortDescriptionTh: p.short_description_th || "",
+          descriptionTh: p.description_th || "",
+          featuresTh: p.features_th || [],
           imageUrl: p.image_url || "",
           isNew: p.is_new || false,
           hasPage: Boolean(p.has_page),
@@ -187,6 +193,7 @@ export default function AdminProductForm({ productId, onClose, onSaved } = {}) {
       brandId: Number(form.brandId),
       categoryId: Number(form.categoryId),
       seriesId: form.seriesId ? Number(form.seriesId) : null,
+      featuresTh: form.featuresTh.map((s) => s.trim()).filter(Boolean),
       // Replacement is only sent for statuses that can have one, and only
       // when the admin picked it — nothing is inferred.
       statusNote: form.statusNote.trim(),
@@ -353,6 +360,23 @@ export default function AdminProductForm({ productId, onClose, onSaved } = {}) {
             />
           </label>
 
+          <label className="contact-form__field">
+            <span>Short Description (TH)</span>
+            <input
+              value={form.shortDescriptionTh}
+              onChange={(e) => updateField("shortDescriptionTh", e.target.value)}
+            />
+          </label>
+
+          <label className="contact-form__field">
+            <span>Description (TH)</span>
+            <textarea
+              rows={4}
+              value={form.descriptionTh}
+              onChange={(e) => updateField("descriptionTh", e.target.value)}
+            />
+          </label>
+
           <div className="admin-form__row">
             <div className="contact-form__field">
               <span>Main Image</span>
@@ -478,6 +502,14 @@ export default function AdminProductForm({ productId, onClose, onSaved } = {}) {
           >
             + Add feature
           </button>
+          <label className="contact-form__field">
+            <span>Features (TH) — one per line</span>
+            <textarea
+              rows={4}
+              value={form.featuresTh.join("\n")}
+              onChange={(e) => updateField("featuresTh", e.target.value.split("\n"))}
+            />
+          </label>
         </div>
 
         <div className="admin-form__section panel">

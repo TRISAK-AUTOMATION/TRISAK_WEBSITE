@@ -1,6 +1,8 @@
 import { Link } from "react-router-dom";
 import ProductImage from "./ProductImage.jsx";
 import AvailabilityBadge from "./AvailabilityBadge.jsx";
+import { useLanguage } from "../i18n/LanguageContext.jsx";
+import { tx } from "../utils/guide.js";
 
 // variant="split" → horizontal card: model + short description on the left,
 // product image on the right (used by the Products page "Latest Products"
@@ -8,13 +10,14 @@ import AvailabilityBadge from "./AvailabilityBadge.jsx";
 // blue model name, short description) used by the Category page grid.
 // Default variant is unchanged.
 export default function ProductCard({ product, variant }) {
+  const { lang } = useLanguage();
   const href = `/products/${product.brand_slug}/${product.category_slug}${
     product.series_slug ? `/${product.series_slug}` : ""
   }/${product.slug}`;
 
   if (variant === "plain") {
     const title = product.model || product.name;
-    const desc = product.short_description || (product.model ? product.name : "");
+    const desc = tx(product, "short_description", lang) || (product.model ? product.name : "");
     return (
       <Link to={href} className="product-tile">
         <div className="product-tile__image">
@@ -35,7 +38,7 @@ export default function ProductCard({ product, variant }) {
 
   if (variant === "split") {
     const title = product.model || product.name;
-    const desc = product.short_description || (product.model ? product.name : "");
+    const desc = tx(product, "short_description", lang) || (product.model ? product.name : "");
     return (
       <Link to={href} className="product-card-split">
         <div className="product-card-split__text">
