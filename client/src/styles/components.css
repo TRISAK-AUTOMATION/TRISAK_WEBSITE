@@ -2992,24 +2992,26 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-start;
-  gap: 8px;
+  gap: 8px 32px;
 }
 
 .bf__logos .partner-logos__cell {
-  height: 44px;
-  padding: 8px 16px;
-  border: 1px solid var(--bf-line);
-  border-radius: 10px;
-  background: #ffffff;
+  height: 60px;
+  padding: 0;
 }
 
 .bf__logos .partner-logos__img {
-  max-width: 100px;
-  max-height: 24px;
+  max-width: calc(140px * var(--logo-scale, 1)); /* YASKAWA wider, so its letters match OMRON */
+  max-height: 36px;
 }
 
 .bf__logos .partner-logos__name {
   font-size: 14px;
+}
+
+/* plain logos here, not links: no hover zoom */
+.bf__logos .partner-logos__cell:hover .partner-logos__img {
+  transform: none;
 }
 
 /* the inline detail is for small screens only */
@@ -7665,7 +7667,8 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   background: #0a1a52;
 }
 .story--pinned .story__year {
-  color: #0d2997;
+  color: #ffffff;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45);
 }
 .story--pinned .story__title {
   color: #ffffff;
