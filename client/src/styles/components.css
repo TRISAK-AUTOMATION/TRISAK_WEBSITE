@@ -2685,6 +2685,7 @@
 .bf__logos .partner-logos {
   display: flex;
   flex-wrap: wrap;
+  justify-content: flex-start;
   gap: 8px;
 }
 
@@ -2959,19 +2960,13 @@
   list-style: none;
   margin: 0;
   padding: 0;
-  /* middle logo sits on the page's centre line (under the buttons); the side
-     logos hug it, so the gap between logos is the same on both sides */
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
+  /* the row as a whole is centred, so the outer logos sit evenly in from both sides */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 .partner-logos > li {
   min-width: 0;
-}
-.partner-logos > li:first-child {
-  justify-self: end;
-}
-.partner-logos > li:last-child {
-  justify-self: start;
 }
 
 .partner-logos__cell {
@@ -2991,7 +2986,9 @@
    three read at about the same size */
 .partner-logos__img {
   display: block;
-  max-width: 180px; /* fixed, not %, so each cell is as wide as its logo looks */
+  /* fixed, not %, so each cell is as wide as its logo looks; --logo-scale widens
+     a flatter wordmark (YASKAWA) to stand as tall as OMRON */
+  max-width: calc(180px * var(--logo-scale, 1));
   max-height: 56px;
   width: auto;
   height: auto;
@@ -7608,6 +7605,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 .xp__logos .partner-logos {
   display: flex;
   flex-wrap: wrap;
+  justify-content: flex-start;
   align-items: center;
 }
 
