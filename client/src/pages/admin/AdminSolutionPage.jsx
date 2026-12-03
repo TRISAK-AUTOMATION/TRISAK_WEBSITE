@@ -29,7 +29,12 @@ import {
  * starts from the built-in text, counted as saved.
  */
 
-const emptyDetail = () => ({ image: "", tagline_en: "", tagline_th: "", services: [], benefits: [] });
+const emptyDetail = () => ({ image: "", tagline_en: "", tagline_th: "", services: [], benefits: [], projects: [] });
+// id is left empty: the server makes one from the English title on save
+const emptyProject = () => ({
+  id: "", image: "", title_en: "", title_th: "", client_en: "", client_th: "",
+  result_en: "", result_th: "", body_en: "", body_th: "",
+});
 const emptyService = () => ({ icon: "check", title_en: "", title_th: "", items_en: [], items_th: [] });
 const emptyBenefit = () => ({ icon: "check", text_en: "", text_th: "", desc_en: "", desc_th: "" });
 
@@ -286,9 +291,20 @@ export default function AdminSolutionPage() {
                   </li>
                 ))}
               </ol>
-              <span className="btn btn-primary sol-panel__cta sol-admin__fake-btn" title="ปุ่มนี้พาไปฟอร์มขอใบเสนอราคาโดยอัตโนมัติ">
-                {t.discuss}
-              </span>
+              {detail.projects.length > 0 ? (
+                <>
+                  <span className="btn btn-primary sol-panel__cta sol-admin__fake-btn" title="ปุ่มนี้เลื่อนลงไปที่ส่วนผลงานโดยอัตโนมัติ">
+                    {t.seeWork}
+                  </span>
+                  <span className="sol-panel__link" title="ลิงก์นี้พาไปฟอร์มขอใบเสนอราคาโดยอัตโนมัติ">
+                    {t.discuss} →
+                  </span>
+                </>
+              ) : (
+                <span className="btn btn-primary sol-panel__cta sol-admin__fake-btn" title="ปุ่มนี้พาไปฟอร์มขอใบเสนอราคาโดยอัตโนมัติ">
+                  {t.discuss}
+                </span>
+              )}
             </aside>
 
             <div className="sol-scope__body">
@@ -326,6 +342,65 @@ export default function AdminSolutionPage() {
                 + เพิ่มบริการ
               </button>
             </div>
+          </div>
+        </section>
+
+        {/* PAST WORK */}
+        <section className="section sol-work">
+          <div className="container">
+            <SectionLabel title={t.detailProjects} />
+            <ul className="sol-work__grid">
+              {detail.projects.map((p, i) => {
+                const edit = (patch) => editRow("projects", i, patch);
+                return (
+                  <li key={p.id || `new-${i}`} className="sol-work__card">
+                    <div className="sol-work__link sol-admin__project">
+                      <div className="sol-work__media">{p.image && <img src={p.image} alt="" />}</div>
+                      <div className="sol-work__copy">
+                        <div className="sol-admin__project-bar">
+                          <span className="admin-edit-sidebar__label">ผลงานที่ {i + 1}</span>
+                          <RowTools
+                            index={i}
+                            count={detail.projects.length}
+                            label="ผลงาน"
+                            onMove={(dir) => moveRow("projects", i, dir)}
+                            onRemove={() => removeRow("projects", i)}
+                          />
+                        </div>
+                        <ImageUploadField value={p.image || ""} onChange={(url) => edit({ image: url })} hidePreview />
+                        <span className="sol-work__client">
+                          <InlineInput {...bind(p, "client", "ลูกค้า / อุตสาหกรรม (ไม่บังคับ)", edit)} />
+                        </span>
+                        <h3 className="sol-work__title">
+                          <InlineInput multiline rows={2} {...bind(p, "title", "ชื่องาน (จำเป็น)", edit)} />
+                        </h3>
+                        <div className="sol-work__result">
+                          <InlineInput multiline rows={2} {...bind(p, "result", "ผลลัพธ์ 1 บรรทัด เช่น ลดเวลาหยุดเครื่อง 30%", edit)} />
+                        </div>
+                        <label className="sol-admin__project-body">
+                          <span className="admin-edit-sidebar__label">รายละเอียดงาน (ว่าง = การ์ดไม่มีหน้าของตัวเอง · เว้นบรรทัดเพื่อขึ้นย่อหน้าใหม่)</span>
+                          <InlineInput multiline rows={5} {...bind(p, "body", "เล่าโจทย์ สิ่งที่ทำ และผลลัพธ์", edit)} />
+                        </label>
+                        {p.id && (p.body_en || p.body_th) && (
+                          <a className="sol-admin__project-url" href={`/automation-solution/${slug}/projects/${p.id}`} target="_blank" rel="noreferrer">
+                            /automation-solution/{slug}/projects/{p.id} ↗
+                          </a>
+                        )}
+                      </div>
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+            {!detail.projects.length && <p className="sol-admin__empty">ยังไม่มีผลงาน — หน้าเว็บจะไม่แสดงส่วนนี้ และปุ่มในกล่องบริการจะเป็น "{t.discuss}"</p>}
+            <button
+              type="button"
+              className="btn sol-admin__add"
+              disabled={detail.projects.length >= 12}
+              onClick={() => setD({ projects: [...detail.projects, emptyProject()] })}
+            >
+              + เพิ่มผลงาน
+            </button>
           </div>
         </section>
 

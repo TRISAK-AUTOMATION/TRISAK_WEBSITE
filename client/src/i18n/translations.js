@@ -380,6 +380,10 @@ export const translations = {
       more: "More",
       detailServices: "Our services",
       detailBenefits: "Benefits",
+      detailProjects: "Our work",
+      seeWork: "See our work",
+      readProject: "Read the project",
+      otherProjects: "More of our work",
       // Each solution's own page (/automation-solution/:slug), by slug.
       details: {
         "hmi-plc-solutions": {
@@ -1211,6 +1215,10 @@ export const translations = {
       more: "ดูเพิ่มเติม",
       detailServices: "บริการของเรา",
       detailBenefits: "ประโยชน์ที่ได้รับ",
+      detailProjects: "ผลงานของเรา",
+      seeWork: "ดูผลงานของเรา",
+      readProject: "อ่านรายละเอียดงาน",
+      otherProjects: "ผลงานอื่นของเรา",
       details: {
         "hmi-plc-solutions": {
           image: "/images/solutions/hmi-plc.webp",

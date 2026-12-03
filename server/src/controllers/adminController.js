@@ -1295,6 +1295,7 @@ export async function updateSolution(req, res) {
 // URLs are stored; returns { error } on anything else.
 const DETAIL_MAX_ROWS = 20;
 const DETAIL_MAX_ITEMS = 30;
+const DETAIL_MAX_PROJECTS = 12;
 
 function sanitizeSolutionDetail(raw) {
   if (!raw || typeof raw !== "object" || Array.isArray(raw)) return { error: "detail must be an object" };
@@ -1323,6 +1324,36 @@ function sanitizeSolutionDetail(raw) {
     return v;
   };
   const strings = (v, label) => list(v, DETAIL_MAX_ITEMS, label).map((s, i) => text(s, 300, `${label} #${i + 1}`)).filter(Boolean);
+  // past work: each needs a title; `id` is its URL segment (/automation-solution/:slug/projects/:id)
+  const projects = (v) => {
+    const seen = new Set();
+    return list(v, DETAIL_MAX_PROJECTS, "projects")
+      .map((p, i) => {
+        const label = `project #${i + 1}`;
+        const out = {
+          id: text(p?.id, 60, `${label} id`).toLowerCase(),
+          image: url(p?.image, `${label} image`),
+          title_en: text(p?.title_en, 150, `${label} title`),
+          title_th: text(p?.title_th, 150, `${label} title (Thai)`),
+          client_en: text(p?.client_en, 120, `${label} client`),
+          client_th: text(p?.client_th, 120, `${label} client (Thai)`),
+          result_en: text(p?.result_en, 300, `${label} result`),
+          result_th: text(p?.result_th, 300, `${label} result (Thai)`),
+          body_en: text(p?.body_en, 5000, `${label} details`),
+          body_th: text(p?.body_th, 5000, `${label} details (Thai)`),
+        };
+        return out.title_en || out.title_th ? out : null;
+      })
+      .filter(Boolean)
+      .map((p, i) => {
+        // a new project gets its id from the English title, kept from then on so links stay valid
+        const fromTitle = p.title_en.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 50);
+        let id = /^[a-z0-9-]{1,60}$/.test(p.id) ? p.id : fromTitle || `project-${i + 1}`;
+        while (seen.has(id)) id = `${id}-${i + 1}`;
+        seen.add(id);
+        return { ...p, id };
+      });
+  };
   try {
     return {
       detail: {
@@ -1343,6 +1374,7 @@ function sanitizeSolutionDetail(raw) {
           desc_en: text(b?.desc_en, 400, `benefit #${i + 1} description`),
           desc_th: text(b?.desc_th, 400, `benefit #${i + 1} description (Thai)`),
         })),
+        projects: projects(raw.projects),
       },
     };
   } catch (err) {
