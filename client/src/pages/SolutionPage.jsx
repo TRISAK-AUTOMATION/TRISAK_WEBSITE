@@ -9,6 +9,7 @@ import { Icon } from "../components/WhyTrisak.jsx";
 import { discussHref } from "./AutomationSolution.jsx";
 import { api } from "../api/client.js";
 import { builtInSolutionDetail, localizeSolutionDetail } from "../utils/solutionDetail.js";
+import ProjectCards from "../components/SolutionProjects.jsx";
 
 const SOLUTIONS_URL = "/automation-solution";
 
@@ -71,6 +72,7 @@ export default function SolutionPage() {
   const solution = solutions.find((s) => s.slug === slug);
   const detail = solution ? localizeSolutionDetail(solution.detail || builtInSolutionDetail(slug), lang) : null;
   const services = detail?.services || [];
+  const projects = detail?.projects || [];
   const active = useServiceInView(services.length, slug);
   // on phones the tab row scrolls sideways: bring this solution's tab into view
   const tabsRef = useRef(null);
@@ -138,9 +140,20 @@ export default function SolutionPage() {
                     </li>
                   ))}
                 </ol>
-                <Link to={discussHref(solution.name)} className="btn btn-primary sol-panel__cta">
-                  {t("automationSolution.discuss")}
-                </Link>
+                {projects.length > 0 ? (
+                  <>
+                    <Link to="#projects" className="btn btn-primary sol-panel__cta">
+                      {t("automationSolution.seeWork")}
+                    </Link>
+                    <Link to={discussHref(solution.name)} className="sol-panel__link">
+                      {t("automationSolution.discuss")} <span aria-hidden="true">→</span>
+                    </Link>
+                  </>
+                ) : (
+                  <Link to={discussHref(solution.name)} className="btn btn-primary sol-panel__cta">
+                    {t("automationSolution.discuss")}
+                  </Link>
+                )}
               </aside>
 
               <div className="sol-scope__body">
@@ -167,6 +180,15 @@ export default function SolutionPage() {
               </div>
             </div>
           </section>
+
+          {projects.length > 0 && (
+            <section className="section sol-work" id="projects">
+              <div className="container">
+                <SectionLabel title={t("automationSolution.detailProjects")} />
+                <ProjectCards projects={projects} slug={slug} readLabel={t("automationSolution.readProject")} />
+              </div>
+            </section>
+          )}
 
           <section className="section sol-gains">
             <div className="container">

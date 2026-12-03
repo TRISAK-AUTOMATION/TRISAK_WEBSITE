@@ -7925,6 +7925,152 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   margin-top: 18px;
 }
 
+/* small secondary link under the panel button */
+.sol-panel__link {
+  display: block;
+  margin-top: 12px;
+  padding: 6px 8px;
+  text-align: center;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #c3cdf0;
+  text-decoration: underline;
+  text-decoration-color: rgba(195, 205, 240, 0.35);
+  text-underline-offset: 4px;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.sol-panel__link:hover {
+  color: #ffffff;
+  text-decoration-color: currentColor;
+}
+
+.sol-panel__link:focus-visible {
+  outline: 2px solid #8fb0ff;
+  outline-offset: 2px;
+  border-radius: var(--radius);
+}
+
+/* past work: photo cards */
+.sol-work {
+  scroll-margin-top: var(--header-height);
+}
+
+.sol-work__grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: clamp(18px, 2.4vw, 28px);
+}
+
+.sol-work__link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid rgba(13, 41, 151, 0.12);
+  border-radius: calc(var(--radius) * 2);
+  background: #ffffff;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+a.sol-work__link:hover {
+  border-color: rgba(13, 41, 151, 0.3);
+  box-shadow: 0 18px 40px -24px rgba(11, 27, 63, 0.45);
+  transform: translateY(-2px);
+}
+
+a.sol-work__link:focus-visible {
+  outline: 2px solid var(--accent-signal);
+  outline-offset: 2px;
+}
+
+.sol-work__media {
+  aspect-ratio: 16 / 10;
+  background: linear-gradient(135deg, #0d2997, #0a1a52);
+}
+
+.sol-work__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sol-work__copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px 22px 22px;
+}
+
+.sol-work__client {
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-signal);
+}
+
+.sol-work__title {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.35;
+  color: #0b1b3f;
+}
+
+.sol-work__result {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+
+.sol-work__more {
+  margin-top: auto;
+  padding-top: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0d2997;
+}
+
+/* one project's page */
+.sol-case__inner {
+  max-width: 760px;
+}
+
+.sol-case__result {
+  margin: 0 0 28px;
+  padding-left: 18px;
+  border-left: 3px solid #0d2997;
+  font-size: clamp(18px, 2vw, 21px);
+  font-weight: 600;
+  line-height: 1.5;
+  color: #0b1b3f;
+}
+
+.sol-case__body p {
+  margin: 0 0 1.1em;
+  font-size: 16.5px;
+  line-height: 1.75;
+  color: var(--text);
+  white-space: pre-line;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sol-work__link {
+    transition: none;
+  }
+  a.sol-work__link:hover {
+    transform: none;
+  }
+}
+
 /* scope of work */
 .sol-svc {
   scroll-margin-top: calc(var(--header-height) + 24px); /* header menu and panel jump here */

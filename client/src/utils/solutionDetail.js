@@ -4,7 +4,9 @@ import { translations } from "../i18n/translations.js";
 // solutions.detail (migration 058): both languages side by side, icons shared.
 //   { image, tagline_en, tagline_th,
 //     services: [{ icon, title_en, title_th, items_en, items_th }],
-//     benefits: [{ icon, text_en, text_th, desc_en, desc_th }] }
+//     benefits: [{ icon, text_en, text_th, desc_en, desc_th }],
+//     projects: [{ id, image, title_en, title_th, client_en, client_th,
+//                  result_en, result_th, body_en, body_th }] }  (past work; body = its own page)
 
 /** The built-in page text (translations.js) in the stored shape, or null if the slug has none. */
 export function builtInSolutionDetail(slug) {
@@ -46,5 +48,13 @@ export function localizeSolutionDetail(detail, lang) {
     tagline: pick(detail, "tagline") || "",
     services: (detail.services || []).map((s) => ({ icon: s.icon, title: pick(s, "title") || "", items: pick(s, "items") || [] })),
     benefits: (detail.benefits || []).map((b) => ({ icon: b.icon, text: pick(b, "text") || "", desc: pick(b, "desc") || "" })),
+    projects: (detail.projects || []).map((p) => ({
+      id: p.id,
+      image: p.image || "",
+      title: pick(p, "title") || "",
+      client: pick(p, "client") || "",
+      result: pick(p, "result") || "",
+      body: pick(p, "body") || "",
+    })),
   };
 }

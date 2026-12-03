@@ -3313,6 +3313,26 @@ a.admin-edit-tab {
   margin: 0 0 8px;
   color: var(--text-muted);
 }
+.sol-admin__project-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.sol-admin__project .sol-work__client .home-admin__input {
+  text-transform: none;
+  letter-spacing: 0;
+}
+.sol-admin__project-body {
+  display: grid;
+  gap: 6px;
+  margin-top: 4px;
+}
+.sol-admin__project-url {
+  font-size: 12.5px;
+  word-break: break-all;
+  color: var(--accent-signal);
+}
 @media (max-width: 860px) {
   .sol-admin .solution-block--flip .sol-admin__media {
     order: 0;
