@@ -9,46 +9,56 @@ export const FIELD_IMAGES = [
   "/images/solutions/smart-factory.webp",
 ];
 
-// while the list and stage are on screen, the next field shows after this long
-const AUTOPLAY_MS = 5000;
-
 const pad = (n) => String(n).padStart(2, "0");
+
+const AUTO_MS = 3500; // how long each field stays on the stage when it plays by itself
 const photo = (f, i) => f.image || FIELD_IMAGES[i % FIELD_IMAGES.length];
 
 /**
  * History page: "Our Business Fields" on a navy band. Desktop: the four
  * fields as a numbered list (tabs) beside one large photo stage that shows
- * the chosen field — hover, focus, click or ↑/↓ picks one. Once on screen it
- * moves to the next field every AUTOPLAY_MS (paused while the list is
- * pointed at or anything is focused; off with reduced motion and on small screens). Small screens:
+ * the chosen field — hover, focus, click or ↑/↓ picks one. Small screens:
  * each field opens out under its own row instead. Copy comes from
  * translations (history.biz*);
  * `logos` shows with the first field.
+ *
+ * With the stage on screen (desktop) the fields play by themselves, one
+ * every AUTO_MS, the active row's underline filling as the timer. Moving the
+ * mouse onto a row picks it and holds it there until the mouse leaves the
+ * list (a cursor merely resting where the page scrolls to does not count);
+ * keyboard focus holds it too. Not on small screens
+ * (every field is open there anyway) or with reduced motion.
  */
 export default function BusinessFields({ title, lede, fields, logos }) {
   const [active, setActive] = useState(0);
   const tabs = useRef([]);
   const bodyRef = useRef(null);
+  const count = fields.length;
+  const [canAuto, setCanAuto] = useState(false);
   const [inView, setInView] = useState(false);
   const [paused, setPaused] = useState(false);
-  const count = fields.length;
 
   useEffect(() => {
     const el = bodyRef.current;
-    if (!el || !("IntersectionObserver" in window)) return undefined;
+    if (!el || !window.matchMedia || typeof IntersectionObserver === "undefined") return undefined;
+    const mq = window.matchMedia("(min-width: 861px) and (prefers-reduced-motion: no-preference)");
+    const sync = () => setCanAuto(mq.matches);
+    sync();
+    mq.addEventListener?.("change", sync);
     const io = new IntersectionObserver(([e]) => setInView(e.isIntersecting), { threshold: 0.4 });
     io.observe(el);
-    return () => io.disconnect();
+    return () => {
+      mq.removeEventListener?.("change", sync);
+      io.disconnect();
+    };
   }, []);
 
-  // one timer per field, so picking one by hand restarts the countdown
+  const playing = canAuto && inView && !paused && count > 1;
   useEffect(() => {
-    if (!inView || paused || count < 2) return undefined;
-    const still = window.matchMedia?.("(prefers-reduced-motion: reduce), (max-width: 860px)").matches;
-    if (still) return undefined;
-    const id = setTimeout(() => setActive((a) => (a + 1) % count), AUTOPLAY_MS);
+    if (!playing) return undefined;
+    const id = setTimeout(() => setActive((a) => (a + 1) % count), AUTO_MS);
     return () => clearTimeout(id);
-  }, [active, inView, paused, count]);
+  }, [playing, active, count]);
 
   const pick = (i) => {
     setActive(i);
@@ -76,15 +86,15 @@ export default function BusinessFields({ title, lede, fields, logos }) {
         <div
           className="bf__body"
           ref={bodyRef}
-          onFocus={() => setPaused(true)}
+          onFocus={(e) => e.target.matches?.(":focus-visible") && setPaused(true)}
           onBlur={(e) => !e.currentTarget.contains(e.relatedTarget) && setPaused(false)}
         >
           <ol
-            className="bf__list"
-            onMouseEnter={() => setPaused(true)}
-            onMouseLeave={() => setPaused(false)}
+            className={`bf__list${playing ? " is-playing" : ""}`}
+            style={{ "--bf-auto": `${AUTO_MS}ms` }}
             role="tablist"
             aria-orientation="vertical"
+            onPointerLeave={() => setPaused(false)}
             onKeyDown={(e) => {
               if (e.key === "ArrowDown") pick((active + 1) % count);
               else if (e.key === "ArrowUp") pick((active - 1 + count) % count);
@@ -104,7 +114,11 @@ export default function BusinessFields({ title, lede, fields, logos }) {
                   aria-controls="bf-stage"
                   tabIndex={i === active ? 0 : -1}
                   onClick={() => setActive(i)}
-                  onMouseEnter={() => setActive(i)}
+                  onPointerMove={(e) => {
+                    if (!(e.pointerType === "mouse" && (e.movementX || e.movementY))) return;
+                    setPaused(true);
+                    if (i !== active) setActive(i);
+                  }}
                   onFocus={() => setActive(i)}
                 >
                   <span className="bf__num">{pad(i + 1)}</span>

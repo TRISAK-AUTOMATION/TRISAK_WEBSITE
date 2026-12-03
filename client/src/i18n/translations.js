@@ -160,6 +160,7 @@ export const translations = {
       timelineTitle: "Company History",
       story: { scroll: "Scroll", chapters: "Company history by year" },
       todayEyebrow: "Today",
+      todaySince: "Since",
       milestones: [
         {
           year: "Founding",
@@ -997,6 +998,7 @@ export const translations = {
       timelineTitle: "ประวัติความเป็นมา",
       story: { scroll: "เลื่อนลง", chapters: "ประวัติบริษัทตามปี" },
       todayEyebrow: "วันนี้",
+      todaySince: "ตั้งแต่ พ.ศ.",
       milestones: [
         {
           year: "ก่อตั้ง",

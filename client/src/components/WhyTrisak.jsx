@@ -338,20 +338,9 @@ function useStepsAutoplay(listRef, count) {
   return { reached, current: held >= 0 ? held : current, hold };
 }
 
-// Which reason (by its icon) each step (by its icon) shows the reader: the
-// step on the right lights the "why" behind it on the left. Matched by icon
-// so it follows the admin's own lists; a step or reason with another icon
-// simply has no partner. The whole-chain beat lights ONE_STOP.
-const REASON_FOR_STEP = {
-  consult: "gear",
-  design: "gear",
-  box: "globe",
-  wrench: "team",
-  gear: "team", // Installation on the live site uses the gear icon
-  check: "team",
-  headset: "headset",
-};
-const ONE_STOP = "handshake";
+// A mouse that really moved: the browser also fires pointer events when the
+// page scrolls under a resting cursor, and those must not stop the autoplay.
+const moved = (e) => e.pointerType === "mouse" && (e.movementX !== 0 || e.movementY !== 0);
 
 export default function WhyTrisak({ title, lede, reasons, processTitle, steps, bgImage, ctaLabel, ctaHref = "/contacts" }) {
   const bg = (bgImage || WHY_BG_IMAGE).replace(/["\\]/g, "");
@@ -361,26 +350,6 @@ export default function WhyTrisak({ title, lede, reasons, processTitle, steps, b
   const { reached, current, hold } = useStepsAutoplay(stepsRef, steps.length);
   const tracking = reached >= 0;
   const whole = tracking && current === steps.length;
-  const linked = whole ? ONE_STOP : tracking ? REASON_FOR_STEP[steps[current]?.icon] : undefined;
-  const hasLink = !!linked && reasons.some((r) => r.icon === linked);
-  // The reasons are listed in the order the steps reach them, so the light
-  // on the left moves down with the focus on the right: each reason sits at
-  // its first step; the one-stop reason (the whole-chain beat, played after
-  // the last step) and any reason with no step keep their order at the end.
-  const rank = (icon) => {
-    const i = steps.findIndex((s) => REASON_FOR_STEP[s.icon] === icon);
-    if (i >= 0) return i;
-    return icon === ONE_STOP ? steps.length : steps.length + 1;
-  };
-  const ordered = reasons
-    .map((r, i) => ({ r, i, at: rank(r.icon) }))
-    .sort((a, b) => a.at - b.at || a.i - b.i);
-  // pointing at a reason brings its step (or the whole chain) to the front
-  const holdReason = (icon) => {
-    if (icon === ONE_STOP) return hold(steps.length);
-    const i = steps.findIndex((s) => REASON_FOR_STEP[s.icon] === icon);
-    if (i >= 0) hold(i);
-  };
   return (
     <section className="section why" ref={sectionRef}>
       <div className="why__bg" aria-hidden="true" style={near ? { backgroundImage: `url("${bg}")` } : undefined} />
@@ -388,14 +357,9 @@ export default function WhyTrisak({ title, lede, reasons, processTitle, steps, b
         <div className="why__intro">
           <h2>{title}</h2>
           <p className="why__lede">{lede}</p>
-          <ul className={`why__reasons${hasLink ? " has-link" : ""}`}>
-            {ordered.map(({ r, i }) => (
-              <li
-                className={`why__reason${hasLink && r.icon === linked ? " is-linked" : ""}`}
-                key={i}
-                onPointerEnter={(e) => e.pointerType === "mouse" && holdReason(r.icon)}
-                onPointerLeave={() => hold(-1)}
-              >
+          <ul className="why__reasons">
+            {reasons.map((r, i) => (
+              <li className="why__reason" key={i}>
                 <span className="why__disc">
                   <Icon name={r.icon} />
                 </span>
@@ -416,7 +380,7 @@ export default function WhyTrisak({ title, lede, reasons, processTitle, steps, b
                 className={`why__step${tracking && i < reached ? " is-lit" : ""}${tracking && i === current ? " is-current" : ""}`}
                 key={i}
                 style={{ "--i": i }}
-                onPointerEnter={(e) => e.pointerType === "mouse" && hold(i)}
+                onPointerMove={(e) => moved(e) && current !== i && hold(i)}
                 onPointerLeave={() => hold(-1)}
               >
                 <span className="why__ring">
