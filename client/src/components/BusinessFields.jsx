@@ -37,7 +37,6 @@ export default function BusinessFields({ title, lede, fields, logos }) {
       </span>
       <h3 className="bf__stage-title">{f.title}</h3>
       <p className="bf__stage-body">{f.body}</p>
-      {i === 0 && logos && <div className="bf__logos">{logos}</div>}
     </>
   );
 
@@ -96,6 +95,7 @@ export default function BusinessFields({ title, lede, fields, logos }) {
             {fields.map((f, i) => (
               <div key={i} className={`bf__slide${i === active ? " is-active" : ""}`} aria-hidden={i === active ? undefined : "true"} inert={i === active ? undefined : ""}>
                 {photo(f, i) && <img className="bf__photo" src={photo(f, i)} alt="" loading="lazy" decoding="async" />}
+                {i === 0 && logos && <div className="bf__logos bf__logos--corner">{logos}</div>}
                 <div className="bf__stage-copy">
                   {detail(f, i)}
                 </div>
