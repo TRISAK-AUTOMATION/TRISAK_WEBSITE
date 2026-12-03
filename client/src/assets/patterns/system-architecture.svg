@@ -1,0 +1,68 @@
+<!-- Control-system architecture (HMI, SCADA, PLC rack, drive, motor on one network), drawn as a faint white technical-drawing decoration (Home: closing card) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" fill="none" stroke="#ffffff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9">
+<!-- network bus -->
+<path d="M24 150H620"/>
+<path d="M24 156H620" stroke-dasharray="2 5"/>
+<text x="28" y="144" fill="#ffffff" stroke="none">ETHERNET</text>
+<circle cx="140" cy="150" r="3" fill="#ffffff"/>
+<circle cx="312" cy="150" r="3" fill="#ffffff"/>
+<circle cx="268" cy="150" r="3" fill="#ffffff"/>
+<circle cx="480" cy="150" r="3" fill="#ffffff"/>
+
+<!-- HMI panel -->
+<rect x="84" y="34" width="112" height="78" rx="4"/>
+<rect x="94" y="44" width="72" height="50" rx="1"/>
+<path d="M100 84l12-14 10 8 14-18 12 10 12-6"/>
+<path d="M100 56h22M100 62h14" stroke-dasharray="1 3"/>
+<circle cx="180" cy="54" r="5"/>
+<circle cx="180" cy="72" r="5"/>
+<circle cx="180" cy="90" r="5"/>
+<path d="M140 112V150"/>
+<text x="84" y="26" fill="#ffffff" stroke="none">HMI</text>
+
+<!-- SCADA workstation -->
+<rect x="252" y="28" width="120" height="74" rx="3"/>
+<rect x="260" y="36" width="104" height="56" rx="1"/>
+<path d="M268 84V70M278 84V62M288 84V74M298 84V56M308 84V66M318 84V60" />
+<path d="M330 50h26M330 58h18M330 66h22" stroke-dasharray="1 3"/>
+<path d="M302 102v10M284 116h36"/>
+<path d="M312 116V150"/>
+<text x="252" y="20" fill="#ffffff" stroke="none">SCADA</text>
+
+<!-- PLC rack -->
+<rect x="410" y="186" width="176" height="96" rx="3"/>
+<path d="M410 198H586"/>
+<rect x="418" y="206" width="34" height="68" rx="1"/>
+<rect x="456" y="206" width="20" height="68" rx="1"/>
+<rect x="480" y="206" width="20" height="68" rx="1"/>
+<rect x="504" y="206" width="20" height="68" rx="1"/>
+<rect x="528" y="206" width="20" height="68" rx="1"/>
+<rect x="552" y="206" width="26" height="68" rx="1"/>
+<circle cx="426" cy="216" r="2"/><circle cx="434" cy="216" r="2"/><circle cx="442" cy="216" r="2"/>
+<path d="M424 232h22M424 240h22" stroke-dasharray="1 3"/>
+<path d="M462 214h8M462 222h8M462 230h8M462 238h8M486 214h8M486 222h8M486 230h8M486 238h8M510 214h8M510 222h8M510 230h8M534 214h8M534 222h8M534 230h8"/>
+<path d="M480 150V186"/>
+<text x="410" y="178" fill="#ffffff" stroke="none">PLC</text>
+<!-- dimension under the rack -->
+<path d="M410 298v10M586 298v10M414 303H582"/>
+<path d="M414 303l6-3M414 303l6 3M582 303l-6-3M582 303l-6 3"/>
+<text x="488" y="316" fill="#ffffff" stroke="none">176</text>
+
+<!-- drive (VFD) -->
+<rect x="240" y="186" width="56" height="96" rx="3"/>
+<rect x="250" y="196" width="36" height="16" rx="1"/>
+<text x="254" y="208" fill="#ffffff" stroke="none">50.0</text>
+<circle cx="268" cy="232" r="8"/>
+<path d="M250 252h36M250 260h36M250 268h36" stroke-dasharray="1 3"/>
+<path d="M268 150V186"/>
+<text x="240" y="178" fill="#ffffff" stroke="none">VFD</text>
+
+<!-- motor -->
+<path d="M240 258H184"/>
+<rect x="96" y="214" width="76" height="64" rx="6"/>
+<path d="M106 214v64M116 214v64M126 214v64M136 214v64M146 214v64" stroke-dasharray="2 3"/>
+<rect x="172" y="236" width="12" height="20" rx="1"/>
+<path d="M60 246H96" stroke-dasharray="8 3 2 3"/>
+<path d="M78 240v12"/>
+<text x="104" y="296" fill="#ffffff" stroke="none">M 3~</text>
+</svg>

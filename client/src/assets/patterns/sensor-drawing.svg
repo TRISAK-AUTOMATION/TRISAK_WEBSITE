@@ -1,0 +1,27 @@
+<!-- Proximity sensor outline drawing (datasheet style), faint decoration: Home brands section, left margin -->
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="420" viewBox="0 0 220 420" fill="none" stroke="#0d2997" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9">
+<g opacity="0.24">
+<path class="cl" d="M110 6V330"/>
+<rect x="84" y="22" width="52" height="10" rx="2"/>
+<path d="M86 32V250H134V32"/>
+<path class="thin" d="M90 40V242M130 40V242"/>
+<rect x="74" y="150" width="72" height="14" rx="1"/>
+<path class="thin" d="M92 150v14M128 150v14"/>
+<rect x="74" y="196" width="72" height="14" rx="1"/>
+<path class="thin" d="M92 196v14M128 196v14"/>
+<path d="M92 250V272H128V250"/>
+<circle cx="110" cy="262" r="3"/>
+<path d="M104 272V300q0 14 -10 24t-16 30M116 272V300q0 14 -10 24t-16 30"/>
+<path class="thin" d="M80 22H42M80 250H42"/>
+<path class="thin" d="M48 22V250M45 25l6 -6M45 253l6 -6"/>
+<text transform="translate(43 141.4) rotate(-90)">50</text>
+<path class="thin" d="M86 18V4M134 18V4"/>
+<path class="thin" d="M86 10H134M83 13l6 -6M131 13l6 -6"/>
+<text x="104.6" y="6">12</text>
+<path class="thin" d="M134 96L168 76H196"/><text x="170" y="72">M12x1</text>
+<path class="thin" d="M113 262L160 288H196"/><text x="164" y="284">LED</text>
+<path class="thin" d="M146 157L170 140H196"/><text x="170" y="136">NUT</text>
+<text x="40" y="392">PROXIMITY SENSOR</text><text x="40" y="406">SIDE VIEW  1:1</text>
+</g>
+<style>text{fill:#0d2997;stroke:none;letter-spacing:.05em}.thin{stroke-width:.6}.cl{stroke-width:.6;stroke-dasharray:14 3 2 3}</style>
+</svg>

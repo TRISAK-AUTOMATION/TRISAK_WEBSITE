@@ -185,6 +185,7 @@ export default function History() {
             processTitle={ac("why_process_title", t("history.whyProcessTitle"))}
             steps={localizeIconList(aboutContent?.why_steps, lang, t("history.whySteps"))}
             bgImage={aboutContent?.why_bg_image}
+            ctaLabel={t("history.whyCta")}
           />
 
           <WorkSection

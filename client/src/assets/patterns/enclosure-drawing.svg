@@ -1,0 +1,24 @@
+<!-- Enclosure front-view outline drawing (datasheet style), faint decoration: Home brands section, right margin -->
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="420" viewBox="0 0 220 420" fill="none" stroke="#0d2997" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9">
+<g opacity="0.24">
+<path class="cl" d="M110 6V330M8 170H212"/>
+<rect x="30" y="30" width="160" height="260" rx="4"/>
+<rect x="40" y="40" width="140" height="240" rx="2"/>
+<path class="thin" d="M46 46H174V274H46Z" stroke-dasharray="3 3"/>
+<rect x="26" y="60" width="8" height="20" rx="1"/>
+<rect x="26" y="240" width="8" height="20" rx="1"/>
+<rect x="166" y="150" width="10" height="40" rx="3"/><circle cx="171" cy="162" r="2.5"/>
+<path class="thin" d="M24 22h12"/>
+<path class="thin" d="M184 22h12"/>
+<path class="thin" d="M24 298h12"/>
+<path class="thin" d="M184 298h12"/>
+<path class="thin" d="M30 296V332M190 296V332"/>
+<path class="thin" d="M30 326H190M27 329l6 -6M187 329l6 -6"/>
+<text x="101.9" y="322">300</text>
+<path class="thin" d="M194 30H214M194 290H214"/>
+<path class="thin" d="M208 30V290M205 33l6 -6M205 293l6 -6"/>
+<text transform="translate(203 168.1) rotate(-90)">400</text>
+<text x="30" y="360">ENCLOSURE</text><text x="30" y="374">FRONT VIEW  1:5</text>
+</g>
+<style>text{fill:#0d2997;stroke:none;letter-spacing:.05em}.thin{stroke-width:.6}.cl{stroke-width:.6;stroke-dasharray:14 3 2 3}</style>
+</svg>

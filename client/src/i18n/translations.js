@@ -122,6 +122,7 @@ export const translations = {
       ],
       industriesEyebrow: "Who We Serve",
       industriesTitle: "Industries",
+      industriesLede: "Pick an industry to see what we do for it.",
       ctaTitleLine1: "Ready to Improve",
       ctaTitleLine2: "Your Automation?",
       closing: {
@@ -232,6 +233,7 @@ export const translations = {
         { icon: "headset", title: "Long-Term Technical Support", body: "Ongoing technical service and system care, so your systems keep running efficiently." },
       ],
       whyProcessTitle: "How we work",
+      whyCta: "Start with a consultation",
       whySteps: [
         { icon: "consult", title: "Consulting", body: "Analyse your requirements and recommend the right approach." },
         { icon: "design", title: "Engineering Design", body: "Design the system and structure to meet your goals." },
@@ -953,6 +955,7 @@ export const translations = {
       ],
       industriesEyebrow: "กลุ่มลูกค้าของเรา",
       industriesTitle: "กลุ่มอุตสาหกรรม",
+      industriesLede: "เลือกอุตสาหกรรมเพื่อดูงานที่เราทำให้",
       ctaTitleLine1: "พร้อมยกระดับ",
       ctaTitleLine2: "ระบบอัตโนมัติของคุณหรือยัง?",
       closing: {
@@ -1063,6 +1066,7 @@ export const translations = {
         { icon: "headset", title: "Long-Term Technical Support", body: "ให้บริการด้านเทคนิคและดูแลระบบอย่างต่อเนื่อง เพื่อให้ระบบสามารถใช้งานได้อย่างมีประสิทธิภาพ" },
       ],
       whyProcessTitle: "ขั้นตอนการทำงาน",
+      whyCta: "เริ่มต้นปรึกษากับเรา",
       whySteps: [
         { icon: "consult", title: "Consulting", body: "วิเคราะห์ความต้องการและแนะนำแนวทางที่เหมาะสมกับการใช้งานของลูกค้า" },
         { icon: "design", title: "Engineering Design", body: "ออกแบบระบบและโครงสร้างที่เหมาะสม เพื่อให้ระบบทำงานได้ตามเป้าหมาย" },
