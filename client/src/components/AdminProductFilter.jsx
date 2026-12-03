@@ -90,7 +90,7 @@ function flattenCategories(categories) {
 
 const STATUS_OPTIONS = [
   ["all", "All"],
-  ["available", "Available"],
+  ["available", "Active"],
   ["discontinued", "Discontinued"],
   ["replacement_available", "Replacement Available"],
 ];
