@@ -178,6 +178,11 @@ export default function History() {
             body={ac("intro_body", t("history.introBody"))}
             stats={stats}
             unitSep={unitSep}
+            since={
+              founded
+                ? { label: t("history.todaySince"), year: lang === "th" ? founded + 543 : founded, today: t("history.todayEyebrow") }
+                : undefined
+            }
           />
 
           <BusinessFields

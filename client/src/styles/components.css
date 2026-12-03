@@ -2472,20 +2472,6 @@
   opacity: 0.45;
 }
 
-/* reasons follow the steps: the reason behind the step in front lights
-   (tint, disc lifts, title nudges); the others stay as they are, fully
-   readable */
-.why__reason.is-linked::before {
-  opacity: 1;
-}
-.why__reason.is-linked .why__disc {
-  transform: scale(1.08) rotate(-8deg);
-  box-shadow: 0 16px 28px -12px rgba(13, 41, 151, 0.7);
-}
-.why__reason.is-linked h3 {
-  transform: translateX(4px);
-}
-
 /* after the last step: on to step one, with us */
 .why__cta {
   display: inline-flex;
@@ -2542,7 +2528,19 @@
   transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
+/* pointing at a reason brings it forward (zoom), like the step in front */
+.why__reason {
+  transform-origin: 32px center;
+  transition: background 0.3s ease, scale 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.why__reason::before {
+  box-shadow: 0 22px 40px -26px rgba(11, 27, 63, 0.45);
+}
 @media (hover: hover) {
+  .why__reason:hover {
+    z-index: 1;
+    scale: 1.04;
+  }
   .why__reason:hover::before {
     opacity: 1;
   }
@@ -2650,6 +2648,13 @@
   -webkit-mask-image: radial-gradient(ellipse 60% 70% at 80% 0%, #000, transparent 75%);
   mask-image: radial-gradient(ellipse 60% 70% at 80% 0%, #000, transparent 75%);
   pointer-events: none;
+}
+/* the grid fades in from the top too, so no hard edge where the section above ends */
+.bf::before {
+  -webkit-mask-image: linear-gradient(#0000, #000 160px), radial-gradient(ellipse 60% 70% at 80% 0%, #000, transparent 75%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(#0000, #000 160px), radial-gradient(ellipse 60% 70% at 80% 0%, #000, transparent 75%);
+  mask-composite: intersect;
 }
 
 /* ---- head: title left, lede right ---- */
@@ -2765,10 +2770,6 @@
   height: 20px;
 }
 
-.bf__tab:hover {
-  color: var(--bf-ink);
-}
-
 .bf__item.is-active .bf__tab {
   color: var(--bf-ink);
 }
@@ -2785,6 +2786,84 @@
   border-color: var(--bf-glow);
   background: var(--bf-glow);
   color: #ffffff;
+}
+
+/* playing by itself: the active row's underline fills as its timer */
+.bf__list.is-playing .bf__item.is-active .bf__tab::before {
+  animation: bf-timer var(--bf-auto, 5s) linear both;
+}
+@keyframes bf-timer {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* the field in front: its row steps out on a soft tint, the others step back */
+.bf__tab {
+  border-radius: 12px 12px 0 0;
+  transition: color 0.3s ease, background-color 0.45s ease, opacity 0.45s ease;
+}
+.bf__tab-title,
+.bf__num {
+  transition: color 0.3s ease, translate 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.bf__tab-icon {
+  transition: background 0.3s ease, border-color 0.3s ease, color 0.3s ease, scale 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.bf__item.is-active .bf__tab {
+  background-color: rgba(13, 41, 151, 0.05);
+}
+.bf__item.is-active .bf__tab-title,
+.bf__item.is-active .bf__num {
+  translate: 8px 0;
+}
+.bf__item.is-active .bf__tab-icon {
+  scale: 1.1;
+}
+@media (min-width: 861px) {
+  .bf__item:not(.is-active) .bf__tab {
+    opacity: 0.72;
+  }
+}
+
+/* stage: the photo comes in sliding and settling, the copy rises line by line */
+.bf__photo {
+  transform: scale(1.12) translateX(4%);
+}
+.bf__slide.is-active .bf__photo {
+  transform: none;
+}
+.bf__stage-copy > * {
+  opacity: 0;
+  translate: 0 16px;
+  transition: opacity 0.25s ease, translate 0s linear 0.25s;
+}
+.bf__slide.is-active .bf__stage-copy > * {
+  opacity: 1;
+  translate: 0 0;
+  transition: opacity 0.5s ease, translate 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: 0.15s;
+}
+.bf__slide.is-active .bf__stage-copy > :nth-child(2) {
+  transition-delay: 0.25s;
+}
+.bf__slide.is-active .bf__stage-copy > :nth-child(3) {
+  transition-delay: 0.35s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .bf__photo,
+  .bf__slide.is-active .bf__photo {
+    transform: none;
+  }
+  .bf__stage-copy > *,
+  .bf__slide.is-active .bf__stage-copy > * {
+    opacity: 1;
+    translate: none;
+    transition: none;
+  }
 }
 
 .bf__tab:focus-visible {
@@ -2964,6 +3043,16 @@
   }
   .bf__tab::before {
     display: none;
+  }
+  .bf__item.is-active .bf__tab {
+    background-color: transparent;
+  }
+  .bf__item.is-active .bf__tab-title,
+  .bf__item.is-active .bf__num {
+    translate: none;
+  }
+  .bf__item.is-active .bf__tab-icon {
+    scale: none;
   }
   .bf__num {
     color: var(--bf-glow);
@@ -7658,7 +7747,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 
 /* ---- History, after the story: Today / Our work / Closing ---- */
 .today {
-  padding: clamp(64px, 8vw, 104px) 0;
+  padding: clamp(48px, 6vw, 80px) 0;
   background: linear-gradient(180deg, #f4f7ff 0%, #ffffff 100%);
 }
 
@@ -7702,11 +7791,82 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 }
 
 .today__stats {
+  position: relative;
   display: grid;
   grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr));
   margin: 40px 0 0;
   padding-top: 28px;
-  border-top: 1px solid rgba(13, 41, 151, 0.14);
+}
+
+/* the rule above the numbers draws left to right as the block comes in */
+.today__stats::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, var(--accent-signal), rgba(13, 41, 151, 0.14) 40%);
+  transform-origin: left center;
+  transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1) 0.4s;
+}
+.today__inner:not(.is-visible) .today__stats::before {
+  transform: scaleX(0);
+}
+
+.today__plus {
+  margin-left: 0.04em;
+  font-size: 0.8em;
+  vertical-align: 0.12em;
+  color: var(--accent-signal);
+}
+
+/* under the years: founding year ——— today */
+.today__since {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 340px;
+  margin: 22px 0 0;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #5b6488;
+  font-variant-numeric: tabular-nums;
+}
+.today__since-line {
+  position: relative;
+  flex: 1;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, rgba(13, 41, 151, 0.18), var(--accent-signal));
+  transform-origin: left center;
+  transition: transform 1.4s cubic-bezier(0.16, 1, 0.3, 1) 0.2s;
+}
+/* a dot at today's end */
+.today__since-line::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -3px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-signal);
+  box-shadow: 0 0 0 4px rgba(13, 41, 151, 0.12);
+  translate: 0 -50%;
+}
+.today__since-now {
+  color: var(--accent-signal);
+}
+.today__inner:not(.is-visible) .today__since-line {
+  transform: scaleX(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .today__stats::before,
+  .today__since-line {
+    transition: none;
+  }
 }
 
 .today__stats > div {

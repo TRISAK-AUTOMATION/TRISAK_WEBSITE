@@ -4,7 +4,7 @@ import Reveal from "./Reveal.jsx";
 import { Icon } from "./WhyTrisak.jsx";
 
 /** Counts up to `to` the first time it scrolls into view (instant with reduced motion). */
-function CountUp({ to, duration = 1400 }) {
+function CountUp({ to, duration = 1400, delay = 0 }) {
   const ref = useRef(null);
   const [value, setValue] = useState(to);
 
@@ -18,9 +18,9 @@ function CountUp({ to, duration = 1400 }) {
       ([entry]) => {
         if (!entry.isIntersecting) return;
         observer.disconnect();
-        const start = performance.now();
+        const start = performance.now() + delay;
         const tick = (now) => {
-          const p = Math.min(1, (now - start) / duration);
+          const p = Math.max(0, Math.min(1, (now - start) / duration));
           setValue(Math.round(to * (1 - Math.pow(1 - p, 3))));
           if (p < 1) frame = requestAnimationFrame(tick);
         };
@@ -33,7 +33,7 @@ function CountUp({ to, duration = 1400 }) {
       observer.disconnect();
       cancelAnimationFrame(frame);
     };
-  }, [to, duration]);
+  }, [to, duration, delay]);
 
   return <span ref={ref}>{value}</span>;
 }
@@ -43,7 +43,28 @@ function CountUp({ to, duration = 1400 }) {
  * number, the intro paragraph, and the key statistics in a single row.
  */
 // `renderStat` lets Admin > History swap a statistic's label + number for edit boxes.
-export function TodaySection({ eyebrow, years, yearsLabel, body, stats, unitSep, renderStat }) {
+/**
+ * A statistic's value: the number counts up (after the years have), anything
+ * after it ("+", "%", the unit) stays put, the plus sign in the accent colour.
+ */
+function StatValue({ num, unit, unitSep, delay }) {
+  const text = `${num ?? ""}`;
+  const m = text.match(/^(\d[\d,]*)(.*)$/);
+  const value = m ? Number(m[1].replace(/,/g, "")) : NaN;
+  const tail = (m ? m[2] : "") + (unit ? unitSep(unit) + unit : "");
+  const parts = tail.split(/(\+)/).map((p, i) => (p === "+" ? <span key={i} className="today__plus">+</span> : p));
+  if (!m || !Number.isSafeInteger(value)) return <>{text}{parts}</>;
+  return (
+    <>
+      <CountUp to={value} duration={1300} delay={delay} />
+      {parts}
+    </>
+  );
+}
+
+// `since`: the founding year, as the start of the line under the years
+// ({ label, year, today }); left out when the timeline has none.
+export function TodaySection({ eyebrow, years, yearsLabel, body, stats, unitSep, renderStat, since }) {
   return (
     <section className="today">
       <Reveal className="container today__inner">
@@ -57,12 +78,21 @@ export function TodaySection({ eyebrow, years, yearsLabel, body, stats, unitSep,
               <span className="today__unit">{yearsLabel}</span>
             </p>
           ) : null}
+          {since && (
+            <p className="today__since">
+              <span>
+                {since.label} {since.year}
+              </span>
+              <span className="today__since-line" aria-hidden="true" />
+              <span className="today__since-now">{since.today}</span>
+            </p>
+          )}
         </div>
         <div className="today__copy">
           <p className="today__body">{body}</p>
           {stats.length > 0 && (
             <dl className="today__stats" style={{ "--n": stats.length }}>
-              {stats.map((s) => (
+              {stats.map((s, i) => (
                 <div key={s.id}>
                   {renderStat ? (
                     renderStat(s)
@@ -70,8 +100,7 @@ export function TodaySection({ eyebrow, years, yearsLabel, body, stats, unitSep,
                     <>
                       <dt>{s.label}</dt>
                       <dd>
-                        {s.num}
-                        {s.unit ? unitSep(s.unit) + s.unit : ""}
+                        <StatValue num={s.num} unit={s.unit} unitSep={unitSep} delay={900 + i * 180} />
                       </dd>
                     </>
                   )}
