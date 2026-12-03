@@ -7193,20 +7193,22 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 
 .group-card__cert {
   margin: 0;
-  padding: 10px;
+  display: grid;
+  place-items: center;
+}
+/* frame hugs the image itself, so no white bands beside a portrait certificate */
+.group-card__cert img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 330px;
   border: 1px solid #e3e8f5;
-  border-radius: 12px;
+  border-radius: 8px;
   background: #ffffff;
   box-shadow: 0 16px 32px -20px rgba(11, 22, 64, 0.45);
 }
-.group-card__cert img {
-  display: block;
-  width: 100%;
-  max-height: 280px;
-  object-fit: contain;
-  border-radius: 6px;
-}
 .group-card__cert-empty {
+  justify-self: stretch;
   display: grid;
   place-items: center;
   aspect-ratio: 4 / 3;
