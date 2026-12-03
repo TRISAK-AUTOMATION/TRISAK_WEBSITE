@@ -134,7 +134,6 @@ export function WorkSection({ label, slides, photos, labels, logos }) {
   }, [index, paused, count]);
 
   const go = (step) => setIndex((i) => (i + step + count) % count);
-  const pad = (n) => String(n).padStart(2, "0");
   const slideLabel = (i) => labels.slide.replace("{n}", i + 1).replace("{total}", count);
 
   return (
@@ -175,9 +174,6 @@ export function WorkSection({ label, slides, photos, labels, logos }) {
                 )}
                 <div className="container xp__copy">
                   <span className="xp__eyebrow">{label}</span>
-                  <span className="xp__count">
-                    {pad(i + 1)} / {pad(count)}
-                  </span>
                   <h2 className="xp__title">
                     {s.title[0]}
                     <em>{s.title[1]}</em>
