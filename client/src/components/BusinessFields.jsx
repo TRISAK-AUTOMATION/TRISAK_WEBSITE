@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Icon } from "./WhyTrisak.jsx";
 
 // Built-in photo per field, used when Admin > History has none for it.
@@ -9,13 +9,18 @@ export const FIELD_IMAGES = [
   "/images/solutions/smart-factory.webp",
 ];
 
+// while the list and stage are on screen, the next field shows after this long
+const AUTOPLAY_MS = 5000;
+
 const pad = (n) => String(n).padStart(2, "0");
 const photo = (f, i) => f.image || FIELD_IMAGES[i % FIELD_IMAGES.length];
 
 /**
  * History page: "Our Business Fields" on a navy band. Desktop: the four
  * fields as a numbered list (tabs) beside one large photo stage that shows
- * the chosen field — hover, focus, click or ↑/↓ picks one. Small screens:
+ * the chosen field — hover, focus, click or ↑/↓ picks one. Once on screen it
+ * moves to the next field every AUTOPLAY_MS (paused while the list is
+ * pointed at or anything is focused; off with reduced motion and on small screens). Small screens:
  * each field opens out under its own row instead. Copy comes from
  * translations (history.biz*);
  * `logos` shows with the first field.
@@ -23,7 +28,27 @@ const photo = (f, i) => f.image || FIELD_IMAGES[i % FIELD_IMAGES.length];
 export default function BusinessFields({ title, lede, fields, logos }) {
   const [active, setActive] = useState(0);
   const tabs = useRef([]);
+  const bodyRef = useRef(null);
+  const [inView, setInView] = useState(false);
+  const [paused, setPaused] = useState(false);
   const count = fields.length;
+
+  useEffect(() => {
+    const el = bodyRef.current;
+    if (!el || !("IntersectionObserver" in window)) return undefined;
+    const io = new IntersectionObserver(([e]) => setInView(e.isIntersecting), { threshold: 0.4 });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+
+  // one timer per field, so picking one by hand restarts the countdown
+  useEffect(() => {
+    if (!inView || paused || count < 2) return undefined;
+    const still = window.matchMedia?.("(prefers-reduced-motion: reduce), (max-width: 860px)").matches;
+    if (still) return undefined;
+    const id = setTimeout(() => setActive((a) => (a + 1) % count), AUTOPLAY_MS);
+    return () => clearTimeout(id);
+  }, [active, inView, paused, count]);
 
   const pick = (i) => {
     setActive(i);
@@ -48,9 +73,16 @@ export default function BusinessFields({ title, lede, fields, logos }) {
           {lede && <p className="bf__lede">{lede}</p>}
         </header>
 
-        <div className="bf__body">
+        <div
+          className="bf__body"
+          ref={bodyRef}
+          onFocus={() => setPaused(true)}
+          onBlur={(e) => !e.currentTarget.contains(e.relatedTarget) && setPaused(false)}
+        >
           <ol
             className="bf__list"
+            onMouseEnter={() => setPaused(true)}
+            onMouseLeave={() => setPaused(false)}
             role="tablist"
             aria-orientation="vertical"
             onKeyDown={(e) => {
