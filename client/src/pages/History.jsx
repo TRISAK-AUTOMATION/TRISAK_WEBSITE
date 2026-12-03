@@ -34,12 +34,23 @@ const brandRows = (brands) =>
 // YASKAWA is a flatter wordmark than OMRON, so at the same width it looks smaller.
 const LOGO_SCALE = { YASKAWA: 1.16 };
 
-export function PartnerBrands({ brands }) {
+function Cell({ linked, slug, name, children }) {
+  return linked ? (
+    <Link to={`/products/${slug}`} className="partner-logos__cell" title={name}>
+      {children}
+    </Link>
+  ) : (
+    <span className="partner-logos__cell">{children}</span>
+  );
+}
+
+// `linked={false}`: logos only, not links to the brand pages.
+export function PartnerBrands({ brands, linked = true }) {
   return (
     <ul className="partner-logos">
       {brandRows(brands).map((b) => (
         <li key={b.slug}>
-          <Link to={`/products/${b.slug}`} className="partner-logos__cell" title={b.name}>
+          <Cell linked={linked} slug={b.slug} name={b.name}>
             {b.logo_url ? (
               <img
                 className="partner-logos__img"
@@ -51,7 +62,7 @@ export function PartnerBrands({ brands }) {
             ) : (
               <span className="partner-logos__name">{b.name}</span>
             )}
-          </Link>
+          </Cell>
         </li>
       ))}
     </ul>
@@ -189,7 +200,7 @@ export default function History() {
             title={ac("biz_title", t("history.bizTitle"))}
             lede={ac("biz_lede", t("history.bizLede"))}
             fields={localizeIconList(aboutContent?.biz_fields, lang, t("history.bizFields"))}
-            logos={<PartnerBrands brands={brands} />}
+            logos={<PartnerBrands brands={brands} linked={false} />}
           />
 
           <WhyTrisak
