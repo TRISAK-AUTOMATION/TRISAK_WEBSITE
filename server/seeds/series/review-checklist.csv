@@ -312,3 +312,25 @@ Lot and date code verification",4 หัวข้อย่อจากตัว�
 2026-12-04,ZG Series,zg,ไฟล์ขาด,sources,-,Datasheet + User's Manual Z288 ต้อง login,https://industrial.omron.eu/en/products/zg2,ยังไม่ตรวจ
 2026-12-04,ZG Series,zg,เลิกผลิต,spec_groups / variants,ZG2-DSU11 / ZG2-DSU41 (Data Storage Unit),แคตตาล็อกระบุเลิกผลิตสิ้นเดือน ก.ย. 2024 ยังแสดงอยู่ในสเปก,q167_zg2_brochure_en.pdf (Cat. No. Q167-E1-03) Order Information,ยังไม่ตรวจ
 2026-12-04,ZG Series,zg,รูป,image_url / highlights[].image / application_items[].image,,ยังไม่มีรูป,-,ยังไม่ตรวจ
+2026-12-04,NB,nb,รูป,image_url,/uploads/1796374009915-2658510319.jpg,รูปจากหน้าสินค้า Omron EU (2420px 1.7MB ไฟล์ใหญ่),https://industrial.omron.eu/en/products/nb → https://assets.omron.eu/images/nb_family_2_prod.jpg,ยังไม่ตรวจ
+2026-12-04,E3ZM,e3zm,รูป,image_url,/uploads/1796374009937-1320374744.jpg,รูปจากหน้าสินค้า Omron EU,https://industrial.omron.eu/en/products/e3zm → https://assets.omron.eu/images/e3zm_img_prod.jpg,ยังไม่ตรวจ
+2026-12-04,E3ZR,e3zr,รูป,image_url,/uploads/1796374009951-3184019758.jpg,รูปความละเอียดต่ำ (~350px) ชื่อไฟล์ต้นทางเป็น temp,https://industrial.omron.eu/en/products/e3zr-c → https://assets.omron.eu/images/e3zr-c_temp_prod.jpg,ยังไม่ตรวจ
+2026-12-04,E3ZS,e3zs,รูป,image_url,/uploads/1796374009967-1320999496.jpg,รูปจากหน้าสินค้า Omron EU เป็นรุ่น E3ZS-T81A อย่างเดียว,https://industrial.omron.eu/en/products/e3zs → https://assets.omron.eu/images/E3ZS-T81A.jpg,ยังไม่ตรวจ
+2026-12-04,V780,v780,รูป,image_url,/uploads/1796374009982-1233723854.jpg,พื้นหลังไล่สีเทา-ขาว ไม่ใช่พื้นขาว,https://industrial.omron.eu/en/products/v780 → https://assets.omron.eu/images/v780_cover_prod.jpg,ยังไม่ตรวจ
+2026-12-04,FHV7 Series,fhv7,รูป,image_url,/uploads/1796374009997-2599185980.jpg,รูปจากหน้าสินค้า Omron EU,https://industrial.omron.eu/en/products/fhv7 → https://assets.omron.eu/images/fhv7_module_side_prod.jpg,ยังไม่ตรวจ
+2026-12-04,FHV7-AI Series,fhv7-ai,รูป,image_url,/uploads/1796374010012-1597474660.jpg,มีโลโก้ AI ทับบนรูป และไฟล์ใหญ่ (3840px 2.9MB),https://industrial.omron.eu/en/products/fhv7-ai → https://assets.omron.eu/images/fhv7_series_a_3840xx_landingpage_en_prod.jpg,ยังไม่ตรวจ
+2026-12-04,FQ2,fq2,รูป,image_url,/uploads/1796374010028-3471804263.jpg,หน้าจอในรูปมีข้อความภาษาญี่ปุ่น,https://industrial.omron.eu/en/products/fq2 → https://assets.omron.eu/images/fq2_family_prod.jpg,ยังไม่ตรวจ
+2026-12-04,ZX,zx,รูป,image_url,/uploads/1796374010043-3363444027.jpg,รูปเป็นรุ่น ZX-L (laser) ป้ายบนตัวเซนเซอร์มีภาษาญี่ปุ่น,https://industrial.omron.eu/en/products/zx-l → https://assets.omron.eu/images/zx-ld_img_prod.jpg,ยังไม่ตรวจ
+2026-12-04,ZX2,zx2,รูป,image_url,/uploads/1796374010058-3883354206.jpg,รูปจากหน้าสินค้า Omron EU,https://industrial.omron.eu/en/products/zx2 → https://assets.omron.eu/images/zx2_standalone_prod.jpg,ยังไม่ตรวจ
+2026-12-04,ZP-L,zp-l,รูป,image_url,/uploads/1796374010074-1131387482.jpg,รูปจากหน้าสินค้า Omron EU (3333px 1.8MB ไฟล์ใหญ่),https://industrial.omron.eu/en/products/zp-l → https://assets.omron.eu/images/zp-l_800x800_prod.jpg,ยังไม่ตรวจ
+2026-12-04,ZG Series,zg,รูป,image_url,/uploads/1796374010090-2867924273.jpg,รูปเป็นรุ่น ZG2,https://industrial.omron.eu/en/products/zg2 → https://assets.omron.eu/images/zg2_sensorhead_prod.jpg,ยังไม่ตรวจ
+2026-12-04,FA-M3,fa-m3,รูป,image_url,(ไม่มีรูป),ไม่ใช่ Omron (DB ผูกกับ YASKAWA แต่ FA-M3 น่าจะเป็นของ Yokogawa) ยังไม่ได้ตัดสินใจแหล่งรูป,-,ยังไม่ตรวจ
+2026-12-04,SGM,sgm,รูป,image_url,(ไม่มีรูป),ไม่ใช่ Omron (YASKAWA) ยังไม่ได้ตัดสินใจแหล่งรูป,-,ยังไม่ตรวจ
+2026-12-04,RA,ra,รูป,image_url,(ไม่มีรูป),ไม่ใช่ Omron (NITTO) ยังไม่ได้ตัดสินใจแหล่งรูป,-,ยังไม่ตรวจ
+2026-12-04,E2K-C,e2k,รูป,image_url,(ไม่มีรูป),ไม่พบหน้าสินค้าบน industrial.omron.eu (ลอง e2k-c) / ต้องดึงจาก datasheet PDF แต่ในเครื่องไม่มีเครื่องมือดึงรูปจาก PDF,-,ยังไม่ตรวจ
+2026-12-04,V600,v600,รูป,image_url,(ไม่มีรูป),ไม่พบหน้าสินค้าบน industrial.omron.eu (เลิกผลิต) / ต้องดึงจาก PDF,-,ยังไม่ตรวจ
+2026-12-04,V640,v640,รูป,image_url,(ไม่มีรูป),ไม่พบหน้าสินค้าบน industrial.omron.eu / ต้องดึงจาก PDF,-,ยังไม่ตรวจ
+2026-12-04,V680,v680,รูป,image_url,(ไม่มีรูป),ไม่พบหน้าสินค้าบน industrial.omron.eu / ต้องดึงจาก PDF,-,ยังไม่ตรวจ
+2026-12-04,V680S,v680s,รูป,image_url,(ไม่มีรูป),ไม่พบหน้าสินค้าบน industrial.omron.eu / ต้องดึงจาก PDF,-,ยังไม่ตรวจ
+2026-12-04,ZFV,zfv,รูป,image_url,(ไม่มีรูป),ไม่พบหน้าสินค้าบน industrial.omron.eu (เลิกผลิต) fa.omron.co.jp ตอบ 403,-,ยังไม่ตรวจ
+2026-12-04,ZFX,zfx,รูป,image_url,(ไม่มีรูป),ไม่พบหน้าสินค้าบน industrial.omron.eu / ต้องดึงจาก brochure PDF,-,ยังไม่ตรวจ
