@@ -8,3 +8,4 @@ server/.sessions.json
 server/private/
 .claude/skills/
 server/seeds/backup/
+.claude/settings.local.json
