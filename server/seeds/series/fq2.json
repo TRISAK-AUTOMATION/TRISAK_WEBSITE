@@ -1,0 +1,434 @@
+{
+  "name": "FQ2",
+  "slug": "fq2",
+  "tagline": "All-in-one smart camera with built-in image processor, lighting and lens, for inspection, OCR and code reading.",
+  "tagline_th": "สมาร์ทคาเมราแบบ All-in-one มีหน่วยประมวลผลภาพ ไฟส่องสว่าง และเลนส์ในตัว สำหรับงานตรวจสอบ อ่านตัวอักษร (OCR) และอ่านโค้ด",
+  "description": "FQ2 is a smart camera (vision sensor) with the image processor built into the camera unit, so no separate controller is needed. Integrated sensors combine the camera, high-power lighting and an adjustable lens, and C-mount models accept a lens of your choice. The lineup covers single-function, standard and high-resolution inspection models (FQ2-S1/S2/S3), inspection/ID models with OCR, bar code and 2D code reading (FQ2-S4) and an OCR sensor (FQ2-CH), with 350,000, 760,000 and 1.3 million pixel cameras in color or monochrome. Built-in Ethernet supports no-protocol TCP/UDP, FINS/TCP, EtherNet/IP, PLC Link and PROFINET. Up to 32 sensors can be set up from a single Touch Finder or Touch Finder for PC.",
+  "description_th": "FQ2 คือสมาร์ทคาเมรา (Vision Sensor) ที่รวมหน่วยประมวลผลภาพไว้ในตัวกล้อง จึงไม่ต้องใช้คอนโทรลเลอร์แยก รุ่น Integrated Sensor รวมกล้อง ไฟส่องสว่างกำลังสูง และเลนส์ปรับโฟกัสได้ไว้ในตัวเดียว ส่วนรุ่น C-mount เลือกใช้เลนส์ได้เอง มีให้เลือกทั้งรุ่นตรวจสอบแบบฟังก์ชันเดียว แบบมาตรฐาน และแบบความละเอียดสูง (FQ2-S1/S2/S3) รุ่นตรวจสอบและอ่านรหัสที่อ่านได้ทั้ง OCR บาร์โค้ด และโค้ด 2 มิติ (FQ2-S4) และรุ่นอ่านตัวอักษร (FQ2-CH) กล้องมีความละเอียด 350,000, 760,000 และ 1.3 ล้านพิกเซล ทั้งแบบสีและขาวดำ มี Ethernet ในตัว รองรับ TCP/UDP แบบ no-protocol, FINS/TCP, EtherNet/IP, PLC Link และ PROFINET ตั้งค่าเซนเซอร์ได้สูงสุด 32 ตัวจาก Touch Finder หรือ Touch Finder for PC เพียงเครื่องเดียว",
+  "key_specs": [
+    {
+      "value": "350,000 / 760,000 / 1.3 million pixels",
+      "label_en": "Camera resolution",
+      "label_th": "ความละเอียดกล้อง"
+    },
+    {
+      "value": "7.5 to 240 mm (integrated sensors)",
+      "label_en": "Field of view",
+      "label_th": "ขอบเขตการมองเห็น"
+    },
+    {
+      "value": "Ethernet TCP/UDP no-protocol, FINS/TCP, EtherNet/IP, PLC Link, PROFINET",
+      "label_en": "Communications",
+      "label_th": "การสื่อสาร"
+    },
+    {
+      "value": "IP67",
+      "label_en": "Degree of protection (integrated sensor)",
+      "label_th": "ระดับการป้องกัน (Integrated Sensor)"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "All in one: processor, lighting and lens",
+      "title_th": "All in one: หน่วยประมวลผล ไฟส่องสว่าง และเลนส์",
+      "body_en": "The image processor is built into the camera unit, together with high-power lighting and an adjustable lens. No separate controller, lighting or lens has to be selected, and only one mounting bracket is needed.",
+      "body_th": "หน่วยประมวลผลภาพอยู่ในตัวกล้อง พร้อมไฟส่องสว่างกำลังสูงและเลนส์ปรับโฟกัสได้ ไม่ต้องเลือกคอนโทรลเลอร์ ไฟ หรือเลนส์แยก และใช้ขายึดเพียงชุดเดียว"
+    },
+    {
+      "image": "",
+      "title_en": "Inspection and positioning with Shape Search III",
+      "title_th": "ตรวจสอบและหาตำแหน่งด้วย Shape Search III",
+      "body_en": "Shape Search III searches and matches registered models at high speed with stable 360° searching, even with background, light changes or partly hidden objects. Area, color data, edge, labeling items and 11 image filters are also provided.",
+      "body_th": "Shape Search III ค้นหาและจับคู่กับโมเดลที่ลงทะเบียนไว้ได้อย่างรวดเร็ว ค้นหาได้รอบ 360° อย่างเสถียร แม้มีพื้นหลัง แสงเปลี่ยน หรือชิ้นงานถูกบังบางส่วน และยังมีรายการตรวจสอบพื้นที่ ข้อมูลสี ขอบ Labeling พร้อมฟิลเตอร์ภาพ 11 แบบ"
+    },
+    {
+      "image": "",
+      "title_en": "OCR with built-in dictionary",
+      "title_th": "OCR พร้อมพจนานุกรมในตัว",
+      "body_en": "The built-in dictionary covers approx. 80 fonts used on FA sites, so characters can be read without registering them first, including worn, inclined, touching and curved characters.",
+      "body_th": "พจนานุกรมในตัวครอบคลุมฟอนต์ที่ใช้ในโรงงานประมาณ 80 แบบ อ่านตัวอักษรได้โดยไม่ต้องลงทะเบียนก่อน รวมถึงตัวอักษรที่สึก เอียง ติดกัน หรือเรียงเป็นแนวโค้ง"
+    },
+    {
+      "image": "",
+      "title_en": "Reads 15 types of codes, including DPM",
+      "title_th": "อ่านโค้ดได้ 15 ชนิด รวมถึง DPM",
+      "body_en": "Bar codes and 2D codes from paper labels to direct part marking can be read and verified against OCR results in the same sensor. Retry functions and a print quality grading function (FQ2-S4, sensor version 2.20 or later) help keep reading stable.",
+      "body_th": "อ่านบาร์โค้ดและโค้ด 2 มิติได้ ตั้งแต่ฉลากกระดาษจนถึงโค้ดที่มาร์กบนชิ้นงานโดยตรง (DPM) และเทียบกับผลอ่าน OCR ได้ในเซนเซอร์ตัวเดียว มีฟังก์ชัน Retry และฟังก์ชันประเมินคุณภาพการพิมพ์โค้ด (FQ2-S4 เวอร์ชันเซนเซอร์ 2.20 ขึ้นไป) ช่วยให้อ่านได้เสถียร"
+    },
+    {
+      "image": "",
+      "title_en": "Up to 32 sensors from one Touch Finder",
+      "title_th": "ตั้งค่าเซนเซอร์ได้สูงสุด 32 ตัวจาก Touch Finder เครื่องเดียว",
+      "body_en": "Up to 32 sensors can be set up and monitored from a single Touch Finder or Touch Finder for PC, with up to 8 sensors displayed at the same time. Sensors can be added where needed without extra controllers.",
+      "body_th": "ตั้งค่าและเฝ้าดูเซนเซอร์ได้สูงสุด 32 ตัวจาก Touch Finder หรือ Touch Finder for PC เครื่องเดียว และแสดงผลพร้อมกันได้สูงสุด 8 ตัว เพิ่มเซนเซอร์ได้ตามจุดที่ต้องการโดยไม่ต้องเพิ่มคอนโทรลเลอร์"
+    },
+    {
+      "image": "",
+      "title_en": "High-speed processor and high-power lighting",
+      "title_th": "หน่วยประมวลผลความเร็วสูงและไฟส่องสว่างกำลังสูง",
+      "body_en": "Processing time of 50 ms or less for all primary inspection items (may be longer depending on settings). ODR lighting gives four times the brightness of conventional LEDs, so images stay clear even through the polarizing filter.",
+      "body_th": "เวลาประมวลผล 50 ms หรือน้อยกว่าสำหรับรายการตรวจสอบหลักทั้งหมด (อาจนานขึ้นตามการตั้งค่า) ไฟ ODR สว่างกว่า LED ทั่วไป 4 เท่า ภาพจึงยังชัดแม้ใช้ฟิลเตอร์โพลาไรซ์"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Lineup",
+      "title_th": "รุ่นในซีรีส์",
+      "rows": [
+        {
+          "value": "FQ2-S1 (single-function), FQ2-S2 (standard), FQ2-S3 (high-resolution)",
+          "label_en": "Inspection models",
+          "label_th": "รุ่นตรวจสอบ"
+        },
+        {
+          "value": "FQ2-S4 (inspection + OCR, bar code, 2D code, 2D code DPM)",
+          "label_en": "Inspection/ID models",
+          "label_th": "รุ่นตรวจสอบและอ่านรหัส"
+        },
+        {
+          "value": "FQ2-CH (optical character recognition)",
+          "label_en": "ID models",
+          "label_th": "รุ่นอ่านรหัส"
+        },
+        {
+          "value": "Narrow view, standard view, wide view (long-distance), wide view (short-distance), C-mount",
+          "label_en": "Sensor types",
+          "label_th": "ชนิดเซนเซอร์"
+        },
+        {
+          "value": "NPN (FQ2-S□0, FQ2-CH10) / PNP (FQ2-S□5, FQ2-CH15)",
+          "label_en": "Output type",
+          "label_th": "ชนิดเอาต์พุต"
+        }
+      ]
+    },
+    {
+      "title_en": "Image input",
+      "title_th": "การรับภาพ",
+      "rows": [
+        {
+          "value": "350,000 pixels: 1/3-inch CMOS, 752 × 480; 760,000 pixels: 1/2-inch CMOS, 928 × 828; 1.3 million pixels: 1/2-inch CMOS, 1280 × 1024",
+          "label_en": "Image elements / Processing resolution",
+          "label_th": "เซนเซอร์ภาพ / ความละเอียดการประมวลผล"
+        },
+        {
+          "value": "Real color or monochrome (FQ2-S1/S2: real color only; FQ2-CH: monochrome)",
+          "label_en": "Image processing method",
+          "label_th": "วิธีประมวลผลภาพ"
+        },
+        {
+          "value": "350,000 pixels: built-in lighting ON 1/250 to 1/50,000 s, OFF 1/1 to 1/50,000 s; 760,000 pixels: built-in lighting ON 1/250 to 1/60,000 s, OFF 1/20 to 1/4,155 s (color) / 1/1 to 1/4,155 s (monochrome); C-mount: 1/20 to 1/4,155 s (color) / 1/1 to 1/4,155 s (monochrome)",
+          "label_en": "Shutter",
+          "label_th": "ชัตเตอร์"
+        },
+        {
+          "value": "Horizontal only (350,000 pixels); horizontal and vertical (760,000 and 1.3 million pixels)",
+          "label_en": "Partial input",
+          "label_th": "การรับภาพบางส่วน"
+        },
+        {
+          "value": "Pulse, white (integrated sensors); none on C-mount",
+          "label_en": "Built-in lighting",
+          "label_th": "ไฟส่องสว่างในตัว"
+        },
+        {
+          "value": "7.5 to 240 mm (integrated sensors, tolerance ±10% max.); C-mount: depends on lens",
+          "label_en": "Field of view",
+          "label_th": "ขอบเขตการมองเห็น"
+        }
+      ]
+    },
+    {
+      "title_en": "Functions",
+      "title_th": "ฟังก์ชัน",
+      "rows": [
+        {
+          "value": "Shape Search III, Shape Search II, Search, Sensitive Search, Area, Color Data, Edge Position, Edge Pitch, Edge Width, Labeling",
+          "label_en": "Inspection items (FQ2-S1/S2/S3)",
+          "label_th": "รายการตรวจสอบ (FQ2-S1/S2/S3)"
+        },
+        {
+          "value": "Inspection items plus OCR, bar code, 2D code, 2D code (DPM) and model dictionary",
+          "label_en": "Inspection items (FQ2-S4)",
+          "label_th": "รายการตรวจสอบ (FQ2-S4)"
+        },
+        {
+          "value": "1 (FQ2-S1), 32 (other models)",
+          "label_en": "Number of simultaneous measurements",
+          "label_th": "จำนวนการวัดพร้อมกัน"
+        },
+        {
+          "value": "8 (FQ2-S1), 32 (other models); depends on settings due to memory",
+          "label_en": "Number of registered scenes",
+          "label_th": "จำนวนซีนที่บันทึกได้"
+        },
+        {
+          "value": "360° model position compensation, edge position compensation, linear correction",
+          "label_en": "Position compensation",
+          "label_th": "การชดเชยตำแหน่ง"
+        },
+        {
+          "value": "HDR, color gray filter, smoothing, dilate, erosion, median, edge extraction/enhancement, background suppression, polarizing filter (attachment), white balance (color models), brightness correction",
+          "label_en": "Image filters",
+          "label_th": "ฟิลเตอร์ภาพ"
+        },
+        {
+          "value": "In sensor: 1,000 measurement results; with Touch Finder: up to the capacity of the SD card",
+          "label_en": "Data logging",
+          "label_th": "การบันทึกข้อมูล"
+        }
+      ]
+    },
+    {
+      "title_en": "I/O and communication",
+      "title_th": "I/O และการสื่อสาร",
+      "rows": [
+        {
+          "value": "7 inputs (TRIG, IN0 to IN5); 3 outputs (BUSY, OR, ERROR, assignable)",
+          "label_en": "I/O signals",
+          "label_th": "สัญญาณ I/O"
+        },
+        {
+          "value": "100Base-TX/10Base-T",
+          "label_en": "Ethernet",
+          "label_th": "Ethernet"
+        },
+        {
+          "value": "Ethernet TCP no-protocol, Ethernet UDP no-protocol, Ethernet FINS/TCP no-protocol, EtherNet/IP, PLC Link, PROFINET",
+          "label_en": "Communications",
+          "label_th": "การสื่อสาร"
+        },
+        {
+          "value": "FQ-SDU1□ Sensor Data Unit: 11 inputs and 24 outputs (FQ2-S3/S4/CH)",
+          "label_en": "I/O expansion",
+          "label_th": "การขยาย I/O"
+        },
+        {
+          "value": "FQ-SDU2□ Sensor Data Unit: 8 inputs and 7 outputs (FQ2-S3/S4/CH)",
+          "label_en": "RS-232C",
+          "label_th": "RS-232C"
+        }
+      ]
+    },
+    {
+      "title_en": "Ratings and environment",
+      "title_th": "พิกัดและสภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "21.6 to 26.4 VDC (including ripple)",
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "2.4 A max. (integrated sensor); 0.3 A max. (C-mount)",
+          "label_en": "Current consumption",
+          "label_th": "กระแสสิ้นเปลือง"
+        },
+        {
+          "value": "Operating: 0 to 50 °C (350,000-pixel models), 0 to 40 °C (760,000-pixel models); Storage: -25 to 65 °C (with no icing or condensation)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "Operating and storage: 35% to 85% (with no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "10 to 150 Hz, single amplitude 0.35 mm, X/Y/Z directions, 8 min each, 10 times",
+          "label_en": "Vibration resistance (destruction)",
+          "label_th": "ทนการสั่นสะเทือน (ไม่เสียหาย)"
+        },
+        {
+          "value": "150 m/s², 3 times each in 6 directions",
+          "label_en": "Shock resistance (destruction)",
+          "label_th": "ทนแรงกระแทก (ไม่เสียหาย)"
+        },
+        {
+          "value": "IP67 (integrated sensor, except when polarizing filter attachment is mounted or connector cap is removed); IP40 (C-mount)",
+          "label_en": "Degree of protection (IEC 60529)",
+          "label_th": "ระดับการป้องกัน (IEC 60529)"
+        },
+        {
+          "value": "Narrow/standard view: approx. 160 g; wide view: approx. 150 g; C-mount: approx. 160 g without base, approx. 185 g with base",
+          "label_en": "Weight",
+          "label_th": "น้ำหนัก"
+        }
+      ]
+    },
+    {
+      "title_en": "Touch Finder (FQ2-D30)",
+      "title_th": "Touch Finder (FQ2-D30)",
+      "rows": [
+        {
+          "value": "32 max. (8 max. displayed on monitor)",
+          "label_en": "Number of connectable sensors",
+          "label_th": "จำนวนเซนเซอร์ที่เชื่อมต่อได้"
+        },
+        {
+          "value": "3.5-inch TFT color LCD, 320 × 240 pixels, resistive touch screen",
+          "label_en": "Display",
+          "label_th": "จอแสดงผล"
+        },
+        {
+          "value": "English, German, French, Italian, Spanish, Traditional Chinese, Simplified Chinese, Korean, Japanese",
+          "label_en": "Menu language",
+          "label_th": "ภาษาเมนู"
+        },
+        {
+          "value": "100BASE-TX/10BASE-T; SD card (SDHC-compliant, Class 4 or higher recommended)",
+          "label_en": "Interfaces",
+          "label_th": "อินเทอร์เฟซ"
+        },
+        {
+          "value": "21.6 to 26.4 VDC (including ripple), 0.2 A max.",
+          "label_en": "Power supply",
+          "label_th": "แหล่งจ่ายไฟ"
+        },
+        {
+          "value": "IP20; approx. 270 g",
+          "label_en": "Degree of protection / Weight",
+          "label_th": "ระดับการป้องกัน / น้ำหนัก"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Missing pill detection",
+      "title_th": "ตรวจเม็ดยาขาดหาย"
+    },
+    {
+      "image": "",
+      "title_en": "Misalignment and package insert detection",
+      "title_th": "ตรวจการวางเยื้องและเอกสารกำกับในกล่อง"
+    },
+    {
+      "image": "",
+      "title_en": "Hot-melt and tape detection",
+      "title_th": "ตรวจกาวร้อน (Hot-melt) และเทป"
+    },
+    {
+      "image": "",
+      "title_en": "Date verification (OCR)",
+      "title_th": "ตรวจสอบวันที่ (OCR)"
+    },
+    {
+      "image": "",
+      "title_en": "Bar code and 2D code reading",
+      "title_th": "อ่านบาร์โค้ดและโค้ด 2 มิติ"
+    },
+    {
+      "image": "",
+      "title_en": "Marking inspection inside vertical form-fill-seal machines",
+      "title_th": "ตรวจการมาร์กภายในเครื่องบรรจุแบบ Vertical Form-Fill-Seal"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/brochure/en/q193_fq2_series_smart_camera_flyer_en.pdf",
+  "model_prefixes": "FQ2-",
+  "sources": [
+    {
+      "label": "FQ2 Smart Camera catalog (Cat. No. Q193-E1-14)",
+      "url": "https://files.omron.eu/downloads/latest/brochure/en/q193_fq2_series_smart_camera_flyer_en.pdf"
+    },
+    {
+      "label": "FQ2 product page (Omron Europe)",
+      "url": "https://industrial.omron.eu/en/products/fq2"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "family_name": "FQ2 is correct: catalog p.2/p.14 calls it the successor of the previous FQ Series (FQ-S). FQ-CR1/FQ-CR2 code readers are sold in the same catalog but use prefix 'FQ-' and are NOT caught by 'FQ2-'.",
+    "source_files": [
+      {
+        "file": "q193_fq2_series_smart_camera_flyer_en.pdf",
+        "revision": "Cat. No. Q193-E1-14 (file named 'flyer' but is the full 32-page catalog)",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/q193_fq2_series_smart_camera_flyer_en.pdf",
+        "pages_used": "1-19 (features, lineup, ordering), 20-21 (accessories), 22 (system configuration), 23-24 (sensor ratings), 26 (Touch Finder, Sensor Data Units)"
+      },
+      {
+        "file": "industrial.omron.eu/en/products/fq2 (HTML)",
+        "revision": "",
+        "url": "https://industrial.omron.eu/en/products/fq2",
+        "pages_used": "download links only"
+      }
+    ],
+    "discontinued": "No discontinuation notice found for FQ2. Not checked per model.",
+    "doc_conflicts": [
+      "Newer catalog revisions exist (fa.omron.co.jp fq2_q193-e1_15_1, ia.omron.com fq2_q193-e1_15_3) but returned 403; data is from Q193-E1-14 and may differ from rev. 15.",
+      "Catalog p.18 lineup table notes communications for FQ2-CH differently (TCP no-protocol listed on a separate row from UDP/FINS/EtherNet/IP/PLC Link/PROFINET); text extraction of that table was garbled, so per-model communication support was not put in spec_groups.",
+      "Search results mention Touch Finder FQ2-D31 (AC/DC/battery); catalog Q193-E1-14 p.26 lists only FQ2-D30 (DC), though p.21 still lists AC adapters 'for AC/DC/battery model'."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (no applications paragraph in catalog; application examples from p.2-3 and p.12 put in application_items)",
+      "highlights[].image / application_items[].image"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "All-in-one smart camera with built-in image processor, lighting and lens...",
+        "why": "Built from catalog p.1 title and p.3-4 'All You Need in One Package'."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from catalog p.3-4, 12-13, 18-19, 22-23."
+      },
+      {
+        "field": "highlights",
+        "text": "All 6 titles and bodies",
+        "why": "Condensed from catalog p.4-5, 7, 9-11, 14 and 22. Titles chosen by editor."
+      },
+      {
+        "field": "key_specs 'Field of view 7.5 to 240 mm'",
+        "text": "7.5 to 240 mm (integrated sensors)",
+        "why": "Catalog p.12 states 'a lineup ranging from 7.5 mm up to 240 mm'; p.20 charts show other values (e.g. 970 mm long-distance at 760,000 px) as installation distances. Verify against charts."
+      },
+      {
+        "field": "spec_groups 'Image input' / 'Ratings and environment'",
+        "text": "Shutter, image elements, temperature, current per pixel class",
+        "why": "Catalog p.23-24 ratings tables were column-scrambled by pdftotext; values mapped to model columns by editor. Check shutter row and operating temperature split against PDF p.23-24; operating temperature for C-mount (1.3 MP) not read reliably, so not stated."
+      },
+      {
+        "field": "spec_groups 'Output type'",
+        "text": "NPN FQ2-S□0 / PNP FQ2-S□5, FQ2-CH10/15",
+        "why": "Pattern derived from ordering tables p.19 and model columns p.23-25."
+      },
+      {
+        "field": "symbols lost in PDF text extraction",
+        "text": "°, ×, ±, m/s²",
+        "why": "pdftotext output these as '?'; restored by editor."
+      },
+      {
+        "field": "application_items",
+        "text": "6 short titles",
+        "why": "Condensed from inspection examples on catalog p.2-3 and p.12."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles",
+        "why": "Grouping chosen by editor."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "fq2_q193-e1_15_3.pdf (FQ2 catalog rev. 15; 403 for scripts)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/fq2_q193-e1_15_3.pdf?id=3149"
+      },
+      {
+        "file": "fq2_q193-e1_15_1_csm1006918.pdf (FQ2 catalog rev. 15; 403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/fq2_q193-e1_15_1_csm1006918.pdf?id=3131"
+      }
+    ],
+    "variants": {
+      "included": "FQ2-S1/S2/S3/S4 sensors (NPN/PNP, color/monochrome -M, 760,000 px -08, 1.3 MP -13), FQ2-CH OCR sensors, Touch Finder FQ2-D30. All start with 'FQ2-'.",
+      "other_prefixes_used_in_system": "FQ-CR1/FQ-CR2 code readers, FQ-SDU Sensor Data Units, FQ-WN/WD/WU/VP cables, FQ-XL/XF/XPM/XT/AC accessories, 3Z4S-LE lenses, W4S1-05D hub, HMC-SD SD cards. Not caught by 'FQ2-'. Prefix not changed."
+    }
+  }
+}

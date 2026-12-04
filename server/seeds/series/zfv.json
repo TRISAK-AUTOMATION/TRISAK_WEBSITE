@@ -1,0 +1,331 @@
+{
+  "name": "ZFV",
+  "slug": "zfv",
+  "tagline": "Smart vision sensor with built-in colour LCD for Teach & Go set-up, in gray scale and colour versions.",
+  "tagline_th": "สมาร์ทวิชันเซนเซอร์พร้อมจอ LCD สีในตัว ตั้งค่าแบบ Teach & Go มีทั้งรุ่นขาวดำ (Gray Scale) และรุ่นสี",
+  "description": "ZFV is an image-processing system in a sensor format. An inspection is set up in a few steps with the 1.8-inch TFT colour LCD and menu keys on the amplifier unit, with no PC needed, and the screen shows live images during set-up and operation. Gray scale (ZFV-A□ amplifiers, ZFV-SR□ heads) and colour (ZFV-CA□ amplifiers, ZFV-SC□ heads) versions offer pattern, brightness, area, width, position, count and character tools, plus hue inspection on the colour version, with one tool selected at a time. Six sensor heads with focus adjustment cover fields of view from 5 mm to 150 mm, settings are stored for 8 banks, and up to five amplifier units can be snapped together, with a ZS-DSU data storage unit for logging. Omron Japan lists ZFV and ZFV-C as orders closed in March 2021.",
+  "description_th": "ZFV คือระบบประมวลผลภาพในรูปแบบเซนเซอร์ ตั้งค่างานตรวจสอบได้ในไม่กี่ขั้นตอนด้วยจอ TFT LCD สีขนาด 1.8 นิ้ว และปุ่มเมนูบนแอมพลิฟายเออร์ยูนิต ไม่ต้องต่อ PC และจอแสดงภาพสดทั้งระหว่างตั้งค่าและขณะทำงาน มีทั้งรุ่นขาวดำ (แอมพลิฟายเออร์ ZFV-A□ หัวเซนเซอร์ ZFV-SR□) และรุ่นสี (แอมพลิฟายเออร์ ZFV-CA□ หัวเซนเซอร์ ZFV-SC□) มีเครื่องมือตรวจสอบรูปแบบ (Pattern) ความสว่าง พื้นที่ ความกว้าง ตำแหน่ง การนับ และตัวอักษร ส่วนรุ่นสีเพิ่มการตรวจสอบเฉดสี (Hue) เลือกใช้ได้ครั้งละหนึ่งเครื่องมือ หัวเซนเซอร์ 6 แบบพร้อมฟังก์ชันปรับโฟกัสครอบคลุมขอบเขตภาพ 5 mm ถึง 150 mm เก็บค่าตั้งได้ 8 แบงก์ และต่อแอมพลิฟายเออร์ยูนิตแบบสแนปได้สูงสุด 5 ตัว พร้อมเพิ่มยูนิตเก็บข้อมูล ZS-DSU สำหรับบันทึกข้อมูล ทั้งนี้ Omron ญี่ปุ่นระบุว่า ZFV และ ZFV-C ปิดรับคำสั่งซื้อแล้วตั้งแต่เดือนมีนาคม 2021",
+  "key_specs": [
+    {
+      "value": "5 to 150 mm",
+      "label_en": "Field of view range (6 sensor heads)",
+      "label_th": "ขอบเขตภาพ (หัวเซนเซอร์ 6 แบบ)"
+    },
+    {
+      "value": "468 x 432",
+      "label_en": "Resolution (H x V) max.",
+      "label_th": "ความละเอียดสูงสุด (H x V)"
+    },
+    {
+      "value": "8 banks",
+      "label_en": "Stored configurations",
+      "label_th": "จำนวนชุดค่าตั้งที่เก็บได้"
+    },
+    {
+      "value": "1.8-inch TFT LCD",
+      "label_en": "Built-in colour monitor",
+      "label_th": "จอสีในตัว"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "body_en": "Parameters are set with a few buttons and the integrated colour LCD. Menus and icons guide set-up, and live images and results are shown during operation, with no external PC needed.",
+      "body_th": "ตั้งค่าพารามิเตอร์ด้วยปุ่มเพียงไม่กี่ปุ่มและจอ LCD สีในตัว มีเมนูและไอคอนนำทางการตั้งค่า และแสดงภาพสดพร้อมผลการตรวจสอบระหว่างทำงาน โดยไม่ต้องต่อ PC ภายนอก",
+      "title_en": "Teach & Go set-up",
+      "title_th": "ตั้งค่าแบบ Teach & Go"
+    },
+    {
+      "image": "",
+      "body_en": "Depending on the amplifier, up to 8 tools are available: pattern, brightness, area, width, position, count, character and, on the colour version, hue. One tool is selected at a time.",
+      "body_th": "มีเครื่องมือสูงสุด 8 แบบขึ้นอยู่กับรุ่นแอมพลิฟายเออร์ ได้แก่ Pattern ความสว่าง พื้นที่ ความกว้าง ตำแหน่ง การนับ ตัวอักษร และ Hue (เฉพาะรุ่นสี) เลือกใช้ได้ครั้งละหนึ่งเครื่องมือ",
+      "title_en": "One sensor, many tools",
+      "title_th": "เซนเซอร์ตัวเดียว ใช้ได้หลายงาน"
+    },
+    {
+      "image": "",
+      "body_en": "The colour version acquires a colour image and automatically selects the best of seven colour filters for contrast, so multi-coloured objects can be inspected without setting colour parameters.",
+      "body_th": "รุ่นสีรับภาพสีและเลือกฟิลเตอร์สีที่ให้คอนทราสต์ดีที่สุดจาก 7 แบบโดยอัตโนมัติ จึงตรวจสอบชิ้นงานหลายสีได้โดยไม่ต้องตั้งค่าพารามิเตอร์สีเอง",
+      "title_en": "Automatic colour filter",
+      "title_th": "ฟิลเตอร์สีอัตโนมัติ"
+    },
+    {
+      "image": "",
+      "body_en": "Up to five amplifier units snap together on a common bus for multiple inspections, and a ZS-DSU data storage unit can be added for logging images and data.",
+      "body_th": "ต่อแอมพลิฟายเออร์ยูนิตแบบสแนปบนบัสร่วมได้สูงสุด 5 ตัวเพื่อตรวจสอบหลายจุด และเพิ่มยูนิตเก็บข้อมูล ZS-DSU สำหรับบันทึกภาพและข้อมูลได้",
+      "title_en": "Scalable system",
+      "title_th": "ขยายระบบได้"
+    }
+  ],
+  "spec_groups": [
+    {
+      "rows": [
+        {
+          "value": "ZFV-SR10 / ZFV-SC10 (narrow view): 34 to 49 mm; ZFV-SR50: 38 to 194 mm; ZFV-SC50 (wide view): 31 to 187 mm; ZFV-SC90: 66 to 141 mm; ZFV-SC150: 114 to 226 mm (all variable)",
+          "label_en": "Setting distance",
+          "label_th": "ระยะติดตั้ง"
+        },
+        {
+          "value": "SR10 / SC10: 5 x 4.6 mm to 9 x 8.3 mm; SR50 / SC50: 10 x 9.2 mm to 50 x 46 mm; SC90: 50 x 46 mm to 90 x 83 mm; SC150: 90 x 83 mm to 150 x 138 mm (all variable)",
+          "label_en": "Sensing area (H x V)",
+          "label_th": "พื้นที่ตรวจจับ (H x V)"
+        },
+        {
+          "value": "Gray scale: 1/3-inch CCD, partial scan; Colour: 1/3-inch CCD",
+          "label_en": "Sensing element",
+          "label_th": "อุปกรณ์รับภาพ"
+        },
+        {
+          "value": "Gray scale: 1/1,000 to 1/4,000 s; Colour: 1/500 to 1/8,000 s (electronic shutter)",
+          "label_en": "Shutter time",
+          "label_th": "เวลาชัตเตอร์"
+        },
+        {
+          "value": "Pulse lighting; SR10 / SR50: eight red LEDs; SC10: eight white LEDs; SC50: thirty-six white LEDs",
+          "label_en": "Object lighting",
+          "label_th": "แสงส่องชิ้นงาน"
+        },
+        {
+          "value": "SC50: Yes; SC10: No",
+          "label_en": "External lighting interface",
+          "label_th": "อินเทอร์เฟซไฟส่องภายนอก"
+        },
+        {
+          "value": "IEC 60529, IP65",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "Prewired, standard cable length 2 m",
+          "label_en": "Connection method",
+          "label_th": "วิธีการต่อสาย"
+        }
+      ],
+      "title_en": "Sensor heads",
+      "title_th": "หัวเซนเซอร์"
+    },
+    {
+      "rows": [
+        {
+          "value": "Gray scale single function (ZFV-A10/A15): pattern, brightness; Gray scale standard (ZFV-A20/A25): pattern, brightness, area, width, position, count, characters; Colour (ZFV-CA40/CA45): pattern, brightness, area, width, position, count, colour inspection (hue)",
+          "label_en": "Inspection items",
+          "label_th": "รายการตรวจสอบ"
+        },
+        {
+          "value": "468 x 432 (H x V) max.",
+          "label_en": "Resolution",
+          "label_th": "ความละเอียด"
+        },
+        {
+          "value": "Gray scale, pattern/brightness: 4 ms (high-speed), 8 ms (standard), 12 ms (high-precision); other items at 128 x 128: 15 ms max. Colour image input cycle: 13 ms (standard), 8 ms (FAST), 5 ms (MAX)",
+          "label_en": "Response time / image input cycle",
+          "label_th": "เวลาตอบสนอง / รอบรับภาพ"
+        },
+        {
+          "value": "8 banks",
+          "label_en": "Bank selection",
+          "label_th": "การเลือกแบงก์"
+        },
+        {
+          "value": "TFT 1.8-inch LCD (557 x 234 dots)",
+          "label_en": "Image display",
+          "label_th": "จอแสดงภาพ"
+        },
+        {
+          "value": "Control output (OUTPUT), enable output (ENABLE), error output (ERROR); ZFV-CA40: NPN open collector, 30 VDC 50 mA max.; ZFV-CA45: PNP open collector, 50 mA max.",
+          "label_en": "Outputs",
+          "label_th": "เอาต์พุต"
+        },
+        {
+          "value": "Measurement trigger (TRIG), bank selection (BANK1 to BANK3), teaching (TEACH)",
+          "label_en": "Inputs",
+          "label_th": "อินพุต"
+        },
+        {
+          "value": "Colour models: USB 2.0 full-speed (12 Mbps) mini-B, RS-232C up to 115,200 bps",
+          "label_en": "Serial I/O",
+          "label_th": "พอร์ตสื่อสารอนุกรม"
+        },
+        {
+          "value": "20.4 to 26.4 VDC (including ripple)",
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "Gray scale: 600 mA max.; Colour: 800 mA max. (with sensor head connected)",
+          "label_en": "Current consumption",
+          "label_th": "กระแสไฟที่ใช้"
+        },
+        {
+          "value": "IEC 60529, IP20",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        }
+      ],
+      "title_en": "Amplifier units",
+      "title_th": "แอมพลิฟายเออร์ยูนิต"
+    },
+    {
+      "rows": [
+        {
+          "value": "Up to 5 ZFV amplifier units (15 units max. on ZS-DSU)",
+          "label_en": "Connected units",
+          "label_th": "จำนวนยูนิตที่ต่อได้"
+        },
+        {
+          "value": "Up to 128 images in series (NG images or all images)",
+          "label_en": "Image logging with ZS-DSU",
+          "label_th": "บันทึกภาพด้วย ZS-DSU"
+        },
+        {
+          "value": "ZFV-XC3B (3 m), ZFV-XC8B (8 m), ZFV-XC3BR (robot cable)",
+          "label_en": "Sensor head extension cables",
+          "label_th": "สายต่อขยายหัวเซนเซอร์"
+        }
+      ],
+      "title_en": "System",
+      "title_th": "ระบบ"
+    }
+  ],
+  "applications_en": "Printed symbol and pattern verification\nCap colour check\nLabel width inspection\nLot and date code verification",
+  "applications_th": "ตรวจสอบสัญลักษณ์และลวดลายที่พิมพ์\nตรวจสอบสีฝา\nตรวจสอบความกว้างฉลาก\nตรวจสอบรหัสล็อตและวันที่",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Printed symbol and pattern verification",
+      "title_th": "ตรวจสอบสัญลักษณ์และลวดลายที่พิมพ์"
+    },
+    {
+      "image": "",
+      "title_en": "Cap colour check",
+      "title_th": "ตรวจสอบสีฝา"
+    },
+    {
+      "image": "",
+      "title_en": "Label width inspection",
+      "title_th": "ตรวจสอบความกว้างฉลาก"
+    },
+    {
+      "image": "",
+      "title_en": "Lot and date code verification",
+      "title_th": "ตรวจสอบรหัสล็อตและวันที่"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/brochure/en/zfv_brochure_en.pdf",
+  "model_prefixes": "ZFV-",
+  "sources": [
+    {
+      "label": "ZFV Vision Sensor Brochure (KPP_ZFV_Colour_01_EN_INT)",
+      "url": "https://files.omron.eu/downloads/latest/brochure/en/zfv_brochure_en.pdf"
+    },
+    {
+      "label": "Omron Japan ZFV product page (orders closed March 2021)",
+      "url": "https://www.fa.omron.co.jp/products/family/1523/"
+    },
+    {
+      "label": "Omron Japan ZFV-C product page (orders closed March 2021)",
+      "url": "https://www.fa.omron.co.jp/products/family/1746/"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": true,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      {
+        "file": "zfv_brochure_en.pdf",
+        "revision": "KPP_ZFV_Colour_01_EN_INT (no date)",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/zfv_brochure_en.pdf",
+        "pages_used": "PDF p.2-4, 6-7 (features), p.8 (ordering, printed 8), p.9 (gray scale specs, printed 9), p.10 (colour specs, printed 10), p.11 (catalogue references); 12 pages"
+      },
+      {
+        "file": "fa.omron.co.jp site search for 'ZFV' (https://search.fa.omron.co.jp/OEJ/?q=ZFV)",
+        "revision": "read 2026-12-04",
+        "url": "https://search.fa.omron.co.jp/OEJ/?q=ZFV",
+        "pages_used": "Result list: ZFV (family 1523) and ZFV-C (family 1746) pages tagged '2021年03月 受注終了' (orders closed March 2021). The product pages themselves return 403 to scripts."
+      }
+    ],
+    "discontinued": "Omron Japan search index tags ZFV (family 1523) and ZFV-C (family 1746) as '2021年03月 受注終了' (orders closed March 2021); no recommended replacement shown. is_legacy set true. Separately, a fa.omron.co.jp closed-product notice (data_pdf/closed/2006057.pdf, 403) is indexed as discontinuing cables ZFV-XC3B / ZFV-XC8B / ZFV-XC3BR with replacements ZFV-XC3BV2 / ZFV-XC8BV2 / ZFV-XC3BRV2 (seen only in a search snippet, not read). The brochure still lists the old cable names. No discontinuation notice for ZFV found on omron.com or omron.eu.",
+    "doc_conflicts": [
+      "ZFV-SR50 setting distance: ordering table (p.8) says 38 to 194 mm; the setting-distance chart in the gray scale spec table (p.9) shows 31 mm to 187 mm. spec_groups uses the ordering table value for SR50; SC50 is 31 to 187 mm in both places.",
+      "Brochure p.11 calls the gray scale catalogue 'Z205-E2-02A-X (ZFC Gray Scale Series)' - 'ZFC' looks like a typo for ZFV.",
+      "Ordering table names the colour heads Narrow/Standard/Wide/Ultra-wide View, but the colour spec table calls ZFV-SC50 'Wide View'. Head type names left out of spec values.",
+      "Brochure p.7 says remote configuration software 'will be available later this year' - dated statement, not used."
+    ],
+    "empty_fields": [
+      "highlights[].image / application_items[].image",
+      "Gray scale amplifier output method ratings (value not readable in the PDF text for ZFV-A□; only NPN/PNP shown)",
+      "ZFV-SC90 / ZFV-SC150 head specs other than setting distance and sensing area (brochure gives only ordering data and says more colour heads are available)",
+      "Ambient temperature / humidity / weight (not in brochure)"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "Smart vision sensor with built-in colour LCD for Teach & Go set-up, in gray scale and colour versions.",
+        "why": "Built from brochure cover 'Easy vision - Teach & Go' and p.2 text."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from brochure p.2-10; last sentence from fa.omron.co.jp search index."
+      },
+      {
+        "field": "highlights body text",
+        "text": "All four bodies",
+        "why": "Condensed from brochure p.3, 4, 5, 6-7."
+      },
+      {
+        "field": "key_specs 'Field of view range 5 to 150 mm'",
+        "text": "5 to 150 mm",
+        "why": "Combined from head FOVs on p.7 (5-9, 10-50, 50-90, 90-150 mm)."
+      },
+      {
+        "field": "spec_groups merged rows",
+        "text": "Gray scale and colour values merged into one row per item; head values grouped per model",
+        "why": "Brochure has separate tables per series (p.9, p.10). Gray scale table text is misaligned in extraction; values were matched to labels by order. Check against PDF."
+      },
+      {
+        "field": "spec_groups symbols",
+        "text": "x in dimensions",
+        "why": "pdftotext dropped the multiplication sign; restored as 'x'."
+      },
+      {
+        "field": "spec_groups 'Outputs' / 'Inputs'",
+        "text": "Short signal names only",
+        "why": "Menu-switchable options (sync/continuous TRIG, still/moving TEACH) shortened."
+      },
+      {
+        "field": "applications_en / applications_th / application_items",
+        "text": "Four application titles",
+        "why": "Condensed from the tool examples on brochure p.4 (pattern, hue, width, character); the brochure has no applications list."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles Sensor heads / Amplifier units / System",
+        "why": "Grouping chosen by editor."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "fa.omron.co.jp ZFV / ZFV-C download pages (catalogue, manuals; 403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/products/family/1523/download/"
+      },
+      {
+        "file": "ZFV-C download catalogs page (403)",
+        "url": "https://www.fa.omron.co.jp/products/family/1746/download/catalogs/"
+      },
+      {
+        "file": "2006057.pdf (closed-product notice for ZFV extension cables; 403)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/closed/2006057.pdf"
+      },
+      {
+        "file": "ZFV-C datasheet CSM_ZFV-C_DS_E (ia.omron.com; 403, exact file name guessed and not confirmed)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/zfv-c_ds_e_1_2_csm1001936.pdf"
+      }
+    ],
+    "variants": {
+      "included": "Gray scale sets ZFV-R1010/R1015/R1020/R1025/R5010/R5015/R5020/R5025; heads ZFV-SR10, ZFV-SR50; amplifiers ZFV-A10/A15/A20/A25. Colour heads ZFV-SC10, ZFV-SC50, ZFV-SC90, ZFV-SC150; amplifiers ZFV-CA40/CA45. Cables ZFV-XC3B, ZFV-XC8B, ZFV-XC3BR. All start with 'ZFV-'.",
+      "other_prefixes_used_in_system": "Data storage units ZS-DSU11/ZS-DSU41, controller link unit ZS-XCN, panel-mounting adapters ZS-XPM1/ZS-XPM2 (brochure text shows 'ZS-XOM1', likely extraction error). Not caught by 'ZFV-'. Prefix not changed."
+    }
+  }
+}
