@@ -861,15 +861,23 @@
 .nav-drop__sub--grid > .nav-drop__list {
   max-height: min(70vh, 560px);
 }
-.nav-drop__groups {
+.nav-drop__sub--grid > .nav-drop__groups {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
   gap: 22px 28px;
   align-content: start;
-  width: 680px;
+  width: 680px; /* beats the 300px single-list submenu width */
   max-width: 100%;
   box-sizing: border-box;
   padding: 20px 22px 26px;
+}
+/* head + list share the row tracks of the columns beside them, so headings line up
+   and lists start on one line even when a heading wraps */
+.nav-drop__group {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+  row-gap: 8px;
 }
 .nav-drop__group ul {
   list-style: none;
@@ -881,7 +889,7 @@
   align-items: baseline;
   flex-wrap: wrap;
   gap: 2px 8px;
-  margin: 0 0 8px;
+  margin: 0;
 }
 .nav-drop__group-title {
   font-size: 14px;
