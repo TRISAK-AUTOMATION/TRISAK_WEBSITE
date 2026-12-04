@@ -3,7 +3,8 @@ import { Link, useParams } from "react-router-dom";
 import { api } from "../../api/client.js";
 import Breadcrumb from "../../components/Breadcrumb.jsx";
 import Reveal from "../../components/Reveal.jsx";
-import SeriesCard, { SeriesVisual } from "../../components/SeriesCard.jsx";
+import { SeriesVisual } from "../../components/SeriesCard.jsx";
+import SeriesRow from "../../components/SeriesRow.jsx";
 import { useLanguage } from "../../i18n/LanguageContext.jsx";
 import { GUIDE_BASE, fill, seriesHref, tk, tx, typeHref } from "../../utils/guide.js";
 
@@ -247,11 +248,7 @@ export default function SeriesGuide() {
             <h2 className="guide-section-title" id="guide-related-title">
               {fill(t("guide.related"), { type })}
             </h2>
-            <div className="guide-type__grid">
-              {s.related.map((r) => (
-                <SeriesCard series={r} key={r.id} />
-              ))}
-            </div>
+            <SeriesRow series={s.related} />
           </div>
         </section>
       )}

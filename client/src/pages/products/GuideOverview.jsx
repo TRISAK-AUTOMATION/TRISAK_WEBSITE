@@ -4,7 +4,7 @@ import { api } from "../../api/client.js";
 import Breadcrumb from "../../components/Breadcrumb.jsx";
 import HeroSlideshow from "../../components/HeroSlideshow.jsx";
 import Reveal from "../../components/Reveal.jsx";
-import SeriesCard from "../../components/SeriesCard.jsx";
+import SeriesRow from "../../components/SeriesRow.jsx";
 import { useLanguage } from "../../i18n/LanguageContext.jsx";
 import { GUIDE_BASE, cachedGuide, fill, loadGuide, seriesHref, tx, typeHref, typeName } from "../../utils/guide.js";
 import { TYPE_LANDINGS, lt } from "../../data/productLandings.js";
@@ -278,11 +278,7 @@ function SeriesByCategory({ series, subcategories, lang }) {
             .map((sub) => (
               <div className="guide-cat__sub" key={sub.key}>
                 {sub.label && <p className="guide-cat__label">{sub.label}</p>}
-                <div className="guide-type__grid">
-                  {sub.series.map((s) => (
-                    <SeriesCard series={s} key={s.id} />
-                  ))}
-                </div>
+                <SeriesRow series={sub.series} />
               </div>
             ))}
         </div>

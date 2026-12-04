@@ -137,11 +137,32 @@
   white-space: nowrap;
 }
 
+/* one row: 4 cards visible on desktop, the rest scroll left/right */
 .guide-type__grid {
+  --gap: clamp(16px, 2vw, 24px);
+  --cols: 4;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
-  gap: clamp(16px, 2vw, 24px);
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols));
+  gap: var(--gap);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
 }
+.guide-type__grid::-webkit-scrollbar { display: none; }
+.guide-type__grid > * { scroll-snap-align: start; }
+/* arrows reuse .latest-carousel__arrow look; sit in the page gutter on wide screens */
+.guide-row { position: relative; }
+.guide-row__arrow--prev { left: -68px; }
+.guide-row__arrow--next { right: -68px; }
+@media (max-width: 1440px) {
+  .guide-row__arrow--prev { left: -8px; }
+  .guide-row__arrow--next { right: -8px; }
+}
+@media (max-width: 1100px) { .guide-type__grid { --cols: 3; } }
+@media (max-width: 820px)  { .guide-type__grid { --cols: 2; } }
+@media (max-width: 560px)  { .guide-type__grid { --cols: 1.15; } }
 
 /* ---- series card ---- */
 .series-card {
