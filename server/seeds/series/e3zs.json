@@ -1,0 +1,315 @@
+{
+  "name": "E3ZS",
+  "slug": "e3zs",
+  "tagline": "Single-beam safety sensor that detects intrusions into hazardous areas and complies with international safety standards.",
+  "tagline_th": "เซนเซอร์นิรภัยลำแสงเดี่ยว ตรวจจับการล่วงล้ำเข้าพื้นที่อันตราย และเป็นไปตามมาตรฐานความปลอดภัยสากล",
+  "description": "The E3ZS is a Human Body Detection Sensor (Type 2) for production equipment. Connected to a G9SP Safety Controller it forms a Type 2 safety sensor (IEC 61496-1/-2, EN ISO 13849-1 PLc/Safety Category 2). The through-beam E3ZS-T81A senses opaque objects of 18 mm diameter or greater from 0.2 to 3 m.",
+  "description_th": "E3ZS คือเซนเซอร์ตรวจจับร่างกายมนุษย์ (Type 2) สำหรับเครื่องจักรในการผลิต เมื่อต่อกับ Safety Controller G9SP จะเป็นเซนเซอร์นิรภัย Type 2 (IEC 61496-1/-2, EN ISO 13849-1 PLc/Safety Category 2) รุ่น Through-beam E3ZS-T81A ตรวจจับวัตถุทึบแสงเส้นผ่านศูนย์กลาง 18 mm ขึ้นไป ที่ระยะ 0.2 ถึง 3 m",
+  "key_specs": [
+    {
+      "value": "0.2 to 3 m",
+      "label_en": "Sensing distance",
+      "label_th": "ระยะตรวจจับ"
+    },
+    {
+      "value": "Type 2",
+      "label_en": "ESPE/AOPD with G9SP (IEC 61496-1/-2)",
+      "label_th": "ESPE/AOPD เมื่อใช้กับ G9SP (IEC 61496-1/-2)"
+    },
+    {
+      "value": "PLc / Cat. 2",
+      "label_en": "EN ISO 13849-1 with G9SP",
+      "label_th": "EN ISO 13849-1 เมื่อใช้กับ G9SP"
+    },
+    {
+      "value": "1.0 ms",
+      "label_en": "Response time (stable light incident)",
+      "label_th": "เวลาตอบสนอง (สภาวะรับแสงคงที่)"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Type 2 safety sensor with G9SP",
+      "title_th": "เซนเซอร์นิรภัย Type 2 เมื่อใช้กับ G9SP",
+      "body_en": "Connect to a G9SP Safety Controller to create a Type 2 safety sensor. Used by itself, the E3ZS conforms to PLc/Safety Category 1 (EN ISO 13849-1).",
+      "body_th": "ต่อกับ Safety Controller G9SP เพื่อเป็นเซนเซอร์นิรภัย Type 2 หากใช้ตัวเดียวโดยลำพัง E3ZS เป็นไปตาม PLc/Safety Category 1 (EN ISO 13849-1)"
+    },
+    {
+      "image": "",
+      "title_en": "External test input",
+      "title_th": "อินพุตทดสอบจากภายนอก",
+      "body_en": "The test input turns the emitter ON/OFF from outside. Monitoring the test input and the output signal detects a number of E3ZS errors.",
+      "body_th": "อินพุตทดสอบใช้สั่งเปิด/ปิดตัวส่งแสงจากภายนอก การตรวจสอบสถานะอินพุตทดสอบร่วมกับสัญญาณเอาต์พุตช่วยตรวจพบความผิดปกติของ E3ZS ได้หลายแบบ"
+    },
+    {
+      "image": "",
+      "title_en": "Simple connection with accessories",
+      "title_th": "ต่อใช้งานง่ายด้วยอุปกรณ์เสริม",
+      "body_en": "Connects simply and easily using a wide range of accessories, such as the F39-CN3 Branch Connector and XS2 cables with connectors.",
+      "body_th": "ต่อใช้งานได้ง่ายด้วยอุปกรณ์เสริมหลากหลาย เช่น Branch Connector F39-CN3 และสาย XS2 พร้อมคอนเนกเตอร์"
+    },
+    {
+      "image": "",
+      "title_en": "Mutual interference prevention filter",
+      "title_th": "ฟิลเตอร์ป้องกันการรบกวนกันเอง",
+      "body_en": "The E39-E11 filter prevents mutual interference between 2 adjacent Emitter/Receivers; with the filter attached the maximum sensing distance is reduced to 1.5 m.",
+      "body_th": "ฟิลเตอร์ E39-E11 ป้องกันการรบกวนกันเองระหว่างชุดตัวส่ง/ตัวรับ 2 ชุดที่อยู่ติดกัน เมื่อติดฟิลเตอร์ ระยะตรวจจับสูงสุดลดลงเหลือ 1.5 m"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Sensing",
+      "title_th": "การตรวจจับ",
+      "rows": [
+        {
+          "value": "Through-beam",
+          "label_en": "Sensing method",
+          "label_th": "วิธีตรวจจับ"
+        },
+        {
+          "value": "0.2 to 3 m",
+          "label_en": "Sensing distance",
+          "label_th": "ระยะตรวจจับ"
+        },
+        {
+          "value": "Opaque object: 18 mm in diameter or greater",
+          "label_en": "Standard sensing object",
+          "label_th": "วัตถุตรวจจับมาตรฐาน"
+        },
+        {
+          "value": "6.7 mm dia. / 9 mm dia.",
+          "label_en": "Lens diameter",
+          "label_th": "เส้นผ่านศูนย์กลางเลนส์"
+        },
+        {
+          "value": "Red LED (660 nm)",
+          "label_en": "Light source",
+          "label_th": "แหล่งกำเนิดแสง"
+        },
+        {
+          "value": "±5° (at 3 m)",
+          "label_en": "Effective aperture angle (EAA)",
+          "label_th": "มุมรับแสงที่มีผล (EAA)"
+        },
+        {
+          "value": "1.0 ms",
+          "label_en": "Response time (stable light incident)",
+          "label_th": "เวลาตอบสนอง (สภาวะรับแสงคงที่)"
+        },
+        {
+          "value": "100 ms",
+          "label_en": "Startup waiting time",
+          "label_th": "เวลารอเริ่มทำงาน"
+        }
+      ]
+    },
+    {
+      "title_en": "Electrical",
+      "title_th": "ไฟฟ้า",
+      "rows": [
+        {
+          "value": "12 to 24 VDC ±10% (ripple p-p 10% max.)",
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "Emitter: 15 mA max., Receiver: 20 mA max.",
+          "label_en": "Current consumption (no load)",
+          "label_th": "กระแสสิ้นเปลือง (ไม่มีโหลด)"
+        },
+        {
+          "value": "PNP transistor output, load current 100 mA max.",
+          "label_en": "Control output (OSSD)",
+          "label_th": "เอาต์พุตควบคุม (OSSD)"
+        },
+        {
+          "value": "Light-ON",
+          "label_en": "Output operation mode",
+          "label_th": "โหมดการทำงานเอาต์พุต"
+        },
+        {
+          "value": "22.5 to 24 VDC: Emitter OFF; Open or 0 to 2.5 V: Emitter ON",
+          "label_en": "Test input voltage",
+          "label_th": "แรงดันอินพุตทดสอบ"
+        },
+        {
+          "value": "Power supply/output reverse connection protection, load short-circuit protection",
+          "label_en": "Protective circuits",
+          "label_th": "วงจรป้องกัน"
+        }
+      ]
+    },
+    {
+      "title_en": "Safety",
+      "title_th": "ความปลอดภัย",
+      "rows": [
+        {
+          "value": "IEC 60947-5-3 (PDDB), EN ISO 13849-1 (PLc/Safety Category 1)",
+          "label_en": "Applicable standards, sensor only",
+          "label_th": "มาตรฐาน เมื่อใช้เซนเซอร์ตัวเดียว"
+        },
+        {
+          "value": "IEC (EN) 61496-1 Type 2 ESPE, IEC (EN) 61496-2 Type 2 AOPD, EN ISO 13849-1 (PLc/Safety Category 2)",
+          "label_en": "Applicable standards, connected to G9SP",
+          "label_th": "มาตรฐาน เมื่อต่อกับ G9SP"
+        },
+        {
+          "value": "External test (light emission stop function by test input)",
+          "label_en": "Test function",
+          "label_th": "ฟังก์ชันทดสอบ"
+        },
+        {
+          "value": "100 m max.",
+          "label_en": "Total wiring length (L1 + L2)",
+          "label_th": "ความยาวสายรวม (L1 + L2)"
+        }
+      ]
+    },
+    {
+      "title_en": "Environment",
+      "title_th": "สภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "Operating: -10 to 55 °C, Storage: -10 to 70 °C (no icing or condensation)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "Operating: 35% to 85%, Storage: 35% to 95% (no icing or condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "Incandescent lamp: 3,000 lx max., Sunlight: 10,000 lx max. (on receiver surface)",
+          "label_en": "Ambient operating light intensity",
+          "label_th": "ความเข้มแสงแวดล้อมขณะใช้งาน"
+        },
+        {
+          "value": "IP67 (IEC)",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "10 to 55 Hz, 0.7 mm double amplitude, 50 min each; 10 to 55 Hz, 1.5 mm double amplitude, 2 h each (X, Y and Z)",
+          "label_en": "Vibration resistance",
+          "label_th": "ทนการสั่นสะเทือน"
+        },
+        {
+          "value": "100 m/s², 1,000 times; 500 m/s², 3 times each (X, Y and Z)",
+          "label_en": "Shock resistance",
+          "label_th": "ทนแรงกระแทก"
+        }
+      ]
+    },
+    {
+      "title_en": "Mechanical",
+      "title_th": "กลไก",
+      "rows": [
+        {
+          "value": "Pre-wired cable (2 m)",
+          "label_en": "Connection method",
+          "label_th": "วิธีการต่อสาย"
+        },
+        {
+          "value": "Polybutylene terephthalate (PBT)",
+          "label_en": "Case material",
+          "label_th": "วัสดุตัวเรือน"
+        },
+        {
+          "value": "Approx. 120 g (one set including 2 m cable)",
+          "label_en": "Weight (packed state)",
+          "label_th": "น้ำหนัก (รวมบรรจุภัณฑ์)"
+        },
+        {
+          "value": "Emitter: Emitting (orange); Receiver: Operation (orange), Stable (green)",
+          "label_en": "Indicators",
+          "label_th": "ไฟแสดงสถานะ"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Gaps in small-sized equipment\nGaps in small to medium-sized equipment",
+  "applications_th": "ช่องว่างอันตรายในเครื่องจักรขนาดเล็ก\nช่องว่างอันตรายในเครื่องจักรขนาดเล็กถึงขนาดกลาง",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Gaps in small-sized equipment",
+      "title_th": "ช่องว่างอันตรายในเครื่องจักรขนาดเล็ก"
+    },
+    {
+      "image": "",
+      "title_en": "Gaps in small to medium-sized equipment",
+      "title_th": "ช่องว่างอันตรายในเครื่องจักรขนาดเล็กถึงขนาดกลาง"
+    }
+  ],
+  "catalog_url": "https://assets.omron.com/m/04da02791f7b0ee3/original/E3ZS_Datasheet_en_201512_F26I-E-02_rev10_2-pdf.pdf",
+  "model_prefixes": "E3ZS-",
+  "sources": [
+    {
+      "label": "E3ZS Single-beam Safety Sensor datasheet, F26I-E-02 (12/15)",
+      "url": "https://assets.omron.com/m/04da02791f7b0ee3/original/E3ZS_Datasheet_en_201512_F26I-E-02_rev10_2-pdf.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "success",
+    "source_files": [
+      {
+        "file": "E3ZS_Datasheet_en_201512_F26I-E-02_rev10_2-pdf.pdf",
+        "revision": "F26I-E-02 (12/15)",
+        "url": "https://assets.omron.com/m/04da02791f7b0ee3/original/E3ZS_Datasheet_en_201512_F26I-E-02_rev10_2-pdf.pdf",
+        "pages_used": "1, 2, 3, 4, 6, 7, 8 (all 14 pages read)"
+      }
+    ],
+    "empty_fields": [
+      "highlights[].image",
+      "application_items[].image"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "Single-beam safety sensor that detects intrusions into hazardous areas and complies with international safety standards.",
+        "why": "Reworded from p.1 headline 'Detects Intrusions into Hazardous Areas with a Single Beam and Complies with International Safety Standards.'"
+      },
+      {
+        "field": "description",
+        "text": "Whole paragraph",
+        "why": "Combined from p.2 application text, p.1 feature heading and p.6 specification table."
+      },
+      {
+        "field": "highlights[].title_en / body_en",
+        "text": "Highlight titles and shortened bodies",
+        "why": "Titles written by editor; bodies condensed from p.1-p.3 text (G9SP Type 2, test input note, accessories, E39-E11 filter remark)."
+      },
+      {
+        "field": "applications_th",
+        "text": "'ช่องว่างอันตราย' (hazardous gaps)",
+        "why": "English is copied from p.2 headings 'For gaps in small-sized equipment' / 'For gaps in small to medium-sized equipment'; the Thai adds 'hazardous' from the body text on the same page."
+      },
+      {
+        "field": "spec_groups grouping",
+        "text": "Group titles Sensing/Electrical/Safety/Environment/Mechanical",
+        "why": "Grouping chosen by editor; values copied from p.6 specifications and p.7 connection notes (100 m wiring length)."
+      },
+      {
+        "field": "spec_groups vibration/shock values",
+        "text": "Both value pairs listed without assigning each to operating limit or malfunction",
+        "why": "p.6 text extraction does not show which value belongs to the Operating limit row and which to the Malfunction row. Verify against the PDF."
+      },
+      {
+        "field": "spec_groups vibration/shock",
+        "text": "operating-limit / malfunction labels removed",
+        "why": "main agent: PDF layout does not show which value belongs to which row; both values kept without assigning them"
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "e3zs_ds_e_5_1_csm1061082.pdf (newer CSM revision, may update specs)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/e3zs_ds_e_5_1_csm1061082.pdf"
+      }
+    ],
+    "models_not_covered": []
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "name": "E3Z",
+  "slug": "e3z",
+  "tagline": "The standard compact photoelectric sensor with built-in amplifier, with a track record of one million sold yearly.",
+  "tagline_th": "เซนเซอร์โฟโตอิเล็กทริกขนาดกะทัดรัดมีแอมพลิฟายเออร์ในตัว มาตรฐานที่มียอดขายหนึ่งล้านตัวต่อปี",
+  "description": "E3Z is a compact photoelectric sensor with built-in amplifier. It offers sensing distances of 30 m for Through-beam Models, 4 m for Retro-reflective Models and 1 m for Diffuse-reflective Models, an offset of less than ±2.5° between the mechanical and optical axis, and high stability with an algorithm that prevents interference from external light.",
+  "description_th": "E3Z คือเซนเซอร์โฟโตอิเล็กทริกขนาดกะทัดรัดที่มีแอมพลิฟายเออร์ในตัว ระยะตรวจจับ 30 m สำหรับรุ่น Through-beam, 4 m สำหรับรุ่น Retro-reflective และ 1 m สำหรับรุ่น Diffuse-reflective แกนกลไกและแกนแสงเหลื่อมกันไม่เกิน ±2.5° และทำงานเสถียรด้วยอัลกอริทึมที่ป้องกันการรบกวนจากแสงภายนอก",
+  "key_specs": [
+    {
+      "value": "30 m",
+      "label_en": "Sensing distance (Through-beam, E3Z-T62/T82)",
+      "label_th": "ระยะตรวจจับ (Through-beam, E3Z-T62/T82)"
+    },
+    {
+      "value": "4 m",
+      "label_en": "Sensing distance (Retro-reflective with MSR, E39-R1S)",
+      "label_th": "ระยะตรวจจับ (Retro-reflective แบบ MSR, ใช้ E39-R1S)"
+    },
+    {
+      "value": "1 m",
+      "label_en": "Sensing distance (Diffuse-reflective, E3Z-D62/D82)",
+      "label_th": "ระยะตรวจจับ (Diffuse-reflective, E3Z-D62/D82)"
+    },
+    {
+      "value": "IP67",
+      "label_en": "Degree of protection (IEC)",
+      "label_th": "ระดับการป้องกัน (IEC)"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Long sensing distance",
+      "title_th": "ระยะตรวจจับไกล",
+      "body_en": "30 m for Through-beam Models, 4 m for Retro-reflective Models and 1 m for Diffuse-reflective Models.",
+      "body_th": "30 m สำหรับรุ่น Through-beam, 4 m สำหรับรุ่น Retro-reflective และ 1 m สำหรับรุ่น Diffuse-reflective"
+    },
+    {
+      "image": "",
+      "title_en": "Optical axis matched to mechanical axis",
+      "title_th": "แกนแสงตรงกับแกนกลไก",
+      "body_en": "The offset between the optical axis and the mechanical axis is kept within ±2.5°, so the optical axis can be set simply by mounting the Sensor according to the mechanical axis.",
+      "body_th": "แกนแสงและแกนกลไกเหลื่อมกันไม่เกิน ±2.5° จึงตั้งแนวแกนแสงได้ง่ายเพียงติดตั้งเซนเซอร์ตามแกนกลไก"
+    },
+    {
+      "image": "",
+      "title_en": "Low-temperature operation",
+      "title_th": "ทำงานได้ในอุณหภูมิต่ำ",
+      "body_en": "Ambient operating range from -40 to 55 °C (main models with connectors), with Sensor I/O Connectors with PUR cables for cold environments.",
+      "body_th": "ช่วงอุณหภูมิใช้งาน -40 ถึง 55 °C (รุ่นหลักแบบคอนเนกเตอร์) พร้อมคอนเนกเตอร์ Sensor I/O สาย PUR สำหรับสภาพแวดล้อมเย็นจัด"
+    },
+    {
+      "image": "",
+      "title_en": "Protection against incorrect wiring",
+      "title_th": "ป้องกันการต่อสายผิด",
+      "body_en": "Output reverse polarity protection: a diode against reverse polarity is added to the output line.",
+      "body_th": "มีวงจรป้องกันขั้วกลับที่เอาต์พุต โดยเพิ่มไดโอดป้องกันขั้วกลับที่สายเอาต์พุต"
+    },
+    {
+      "image": "",
+      "title_en": "Mutual interference prevention",
+      "title_th": "ป้องกันการรบกวนกันเอง",
+      "body_en": "Reflective Models include mutual interference prevention (up to 2 sensors). A separately sold filter is available for red-light Through-beam Models with a 10 m sensing distance.",
+      "body_th": "รุ่น Reflective มีฟังก์ชันป้องกันการรบกวนกันเอง (สูงสุด 2 ตัว) และมีฟิลเตอร์จำหน่ายแยกสำหรับรุ่น Through-beam แสงสีแดงระยะ 10 m"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Sensing",
+      "title_th": "การตรวจจับ",
+      "rows": [
+        {
+          "value": "15 m (E3Z-T61/T66/T81/T86), 30 m (E3Z-T62/T67/T82/T87), 10 m (E3Z-T61A/T66A/T81A/T86A)",
+          "label_en": "Sensing distance, Through-beam",
+          "label_th": "ระยะตรวจจับ Through-beam"
+        },
+        {
+          "value": "4 m (100 mm) with E39-R1S, 3 m (100 mm) with E39-R1",
+          "label_en": "Sensing distance, Retro-reflective with MSR",
+          "label_th": "ระยะตรวจจับ Retro-reflective แบบ MSR"
+        },
+        {
+          "value": "100 mm (E3Z-D61/D66/D81/D86), 1 m (E3Z-D62/D67/D82/D87)",
+          "label_en": "Sensing distance, Diffuse-reflective",
+          "label_th": "ระยะตรวจจับ Diffuse-reflective"
+        },
+        {
+          "value": "90 ± 30 mm (E3Z-L61/L66/L81/L86)",
+          "label_en": "Sensing distance, Narrow-beam",
+          "label_th": "ระยะตรวจจับ Narrow-beam"
+        },
+        {
+          "value": "Infrared LED (870 nm), Red LED (660 nm) or Red LED (650 nm), depending on model",
+          "label_en": "Light source",
+          "label_th": "แหล่งกำเนิดแสง"
+        },
+        {
+          "value": "1 ms max. (E3Z-T62/T67/T82/T87: 2 ms max.)",
+          "label_en": "Response time (operate or reset)",
+          "label_th": "เวลาตอบสนอง (ทำงานหรือรีเซ็ต)"
+        },
+        {
+          "value": "One-turn adjuster",
+          "label_en": "Sensitivity adjustment",
+          "label_th": "การปรับความไว"
+        }
+      ]
+    },
+    {
+      "title_en": "Electrical",
+      "title_th": "ไฟฟ้า",
+      "rows": [
+        {
+          "value": "12 to 24 VDC ±10%, ripple (p-p) 10% max.",
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "Open collector (NPN/PNP depending on model), Light-ON/Dark-ON selectable",
+          "label_en": "Control output",
+          "label_th": "เอาต์พุตควบคุม"
+        },
+        {
+          "value": "26.4 VDC max., 100 mA max.",
+          "label_en": "Load power supply voltage / load current",
+          "label_th": "แรงดันโหลด / กระแสโหลด"
+        },
+        {
+          "value": "Through-beam: 35 mA max. (Emitter 15 mA max., Receiver 20 mA max.); Reflective: 30 mA max.",
+          "label_en": "Current consumption",
+          "label_th": "กระแสสิ้นเปลือง"
+        },
+        {
+          "value": "Reversed power supply polarity, output short-circuit, reversed output polarity (Reflective models also mutual interference prevention)",
+          "label_en": "Protection circuits",
+          "label_th": "วงจรป้องกัน"
+        }
+      ]
+    },
+    {
+      "title_en": "Environment",
+      "title_th": "สภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "Operating: -25 to 55 °C, some connector models -40 to 55 °C; Storage: -40 to 70 °C (no icing or condensation)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "Operating: 35% to 85%, Storage: 35% to 95% (no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "Incandescent lamp: 3,000 lx max., Sunlight: 10,000 lx max.",
+          "label_en": "Ambient illumination (receiver side)",
+          "label_th": "แสงแวดล้อม (ด้านตัวรับ)"
+        },
+        {
+          "value": "IEC IP67",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "10 to 55 Hz, 1.5 mm double amplitude, 2 hours each in X, Y and Z",
+          "label_en": "Vibration resistance (destruction)",
+          "label_th": "ทนการสั่นสะเทือน (ขีดจำกัดเสียหาย)"
+        },
+        {
+          "value": "500 m/s² 3 times each in X, Y and Z",
+          "label_en": "Shock resistance (destruction)",
+          "label_th": "ทนแรงกระแทก (ขีดจำกัดเสียหาย)"
+        }
+      ]
+    },
+    {
+      "title_en": "Mechanical",
+      "title_th": "กลไก",
+      "rows": [
+        {
+          "value": "Pre-wired cable (2 m, 0.5 m), M8 connector",
+          "label_en": "Connection method",
+          "label_th": "วิธีการต่อสาย"
+        },
+        {
+          "value": "PBT (polybutylene terephthalate)",
+          "label_en": "Case material",
+          "label_th": "วัสดุตัวเรือน"
+        },
+        {
+          "value": "Operation indicator (orange), Stability indicator (green); Through-beam Emitter: power indicator (red)",
+          "label_en": "Indicators",
+          "label_th": "ไฟแสดงสถานะ"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Cold-storage warehouses\nClear plastic bottle detection\nTransparent glass detection\nOil-exposed locations",
+  "applications_th": "คลังสินค้าห้องเย็น\nตรวจจับขวดพลาสติกใส\nตรวจจับกระจกใส\nพื้นที่ที่สัมผัสน้ำมัน",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Cold-storage warehouses",
+      "title_th": "คลังสินค้าห้องเย็น"
+    },
+    {
+      "image": "",
+      "title_en": "Clear plastic bottle detection",
+      "title_th": "ตรวจจับขวดพลาสติกใส"
+    },
+    {
+      "image": "",
+      "title_en": "Transparent glass detection",
+      "title_th": "ตรวจจับกระจกใส"
+    },
+    {
+      "image": "",
+      "title_en": "Oil-exposed locations",
+      "title_th": "พื้นที่ที่สัมผัสน้ำมัน"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/e3z_compact_photoelectric_sensor_with_built-in_amplifier_datasheet_en.pdf",
+  "model_prefixes": "E3Z-",
+  "sources": [
+    {
+      "label": "E3Z Compact Photoelectric Sensor with Built-in Amplifier datasheet, CSM_E3Z_DS_E_18_10",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/e3z_compact_photoelectric_sensor_with_built-in_amplifier_datasheet_en.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "success",
+    "source_files": [
+      {
+        "file": "e3z_compact_photoelectric_sensor_with_built-in_amplifier_datasheet_en.pdf",
+        "revision": "CSM_E3Z_DS_E_18_10",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/e3z_compact_photoelectric_sensor_with_built-in_amplifier_datasheet_en.pdf",
+        "pages_used": "1, 2, 3, 5, 7"
+      },
+      {
+        "file": "E3ZS_Datasheet_en_201512_F26I-E-02_rev10_2-pdf.pdf",
+        "revision": "F26I-E-02 (12/15)",
+        "url": "https://assets.omron.com/m/04da02791f7b0ee3/original/E3ZS_Datasheet_en_201512_F26I-E-02_rev10_2-pdf.pdf",
+        "pages_used": "1 (used only for the E3ZS decision)"
+      }
+    ],
+    "empty_fields": [
+      "highlights[].image",
+      "application_items[].image"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "The standard compact photoelectric sensor with built-in amplifier, with a track record of one million sold yearly.",
+        "why": "Reworded from the p.1 headline 'The Standard for Photoelectric Sensors with a Secure Track Record of One Million Sold Yearly.'"
+      },
+      {
+        "field": "description",
+        "text": "Whole paragraph",
+        "why": "Summarized from the three p.1 feature bullets."
+      },
+      {
+        "field": "applications_en / application_items",
+        "text": "Cold-storage warehouses; Clear plastic bottle detection; Transparent glass detection; Oil-exposed locations",
+        "why": "Datasheet has no applications list. Derived from p.1 'Applications in Cold-storage Warehouses' and model families on p.2-3 (E3Z-B for clear plastic bottles, E3Z-L63/L68 for transparent glasses, oil-resistive E3Z-@K models)."
+      },
+      {
+        "field": "highlights[].title_en",
+        "text": "Short highlight titles",
+        "why": "Shortened from p.1 feature headings; bodies copied from p.1 text."
+      },
+      {
+        "field": "spec_groups 'Light source'",
+        "text": "Infrared LED (870 nm), Red LED (660 nm) or Red LED (650 nm), depending on model",
+        "why": "Values are from p.5, but the PDF text layout scrambles the column-to-model mapping, so per-model light source is not stated."
+      },
+      {
+        "field": "key_specs / spec_groups grouping and labels",
+        "text": "Group titles Sensing/Electrical/Environment/Mechanical",
+        "why": "Grouping chosen by editor; values copied from p.5 table and p.7 'Common' table."
+      },
+      {
+        "field": "spec_groups Narrow-beam sensing distance",
+        "text": "90 ± 30 mm",
+        "why": "p.5 text extraction shows 90 + 30 mm; the ± sign is read as a likely font-glyph loss, so verify against the PDF."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "e3zs_ds_e_5_1_csm1061082.pdf",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/e3zs_ds_e_5_1_csm1061082.pdf"
+      }
+    ],
+    "e3zg_e3zs": {
+      "decision": "separate_series",
+      "evidence": "E3ZS: own datasheet titled 'Single-beam Safety Sensor ... E3ZS' (F26I-E-02, E3ZS_Datasheet_en_201512_F26I-E-02_rev10_2-pdf.pdf, page 1), and the E3Z datasheet CSM_E3Z_DS_E_18_10 does not list E3ZS anywhere. E3ZG: not_found — no E3ZG model appears in CSM_E3Z_DS_E_18_10 or any official Omron document found (the E3Z datasheet only lists slit-type 'E3Z-G61/G62/G81/G82 ... Refer to E3Z-G.', page 2, which is the separate E3Z-G grooved-type family, not E3ZG-R61/T61/T61A)."
+    }
+  }
+}
