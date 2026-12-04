@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import Reveal from "./Reveal.jsx";
+import HomeClosing from "./HomeClosing.jsx";
 import { Icon } from "./WhyTrisak.jsx";
 
 /** Counts up to `to` the first time it scrolls into view (instant with reduced motion). */
@@ -268,23 +269,21 @@ function Chevron({ dir }) {
 }
 
 /** Partners + call to action as one closing band. */
+// The same blue closing card as Home and Automation Solution, with the
+// partner brands as white marks under the text.
 export function ClosingSection({ eyebrow, title, sub, logos, contactLabel, productsLabel }) {
   return (
-    <section className="closing">
-      <Reveal className="container closing__inner">
-        <span className="story__eyebrow">{eyebrow}</span>
-        <h2 className="closing__title">{title}</h2>
-        <p className="closing__sub">{sub}</p>
-        <div className="closing__logos">{logos}</div>
-        <div className="closing__actions">
-          <Link to="/contacts" className="btn btn-primary">
-            {contactLabel} <span className="btn-arrow">→</span>
-          </Link>
-          <Link to="/products" className="btn">
-            {productsLabel}
-          </Link>
-        </div>
-      </Reveal>
-    </section>
+    <HomeClosing
+      id="history-closing-title"
+      eyebrow={eyebrow}
+      title={title}
+      labels={{ sub }}
+      actions={[
+        { to: "/contacts", label: contactLabel, primary: true },
+        { to: "/products", label: productsLabel },
+      ]}
+    >
+      <div className="home-closing__logos">{logos}</div>
+    </HomeClosing>
   );
 }

@@ -9,11 +9,19 @@ import { Link } from "react-router-dom";
  * line drawing of a control system (HMI, SCADA, PLC, drive, motor on one
  * network), the same technical-drawing language as the rest of Home.
  *
- * title: [line1, line2] (admin-editable on Home); labels: home.closing
+ * title: [line1, line2] (admin-editable on Home); labels: home.closing.
+ * Other pages close with the same card: `actions` replaces the two buttons
+ * ([{ to, label, primary }]), `id` names the heading, `eyebrow` is a small
+ * line above it and `children` (e.g. brand logos) go under the text.
  */
-export default function HomeClosing({ title, labels }) {
+export default function HomeClosing({ title, labels, actions, id = "home-closing-title", eyebrow, children }) {
+  const buttons = actions || [
+    { to: "/contacts?interest=products", label: labels.quote, primary: true },
+    { to: "/contacts", label: labels.contact },
+  ];
+  const lines = Array.isArray(title) ? title.filter(Boolean) : [title];
   return (
-    <section className="home-closing" aria-labelledby="home-closing-title">
+    <section className="home-closing" aria-labelledby={id}>
       <div className="container">
         <div className="home-closing__card">
           <span className="home-closing__drawing" aria-hidden="true" />
@@ -21,21 +29,25 @@ export default function HomeClosing({ title, labels }) {
 
           <div className="home-closing__main">
             <div className="home-closing__text">
-              <h2 id="home-closing-title">
-                {title[0]}
-                <br />
-                {title[1]}
+              {eyebrow && <span className="home-closing__eyebrow">{eyebrow}</span>}
+              <h2 id={id}>
+                {lines.map((line, i) => (
+                  <span key={i}>
+                    {i > 0 && <br />}
+                    {line}
+                  </span>
+                ))}
               </h2>
               <p>{labels.sub}</p>
+              {children}
             </div>
             <div className="home-closing__actions">
-              <Link to="/contacts?interest=products" className="home-closing__btn home-closing__btn--primary">
-                {labels.quote}
-                <span aria-hidden="true">→</span>
-              </Link>
-              <Link to="/contacts" className="home-closing__btn">
-                {labels.contact}
-              </Link>
+              {buttons.map((b) => (
+                <Link key={b.to} to={b.to} className={`home-closing__btn${b.primary ? " home-closing__btn--primary" : ""}`}>
+                  {b.label}
+                  {b.primary && <span aria-hidden="true">→</span>}
+                </Link>
+              ))}
             </div>
           </div>
         </div>
