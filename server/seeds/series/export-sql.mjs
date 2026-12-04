@@ -1,0 +1,25 @@
+// Export the guide series rows (and their product links) as re-runnable SQL.
+// Run from server/: node seeds/series/export-sql.mjs > seeds/series/series-backup.sql
+import pg from "pg";
+import pool from "../../src/config/db.js";
+
+const IDS = [11, 15, 18, 19, 20, 21, 22, 23, 24, 25];
+const lit = (v) => (v === null || v === undefined ? "NULL"
+  : typeof v === "object" && !(v instanceof Date) ? pg.escapeLiteral(JSON.stringify(v)) + "::jsonb"
+  : v instanceof Date ? pg.escapeLiteral(v.toISOString())
+  : typeof v === "boolean" || typeof v === "number" ? String(v) : pg.escapeLiteral(String(v)));
+
+const { rows } = await pool.query("SELECT * FROM series WHERE id = ANY($1) ORDER BY id", [IDS]);
+const out = ["-- series rows " + IDS.join(", ") + " exported " + new Date().toISOString(), "BEGIN;"];
+for (const r of rows) {
+  const cols = Object.keys(r);
+  out.push(`INSERT INTO series (${cols.join(", ")})\nVALUES (${cols.map((c) => lit(r[c])).join(", ")})\n` +
+    `ON CONFLICT (id) DO UPDATE SET ${cols.filter((c) => c !== "id").map((c) => `${c} = EXCLUDED.${c}`).join(", ")};`);
+}
+out.push("SELECT setval(pg_get_serial_sequence('series', 'id'), GREATEST((SELECT max(id) FROM series), 1));");
+const { rows: links } = await pool.query(
+  "SELECT series_id, array_agg(id ORDER BY id) ids FROM products WHERE series_id = ANY($1) GROUP BY series_id", [IDS]);
+for (const l of links) out.push(`UPDATE products SET series_id = ${l.series_id} WHERE id IN (${l.ids.join(", ")}) AND series_id IS NULL;`);
+out.push("COMMIT;");
+console.log(out.join("\n\n"));
+await pool.end();
