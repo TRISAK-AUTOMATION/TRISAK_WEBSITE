@@ -457,7 +457,7 @@ export default function AdminProductForm({ productId, onClose, onSaved } = {}) {
           )}
 
           <p className="admin-list-table__muted">
-            Same value as the Item Status column in Excel (Active = Available, Discontinued = Discontinued). A
+            Same value as the Item Status column in Excel (Active = Active, Discontinued = Discontinued). A
             Discontinued product with a replacement product selected shows as Replacement Available. An Excel import
             with a valid Item Status overwrites it; it never changes the replacement product.
           </p>

@@ -1,7 +1,7 @@
 import { useLanguage } from "../i18n/LanguageContext.jsx";
 import { availabilityLabel } from "../utils/productAvailability.js";
 
-// Clear status label for every product (Available, Discontinued,
+// Clear status label for every product (Active, Discontinued,
 // Replacement Available).
 export default function AvailabilityBadge({ status }) {
   const { t } = useLanguage();
