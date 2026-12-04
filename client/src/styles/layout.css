@@ -863,10 +863,10 @@
 }
 .nav-drop__sub--grid > .nav-drop__groups {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  grid-template-columns: repeat(var(--cols, 3), minmax(0, 220px)); /* as many columns as groups (max 3), so the panel fits them */
   gap: 22px 28px;
   align-content: start;
-  width: 680px; /* beats the 300px single-list submenu width */
+  width: max-content; /* beats the 300px single-list submenu width */
   max-width: 100%;
   box-sizing: border-box;
   padding: 20px 22px 26px;
@@ -877,6 +877,7 @@
   display: grid;
   grid-row: span 2;
   grid-template-rows: subgrid;
+  grid-template-columns: minmax(0, 1fr); /* let a long heading shrink (ellipsis) instead of overflowing the column */
   row-gap: 8px;
 }
 .nav-drop__group ul {
@@ -887,16 +888,22 @@
 .nav-drop__group-head {
   display: flex;
   align-items: baseline;
-  flex-wrap: wrap;
-  gap: 2px 8px;
+  flex-wrap: nowrap; /* heading + "View all" on one line */
+  gap: 8px;
   margin: 0;
 }
 .nav-drop__group-title {
   font-size: 14px;
   font-weight: 600;
   color: #0b1640;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 .nav-drop__group-all {
+  flex-shrink: 0;
+  white-space: nowrap;
   font-size: 12px;
   color: #0d2997;
 }

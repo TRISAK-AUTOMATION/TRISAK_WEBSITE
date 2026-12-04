@@ -147,12 +147,12 @@ function ScrollArrows({ listRef }) {
 }
 
 // grid: grouped columns (Products categories) instead of a single list
-function SubList({ children, grid }) {
+function SubList({ children, grid, cols }) {
   const listRef = useRef(null);
   const List = grid ? "div" : "ul";
   return (
     <div className={`nav-drop__sub${grid ? " nav-drop__sub--grid" : ""}`}>
-      <List className={`nav-drop__list${grid ? " nav-drop__groups" : ""}`} ref={listRef}>
+      <List className={`nav-drop__list${grid ? " nav-drop__groups" : ""}`} ref={listRef} style={cols ? { "--cols": cols } : undefined}>
         {children}
       </List>
       <ScrollArrows listRef={listRef} />
@@ -215,11 +215,11 @@ function NavDropdown({ label, to, items, mega, viewAll }) {
                   )}
                 </Link>
                 {it.groups?.length > 0 && (
-                  <SubList grid>
+                  <SubList grid cols={Math.min(it.groups.length, 3)}>
                     {it.groups.map((g) => (
                       <div className="nav-drop__group" key={g.id}>
                         <p className="nav-drop__group-head">
-                          <span className="nav-drop__group-title">{g.title}</span>
+                          <span className="nav-drop__group-title" title={g.title}>{g.title}</span>
                           <Link to={g.to} className="nav-drop__group-all" onClick={pick}>
                             {viewAll}
                           </Link>
