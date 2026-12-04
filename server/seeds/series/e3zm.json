@@ -1,0 +1,197 @@
+{
+  "name": "E3ZM",
+  "slug": "e3zm",
+  "tagline": "Photoelectric sensor in compact stainless steel housing.",
+  "tagline_th": "เซนเซอร์โฟโตอิเล็กทริกในตัวเรือนสเตนเลสขนาดกะทัดรัด",
+  "description": "The E3ZM has a compact SUS316L housing with IP67 and IP69K protection and detergent resistance certified by Henkel-Ecolab, for food and beverage lines that are cleaned often. The family covers through-beam, retro-reflective (MSR), diffuse-reflective and BGS models, plus the oil-resistant E3ZM-C for automotive and machine-tool use, the E3ZM-B for transparent PET bottles and the E3ZM-V color mark sensor.",
+  "description_th": "E3ZM มีตัวเรือน SUS316L ขนาดกะทัดรัด ป้องกันระดับ IP67 และ IP69K และทนสารทำความสะอาดโดยผ่านการรับรองจาก Henkel-Ecolab เหมาะกับไลน์อาหารและเครื่องดื่มที่ล้างทำความสะอาดบ่อย ในตระกูลมีรุ่น Through-beam, Retro-reflective (MSR), Diffuse-reflective และ BGS รวมถึง E3ZM-C ทนน้ำมันสำหรับงานยานยนต์และเครื่องมือกล, E3ZM-B สำหรับตรวจจับขวด PET ใส และ E3ZM-V เซนเซอร์ตรวจจับมาร์คสี",
+  "key_specs": [
+    {
+      "value": "SUS316L",
+      "label_en": "Housing material",
+      "label_th": "วัสดุตัวเรือน"
+    },
+    {
+      "value": "IP67 / IP69K",
+      "label_en": "Degree of protection (IEC / DIN 40050-9)",
+      "label_th": "ระดับการป้องกัน (IEC / DIN 40050-9)"
+    },
+    {
+      "value": "20 m",
+      "label_en": "Max. sensing distance (E3ZM-CT□2B through-beam)",
+      "label_th": "ระยะตรวจจับสูงสุด (E3ZM-CT□2B แบบ Through-beam)"
+    },
+    {
+      "value": "10 to 30 VDC",
+      "label_en": "Power supply voltage",
+      "label_th": "แรงดันไฟเลี้ยง"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "SUS316L housing, IP69K",
+      "title_th": "ตัวเรือน SUS316L ระดับ IP69K",
+      "body_en": "Compact SUS316L housing with watertight construction rated IEC IP67 and DIN 40050-9 IP69K for high-pressure, high-temperature washdown.",
+      "body_th": "ตัวเรือน SUS316L ขนาดกะทัดรัด โครงสร้างกันน้ำระดับ IEC IP67 และ DIN 40050-9 IP69K ทนการล้างด้วยน้ำแรงดันสูงอุณหภูมิสูง"
+    },
+    {
+      "image": "",
+      "title_en": "Detergent resistance tested",
+      "title_th": "ผ่านการทดสอบความทนสารทำความสะอาด",
+      "body_en": "Detergent and chemical resistance certified by Henkel-Ecolab, tested for 240 h with agents such as sodium hydroxide, phosphoric acid and hydrogen peroxide.",
+      "body_th": "ความทนสารทำความสะอาดและสารเคมีผ่านการรับรองจาก Henkel-Ecolab ทดสอบนาน 240 ชม. กับสาร เช่น โซเดียมไฮดรอกไซด์ กรดฟอสฟอริก และไฮโดรเจนเปอร์ออกไซด์"
+    },
+    {
+      "image": "",
+      "title_en": "Oil-resistant E3ZM-C",
+      "title_th": "E3ZM-C ทนน้ำมัน",
+      "body_en": "The E3ZM-C has IP67 protection with oil resistance to OMRON in-house standard, and the E3ZM-CT□2B uses a bright orange spot visible 1 m away with a 20 m sensing distance.",
+      "body_th": "E3ZM-C ป้องกันระดับ IP67 พร้อมความทนน้ำมันตามมาตรฐานภายในของ OMRON และรุ่น E3ZM-CT□2B ใช้แสงสีส้มสว่างที่มองเห็นจุดได้ไกล 1 m ระยะตรวจจับ 20 m"
+    },
+    {
+      "image": "",
+      "title_en": "PET bottle detection (E3ZM-B)",
+      "title_th": "ตรวจจับขวด PET (E3ZM-B)",
+      "body_en": "P-opaquing and a coaxial optical system detect transparent PET bottles regardless of shape, position and contents, and the AC3 function compensates for contamination and temperature (except E3ZM-B□T).",
+      "body_th": "เทคโนโลยี P-opaquing และระบบออปติกแบบโคแอกเซียลตรวจจับขวด PET ใสได้ไม่ขึ้นกับรูปทรง ตำแหน่ง และของที่บรรจุ ฟังก์ชัน AC3 ชดเชยผลจากความสกปรกและอุณหภูมิอัตโนมัติ (ยกเว้น E3ZM-B□T)"
+    },
+    {
+      "image": "",
+      "title_en": "Color mark detection (E3ZM-V)",
+      "title_th": "ตรวจจับมาร์คสี (E3ZM-V)",
+      "body_en": "White LED and RGB signal processing with a 50 µs response time, and 2-point or automatic teaching, in an 11 × 21 × 32 mm housing.",
+      "body_th": "ใช้ LED สีขาวและการประมวลผลสัญญาณ RGB เวลาตอบสนอง 50 µs ตั้งค่าด้วย Teaching แบบ 2 จุดหรืออัตโนมัติ ในตัวเรือนขนาด 11 × 21 × 32 mm"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "E3ZM through-beam / retro-reflective / diffuse-reflective",
+      "title_th": "E3ZM แบบ Through-beam / Retro-reflective / Diffuse-reflective",
+      "rows": [
+        { "value": "15 m (E3ZM-T61/T66/T81/T86); 0.8 m with built-in slits (E3ZM-T63/T68/T83/T88)", "label_en": "Sensing distance, through-beam", "label_th": "ระยะตรวจจับ แบบ Through-beam" },
+        { "value": "4 m [100 mm] (E39-R1S), 3 m [100 mm] (E39-R1)", "label_en": "Sensing distance, retro-reflective with MSR (E3ZM-R□)", "label_th": "ระยะตรวจจับ แบบ Retro-reflective พร้อม MSR (E3ZM-R□)" },
+        { "value": "1 m (white paper 300 × 300 mm)", "label_en": "Sensing distance, diffuse-reflective (E3ZM-D□)", "label_th": "ระยะตรวจจับ แบบ Diffuse-reflective (E3ZM-D□)" },
+        { "value": "Infrared LED (870 nm) / Red LED (660 nm) / Infrared LED (860 nm)", "label_en": "Light source (through-beam / retro-reflective / diffuse)", "label_th": "แหล่งกำเนิดแสง (Through-beam / Retro-reflective / Diffuse)" },
+        { "value": "Operate or reset: 1 ms max.", "label_en": "Response time", "label_th": "เวลาตอบสนอง" },
+        { "value": "10 to 30 VDC, including 10% ripple (p-p)", "label_en": "Power supply voltage", "label_th": "แรงดันไฟเลี้ยง" },
+        { "value": "Emitter, Receiver: 20 mA max. each; 25 mA max. (retro-reflective, diffuse)", "label_en": "Current consumption", "label_th": "กระแสที่ใช้" },
+        { "value": "NPN/PNP open collector, 30 VDC max., 100 mA max. (residual voltage 2 V max.), Light-ON/Dark-ON selectable", "label_en": "Control output", "label_th": "เอาต์พุตควบคุม" },
+        { "value": "IEC IP67, DIN 40050-9 IP69K", "label_en": "Degree of protection", "label_th": "ระดับการป้องกัน" },
+        { "value": "Operating: -25 to 55 °C, Storage: -40 to 70 °C", "label_en": "Ambient temperature", "label_th": "อุณหภูมิแวดล้อม" },
+        { "value": "Pre-wired cable (2 m), M8 4-pin connector", "label_en": "Connection method", "label_th": "การเชื่อมต่อ" },
+        { "value": "SUS316L", "label_en": "Case material", "label_th": "วัสดุตัวเรือน" }
+      ]
+    },
+    {
+      "title_en": "E3ZM BGS reflective (E3ZM-LS□H)",
+      "title_th": "E3ZM แบบ BGS reflective (E3ZM-LS□H)",
+      "rows": [
+        { "value": "10 to 100 mm (LS61H/LS66H/LS81H/LS86H), 10 to 150 mm (LS62H/LS67H/LS82H/LS87H), 10 to 200 mm (LS64H/LS69H/LS84H/LS89H); white paper 100 × 100 mm", "label_en": "Sensing distance", "label_th": "ระยะตรวจจับ" },
+        { "value": "4 mm dia. at 100 mm / 12 mm dia. at 150 mm / 18 mm dia. at 200 mm", "label_en": "Spot diameter (typical)", "label_th": "ขนาดจุดแสง (ค่าทั่วไป)" },
+        { "value": "Red LED (650 nm) / Red LED (660 nm)", "label_en": "Light source", "label_th": "แหล่งกำเนิดแสง" },
+        { "value": "Operate or reset: 1 ms max.", "label_en": "Response time", "label_th": "เวลาตอบสนอง" },
+        { "value": "25 mA max.", "label_en": "Current consumption", "label_th": "กระแสที่ใช้" },
+        { "value": "IEC IP67, DIN 40050-9 IP69K", "label_en": "Degree of protection", "label_th": "ระดับการป้องกัน" },
+        { "value": "Operating: -25 to 55 °C, Storage: -40 to 70 °C", "label_en": "Ambient temperature", "label_th": "อุณหภูมิแวดล้อม" }
+      ]
+    },
+    {
+      "title_en": "E3ZM-C oil-resistant",
+      "title_th": "E3ZM-C ทนน้ำมัน",
+      "rows": [
+        { "value": "15 m (E3ZM-CT61/CT81), 20 m (E3ZM-CT62B/CT82B)", "label_en": "Sensing distance, through-beam", "label_th": "ระยะตรวจจับ แบบ Through-beam" },
+        { "value": "4 m [100 mm] (E39-R1S), 3 m [100 mm] (E39-R1)", "label_en": "Sensing distance, retro-reflective with MSR (E3ZM-CR□)", "label_th": "ระยะตรวจจับ แบบ Retro-reflective พร้อม MSR (E3ZM-CR□)" },
+        { "value": "1 m (white paper 300 × 300 mm)", "label_en": "Sensing distance, diffuse-reflective (E3ZM-CD□)", "label_th": "ระยะตรวจจับ แบบ Diffuse-reflective (E3ZM-CD□)" },
+        { "value": "10 to 100 mm (CL61H/CL81H), 10 to 150 mm (CL62H/CL82H), 10 to 200 mm (CL64H/CL84H)", "label_en": "Sensing distance, BGS (E3ZM-CL□H)", "label_th": "ระยะตรวจจับ แบบ BGS (E3ZM-CL□H)" },
+        { "value": "Infrared LED (870 nm), Orange LED (615 nm, CT□2B), Red LED (660 nm, CR□)", "label_en": "Light source", "label_th": "แหล่งกำเนิดแสง" },
+        { "value": "1 ms max.; 2 ms max. (E3ZM-CT□2B)", "label_en": "Response time", "label_th": "เวลาตอบสนอง" },
+        { "value": "10 to 30 VDC, including 10% ripple (p-p)", "label_en": "Power supply voltage", "label_th": "แรงดันไฟเลี้ยง" },
+        { "value": "IEC IP67 (oil resistance to OMRON in-house standard), DIN 40050-9 IP69K", "label_en": "Degree of protection", "label_th": "ระดับการป้องกัน" },
+        { "value": "Operating: -25 to 55 °C, Storage: -40 to 70 °C", "label_en": "Ambient temperature", "label_th": "อุณหภูมิแวดล้อม" },
+        { "value": "Pre-wired (2 m); -M1TJ: M12 twist-and-click pre-wired connector (0.3 m)", "label_en": "Connection method", "label_th": "การเชื่อมต่อ" },
+        { "value": "SUS316L housing, oil-resistant vinyl chloride cable", "label_en": "Materials", "label_th": "วัสดุ" }
+      ]
+    },
+    {
+      "title_en": "E3ZM-B PET bottle detection",
+      "title_th": "E3ZM-B ตรวจจับขวด PET",
+      "rows": [
+        { "value": "Retro-reflective with P-opaquing and MSR functions", "label_en": "Sensing method", "label_th": "วิธีตรวจจับ" },
+        { "value": "100 to 500 mm (using E39-RP1)", "label_en": "Sensing distance", "label_th": "ระยะตรวจจับ" },
+        { "value": "500-ml transparent round PET bottle (65 mm dia.)", "label_en": "Standard sensing object", "label_th": "วัตถุตรวจจับมาตรฐาน" },
+        { "value": "Red LED (650 nm)", "label_en": "Light source", "label_th": "แหล่งกำเนิดแสง" },
+        { "value": "Operate or reset: 1 ms max.", "label_en": "Response time", "label_th": "เวลาตอบสนอง" },
+        { "value": "Teaching (E3ZM-B□1/B□6), one-turn adjuster (E3ZM-B□T)", "label_en": "Sensitivity adjustment", "label_th": "การปรับความไว" },
+        { "value": "10 to 30 VDC, including 10% ripple (p-p)", "label_en": "Power supply voltage", "label_th": "แรงดันไฟเลี้ยง" },
+        { "value": "Operating: -40 to 60 °C (teaching type, with E39-RP1), -25 to 55 °C (E3ZM-B□T); Storage: -40 to 70 °C", "label_en": "Ambient temperature", "label_th": "อุณหภูมิแวดล้อม" },
+        { "value": "IEC IP67, DIN 40050-9 IP69K", "label_en": "Degree of protection", "label_th": "ระดับการป้องกัน" },
+        { "value": "Pre-wired cable (2 m) or M8 4-pin connector; -C models include E39-RP1 reflector", "label_en": "Connection / accessories", "label_th": "การเชื่อมต่อ / อุปกรณ์เสริม" }
+      ]
+    },
+    {
+      "title_en": "E3ZM-V color mark sensor",
+      "title_th": "E3ZM-V เซนเซอร์มาร์คสี",
+      "rows": [
+        { "value": "Diffuse reflective (mark detection)", "label_en": "Sensing method", "label_th": "วิธีตรวจจับ" },
+        { "value": "12 ± 2 mm", "label_en": "Sensing distance", "label_th": "ระยะตรวจจับ" },
+        { "value": "2 mm dia. max.", "label_en": "Spot diameter", "label_th": "ขนาดจุดแสง" },
+        { "value": "White LED (450 to 700 nm)", "label_en": "Light source", "label_th": "แหล่งกำเนิดแสง" },
+        { "value": "Operate or reset: 50 µs max.", "label_en": "Response time", "label_th": "เวลาตอบสนอง" },
+        { "value": "Teaching method (2-point or automatic)", "label_en": "Sensitivity adjustment", "label_th": "การปรับความไว" },
+        { "value": "10 to 30 VDC, including 10% ripple (p-p)", "label_en": "Power supply voltage", "label_th": "แรงดันไฟเลี้ยง" },
+        { "value": "Operating: -40 to 60 °C, Storage: -40 to 70 °C", "label_en": "Ambient temperature", "label_th": "อุณหภูมิแวดล้อม" },
+        { "value": "IEC 60529 IP67, DIN 40050-9 IP69K", "label_en": "Degree of protection", "label_th": "ระดับการป้องกัน" },
+        { "value": "Pre-wired cable (2 m) or M8 4-pin connector", "label_en": "Connection method", "label_th": "การเชื่อมต่อ" }
+      ]
+    }
+  ],
+  "applications_en": "Food processing and beverage filling\nAutomotive and machine tool industries\nPlastic (PET) bottle detection\nColor mark detection in packaging",
+  "applications_th": "การแปรรูปอาหารและการบรรจุเครื่องดื่ม\nอุตสาหกรรมยานยนต์และเครื่องมือกล\nการตรวจจับขวดพลาสติก (PET)\nการตรวจจับมาร์คสีในงานบรรจุภัณฑ์",
+  "application_items": [
+    { "image": "", "title_en": "Food processing and beverage filling", "title_th": "การแปรรูปอาหารและการบรรจุเครื่องดื่ม" },
+    { "image": "", "title_en": "Automotive and machine tool industries", "title_th": "อุตสาหกรรมยานยนต์และเครื่องมือกล" },
+    { "image": "", "title_en": "Plastic (PET) bottle detection", "title_th": "การตรวจจับขวดพลาสติก (PET)" },
+    { "image": "", "title_en": "Color mark detection in packaging", "title_th": "การตรวจจับมาร์คสีในงานบรรจุภัณฑ์" }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/e369_e3zm_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf",
+  "model_prefixes": "E3ZM-",
+  "sources": [
+    { "label": "e369_e3zm_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf (Cat. No. E369-E2-01-X)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/e369_e3zm_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf" },
+    { "label": "e3zm-c_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf (CSM_E3ZM-C_DS_E_5_1)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/e3zm-c_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf" },
+    { "label": "e385_e3zm-b_series_datasheet_en.pdf (CSM_E3ZM-B_DS_E_4_10, 2025.12)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/e385_e3zm-b_series_datasheet_en.pdf" },
+    { "label": "e389_e3zm-v_series_datasheet_en.pdf (Cat. No. E389-E1-03, CSM_6_3)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/e389_e3zm-v_series_datasheet_en.pdf" }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      { "file": "e369_e3zm_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf", "revision": "Cat. No. E369-E2-01-X", "url": "https://files.omron.eu/downloads/latest/datasheet/en/e369_e3zm_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf", "pages_used": "A-1 to A-5" },
+      { "file": "e3zm-c_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf", "revision": "CSM_E3ZM-C_DS_E_5_1", "url": "https://files.omron.eu/downloads/latest/datasheet/en/e3zm-c_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf", "pages_used": "1-6" },
+      { "file": "e385_e3zm-b_series_datasheet_en.pdf", "revision": "CSM_E3ZM-B_DS_E_4_10 (2025.12)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/e385_e3zm-b_series_datasheet_en.pdf", "pages_used": "1-5" },
+      { "file": "e389_e3zm-v_series_datasheet_en.pdf", "revision": "Cat. No. E389-E1-03 (CSM_6_3)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/e389_e3zm-v_series_datasheet_en.pdf", "pages_used": "1-6" }
+    ],
+    "empty_fields": [
+      "highlights[].image",
+      "application_items[].image"
+    ],
+    "inferred": [
+      { "field": "description / description_th", "text": "Summary of the E3ZM family and its sub-families", "why": "Composed from facts in the four datasheets (housing, IP rating, Ecolab certification, sensing methods, sub-family purposes); not a single quoted sentence." },
+      { "field": "highlights[*].body_en", "text": "All highlight bodies", "why": "Condensed paraphrases of datasheet feature sections; figures copied verbatim." },
+      { "field": "key_specs[2]", "text": "20 m as max. sensing distance", "why": "Max across the family taken from E3ZM-C ratings (E3ZM-CT□2B); not stated as a family maximum." },
+      { "field": "applications_en / application_items", "text": "Food processing and beverage filling; Automotive and machine tool industries; Plastic (PET) bottle detection; Color mark detection in packaging", "why": "Derived from E3ZM-C 'Application Precaution' and title, E3ZM-B 'Applications: Detecting Plastic Bottles', and E3ZM-V 'Food and Packaging Industries'; wording shortened." },
+      { "field": "spec_groups", "text": "Rows merged per sub-family (e.g. current consumption, light source variants)", "why": "Multi-column datasheet tables combined into single values; per-model detail condensed." },
+      { "field": "spec_groups[0] light source", "text": "Through-beam IR 870 nm / retro red 660 nm / diffuse IR 860 nm", "why": "Column alignment in E369 table assumed: 870 nm for through-beam, 660 nm for retro-reflective, 860 nm for diffuse." }
+    ],
+    "needs_manual_download": [
+      { "file": "e3zm_ds_e_6_1_csm2159.pdf (CSM_E3ZM_DS_E_6_1, newer revision of main E3ZM datasheet; 403)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/e3zm_ds_e_6_1_csm2159.pdf" },
+      { "file": "e3zm-c_ds_e_5_1_csm2161.pdf (403; same revision already used via files.omron.eu)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/e3zm-c_ds_e_5_1_csm2161.pdf" },
+      { "file": "e3zm-v_e389-e1_6_3_csm2113.pdf (403)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/e3zm-v_e389-e1_6_3_csm2113.pdf" }
+    ],
+    "models_not_covered": [
+      "E3ZM-CT63",
+      "E3ZM-CT86"
+    ]
+  }
+}

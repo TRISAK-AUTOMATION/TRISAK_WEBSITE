@@ -1,0 +1,279 @@
+{
+  "name": "E3ZR",
+  "slug": "e3zr",
+  "tagline": "Photoelectric sensors that withstand cutting oil to reduce failures caused by ingress of cutting oil.",
+  "tagline_th": "เซนเซอร์โฟโตอิเล็กทริกที่ทนน้ำมันตัดกลึง ลดความเสียหายจากน้ำมันตัดกลึงซึมเข้าตัวเซนเซอร์",
+  "description": "The E3ZR-C oil-resistant photoelectric sensors use fluororesin cables that strongly resist cutting oil and sealing methods that prevent gaps at joints, blocking the ingress of cutting oil. Degree of protection is IP67 (IEC 60529) and IP67G (JIS C 0920 Annex 1). Through-beam, retro-reflective with MSR function and diffuse-reflective models are available, with NPN or PNP output, pre-wired (2 m) or M12 Smartclick pre-wired connector (0.3 m).",
+  "description_th": "เซนเซอร์โฟโตอิเล็กทริกทนน้ำมัน E3ZR-C ใช้สายเคเบิลฟลูออโรเรซินที่ทนน้ำมันตัดกลึงได้ดี และวิธีซีลที่ไม่เหลือช่องว่างตามรอยต่อ ป้องกันน้ำมันตัดกลึงซึมเข้า ระดับการป้องกัน IP67 (IEC 60529) และ IP67G (JIS C 0920 Annex 1) มีรุ่นแบบ Through-beam, Retro-reflective พร้อมฟังก์ชัน MSR และ Diffuse-reflective เอาต์พุต NPN หรือ PNP แบบสายต่อสำเร็จ (2 m) หรือคอนเนกเตอร์ M12 Smartclick พร้อมสาย (0.3 m)",
+  "key_specs": [
+    {
+      "value": "30 m",
+      "label_en": "Sensing distance (through-beam)",
+      "label_th": "ระยะตรวจจับ (Through-beam)"
+    },
+    {
+      "value": "1 ms",
+      "label_en": "Response time (operate or reset, max.)",
+      "label_th": "เวลาตอบสนอง (ทำงานหรือรีเซ็ต สูงสุด)"
+    },
+    {
+      "value": "IP67 / IP67G",
+      "label_en": "Degree of protection",
+      "label_th": "ระดับการป้องกัน"
+    },
+    {
+      "value": "SUS316L",
+      "label_en": "Housing material",
+      "label_th": "วัสดุตัวเรือน"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Fluororesin outer cable sheath",
+      "title_th": "ปลอกสายเคเบิลด้านนอกฟลูออโรเรซิน",
+      "body_en": "Fluororesin, which provides superior resistance to corrosion, is used for the outer cable sheath to suppress cable swelling and deterioration and prevent the ingress of cutting oil into the PCB inside the Sensor.",
+      "body_th": "ใช้ฟลูออโรเรซินซึ่งทนการกัดกร่อนได้ดีเยี่ยมเป็นปลอกสายเคเบิลด้านนอก ลดการบวมและเสื่อมสภาพของสาย และป้องกันน้ำมันตัดกลึงซึมเข้าสู่แผงวงจรภายในเซนเซอร์"
+    },
+    {
+      "image": "",
+      "title_en": "New rubber material combining HNBR and fluororubber",
+      "title_th": "วัสดุยางใหม่ผสม HNBR และฟลูออโรรับเบอร์",
+      "body_en": "This new rubber material has been used in all vital seals to prevent the ingress of cutting oils.",
+      "body_th": "ใช้วัสดุยางใหม่นี้กับซีลสำคัญทุกจุด เพื่อป้องกันน้ำมันตัดกลึงซึมเข้า"
+    },
+    {
+      "image": "",
+      "title_en": "Complete sealing without adhesive (laser welding)",
+      "title_th": "ซีลสมบูรณ์โดยไม่ใช้กาว (เชื่อมด้วยเลเซอร์)",
+      "body_en": "Gaps between metal parts are sealed by fusing the metal case and cover with a laser beam. Securing the metal case and lens cover with laser welding makes the compressed O-ring seal the gap.",
+      "body_th": "ช่องว่างระหว่างชิ้นส่วนโลหะถูกซีลด้วยการหลอมตัวเรือนโลหะกับฝาครอบด้วยลำแสงเลเซอร์ และการยึดตัวเรือนโลหะกับฝาครอบเลนส์ด้วยการเชื่อมเลเซอร์ทำให้โอริงที่ถูกกดอัดซีลช่องว่างไว้"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Sensing",
+      "title_th": "การตรวจจับ",
+      "rows": [
+        {
+          "value": "Through-beam: 30 m / Retro-reflective: 2.5 m [100 mm] (using E39-R1R) / Diffuse-reflective: 0.5 m (white paper 300 × 300 mm)",
+          "label_en": "Sensing distance",
+          "label_th": "ระยะตรวจจับ"
+        },
+        {
+          "value": "Through-beam: opaque, 12 mm dia. min. / Retro-reflective: opaque, 75 mm dia. min.",
+          "label_en": "Standard sensing object",
+          "label_th": "วัตถุตรวจจับมาตรฐาน"
+        },
+        {
+          "value": "Diffuse-reflective: 20% of sensing distance max.",
+          "label_en": "Differential travel",
+          "label_th": "ระยะต่างของการทำงาน"
+        },
+        {
+          "value": "Through-beam: Emitter, Receiver 3° to 15° / Retro-reflective: Sensor 2° to 10°, Reflector 30°",
+          "label_en": "Directional angle",
+          "label_th": "มุมทิศทาง"
+        },
+        {
+          "value": "Red LED (624 nm) through-beam and diffuse-reflective / Red LED (660 nm) retro-reflective",
+          "label_en": "Light source (wavelength)",
+          "label_th": "แหล่งกำเนิดแสง (ความยาวคลื่น)"
+        },
+        {
+          "value": "Incandescent lamp: 5,000 lx max., Sunlight: 10,000 lx max.",
+          "label_en": "Ambient illumination (receiver side)",
+          "label_th": "แสงรบกวนโดยรอบ (ด้านตัวรับ)"
+        },
+        {
+          "value": "None",
+          "label_en": "Sensitivity adjustment",
+          "label_th": "การปรับความไว"
+        }
+      ]
+    },
+    {
+      "title_en": "Electrical",
+      "title_th": "ไฟฟ้า",
+      "rows": [
+        {
+          "value": "12 to 24 VDC ±10%, ripple (p-p) 10% max.",
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "Through-beam: 35 mA max. (Emitter 15 mA max., Receiver 20 mA max.) / Retro-reflective, diffuse-reflective: 30 mA max.",
+          "label_en": "Current consumption",
+          "label_th": "กระแสไฟที่ใช้"
+        },
+        {
+          "value": "Open-collector output (NPN/PNP depending on model); load power supply 26.4 VDC max., load current 100 mA max. (residual voltage 2 V max.)",
+          "label_en": "Control output",
+          "label_th": "เอาต์พุตควบคุม"
+        },
+        {
+          "value": "Light ON / Dark ON (selected by model)",
+          "label_en": "Operation mode",
+          "label_th": "โหมดการทำงาน"
+        },
+        {
+          "value": "Operate or reset: 1 ms max.",
+          "label_en": "Response time",
+          "label_th": "เวลาตอบสนอง"
+        },
+        {
+          "value": "Reversed power supply polarity, output short-circuit and reversed output polarity protection; retro-reflective and diffuse-reflective models also have mutual interference prevention (up to two Units)",
+          "label_en": "Protection circuits",
+          "label_th": "วงจรป้องกัน"
+        }
+      ]
+    },
+    {
+      "title_en": "Environment",
+      "title_th": "สภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "Operating: −25 to 55 °C, Storage: −40 to 70 °C (with no icing or condensation)",
+          "label_en": "Ambient temperature range",
+          "label_th": "ช่วงอุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "Operating: 35% to 85%, Storage: 35% to 95% (with no condensation)",
+          "label_en": "Ambient humidity range",
+          "label_th": "ช่วงความชื้นแวดล้อม"
+        },
+        {
+          "value": "IP67 (IEC 60529) and IP67G (JIS C 0920 Annex 1); passed OMRON's Oil-resistant Component Evaluation Standards (cutting oil specified in JIS K 2241:2000, 35 °C max.)",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "20 MΩ min. at 500 VDC",
+          "label_en": "Insulation resistance",
+          "label_th": "ความต้านทานฉนวน"
+        },
+        {
+          "value": "1,000 VAC, 50/60 Hz for 1 min",
+          "label_en": "Dielectric strength",
+          "label_th": "ความทนทานต่อแรงดันไฟฟ้า"
+        },
+        {
+          "value": "Destruction: 10 to 55 Hz, 1.5 mm double amplitude for 2 hours each in X, Y and Z directions",
+          "label_en": "Vibration resistance",
+          "label_th": "ความทนทานต่อการสั่นสะเทือน"
+        },
+        {
+          "value": "Destruction: 1,000 m/s² 3 times each in X, Y and Z directions",
+          "label_en": "Shock resistance",
+          "label_th": "ความทนทานต่อแรงกระแทก"
+        }
+      ]
+    },
+    {
+      "title_en": "Mechanical",
+      "title_th": "เชิงกล",
+      "rows": [
+        {
+          "value": "Pre-wired (standard length 2 m); -M1TJ: M12 Smartclick pre-wired connector (standard length 0.3 m)",
+          "label_en": "Connection method",
+          "label_th": "วิธีการต่อสาย"
+        },
+        {
+          "value": "Operation indicator (orange) and stability indicator (green); Emitter has only a power indicator (green)",
+          "label_en": "Indicators",
+          "label_th": "ไฟแสดงสถานะ"
+        },
+        {
+          "value": "Through-beam: approx. 200 g (pre-wired), approx. 140 g (pre-wired connector) / Others: approx. 100 g (pre-wired), approx. 70 g (pre-wired connector)",
+          "label_en": "Weight (packed state)",
+          "label_th": "น้ำหนัก (รวมบรรจุภัณฑ์)"
+        },
+        {
+          "value": "SUS316L",
+          "label_en": "Housing material",
+          "label_th": "วัสดุตัวเรือน"
+        },
+        {
+          "value": "Fluororesin",
+          "label_en": "Cable material",
+          "label_th": "วัสดุสายเคเบิล"
+        },
+        {
+          "value": "Methacrylate resin (oil-resistant high molecular weight type)",
+          "label_en": "Lens material",
+          "label_th": "วัสดุเลนส์"
+        },
+        {
+          "value": "Polyetherimide resin",
+          "label_en": "Indicator material",
+          "label_th": "วัสดุไฟแสดงสถานะ"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Engine block passage detection\nMetal workpiece detection",
+  "applications_th": "ตรวจจับการผ่านของเสื้อสูบเครื่องยนต์\nตรวจจับชิ้นงานโลหะ",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Engine block passage detection",
+      "title_th": "ตรวจจับการผ่านของเสื้อสูบเครื่องยนต์"
+    },
+    {
+      "image": "",
+      "title_en": "Metal workpiece detection",
+      "title_th": "ตรวจจับชิ้นงานโลหะ"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/e106e_e3zr-c_oil-resistant_photoelectric_sensors_datasheet_en.pdf?v=1",
+  "model_prefixes": "E3ZR-",
+  "sources": [
+    {
+      "label": "e106e_e3zr-c_oil-resistant_photoelectric_sensors_datasheet_en.pdf (Cat. No. E106E-EN-01)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/e106e_e3zr-c_oil-resistant_photoelectric_sensors_datasheet_en.pdf?v=1"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "success",
+    "source_files": [
+      {
+        "file": "e106e_e3zr-c_oil-resistant_photoelectric_sensors_datasheet_en.pdf",
+        "revision": "Cat. No. E106E-EN-01",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/e106e_e3zr-c_oil-resistant_photoelectric_sensors_datasheet_en.pdf?v=1",
+        "pages_used": "1-4, 9"
+      }
+    ],
+    "empty_fields": [],
+    "inferred": [
+      {
+        "field": "spec_groups.Environment.Ambient temperature range",
+        "text": "−25 to 55 °C / −40 to 70 °C",
+        "why": "pdftotext dropped the minus glyph (shows '25 to 55' / '40 to 70'); minus signs restored, not visually verified on the PDF page"
+      },
+      {
+        "field": "spec_groups.Environment.Insulation resistance",
+        "text": "20 MΩ min.",
+        "why": "pdftotext dropped the Ω glyph (shows '20 M min.'); Ω restored"
+      },
+      {
+        "field": "spec_groups.Electrical.Operation mode",
+        "text": "Light ON / Dark ON (selected by model)",
+        "why": "Summarized from the Ordering Information table (L = Light ON, D = Dark ON model suffix)"
+      },
+      {
+        "field": "tagline / description",
+        "text": "tagline and description",
+        "why": "Condensed from the cover page headline and bullet points, not a single verbatim sentence"
+      },
+      {
+        "field": "key_specs",
+        "text": "selection of 4 key specs",
+        "why": "Values copied from the spec table; choice of which specs to feature is editorial"
+      }
+    ],
+    "needs_manual_download": [],
+    "models_not_covered": []
+  }
+}

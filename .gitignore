@@ -7,3 +7,4 @@ server/uploads/*
 server/.sessions.json
 server/private/
 .claude/skills/
+server/seeds/backup/

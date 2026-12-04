@@ -6,10 +6,6 @@ import Reveal from "../../components/Reveal.jsx";
 import SeriesCard, { SeriesVisual } from "../../components/SeriesCard.jsx";
 import { useLanguage } from "../../i18n/LanguageContext.jsx";
 import { GUIDE_BASE, fill, seriesHref, tk, tx, typeHref } from "../../utils/guide.js";
-import { productHref } from "../../utils/productAvailability.js";
-import Pagination from "../../components/Pagination.jsx";
-
-const MODELS_PER_PAGE = 10;
 
 /**
  * One series in the products guide: overview, key figures, highlights with
@@ -21,12 +17,10 @@ export default function SeriesGuide() {
   const { t, lang } = useLanguage();
   const [series, setSeries] = useState(null);
   const [status, setStatus] = useState("loading"); // loading | ready | missing
-  const [modelsPage, setModelsPage] = useState(1);
 
   useEffect(() => {
     let alive = true;
     setStatus("loading");
-    setModelsPage(1);
     api
       .getGuideSeries(typeSlug, seriesSlug)
       .then((s) => {
@@ -222,48 +216,6 @@ export default function SeriesGuide() {
                 </Reveal>
               ))}
             </ul>
-          </div>
-        </section>
-      )}
-
-      {s.models?.length > 0 && (
-        <section className="guide-models" aria-labelledby="guide-models-title">
-          <div className="container">
-            <h2 className="guide-section-title" id="guide-models-title">
-              {t("guide.models")}
-            </h2>
-            <ul className="guide-models__list">
-              {s.models.slice((modelsPage - 1) * MODELS_PER_PAGE, modelsPage * MODELS_PER_PAGE).map((m) => {
-                const label = m.name || m.item_no;
-                return (
-                  <li className="guide-models__item" key={m.id}>
-                    <div className="guide-models__name">
-                      {m.has_page ? <Link to={productHref(m)}>{label}</Link> : <strong>{label}</strong>}
-                    </div>
-                    {m.datasheet_url && (
-                      <a
-                        href={m.datasheet_url}
-                        className="guide-models__doc"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={fill(t("guide.datasheetFor"), { name: label })}
-                        title={t("guide.datasheet")}
-                      >
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                          <rect x="4" y="3" width="16" height="18" rx="3" />
-                          <path d="M8 9h8M8 13h8M8 17h5" />
-                        </svg>
-                      </a>
-                    )}
-                  </li>
-                );
-              })}
-            </ul>
-            <Pagination
-              page={modelsPage}
-              totalPages={Math.ceil(s.models.length / MODELS_PER_PAGE)}
-              onChange={setModelsPage}
-            />
           </div>
         </section>
       )}

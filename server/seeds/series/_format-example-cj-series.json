@@ -1,0 +1,127 @@
+{
+  "name": "CJ Series",
+  "slug": "cj-series",
+  "tagline": "Modular PLC with a wide range of units, for dependable, expandable control.",
+  "tagline_th": "PLC แบบโมดูลาร์ ยูนิตให้เลือกหลากหลาย ควบคุมได้มั่นคงและขยายได้",
+  "description": "CJ2M is the modular CPU of the CJ Series. Models with built-in EtherNet/IP handle up to 2,560 I/O points across 40 units and three expansion racks, with digital, analog, pulse and communication units added as the machine needs them.",
+  "description_th": "CJ2M คือ CPU แบบโมดูลาร์ของ CJ Series รุ่นที่มี EtherNet/IP ในตัวรองรับ I/O ได้สูงสุด 2,560 จุด จาก 40 ยูนิต และแร็คขยาย 3 ชุด เพิ่มยูนิตดิจิทัล อนาล็อก พัลส์ และสื่อสาร ได้ตามความต้องการของเครื่อง",
+  "key_specs": [
+    {
+      "value": "2,560",
+      "label_en": "Max. I/O points",
+      "label_th": "จำนวน I/O สูงสุด"
+    },
+    {
+      "value": "40 units",
+      "label_en": "Max. I/O units (3 expansion racks)",
+      "label_th": "จำนวนยูนิตสูงสุด (แร็คขยาย 3 ชุด)"
+    },
+    {
+      "value": "60K steps",
+      "label_en": "Max. program capacity (CJ2M-CPU3□)",
+      "label_th": "ความจุโปรแกรมสูงสุด (CJ2M-CPU3□)"
+    },
+    {
+      "value": "EtherNet/IP",
+      "label_en": "Built in on CJ2M-CPU3□",
+      "label_th": "มาในตัวรุ่น CJ2M-CPU3□"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "body_en": "Up to 40 units over three expansion racks, chosen from digital, analog, motion and communication units.",
+      "body_th": "ต่อได้สูงสุด 40 ยูนิต บนแร็คขยาย 3 ชุด เลือกได้ทั้งยูนิตดิจิทัล อนาล็อก โมชัน และสื่อสาร",
+      "title_en": "Modular and expandable",
+      "title_th": "โมดูลาร์ ขยายได้"
+    },
+    {
+      "image": "",
+      "body_en": "CJ2M-CPU3□ models have EtherNet/IP built in, for links to HMIs, other PLCs and plant systems without an extra unit.",
+      "body_th": "รุ่น CJ2M-CPU3□ มี EtherNet/IP ในตัว เชื่อมกับ HMI, PLC ตัวอื่น และระบบโรงงานได้โดยไม่ต้องเพิ่มยูนิต",
+      "title_en": "EtherNet/IP on the CPU",
+      "title_th": "EtherNet/IP บนตัว CPU"
+    },
+    {
+      "image": "",
+      "body_en": "Up to two Pulse I/O Modules can be fitted on CPU Units of unit version 2.0 or later.",
+      "body_th": "ติดตั้ง Pulse I/O Module ได้สูงสุด 2 ตัว บน CPU ยูนิตเวอร์ชัน 2.0 ขึ้นไป",
+      "title_en": "Pulse I/O for positioning",
+      "title_th": "Pulse I/O สำหรับงานกำหนดตำแหน่ง"
+    }
+  ],
+  "spec_groups": [
+    {
+      "rows": [
+        {
+          "value": "2,560 points",
+          "label_en": "Max. I/O points",
+          "label_th": "I/O สูงสุด"
+        },
+        {
+          "value": "40 units, up to 3 expansion racks",
+          "label_en": "Max. I/O units",
+          "label_th": "ยูนิตสูงสุด"
+        },
+        {
+          "value": "Up to 60K steps (CJ2M-CPU3□)",
+          "label_en": "Program capacity",
+          "label_th": "ความจุโปรแกรม"
+        }
+      ],
+      "title_en": "Capacity",
+      "title_th": "ความจุ"
+    },
+    {
+      "rows": [
+        {
+          "value": "Up to 15 (CPU3□) / 16 (CPU1□)",
+          "label_en": "CPU Bus Units",
+          "label_th": "CPU Bus Unit"
+        },
+        {
+          "value": "Up to 2 (unit version 2.0+)",
+          "label_en": "Pulse I/O Modules",
+          "label_th": "Pulse I/O Module"
+        }
+      ],
+      "title_en": "Units",
+      "title_th": "ยูนิต"
+    },
+    {
+      "rows": [
+        {
+          "value": "EtherNet/IP (CJ2M-CPU3□)",
+          "label_en": "Built-in port",
+          "label_th": "พอร์ตในตัว"
+        }
+      ],
+      "title_en": "Communication",
+      "title_th": "การสื่อสาร"
+    }
+  ],
+  "applications_en": "General machines\nProcess skids\nExisting CJ systems (expansion and replacement)",
+  "applications_th": "เครื่องจักรทั่วไป\nชุดควบคุมกระบวนการ\nระบบ CJ เดิม (ขยายและเปลี่ยนทดแทน)",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "General machines",
+      "title_th": "เครื่องจักรทั่วไป"
+    },
+    {
+      "image": "",
+      "title_en": "Process skids",
+      "title_th": "ชุดควบคุมกระบวนการ"
+    },
+    {
+      "image": "",
+      "title_en": "Existing CJ systems (expansion and replacement)",
+      "title_th": "ระบบ CJ เดิม (ขยายและเปลี่ยนทดแทน)"
+    }
+  ],
+  "catalog_url": null,
+  "model_prefixes": null,
+  "sources": [],
+  "is_new": false,
+  "is_legacy": false
+}
