@@ -838,10 +838,72 @@
   }
 }
 
-/* long submenus (e.g. 16 product categories) scroll instead of running off the screen */
+/* long submenus (series) show 10 rows (39.6px each + list padding) and scroll by ↑/↓ buttons */
 .nav-drop__sub > .nav-drop__list {
-  max-height: min(70vh, 560px);
+  max-height: min(70vh, 402px);
   overflow-y: auto;
+  scrollbar-width: none;
+}
+.nav-drop__sub > .nav-drop__list::-webkit-scrollbar {
+  display: none;
+}
+.nav-drop__sub > .nav-drop__more {
+  left: 11px; /* past the submenu's hover-bridge padding + list border */
+}
+.nav-drop__sub > .nav-drop__more--up {
+  top: 1px;
+}
+
+/* Products › category: series in columns, one per first-level subcategory */
+.nav-drop__sub--grid > .nav-drop__list {
+  max-height: min(70vh, 560px);
+}
+.nav-drop__groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 22px 28px;
+  align-content: start;
+  width: 680px;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 20px 22px 26px;
+}
+.nav-drop__group ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav-drop__group-head {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 2px 8px;
+  margin: 0 0 8px;
+}
+.nav-drop__group-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0b1640;
+}
+.nav-drop__group-all {
+  font-size: 12px;
+  color: #0d2997;
+}
+.nav-drop__group-all:hover,
+.nav-drop__group-all:focus-visible {
+  text-decoration: underline;
+}
+.nav-drop__group-link {
+  display: block;
+  padding: 4px 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #5a6180;
+  transition: color 0.15s ease;
+}
+.nav-drop__group-link:hover,
+.nav-drop__group-link:focus-visible {
+  color: #0d2997;
 }
 
 /* Products: the category list itself is long, so it scrolls too. Its submenus

@@ -42,8 +42,30 @@ const FALLBACK_NAV_ITEMS = [
 const PRODUCTS_URL = "/products";
 const SOLUTIONS_URL = "/automation-solution";
 
-// types: the products guide's main categories, listed beside "Product series"
-function dropdownItems(url, t, types = [], lang = "en") {
+// A category's series grouped by its first-level subcategory (one level only), each
+// group capped at 10 with "View all"; series with no subcategory group under the type.
+const GROUP_LIMIT = 10;
+function typeGroups(tp, subcategories, lang) {
+  const link = (s) => ({ to: seriesHref(s), title: s.name });
+  const series = tp.series || [];
+  const groups = subcategories
+    .filter((c) => c.parent_id === tp.id)
+    .map((c) => ({
+      id: c.id,
+      title: (lang === "th" && c.name_th ? c.name_th : c.name).trim(),
+      to: `${typeHref(tp.slug)}#cat-${c.slug}`,
+      series: series.filter((s) => s.category_path?.[0] === c.id),
+    }))
+    .filter((g) => g.series.length);
+  const grouped = new Set(groups.map((g) => g.id));
+  const direct = series.filter((s) => !grouped.has(s.category_path?.[0]));
+  if (direct.length) groups.unshift({ id: 0, title: typeName(tp, lang), to: typeHref(tp.slug), series: direct });
+  return groups.map((g) => ({ ...g, more: g.series.length > GROUP_LIMIT, series: g.series.slice(0, GROUP_LIMIT).map(link) }));
+}
+
+// guide: the products guide (main categories with their series, subcategory names)
+function dropdownItems(url, t, guide, lang = "en") {
+  const types = guide?.types || [];
   if (url === PRODUCTS_URL)
     return [
       { to: PRODUCTS_URL, title: t("nav.productsAll"), hint: t("nav.productsAllHint") },
@@ -52,7 +74,7 @@ function dropdownItems(url, t, types = [], lang = "en") {
       ...types.map((tp) => ({
         to: typeHref(tp.slug),
         title: typeName(tp, lang),
-        children: (tp.series || []).map((s) => ({ to: seriesHref(s), title: s.name })),
+        groups: typeGroups(tp, guide?.subcategories || [], lang),
       })),
     ];
   if (url === SOLUTIONS_URL)
@@ -75,13 +97,70 @@ const matches = (pathname, to) => pathname === to || pathname.startsWith(`${to}/
 function alignSub(e) {
   const li = e.currentTarget;
   const sub = li.querySelector(".nav-drop__sub");
-  const panelTop = li.offsetParent.getBoundingClientRect().top;
+  const panel = li.offsetParent.getBoundingClientRect();
+  const panelTop = panel.top;
+  sub.style.maxWidth = `${window.innerWidth - panel.right - 16}px`; // grouped columns stay on screen
   const rowTop = li.offsetTop - li.parentElement.scrollTop - 6;
   const maxTop = window.innerHeight - panelTop - sub.offsetHeight - 8;
   sub.style.top = `${Math.max(0, Math.min(rowTop, maxTop))}px`;
 }
 
-function NavDropdown({ label, to, items, mega }) {
+// Long lists scroll with ↑/↓ buttons instead of a scrollbar, each shown while there is more that way.
+function ScrollArrows({ listRef }) {
+  const [more, setMore] = useState(false);
+  const [less, setLess] = useState(false);
+  useEffect(() => {
+    const l = listRef.current;
+    if (!l) return undefined;
+    const check = () => {
+      setMore(l.scrollTop + l.clientHeight < l.scrollHeight - 2);
+      setLess(l.scrollTop > 2);
+    };
+    check();
+    l.addEventListener("scroll", check);
+    const ro = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(check);
+    ro?.observe(l);
+    return () => {
+      l.removeEventListener("scroll", check);
+      ro?.disconnect();
+    };
+  }, [listRef]);
+  const scroll = (dir) => listRef.current.scrollBy({ top: dir * listRef.current.clientHeight * 0.6, behavior: "smooth" });
+  return (
+    <>
+      {less && (
+        <button type="button" className="nav-drop__more nav-drop__more--up" aria-label="Scroll up" onClick={() => scroll(-1)}>
+          <svg viewBox="0 0 12 12" aria-hidden="true">
+            <path d="M3 7.5 6 4.5 9 7.5" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        </button>
+      )}
+      {more && (
+        <button type="button" className="nav-drop__more" aria-label="Scroll down" onClick={() => scroll(1)}>
+          <svg viewBox="0 0 12 12" aria-hidden="true">
+            <path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        </button>
+      )}
+    </>
+  );
+}
+
+// grid: grouped columns (Products categories) instead of a single list
+function SubList({ children, grid }) {
+  const listRef = useRef(null);
+  const List = grid ? "div" : "ul";
+  return (
+    <div className={`nav-drop__sub${grid ? " nav-drop__sub--grid" : ""}`}>
+      <List className={`nav-drop__list${grid ? " nav-drop__groups" : ""}`} ref={listRef}>
+        {children}
+      </List>
+      <ScrollArrows listRef={listRef} />
+    </div>
+  );
+}
+
+function NavDropdown({ label, to, items, mega, viewAll }) {
   const { pathname } = useLocation();
   const [closed, setClosed] = useState(false); // shut right after a pick, until the pointer leaves
   const activeTo = items
@@ -92,25 +171,11 @@ function NavDropdown({ label, to, items, mega }) {
     setClosed(true);
     e.currentTarget.blur();
   };
-  // mega: the long list scrolls with ↑/↓ buttons (no scrollbar), each shown while there is more that way
   const listRef = useRef(null);
-  const [more, setMore] = useState(false);
-  const [less, setLess] = useState(false);
-  const checkMore = () => {
-    const l = listRef.current;
-    if (!l) return;
-    setMore(l.scrollTop + l.clientHeight < l.scrollHeight - 2);
-    setLess(l.scrollTop > 2);
-  };
-  const scrollList = (dir) => listRef.current.scrollBy({ top: dir * listRef.current.clientHeight * 0.6, behavior: "smooth" });
-  useEffect(() => {
-    if (mega) checkMore();
-  }, [mega, items]);
   return (
     <div
       className={`nav-drop${mega ? " nav-drop--mega" : ""}${closed ? " is-closed" : ""}`}
       onPointerLeave={() => setClosed(false)}
-      onPointerEnter={mega ? checkMore : undefined}
     >
       <NavLink
         to={to}
@@ -124,9 +189,9 @@ function NavDropdown({ label, to, items, mega }) {
         </svg>
       </NavLink>
       <div className="nav-drop__panel">
-        <ul className="nav-drop__list" ref={listRef} onScroll={mega ? checkMore : undefined}>
+        <ul className="nav-drop__list" ref={listRef}>
           {items.map((it) => {
-            const sub = it.children?.length > 0;
+            const sub = it.children?.length > 0 || it.groups?.length > 0;
             return (
               <li
                 key={it.to}
@@ -149,9 +214,31 @@ function NavDropdown({ label, to, items, mega }) {
                     </svg>
                   )}
                 </Link>
-                {sub && (
-                  <div className="nav-drop__sub">
-                    <ul className="nav-drop__list">
+                {it.groups?.length > 0 && (
+                  <SubList grid>
+                    {it.groups.map((g) => (
+                      <div className="nav-drop__group" key={g.id}>
+                        <p className="nav-drop__group-head">
+                          <span className="nav-drop__group-title">{g.title}</span>
+                          <Link to={g.to} className="nav-drop__group-all" onClick={pick}>
+                            {viewAll}
+                          </Link>
+                        </p>
+                        <ul>
+                          {g.series.map((c) => (
+                            <li key={c.to}>
+                              <Link to={c.to} className="nav-drop__group-link" onClick={pick}>
+                                {c.title}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </SubList>
+                )}
+                {it.children?.length > 0 && (
+                  <SubList>
                       {it.children.map((c) => (
                         <li key={c.to}>
                           <Link to={c.to} className="nav-drop__item" onClick={pick}>
@@ -159,27 +246,13 @@ function NavDropdown({ label, to, items, mega }) {
                           </Link>
                         </li>
                       ))}
-                    </ul>
-                  </div>
+                  </SubList>
                 )}
               </li>
             );
           })}
         </ul>
-        {mega && less && (
-          <button type="button" className="nav-drop__more nav-drop__more--up" aria-label="Scroll up" onClick={() => scrollList(-1)}>
-            <svg viewBox="0 0 12 12" aria-hidden="true">
-              <path d="M3 7.5 6 4.5 9 7.5" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-          </button>
-        )}
-        {mega && more && (
-          <button type="button" className="nav-drop__more" aria-label="Scroll down" onClick={() => scrollList(1)}>
-            <svg viewBox="0 0 12 12" aria-hidden="true">
-              <path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-          </button>
-        )}
+        {mega && <ScrollArrows listRef={listRef} />}
       </div>
     </div>
   );
@@ -194,13 +267,13 @@ export default function Header() {
   const menu = useMenu();
   const navItems = menu?.header ?? FALLBACK_NAV_ITEMS;
   const headerRef = useRef(null);
-  const [guideTypes, setGuideTypes] = useState(() => cachedGuide()?.types || []);
+  const [guide, setGuide] = useState(() => cachedGuide());
 
-  // main product categories for the Products › Product series submenu
+  // main product categories + their series for the Products dropdown
   useEffect(() => {
     let alive = true;
     loadGuide()
-      .then((g) => alive && setGuideTypes(g.types || []))
+      .then((g) => alive && setGuide(g))
       .catch(() => {});
     return () => {
       alive = false;
@@ -253,13 +326,14 @@ export default function Header() {
 
         <nav className="site-header__nav site-header__nav--desktop" aria-label="Main" {...prefetchProps}>
           {navItems.map((item) =>
-            dropdownItems(item.url, t, guideTypes, lang) ? (
+            dropdownItems(item.url, t, guide, lang) ? (
               <NavDropdown
                 key={item.id}
                 to={item.url}
                 label={lang === "en" ? item.label_en : item.label_th}
-                items={dropdownItems(item.url, t, guideTypes, lang)}
+                items={dropdownItems(item.url, t, guide, lang)}
                 mega={item.url === PRODUCTS_URL}
+                viewAll={t("products.viewAll")}
               />
             ) : (
               <MenuLink
@@ -323,7 +397,7 @@ export default function Header() {
         )).flatMap((link, i) => [
           link,
           // the dropdown's own items, minus the one the parent link already is
-          ...(dropdownItems(navItems[i].url, t, guideTypes, lang) || [])
+          ...(dropdownItems(navItems[i].url, t, guide, lang) || [])
             .filter((it) => it.to !== navItems[i].url)
             .map((it) => (
               <NavLink
