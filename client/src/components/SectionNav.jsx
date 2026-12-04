@@ -13,7 +13,8 @@ const sectionName = (el, i) =>
  * 40% down the screen). Sections are re-read on every scroll, so ones that
  * render later (after the data loads) are picked up.
  */
-export default function SectionNav({ rootRef, labels }) {
+// `selector` picks the parts (default: the root's own <section> children).
+export default function SectionNav({ rootRef, labels, selector = ":scope > section" }) {
   const [names, setNames] = useState([]);
   const [current, setCurrent] = useState(0);
   const sections = useRef([]);
@@ -22,7 +23,7 @@ export default function SectionNav({ rootRef, labels }) {
     let frame = 0;
     const render = () => {
       frame = 0;
-      const list = [...(rootRef.current?.querySelectorAll(":scope > section") || [])];
+      const list = [...(rootRef.current?.querySelectorAll(selector) || [])];
       sections.current = list;
       const line = window.innerHeight * 0.4;
       let at = 0;
@@ -47,13 +48,15 @@ export default function SectionNav({ rootRef, labels }) {
       window.removeEventListener("scroll", schedule);
       window.removeEventListener("resize", schedule);
     };
-  }, [rootRef]);
+  }, [rootRef, selector]);
 
   const goTo = (i) => {
     const el = sections.current[i];
     if (!el) return;
     const still = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-    const top = el.getBoundingClientRect().top + window.scrollY - headerHeight();
+    // a part with its own scroll-margin (under a sticky bar) keeps clear of it
+    const margin = parseFloat(getComputedStyle(el).scrollMarginTop) || headerHeight();
+    const top = el.getBoundingClientRect().top + window.scrollY - margin;
     window.scrollTo({ top, behavior: still ? "auto" : "smooth" });
   };
 

@@ -395,6 +395,8 @@ export const translations = {
       detailProjects: "Our work",
       seeWork: "See our work",
       readProject: "Read the project",
+      moreDetail: "See the details",
+      moreWithWork: "See details & {n} projects",
       otherProjects: "More of our work",
       // Each solution's own page (/automation-solution/:slug), by slug.
       details: {
@@ -1242,6 +1244,8 @@ export const translations = {
       detailProjects: "ผลงานของเรา",
       seeWork: "ดูผลงานของเรา",
       readProject: "อ่านรายละเอียดงาน",
+      moreDetail: "ดูรายละเอียด",
+      moreWithWork: "ดูรายละเอียดและผลงาน {n} โครงการ",
       otherProjects: "ผลงานอื่นของเรา",
       details: {
         "hmi-plc-solutions": {
