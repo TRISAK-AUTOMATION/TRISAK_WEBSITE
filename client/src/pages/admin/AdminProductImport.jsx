@@ -107,7 +107,7 @@ export default function AdminProductImport() {
         <br />
         <strong>รูปภาพสินค้าไม่ได้จัดการผ่านไฟล์นี้</strong> — เพิ่ม/แก้ไขรูปภาพได้จากหน้าแก้ไขสินค้าแต่ละรายการหลังนำเข้าแล้ว
         <br />
-        <strong>สถานะสินค้า (คอลัมน์ Item Status — บังคับ):</strong> Active → Available, Discontinued → Discontinued
+        <strong>สถานะสินค้า (คอลัมน์ Item Status — บังคับ):</strong> Active → Active, Discontinued → Discontinued
         หรือ Replacement Available หากผู้ดูแลระบุสินค้าทดแทนไว้แล้ว (ไม่ใช้จำนวนสต็อก) — ค่า Item Status ที่ว่างหรือไม่ถูกต้องจะถูกแจ้งเตือน: สินค้าใหม่จะไม่ถูกนำเข้า
         สินค้าเดิมจะคงสถานะเดิมไว้ สินค้าทดแทนจัดการด้วยมือเท่านั้น และจะไม่ถูกเปลี่ยนจากการนำเข้า
       </div>

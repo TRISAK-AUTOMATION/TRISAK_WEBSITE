@@ -522,7 +522,7 @@ export async function downloadProductImportTemplate(req, res) {
       ["Category", "Optional. Must match an existing category name; blank (or not found) leaves it empty on a new product and unchanged on an existing one."],
       ["Series", "Optional. An existing series of this Brand + Category is linked; a new name creates the series (it needs a Category, from this row or already on the product). Blank keeps an existing product's series."],
       ["Other columns", "Ignored. Model, descriptions, features, specifications, images and documents are edited on the product's page in admin."],
-      ["Item Status", "Required: Active or Discontinued. It sets the product status on the website: Active → Available; Discontinued → Discontinued, or Replacement Available when an admin has linked a replacement product. A new product without a valid Item Status is not imported; an existing one keeps its current status and is flagged for review. Replacement products are managed by admins and are never changed by an import."],
+      ["Item Status", "Required: Active or Discontinued. It sets the product status on the website: Active → Active; Discontinued → Discontinued, or Replacement Available when an admin has linked a replacement product. A new product without a valid Item Status is not imported; an existing one keeps its current status and is flagged for review. Replacement products are managed by admins and are never changed by an import."],
       ["Column order", "Columns are matched by header name, so their order in your file does not matter."],
     ];
     notes.forEach((n) => help.addRow(n));
