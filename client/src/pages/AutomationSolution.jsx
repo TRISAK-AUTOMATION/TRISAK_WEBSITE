@@ -5,6 +5,7 @@ import { api } from "../api/client.js";
 import Reveal from "../components/Reveal.jsx";
 import ContactIcon from "../components/contactIcons.jsx";
 import { Icon as StepIcon } from "../components/WhyTrisak.jsx";
+import SectionNav from "../components/SectionNav.jsx";
 
 // One icon per engineering-process step, in order (same set as History's
 // "How we work").
@@ -30,6 +31,41 @@ export const discussHref = (name) =>
   `/contacts?interest=automation_solution&topic=${encodeURIComponent(name)}#quote`;
 
 const isInternal = (url) => url.startsWith("/") && !url.startsWith("//");
+
+/**
+ * A brand logo sized by area, not height: a wide wordmark (OMRON) and a
+ * near-square mark (NITTO) then look the same size side by side. The CSS
+ * --logo-area / --logo-max-h set the target; until the image loads it falls
+ * back to the plain CSS height.
+ */
+function BrandMark({ src, alt }) {
+  const [ratio, setRatio] = useState(0);
+  return (
+    <img
+      src={src}
+      alt={alt}
+      style={ratio ? { "--logo-ratio": ratio } : undefined}
+      className={ratio ? "is-sized" : undefined}
+      onLoad={(e) => {
+        const { naturalWidth: w, naturalHeight: h } = e.currentTarget;
+        if (w && h) setRatio(w / h);
+      }}
+    />
+  );
+}
+
+// How many past projects a solution's own page lists (solutions.detail).
+function projectCount(solution) {
+  let detail = solution.detail;
+  if (typeof detail === "string") {
+    try {
+      detail = JSON.parse(detail);
+    } catch {
+      detail = null;
+    }
+  }
+  return Array.isArray(detail?.projects) ? detail.projects.length : 0;
+}
 
 export default function AutomationSolution() {
   const { t, lang } = useLanguage();
@@ -109,6 +145,16 @@ export default function AutomationSolution() {
   // Reading progress through the solutions list, drawn as a line along the
   // bottom of the jump nav (CSS reads --p, 0–1). One rAF per scroll frame.
   const navRef = useRef(null);
+
+  // the side dots: the hero, each solution band and the closing band. The
+  // page renders straight into the page shell (the header styles look for
+  // the hero there), so the root is read through the hero section.
+  const heroRef = useRef(null);
+  const [pageRoot] = useState(() => ({
+    get current() {
+      return heroRef.current?.parentElement || null;
+    },
+  }));
   useEffect(() => {
     const list = document.querySelector(".sol-list");
     const nav = navRef.current;
@@ -152,7 +198,7 @@ export default function AutomationSolution() {
 
   return (
     <>
-      <section className="as-hero">
+      <section className="as-hero" ref={heroRef}>
         {heroBgImage && (
           <div className="as-hero__media" aria-hidden="true">
             {heroIsVideo ? (
@@ -177,9 +223,9 @@ export default function AutomationSolution() {
             <ul className="as-hero__brands" aria-label={t("automationSolution.heroBrands")}>
               {brands.map((b) => (
                 <li key={b.id}>
-                  <Link to={`/products/${b.slug}`} className="as-hero__brand">
-                    {b.logo_url ? <img src={b.logo_url} alt={b.name} /> : <span>{b.name}</span>}
-                  </Link>
+                  <span className="as-hero__brand">
+                    {b.logo_url ? <BrandMark src={b.logo_url} alt={b.name} /> : <span>{b.name}</span>}
+                  </span>
                 </li>
               ))}
             </ul>
@@ -236,89 +282,99 @@ export default function AutomationSolution() {
         </div>
       </nav>
 
-      <section className="section sol-list">
-        <div className="container">
-          {solutions.map((s, i) => {
-            const name = solutionText(s, "name");
-            const relatedLabel = (lang === "th" && s.related_label_th) || s.related_label || t("automationSolution.relatedProducts");
-            return (
-              <Reveal as="article" className={`solution-block ${i % 2 ? "solution-block--flip" : ""}`} key={s.slug} id={s.slug}>
-                <div className="solution-block__visual" aria-hidden="true">
-                  {s.image_url && !brokenImages[s.slug] ? (
-                    <img
-                      src={s.image_url}
-                      alt=""
-                      className="solution-block__image"
-                      loading="lazy"
-                      decoding="async"
-                      style={{
-                        objectPosition: `${s.image_position_x ?? 50}% ${s.image_position_y ?? 50}%`,
-                      }}
-                      onError={() => setBrokenImages((prev) => ({ ...prev, [s.slug]: true }))}
-                    />
-                  ) : (
-                    <span className="solution-block__glyph">{name.charAt(0)}</span>
+      <section className="sol-list sol-bands">
+        {solutions.map((s, i) => {
+          const name = solutionText(s, "name");
+          const relatedLabel = (lang === "th" && s.related_label_th) || s.related_label || t("automationSolution.relatedProducts");
+          const no = String(i + 1).padStart(2, "0");
+          const work = projectCount(s);
+          return (
+            <Reveal as="article" className={`sol-band${i % 2 ? " sol-band--flip" : ""}`} key={s.slug} id={s.slug}>
+              <div className="sol-band__media" aria-hidden="true">
+                {s.image_url && !brokenImages[s.slug] ? (
+                  <img
+                    src={s.image_url}
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                    style={{ objectPosition: `${s.image_position_x ?? 50}% ${s.image_position_y ?? 50}%` }}
+                    onError={() => setBrokenImages((prev) => ({ ...prev, [s.slug]: true }))}
+                  />
+                ) : (
+                  <span className="sol-band__glyph">{name.charAt(0)}</span>
+                )}
+              </div>
+
+              <div className="sol-band__body">
+                <span className="sol-band__ghost" aria-hidden="true">
+                  {no}
+                </span>
+                <span className="sol-band__eyebrow">
+                  {t("automationSolution.solutionLabel")} {no} / {String(solutions.length).padStart(2, "0")}
+                </span>
+                <h2 className="sol-band__title">{name}</h2>
+                <p className="sol-band__summary">{solutionText(s, "summary")}</p>
+
+                {(solutionText(s, "services") || []).length > 0 && (
+                  <>
+                    <h3 className="sol-band__label">{t("automationSolution.servicesLabel")}</h3>
+                    <ul className="sol-band__chips">
+                      {solutionText(s, "services").map((item) => (
+                        <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                  </>
+                )}
+
+                {(solutionText(s, "benefits") || []).length > 0 && (
+                  <>
+                    <h3 className="sol-band__label">{t("automationSolution.benefitsLabel")}</h3>
+                    <ul className="sol-band__benefits">
+                      {solutionText(s, "benefits").map((item, bi) => (
+                        <li key={item} style={{ "--i": bi }}>
+                          <span className="sol-band__tick" aria-hidden="true">
+                            <ContactIcon name="check" size={13} />
+                          </span>
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                )}
+
+                <div className="sol-band__actions">
+                  <Link to={discussHref(name)} className="btn btn-primary">
+                    {t("automationSolution.discuss")} <span className="btn-arrow">→</span>
+                  </Link>
+                  <Link to={`/automation-solution/${s.slug}`} className="sol-band__more">
+                    {work > 0
+                      ? t("automationSolution.moreWithWork").replace("{n}", work)
+                      : t("automationSolution.moreDetail")}
+                    <span className="btn-arrow" aria-hidden="true">→</span>
+                  </Link>
+                  {s.related_url &&
+                    (isInternal(s.related_url) ? (
+                      <Link to={s.related_url} className="solution-block__link">
+                        {relatedLabel}
+                        <ContactIcon name="arrow" size={16} />
+                      </Link>
+                    ) : (
+                      <a href={s.related_url} className="solution-block__link" target="_blank" rel="noopener noreferrer">
+                        {relatedLabel}
+                        <ContactIcon name="external" size={16} />
+                      </a>
+                    ))}
+                  {s.brochure_url && (
+                    <a href={s.brochure_url} className="solution-block__link" target="_blank" rel="noopener noreferrer">
+                      <ContactIcon name="download" size={16} />
+                      {t("automationSolution.brochure")}
+                    </a>
                   )}
                 </div>
-                <div className="solution-block__content">
-                  <h2>{name}</h2>
-                  <p className="solution-block__summary">{solutionText(s, "summary")}</p>
-
-                  <div className="solution-block__lists">
-                    <div>
-                      <h3 className="solution-block__list-title">{t("automationSolution.servicesLabel")}</h3>
-                      <ul className="solution-block__services">
-                        {(solutionText(s, "services") || []).map((item) => (
-                          <li key={item}>{item}</li>
-                        ))}
-                      </ul>
-                    </div>
-                    <div className="solution-block__benefits">
-                      <h3 className="solution-block__list-title">{t("automationSolution.benefitsLabel")}</h3>
-                      <ul>
-                        {(solutionText(s, "benefits") || []).map((item, bi) => (
-                          <li key={item} style={{ "--i": bi }}>
-                            <span className="solution-block__tick" aria-hidden="true">
-                              <ContactIcon name="check" size={14} />
-                            </span>
-                            {item}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  </div>
-
-                  <div className="solution-block__actions">
-                    <Link to={discussHref(name)} className="btn btn-primary">
-                      {t("automationSolution.discuss")} <span className="btn-arrow">→</span>
-                    </Link>
-                    <Link to={`/automation-solution/${s.slug}`} className="btn">
-                      {t("automationSolution.more")}
-                    </Link>
-                    {s.related_url &&
-                      (isInternal(s.related_url) ? (
-                        <Link to={s.related_url} className="solution-block__link">
-                          {relatedLabel}
-                          <ContactIcon name="arrow" size={16} />
-                        </Link>
-                      ) : (
-                        <a href={s.related_url} className="solution-block__link" target="_blank" rel="noopener noreferrer">
-                          {relatedLabel}
-                          <ContactIcon name="external" size={16} />
-                        </a>
-                      ))}
-                    {s.brochure_url && (
-                      <a href={s.brochure_url} className="solution-block__link" target="_blank" rel="noopener noreferrer">
-                        <ContactIcon name="download" size={16} />
-                        {t("automationSolution.brochure")}
-                      </a>
-                    )}
-                  </div>
-                </div>
-              </Reveal>
-            );
-          })}
-        </div>
+              </div>
+            </Reveal>
+          );
+        })}
       </section>
 
       <section className="cta-band history-cta">
@@ -335,6 +391,12 @@ export default function AutomationSolution() {
           </div>
         </Reveal>
       </section>
+
+      <SectionNav
+        rootRef={pageRoot}
+        labels={t("history.sectionNav")}
+        selector=":scope > section.as-hero, :scope > .sol-bands > .sol-band, :scope > section.cta-band"
+      />
     </>
   );
 }
