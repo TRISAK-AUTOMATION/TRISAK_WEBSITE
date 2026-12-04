@@ -6,26 +6,15 @@ import HeroSlideshow from "../../components/HeroSlideshow.jsx";
 import Reveal from "../../components/Reveal.jsx";
 import SeriesRow from "../../components/SeriesRow.jsx";
 import { useLanguage } from "../../i18n/LanguageContext.jsx";
-import { GUIDE_BASE, cachedGuide, fill, loadGuide, seriesHref, tx, typeHref, typeName } from "../../utils/guide.js";
-import { TYPE_LANDINGS, lt } from "../../data/productLandings.js";
-import ProductLanding from "./ProductLanding.jsx";
-
-// a type page built from the admin category tree: one card per sub-category with its series
-const CATEGORIES_HEAD = {
-  eyebrow: { en: "Categories", th: "หมวดหมู่สินค้า" },
-  title: { en: "Choose by category", th: "เลือกตามหมวดหมู่" },
-};
+import { GUIDE_BASE, cachedGuide, fill, loadGuide, tx, typeHref, typeName } from "../../utils/guide.js";
 
 /**
  * Products guide: the main series, grouped by product type.
  *   /products/series              every type, each with its series
- *   /products/series/:typeSlug    one type: its series by sub-category, then a link to…
- *   /products/guide/:typeSlug     …the type's "pick for the job" page (`landing`)
+ *   /products/series/:typeSlug    one type: its series by sub-category
  *   ?brand=omron                  only that brand's series
  */
-const landingHref = (slug) => `/products/guide/${slug}`;
-
-export default function GuideOverview({ landing = false }) {
+export default function GuideOverview() {
   const { typeSlug } = useParams();
   const { t, lang } = useLanguage();
   const [guide, setGuide] = useState(cachedGuide);
@@ -69,25 +58,6 @@ export default function GuideOverview({ landing = false }) {
     .map((tp) => ({ ...tp, series: tp.series.filter((s) => !brand || s.brand_slug === brand) }))
     .filter((tp) => !brand || tp.series.length); // every type shows on the overview, even before it has series
 
-  // a type's "pick for the job" page: sections like the product sales pages (hand-written content wins)
-  const landingData = focus && (TYPE_LANDINGS[focus.slug] || typeLanding(focus, guide.subcategories || [], t, lang));
-  // the landing page's heading: categories (relay-style) or brands (robot-style)
-  const landingTitle = landingData && lt((landingData.categoriesHead || landingData.brandsHead).title, lang);
-  if (focus && landing) {
-    return (
-      <ProductLanding
-        key={focus.slug}
-        data={landingData}
-        crumbs={[
-          { label: t("nav.home"), to: "/" },
-          { label: t("nav.products"), to: "/products" },
-          { label: t("nav.productSeries"), to: GUIDE_BASE },
-          { label: typeName(focus, lang), to: typeHref(focus.slug) },
-          { label: landingTitle },
-        ]}
-      />
-    );
-  }
   const focusSeries = focus ? focus.series.filter((s) => !brand || s.brand_slug === brand) : [];
 
   const heroImages = Array.isArray(pageContent?.hero_bg_images) && pageContent.hero_bg_images.length
@@ -136,11 +106,6 @@ export default function GuideOverview({ landing = false }) {
               ))}
             </div>
           )}
-          {focus && (
-            <Link to={landingHref(focus.slug)} className="guide-bar__pick">
-              {landingTitle} <span aria-hidden="true">→</span>
-            </Link>
-          )}
         </div>
       </nav>
 
@@ -172,12 +137,8 @@ export default function GuideOverview({ landing = false }) {
           )}
           {guide && !notFound && !(focus ? focusSeries.length : types.length) && <p className="empty-state">{t("guide.empty")}</p>}
 
-          {/* a type's page: its series (the "pick for the job" page is linked from the bar above) */}
-          {focus && (
-            <>
-              <SeriesByCategory series={focusSeries} subcategories={guide.subcategories || []} lang={lang} />
-            </>
-          )}
+          {/* a type's page: its series */}
+          {focus && <SeriesByCategory series={focusSeries} subcategories={guide.subcategories || []} lang={lang} />}
 
           {/* overview lists only the types; their series are on each type's page */}
           {!focus && types.map((tp, i) => (
@@ -211,27 +172,6 @@ export default function GuideOverview({ landing = false }) {
       </section>
     </>
   );
-}
-
-/** Landing content for a type from the admin category tree; text per category is added later. */
-function typeLanding(type, subcategories, t, lang) {
-  const name = typeName(type, lang);
-  const catName = (c) => (lang === "th" && c.name_th ? c.name_th : c.name).trim();
-  const link = (s) => ({ name: s.name, href: seriesHref(s) });
-  const direct = type.series.filter((s) => !(s.category_path || []).length);
-  const categories = subcategories
-    .filter((c) => c.parent_id === type.id)
-    .map((c) => ({ id: c.slug, tag: catName(c), series: type.series.filter((s) => (s.category_path || []).includes(c.id)).map(link) }));
-  if (direct.length) categories.unshift({ id: `${type.slug}-series`, tag: name, series: direct.map(link) });
-  return {
-    title: name,
-    meta: t("guide.heroMeta"),
-    tagline: tx(type, "summary", lang, "summary_en"),
-    quoteTopic: name,
-    categoriesHead: CATEGORIES_HEAD,
-    categories,
-    cta: { title: t("guide.ctaTitle"), text: t("guide.ctaSub"), button: t("guide.askEngineer") },
-  };
 }
 
 /**

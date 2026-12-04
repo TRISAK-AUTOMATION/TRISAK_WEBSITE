@@ -871,37 +871,3 @@
 .guide-cats__jump + .guide-cat {
   padding-top: 16px;
 }
-
-/* a type's page: link to its "pick for the job" page, at the right end of the bar */
-.guide-bar__pick {
-  flex: none;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-left: auto;
-  padding: 9px 18px;
-  border-radius: 999px;
-  font-size: 13px;
-  font-weight: 700;
-  white-space: nowrap;
-  color: #fff;
-  background: var(--accent-signal);
-  text-decoration: none;
-  transition: background 0.2s ease;
-}
-
-.guide-bar__pick:hover {
-  background: #0a2079;
-}
-
-.guide-bar__pick:focus-visible {
-  outline: 2px solid var(--accent-signal);
-  outline-offset: 3px;
-}
-
-@media (max-width: 860px) {
-  .guide-bar__pick {
-    margin-left: 0;
-    justify-content: center;
-  }
-}
