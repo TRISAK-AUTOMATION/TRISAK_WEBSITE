@@ -1,0 +1,298 @@
+{
+  "name": "E2K-C",
+  "slug": "e2k",
+  "tagline": "Long-distance capacitive sensor with adjustable sensitivity.",
+  "tagline_th": "เซนเซอร์แบบคาปาซิทีฟระยะตรวจจับไกล ปรับความไวได้",
+  "description": "E2K-C is a long-distance capacitive proximity sensor with adjustable sensitivity that detects both conductors and dielectrics. Standard Models sense up to 25 mm (adjustable 3 to 25 mm) and Noise-resistant Models up to 20 mm (adjustable 3 to 20 mm) for environments with strong noise. DC 3-wire and AC/DC 2-wire models carry CE marking.",
+  "description_th": "E2K-C คือเซนเซอร์พร็อกซิมิตีแบบคาปาซิทีฟระยะตรวจจับไกลที่ปรับความไวได้ ตรวจจับได้ทั้งวัตถุที่เป็นตัวนำและไดอิเล็กทริก รุ่นมาตรฐานตรวจจับได้ถึง 25 mm (ปรับได้ 3 ถึง 25 mm) และรุ่นทนสัญญาณรบกวนตรวจจับได้ถึง 20 mm (ปรับได้ 3 ถึง 20 mm) สำหรับพื้นที่ที่มีสัญญาณรบกวนสูง รุ่น DC 3 สายและ AC/DC 2 สายได้รับเครื่องหมาย CE",
+  "key_specs": [
+    {
+      "value": "25 mm",
+      "label_en": "Sensing distance (Standard Models, adjustable 3 to 25 mm)",
+      "label_th": "ระยะตรวจจับ (รุ่นมาตรฐาน ปรับได้ 3 ถึง 25 mm)"
+    },
+    {
+      "value": "20 mm",
+      "label_en": "Sensing distance (Noise-resistant Models, adjustable 3 to 20 mm)",
+      "label_th": "ระยะตรวจจับ (รุ่นทนสัญญาณรบกวน ปรับได้ 3 ถึง 20 mm)"
+    },
+    {
+      "value": "34 dia.",
+      "label_en": "Body size (unshielded)",
+      "label_th": "ขนาดตัวเซนเซอร์ (แบบไม่มีชีลด์)"
+    },
+    {
+      "value": "IP66",
+      "label_en": "Degree of protection, Standard Models (IEC 60529)",
+      "label_th": "ระดับการป้องกัน รุ่นมาตรฐาน (IEC 60529)"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Adjustable sensitivity",
+      "title_th": "ปรับความไวได้",
+      "body_en": "Sensing distance is adjustable from 3 to 25 mm on Standard Models and 3 to 20 mm on Noise-resistant Models. A sensitivity adjustment driver (Y92E-KC25) is provided with Standard Models.",
+      "body_th": "ปรับระยะตรวจจับได้ 3 ถึง 25 mm ในรุ่นมาตรฐาน และ 3 ถึง 20 mm ในรุ่นทนสัญญาณรบกวน รุ่นมาตรฐานมีไขควงปรับความไว (Y92E-KC25) ให้มาพร้อมสินค้า"
+    },
+    {
+      "image": "",
+      "title_en": "Detects conductors and dielectrics",
+      "title_th": "ตรวจจับได้ทั้งตัวนำและไดอิเล็กทริก",
+      "body_en": "Detectable objects are conductors and dielectrics. Objects in metal containers can be detected indirectly through a nonmetallic window.",
+      "body_th": "ตรวจจับวัตถุได้ทั้งที่เป็นตัวนำและไดอิเล็กทริก และตรวจจับวัตถุในภาชนะโลหะทางอ้อมได้ผ่านช่องหน้าต่างที่ไม่ใช่โลหะ"
+    },
+    {
+      "image": "",
+      "title_en": "Noise-resistant models",
+      "title_th": "รุ่นทนสัญญาณรบกวน",
+      "body_en": "Noise-resistant Models (E2K-C20M) are available for environments with strong noise.",
+      "body_th": "มีรุ่นทนสัญญาณรบกวน (E2K-C20M) สำหรับพื้นที่ที่มีสัญญาณรบกวนสูง"
+    },
+    {
+      "image": "",
+      "title_en": "DC, AC and AC/DC power options",
+      "title_th": "เลือกไฟเลี้ยง DC, AC หรือ AC/DC ได้",
+      "body_en": "DC 3-wire NPN or PNP, AC 2-wire (100 to 220 VAC) and AC/DC 2-wire (24 to 240 VAC/VDC) models, each in NO or NC operation.",
+      "body_th": "มีรุ่น DC 3 สาย NPN หรือ PNP, AC 2 สาย (100 ถึง 220 VAC) และ AC/DC 2 สาย (24 ถึง 240 VAC/VDC) เลือกแบบ NO หรือ NC ได้ทุกแบบ"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Sensing",
+      "title_th": "การตรวจจับ",
+      "rows": [
+        {
+          "value": "25 mm, adjustable 3 to 25 mm (E2K-C25M); 20 mm, adjustable 3 to 20 mm (E2K-C20M)",
+          "label_en": "Sensing distance",
+          "label_th": "ระยะตรวจจับ"
+        },
+        {
+          "value": "Conductors and dielectrics",
+          "label_en": "Detectable object",
+          "label_th": "วัตถุที่ตรวจจับได้"
+        },
+        {
+          "value": "Grounded metal plate: 50 × 50 × 1 mm",
+          "label_en": "Standard sensing object",
+          "label_th": "วัตถุตรวจจับมาตรฐาน"
+        },
+        {
+          "value": "15% max. of sensing distance",
+          "label_en": "Differential travel",
+          "label_th": "ระยะดิฟเฟอเรนเชียล"
+        },
+        {
+          "value": "E2K-C25ME/F: 70 Hz; E2K-C25MY: 10 Hz; E2K-C20MC: 40 Hz; E2K-C20MT: AC power 25 Hz, DC power 40 Hz (average)",
+          "label_en": "Response frequency",
+          "label_th": "ความถี่การตอบสนอง"
+        }
+      ]
+    },
+    {
+      "title_en": "Electrical",
+      "title_th": "ไฟฟ้า",
+      "rows": [
+        {
+          "value": "DC 3-wire: 12 to 24 VDC (10 to 30 VDC), ripple (p-p) 10% max.; E2K-C25MY: 100 to 220 VAC (90 to 250 VAC), 50/60 Hz; E2K-C20MT: 24 to 240 VAC (20 to 250 VAC), 50/60 Hz, 24 to 240 VDC (20 to 250 VDC)",
+          "label_en": "Power supply voltage (operating voltage range)",
+          "label_th": "แรงดันไฟเลี้ยง (ช่วงแรงดันใช้งาน)"
+        },
+        {
+          "value": "E2K-C25ME/F: 10 mA max. at 12 VDC, 16 mA max. at 24 VDC; E2K-C20MC: 13 mA max. at 24 VDC",
+          "label_en": "Current consumption",
+          "label_th": "กระแสสิ้นเปลือง"
+        },
+        {
+          "value": "E2K-C25MY: 1 mA max. at 100 VAC, 2 mA max. at 200 VAC; E2K-C20MT: 1.5 mA max. at 24 VDC, 1.7 mA max. at 110 VAC, 2.5 mA max. at 250 VAC",
+          "label_en": "Leakage current (output OFF)",
+          "label_th": "กระแสรั่ว (เอาต์พุต OFF)"
+        },
+        {
+          "value": "E2K-C25ME/F: 200 mA max.; E2K-C20MC: 250 mA max.; 2-wire models: 5 to 200 mA (resistive load)",
+          "label_en": "Load current",
+          "label_th": "กระแสโหลด"
+        },
+        {
+          "value": "E2K-C25ME/F: 2 V max. (200 mA, 2 m cable); E2K-C20MC: 2.5 V max. (250 mA, 2 m cable); E2K-C20MT: AC power 10 V max., DC power 8 V max.",
+          "label_en": "Residual voltage",
+          "label_th": "แรงดันตกค้าง"
+        },
+        {
+          "value": "NO (model suffix 1) or NC (model suffix 2)",
+          "label_en": "Operation mode",
+          "label_th": "โหมดการทำงาน"
+        },
+        {
+          "value": "E2K-C25ME/F: reverse polarity protection, surge suppressor; E2K-C25MY: surge suppressor; E2K-C20MC: reverse polarity protection, load short-circuit protection",
+          "label_en": "Protection circuits",
+          "label_th": "วงจรป้องกัน"
+        },
+        {
+          "value": "50 MΩ min. (at 500 VDC) between current-carrying parts and case",
+          "label_en": "Insulation resistance",
+          "label_th": "ความต้านทานฉนวน"
+        },
+        {
+          "value": "DC models: 1,000 VAC, 50/60 Hz for 1 min; AC and AC/DC models: 1,500 VAC, 50/60 Hz for 1 min (between current-carrying parts and case)",
+          "label_en": "Dielectric strength",
+          "label_th": "ความทนแรงดันไฟฟ้า"
+        }
+      ]
+    },
+    {
+      "title_en": "Environment",
+      "title_th": "สภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "Operating/Storage: -25 to 70 °C (no icing or condensation)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "Operating/Storage: 35% to 95% (no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "±15% max. of sensing distance at 23 °C in -10 to 55 °C; ±25% max. in -25 to 70 °C",
+          "label_en": "Temperature influence",
+          "label_th": "ผลกระทบจากอุณหภูมิ"
+        },
+        {
+          "value": "Standard Models: IEC 60529 IP66; Noise-resistant Models: IEC 60529 IP65",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "10 to 55 Hz, 1.5 mm double amplitude for 2 hours each in X, Y and Z",
+          "label_en": "Vibration resistance (destruction)",
+          "label_th": "ทนการสั่นสะเทือน (ขีดจำกัดเสียหาย)"
+        },
+        {
+          "value": "500 m/s² 10 times each in X, Y and Z",
+          "label_en": "Shock resistance (destruction)",
+          "label_th": "ทนแรงกระแทก (ขีดจำกัดเสียหาย)"
+        }
+      ]
+    },
+    {
+      "title_en": "Mechanical",
+      "title_th": "กลไก",
+      "rows": [
+        {
+          "value": "Pre-wired (standard cable length 2 m)",
+          "label_en": "Connection method",
+          "label_th": "วิธีการต่อสาย"
+        },
+        {
+          "value": "Standard Models: heat-resistant ABS; Noise-resistant Models: PBT",
+          "label_en": "Case material",
+          "label_th": "วัสดุตัวเรือน"
+        },
+        {
+          "value": "E2K-C25ME/F: detection indicator (red); E2K-C25MY: operation indicator (red); E2K-C20M: operation indicator (yellow)",
+          "label_en": "Indicators",
+          "label_th": "ไฟแสดงสถานะ"
+        },
+        {
+          "value": "Standard Models: approx. 200 g; Noise-resistant Models: approx. 240 g (packed state)",
+          "label_en": "Weight",
+          "label_th": "น้ำหนัก"
+        },
+        {
+          "value": "Mounting Bracket (Y92E-A34), M4 screws, instruction manual; Standard Models also include sensitivity adjustment driver (Y92E-KC25)",
+          "label_en": "Accessories",
+          "label_th": "อุปกรณ์ที่ให้มา"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Detection of conductors and dielectrics\nIndirect detection through nonmetallic windows in metal containers",
+  "applications_th": "ตรวจจับวัตถุที่เป็นตัวนำและไดอิเล็กทริก\nตรวจจับทางอ้อมผ่านช่องหน้าต่างที่ไม่ใช่โลหะของภาชนะโลหะ",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Detection of conductors and dielectrics",
+      "title_th": "ตรวจจับวัตถุที่เป็นตัวนำและไดอิเล็กทริก"
+    },
+    {
+      "image": "",
+      "title_en": "Indirect detection through nonmetallic windows in metal containers",
+      "title_th": "ตรวจจับทางอ้อมผ่านช่องหน้าต่างที่ไม่ใช่โลหะของภาชนะโลหะ"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/e2k-c_long-distance_capacitive_proximity_sensor_datasheet_en.pdf",
+  "model_prefixes": "E2K-",
+  "sources": [
+    {
+      "label": "E2K-C Long-distance Capacitive Sensor with Adjustable Sensitivity datasheet, CSM_E2K-C_DS_E_6_5",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/e2k-c_long-distance_capacitive_proximity_sensor_datasheet_en.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "success",
+    "source_files": [
+      {
+        "file": "e2k-c_long-distance_capacitive_proximity_sensor_datasheet_en.pdf",
+        "revision": "CSM_E2K-C_DS_E_6_5",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/e2k-c_long-distance_capacitive_proximity_sensor_datasheet_en.pdf",
+        "pages_used": "1, 2, 3, 6, 7"
+      }
+    ],
+    "empty_fields": [
+      "highlights[].image",
+      "application_items[].image"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "Long-distance capacitive sensor with adjustable sensitivity.",
+        "why": "Taken from the p.1 title; no marketing headline in the datasheet."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from the p.1 bullets, Ordering Information and the Ratings tables."
+      },
+      {
+        "field": "highlights",
+        "text": "All titles and bodies",
+        "why": "Datasheet has only two feature bullets (CE marking, noise-resistant models). Other highlights were assembled from Ordering Information (p.1), Ratings (p.2-3) and Safety Precautions 'Indirect Detection' (p.7)."
+      },
+      {
+        "field": "applications_en / application_items",
+        "text": "Detection of conductors and dielectrics; Indirect detection through nonmetallic windows in metal containers",
+        "why": "Datasheet has no applications list. Derived from 'Detectable object' (p.2) and Safety Precautions 'Indirect Detection' (p.7)."
+      },
+      {
+        "field": "key_specs / spec_groups grouping and labels",
+        "text": "Group titles Sensing/Electrical/Environment/Mechanical; model-group shorthand E2K-C25ME/F, E2K-C25MY, E2K-C20MC, E2K-C20MT",
+        "why": "Grouping chosen by editor; values copied from the Standard and Noise-resistant Ratings tables. The PDF text layout interleaves table columns, so the per-model assignment of load current / residual voltage / indicators for the Noise-resistant table should be checked against the PDF."
+      },
+      {
+        "field": "spec_groups 'Accessories' Y92E-A34 for Noise-resistant Models",
+        "text": "Mounting Bracket (Y92E-A34)",
+        "why": "Ordering Information lists Y92E-A34 as provided with the product without splitting by model; Noise-resistant Ratings table lists only 'Mounting Bracket'."
+      },
+      {
+        "field": "model_prefixes",
+        "text": "E2K-",
+        "why": "Model numbers are E2K-C25ME1 etc., so 'E2K-C-' would never match. 'E2K-' would also catch any E2K-F / E2K-L products in the DB; those families are not covered by this datasheet."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "e2k-c_ds_e_6_5_csm457.pdf (same revision, Japan site; 403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/e2k-c_ds_e_6_5_csm457.pdf"
+      }
+    ],
+    "variants": {
+      "included": "E2K-C25ME1/ME2/MF1/MF2/MY1/MY2 (Standard, 2 m), E2K-C20MC1/MC2/MT1/MT2 (Noise-resistant, 2 m). UL model E2K-C25MY1-US noted on p.1.",
+      "excluded": "E2K-F and E2K-L are not in CSM_E2K-C_DS_E_6_5; not included.",
+      "discontinued": "None marked discontinued in the datasheet. Omron product lineup page (ia.omron.com/products/family/470) returned 403, so status not checked online."
+    }
+  }
+}
