@@ -1,0 +1,354 @@
+{
+  "name": "ZG Series",
+  "slug": "zg",
+  "tagline": "2D laser profile measurement sensor for stable measurement regardless of color, material and shape.",
+  "tagline_th": "เซนเซอร์วัดโปรไฟล์ 2 มิติด้วยเลเซอร์ วัดได้เสถียรไม่ว่าสี วัสดุ หรือรูปทรงของชิ้นงาน",
+  "description": "ZG2 is a 2D measurement Smart Sensor made of a sensor head and a controller: just connect the two. A band-like laser beam is projected on the object and the reflection is received by a CCD, so the X and Z axes are measured at the same time without moving the sensor or the object. Four sensor heads cover measurement widths of 3, 8, 22 and 70 mm (typical), with height resolution down to 0.25 µm. The controller has a 2.2-inch color LCD to view profiles and set parameters, measures up to eight items at once (height, step, edge position and width, angle, intersection, sectional area), and has USB, RS-232C, analog and judgment outputs. Two controllers can be linked to extend the measurement width to 140 mm.",
+  "description_th": "ZG2 คือ Smart Sensor สำหรับวัดแบบ 2 มิติ ประกอบด้วยหัวเซนเซอร์และคอนโทรลเลอร์ แค่เสียบต่อกันก็ใช้งานได้ หัวเซนเซอร์ฉายลำแสงเลเซอร์แบบแถบลงบนชิ้นงาน แล้วรับแสงสะท้อนด้วย CCD จึงวัดแกน X และ Z ได้พร้อมกันโดยไม่ต้องเลื่อนเซนเซอร์หรือชิ้นงาน มีหัวเซนเซอร์ 4 รุ่น ความกว้างการวัด 3, 8, 22 และ 70 mm (ค่าทั่วไป) ความละเอียดแนวสูงถึง 0.25 µm คอนโทรลเลอร์มีจอ LCD สี 2.2 นิ้ว สำหรับดูโปรไฟล์และตั้งค่า วัดได้พร้อมกันสูงสุด 8 รายการ (ความสูง ขั้นบันได ตำแหน่งและความกว้างขอบ มุม จุดตัด พื้นที่หน้าตัด) และมี USB, RS-232C, เอาต์พุตอนาล็อก และเอาต์พุตผลตัดสิน ลิงก์คอนโทรลเลอร์ 2 ตัวเพื่อขยายความกว้างการวัดได้ถึง 140 mm",
+  "key_specs": [
+    {
+      "value": "3 / 8 / 22 / 70 mm (typical)",
+      "label_en": "Measurement width (by sensor head)",
+      "label_th": "ความกว้างการวัด (ตามหัวเซนเซอร์)"
+    },
+    {
+      "value": "0.25 µm (ZG2-WDS3VT)",
+      "label_en": "Best height resolution",
+      "label_th": "ความละเอียดแนวสูงสูงสุด"
+    },
+    {
+      "value": "5 ms (high-speed mode)",
+      "label_en": "Fastest measurement cycle",
+      "label_th": "รอบการวัดเร็วสุด"
+    },
+    {
+      "value": "Up to 8 items",
+      "label_en": "Simultaneous measurements",
+      "label_th": "วัดพร้อมกัน"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Stable on black and matt objects",
+      "title_th": "วัดชิ้นงานสีดำและผิวด้านได้เสถียร",
+      "body_en": "12 times the sensitivity of conventional sensors and the ONPS optical system resist ambient light up to 7,000 lx. The APS (Auto Profile Search) function tunes sensitivity and background suppression automatically at the push of a button.",
+      "body_th": "ความไวสูงกว่ารุ่นเดิม 12 เท่า และระบบออปติก ONPS ทนแสงรบกวนได้ถึง 7,000 lx ฟังก์ชัน APS (Auto Profile Search) ปรับความไวและการตัดแสงพื้นหลังให้อัตโนมัติด้วยการกดปุ่มเดียว"
+    },
+    {
+      "image": "",
+      "title_en": "Transparent and glossy objects",
+      "title_th": "วัดชิ้นงานใสและผิวมันวาว",
+      "body_en": "ZG2-WDS3VT has a high-performance gauss lens (TAGG) that receives reflection at inclinations up to ±5°, 2.5 times the conventional tolerance, for lenses, glass and glossy parts.",
+      "body_th": "ZG2-WDS3VT ใช้เลนส์ gauss ประสิทธิภาพสูง (TAGG) รับแสงสะท้อนได้แม้ชิ้นงานเอียงถึง ±5° ทนการเอียงได้มากกว่ารุ่นเดิม 2.5 เท่า เหมาะกับเลนส์ กระจก และชิ้นงานผิวมันวาว"
+    },
+    {
+      "image": "",
+      "title_en": "High-speed multi sensitivity",
+      "title_th": "Multi Sensitivity ความเร็วสูง",
+      "body_en": "Images taken at several sensitivity levels are combined into one profile for objects with mixed materials or complex shapes, now up to 10 times faster than before for high-speed takt-time lines.",
+      "body_th": "รวมภาพที่ถ่ายด้วยความไวหลายระดับเป็นโปรไฟล์เดียว สำหรับชิ้นงานหลายวัสดุหรือรูปทรงซับซ้อน เร็วขึ้นสูงสุด 10 เท่าจากรุ่นเดิม ใช้กับสายการผลิตรอบเร็วได้"
+    },
+    {
+      "image": "",
+      "title_en": "Setup in three steps",
+      "title_th": "ตั้งค่าเพียง 3 ขั้นตอน",
+      "body_en": "Display the profile, select the measurement item icon, then enclose the range to be measured. Installation correction and position/inclination correction help keep in-line measurement stable.",
+      "body_th": "แสดงโปรไฟล์ เลือกไอคอนรายการวัด แล้วตีกรอบช่วงที่ต้องการวัด มีฟังก์ชันชดเชยการติดตั้งและชดเชยตำแหน่ง/ความเอียง ช่วยให้วัดในไลน์ได้เสถียร"
+    },
+    {
+      "image": "",
+      "title_en": "Link two heads for 140 mm",
+      "title_th": "ลิงก์ 2 หัววัดได้ 140 mm",
+      "body_en": "Two sensor controllers linked through the controller link unit run two sensor heads in sync to extend the measurement range to 140 mm. Extension cables allow up to 27 m between sensor head and controller.",
+      "body_th": "ลิงก์คอนโทรลเลอร์ 2 ตัวผ่าน Controller Link Unit ให้หัวเซนเซอร์ 2 ตัววัดพร้อมกัน ขยายช่วงวัดได้ถึง 140 mm และใช้สายต่อขยายให้หัวเซนเซอร์ห่างจากคอนโทรลเลอร์ได้ถึง 27 m"
+    },
+    {
+      "image": "",
+      "title_en": "PC software included",
+      "title_th": "มีซอฟต์แวร์สำหรับ PC",
+      "body_en": "Smart Monitor ZG2, supplied with ZG2-WDC□1A controllers, gives full parameter setting, enlarged profile display, and logging of measurement values and profiles over USB.",
+      "body_th": "Smart Monitor ZG2 ที่มากับคอนโทรลเลอร์ ZG2-WDC□1A ใช้ตั้งค่าได้ครบ ขยายดูโปรไฟล์บนจอ PC และบันทึกค่าวัดและโปรไฟล์ผ่าน USB"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Sensor heads",
+      "title_th": "หัวเซนเซอร์",
+      "rows": [
+        {
+          "value": "ZG2-WDS3VT, ZG2-WDS8T, ZG2-WDS22, ZG2-WDS70 (cable 0.5 m or 2 m)",
+          "label_en": "Models",
+          "label_th": "รุ่น"
+        },
+        {
+          "value": "ZG2-WDS3VT: 3 mm; ZG2-WDS8T: 8 mm; ZG2-WDS22: 22 mm; ZG2-WDS70: 70 mm (typical)",
+          "label_en": "Measurement range (width)",
+          "label_th": "ช่วงวัด (แนวกว้าง)"
+        },
+        {
+          "value": "ZG2-WDS3VT: 22.3 ±0.5 mm (regular), 10.6 ±0.4 mm (diffuse); ZG2-WDS8T: 50 ±3 mm (diffuse), 44 ±2 mm (regular); ZG2-WDS22: 100 ±12 mm (diffuse), 94 ±10 mm (regular); ZG2-WDS70: 210 ±48 mm (diffuse, high-precision mode)",
+          "label_en": "Measurement range (height)",
+          "label_th": "ช่วงวัด (แนวสูง)"
+        },
+        {
+          "value": "ZG2-WDS3VT: 0.25 µm; ZG2-WDS8T: 1 µm; ZG2-WDS22: 2.5 µm; ZG2-WDS70: 6 µm",
+          "label_en": "Resolution (height)",
+          "label_th": "ความละเอียด (แนวสูง)"
+        },
+        {
+          "value": "ZG2-WDS3VT: 5 µm; ZG2-WDS8T: 13 µm; ZG2-WDS22: 35 µm; ZG2-WDS70: 111 µm (width / 631 pixels)",
+          "label_en": "Resolution (width)",
+          "label_th": "ความละเอียด (แนวกว้าง)"
+        },
+        {
+          "value": "±0.1% F.S.",
+          "label_en": "Linearity (height)",
+          "label_th": "ความเป็นเชิงเส้น (แนวสูง)"
+        },
+        {
+          "value": "ZG2-WDS8T/WDS22/WDS70: visible semiconductor laser 658 nm, Class 2 (JIS, IEC/EN, GB/T), Class 3B (FDA); ZG2-WDS3VT: 650 nm, 1 mW max., Class 2 (JIS, IEC/EN, FDA, GB/T)",
+          "label_en": "Light source",
+          "label_th": "แหล่งกำเนิดแสง"
+        },
+        {
+          "value": "ZG2-WDS3VT: 25 µm × 4 mm; ZG2-WDS8T: 30 µm × 24 mm; ZG2-WDS22: 60 µm × 45 mm; ZG2-WDS70: 120 µm × 75 mm (typical)",
+          "label_en": "Beam shape (at measurement center)",
+          "label_th": "รูปร่างลำแสง (ที่ระยะกึ่งกลางการวัด)"
+        },
+        {
+          "value": "7,000 lx max. (incandescent lamp)",
+          "label_en": "Ambient light",
+          "label_th": "แสงแวดล้อม"
+        },
+        {
+          "value": "Operating: 0 to 50°C; storage: -15 to 60°C (no icing or condensation)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "ZG2-WDS8T/WDS22/WDS70: IP66; ZG2-WDS3VT: IP67 (IEC 60529; connector IP40)",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        }
+      ]
+    },
+    {
+      "title_en": "Sensor controller",
+      "title_th": "คอนโทรลเลอร์",
+      "rows": [
+        {
+          "value": "ZG2-WDC11/WDC11A (NPN), ZG2-WDC41/WDC41A (PNP); -A models include Smart Monitor ZG2",
+          "label_en": "Models",
+          "label_th": "รุ่น"
+        },
+        {
+          "value": "1 sensor head per controller; up to 2 controllers linked",
+          "label_en": "Connectable units",
+          "label_th": "จำนวนที่ต่อได้"
+        },
+        {
+          "value": "16 ms (high-precision), 8 ms (standard), 5 ms (high-speed)",
+          "label_en": "Measurement cycle",
+          "label_th": "รอบการวัด"
+        },
+        {
+          "value": "10 nm",
+          "label_en": "Min. display unit",
+          "label_th": "หน่วยแสดงผลต่ำสุด"
+        },
+        {
+          "value": "2.2-inch TFT color LCD (557 × 234 pixels)",
+          "label_en": "LCD monitor",
+          "label_th": "จอ LCD"
+        },
+        {
+          "value": "Height, 2-point step, 3-point step, edge position, edge width, angle, intersection coordinates, intersection angle, sectional area, calculations between tasks (up to 8 at once)",
+          "label_en": "Measurement items",
+          "label_th": "รายการวัด"
+        },
+        {
+          "value": "Multi, high-speed multi, auto, fixed",
+          "label_en": "Sensitivity adjustment",
+          "label_th": "การปรับความไว"
+        },
+        {
+          "value": "16 banks; 16 profiles (1 per bank)",
+          "label_en": "Setting banks / profiles saved",
+          "label_th": "Bank ตั้งค่า / โปรไฟล์ที่บันทึก"
+        },
+        {
+          "value": "Voltage -10 to 10 V or current 4 to 20 mA (selectable)",
+          "label_en": "Analog output",
+          "label_th": "เอาต์พุตอนาล็อก"
+        },
+        {
+          "value": "ALL-PASS/NG/ERROR, NPN or PNP open collector, 50 mA max.",
+          "label_en": "Judgment output",
+          "label_th": "เอาต์พุตผลตัดสิน"
+        },
+        {
+          "value": "Laser stop, zero reset, measurement trigger, bank switching (BANK A to D)",
+          "label_en": "Inputs",
+          "label_th": "อินพุต"
+        },
+        {
+          "value": "USB 2.0 (full speed, mini-B), RS-232C (115,200 bps max.); 16 parallel outputs with ZG-RPD unit",
+          "label_en": "Interfaces",
+          "label_th": "อินเทอร์เฟซ"
+        },
+        {
+          "value": "21.6 to 26.4 VDC; 0.8 A max. per sensor head",
+          "label_en": "Power supply / current",
+          "label_th": "แรงดันไฟเลี้ยง / กระแส"
+        },
+        {
+          "value": "Operating: 0 to 50°C; storage: -15 to 60°C; IP20",
+          "label_en": "Environment",
+          "label_th": "สภาพแวดล้อม"
+        }
+      ]
+    },
+    {
+      "title_en": "Data storage unit (discontinued)",
+      "title_th": "Data Storage Unit (เลิกผลิตแล้ว)",
+      "rows": [
+        {
+          "value": "ZG2-DSU11 (NPN), ZG2-DSU41 (PNP); discontinued end of September 2024",
+          "label_en": "Models",
+          "label_th": "รุ่น"
+        },
+        {
+          "value": "Main unit: 5,120 profiles or 65,000 values; memory card (256 MB): 35,328 profiles or 7,150,000 values max.",
+          "label_en": "Logging capacity",
+          "label_th": "ความจุการบันทึก"
+        },
+        {
+          "value": "4,096",
+          "label_en": "External banks",
+          "label_th": "Bank ภายนอก"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Flush and gap on car doors\nOverlap or damage of tire rubber\nAssembly inspection of electronic parts\nAssembly inspection of lenses\nTracer control for welding torches\nHigh-speed takt-time lines",
+  "applications_th": "วัดระดับและช่องว่างประตูรถยนต์\nตรวจการซ้อนทับหรือความเสียหายของยางรถยนต์\nตรวจการประกอบชิ้นส่วนอิเล็กทรอนิกส์\nตรวจการประกอบเลนส์\nควบคุมการเคลื่อนที่ของหัวเชื่อมตามแนวชิ้นงาน\nสายการผลิตรอบเร็ว",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Flush and gap on car doors",
+      "title_th": "วัดระดับและช่องว่างประตูรถยนต์"
+    },
+    {
+      "image": "",
+      "title_en": "Overlap or damage of tire rubber",
+      "title_th": "ตรวจการซ้อนทับหรือความเสียหายของยางรถยนต์"
+    },
+    {
+      "image": "",
+      "title_en": "Assembly inspection of electronic parts",
+      "title_th": "ตรวจการประกอบชิ้นส่วนอิเล็กทรอนิกส์"
+    },
+    {
+      "image": "",
+      "title_en": "Assembly inspection of lenses",
+      "title_th": "ตรวจการประกอบเลนส์"
+    },
+    {
+      "image": "",
+      "title_en": "Tracer control for welding torches",
+      "title_th": "ควบคุมการเคลื่อนที่ของหัวเชื่อมตามแนวชิ้นงาน"
+    },
+    {
+      "image": "",
+      "title_en": "High-speed takt-time lines",
+      "title_th": "สายการผลิตรอบเร็ว"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/brochure/en/q167_zg2_brochure_en.pdf",
+  "model_prefixes": "ZG2-,ZG-",
+  "sources": [
+    {
+      "label": "ZG2 Series 2D Measurement Sensor catalog (Cat. No. Q167-E1-03, CSM_6_8)",
+      "url": "https://files.omron.eu/downloads/latest/brochure/en/q167_zg2_brochure_en.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      {
+        "file": "q167_zg2_brochure_en.pdf",
+        "revision": "Cat. No. Q167-E1-03 0525, CSM_6_8",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/q167_zg2_brochure_en.pdf",
+        "pages_used": "Features (cover to System Configuration), Order Information, Ratings and Specifications"
+      }
+    ],
+    "discontinued": "Catalog marks Data Storage Unit ZG2-DSU11/DSU41 as 'discontinued at the end of September 2024'. Sensor heads and controllers are not marked discontinued; the industrial.omron.eu product page shows no lifecycle notice. is_legacy left false. First-generation ZG (non-ZG2) is not covered by any document read, so its status is unknown.",
+    "doc_conflicts": [
+      "Catalog CASE-009 says measurement items can be selected 'from among 20 items'; the industrial.omron.eu product page says '18 measurement tools'. Neither number used; spec_groups lists the items from the spec table.",
+      "industrial.omron.eu page (summary read via fetch) mentions 5 µm resolution and ordering of ZG2-WDC11A/WDC41A only; catalog also lists ZG2-WDC11/WDC41 (no software). Catalog used.",
+      "Real-time parallel output unit: catalog lists ZG-RPD11-N/ZG-RPD41-N; industrial.omron.eu page lists ZG-RPD11/ZG-RPD41. RS-232C cables: catalog ZS-XPT3/ZS-XRS3, product page ZS-XPT2/ZS-XRS2. Memory cards: catalog HMC-EF283/EF583, product page F160-N1285/N2565. Accessories not used in spec_groups.",
+      "Data storage unit storage temperature is 0 to 60°C in the catalog (controller is -15 to 60°C)."
+    ],
+    "empty_fields": [
+      "highlights[].image / application_items[].image"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "2D laser profile measurement sensor for stable measurement regardless of color, material and shape.",
+        "why": "Built from catalog cover 'Stable measurement regardless of color, material, and shape complexity'."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from catalog feature pages and spec tables."
+      },
+      {
+        "field": "key_specs / highlights grouping and titles",
+        "text": "All titles",
+        "why": "Chosen by editor from catalog CASE headings and spec tables."
+      },
+      {
+        "field": "spec_groups per-model mapping of temperature characteristic, light source, degree of protection, weight",
+        "text": "IP66 for WDS8T/WDS22/WDS70, IP67 for WDS3VT; 658 nm for WDS8T/22/70, 650 nm for WDS3VT",
+        "why": "Spec table columns are merged and garbled by text extraction; assigned by column position (left value spanning first three heads, right value WDS3VT). Temperature characteristic (0.03 / 0.02 / 0.08 %F.S./°C) and measurement object rows left out because the column mapping is unclear. Check against PDF."
+      },
+      {
+        "field": "symbols lost in PDF extraction",
+        "text": "µm, ±, °C, ±5°, Ω",
+        "why": "pdftotext dropped these; restored by editor from context."
+      },
+      {
+        "field": "applications_en / applications_th / application_items",
+        "text": "Six items",
+        "why": "Short titles condensed from catalog CASE-001 to CASE-006 examples (car doors, tires, electronic parts, lenses, welding torch tracer control, high-speed takt-time lines)."
+      },
+      {
+        "field": "model_prefixes",
+        "text": "ZG2-,ZG-",
+        "why": "ZG2- covers sensor heads, controllers, DSU and cables; ZG- covers accessory ZG-RPD11-N/RPD41-N in the catalog (also would match first-gen ZG models, which are not in the documents read)."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "zg2_q167-e1_6_8_csm2085.pdf (ZG2 catalog on ia.omron.com, 403 for scripts)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/zg2_q167-e1_6_8_csm2085.pdf"
+      },
+      {
+        "file": "zg2_sche-072_6_26.pdf (ZG2 Japanese catalog, 403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/zg2_sche-072_6_26.pdf"
+      },
+      {
+        "file": "ZG2 Smart Sensor 2D CMOS Laser Type Datasheet and Users Manual Z288 (login required on industrial.omron.eu)",
+        "url": "https://industrial.omron.eu/en/products/zg2"
+      }
+    ],
+    "variants": {
+      "included": "Sensor heads ZG2-WDS3VT/WDS8T/WDS22/WDS70 (0.5M/2M), controllers ZG2-WDC11/WDC11A/WDC41/WDC41A, data storage unit ZG2-DSU11/DSU41 (discontinued), extension cables ZG2-XC3CR/XC8CR/XC15CR/XC25CR, real-time parallel output unit ZG-RPD11-N/RPD41-N.",
+      "other_prefixes_used_in_system": "RS-232C cables ZS-XPT3/ZS-XRS3, mounting adaptors ZS-XPM1/XPM2, controller link unit ZS-XCN, memory cards HMC-EF283/EF583. Not caught by 'ZG2-,ZG-'. First-gen ZG models not documented in the files read."
+    }
+  }
+}
