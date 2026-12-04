@@ -611,6 +611,8 @@ export const translations = {
       relatedProducts: "Related products",
       brochure: "Download brochure (PDF)",
       ctaTitle: "Have an automation project in mind?",
+      ctaEngineer: "Talk to an engineer",
+      ctaWork: "See our work",
       ctaSub: "Tell us about your line, machine or upgrade. Our engineers will help you scope it — from design and authorized hardware through commissioning.",
       solutions: [
         {
@@ -1459,6 +1461,8 @@ export const translations = {
       relatedProducts: "สินค้าที่เกี่ยวข้อง",
       brochure: "ดาวน์โหลดโบรชัวร์ (PDF)",
       ctaTitle: "มีโปรเจกต์ระบบอัตโนมัติอยู่ในใจ?",
+      ctaEngineer: "ปรึกษาวิศวกร",
+      ctaWork: "ดูผลงานของเรา",
       ctaSub: "เล่าให้เราฟังเกี่ยวกับไลน์ผลิต เครื่องจักร หรือระบบที่อยากอัปเกรด วิศวกรของเราจะช่วยวางขอบเขตงาน ตั้งแต่ออกแบบ จัดหาอุปกรณ์ของแท้ ไปจนถึงทดสอบระบบ",
       solutions: [
         {

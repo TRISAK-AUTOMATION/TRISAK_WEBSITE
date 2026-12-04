@@ -359,7 +359,7 @@ export default function AdminHistoryEditor() {
           eyebrow={<InlineInput {...bind("partners_eyebrow", t.partnersEyebrow, "ข้อความเล็กเหนือหัวข้อพันธมิตร")} />}
           title={t.ctaTitle}
           sub={t.ctaSub}
-          logos={<PartnerBrands brands={brands} />}
+          logos={<PartnerBrands brands={brands} linked={false} />}
           contactLabel={common.contactUs}
           productsLabel={common.viewProducts}
         />

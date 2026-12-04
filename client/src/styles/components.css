@@ -9060,6 +9060,65 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   }
 }
 
+/* closing card extras (History): a small line above the title, and the
+   partner brands in their own colours, each on a white tile */
+.home-closing__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.78);
+}
+.home-closing__eyebrow::before {
+  content: "";
+  width: 32px;
+  height: 2px;
+  background: currentColor;
+}
+:lang(th) .home-closing__eyebrow {
+  letter-spacing: 0;
+  font-size: 14px;
+}
+.home-closing__logos {
+  margin-top: 22px;
+}
+.home-closing__logos .partner-logos {
+  justify-content: flex-start;
+  gap: 10px;
+}
+.home-closing__logos .partner-logos__cell {
+  height: 60px;
+  padding: 0 22px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 10px 24px -14px rgba(0, 0, 0, 0.45);
+}
+.home-closing__logos .partner-logos__img {
+  max-width: calc(116px * var(--logo-scale, 1));
+  max-height: 36px;
+}
+.home-closing__logos .partner-logos__cell:hover .partner-logos__img {
+  transform: none;
+}
+@media (max-width: 560px) {
+  .home-closing__logos .partner-logos {
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+  .home-closing__logos .partner-logos__cell {
+    height: 46px;
+    padding: 0 12px;
+  }
+  .home-closing__logos .partner-logos__img {
+    max-width: calc(68px * var(--logo-scale, 1));
+    max-height: 26px;
+  }
+}
+
 /* ---------- Solution page (/automation-solution/:slug) ----------
    Services: a dark status panel (one lamp per service, lit for the one being
    read; click to jump) beside the scope of work. The panel is the page's one
@@ -10204,6 +10263,7 @@ a.brand-card__chip:focus-visible {
   font-weight: 700;
   line-height: 1.12;
   color: #ffffff;
+  text-wrap: balance; /* even lines, so a Thai word is not left alone on the last one */
 }
 .home-closing__text p {
   max-width: 48ch;

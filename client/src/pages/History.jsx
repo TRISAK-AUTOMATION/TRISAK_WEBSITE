@@ -225,7 +225,7 @@ export default function History() {
             eyebrow={ac("partners_eyebrow", t("history.partnersEyebrow"))}
             title={t("history.ctaTitle")}
             sub={t("history.ctaSub")}
-            logos={<PartnerBrands brands={brands} />}
+            logos={<PartnerBrands brands={brands} linked={false} />}
             contactLabel={t("common.contactUs")}
             productsLabel={t("common.viewProducts")}
           />

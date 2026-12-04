@@ -6,6 +6,7 @@ import Reveal from "../components/Reveal.jsx";
 import ContactIcon from "../components/contactIcons.jsx";
 import { Icon as StepIcon } from "../components/WhyTrisak.jsx";
 import SectionNav from "../components/SectionNav.jsx";
+import HomeClosing from "../components/HomeClosing.jsx";
 
 // One icon per engineering-process step, in order (same set as History's
 // "How we work").
@@ -120,6 +121,8 @@ export default function AutomationSolution() {
   const heroBgImage = heroContent?.hero_bg_image || solutions.find((x) => x.image_url)?.image_url || "";
   const heroIsVideo = /\.mp4($|\?)/i.test(heroBgImage);
   const values = t("automationSolution.heroValues");
+  // the closing card's second button: past work, when a solution has some
+  const workSolution = solutions.find((x) => projectCount(x) > 0);
   // An empty Thai list ([]) also falls back to the English one.
   const solutionText = (solution, field) => {
     if (lang !== "th") return solution[field];
@@ -377,25 +380,22 @@ export default function AutomationSolution() {
         })}
       </section>
 
-      <section className="cta-band history-cta">
-        <Reveal className="container cta-band__wrap">
-          <h2>{t("automationSolution.ctaTitle")}</h2>
-          <p className="history-cta__sub">{t("automationSolution.ctaSub")}</p>
-          <div className="history-cta__actions">
-            <Link to={discussHref(t("automationSolution.heroTitle"))} className="btn btn-primary">
-              {t("common.contactUs")} <span className="btn-arrow">→</span>
-            </Link>
-            <Link to="/products" className="btn">
-              {t("common.viewProducts")}
-            </Link>
-          </div>
-        </Reveal>
-      </section>
+      <HomeClosing
+        id="as-closing-title"
+        title={t("automationSolution.ctaTitle")}
+        labels={{ sub: t("automationSolution.ctaSub") }}
+        actions={[
+          { to: discussHref(t("automationSolution.heroTitle")), label: t("automationSolution.ctaEngineer"), primary: true },
+          workSolution
+            ? { to: `/automation-solution/${workSolution.slug}#projects`, label: t("automationSolution.ctaWork") }
+            : { to: "/products", label: t("common.viewProducts") },
+        ]}
+      />
 
       <SectionNav
         rootRef={pageRoot}
         labels={t("history.sectionNav")}
-        selector=":scope > section.as-hero, :scope > .sol-bands > .sol-band, :scope > section.cta-band"
+        selector=":scope > section.as-hero, :scope > .sol-bands > .sol-band, :scope > section.home-closing"
       />
     </>
   );
