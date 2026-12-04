@@ -1,0 +1,365 @@
+{
+  "name": "ZP-L",
+  "slug": "zp-l",
+  "tagline": "Compact laser displacement sensor with stable detection across materials, an OLED amplifier display and free support software.",
+  "tagline_th": "เซนเซอร์วัดระยะด้วยเลเซอร์ขนาดกะทัดรัด ตรวจจับได้เสถียรกับวัสดุหลากหลาย แอมพลิฟายเออร์จอ OLED และซอฟต์แวร์ช่วยตั้งค่าใช้ฟรี",
+  "description": "ZP-L is a laser displacement sensor for positioning and height/thickness measurement of around 10 µm to 1 mm. A wide dynamic range (up to x10 million) lets the same settings detect workpieces from black polished surfaces to metal, and measurement is possible at angles up to approx. 85°. Sensor heads cover reference distances of 25, 50, 100, 300 and 600 mm with line or spot beams, in Class 2 or Class 1 laser versions, with resolution down to 0.5 µm. Amplifier units with OLED display come as master and slave units (up to 16 units connected) or IO-Link compatible units, and the ZP-EIP (EtherNet/IP) and ZP-RSA (RS-232C) communication units connect to PLCs and PCs. The free support software Wave Inspire ZP lets you monitor measurement waveforms, compare and restore settings and copy settings to other units.",
+  "description_th": "ZP-L คือเซนเซอร์วัดระยะด้วยเลเซอร์ (Laser Displacement Sensor) สำหรับงานหาตำแหน่งและวัดความสูง/ความหนาในช่วงประมาณ 10 µm ถึง 1 mm มี Dynamic Range กว้าง (สูงสุด 10 ล้านเท่า) จึงตรวจจับชิ้นงานได้ตั้งแต่ผิวดำมันวาวจนถึงโลหะด้วยการตั้งค่าเดียวกัน และวัดได้แม้ติดตั้งเอียงถึงประมาณ 85° หัวเซนเซอร์มีระยะอ้างอิง 25, 50, 100, 300 และ 600 mm แบบลำแสงเส้น (Line) หรือจุด (Spot) ทั้งเลเซอร์ Class 2 และ Class 1 ความละเอียดสูงสุด 0.5 µm แอมพลิฟายเออร์มีจอ OLED มีทั้งแบบ Master และ Slave (ต่อพ่วงได้สูงสุด 16 ตัว) และแบบรองรับ IO-Link ส่วนยูนิตสื่อสาร ZP-EIP (EtherNet/IP) และ ZP-RSA (RS-232C) ใช้เชื่อมต่อกับ PLC และ PC ซอฟต์แวร์ Wave Inspire ZP ใช้ได้ฟรี ดูกราฟค่าที่วัดได้ เปรียบเทียบและคืนค่าการตั้งค่า และคัดลอกการตั้งค่าไปยังยูนิตอื่นได้",
+  "key_specs": [
+    {
+      "value": "20 to 30 mm up to 200 to 1,000 mm (reference distance 25 / 50 / 100 / 300 / 600 mm)",
+      "label_en": "Measurement distance",
+      "label_th": "ระยะการวัด"
+    },
+    {
+      "value": "0.5 µm (ZP-LS025L) to 14 µm (ZP-LS600)",
+      "label_en": "Resolution (repeatability)",
+      "label_th": "ความละเอียด (Repeatability)"
+    },
+    {
+      "value": "125 µs to 100 ms (switchable)",
+      "label_en": "Measurement cycle",
+      "label_th": "รอบการวัด"
+    },
+    {
+      "value": "IP67 (sensor head)",
+      "label_en": "Degree of protection",
+      "label_th": "ระดับการป้องกัน"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Stable detection with the same settings",
+      "title_th": "ตรวจจับได้เสถียรด้วยการตั้งค่าเดียวกัน",
+      "body_en": "A dynamic range of up to x10 million detects workpieces from black polished surfaces (such as painted car bodies) to metal with the same configuration. Measurement is possible at angles up to approx. 85°, so the head can be mounted diagonally.",
+      "body_th": "Dynamic Range สูงสุด 10 ล้านเท่า ตรวจจับชิ้นงานได้ตั้งแต่ผิวดำมันวาว (เช่น ผิวสีตัวถังรถยนต์) จนถึงโลหะด้วยการตั้งค่าเดียวกัน และวัดได้ที่มุมเอียงถึงประมาณ 85° จึงติดตั้งหัวเซนเซอร์แบบเฉียงได้"
+    },
+    {
+      "image": "",
+      "title_en": "High accuracy, low unit-to-unit variation",
+      "title_th": "แม่นยำสูง ค่าต่างระหว่างตัวน้อย",
+      "body_en": "Representative values: static resolution 0.5 µm, linearity 0.025% F.S. and temperature characteristic 0.01% F.S./°C. A custom CMOS image sensor and automatic lens adjustment in production reduce variation in moving measurements and between individual units.",
+      "body_th": "ค่าตัวอย่าง: ความละเอียดขณะหยุดนิ่ง 0.5 µm ความเป็นเชิงเส้น 0.025% F.S. และคุณลักษณะอุณหภูมิ 0.01% F.S./°C ใช้ CMOS Image Sensor ที่ออกแบบเฉพาะและปรับเลนส์อัตโนมัติในการผลิต ช่วยลดความแปรปรวนขณะวัดชิ้นงานเคลื่อนที่และระหว่างแต่ละตัว"
+    },
+    {
+      "image": "",
+      "title_en": "OLED display in four languages",
+      "title_th": "จอ OLED แสดงผล 4 ภาษา",
+      "body_en": "The amplifier unit shows clear menus on an OLED display, so settings can be made without the manual. Error details and the required action are shown in English, Chinese, Korean or Japanese.",
+      "body_th": "แอมพลิฟายเออร์แสดงเมนูที่เข้าใจง่ายบนจอ OLED ตั้งค่าได้โดยไม่ต้องเปิดคู่มือ และแสดงรายละเอียดข้อผิดพลาดพร้อมวิธีแก้เป็นภาษาอังกฤษ จีน เกาหลี หรือญี่ปุ่น"
+    },
+    {
+      "image": "",
+      "title_en": "Quick testing with Wave Inspire ZP",
+      "title_th": "ทดสอบได้รวดเร็วด้วย Wave Inspire ZP",
+      "body_en": "With the free support software and the ZP-EIP communication unit, measurement waveforms and I/O status can be viewed without data loggers or PLC programs, with 1 ms data retrieval and sensor synchronization within 3 µs. Settings can be compared with the saved setup, restored with one click and copied to other amplifier units.",
+      "body_th": "ใช้ซอฟต์แวร์ฟรีร่วมกับยูนิตสื่อสาร ZP-EIP ดูกราฟค่าที่วัดได้และสถานะ I/O ได้โดยไม่ต้องใช้ Data Logger หรือเขียนโปรแกรม PLC ดึงข้อมูลได้ทุก 1 ms และซิงโครไนซ์เซนเซอร์ได้ภายใน 3 µs เปรียบเทียบการตั้งค่ากับที่บันทึกไว้ คืนค่าได้ในคลิกเดียว และคัดลอกไปยังแอมพลิฟายเออร์ตัวอื่นได้"
+    },
+    {
+      "image": "",
+      "title_en": "Compact, lightweight sensor head",
+      "title_th": "หัวเซนเซอร์เล็กและเบา",
+      "body_en": "The ZP-LS025/-LS050/-LS100 heads are 28 mm high including cable bend radius and weigh approx. 37 g. Indicators on the top and back are visible from all directions, and the Find Me function blinks the head paired with an amplifier in blue.",
+      "body_th": "หัว ZP-LS025/-LS050/-LS100 สูง 28 mm รวมรัศมีโค้งสาย น้ำหนักประมาณ 37 g ไฟแสดงสถานะด้านบนและด้านหลังมองเห็นได้ทุกทิศทาง และฟังก์ชัน Find Me ทำให้ไฟที่หัวเซนเซอร์ที่จับคู่กับแอมพลิฟายเออร์กะพริบสีฟ้า"
+    },
+    {
+      "image": "",
+      "title_en": "Slave units, IO-Link and Class 1 lasers",
+      "title_th": "Slave Unit, IO-Link และเลเซอร์ Class 1",
+      "body_en": "Slave amplifier units take power from the master unit to reduce wiring, with up to 16 units connected. IO-Link compatible amplifier units, robot extension cables, three-direction mounting brackets and Class 1 laser versions of every head are also available.",
+      "body_th": "แอมพลิฟายเออร์แบบ Slave รับไฟจาก Master Unit ช่วยลดการเดินสาย ต่อพ่วงได้สูงสุด 16 ตัว และยังมีแอมพลิฟายเออร์รองรับ IO-Link สายต่อแบบ Robot Cable ขายึดปรับได้ 3 ทิศทาง และหัวเซนเซอร์เลเซอร์ Class 1 ครบทุกรุ่น"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Lineup",
+      "title_th": "รุ่นในซีรีส์",
+      "rows": [
+        {
+          "value": "ZP-LS025, ZP-LS050, ZP-LS100, ZP-LS300, ZP-LS600 (diffuse-reflective; L = line beam, S = spot beam; suffix C = Class 1 laser; cable 2 m or 0.2 m)",
+          "label_en": "Sensor heads",
+          "label_th": "หัวเซนเซอร์"
+        },
+        {
+          "value": "Master: ZP-L3000/-L3010 (NPN), ZP-L3050/-L3060 (PNP); Slave: ZP-L3500/-L3510 (NPN), ZP-L3550/-L3560 (PNP), ZP-L3590 (no I/O)",
+          "label_en": "Amplifier units",
+          "label_th": "แอมพลิฟายเออร์"
+        },
+        {
+          "value": "ZP-L3930-IL3 (discrete wire cable), ZP-L3931-IL3 (M12 connector cable)",
+          "label_en": "IO-Link compatible amplifier units",
+          "label_th": "แอมพลิฟายเออร์รองรับ IO-Link"
+        },
+        {
+          "value": "ZP-EIP (EtherNet/IP, no-protocol TCP), ZP-RSA (RS-232C)",
+          "label_en": "Communication units",
+          "label_th": "ยูนิตสื่อสาร"
+        }
+      ]
+    },
+    {
+      "title_en": "Sensor head",
+      "title_th": "หัวเซนเซอร์",
+      "rows": [
+        {
+          "value": "25 mm: 20 to 30 mm; 50 mm: 40 to 60 mm; 100 mm: 65 to 135 mm; 300 mm: 150 to 450 mm; 600 mm: 200 to 1,000 mm",
+          "label_en": "Reference distance: measurement distance",
+          "label_th": "ระยะอ้างอิง: ระยะการวัด"
+        },
+        {
+          "value": "Red semiconductor laser, 660 nm",
+          "label_en": "Light source",
+          "label_th": "แหล่งกำเนิดแสง"
+        },
+        {
+          "value": "ZP-LS□L/S: Class 2, 1 mW max.; ZP-LS□LC/SC: Class 1, 0.376 mW max. (JIS/IEC/EN/FDA/GB)",
+          "label_en": "Laser class / power",
+          "label_th": "คลาสเลเซอร์ / กำลัง"
+        },
+        {
+          "value": "LS025L 0.5 µm, LS025S 0.6 µm, LS050L 0.7 µm, LS050S 0.8 µm, LS100L 1.2 µm, LS100S 1.3 µm, LS300 4 µm, LS600 14 µm",
+          "label_en": "Resolution (repeatability)",
+          "label_th": "ความละเอียด (Repeatability)"
+        },
+        {
+          "value": "Total area: ±0.04% F.S. (LS050L) to ±0.2% F.S. (LS600S); near side: ±0.025% F.S. (LS100L) to ±0.075% F.S. (LS050S/LS600S)",
+          "label_en": "Linearity",
+          "label_th": "ความเป็นเชิงเส้น"
+        },
+        {
+          "value": "0.01% F.S./°C (ZP-LS025 to LS300), 0.02% F.S./°C (ZP-LS600)",
+          "label_en": "Temperature characteristics",
+          "label_th": "คุณลักษณะอุณหภูมิ"
+        },
+        {
+          "value": "Incandescent lamp: 10,000 lx max. (LS025 to LS100), 5,000 lx max. (LS300/LS600)",
+          "label_en": "Ambient illuminance",
+          "label_th": "ความสว่างแวดล้อม"
+        },
+        {
+          "value": "IP67 (IEC60529)",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "LS025 to LS100: approx. 90 g (2 m cable), approx. 45 g (0.2 m); LS300/LS600: approx. 110 g (2 m), approx. 70 g (0.2 m)",
+          "label_en": "Weight",
+          "label_th": "น้ำหนัก"
+        }
+      ]
+    },
+    {
+      "title_en": "Amplifier unit",
+      "title_th": "แอมพลิฟายเออร์",
+      "rows": [
+        {
+          "value": "125 µs/250 µs/500 µs/1 ms/2 ms/4 ms/20 ms/50 ms/100 ms switchable",
+          "label_en": "Measurement cycle",
+          "label_th": "รอบการวัด"
+        },
+        {
+          "value": "4 to 20 mA (max. load resistance 350 Ω) or ±5 V, 1 to 5 V, 0 to 5 V (output impedance 100 Ω) (ZP-L3000/-L3050/-L3500/-L3550)",
+          "label_en": "Analog output",
+          "label_th": "เอาต์พุตอนาล็อก"
+        },
+        {
+          "value": "HIGH/PASS/LOW/Error, open collector 30 VDC, 50 mA max., residual voltage 2 V max., N.O./N.C. switchable",
+          "label_en": "Control output",
+          "label_th": "เอาต์พุตควบคุม"
+        },
+        {
+          "value": "Zero reset, Laser OFF, Timing, Reset, BANK",
+          "label_en": "External input",
+          "label_th": "อินพุตภายนอก"
+        },
+        {
+          "value": "16 (1 master unit + 15 slave units); IO-Link units: 1",
+          "label_en": "Max. number of connected units",
+          "label_th": "จำนวนยูนิตที่ต่อพ่วงได้สูงสุด"
+        },
+        {
+          "value": "OLED display; judgment indicators HIGH/PASS/LOW; status indicators LASER, ZERO, ENABLE",
+          "label_en": "Display",
+          "label_th": "การแสดงผล"
+        },
+        {
+          "value": "10 to 30 VDC including 10% ripple (p-p); slave units supplied by master unit",
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "2,300 mW max. (with analog output), 2,000 mW max. (without analog output), including sensor head",
+          "label_en": "Power consumption",
+          "label_th": "กำลังไฟที่ใช้"
+        },
+        {
+          "value": "IP40 (IEC60529)",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        }
+      ]
+    },
+    {
+      "title_en": "IO-Link and communication",
+      "title_th": "IO-Link และการสื่อสาร",
+      "rows": [
+        {
+          "value": "Ver.1.1, COM3 230.4 kbps, min. cycle time 1.1 ms, Smart Sensor profile (SSP3.2), PD 6 bytes / OD 2 bytes",
+          "label_en": "IO-Link (ZP-L39□□-IL3)",
+          "label_th": "IO-Link (ZP-L39□□-IL3)"
+        },
+        {
+          "value": "EtherNet/IP (implicit Class 1, explicit Class 3/UCMM), 100BASE-TX/10BASE-T, RPI 1 to 10,000 ms, up to 16 amplifier units",
+          "label_en": "ZP-EIP",
+          "label_th": "ZP-EIP"
+        },
+        {
+          "value": "RS-232C (terminal block), 2,400 to 115,200 bps, ASCII; not compatible with Wave Inspire ZP",
+          "label_en": "ZP-RSA",
+          "label_th": "ZP-RSA"
+        }
+      ]
+    },
+    {
+      "title_en": "Environment",
+      "title_th": "สภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "Operating: -10 to 50 °C; Storage: -15 to 70 °C (with no icing or condensation)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "Operating and storage: 35% to 85% RH (with no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "Sensor head: 10 to 500 Hz, double amplitude 1.5 mm; amplifier: 10 to 150 Hz, double amplitude 0.7 mm",
+          "label_en": "Vibration resistance",
+          "label_th": "ทนการสั่นสะเทือน"
+        },
+        {
+          "value": "300 m/s², 3 times each in 6 directions",
+          "label_en": "Shock resistance",
+          "label_th": "ทนแรงกระแทก"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Measuring component heights",
+      "title_th": "วัดความสูงของชิ้นส่วน"
+    },
+    {
+      "image": "",
+      "title_en": "Detecting material remaining on roll",
+      "title_th": "ตรวจวัสดุที่เหลือบนม้วน"
+    },
+    {
+      "image": "",
+      "title_en": "Checking for doubled-up boards",
+      "title_th": "ตรวจแผ่นบอร์ดซ้อนกัน"
+    },
+    {
+      "image": "",
+      "title_en": "Nozzle height control",
+      "title_th": "ควบคุมความสูงของหัวฉีด"
+    },
+    {
+      "image": "",
+      "title_en": "Robot hand positioning",
+      "title_th": "หาตำแหน่งมือหุ่นยนต์"
+    },
+    {
+      "image": "",
+      "title_en": "Flatness measurement/inspection",
+      "title_th": "วัดและตรวจความเรียบ"
+    },
+    {
+      "image": "",
+      "title_en": "Tire eccentricity inspection",
+      "title_th": "ตรวจการเยื้องศูนย์ของยาง"
+    },
+    {
+      "image": "",
+      "title_en": "Press stroke management",
+      "title_th": "ควบคุมระยะชักของเครื่องปั๊ม"
+    },
+    {
+      "image": "",
+      "title_en": "Counting number of trays",
+      "title_th": "นับจำนวนถาด"
+    },
+    {
+      "image": "",
+      "title_en": "Detecting joints in welding",
+      "title_th": "ตรวจรอยต่อในงานเชื่อม"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/q362_zp-l_laser_displacement_sensor_datasheet_en.pdf",
+  "model_prefixes": "ZP-L-",
+  "sources": [
+    {
+      "label": "ZP-L Laser Displacement Sensor datasheet (Cat. No. Q362-E1-07)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/q362_zp-l_laser_displacement_sensor_datasheet_en.pdf"
+    },
+    {
+      "label": "ZP-L product page (Omron Europe)",
+      "url": "https://industrial.omron.eu/en/products/zp-l"
+    }
+  ],
+  "is_new": true,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      {
+        "file": "q362_zp-l_laser_displacement_sensor_datasheet_en.pdf",
+        "revision": "Cat. No. Q362-E1-07 0126 (1124), CSM_4_1",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/q362_zp-l_laser_displacement_sensor_datasheet_en.pdf",
+        "pages_used": "1-17 (features, applications), 18-22 (system configuration, ordering), 23-25 (accessories), 26-34 (ratings, functions, communication units)"
+      },
+      {
+        "file": "industrial.omron.eu/en/products/zp-l (HTML)",
+        "revision": "",
+        "url": "https://industrial.omron.eu/en/products/zp-l",
+        "pages_used": "download links and model list only"
+      }
+    ],
+    "discontinued": "No discontinuation notice found. Datasheet (2024-2026) calls it the 'new ZP-L Series'.",
+    "doc_conflicts": [
+      "pdftotext dropped the µ sign in many values (e.g. '0.5 m', '125 s', 'within 3 s'); restored as µm/µs from context. Check against PDF p.5, 9, 26-30.",
+      "Ordering table p.21 extraction was column-scrambled; resolution values were taken from the ratings tables p.26-27 instead."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (no applications paragraph; application examples from p.2 and p.16-17 put in application_items)",
+      "highlights[].image / application_items[].image"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "Compact laser displacement sensor with stable detection...", "why": "Built from datasheet p.1-3 and p.10." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from datasheet p.1-12, 18-22." },
+      { "field": "highlights", "text": "All 6 titles and bodies", "why": "Condensed from datasheet p.4-12; titles chosen by editor." },
+      { "field": "key_specs / spec_groups", "text": "Ranges such as 'Total area ±0.04% to ±0.2% F.S.', '0.5 µm to 14 µm', grouping and labels", "why": "Min/max picked by editor from per-model tables p.26-27; grouping chosen by editor." },
+      { "field": "units", "text": "µm, µs, °C, ±, Ω, m/s²", "why": "pdftotext output these as missing or '?' characters; restored by editor from context." },
+      { "field": "is_new", "text": "true", "why": "Datasheet p.1 says 'Our new ZP-L Series' and dates claims to November 2024; no explicit 'new product' flag." },
+      { "field": "application_items", "text": "10 titles", "why": "Taken from application examples p.2 and p.16-17; Thai by editor." }
+    ],
+    "needs_manual_download": [
+      { "file": "zp-l_q362-e1_3_1_csm1130069.pdf (ZP-L catalog, fa.omron.co.jp; 403 for scripts)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/zp-l_q362-e1_3_1_csm1130069.pdf?id=3932" },
+      { "file": "e3as-hl_e3as-hf_zp-l_e628-e1_2_2.pdf (selection guide; 403 for scripts)", "url": "https://www.ia.omron.com/data_pdf/cat/e3as-hl_e3as-hf_zp-l_e628-e1_2_2.pdf?id=3932" },
+      { "file": "zp-l_sdne-008_4_1.pdf (403 for scripts)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/zp-l_sdne-008_4_1.pdf" },
+      { "file": "ia.omron.com product family pages (403 for scripts)", "url": "https://www.ia.omron.com/products/family/3932/specification.html" }
+    ],
+    "variants": {
+      "included": "Sensor heads ZP-LS025L/S, ZP-LS050L/S, ZP-LS100L/S, ZP-LS300L/S, ZP-LS600L/S (+ 'C' Class 1 versions, e.g. ZP-LS025LC 2M; cable 2M / 0.2M); amplifiers ZP-L3000, ZP-L3010, ZP-L3050, ZP-L3060, ZP-L3500, ZP-L3510, ZP-L3550, ZP-L3560, ZP-L3590, ZP-L3930-IL3, ZP-L3931-IL3.",
+      "prefix_check": "'ZP-L-' catches NONE of these: models continue directly after 'ZP-L' (ZP-LS..., ZP-L3...) with no hyphen. Prefix format not changed; needs user decision (e.g. 'ZP-LS' / 'ZP-L3').",
+      "other_prefixes_used_in_system": "ZP-EIP, ZP-RSA communication units, ZP-XL1..6 brackets, XS3W-M42x extension cables, E39-L262/L263 posts, XS6W/XS5W Ethernet cables. Not caught by 'ZP-L-'."
+    }
+  }
+}
