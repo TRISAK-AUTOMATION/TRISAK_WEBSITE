@@ -1,0 +1,143 @@
+{
+  "name": "V680",
+  "slug": "v680",
+  "tagline": "13.56 MHz HF RFID system conforming to ISO/IEC 18000-3 (ISO/IEC 15693).",
+  "tagline_th": "ระบบ RFID ความถี่สูง 13.56 MHz ตามมาตรฐาน ISO/IEC 18000-3 (ISO/IEC 15693)",
+  "description": "V680 is an electromagnetic induction RFID system that uses the 13.56 MHz frequency band and conforms to ISO/IEC 18000-3 (ISO/IEC 15693). V680 Antennas and Amplifier Units connect to a V680-series Controller (V680-CA5D01-V2/CA5D02-V2 ID Controllers, NX-V680C1/C2 RFID Units, CJ1W/CS1W-V680C1@ ID Sensor Units) to read and write RF Tags. The line-up also includes the V680-H01-V2 antenna with built-in amplifier, V680-HAM42-DRT/-PRT DeviceNet and PROFIBUS ID Slaves, V680-HAM91/-HAM81 ID Flag Sensors and V680-CH@D handheld reader writers. RF Tags are available with capacities from 1 to 8 kbytes.",
+  "description_th": "V680 คือระบบ RFID แบบเหนี่ยวนำแม่เหล็กไฟฟ้า ใช้ย่านความถี่ 13.56 MHz และเป็นไปตามมาตรฐาน ISO/IEC 18000-3 (ISO/IEC 15693) ใช้งานโดยต่อเสาอากาศและชุดขยายสัญญาณ V680 เข้ากับคอนโทรลเลอร์ตระกูล V680 (ID Controller รุ่น V680-CA5D01-V2/CA5D02-V2, RFID Unit รุ่น NX-V680C1/C2 หรือ ID Sensor Unit รุ่น CJ1W/CS1W-V680C1@) เพื่ออ่านและเขียนข้อมูล RF Tag นอกจากนี้ยังมีเสาอากาศพร้อมชุดขยายสัญญาณในตัวรุ่น V680-H01-V2, ID Slave สำหรับ DeviceNet และ PROFIBUS รุ่น V680-HAM42-DRT/-PRT, ID Flag Sensor รุ่น V680-HAM91/-HAM81 และเครื่องอ่าน/เขียนแบบมือถือรุ่น V680-CH@D ส่วน RF Tag มีความจุตั้งแต่ 1 ถึง 8 kbytes",
+  "key_specs": [
+    { "value": "13.56 MHz", "label_en": "Frequency", "label_th": "ความถี่" },
+    { "value": "ISO/IEC 18000-3 (ISO/IEC 15693)", "label_en": "RFID standard", "label_th": "มาตรฐาน RFID" },
+    { "value": "Up to 27 kbps", "label_en": "Data transmission speed", "label_th": "ความเร็วรับส่งข้อมูล" },
+    { "value": "1 to 8 kbytes", "label_en": "RF Tag memory capacity", "label_th": "ความจุหน่วยความจำ RF Tag" }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "ISO/IEC 18000-3 (15693) compliance",
+      "title_th": "เป็นไปตามมาตรฐาน ISO/IEC 18000-3 (15693)",
+      "body_en": "Communication is also possible with RF Tags other than those of the V680 Series as long as they comply with ISO/IEC 18000-3 (ISO/IEC 15693); communication with such tags must be confirmed by the user before use.",
+      "body_th": "สื่อสารกับ RF Tag ที่ไม่ใช่ของตระกูล V680 ได้ หากเป็นไปตามมาตรฐาน ISO/IEC 18000-3 (ISO/IEC 15693) แต่ผู้ใช้ต้องทดสอบการสื่อสารก่อนใช้งานจริง"
+    },
+    {
+      "image": "",
+      "title_en": "High-speed, highly reliable communications",
+      "title_th": "สื่อสารเร็วและเชื่อถือได้สูง",
+      "body_en": "High-speed and highly reliable communications provided with an electromagnetic induction system and unique technology, with data transmission speeds as high as 27 kbps at 13.56 MHz.",
+      "body_th": "สื่อสารได้รวดเร็วและเชื่อถือได้สูงด้วยระบบเหนี่ยวนำแม่เหล็กไฟฟ้าและเทคโนโลยีเฉพาะ ความเร็วรับส่งข้อมูลสูงสุด 27 kbps ที่ความถี่ 13.56 MHz"
+    },
+    {
+      "image": "",
+      "title_en": "Compact, long-life RF Tags",
+      "title_th": "RF Tag ขนาดเล็ก อายุใช้งานยาว",
+      "body_en": "Antennas and RF Tags with excellent environmental resistance, and a wide line-up of ultra-compact, long-life RF Tags with capacities from 1 to 8 kbytes.",
+      "body_th": "เสาอากาศและ RF Tag ทนต่อสภาพแวดล้อมได้ดีเยี่ยม และมี RF Tag ขนาดเล็กพิเศษ อายุใช้งานยาวให้เลือกหลากหลาย ความจุตั้งแต่ 1 ถึง 8 kbytes"
+    },
+    {
+      "image": "",
+      "title_en": "Communication status visualization and radio approvals",
+      "title_th": "แสดงสถานะการสื่อสารและผ่านการรับรองวิทยุ",
+      "body_en": "Visualizes the communications status for simple analysis of the operating environment. Complies with FCC Rules and R&TTE Directive; certified as type approval of radio in 51 countries including Japan, European countries and the USA (some models cannot be used).",
+      "body_th": "แสดงสถานะการสื่อสารให้เห็นได้ ช่วยวิเคราะห์สภาพแวดล้อมการใช้งานได้ง่าย เป็นไปตาม FCC Rules และ R&TTE Directive และผ่านการรับรองวิทยุใน 51 ประเทศ รวมถึงญี่ปุ่น ประเทศในยุโรป และสหรัฐอเมริกา (บางรุ่นใช้ไม่ได้)"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Communication",
+      "title_th": "การสื่อสาร",
+      "rows": [
+        { "value": "13.56 MHz", "label_en": "Frequency band", "label_th": "ย่านความถี่" },
+        { "value": "ISO/IEC 18000-3 (ISO/IEC 15693)", "label_en": "Standard", "label_th": "มาตรฐาน" },
+        { "value": "Up to 27 kbps", "label_en": "Data transmission speed", "label_th": "ความเร็วรับส่งข้อมูล" },
+        { "value": "1 kbyte (EEPROM), 2 kbytes (FRAM), 8 kbytes (FRAM)", "label_en": "RF Tag memory", "label_th": "หน่วยความจำ RF Tag" },
+        { "value": "V680-CA5D01-V2/CA5D02-V2: RS-232C, RS-422, RS-485 (USB 1.1 port for PC connection, not for control)", "label_en": "ID Controller host interface", "label_th": "อินเทอร์เฟซโฮสต์ของ ID Controller" },
+        { "value": "V680-HAM42-DRT: DeviceNet; V680-HAM42-PRT: PROFIBUS DP-V0", "label_en": "Network ID Slaves", "label_th": "ID Slave สำหรับเครือข่าย" },
+        { "value": "Detachable amplifier type: 62.5 m max.; V680-H01-V2: 30.5 m max.", "label_en": "Max. extended cable length", "label_th": "ความยาวสายต่อขยายสูงสุด" }
+      ]
+    },
+    {
+      "title_en": "ID Controller (V680-CA5D01-V2/CA5D02-V2)",
+      "title_th": "ID Controller (V680-CA5D01-V2/CA5D02-V2)",
+      "rows": [
+        { "value": "24 VDC (-15% to +10%)", "label_en": "Power supply voltage", "label_th": "แรงดันไฟเลี้ยง" },
+        { "value": "15 W max., 0.8 A max.", "label_en": "Power consumption", "label_th": "กำลังไฟสิ้นเปลือง" },
+        { "value": "RST, TRG1, TRG2 (24 VDC, PNP and NPN compatible)", "label_en": "Inputs", "label_th": "อินพุต" },
+        { "value": "RUN, BUSY/OUT3, ERROR/OUT4, OUT1, OUT2 (24 VDC, PNP and NPN compatible)", "label_en": "Outputs", "label_th": "เอาต์พุต" },
+        { "value": "V680-CA5D01-V2: 1; V680-CA5D02-V2: 2", "label_en": "Connectable Amplifier Units", "label_th": "จำนวนชุดขยายสัญญาณที่ต่อได้" },
+        { "value": "Panel mounted (equivalent to IP20)", "label_en": "Degree of protection", "label_th": "ระดับการป้องกัน" },
+        { "value": "105 × 90 × 65 mm (not including projections)", "label_en": "Dimensions", "label_th": "ขนาด" }
+      ]
+    },
+    {
+      "title_en": "Antenna",
+      "title_th": "เสาอากาศ",
+      "rows": [
+        { "value": "V680-HS51: M12 × 35 mm; V680-HS52: M22 × 65 mm; V680-HS63: 40 × 53 × 23 mm; V680-HS65: 100 × 100 × 30 mm; V680-H01-V2: 200 × 250 × 40 mm", "label_en": "Dimensions", "label_th": "ขนาด" },
+        { "value": "V680-HS51/HS52: -10 to 60 °C (with no icing)", "label_en": "Ambient operating temperature", "label_th": "อุณหภูมิใช้งาน" },
+        { "value": "V680-HS51/HS52: -25 to 75 °C (with no icing)", "label_en": "Ambient storage temperature", "label_th": "อุณหภูมิจัดเก็บ" },
+        { "value": "V680-HS51/HS52: 35% to 95% (with no condensation)", "label_en": "Ambient operating humidity", "label_th": "ความชื้นใช้งาน" },
+        { "value": "V680-HS51/HS52/HS63/HS65: IP67 (IEC 60529:2001); V680-H01-V2: IP63 (IEC 60529)", "label_en": "Degree of protection", "label_th": "ระดับการป้องกัน" }
+      ]
+    },
+    {
+      "title_en": "Amplifier Unit (V680-HA63A/HA63B)",
+      "title_th": "ชุดขยายสัญญาณ (V680-HA63A/HA63B)",
+      "rows": [
+        { "value": "V680-HA63A: 1-kbyte memory; V680-HA63B: 2-, 8-kbyte memory", "label_en": "Transmittable RF Tags", "label_th": "RF Tag ที่สื่อสารได้" },
+        { "value": "IP40 (IEC 60529); IP67/IP65 when connected to V680-HS@@-W or V680-HS52-W", "label_en": "Degree of protection", "label_th": "ระดับการป้องกัน" },
+        { "value": "25 × 40 × 65 mm (not including projections)", "label_en": "Dimensions", "label_th": "ขนาด" },
+        { "value": "5 m, 10 m", "label_en": "Cable length", "label_th": "ความยาวสาย" }
+      ]
+    }
+  ],
+  "applications_en": "Managing process instructions and histories for engine manufacturing, manufacturing process traceability, managing the manufacture of LCDs and color filters, managing dies, die histories and die service lives",
+  "applications_th": "จัดการคำสั่งงานและประวัติการผลิตเครื่องยนต์, ตรวจสอบย้อนกลับกระบวนการผลิต, จัดการการผลิตจอ LCD และฟิลเตอร์สี, จัดการแม่พิมพ์ ประวัติและอายุการใช้งานแม่พิมพ์",
+  "application_items": [
+    { "image": "", "title_en": "Process instructions and histories for engine manufacturing", "title_th": "จัดการคำสั่งงานและประวัติการผลิตเครื่องยนต์" },
+    { "image": "", "title_en": "Manufacturing process traceability", "title_th": "ตรวจสอบย้อนกลับกระบวนการผลิต" },
+    { "image": "", "title_en": "Manufacture of LCDs and color filters", "title_th": "จัดการการผลิตจอ LCD และฟิลเตอร์สี" },
+    { "image": "", "title_en": "Dies, die histories and die service lives", "title_th": "จัดการแม่พิมพ์ ประวัติและอายุการใช้งานแม่พิมพ์" }
+  ],
+  "catalog_url": "https://assets.omron.com/m/591a8d1517a0c276/original/V680-Series-Datasheet.pdf",
+  "model_prefixes": "V680-",
+  "sources": [
+    { "label": "V680 Series Datasheet (Q267I-E3-01, 2020)", "url": "https://assets.omron.com/m/591a8d1517a0c276/original/V680-Series-Datasheet.pdf" },
+    { "label": "V680 Series Datasheet (Q151-E1-06, 04/10)", "url": "https://assets.omron.com/m/1006af350f00fdad/original/V680-Series-Datasheet.pdf" }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "frequency": "\"The product uses the 13.56-MHz frequency band to communicate with RF Tags\" (Safety Precautions) in Q267I-E3-01 p.49 and Q151-E1-06 p.36; \"data transmission speeds as high as 27 kbps at an operating frequency of 13.56 MHz\" in Q151-E1-06 p.2 => HF 13.56 MHz",
+    "source_files": [
+      { "file": "V680-Series-Datasheet.pdf (Q267I-E3-01)", "revision": "Q267I-E3-01, 2020", "url": "https://assets.omron.com/m/591a8d1517a0c276/original/V680-Series-Datasheet.pdf", "pages_used": "1-3, 11-12, 15, 49" },
+      { "file": "V680-Series-Datasheet.pdf (Q151-E1-06)", "revision": "Q151-E1-06, 04/10", "url": "https://assets.omron.com/m/1006af350f00fdad/original/V680-Series-Datasheet.pdf", "pages_used": "1-2, 6, 36" }
+    ],
+    "empty_fields": [
+      "highlights[].image",
+      "application_items[].image",
+      "communication range (depends on tag/antenna combination and mounting; see Q267I-E3-01 p.17-35, not summarized)",
+      "V680-HS63/HS65/H01-V2 temperature/humidity rows (columns garbled in PDF text extraction; only HS51/HS52 values used)",
+      "NX-V680C, CJ1W/CS1W-V680C, HAM42, HAM91/81, CH@D detailed specs not included"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "13.56 MHz HF RFID system conforming to ISO/IEC 18000-3 (ISO/IEC 15693).", "why": "Built from datasheet title 'RFID Systems with ISO/IEC 18000-3 (15693) Compliance' and the 13.56-MHz warning; 'HF' added by editor." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from Q267I-E3-01 p.1 system configuration and bullets." },
+      { "field": "key_specs / spec_groups 'Up to 27 kbps'", "text": "Up to 27 kbps", "why": "From older datasheet Q151-E1-06 p.2/p.6; not restated in Q267I-E3-01." },
+      { "field": "spec_groups 'RF Tag memory' types", "text": "1 kbyte (EEPROM), 2 kbytes (FRAM), 8 kbytes (FRAM)", "why": "Read from combination table headers on Q267I-E3-01 p.3; 2/8-kbyte tags in this table are mostly V680S-D@KF6@ models." },
+      { "field": "spec_groups symbols lost in PDF text extraction", "text": "°C, ×", "why": "pdftotext dropped ° and × symbols; restored by editor. Check against the PDF." },
+      { "field": "spec_groups 'Antenna' / 'Amplifier Unit' values", "text": "HS63/HS65/H01-V2 dimensions and IP; HA63 IP/dimensions/cable length", "why": "Columns in p.11-12 tables were interleaved in text extraction; model-to-value pairing read from table order." },
+      { "field": "spec_groups grouping and labels", "text": "Group titles Communication/ID Controller/Antenna/Amplifier Unit", "why": "Grouping chosen by editor." },
+      { "field": "applications_en / application_items", "text": "Four application items", "why": "Taken from photo captions on cover page of Q151-E1-06 p.1." }
+    ],
+    "needs_manual_download": [
+      { "file": "v680_q266-e1_2_1_csm1001035.pdf (403 for scripts)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/v680_q266-e1_2_1_csm1001035.pdf?id=1863" },
+      { "file": "v680 series_q267-e1_1_21_csm1003322.pdf (403 for scripts)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/v680%20series_q267-e1_1_21_csm1003322.pdf?id=1863" }
+    ],
+    "variants": {
+      "included": "Q267I-E3-01: V680-CA5D01-V2/CA5D02-V2, V680-HA63A/HA63B, V680-HS51, V680-HS52-W/-R, V680-HS63-W/-R, V680-HS65-W/-R, V680-H01-V2, V680-HAM42-DRT/-PRT, V680-HAM91/-HAM81, V680-CH1D, V680-CH1D-PSI, V680-CHUD, V680-D1KP52MT, V680-D1KP53M, V680-D1KP54T, V680-D1KP66T, V680-D1KP66MT, V680-D1KP66T-SP, V680-D1KP58HTN, V680-D1KP52M-BT01/BT11, V680-D2KF52M, V680-D2KF52M-BT01/BT11, V680-A60, V680-A80/A81. All start with 'V680-'.",
+      "excluded": "V680S-D2KF6@/D8KF6@ tags listed in the same datasheet start with 'V680S-' (V680S series). NX-V680C1/C2, CJ1W/CS1W-V680C1@ and V700-A4@ cables have other prefixes and are not matched.",
+      "discontinued": "Listed in Q151-E1-06 (2010) but not in Q267I-E3-01 (2020): V680-D1KF67M, V680-D2KF67/-D2KF67M, V680-D8KF67/-D8KF67M, V680-D32KF68, V680-D1KP58HT, V680-D2KP52M, V680-CA5D01 (non -V2). Likely replaced (e.g. by V680S-D@KF6@ and V680-D1KP58HTN); no discontinuation notice found, not marked discontinued."
+    }
+  }
+}
