@@ -370,10 +370,18 @@ export const translations = {
       },
     },
     automationSolution: {
-      heroMeta: "Engineering Business",
+      heroMeta: "TRISAK GROUP",
       heroTitle: "Automation Solutions",
+      heroAccent: "for a Smarter Tomorrow",
       heroSub:
-        "Engineering-driven solutions for industrial applications — from control system design through to a connected factory floor.",
+        "Turn your production ideas into reality with complete automation solutions — from design to support.",
+      heroBrands: "Brands we represent",
+      heroValues: [
+        { icon: "gear", label: "Control & Automation" },
+        { icon: "chart", label: "Improve Productivity" },
+        { icon: "shield", label: "Enhance Reliability" },
+        { icon: "handshake", label: "Trusted Partner" },
+      ],
       solutionLabel: "Solution",
       servicesLabel: "Services",
       benefitsLabel: "Benefits",
@@ -1207,10 +1215,18 @@ export const translations = {
       },
     },
     automationSolution: {
-      heroMeta: "ธุรกิจด้านวิศวกรรม",
+      heroMeta: "TRISAK GROUP",
       heroTitle: "โซลูชันระบบอัตโนมัติ",
+      heroAccent: "เพื่อโรงงานที่ฉลาดกว่าในวันพรุ่งนี้",
       heroSub:
-        "โซลูชันที่ขับเคลื่อนด้วยวิศวกรรมสำหรับงานอุตสาหกรรม ตั้งแต่การออกแบบระบบควบคุมไปจนถึงโรงงานที่เชื่อมต่อกันแบบครบวงจร",
+        "เปลี่ยนไอเดียการผลิตให้เกิดขึ้นจริง ด้วยโซลูชันระบบอัตโนมัติครบวงจร ตั้งแต่ออกแบบจนถึงบริการหลังการขาย",
+      heroBrands: "แบรนด์ที่เราเป็นตัวแทน",
+      heroValues: [
+        { icon: "gear", label: "ระบบควบคุมและอัตโนมัติ" },
+        { icon: "chart", label: "เพิ่มผลผลิต" },
+        { icon: "shield", label: "เพิ่มความเสถียร" },
+        { icon: "handshake", label: "พันธมิตรที่ไว้วางใจได้" },
+      ],
       solutionLabel: "โซลูชัน",
       servicesLabel: "บริการ",
       benefitsLabel: "ประโยชน์",

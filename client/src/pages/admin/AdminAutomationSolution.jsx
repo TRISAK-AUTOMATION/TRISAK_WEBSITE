@@ -722,6 +722,14 @@ export default function AdminAutomationSolution() {
                       onChange={(e) => updateStep(i, { [`desc_${lang}`]: e.target.value })}
                     />
                   </div>
+                  <div className="sol-admin__step-photo">
+                    <span className="admin-edit-sidebar__label">รูปในการ์ดขั้นตอน (ไม่บังคับ — ไม่มีรูปจะแสดงไอคอนแทน)</span>
+                    <ImageUploadField
+                      maxSizeMB={5}
+                      value={step.image || ""}
+                      onChange={(url) => updateStep(i, { image: url })}
+                    />
+                  </div>
                   <div className="sol-admin__step-tools">
                     <button
                       type="button"
