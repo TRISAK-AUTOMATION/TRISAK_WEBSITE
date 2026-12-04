@@ -4212,3 +4212,14 @@ a.admin-edit-tab {
     grid-template-columns: 1fr;
   }
 }
+
+/* Automation Solution admin: optional photo per process step (shown in the hero strip) */
+.sol-admin__step-photo {
+  margin-top: 10px;
+  text-align: left;
+}
+.sol-admin__step-photo .admin-edit-sidebar__label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+}

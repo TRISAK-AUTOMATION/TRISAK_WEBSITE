@@ -325,7 +325,7 @@ function cleanIconList(raw, name, [headKey, bodyKey], max = 8, withImage = false
   return items.length ? JSON.stringify(items) : null;
 }
 
-const cleanProcessSteps = (raw) => cleanIconList(raw, "process_steps", ["label", "desc"]);
+const cleanProcessSteps = (raw) => cleanIconList(raw, "process_steps", ["label", "desc"], 8, true);
 
 export async function getAutomationSolutionContent(req, res) {
   try {

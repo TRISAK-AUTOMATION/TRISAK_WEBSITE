@@ -1,9 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import SectionLabel from "../components/SectionLabel.jsx";
 import { useLanguage } from "../i18n/LanguageContext.jsx";
 import { api } from "../api/client.js";
-import HeroBgMedia from "../components/HeroBgMedia.jsx";
 import Reveal from "../components/Reveal.jsx";
 import ContactIcon from "../components/contactIcons.jsx";
 import { Icon as StepIcon } from "../components/WhyTrisak.jsx";
@@ -40,6 +38,7 @@ export default function AutomationSolution() {
 
   const [heroContent, setHeroContent] = useState(null);
   const [dbSolutions, setDbSolutions] = useState(null);
+  const [brands, setBrands] = useState([]);
   const [brokenImages, setBrokenImages] = useState({});
   const [active, setActive] = useState("");
 
@@ -48,6 +47,10 @@ export default function AutomationSolution() {
       .getAutomationSolutionContent()
       .then(setHeroContent)
       .catch(() => setHeroContent(null));
+    api
+      .getBrands()
+      .then((rows) => setBrands(Array.isArray(rows) ? rows : []))
+      .catch(() => setBrands([]));
     api
       .getSolutions()
       .then((rows) => setDbSolutions(rows && rows.length ? rows : null))
@@ -74,9 +77,13 @@ export default function AutomationSolution() {
         icon: step.icon,
         label: step[`label_${lang}`] || step[`label_${other}`] || "",
         desc: step[`desc_${lang}`] || step[`desc_${other}`] || "",
+        image: step.image || "",
       }))
     : builtInProcess.map((step, i) => ({ ...step, icon: STEP_ICONS[i] }));
-  const heroBgImage = heroContent?.hero_bg_image || "";
+  // the hero photo: the admin's own, else the first solution's photo
+  const heroBgImage = heroContent?.hero_bg_image || solutions.find((x) => x.image_url)?.image_url || "";
+  const heroIsVideo = /\.mp4($|\?)/i.test(heroBgImage);
+  const values = t("automationSolution.heroValues");
   // An empty Thai list ([]) also falls back to the English one.
   const solutionText = (solution, field) => {
     if (lang !== "th") return solution[field];
@@ -145,39 +152,71 @@ export default function AutomationSolution() {
 
   return (
     <>
-      <section className={`hero hero--home ${heroBgImage ? "hero--has-bg" : ""}`}>
+      <section className="as-hero">
         {heroBgImage && (
-          <>
-            <HeroBgMedia src={heroBgImage} />
-            <div className="hero__bg-scrim" aria-hidden="true" />
-          </>
-        )}
-        <div className="hero__grid-overlay" aria-hidden="true" />
-        {/* Same layout as the Home hero; the stats row becomes an index of the solutions below */}
-        <div className="container hero__content">
-          <span className="hero__meta">{hc("hero_meta", t("automationSolution.heroMeta"))}</span>
-          <h1>{hc("hero_title", t("automationSolution.heroTitle"))}</h1>
-          <p className="hero__sub">{hc("hero_sub", t("automationSolution.heroSub"))}</p>
-          <div className="hero__actions">
-            <Link to={discussHref(t("automationSolution.heroTitle"))} className="btn btn-primary">
-              {t("automationSolution.discuss")} <span className="btn-arrow">→</span>
-            </Link>
+          <div className="as-hero__media" aria-hidden="true">
+            {heroIsVideo ? (
+              <video src={heroBgImage} autoPlay muted loop playsInline />
+            ) : (
+              <img src={heroBgImage} alt="" fetchpriority="high" decoding="async" />
+            )}
           </div>
-          {solutions.length > 0 && (
-            <nav className="hero-stats hero-stats--links" aria-label={t("automationSolution.navLabel")}>
-              <span className="hero-stats__label">{t("automationSolution.navLabel")}</span>
-              <div className="hero-stats__row">
-                {solutions.map((s, i) => (
-                  <a key={s.slug} href={`#${s.slug}`} className="hero-stats__cell" onClick={(e) => jumpTo(e, s.slug)}>
-                    <span className="hero-stats__num">{String(i + 1).padStart(2, "0")}</span>
-                    <span className="hero-stats__name">{solutionText(s, "name")}</span>
-                  </a>
-                ))}
-              </div>
-            </nav>
+        )}
+        <span className="as-hero__swoosh as-hero__swoosh--left" aria-hidden="true" />
+        <span className="as-hero__swoosh as-hero__swoosh--right" aria-hidden="true" />
+
+        <div className="container as-hero__top">
+          <span className="as-hero__meta">{hc("hero_meta", t("automationSolution.heroMeta"))}</span>
+          <h1 className="as-hero__title">
+            <span className="as-hero__line">{hc("hero_title", t("automationSolution.heroTitle"))}</span>
+            <span className="as-hero__line as-hero__accent">{t("automationSolution.heroAccent")}</span>
+          </h1>
+          <p className="as-hero__sub">{hc("hero_sub", t("automationSolution.heroSub"))}</p>
+
+          {brands.length > 0 && (
+            <ul className="as-hero__brands" aria-label={t("automationSolution.heroBrands")}>
+              {brands.map((b) => (
+                <li key={b.id}>
+                  <Link to={`/products/${b.slug}`} className="as-hero__brand">
+                    {b.logo_url ? <img src={b.logo_url} alt={b.name} /> : <span>{b.name}</span>}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           )}
+
+          <ul className="as-hero__values">
+            {values.map((v) => (
+              <li key={v.label}>
+                <StepIcon name={v.icon} />
+                <span>{v.label}</span>
+              </li>
+            ))}
+          </ul>
         </div>
-        <span className="hero__scroll" aria-hidden="true">Scroll</span>
+
+        {process.length > 0 && (
+          <div className="container as-hero__steps-wrap">
+            <ol className="as-hero__steps" aria-label={hc("process_title", t("automationSolution.processTitle"))} style={{ "--n": process.length }}>
+              {process.map((step, i) => (
+                <li className="as-step" key={i} style={{ "--i": i }}>
+                  <div className={`as-step__visual${step.image ? "" : " as-step__visual--icon"}`}>
+                    {step.image ? (
+                      <img src={step.image} alt="" loading="lazy" decoding="async" />
+                    ) : (
+                      <StepIcon name={step.icon || "check"} />
+                    )}
+                  </div>
+                  <h3 className="as-step__title">
+                    <span className="as-step__num">{i + 1}</span>
+                    {step.label}
+                  </h3>
+                  <p className="as-step__desc">{step.desc}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        )}
       </section>
 
       <nav className="sol-nav" ref={navRef} aria-label={t("automationSolution.navLabel")}>
@@ -280,28 +319,6 @@ export default function AutomationSolution() {
             );
           })}
         </div>
-      </section>
-
-      {/* Signature section — Our Engineering Process */}
-      <section className="section sol-process">
-        <Reveal className="container">
-          <SectionLabel
-            title={hc("process_title", t("automationSolution.processTitle"))}
-            lede={hc("process_lede", t("automationSolution.processLede"))}
-          />
-          <ol className="sol-steps" style={{ "--n": process.length }}>
-            {process.map((step, i) => (
-              <li className="sol-step" key={i} style={{ "--i": i }}>
-                <span className="sol-step__ring">
-                  <StepIcon name={step.icon || "check"} />
-                </span>
-                <span className="sol-step__num">{String(i + 1).padStart(2, "0")}</span>
-                <h3 className="sol-step__label">{step.label}</h3>
-                <p className="sol-step__desc">{step.desc}</p>
-              </li>
-            ))}
-          </ol>
-        </Reveal>
       </section>
 
       <section className="cta-band history-cta">
