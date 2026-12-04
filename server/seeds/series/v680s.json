@@ -1,0 +1,324 @@
+{
+  "name": "V680S",
+  "slug": "v680s",
+  "tagline": "3-in-1 13.56 MHz RFID reader/writer with built-in Ethernet.",
+  "tagline_th": "เครื่องอ่าน/เขียน RFID 13.56 MHz แบบ 3-in-1 พร้อม Ethernet ในตัว",
+  "description": "V680S is a high-frequency RFID system that conforms to ISO/IEC 18000-3 (15693) operating at 13.56 MHz. Each reader/writer combines antenna, amplifier and controller in one unit and comes with EtherNet/IP, PROFINET or Modbus TCP as a standard feature, so it connects to the host with one cable. Reader/writers are available in 50 × 50 × 30 mm, 75 × 75 × 40 mm and 120 × 120 × 40 mm sizes. A web browser can be used for setting, monitoring and communications with RF Tags, and LED indicators show the communications status. The system works with V680S-series RF Tags (2K or 8K bytes, FRAM, IP68 and IPX9K) and V680-series 1K-byte RF Tags.",
+  "description_th": "V680S คือระบบ RFID ความถี่สูงที่เป็นไปตามมาตรฐาน ISO/IEC 18000-3 (15693) ทำงานที่ความถี่ 13.56 MHz เครื่องอ่าน/เขียนแต่ละตัวรวมเสาอากาศ ชุดขยายสัญญาณ และคอนโทรลเลอร์ไว้ในตัวเดียว และมี EtherNet/IP, PROFINET หรือ Modbus TCP มาให้เป็นมาตรฐาน จึงต่อกับโฮสต์ได้ด้วยสายเส้นเดียว มีขนาดให้เลือก 50 × 50 × 30 mm, 75 × 75 × 40 mm และ 120 × 120 × 40 mm ตั้งค่า ตรวจสอบ และสื่อสารกับ RF Tag ผ่านเว็บเบราว์เซอร์ได้ และมีไฟ LED แสดงสถานะการสื่อสาร ใช้งานร่วมกับ RF Tag ซีรีส์ V680S (2K หรือ 8K ไบต์, หน่วยความจำ FRAM, IP68 และ IPX9K) และ RF Tag ซีรีส์ V680 ขนาด 1K ไบต์ได้",
+  "key_specs": [
+    {
+      "value": "13.56 MHz",
+      "label_en": "Frequency",
+      "label_th": "ความถี่"
+    },
+    {
+      "value": "ISO/IEC 18000-3 (15693)",
+      "label_en": "RFID standard",
+      "label_th": "มาตรฐาน RFID"
+    },
+    {
+      "value": "EtherNet/IP, PROFINET, Modbus TCP",
+      "label_en": "Host communications protocol",
+      "label_th": "โปรโตคอลสื่อสารกับโฮสต์"
+    },
+    {
+      "value": "24 VDC (-15% to +10%)",
+      "label_en": "Power supply voltage (reader/writer)",
+      "label_th": "แรงดันไฟเลี้ยง (เครื่องอ่าน/เขียน)"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "3 in 1: antenna, amplifier and controller",
+      "title_th": "3 in 1: เสาอากาศ ชุดขยายสัญญาณ และคอนโทรลเลอร์",
+      "body_en": "Reader/writer with integrated antenna, amplifier and controller in one unit.",
+      "body_th": "เครื่องอ่าน/เขียนที่รวมเสาอากาศ ชุดขยายสัญญาณ และคอนโทรลเลอร์ไว้ในตัวเดียว"
+    },
+    {
+      "image": "",
+      "title_en": "Standard-feature Ethernet",
+      "title_th": "Ethernet มาให้เป็นมาตรฐาน",
+      "body_en": "EtherNet/IP, PROFINET or Modbus TCP is provided as a standard feature for easy connection with one cable. Multiple reader/writers can be connected by using a switching hub.",
+      "body_th": "มี EtherNet/IP, PROFINET หรือ Modbus TCP มาให้เป็นมาตรฐาน ต่อใช้งานได้ง่ายด้วยสายเส้นเดียว และต่อเครื่องอ่าน/เขียนหลายตัวได้ผ่านสวิตชิงฮับ"
+    },
+    {
+      "image": "",
+      "title_en": "Visualized communications status",
+      "title_th": "แสดงสถานะการสื่อสารให้เห็นชัด",
+      "body_en": "High-brightness LED indicators can be checked from four directions. The reader/writer measures communications signal and ambient noise levels to diagnose stability and indicates a warning in yellow.",
+      "body_th": "ไฟ LED ความสว่างสูงมองเห็นได้จากสี่ทิศทาง เครื่องอ่าน/เขียนวัดระดับสัญญาณสื่อสารและสัญญาณรบกวนรอบข้างเพื่อวินิจฉัยความเสถียร และแสดงสถานะเตือนเป็นสีเหลือง"
+    },
+    {
+      "image": "",
+      "title_en": "Web browser interface",
+      "title_th": "ใช้งานผ่านเว็บเบราว์เซอร์",
+      "body_en": "Parameter settings, RF Tag communications and operation log checks from a web browser without special software. The latest 2,048 communication results are logged. English, Chinese, Korean and Japanese are supported.",
+      "body_th": "ตั้งค่าพารามิเตอร์ สื่อสารกับ RF Tag และดูบันทึกการทำงานผ่านเว็บเบราว์เซอร์ได้โดยไม่ต้องใช้ซอฟต์แวร์เฉพาะ เก็บผลการสื่อสารล่าสุดได้ 2,048 รายการ รองรับภาษาอังกฤษ จีน เกาหลี และญี่ปุ่น"
+    },
+    {
+      "image": "",
+      "title_en": "Rugged V680S RF Tags",
+      "title_th": "RF Tag ซีรีส์ V680S ทนทาน",
+      "body_en": "PPS resin RF Tags with IP68 and IPX9K support withstand high-temperature washdowns. Communication range is up to 30% longer than prior models when used with V680S reader/writers (some combinations).",
+      "body_th": "RF Tag ตัวเรือนเรซิน PPS รองรับ IP68 และ IPX9K ทนการล้างด้วยน้ำร้อนแรงดันสูงได้ และระยะสื่อสารไกลกว่ารุ่นก่อนสูงสุด 30% เมื่อใช้กับเครื่องอ่าน/เขียน V680S (บางคู่การใช้งาน)"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Communication",
+      "title_th": "การสื่อสาร",
+      "rows": [
+        {
+          "value": "13.56 MHz",
+          "label_en": "Frequency",
+          "label_th": "ความถี่"
+        },
+        {
+          "value": "ISO/IEC 18000-3 (15693)",
+          "label_en": "RFID standard",
+          "label_th": "มาตรฐาน RFID"
+        },
+        {
+          "value": "Ethernet 10BASE-T/100BASE-TX",
+          "label_en": "Host device communications interface",
+          "label_th": "อินเทอร์เฟซสื่อสารกับโฮสต์"
+        },
+        {
+          "value": "-EIP: EtherNet/IP; -PNT: PROFINET; -ETN: MODBUS TCP",
+          "label_en": "Host device communications protocol",
+          "label_th": "โปรโตคอลสื่อสารกับโฮสต์"
+        },
+        {
+          "value": "V680S-D2KF67M with V680S-HMD63: 6.0 to 30.0 mm; V680S-D2KF67 with V680S-HMD64: 5.0 to 65.0 mm; V680S-D2KF68 with V680S-HMD66: 10.0 to 115.0 mm (axis offset ±10)",
+          "label_en": "Communication range (examples, read/write)",
+          "label_th": "ระยะสื่อสาร (ตัวอย่าง, อ่าน/เขียน)"
+        }
+      ]
+    },
+    {
+      "title_en": "Reader/writer",
+      "title_th": "เครื่องอ่าน/เขียน",
+      "rows": [
+        {
+          "value": "V680S-HMD63: 50 × 50 × 30 mm; V680S-HMD64: 75 × 75 × 40 mm; V680S-HMD66: 120 × 120 × 40 mm (W × H × D, excluding protruding parts)",
+          "label_en": "Dimensions",
+          "label_th": "ขนาด"
+        },
+        {
+          "value": "24 VDC (-15% to +10%)",
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "0.2 A max.",
+          "label_en": "Current consumption",
+          "label_th": "กระแสสิ้นเปลือง"
+        },
+        {
+          "value": "20 MΩ min. (at 500 VDC) between cable terminals and case",
+          "label_en": "Insulation resistance",
+          "label_th": "ความต้านทานฉนวน"
+        },
+        {
+          "value": "1,000 VAC, 50/60 Hz for 1 min between cable terminals and case",
+          "label_en": "Dielectric strength",
+          "label_th": "ความทนแรงดันไฟฟ้า"
+        },
+        {
+          "value": "Case: PBT resin; Filled resin: Urethane resin",
+          "label_en": "Materials",
+          "label_th": "วัสดุ"
+        },
+        {
+          "value": "-EIP/-PNT: approx. 240 g (HMD63), 390 g (HMD64), 760 g (HMD66); -ETN: approx. 120 g (HMD63), 270 g (HMD64), 640 g (HMD66)",
+          "label_en": "Weight",
+          "label_th": "น้ำหนัก"
+        },
+        {
+          "value": "HMD63: two M4 screws; HMD64/HMD66: four M4 screws (screw length 12 mm or more)",
+          "label_en": "Mounting method",
+          "label_th": "วิธีการติดตั้ง"
+        }
+      ]
+    },
+    {
+      "title_en": "Environment (reader/writer)",
+      "title_th": "สภาพแวดล้อม (เครื่องอ่าน/เขียน)",
+      "rows": [
+        {
+          "value": "Operating: -10 to +55 °C; Storage: -25 to 70 °C (with no icing)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "Operating/Storage: 25% to 85% (with no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "IP67 (IEC 60529: 2001); oil resistance equivalent to IP67F (JIS C 0920: 2003, Appendix 1)",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "10 to 500 Hz, 1.5 mm double amplitude, acceleration 100 m/s², 10 sweeps in each of 3 axis directions for 11 min each",
+          "label_en": "Vibration resistance",
+          "label_th": "ทนการสั่นสะเทือน"
+        },
+        {
+          "value": "500 m/s², 3 times each in 6 directions (total 18 times)",
+          "label_en": "Shock resistance",
+          "label_th": "ทนแรงกระแทก"
+        }
+      ]
+    },
+    {
+      "title_en": "RF Tag (V680S series)",
+      "title_th": "RF Tag (ซีรีส์ V680S)",
+      "rows": [
+        {
+          "value": "V680S-D2KF6□: 2,000 bytes; V680S-D8KF6□: 8,192 bytes (user area)",
+          "label_en": "Memory capacity",
+          "label_th": "ความจุหน่วยความจำ"
+        },
+        {
+          "value": "FRAM",
+          "label_en": "Memory type",
+          "label_th": "ชนิดหน่วยความจำ"
+        },
+        {
+          "value": "10 years after writing (85 °C or less)",
+          "label_en": "Data retention",
+          "label_th": "ระยะเก็บข้อมูล"
+        },
+        {
+          "value": "Operating: -20 to 85 °C; Storage: -40 to 125 °C (with no icing)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "IP68 (IEC 60529:2001), oil resistance equivalent to IP67G (JIS C 0920:2003, Appendix 1), IPX9K (DIN 40 050)",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "V680S-D□KF67(M): 40 × 40 × 5 mm; V680S-D□KF68(M): 86 × 54 × 10 mm (W × H × D)",
+          "label_en": "Dimensions",
+          "label_th": "ขนาด"
+        },
+        {
+          "value": "PPS resin",
+          "label_en": "Materials",
+          "label_th": "วัสดุ"
+        },
+        {
+          "value": "Models ending in M: for flush mounting on metallic surface",
+          "label_en": "Metal countermeasures",
+          "label_th": "รองรับการติดบนโลหะ"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [],
+  "catalog_url": "https://assets.omron.com/m/7f2f4bfec5e3ea73/original/V680S-RFID-System-Datasheet.pdf",
+  "model_prefixes": "V680S-",
+  "sources": [
+    {
+      "label": "V680S Series RFID System Datasheet (Q75I-E-06)",
+      "url": "https://assets.omron.com/m/7f2f4bfec5e3ea73/original/V680S-RFID-System-Datasheet.pdf"
+    },
+    {
+      "label": "V680S Series RFID System Brochure (Q196I-E3-05)",
+      "url": "https://assets.omron.com/m/20a27e996b7d5414/original/V680S-Series-RFID-System-Brochure.pdf"
+    },
+    {
+      "label": "RFID Selection Guide (V680S High Frequency RFID Reader/Writer)",
+      "url": "https://assets.omron.com/m/8ae6817ad97cee3/original/RFID-Selection-Guide.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "frequency": "\"V680S High Frequency RFID Reader/Writer ... 13.56 MHz\" and \"Conforms to ISO/IEC 18000-3 (15693) operating at 13.56 MHz\" in RFID Selection Guide p.5 => HF. Datasheet Q75I-E-06 p.1 and brochure p.1 state only 'Conforms to ISO/IEC 18000-3 (15693)' without a frequency value.",
+    "source_files": [
+      {
+        "file": "V680S-RFID-System-Datasheet.pdf",
+        "revision": "Q75I-E-06 (2020)",
+        "url": "https://assets.omron.com/m/7f2f4bfec5e3ea73/original/V680S-RFID-System-Datasheet.pdf",
+        "pages_used": "1-9"
+      },
+      {
+        "file": "V680S-Series-RFID-System-Brochure.pdf",
+        "revision": "Q196I-E3-05 (2020)",
+        "url": "https://assets.omron.com/m/20a27e996b7d5414/original/V680S-Series-RFID-System-Brochure.pdf",
+        "pages_used": "1, 5-11"
+      },
+      {
+        "file": "RFID-Selection-Guide.pdf",
+        "revision": "",
+        "url": "https://assets.omron.com/m/8ae6817ad97cee3/original/RFID-Selection-Guide.pdf",
+        "pages_used": "5"
+      }
+    ],
+    "empty_fields": [
+      "applications_en / applications_th / application_items (no applications list in documents; brochure only mentions 'transportation manufacturing' and conveyor pallets)",
+      "highlights[].image"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "3-in-1 13.56 MHz RFID reader/writer with built-in Ethernet.",
+        "why": "Built from datasheet heading '3 in 1 RFID: Antenna, Amplifier & Controller' and Selection Guide '13.56 MHz'; no single marketing headline."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from datasheet p.1-6, brochure p.1-9 and Selection Guide p.5."
+      },
+      {
+        "field": "spec_groups symbols lost in PDF text extraction",
+        "text": "20 MΩ min.; ±10 axis offset; °C; × in dimensions; m/s²",
+        "why": "pdftotext dropped Ω, ±, °, × and superscripts (text reads '20 M min.', 'axis offset �10', '�C'). Restored by editor; check against the PDF."
+      },
+      {
+        "field": "spec_groups 'Communication range (examples)'",
+        "text": "Three combinations picked from the range tables",
+        "why": "Datasheet p.8-9 lists many tag/reader combinations; editor picked examples (shortest-reach HMD63 pair, the 65 mm pair, and the longest 115 mm pair). Full table in datasheet p.8-12 / brochure p.11."
+      },
+      {
+        "field": "spec_groups 'Environment (reader/writer)' and 'Reader/writer' merging",
+        "text": "EIP/PNT and ETN values merged",
+        "why": "Datasheet p.5 has separate tables for EtherNet/IP-PROFINET and Modbus TCP; all values identical except weight, which is listed per variant."
+      },
+      {
+        "field": "spec_groups 'Metal countermeasures' wording",
+        "text": "Models ending in M: for flush mounting on metallic surface",
+        "why": "Combined from 'Metal countermeasures: Provided' rows (p.6) and ordering table installation column (p.2)."
+      },
+      {
+        "field": "key_specs / spec_groups grouping and labels",
+        "text": "Group titles Communication/Reader/writer/Environment/RF Tag",
+        "why": "Grouping chosen by editor."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "v680s_sdgr-006_8_20.pdf (Japanese V680S document on fa.omron.co.jp; 403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/v680s_sdgr-006_8_20.pdf"
+      },
+      {
+        "file": "SDGR-010B.pdf (radio approval table, lists V680S at 13.56 MHz per search snippet; 403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/product/certification/pdf/SDGR-010B.pdf"
+      }
+    ],
+    "variants": {
+      "included": "Reader/writers V680S-HMD63/64/66-EIP, -PNT, -ETN; RF Tags V680S-D2KF67(M), V680S-D2KF68(M), V680S-D8KF67(M), V680S-D8KF68(M) (8K tags need reader/writer version 2.00 or higher); connector covers V680S-A63, -A64, -A66, -A63-S, -A64-S; Modbus TCP cables V680S-A40, -A41, -A42, -A50, -A51. All start with 'V680S-'.",
+      "other_prefixes_used_in_system": "V680-series RF Tags V680-D1KP54T, V680-D1KP66T, V680-D1KP66MT, V680-D1KP66T-SP, V680-D1KP58HTN; attachments V600-A86, V680-A80, V700-A80; Ethernet cables XS5W-T421/T422-□MC-K; power cables XS5F-D421/D422-□80-F; switching hubs W4S1-03B/-05B/-05C. These are not caught by 'V680S-' (V680- items belong to the V680 series). Prefix not changed.",
+      "discontinued": "None marked discontinued in downloaded documents."
+    }
+  }
+}

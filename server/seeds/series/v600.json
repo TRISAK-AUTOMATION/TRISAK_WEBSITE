@@ -1,0 +1,239 @@
+{
+  "name": "V600",
+  "slug": "v600",
+  "tagline": "530 kHz electromagnetic-induction RFID system with Read/Write Heads, Data Carriers and ID Controllers.",
+  "tagline_th": "ระบบ RFID แบบเหนี่ยวนำแม่เหล็กไฟฟ้าความถี่ 530 kHz ประกอบด้วยหัวอ่าน/เขียน Data Carrier และ ID Controller",
+  "description": "V600 is an Omron RFID system that communicates at 530 kHz. The family includes Read/Write Heads (V600-H), Amplifiers (V600-HA), battery-less EEPROM Data Carriers with 254 bytes (V600-D23P) and 8K-byte Data Carriers (V600-D8K), ID Controllers (V600-CA5D), handheld Reader Writers (V600-CH) and ID Sensor Units for CJ/CS PLCs (CJ1W-V600, CS1W-V600). Omron has discontinued the series and recommends the V680 series as replacement; V680 uses a different frequency (13.56 MHz) and cannot be mixed with V600.",
+  "description_th": "V600 คือระบบ RFID ของ Omron ที่สื่อสารด้วยความถี่ 530 kHz ประกอบด้วยหัวอ่าน/เขียน (V600-H) แอมพลิฟายเออร์ (V600-HA) Data Carrier แบบไม่ใช้แบตเตอรี่หน่วยความจำ EEPROM 254 bytes (V600-D23P) และ Data Carrier ขนาด 8K bytes (V600-D8K) ID Controller (V600-CA5D) เครื่องอ่าน/เขียนแบบมือถือ (V600-CH) และ ID Sensor Unit สำหรับ PLC ตระกูล CJ/CS (CJ1W-V600, CS1W-V600) ปัจจุบัน Omron เลิกผลิตแล้วและแนะนำให้ใช้ V680 แทน ซึ่งใช้ความถี่ต่างกัน (13.56 MHz) จึงใช้ร่วมกับ V600 ไม่ได้",
+  "key_specs": [
+    {
+      "value": "530 kHz",
+      "label_en": "Communications frequency",
+      "label_th": "ความถี่การสื่อสาร"
+    },
+    {
+      "value": "254 bytes",
+      "label_en": "Memory capacity (V600-D23P Data Carriers, EEPROM)",
+      "label_th": "ความจุหน่วยความจำ (Data Carrier V600-D23P แบบ EEPROM)"
+    },
+    {
+      "value": "8K bytes",
+      "label_en": "Memory capacity (V600-D8K Data Carriers)",
+      "label_th": "ความจุหน่วยความจำ (Data Carrier V600-D8K)"
+    },
+    {
+      "value": "IP67",
+      "label_en": "Degree of protection, V600-D23P53/54/55 and V600-D23P61 (IEC 60529)",
+      "label_th": "ระดับการป้องกัน V600-D23P53/54/55 และ V600-D23P61 (IEC 60529)"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "530 kHz electromagnetic induction",
+      "title_th": "เหนี่ยวนำแม่เหล็กไฟฟ้าที่ 530 kHz",
+      "body_en": "Read/Write Heads, ID Controllers and ID Sensor Units communicate with V600-series Data Carriers at 530 kHz.",
+      "body_th": "หัวอ่าน/เขียน ID Controller และ ID Sensor Unit สื่อสารกับ Data Carrier ตระกูล V600 ที่ความถี่ 530 kHz"
+    },
+    {
+      "image": "",
+      "title_en": "Battery-less and 8K-byte Data Carriers",
+      "title_th": "Data Carrier แบบไม่ใช้แบตเตอรี่และแบบ 8K bytes",
+      "body_en": "V600-D23P Data Carriers have 254 bytes of EEPROM with 10-year data retention. V600-D8K Data Carriers have 8K bytes (V600-D8KF04: FeRAM; V600-D8KR: SRAM).",
+      "body_th": "Data Carrier V600-D23P มีหน่วยความจำ EEPROM 254 bytes เก็บข้อมูลได้ 10 ปี ส่วน V600-D8K มีหน่วยความจำ 8K bytes (V600-D8KF04 แบบ FeRAM, V600-D8KR แบบ SRAM)"
+    },
+    {
+      "image": "",
+      "title_en": "Heat-resistant Data Carriers",
+      "title_th": "Data Carrier ทนความร้อน",
+      "body_en": "V600-D23P66N can be stored at -40 to 150 °C, with data retention of 10 years at -40 to 110 °C.",
+      "body_th": "V600-D23P66N เก็บรักษาได้ที่ -40 ถึง 150 °C และเก็บข้อมูลได้ 10 ปีที่ -40 ถึง 110 °C"
+    },
+    {
+      "image": "",
+      "title_en": "Connects to controllers and CJ/CS PLCs",
+      "title_th": "ต่อกับ ID Controller และ PLC ตระกูล CJ/CS ได้",
+      "body_en": "ID Controllers V600-CA5D01 (1 channel) and V600-CA5D02 (2 channels), and ID Sensor Units CJ1W-V600C11/C12 and CS1W-V600C11/C12 for direct connection to CJ/CS PLCs.",
+      "body_th": "มี ID Controller V600-CA5D01 (1 ช่อง) และ V600-CA5D02 (2 ช่อง) และ ID Sensor Unit CJ1W-V600C11/C12 และ CS1W-V600C11/C12 สำหรับต่อกับ PLC ตระกูล CJ/CS โดยตรง"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Communication",
+      "title_th": "การสื่อสาร",
+      "rows": [
+        {
+          "value": "530 kHz",
+          "label_en": "Communications frequency",
+          "label_th": "ความถี่การสื่อสาร"
+        },
+        {
+          "value": "V600-CA5D01: 1 channel; V600-CA5D02: 2 channels",
+          "label_en": "Read/Write Head connections (ID Controller)",
+          "label_th": "จำนวนหัวอ่าน/เขียนที่ต่อได้ (ID Controller)"
+        },
+        {
+          "value": "CJ1W-V600C11: 1 Head; CJ1W-V600C12: 1 or 2 Heads",
+          "label_en": "Connectable Read/Write Heads (ID Sensor Unit)",
+          "label_th": "จำนวนหัวอ่าน/เขียนที่ต่อได้ (ID Sensor Unit)"
+        }
+      ]
+    },
+    {
+      "title_en": "Data Carriers",
+      "title_th": "Data Carrier",
+      "rows": [
+        {
+          "value": "V600-D23P: 254 bytes (EEPROM); V600-D8K: 8K bytes (V600-D8KF04: FeRAM; V600-D8KR: SRAM)",
+          "label_en": "Memory capacity / type",
+          "label_th": "ความจุ / ชนิดหน่วยความจำ"
+        },
+        {
+          "value": "V600-D23P53/61: 10 years after writing; V600-D23P54/55, V600-D23P66N: 10 years (-40 to 110 °C)",
+          "label_en": "Data retention",
+          "label_th": "ระยะเวลาเก็บข้อมูล"
+        },
+        {
+          "value": "V600-D8KR12D: approx. 5 years",
+          "label_en": "Battery service life",
+          "label_th": "อายุแบตเตอรี่"
+        },
+        {
+          "value": "V600-D23P53/54/55, V600-D23P61: IP67 (IEC 60529) / IP67G (JEM); V600-D23P66N: IP68 (IEC 60529)",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "V600-D23P61: -20 to 70 °C",
+          "label_en": "Ambient operating temperature when communicating",
+          "label_th": "อุณหภูมิใช้งานขณะสื่อสาร"
+        },
+        {
+          "value": "V600-D23P53, V600-D23P61: -40 to 85 °C; V600-D23P66N: -40 to 150 °C",
+          "label_en": "Ambient storage temperature (with data retention)",
+          "label_th": "อุณหภูมิเก็บรักษา (คงข้อมูลไว้)"
+        }
+      ]
+    },
+    {
+      "title_en": "Read/Write Heads",
+      "title_th": "หัวอ่าน/เขียน",
+      "rows": [
+        {
+          "value": "V600-H51/H52: -10 to 60 °C (no icing)",
+          "label_en": "Ambient operating temperature",
+          "label_th": "อุณหภูมิใช้งาน"
+        },
+        {
+          "value": "V600-H51/H52: -25 to 75 °C (no icing)",
+          "label_en": "Ambient storage temperature",
+          "label_th": "อุณหภูมิเก็บรักษา"
+        },
+        {
+          "value": "V600-H51/H52: 35% to 95% (no condensation)",
+          "label_en": "Ambient operating humidity",
+          "label_th": "ความชื้นใช้งาน"
+        }
+      ]
+    },
+    {
+      "title_en": "ID Controller (V600-CA5D)",
+      "title_th": "ID Controller (V600-CA5D)",
+      "rows": [
+        {
+          "value": "24 VDC (-15% to 10%)",
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "-10 to 55 °C (no icing)",
+          "label_en": "Ambient operating temperature",
+          "label_th": "อุณหภูมิใช้งาน"
+        },
+        {
+          "value": "In-panel (equivalent to IP20)",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "DIN Rail or M4 screws",
+          "label_en": "Installation method",
+          "label_th": "วิธีติดตั้ง"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [],
+  "catalog_url": "https://assets.omron.com/m/b9eab931132f487/original/V600-Product-Discontinuations_EN_202110_RF-054.pdf",
+  "model_prefixes": "V600-",
+  "sources": [
+    {
+      "label": "Discontinuation Notice of V600 Series RFID Products, RF-054 (November 2021)",
+      "url": "https://assets.omron.com/m/b9eab931132f487/original/V600-Product-Discontinuations_EN_202110_RF-054.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": true,
+  "_report": {
+    "status": "partial",
+    "frequency": "530 kHz. RF-054: 'Communications frequency 530kHz' (ID Sensor Units CJ1W/CS1W-V600, p.6 and p.8); 'Communication frequency 530 kHz' (V600-CA5D, p.13); 'Frequency band 530 kHz' (p.18); 'Operating frequency 530 kHz' (V600-H51/H52 heads, p.32). V680 replacement is 13.56 MHz and p.1 says V680 cannot be intermixed with V600 due to different radio frequencies. The document does not label 530 kHz as LF or HF.",
+    "source_files": [
+      {
+        "file": "V600-Product-Discontinuations_EN_202110_RF-054.pdf",
+        "revision": "RF-054, November 2021",
+        "url": "https://assets.omron.com/m/b9eab931132f487/original/V600-Product-Discontinuations_EN_202110_RF-054.pdf",
+        "pages_used": "1, 2, 6, 10, 12, 13, 14, 18, 19, 20, 21, 32, 36, 37, 38, 40, 41"
+      }
+    ],
+    "empty_fields": [
+      "applications_en",
+      "applications_th",
+      "application_items",
+      "highlights[].image",
+      "communication range / head and tag dimensions (no V600 product datasheet on Omron domains)"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th / highlights[0]",
+        "text": "electromagnetic induction",
+        "why": "No V600 datasheet found on Omron domains. Wording based on Omron RFID technical manual Q288 p.6 (files.omron.eu), which groups 135 kHz and 13.56 MHz systems under electromagnetic induction; 530 kHz itself is not in that table."
+      },
+      {
+        "field": "description / description_th / highlights",
+        "text": "Whole paragraph and all highlights",
+        "why": "Assembled from the discontinuation notice comparison tables (V600 vs V680 replacement), not from a product datasheet."
+      },
+      {
+        "field": "spec_groups values",
+        "text": "Per-model assignment of data retention, storage temperature, IP rating, D8K memory types",
+        "why": "pdftotext interleaves the V600/V680 comparison columns; the per-model mapping (p.36-41) should be checked against the PDF."
+      },
+      {
+        "field": "model_prefixes",
+        "text": "V600-",
+        "why": "Matches V600-H/HS/HA/D23P/D8K/CA5D/CH/A models. Does not match ID Sensor Units CJ1W-V600C11/C12 and CS1W-V600C11/C12, which are also V600-system products in the notice."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "V600 family spec page (ia.omron.com, 403 for scripts)",
+        "url": "https://www.ia.omron.com/product/family/535/spc.html"
+      },
+      {
+        "file": "V600 Data Carrier family spec page (ia.omron.com, 403 for scripts)",
+        "url": "https://www.ia.omron.com/product/family/532/spc.html"
+      },
+      {
+        "file": "End-of-production notice 2021082c.pdf (fa.omron.co.jp, 403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/closed/2021082c.pdf"
+      }
+    ],
+    "variants": {
+      "included": "Read/Write Heads V600-H07, H11, H11-5, H51, H52, HS51, HS61, HS63, HS67; Amplifier V600-HA51; Data Carriers V600-D23P53/54/55/61/66N/66SP/71/72, V600-D8KF04, D8KR04, D8KR11, D8KR12D, D8KR13; ID Controllers V600-CA5D01/02; Handheld V600-CHUD, V600-CH1D-V2, V600-CH1D-PSI; ID Sensor Units CJ1W-V600C11/C12, CS1W-V600C11/C12; cables V600-A4x/A5x, holder V600-A84.",
+      "excluded": "None.",
+      "discontinued": "Whole series discontinued per RF-054 (Nov 2021): last order September 2024, last shipment December 2024. Replacement is V680/V680S (13.56 MHz, not intermixable). is_legacy set true."
+    }
+  }
+}

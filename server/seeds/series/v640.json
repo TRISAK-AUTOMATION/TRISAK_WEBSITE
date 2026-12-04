@@ -1,0 +1,308 @@
+{
+  "name": "V640",
+  "slug": "v640",
+  "tagline": "Low-frequency 134 kHz RFID system for semiconductor carrier ID.",
+  "tagline_th": "ระบบ RFID ความถี่ต่ำ 134 kHz สำหรับระบุตัวตนพาหะในอุตสาหกรรมเซมิคอนดักเตอร์",
+  "description": "V640 is a low-frequency RFID system that conforms to the ISO/IEC 18000-2 wireless interface standard operating at 134 kHz (SEMI E99) and supports SEMI standards E4, E5, E99, E15.1 and E144-0312. The system combines a V640-HAM11-V4 or V640-HAM11-L-V2 amplifier unit with a V640-HS61 or V640-HS62 CIDRW head, and connects to a host or the V700-L22 CIDRW controller via RS-232C or RS-485. The V640-HS62 head reads and writes Texas Instruments transponders RI-TRP-DR2B/RI-TRP-WR2B.",
+  "description_th": "V640 คือระบบ RFID ความถี่ต่ำที่เป็นไปตามมาตรฐานอินเทอร์เฟซไร้สาย ISO/IEC 18000-2 ทำงานที่ความถี่ 134 kHz (SEMI E99) และรองรับมาตรฐาน SEMI E4, E5, E99, E15.1 และ E144-0312 ระบบประกอบด้วยชุดขยายสัญญาณ V640-HAM11-V4 หรือ V640-HAM11-L-V2 ร่วมกับหัวอ่าน CIDRW รุ่น V640-HS61 หรือ V640-HS62 เชื่อมต่อกับโฮสต์หรือคอนโทรลเลอร์ CIDRW รุ่น V700-L22 ผ่าน RS-232C หรือ RS-485 หัวอ่าน V640-HS62 อ่านและเขียนข้อมูลทรานสพอนเดอร์ของ Texas Instruments รุ่น RI-TRP-DR2B/RI-TRP-WR2B ได้",
+  "key_specs": [
+    {
+      "value": "134.2 kHz",
+      "label_en": "Frequency",
+      "label_th": "ความถี่"
+    },
+    {
+      "value": "ISO/IEC 18000-2",
+      "label_en": "RFID wireless interface standard",
+      "label_th": "มาตรฐานอินเทอร์เฟซไร้สาย RFID"
+    },
+    {
+      "value": "RS-232C / RS-485",
+      "label_en": "Host interface (amplifier unit)",
+      "label_th": "อินเทอร์เฟซเชื่อมต่อโฮสต์ (ชุดขยายสัญญาณ)"
+    },
+    {
+      "value": "24 VDC",
+      "label_en": "Power supply voltage (amplifier unit)",
+      "label_th": "แรงดันไฟเลี้ยง (ชุดขยายสัญญาณ)"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "ISO/IEC 18000-2 at 134 kHz",
+      "title_th": "มาตรฐาน ISO/IEC 18000-2 ที่ 134 kHz",
+      "body_en": "Conforms to ISO/IEC 18000-2 RFID wireless interface standards operating at 134 kHz (SEMI E99).",
+      "body_th": "เป็นไปตามมาตรฐานอินเทอร์เฟซไร้สาย RFID ISO/IEC 18000-2 ทำงานที่ความถี่ 134 kHz (SEMI E99)"
+    },
+    {
+      "image": "",
+      "title_en": "SEMI standard support",
+      "title_th": "รองรับมาตรฐาน SEMI",
+      "body_en": "Supports SEMI standards E4, E5, E99, E15.1 and E144-0312, and SECS commands when using the V700-L22-V2.",
+      "body_th": "รองรับมาตรฐาน SEMI E4, E5, E99, E15.1 และ E144-0312 และรองรับคำสั่ง SECS เมื่อใช้ร่วมกับ V700-L22-V2"
+    },
+    {
+      "image": "",
+      "title_en": "Radio certification in many countries",
+      "title_th": "ผ่านการรับรองวิทยุในหลายประเทศ",
+      "body_en": "Certified as radio by many countries: the USA's FCC, EU's R&TTE directive, Canada's IC, China, South Korea, Taiwan, Singapore and Israel.",
+      "body_th": "ผ่านการรับรองเป็นอุปกรณ์วิทยุในหลายประเทศ ได้แก่ FCC ของสหรัฐอเมริกา, R&TTE directive ของสหภาพยุโรป, IC ของแคนาดา, จีน, เกาหลีใต้, ไต้หวัน, สิงคโปร์ และอิสราเอล"
+    },
+    {
+      "image": "",
+      "title_en": "Web browser setup and head status detection",
+      "title_th": "ตั้งค่าผ่านเว็บเบราว์เซอร์และตรวจสถานะหัวอ่าน",
+      "body_en": "Embedded Web browser function provides easy configuration and read/write testing (Ethernet type only). Enhanced functions include TEST Mode and detecting CIDRW head status.",
+      "body_th": "มีฟังก์ชันเว็บเบราว์เซอร์ในตัว ตั้งค่าและทดสอบอ่าน/เขียนได้ง่าย (เฉพาะรุ่น Ethernet) และมีฟังก์ชันเสริม TEST Mode และตรวจจับสถานะหัวอ่าน CIDRW"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Communication",
+      "title_th": "การสื่อสาร",
+      "rows": [
+        {
+          "value": "134.2 kHz",
+          "label_en": "Frequency",
+          "label_th": "ความถี่"
+        },
+        {
+          "value": "Maximum 35 dBμA/m at 10 meters",
+          "label_en": "Radiated magnetic field strength",
+          "label_th": "ความแรงสนามแม่เหล็กที่แผ่ออก"
+        },
+        {
+          "value": "ISO/IEC 18000-2; SEMI E4, E5, E99, E15.1, E144-0312",
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน"
+        },
+        {
+          "value": "V640-HAM11-V4: V640-HS61; V640-HAM11-L-V2: V640-HS62",
+          "label_en": "CIDRW head",
+          "label_th": "หัวอ่าน CIDRW"
+        },
+        {
+          "value": "RS-232C (host or V700-L22 CIDRW controller), RS-485 (multidrop); RS-232C and RS-485 cannot be used at the same time",
+          "label_en": "Host interface",
+          "label_th": "อินเทอร์เฟซเชื่อมต่อโฮสต์"
+        },
+        {
+          "value": "RUN, COMM, NORM, ERROR",
+          "label_en": "Status indicators (amplifier unit)",
+          "label_th": "ไฟแสดงสถานะ (ชุดขยายสัญญาณ)"
+        }
+      ]
+    },
+    {
+      "title_en": "Electrical (amplifier unit)",
+      "title_th": "ไฟฟ้า (ชุดขยายสัญญาณ)",
+      "rows": [
+        {
+          "value": "24 VDC (+10%, -15%)",
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "V640-HAM11-V4: 150 mA max.; V640-HAM11-L-V2: 400 mA max.",
+          "label_en": "Current consumption",
+          "label_th": "กระแสสิ้นเปลือง"
+        },
+        {
+          "value": "20 MΩ min. (with 100 VDC megohmmeter) between power supply terminal and frame grounding terminal",
+          "label_en": "Insulation resistance",
+          "label_th": "ความต้านทานฉนวน"
+        },
+        {
+          "value": "1,000 VAC, 50/60 Hz for 1 min, leakage current 5 mA max. between power supply terminal and frame grounding terminal",
+          "label_en": "Dielectric strength",
+          "label_th": "ความทนแรงดันไฟฟ้า"
+        },
+        {
+          "value": "Ground to 100 Ω or less",
+          "label_en": "Ground",
+          "label_th": "การต่อลงดิน"
+        }
+      ]
+    },
+    {
+      "title_en": "Environment",
+      "title_th": "สภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "Operating: 0 to 40 °C; Storage: -15 to 65 °C (with no icing)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "Operating/Storage: 35% to 85% (with no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "IP20 (IEC 60529)",
+          "label_en": "Degree of protection (amplifier unit and V640-HS62)",
+          "label_th": "ระดับการป้องกัน (ชุดขยายสัญญาณและ V640-HS62)"
+        },
+        {
+          "value": "10 to 150 Hz, 0.20 mm double amplitude, max. acceleration 15 m/s², 10 sweeps of 8 min each in 3 directions",
+          "label_en": "Vibration resistance",
+          "label_th": "ทนการสั่นสะเทือน"
+        },
+        {
+          "value": "150 m/s², 3 times each in 6 directions",
+          "label_en": "Shock resistance",
+          "label_th": "ทนแรงกระแทก"
+        }
+      ]
+    },
+    {
+      "title_en": "Mechanical",
+      "title_th": "กลไก",
+      "rows": [
+        {
+          "value": "Amplifier unit: PC/ABS resin; V640-HS62: ABS/epoxy resin/stainless",
+          "label_en": "Case material",
+          "label_th": "วัสดุตัวเรือน"
+        },
+        {
+          "value": "Amplifier unit: 80 × 185 × 43 mm (W × H × D, excluding protruding parts)",
+          "label_en": "Dimensions",
+          "label_th": "ขนาด"
+        },
+        {
+          "value": "Amplifier unit: approx. 250 g",
+          "label_en": "Weight",
+          "label_th": "น้ำหนัก"
+        },
+        {
+          "value": "Amplifier unit: four M4 screws (1.2 N·m); V640-HS62: four M3 screws (0.6 N·m)",
+          "label_en": "Mounting method",
+          "label_th": "วิธีการติดตั้ง"
+        },
+        {
+          "value": "V640-HS62: coaxial cable 3.0 dia., standard length 1.9 m",
+          "label_en": "Head cable",
+          "label_th": "สายหัวอ่าน"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Semiconductor carrier identification (CIDRW)",
+  "applications_th": "ระบุตัวตนพาหะในอุตสาหกรรมเซมิคอนดักเตอร์ (CIDRW)",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Semiconductor carrier identification (CIDRW)",
+      "title_th": "ระบุตัวตนพาหะในอุตสาหกรรมเซมิคอนดักเตอร์ (CIDRW)"
+    }
+  ],
+  "catalog_url": "https://www.fa.omron.co.jp/data_pdf/cat/v640_series_ds_e_10_6_csm1356.pdf?id=1474",
+  "model_prefixes": "V640-",
+  "sources": [
+    {
+      "label": "RFID Selection Guide (V640 Low Frequency RFID System)",
+      "url": "https://assets.omron.com/m/8ae6817ad97cee3/original/RFID-Selection-Guide.pdf"
+    },
+    {
+      "label": "V640-HAM11-V4 / V640-HAM11-L-V2 Instruction Sheet (9702946, Jun 2019)",
+      "url": "https://files.omron.eu/downloads/latest/manual/en/9702946_v640-ham11-v4_-ham11-l-v2_instruction_sheet_en.pdf"
+    },
+    {
+      "label": "V640-HS62 CIDRW Head Instruction Sheet (7934348, Oct 2014)",
+      "url": "https://files.omron.eu/downloads/latest/manual/en/7934348_v640-hs62_instruction_sheet_en.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "frequency": "\"134.2 kHz\" (General specifications, Frequency row) and \"communicates with ID Tags using the 134 kHz frequency band\" (Precautions 7.About mounting) in V640-HAM11-V4/-L-V2 Instruction Sheet p.1; \"V640 Low Frequency RFID System ... ISO/IEC 18000-2 ... operating at 134 kHz (SEMI E99)\" in RFID Selection Guide p.4 => LF",
+    "source_files": [
+      {
+        "file": "RFID-Selection-Guide.pdf",
+        "revision": "",
+        "url": "https://assets.omron.com/m/8ae6817ad97cee3/original/RFID-Selection-Guide.pdf",
+        "pages_used": "4"
+      },
+      {
+        "file": "9702946_v640-ham11-v4_-ham11-l-v2_instruction_sheet_en.pdf",
+        "revision": "9702946, Jun 2019",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/9702946_v640-ham11-v4_-ham11-l-v2_instruction_sheet_en.pdf",
+        "pages_used": "1-2"
+      },
+      {
+        "file": "7934348_v640-hs62_instruction_sheet_en.pdf",
+        "revision": "7934348, Oct 2014",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/7934348_v640-hs62_instruction_sheet_en.pdf",
+        "pages_used": "1"
+      }
+    ],
+    "empty_fields": [
+      "highlights[].image",
+      "application_items[].image",
+      "communication distance (not in downloaded documents; main datasheet 403)",
+      "V640-HS61 dimensions/specs (no HS61 document downloaded)"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "Low-frequency 134 kHz RFID system for semiconductor carrier ID.",
+        "why": "Built from the Selection Guide heading 'V640 Low Frequency RFID System' and its 'Semiconductor Industry' grouping; no marketing headline available."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from Selection Guide p.4 bullets and the HAM11 / HS62 instruction sheets."
+      },
+      {
+        "field": "applications_en / application_items",
+        "text": "Semiconductor carrier identification (CIDRW)",
+        "why": "No applications list. Derived from 'Semiconductor Industry' column in the Selection Guide and 'CIDRW System' wording in the instruction sheets."
+      },
+      {
+        "field": "spec_groups symbols lost in PDF text extraction",
+        "text": "24 VDC (+10%, -15%); 20 MΩ min.; 35 dBμA/m; 0 to 40 °C; -15 to 65 °C; 100 Ω",
+        "why": "pdftotext dropped +/-, Ω, μ and ° symbols (text reads '24 VDC, 10%, 15%', '20 min.', '35 dBA/m', 'Storage: 15^ to 65^', '100  or less'). Signs and units restored by editor; check against the PDF."
+      },
+      {
+        "field": "spec_groups 'CIDRW head' pairing",
+        "text": "V640-HAM11-V4: V640-HS61; V640-HAM11-L-V2: V640-HS62",
+        "why": "HAM11 sheet lists HS61 and HS62 under the two amplifier columns; pairing read from column order."
+      },
+      {
+        "field": "highlights 'Web browser setup' (Ethernet type only)",
+        "text": "Embedded Web browser function ... (Ethernet type only)",
+        "why": "From Selection Guide p.4; the Ethernet amplifier model number is not in the downloaded documents."
+      },
+      {
+        "field": "key_specs / spec_groups grouping and labels",
+        "text": "Group titles Communication/Electrical/Environment/Mechanical",
+        "why": "Grouping chosen by editor. Environment values are the amplifier unit's; HS62 sheet gives same temperature/humidity ranges."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "v640_series_ds_e_10_6_csm1356.pdf (V640 Series datasheet, English; 403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/v640_series_ds_e_10_6_csm1356.pdf?id=1474"
+      },
+      {
+        "file": "q345-e1-06.pdf (V640 manual/catalog; 403 for scripts)",
+        "url": "https://www.ia.omron.com/data_pdf/models/q345-e1-06.pdf"
+      },
+      {
+        "file": "v640_series_ds_j_11_1.pdf (Japanese datasheet; 403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/v640_series_ds_j_11_1.pdf?id=1474"
+      },
+      {
+        "file": "V640 Electromagnetic Inductive RFID System, SEMI Datasheet (Omron UK page, login required)",
+        "url": "https://industrial.omron.co.uk/en/products/v640-semi"
+      }
+    ],
+    "variants": {
+      "included": "V640-HAM11-V4, V640-HAM11-L-V2 (amplifier units), V640-HS61, V640-HS62 (CIDRW heads), V640-A90 (connector kit mentioned in HAM11 sheet). All start with 'V640-'.",
+      "excluded": "Ethernet amplifier type and V700-L22 controller not covered (no spec document; V700 prefix differs).",
+      "discontinued": "HAM11 sheet title mentions V640-HAM11-V3(-L) alongside -V4; its status could not be checked (datasheet and ia.omron.com lineup page returned 403). Not marked discontinued in downloaded documents."
+    }
+  }
+}

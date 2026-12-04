@@ -3,7 +3,7 @@
 import pg from "pg";
 import pool from "../../src/config/db.js";
 
-const IDS = [7, 11, 15, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28];
+const IDS = [7, 11, 15, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33];
 const lit = (v) => (v === null || v === undefined ? "NULL"
   : typeof v === "object" && !(v instanceof Date) ? pg.escapeLiteral(JSON.stringify(v)) + "::jsonb"
   : v instanceof Date ? pg.escapeLiteral(v.toISOString())
