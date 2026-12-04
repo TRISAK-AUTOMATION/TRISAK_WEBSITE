@@ -29,12 +29,11 @@ const UI = {
 const quoteHref = (topic) => `/contacts?interest=products&topic=${encodeURIComponent(topic)}`;
 
 /**
- * Sales page for one product type: a fixed page (/products/inverter | servo, by `page`)
- * or one built by the series guide for /products/series/:typeSlug (`data` + `crumbs`).
+ * Sales page for one product type: /products/inverter | servo (by `page`).
  */
-export default function ProductLanding({ page, data, crumbs }) {
+export default function ProductLanding({ page }) {
   const { t, lang } = useLanguage();
-  const p = data || PRODUCT_LANDINGS[page];
+  const p = PRODUCT_LANDINGS[page];
   const L = (v) => lt(v, lang);
   const [heroImages, setHeroImages] = useState([]);
   const [logos, setLogos] = useState({}); // brand slug → logo_url (admin Brands)
@@ -113,13 +112,11 @@ export default function ProductLanding({ page, data, crumbs }) {
       <div className="landing">
         <div className="container">
           <Breadcrumb
-            items={
-              crumbs || [
-                { label: t("nav.home"), to: "/" },
-                { label: t("nav.products"), to: "/products" },
-                { label: title },
-              ]
-            }
+            items={[
+              { label: t("nav.home"), to: "/" },
+              { label: t("nav.products"), to: "/products" },
+              { label: title },
+            ]}
           />
 
           {p.categories && (
