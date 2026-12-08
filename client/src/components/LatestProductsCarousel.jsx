@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { api } from "../api/client.js";
 import SectionLabel from "./SectionLabel.jsx";
+import Reveal from "./Reveal.jsx";
 import ProductCard from "./ProductCard.jsx";
 import { useLanguage } from "../i18n/LanguageContext.jsx";
 
@@ -150,7 +151,7 @@ export default function LatestProductsCarousel({ brandLogos = {} }) {
 
   return (
     <section className="section latest-products">
-      <div className="container pside">
+      <Reveal className="container pside">
         <div className="pside__head">
           <SectionLabel title={t("products.latestTitle")} lede={t("products.latestSubtitle")} />
           <div className="pside__actions">
@@ -223,7 +224,7 @@ export default function LatestProductsCarousel({ brandLogos = {} }) {
             </div>
           )}
         </div>
-      </div>
+      </Reveal>
     </section>
   );
 }

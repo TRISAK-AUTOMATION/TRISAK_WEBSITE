@@ -447,7 +447,7 @@ export default function AdminSeriesForm() {
                   <div className="guide-edit__highlight">
                     <div className="guide-edit__highlight-image">
                       <span className="admin-edit-sidebar__label">รูปประกอบ</span>
-                      <ImageUploadField value={h.image} onChange={(url) => setHighlight(i, "image", url || "")} />
+                      <ImageUploadField value={h.image} minWidth={1000} onChange={(url) => setHighlight(i, "image", url || "")} />
                     </div>
                     <div>
                       <div className="guide-edit__pair guide-edit__pair--tight">
@@ -506,7 +506,7 @@ export default function AdminSeriesForm() {
                   <div className="guide-edit__highlight">
                     <div className="guide-edit__highlight-image">
                       <span className="admin-edit-sidebar__label">รูปประกอบ</span>
-                      <ImageUploadField value={a.image} onChange={(url) => setApp(i, "image", url || "")} />
+                      <ImageUploadField value={a.image} minWidth={1000} onChange={(url) => setApp(i, "image", url || "")} />
                     </div>
                     <div className="guide-edit__pair guide-edit__pair--tight">
                       <label className="contact-form__field">
@@ -618,7 +618,7 @@ export default function AdminSeriesForm() {
           {tab === "upload" && (
             <>
               <div className="admin-edit-notice">รูปภาพหลักของซีรีย์ (แสดงที่ส่วนหัวและบนการ์ด)</div>
-              <ImageUploadField value={imageUrl} onChange={setImageUrl} />
+              <ImageUploadField value={imageUrl} minWidth={1600} onChange={setImageUrl} />
               <div className="admin-edit-notice" style={{ marginTop: 28 }}>
                 แคตตาล็อกสำหรับปุ่ม "ดาวน์โหลดแคตตาล็อก"
               </div>

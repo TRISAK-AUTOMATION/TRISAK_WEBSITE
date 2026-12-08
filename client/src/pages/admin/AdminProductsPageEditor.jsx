@@ -141,6 +141,7 @@ export default function AdminProductsPageEditor() {
                 value={form.hero_product_image || ""}
                 accept="image/png,image/webp"
                 maxSizeMB={5}
+                minWidth={1200}
                 onChange={(url) => {
                   setSuccess(false);
                   setForm((f) => ({ ...f, hero_product_image: url || "" }));
