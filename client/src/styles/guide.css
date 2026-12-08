@@ -871,3 +871,36 @@
 .guide-cats__jump + .guide-cat {
   padding-top: 16px;
 }
+
+/* Series pictures: the whole product is always shown (never cropped), on white,
+   with an even margin, so every series looks the same size whatever the shape
+   of the uploaded photo. Recommended upload: 1600 x 1200 px (4:3), white or
+   transparent background, product filling about 80% of the picture. */
+.series-visual:has(> img) {
+  background: #ffffff;
+}
+.series-visual img {
+  object-fit: contain;
+  padding: 6%;
+}
+/* series page: a calmer frame, at most 520 x 390 px */
+.guide-series__visual {
+  width: 100%;
+  max-width: 520px;
+  justify-self: end;
+}
+.guide-series__visual:has(> img) {
+  border: 1px solid var(--line);
+}
+.guide-series__visual img {
+  padding: 8%;
+}
+@media (max-width: 860px) {
+  .guide-series__visual {
+    justify-self: center;
+  }
+}
+/* off-white photo backgrounds melt into the white frame */
+.series-visual img {
+  mix-blend-mode: multiply;
+}

@@ -9994,7 +9994,7 @@ a.brand-card__chip:focus-visible {
   aspect-ratio: 1;
   overflow: hidden;
   border-radius: 12px;
-  background: #f4f6fb;
+  background: transparent;
   transition: background 0.3s ease, box-shadow 0.3s ease;
 }
 .brand-shot__media img {
@@ -10006,7 +10006,7 @@ a.brand-card__chip:focus-visible {
   transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
 }
 .brand-shot--icon .brand-shot__media {
-  background: color-mix(in srgb, var(--brand) 6%, #ffffff);
+  background: transparent;
   color: var(--brand);
 }
 .brand-shot__icon {

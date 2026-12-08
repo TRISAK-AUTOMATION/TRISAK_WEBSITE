@@ -29,7 +29,7 @@ const CARD_COLUMNS = `
 
 export async function getGuide(req, res) {
   try {
-    const [{ rows: series }, { rows: types }, { rows: brands }, { rows: subcategories }] = await Promise.all([
+    const [{ rows: series }, { rows: types }, { rows: brands }, { rows: subcategories }, { rows: counted }] = await Promise.all([
       pool.query(
         `${ROOTS_CTE}
          SELECT ${CARD_COLUMNS}
@@ -49,6 +49,8 @@ export async function getGuide(req, res) {
         `SELECT id, parent_id, name, name_th, slug, sort_order FROM categories
          WHERE parent_id IS NOT NULL AND is_active ORDER BY sort_order, name`
       ),
+      // models listed in the catalog (Products page hero figure)
+      pool.query("SELECT COUNT(*)::int AS n FROM products p JOIN brands b ON b.id = p.brand_id AND b.is_active"),
     ]);
     const byType = new Map(types.map((t) => [t.id, { ...t, series: [] }]));
     for (const s of series) {
@@ -59,6 +61,7 @@ export async function getGuide(req, res) {
       types: [...byType.values()], // every active top-level category, with or without series
       brands,
       subcategories, // names for each series' category_path
+      product_count: counted[0]?.n || 0,
 
     });
   } catch (err) {

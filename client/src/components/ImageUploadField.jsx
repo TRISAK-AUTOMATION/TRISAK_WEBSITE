@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { api } from "../api/client.js";
 import { isVideoUrl } from "./HeroBgMedia.jsx";
 
@@ -16,6 +16,10 @@ import { isVideoUrl } from "./HeroBgMedia.jsx";
  * way): `accept` is a comma-separated list of MIME types, e.g.
  * "image/jpeg,image/png,image/webp", and `maxSizeMB` a size cap. Without
  * them the field behaves exactly as before.
+ *
+ * `minWidth` (px): the width the image needs to look sharp where it is
+ * shown. Narrower images still upload, but the field says so, both right
+ * after uploading and when an existing image is opened.
  */
 export default function ImageUploadField({
   value,
@@ -23,9 +27,33 @@ export default function ImageUploadField({
   hidePreview = false,
   accept = "image/*",
   maxSizeMB = null,
+  minWidth = null,
 }) {
   const [uploading, setUploading] = useState(false);
   const [error, setError] = useState("");
+  const [size, setSize] = useState(null); // natural size of the current image
+
+  useEffect(() => {
+    setSize(null);
+    if (!minWidth || !value || isVideoUrl(value)) return undefined;
+    let live = true;
+    const img = new Image();
+    img.onload = () => live && setSize({ w: img.naturalWidth, h: img.naturalHeight });
+    img.src = value;
+    return () => {
+      live = false;
+    };
+  }, [value, minWidth]);
+  const tooSmall = Boolean(minWidth && size && size.w < minWidth);
+  const sizeNote = minWidth && (
+    <p className={`image-upload__note${tooSmall ? " is-warning" : ""}`}>
+      {tooSmall
+        ? `⚠ รูปนี้กว้าง ${size.w}px — แนะนำอย่างน้อย ${minWidth}px ภาพอาจเบลอเมื่อแสดงบนเว็บ ลองใช้ไฟล์ต้นฉบับที่ใหญ่กว่านี้`
+        : size
+          ? `ขนาดรูป ${size.w} × ${size.h}px`
+          : `แนะนำกว้างอย่างน้อย ${minWidth}px`}
+    </p>
+  );
 
   const handleFile = async (e) => {
     const file = e.target.files?.[0];
@@ -73,6 +101,7 @@ export default function ImageUploadField({
             Remove
           </button>
         </div>
+        {sizeNote}
         {error && <p className="contact-form__status contact-form__status--error">{error}</p>}
       </div>
     );
@@ -84,6 +113,7 @@ export default function ImageUploadField({
         {uploading ? "Uploading…" : "Click to upload image"}
         <input type="file" accept={accept} onChange={handleFile} disabled={uploading} hidden />
       </label>
+      {sizeNote}
       {error && <p className="contact-form__status contact-form__status--error">{error}</p>}
     </div>
   );

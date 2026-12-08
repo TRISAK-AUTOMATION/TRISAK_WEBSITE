@@ -9,6 +9,7 @@ import { isVideoUrl } from "../../components/HeroBgMedia.jsx";
 import { iconFor } from "../../components/BrandShowcase.jsx";
 import { cachedGuide, loadGuide, typeHref, typeName } from "../../utils/guide.js";
 import HeroSlideshow from "../../components/HeroSlideshow.jsx";
+import ProductsHeroSearch from "../../components/ProductsHeroSearch.jsx";
 import Reveal from "../../components/Reveal.jsx";
 import AvailabilityBadge from "../../components/AvailabilityBadge.jsx";
 import Pagination from "../../components/Pagination.jsx";
@@ -51,6 +52,36 @@ const ArrowIcon = () => (
     <path d="M5 12h14M13 6l6 6-6 6" />
   </svg>
 );
+
+// a figure that counts up from 0 once it is known
+function CountUp({ value, suffix = "" }) {
+  const [shown, setShown] = useState(0);
+  useEffect(() => {
+    if (!value) return undefined;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      setShown(value);
+      return undefined;
+    }
+    let raf;
+    const start = performance.now();
+    const tick = (now) => {
+      const k = Math.min(1, (now - start) / 1200);
+      setShown(Math.round(value * (1 - Math.pow(1 - k, 3))));
+      if (k < 1) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [value]);
+  return (
+    <>
+      {shown.toLocaleString("en-US")}
+      {suffix}
+    </>
+  );
+}
+
+// 1437 -> 1400 "+"; small catalogs show the exact number
+const roundDown = (n) => (n >= 200 ? { value: Math.floor(n / 100) * 100, suffix: "+" } : { value: n, suffix: "" });
 
 export default function ProductsOverview() {
   const { t, lang } = useLanguage();
@@ -190,6 +221,13 @@ export default function ProductsOverview() {
   const currentPage = Math.min(requestedPage, totalPages);
   const pageRows = rows.slice((currentPage - 1) * FINDER_PER_PAGE, currentPage * FINDER_PER_PAGE);
 
+  // hero search: fill the finder with the text and bring its table into view
+  const searchFromHero = (term) => {
+    setQueryDraft(term);
+    updateParams({ q: term, page: "" });
+    requestAnimationFrame(() => finderRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }));
+  };
+
   const goToPage = (n) => {
     pageChanged.current = true;
     updateParams({ page: n > 1 ? String(n) : "" });
@@ -209,13 +247,15 @@ export default function ProductsOverview() {
           heroProduct ? " hero--has-product" : ""
         }`}
       >
-        {hasHeroBg && (
-          <>
-            <HeroSlideshow images={heroBgImages} />
-            <div className="hero__bg-scrim" aria-hidden="true" />
-          </>
-        )}
-        <div className="hero__grid-overlay" aria-hidden="true" />
+        <div className="products-hero__bg" aria-hidden="true">
+          {hasHeroBg && (
+            <>
+              <HeroSlideshow images={heroBgImages} />
+              <div className="hero__bg-scrim" />
+            </>
+          )}
+          <div className="hero__grid-overlay" />
+        </div>
         <div className="container hero__content products-hero">
           <div className="products-hero__text">
             <span className="hero__meta">{pc("hero_meta", t("products.heroMeta"))}</span>
@@ -224,10 +264,52 @@ export default function ProductsOverview() {
               {heroAccent && <span className="products-hero__accent">{heroAccent}</span>}
             </h1>
             <p className="hero__sub">{pc("hero_sub", t("products.heroSub"))}</p>
+            <ProductsHeroSearch
+              guide={guide}
+              examples={(Array.isArray(searchExamples) ? searchExamples : []).map(exampleTerm)}
+              onSearch={searchFromHero}
+            />
           </div>
           {heroProduct && (
             <div className="products-hero__product">
               <img src={heroProduct} alt="" />
+            </div>
+          )}
+          {(guide?.types?.length || 0) > 0 && (
+            <div className="products-hero__stats">
+              {(guide.brands || []).some((b) => b.logo_url) && (
+                <ul className="products-hero__brands" aria-label={t("products.statBrands")}>
+                  {guide.brands
+                    .filter((b) => b.logo_url)
+                    .map((b) => (
+                      <li key={b.slug}>
+                        <img src={b.logo_url} alt={b.name} loading="lazy" />
+                      </li>
+                    ))}
+                </ul>
+              )}
+              <dl className="products-hero__figures">
+                {guide.product_count > 0 && (
+                  <div>
+                    <dt>{t("products.statModels")}</dt>
+                    <dd>
+                      <CountUp {...roundDown(guide.product_count)} />
+                    </dd>
+                  </div>
+                )}
+                <div>
+                  <dt>{t("products.statSeries")}</dt>
+                  <dd>
+                    <CountUp value={guide.types.reduce((n, ty) => n + (ty.series || []).length, 0)} />
+                  </dd>
+                </div>
+                <div>
+                  <dt>{t("products.statTypes")}</dt>
+                  <dd>
+                    <CountUp value={guide.types.length} />
+                  </dd>
+                </div>
+              </dl>
             </div>
           )}
         </div>
@@ -235,12 +317,13 @@ export default function ProductsOverview() {
 
       <section className="section products-finder" id={FINDER_ID} ref={finderRef}>
         <div className="container">
-          <SectionLabel eyebrow={t("products.finderEyebrow")} title={t("products.finderTitle")} />
+          <SectionLabel title={t("products.finderAdvTitle")} lede={t("products.finderAdvSub")} />
 
+          <Reveal className="products-finder__panel">
           {/* labelled filters in one row, like a job board */}
           <div className="products-finder__filters">
             <label className="products-finder__field products-finder__field--search">
-              <span className="products-finder__label">{t("products.colSearch")} :</span>
+              <span className="products-finder__label">{t("products.colSearch")}</span>
               <span className={`catalog-search__field${showHint ? " has-hint" : ""}`}>
                 <svg className="catalog-search__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
                   <circle cx="10.5" cy="10.5" r="6.5" />
@@ -265,7 +348,7 @@ export default function ProductsOverview() {
               </span>
             </label>
             <label className="products-finder__field">
-              <span className="products-finder__label">{t("products.colBrand")} :</span>
+              <span className="products-finder__label">{t("products.colBrand")}</span>
               <select value={brand} onChange={(e) => updateParams({ brand: e.target.value, page: "" })}>
                 <option value="">{t("products.allBrands")}</option>
                 {brands.map((b) => (
@@ -276,7 +359,7 @@ export default function ProductsOverview() {
               </select>
             </label>
             <label className="products-finder__field">
-              <span className="products-finder__label">{t("products.colCategory")} :</span>
+              <span className="products-finder__label">{t("products.colCategory")}</span>
               <select value={category} onChange={(e) => updateParams({ category: e.target.value, page: "" })}>
                 <option value="">{t("products.allCategories")}</option>
                 {categories.map((c) => (
@@ -287,7 +370,7 @@ export default function ProductsOverview() {
               </select>
             </label>
             <label className="products-finder__field">
-              <span className="products-finder__label">{t("products.colStatus")} :</span>
+              <span className="products-finder__label">{t("products.colStatus")}</span>
               <select value={status} onChange={(e) => updateParams({ status: e.target.value, page: "" })}>
                 <option value="">{t("products.allStatuses")}</option>
                 {STATUSES.map((s) => (
@@ -298,7 +381,7 @@ export default function ProductsOverview() {
               </select>
             </label>
             <label className="products-finder__field">
-              <span className="products-finder__label">{t("products.colReplacement")} :</span>
+              <span className="products-finder__label">{t("products.colReplacement")}</span>
               <select value={replacement} onChange={(e) => updateParams({ replacement: e.target.value, page: "" })}>
                 <option value="">{t("products.allReplacement")}</option>
                 <option value="yes">{t("products.replacementYes")}</option>
@@ -314,28 +397,10 @@ export default function ProductsOverview() {
 
           {!hasActiveFilters && (
             <div className="products-finder__start">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M3 5h18l-7 8v6l-4 2v-8z" />
+              </svg>
               <p>{t("products.finderPrompt")}</p>
-              {Array.isArray(searchExamples) && searchExamples.length > 0 && (
-                <div className="products-finder__chips">
-                  <span className="products-finder__chips-label">{t("search.popular")} :</span>
-                  {searchExamples.map((ex) => {
-                    const term = exampleTerm(ex);
-                    return (
-                      <button
-                        type="button"
-                        key={term}
-                        className="products-finder__chip"
-                        onClick={() => {
-                          setQueryDraft(term);
-                          updateParams({ q: term, page: "" });
-                        }}
-                      >
-                        {term}
-                      </button>
-                    );
-                  })}
-                </div>
-              )}
             </div>
           )}
           {loading && !results &&<p className="empty-state">{t("products.loadingProducts")}</p>}
@@ -400,6 +465,7 @@ export default function ProductsOverview() {
             </div>
           )}
           {rows.length > 0 && <Pagination page={currentPage} totalPages={totalPages} onChange={goToPage} />}
+          </Reveal>
         </div>
       </section>
 
@@ -415,7 +481,7 @@ export default function ProductsOverview() {
                 lede={t("products.typesSub")}
               />
             </div>
-            <div className="ptype-grid">
+            <Reveal className="ptype-grid">
               {typeTiles.map((ty, i) => (
                 <Link key={ty.slug} to={typeHref(ty.slug)} className="ptype-card" style={{ "--i": i }}>
                   <span className="ptype-card__media">
@@ -427,7 +493,7 @@ export default function ProductsOverview() {
                   </span>
                 </Link>
               ))}
-            </div>
+            </Reveal>
           </div>
         </section>
       )}
@@ -452,7 +518,7 @@ export default function ProductsOverview() {
 
       <section className="products-cta" aria-labelledby="products-cta-title">
         <div className="container">
-          <div
+          <Reveal
             className={`products-cta__band${ctaImage ? " has-image" : ""}`}
             style={ctaImage ? { "--cta-img": `url("${encodeURI(ctaImage)}")` } : undefined}
           >
@@ -468,7 +534,7 @@ export default function ProductsOverview() {
                 {t("products.ctaEngineer")}
               </Link>
             </div>
-          </div>
+          </Reveal>
         </div>
       </section>
     </>
