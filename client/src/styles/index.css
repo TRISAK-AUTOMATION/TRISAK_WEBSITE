@@ -435,3 +435,11 @@ p {
   color: var(--text-faint);
   letter-spacing: 0.1em;
 }
+
+/* Thai: the small labels keep normal spacing (wide tracking splits vowels
+   and tone marks from their letters) */
+:lang(th) .eyebrow,
+:lang(th) .hero__meta,
+:lang(th) .story__eyebrow {
+  letter-spacing: 0.02em;
+}

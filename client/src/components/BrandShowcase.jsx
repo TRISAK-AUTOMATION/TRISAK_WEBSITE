@@ -22,7 +22,7 @@ const ICON_GUESS = [
   [/power|energy/, "bolt"],
   [/software/, "cpu"],
 ];
-const iconFor = (type) =>
+export const iconFor = (type) =>
   isKnownCategoryIcon(type.icon_key) ? type.icon_key : ICON_GUESS.find(([re]) => re.test(type.slug))?.[1] || "gear";
 // Logos are scaled to the same visual area (wide wordmarks shorter, stacked
 // marks taller), within these bounds.

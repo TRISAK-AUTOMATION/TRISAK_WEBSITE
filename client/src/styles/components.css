@@ -10370,3 +10370,11 @@ a.brand-card__chip:focus-visible {
     translate: 110% 0;
   }
 }
+
+/* Home: the margin drawings of these sections reach past the screen edge;
+   clip them there so the page never scrolls sideways (clip, not hidden:
+   no scroll container, so sticky parts inside keep working) */
+.brands-home,
+.solutions-section {
+  overflow-x: clip;
+}

@@ -448,6 +448,9 @@ CREATE TABLE products_page_content (
   categories_eyebrow_th VARCHAR(255),
   cta_title_en          VARCHAR(255),
   cta_title_th          VARCHAR(255),
+  hero_accent_en        VARCHAR(255),
+  hero_accent_th        VARCHAR(255),
+  hero_product_image    VARCHAR(255),
   updated_at            TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 

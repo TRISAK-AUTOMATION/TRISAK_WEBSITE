@@ -128,6 +128,9 @@ const PRODUCTS_PAGE_FIELDS = [
   "brands_eyebrow_en", "brands_eyebrow_th",
   "categories_eyebrow_en", "categories_eyebrow_th",
   "cta_title_en", "cta_title_th",
+  // migration 066
+  "hero_accent_en", "hero_accent_th",
+  "hero_product_image",
 ];
 
 const MAX_HERO_SLIDES = 10;
@@ -151,6 +154,7 @@ export async function updateProductsPageContent(req, res) {
       .slice(0, MAX_HERO_SLIDES);
     body.hero_bg_images = JSON.stringify(images);
     body.hero_bg_image = images[0] || null;
+    body.hero_product_image = cleanHeroBg(body.hero_product_image);
     const row = await upsertSingleton("products_page_content", PRODUCTS_PAGE_FIELDS, body);
     logActivity("products_page_updated", "อัปเดตเนื้อหาหน้าสินค้า");
     res.json(row);

@@ -6,7 +6,7 @@ import Reveal from "../../components/Reveal.jsx";
 import { SeriesVisual } from "../../components/SeriesCard.jsx";
 import SeriesRow from "../../components/SeriesRow.jsx";
 import { useLanguage } from "../../i18n/LanguageContext.jsx";
-import { GUIDE_BASE, fill, seriesHref, tk, tx, typeHref } from "../../utils/guide.js";
+import { fill, seriesHref, tk, tx, typeHref } from "../../utils/guide.js";
 
 /**
  * One series in the products guide: overview, key figures, highlights with
@@ -44,7 +44,7 @@ export default function SeriesGuide() {
               t("guide.loading")
             ) : (
               <>
-                {t("guide.notFound")} <Link to={GUIDE_BASE}>{t("guide.backToGuide")} →</Link>
+                {t("guide.notFound")} <Link to="/products">{t("guide.backToGuide")} →</Link>
               </>
             )}
           </p>
@@ -73,7 +73,6 @@ export default function SeriesGuide() {
             items={[
               { label: t("nav.home"), to: "/" },
               { label: t("nav.products"), to: "/products" },
-              { label: t("nav.productSeries"), to: GUIDE_BASE },
               { label: type, to: typeHref(s.type_slug) },
               { label: s.name },
             ]}

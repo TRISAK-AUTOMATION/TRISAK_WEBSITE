@@ -3,11 +3,13 @@ import { api } from "../../api/client.js";
 import AdminBreadcrumb from "../../components/AdminBreadcrumb.jsx";
 import { AdminEditLayout, AdminLanguageSelect } from "../../components/AdminEditSidebar.jsx";
 import ImageListField from "../../components/ImageListField.jsx";
+import ImageUploadField from "../../components/ImageUploadField.jsx";
 import SuccessModal from "../../components/SuccessModal.jsx";
 
 const FIELD_SUFFIXES = [
   "hero_meta",
   "hero_title",
+  "hero_accent",
   "hero_sub",
   "brands_eyebrow",
   "categories_eyebrow",
@@ -15,7 +17,7 @@ const FIELD_SUFFIXES = [
 ];
 
 function emptyForm() {
-  const form = { hero_bg_images: [] };
+  const form = { hero_bg_images: [], hero_product_image: "" };
   for (const base of FIELD_SUFFIXES) {
     form[`${base}_en`] = "";
     form[`${base}_th`] = "";
@@ -110,6 +112,10 @@ export default function AdminProductsPageEditor() {
               <input value={value("hero_title")} onChange={(e) => update("hero_title", e.target.value)} />
             </label>
             <label className="contact-form__field" style={{ marginTop: 20 }}>
+              <span>หัวข้อบรรทัดที่ 2 (สีฟ้า — เว้นว่างได้)</span>
+              <input value={value("hero_accent")} onChange={(e) => update("hero_accent", e.target.value)} />
+            </label>
+            <label className="contact-form__field" style={{ marginTop: 20 }}>
               <span>คำอธิบายใต้หัวข้อ</span>
               <textarea rows={3} value={value("hero_sub")} onChange={(e) => update("hero_sub", e.target.value)} />
             </label>
@@ -123,6 +129,21 @@ export default function AdminProductsPageEditor() {
                 onChange={(urls) => {
                   setSuccess(false);
                   setForm((f) => ({ ...f, hero_bg_images: urls }));
+                }}
+              />
+            </div>
+            <div className="contact-form__field" style={{ marginTop: 20 }}>
+              <span>ภาพสินค้าด้านขวาของ Hero (optional)</span>
+              <small style={{ display: "block", margin: "4px 0 10px", opacity: 0.7 }}>
+                ใช้ภาพสินค้าที่ตัดพื้นหลังออกแล้ว (PNG หรือ WebP พื้นหลังโปร่งใส) แนะนำกว้างอย่างน้อย 1200px — ใช้ร่วมกันทั้งสองภาษา
+              </small>
+              <ImageUploadField
+                value={form.hero_product_image || ""}
+                accept="image/png,image/webp"
+                maxSizeMB={5}
+                onChange={(url) => {
+                  setSuccess(false);
+                  setForm((f) => ({ ...f, hero_product_image: url || "" }));
                 }}
               />
             </div>

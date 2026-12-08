@@ -228,11 +228,19 @@ const PRODUCT_LIST_SELECT = `
          p.availability_status,
          b.name AS brand, b.slug AS brand_slug,
          c.id AS category_id, c.name AS category, c.slug AS category_slug,
-         s.name AS series, s.slug AS series_slug
+         s.name AS series, s.slug AS series_slug,
+         -- the replacement an admin linked (shown only while the product is Replacement Available)
+         rp.name AS replacement_name, rp.slug AS replacement_slug, rp.item_no AS replacement_item_no,
+         rp.has_page AS replacement_has_page,
+         rb.slug AS replacement_brand_slug, rc.slug AS replacement_category_slug, rs.slug AS replacement_series_slug
   FROM products p
   JOIN brands b ON b.id = p.brand_id
   LEFT JOIN categories c ON c.id = p.category_id
   LEFT JOIN series s ON s.id = p.series_id
+  LEFT JOIN products rp ON rp.id = p.replacement_product_id AND p.availability_status = 'replacement_available'
+  LEFT JOIN brands rb ON rb.id = rp.brand_id
+  LEFT JOIN categories rc ON rc.id = rp.category_id
+  LEFT JOIN series rs ON rs.id = rp.series_id
 `;
 
 // SQL fragment: ids of the categories matching `where` plus all their descendants.

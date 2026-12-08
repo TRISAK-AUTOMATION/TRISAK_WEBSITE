@@ -11,7 +11,8 @@ import Chevron from "./Chevron.jsx";
  * `brands` items need { slug, name, logo_url }. `getHref(brand)`
  * returns the link target for a tile.
  */
-export default function BrandLogoGrid({ brands, getHref }) {
+// `caption(brand)` (optional): a short line under the logo, e.g. what the brand makes.
+export default function BrandLogoGrid({ brands, getHref, caption }) {
   const scrollRef = useRef(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
   const [canScrollRight, setCanScrollRight] = useState(false);
@@ -60,6 +61,7 @@ export default function BrandLogoGrid({ brands, getHref }) {
             ) : (
               <span className="brand-logo-cell__name">{b.name}</span>
             )}
+            {caption?.(b) && <span className="brand-logo-cell__caption">{caption(b)}</span>}
           </Link>
         ))}
       </div>

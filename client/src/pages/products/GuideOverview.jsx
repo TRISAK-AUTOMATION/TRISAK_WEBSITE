@@ -6,7 +6,7 @@ import HeroSlideshow from "../../components/HeroSlideshow.jsx";
 import Reveal from "../../components/Reveal.jsx";
 import SeriesRow from "../../components/SeriesRow.jsx";
 import { useLanguage } from "../../i18n/LanguageContext.jsx";
-import { GUIDE_BASE, cachedGuide, fill, loadGuide, tx, typeHref, typeName } from "../../utils/guide.js";
+import { cachedGuide, fill, loadGuide, tx, typeHref, typeName } from "../../utils/guide.js";
 
 /**
  * Products guide: the main series, grouped by product type.
@@ -49,7 +49,7 @@ export default function GuideOverview() {
 
   // /products/series/omron (a brand, not a type) → the guide filtered by that brand
   if (guide && typeSlug && brands.some((b) => b.slug === typeSlug)) {
-    return <Navigate to={`${GUIDE_BASE}?brand=${encodeURIComponent(typeSlug)}`} replace />;
+    return <Navigate to={`/products?brand=${encodeURIComponent(typeSlug)}`} replace />;
   }
 
   const allTypes = guide?.types || [];
@@ -116,7 +116,6 @@ export default function GuideOverview() {
               items={[
                 { label: t("nav.home"), to: "/" },
                 { label: t("nav.products"), to: "/products" },
-                { label: t("nav.productSeries"), to: GUIDE_BASE },
                 { label: typeName(focus, lang) },
               ]}
             />
@@ -132,7 +131,7 @@ export default function GuideOverview() {
           )}
           {notFound && (
             <p className="empty-state">
-              {t("guide.notFound")} <Link to={GUIDE_BASE}>{t("guide.backToGuide")} →</Link>
+              {t("guide.notFound")} <Link to="/products">{t("guide.backToGuide")} →</Link>
             </p>
           )}
           {guide && !notFound && !(focus ? focusSeries.length : types.length) && <p className="empty-state">{t("guide.empty")}</p>}
