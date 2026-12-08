@@ -356,3 +356,6 @@ Lot and date code verification",4 หัวข้อย่อจากตัว�
 2026-12-08,CP2E Series,cp2e-series,รูป,image_url,(ไม่มีรูป),ยังไม่มีรูป series และรูป highlight,-,ยังไม่ตรวจ
 2026-12-08,CP1E Series,cp1e-series,ข้อมูลขาด,สินค้าที่ผูก,0 รายการ,ยังไม่มีสินค้า CP1E-/CP2E- ใน DB,-,ยังไม่ตรวจ
 2026-12-08,CP2E Series,cp2e-series,ข้อมูลขาด,สินค้าที่ผูก,0 รายการ,ยังไม่มีสินค้า CP1E-/CP2E- ใน DB,-,ยังไม่ตรวจ
+2026-12-08,CP1E Series,cp1e-series,รูป,image_url,/uploads/1796720910017-993511678.jpg,"รูปจาก brochure PDF 509px ไม่มีรูปบนเว็บ (หน้า EU 404) ต้นฉบับ CMYK อมน้ำตาล ลดความอิ่มสีลงเหลือ 35% และใช้ mask ของ PDF ทำพื้นขาว",cp1e_brochure_en.pdf (หน้าแรก ภาพ CPU 2 ตัว),ยังไม่ตรวจ
+2026-12-08,CP2E Series,cp2e-series,รูป,image_url,/uploads/1796720910055-734053351.png,"รูปจากหน้าสินค้า Omron EU (CP2E-N40) 567x475 PNG ไม่ได้แก้ไข",https://industrial.omron.eu/en/products/cp2e (CP2E_N40_prod.png),ยังไม่ตรวจ
+2026-12-08,CP1E Series,cp1e-series,เลิกผลิต,is_legacy,false,"Omron EU มี discontinuation notice 2021001 ของ CP1E (ยังไม่ได้อ่านว่าเลิกรุ่นไหน) ยังไม่ได้ตั้ง is_legacy",https://files.omron.eu/downloads/latest/discontinuation_notice/en/2021001_cp1e_discontinuation_notice_en.pdf,ยังไม่ตรวจ
