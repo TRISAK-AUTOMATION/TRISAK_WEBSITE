@@ -1,0 +1,187 @@
+{
+  "name": "CJ2M Series",
+  "slug": "cj2m-series",
+  "tagline": "Modular CJ-series CPU for general machine automation, with USB, optional EtherNet/IP and Pulse I/O.",
+  "tagline_th": "CPU แบบโมดูลาร์ตระกูล CJ สำหรับงานเครื่องจักรทั่วไป มี USB เลือกรุ่นที่มี EtherNet/IP ได้ และเพิ่ม Pulse I/O ได้",
+  "description": "The CJ2M is the CPU Unit of the CJ2 family for packaging and general machine automation. It comes in two types: Simple CPU Units (CJ2M-CPU1□) with a built-in RS-232C port, and Standard CPU Units (CJ2M-CPU3□) with a built-in EtherNet/IP port and a slot for one Serial Option Board. Program capacity ranges from 5K to 60K steps, and every model has a USB peripheral port and handles up to 2,560 I/O points with 40 Units on the CPU Rack and up to 3 Expansion Racks. With unit version 2.0 or later, up to two CJ2M-MD21□ Pulse I/O Modules can be mounted on the left side of the CPU Unit, adding interrupt inputs, high-speed counters, pulse outputs and PWM outputs for up to 4 axes, controlled directly from the ladder program. CJ2M CPU Units use the existing CJ1 I/O Units.",
+  "description_th": "CJ2M คือ CPU ในตระกูล CJ2 สำหรับงานเครื่องบรรจุภัณฑ์และเครื่องจักรทั่วไป มี 2 แบบ คือ Simple CPU (CJ2M-CPU1□) ที่มีพอร์ต RS-232C ในตัว และ Standard CPU (CJ2M-CPU3□) ที่มีพอร์ต EtherNet/IP ในตัว พร้อมช่องใส่ Serial Option Board ได้ 1 ตัว ความจุโปรแกรมมีให้เลือกตั้งแต่ 5K ถึง 60K steps ทุกรุ่นมีพอร์ต USB สำหรับต่อคอมพิวเตอร์ และรองรับ I/O ได้สูงสุด 2,560 จุด ต่อยูนิตได้ 40 ยูนิต บนแร็ค CPU และแร็คขยายสูงสุด 3 ชุด CPU ยูนิตเวอร์ชัน 2.0 ขึ้นไปติดตั้ง Pulse I/O Module รุ่น CJ2M-MD21□ ทางด้านซ้ายของ CPU ได้สูงสุด 2 ตัว เพิ่มอินพุตอินเตอร์รัปต์ ไฮสปีดเคาน์เตอร์ พัลส์เอาต์พุต และเอาต์พุต PWM ควบคุมได้สูงสุด 4 แกน โดยสั่งงานจากโปรแกรมแลดเดอร์ได้โดยตรง และใช้ร่วมกับ I/O Unit ของ CJ1 ที่มีอยู่ได้",
+  "key_specs": [
+    { "value": "5K to 60K steps", "label_en": "Program capacity", "label_th": "ความจุโปรแกรม" },
+    { "value": "2,560 points", "label_en": "Max. I/O points (40 Units, 3 Expansion Racks)", "label_th": "จำนวน I/O สูงสุด (40 ยูนิต, แร็คขยาย 3 ชุด)" },
+    { "value": "0.04 μs", "label_en": "Basic instruction execution time (min.)", "label_th": "เวลาประมวลผลคำสั่งพื้นฐาน (ต่ำสุด)" },
+    { "value": "100 kpps × 4", "label_en": "Pulse outputs (with 2 Pulse I/O Modules)", "label_th": "พัลส์เอาต์พุต (เมื่อติด Pulse I/O Module 2 ตัว)" }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Simple and Standard CPU Units",
+      "title_th": "มีทั้ง Simple CPU และ Standard CPU",
+      "body_en": "CJ2M-CPU1□ Simple CPU Units have a built-in RS-232C port. CJ2M-CPU3□ Standard CPU Units have a built-in EtherNet/IP port and accept one Serial Option Board (CP1W-CIF01 RS-232C, CP1W-CIF11/CIF12 RS-422A/485).",
+      "body_th": "Simple CPU รุ่น CJ2M-CPU1□ มีพอร์ต RS-232C ในตัว ส่วน Standard CPU รุ่น CJ2M-CPU3□ มีพอร์ต EtherNet/IP ในตัว และใส่ Serial Option Board ได้ 1 ตัว (CP1W-CIF01 RS-232C, CP1W-CIF11/CIF12 RS-422A/485)"
+    },
+    {
+      "image": "",
+      "title_en": "EtherNet/IP tag data links",
+      "title_th": "แลกเปลี่ยนข้อมูลแบบ Tag Data Link ผ่าน EtherNet/IP",
+      "body_en": "The built-in 10Base-T/100Base-TX port on CJ2M-CPU3□ supports tag data links (32 connections, up to 640 words per node), CIP message communications, FINS and connection from CX-One.",
+      "body_th": "พอร์ต 10Base-T/100Base-TX ในตัวของ CJ2M-CPU3□ รองรับ Tag Data Link (32 connection, สูงสุด 640 words ต่อโหนด) การสื่อสารแบบ CIP message, FINS และการเชื่อมต่อจาก CX-One"
+    },
+    {
+      "image": "",
+      "title_en": "Pulse I/O for up to 4 axes",
+      "title_th": "Pulse I/O ควบคุมได้สูงสุด 4 แกน",
+      "body_en": "Up to two CJ2M-MD21□ Pulse I/O Modules (CPU unit version 2.0 or later) provide 20 inputs and 12 outputs: interrupt and quick-response inputs, 4 high-speed counters (100 kHz single phase, 50 kHz differential phases), 4 pulse outputs up to 100 kpps and 4 PWM outputs.",
+      "body_th": "ติดตั้ง Pulse I/O Module รุ่น CJ2M-MD21□ ได้สูงสุด 2 ตัว (CPU ยูนิตเวอร์ชัน 2.0 ขึ้นไป) ได้อินพุต 20 จุดและเอาต์พุต 12 จุด ประกอบด้วยอินพุตอินเตอร์รัปต์และอินพุตตอบสนองเร็ว ไฮสปีดเคาน์เตอร์ 4 ช่อง (100 kHz แบบเฟสเดียว, 50 kHz แบบ differential phase) พัลส์เอาต์พุต 4 ช่องสูงสุด 100 kpps และเอาต์พุต PWM 4 ช่อง"
+    },
+    {
+      "image": "",
+      "title_en": "USB on every model",
+      "title_th": "พอร์ต USB ในทุกรุ่น",
+      "body_en": "All CJ2M CPU Units have a USB 2.0 B-type peripheral port, so CX-One connects with a commercially available USB cable and no settings; a CPU on an EtherNet/IP network can also be reached through USB without routing tables.",
+      "body_th": "CPU CJ2M ทุกรุ่นมีพอร์ต USB 2.0 แบบ B ต่อ CX-One ด้วยสาย USB ทั่วไปได้ทันทีโดยไม่ต้องตั้งค่า และเข้าถึง CPU ตัวอื่นในเครือข่าย EtherNet/IP ผ่าน USB ได้โดยไม่ต้องตั้ง routing table"
+    },
+    {
+      "image": "",
+      "title_en": "Structured programming",
+      "title_th": "เขียนโปรแกรมแบบมีโครงสร้าง",
+      "body_en": "Ladder, ST, SFC and IL, with a dedicated 20K-step function block program area, symbols, arrays and user-defined data structures (CX-One V4).",
+      "body_th": "เขียนได้ทั้ง Ladder, ST, SFC และ IL มีพื้นที่โปรแกรม Function Block แยก 20K steps รองรับ symbol, array และโครงสร้างข้อมูลที่ผู้ใช้กำหนดเอง (ใช้ CX-One V4)"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Capacity",
+      "title_th": "ความจุ",
+      "rows": [
+        { "value": "CPU11/31: 5K steps; CPU12/32: 10K steps; CPU13/33: 20K steps; CPU14/34: 30K steps; CPU15/35: 60K steps", "label_en": "Program capacity", "label_th": "ความจุโปรแกรม" },
+        { "value": "2,560 bits", "label_en": "I/O bits", "label_th": "จำนวน I/O bits" },
+        { "value": "32K words", "label_en": "DM Area", "label_th": "DM Area" },
+        { "value": "CPU11/12/13, CPU31/32/33: 32K words × 1 bank; CPU14/15, CPU34/35: 32K words × 4 banks", "label_en": "EM Area", "label_th": "EM Area" },
+        { "value": "4,096 each", "label_en": "Timers / Counters", "label_th": "ไทเมอร์ / เคาน์เตอร์" },
+        { "value": "20K steps", "label_en": "Function block program area", "label_th": "พื้นที่โปรแกรม Function Block" },
+        { "value": "1 MB", "label_en": "Source / comment memory", "label_th": "หน่วยความจำ Source / Comment" },
+        { "value": "128 MB, 256 MB or 512 MB (OMRON HMC-EF series)", "label_en": "Memory Card", "label_th": "การ์ดหน่วยความจำ" }
+      ]
+    },
+    {
+      "title_en": "Performance",
+      "title_th": "ประสิทธิภาพ",
+      "rows": [
+        { "value": "Basic instructions: 0.04 μs min.; special instructions: 0.06 μs min.", "label_en": "Instruction execution time", "label_th": "เวลาประมวลผลคำสั่ง" },
+        { "value": "CJ2M-CPU1□: 160 μs; CJ2M-CPU3□: 270 μs (normal mode)", "label_en": "Overhead processing time", "label_th": "เวลา Overhead" },
+        { "value": "Startup 31 μs; return to cyclic task 10 μs", "label_en": "I/O interrupt response", "label_th": "การตอบสนองอินเตอร์รัปต์ I/O" },
+        { "value": "0.4 ms (set in 0.1 ms increments)", "label_en": "Scheduled interrupt min. interval", "label_th": "ช่วงเวลาอินเตอร์รัปต์ตามเวลาต่ำสุด" },
+        { "value": "Cyclic tasks: 128; interrupt tasks: 256", "label_en": "Tasks", "label_th": "จำนวน Task" },
+        { "value": "Ladder (LD), SFC, ST, IL", "label_en": "Programming languages", "label_th": "ภาษาที่ใช้เขียนโปรแกรม" }
+      ]
+    },
+    {
+      "title_en": "System configuration",
+      "title_th": "การจัดระบบ",
+      "rows": [
+        { "value": "10 Units per Rack, 40 Units per PLC", "label_en": "Max. connectable Units", "label_th": "จำนวนยูนิตสูงสุด" },
+        { "value": "3", "label_en": "Max. Expansion Racks", "label_th": "จำนวนแร็คขยายสูงสุด" },
+        { "value": "CJ2M-CPU1□: 16; CJ2M-CPU3□: 15", "label_en": "CPU Bus Units", "label_th": "CPU Bus Unit" },
+        { "value": "2 max. (CPU unit version 2.0 or later): CJ2M-MD211 (sinking outputs), CJ2M-MD212 (sourcing outputs)", "label_en": "Pulse I/O Modules", "label_th": "Pulse I/O Module" },
+        { "value": "1 slot (CJ2M-CPU3□ only): CP1W-CIF01 RS-232C, CP1W-CIF11 RS-422A/485, CP1W-CIF12 RS-422A/485 (isolated)", "label_en": "Serial Option Board", "label_th": "Serial Option Board" }
+      ]
+    },
+    {
+      "title_en": "Pulse I/O (with Pulse I/O Modules)",
+      "title_th": "Pulse I/O (เมื่อติด Pulse I/O Module)",
+      "rows": [
+        { "value": "20 max. (10 per module); line-driver or 24 VDC input", "label_en": "Inputs", "label_th": "อินพุต" },
+        { "value": "8 max. (4 per module); min. ON pulse width 30 μs", "label_en": "Interrupt / quick-response inputs", "label_th": "อินพุตอินเตอร์รัปต์ / ตอบสนองเร็ว" },
+        { "value": "4 max. (2 per module); 100 kHz single phase, 50 kHz differential phases; 32-bit count", "label_en": "High-speed counters", "label_th": "ไฮสปีดเคาน์เตอร์" },
+        { "value": "12 max. (6 per module); sinking or sourcing transistor", "label_en": "Outputs", "label_th": "เอาต์พุต" },
+        { "value": "4 max. (2 per module); 1 pps to 100 kpps; CW/CCW or pulse + direction; linear or S-curve acceleration; origin search", "label_en": "Pulse outputs", "label_th": "พัลส์เอาต์พุต" },
+        { "value": "4 max. (2 per module); 0.1 to 6,553.5 Hz or 1 to 32,800 Hz; duty 0.0% to 100.0%", "label_en": "PWM outputs", "label_th": "เอาต์พุต PWM" }
+      ]
+    },
+    {
+      "title_en": "Communication",
+      "title_th": "การสื่อสาร",
+      "rows": [
+        { "value": "USB 2.0 B-type, 12 Mbps max., 5 m max.", "label_en": "Peripheral (USB) port", "label_th": "พอร์ตต่อพ่วง (USB)" },
+        { "value": "CJ2M-CPU1□: RS-232C built in; CJ2M-CPU3□: via Serial Option Board", "label_en": "Serial port", "label_th": "พอร์ตอนุกรม" },
+        { "value": "0.3 to 115.2 kbps; RS-232C 15 m max.", "label_en": "Serial baud rate / distance", "label_th": "ความเร็ว / ระยะสายพอร์ตอนุกรม" },
+        { "value": "CJ2M-CPU3□ only: 10Base-T/100Base-TX, STP Cat 5/5e, 100 m (switch to node)", "label_en": "EtherNet/IP port", "label_th": "พอร์ต EtherNet/IP" },
+        { "value": "32 connections; 1 to 10,000 ms packet interval; 3,000 pps; 640 words per node", "label_en": "Tag data links", "label_th": "Tag Data Link" },
+        { "value": "FINS/UDP; FINS/TCP 16 connections max.; CIP class 3 128 connections", "label_en": "Message communications", "label_th": "การสื่อสารแบบ Message" }
+      ]
+    },
+    {
+      "title_en": "General specifications",
+      "title_th": "ข้อมูลทั่วไป",
+      "rows": [
+        { "value": "CJ2M-CPU1□: 90 × 75 × 31 mm; CJ2M-CPU3□: 90 × 75 × 62 mm", "label_en": "Dimensions (H × D × W)", "label_th": "ขนาด (สูง × ลึก × กว้าง)" },
+        { "value": "CJ2M-CPU1□: 130 g or less; CJ2M-CPU3□: 190 g or less (without Serial Option Board)", "label_en": "Weight", "label_th": "น้ำหนัก" },
+        { "value": "CJ2M-CPU1□: 5 VDC, 0.5 A; CJ2M-CPU3□: 5 VDC, 0.7 A", "label_en": "Current consumption", "label_th": "การกินกระแส" },
+        { "value": "0 to 55 °C", "label_en": "Ambient operating temperature", "label_th": "อุณหภูมิใช้งาน" },
+        { "value": "10% to 90% (no condensation)", "label_en": "Ambient operating humidity", "label_th": "ความชื้นใช้งาน" },
+        { "value": "-20 to 70 °C (excluding battery)", "label_en": "Storage temperature", "label_th": "อุณหภูมิจัดเก็บ" },
+        { "value": "CJ1W-BAT01, 5 years at 25 °C", "label_en": "Battery", "label_th": "แบตเตอรี่" }
+      ]
+    }
+  ],
+  "applications_en": "Packaging machines\nGeneral machine automation\nPositioning with pulse-train servo or stepper drives\nUpgrades from CJ1 CPU Units",
+  "applications_th": "เครื่องบรรจุภัณฑ์\nงานเครื่องจักรอัตโนมัติทั่วไป\nงานกำหนดตำแหน่งด้วยเซอร์โวหรือสเต็ปเปอร์แบบพัลส์\nงานอัปเกรดจาก CPU CJ1",
+  "application_items": [
+    { "image": "", "title_en": "Packaging machines", "title_th": "เครื่องบรรจุภัณฑ์" },
+    { "image": "", "title_en": "General machine automation", "title_th": "งานเครื่องจักรอัตโนมัติทั่วไป" },
+    { "image": "", "title_en": "Positioning with pulse-train servo or stepper drives", "title_th": "งานกำหนดตำแหน่งด้วยเซอร์โวหรือสเต็ปเปอร์แบบพัลส์" },
+    { "image": "", "title_en": "Upgrades from CJ1 CPU Units", "title_th": "งานอัปเกรดจาก CPU CJ1" }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/p059_cj2-series_programmable_controller_datasheet_en.pdf",
+  "model_prefixes": "CJ2M-",
+  "sources": [
+    { "label": "CJ2 CPU Unit Hardware User's Manual (W472-E1-16, 07/2023)", "url": "https://files.omron.eu/downloads/latest/manual/en/w472_cj2_cpu_units_hardware_users_manual_en.pdf" },
+    { "label": "CJ2M CPU Unit Pulse I/O Module User's Manual (W486-E1-02, 02/2017)", "url": "https://files.omron.eu/downloads/latest/manual/en/w486_cj2m-md21x_pulse_i_o_module_users_manual_en.pdf" },
+    { "label": "CJ2 Family brochure (CD_EN-01, Omron Europe)", "url": "https://files.omron.eu/downloads/latest/brochure/en/cj2_series_brochure_en.pdf" },
+    { "label": "CJ2M-CPU discontinuation notice / product upgrade to CJ3M (14 April 2026)", "url": "https://files.omron.eu/downloads/latest/discontinuation_notice/en/cj2m-cpuxx_discontinuation_notice_en.pdf" }
+  ],
+  "is_new": false,
+  "is_legacy": true,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      { "file": "w472_cj2_cpu_units_hardware_users_manual_en.pdf", "revision": "W472-E1-16 (0723)", "url": "https://files.omron.eu/downloads/latest/manual/en/w472_cj2_cpu_units_hardware_users_manual_en.pdf", "pages_used": "1-2 to 1-12 (features), 1-13 General Specifications, 1-14 to 1-20 Performance Specifications" },
+      { "file": "w486_cj2m-md21x_pulse_i_o_module_users_manual_en.pdf", "revision": "W486-E1-02 (0217)", "url": "https://files.omron.eu/downloads/latest/manual/en/w486_cj2m-md21x_pulse_i_o_module_users_manual_en.pdf", "pages_used": "1-2 (models MD211/MD212), 3-9 (connector)" },
+      { "file": "cj2_series_brochure_en.pdf", "revision": "CD_EN-01 (undated, 'Available as of Q3 2010')", "url": "https://files.omron.eu/downloads/latest/brochure/en/cj2_series_brochure_en.pdf", "pages_used": "2-8 (CJ2M overview, USB, Pulse I/O), 16 accessories" },
+      { "file": "cj2m-cpuxx_discontinuation_notice_en.pdf", "revision": "20260401_DOP_00001, issued 14 April 2026 (Europe only)", "url": "https://files.omron.eu/downloads/latest/discontinuation_notice/en/cj2m-cpuxx_discontinuation_notice_en.pdf", "pages_used": "all 3 pages (dates, replacement table, 3,000 pps tag data link value)" }
+    ],
+    "empty_fields": [
+      "highlights[].image",
+      "application_items[].image",
+      "Pulse I/O Module current consumption / weight (in datasheet P059, not downloaded)",
+      "Per-model function block definitions/instances (W472 table shows 256 and 2,048 for CJ2M columns but column-to-model mapping lost in text extraction; left out)",
+      "Clock accuracy, power interrupt detection, detailed W473 software functions (W473 not downloaded)"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "Modular CJ-series CPU for general machine automation, with USB, optional EtherNet/IP and Pulse I/O.", "why": "Written by editor from brochure 'CJ2M for basic machine automation' and W472 feature list." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarised from brochure p.7 and W472 1-1 / 1-3." },
+      { "field": "key_specs '5K to 60K steps'", "text": "5K to 60K steps", "why": "Range taken from W472 User Memory row (CPU11/31 to CPU15/35) and brochure 'from 5 Ksteps to 60 Ksteps'." },
+      { "field": "key_specs '100 kpps × 4'", "text": "100 kpps × 4", "why": "W472: pulse outputs 4 max. (2 per Pulse I/O Module), 1 pps to 100 kpps; combined by editor." },
+      { "field": "spec_groups 'EM Area' bank mapping", "text": "CPU11/12/13, 31/32/33: × 1 bank; CPU14/15, 34/35: × 4 banks", "why": "W472 table header spans interleaved in text extraction; mapping confirmed with brochure ordering table data memory 64K (5K/10K/20K steps) vs 160K (30K/60K steps) and discontinuation notice '32k words x 4bank max'." },
+      { "field": "spec_groups 'CPU Bus Units'", "text": "CJ2M-CPU1□: 16; CJ2M-CPU3□: 15", "why": "W472 rows are interleaved in extraction; value paired to CPU Bus Units row by editor (consistent with existing CJ Series page)." },
+      { "field": "spec_groups 'Storage temperature'", "text": "-20 to 70 °C", "why": "pdftotext dropped the minus sign ('20 to 70C'); restored by editor." },
+      { "field": "spec_groups 'Tag data links' 3,000 pps", "text": "3,000 pps", "why": "From discontinuation notice CJ2M-CPU3□ column and W472 '3,000 packets per second'." },
+      { "field": "spec_groups 'Memory Card' (OMRON HMC-EF series)", "text": "HMC-EF series", "why": "Model series read from brochure accessories table (HMC-EF183/283/583), which is misaligned in extraction." },
+      { "field": "spec_groups symbols lost in PDF text extraction", "text": "μ, ×, °", "why": "pdftotext dropped these symbols; restored by editor." },
+      { "field": "spec_groups grouping and labels", "text": "Group titles", "why": "Grouping chosen by editor." },
+      { "field": "applications_en / application_items", "text": "Packaging machines; General machine automation; Positioning with pulse-train servo or stepper drives; Upgrades from CJ1 CPU Units", "why": "First two from brochure 'ideal for packaging and general machine automation'; positioning from Pulse I/O description; CJ1 upgrade from brochure 'CJ2 can directly replace any CJ1 CPU' and replacement guide P068 listed on Omron EU page." },
+      { "field": "catalog_url", "text": "P059 CJ2-series datasheet", "why": "Listed on Omron EU CJ Series page and URL confirmed live (HTTP 200), but file is 18.7 MB and was not downloaded or read." },
+      { "field": "is_legacy", "text": "true", "why": "Omron Europe discontinuation notice (14 April 2026): CJ2M-CPU3□ discontinued globally (last order end of March 2027), CJ2M-CPU1□ discontinued in Europe only (last order end of June 2027); replacement CJ3M-CPU1□/3□. CJ2M-MD21□ Pulse I/O Modules are not discontinued (listed for use with CJ3M)." }
+    ],
+    "needs_manual_download": [
+      { "file": "p059_cj2-series_programmable_controller_datasheet_en.pdf (CJ2 datasheet P059, 18.7 MB > 10 MB)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/p059_cj2-series_programmable_controller_datasheet_en.pdf" },
+      { "file": "w473_cj2_cpu_units_software_users_manual_en.pdf (CJ2 Software User's Manual W473, 10.6 MB > 10 MB)", "url": "https://files.omron.eu/downloads/latest/manual/en/w473_cj2_cpu_units_software_users_manual_en.pdf" },
+      { "file": "industrial.omron.eu CJ2M product page (404; CJ2M now only on the CJ Series page)", "url": "https://industrial.omron.eu/en/products/cj2m" }
+    ],
+    "variants": {
+      "included": "CJ2M-CPU11, CJ2M-CPU12, CJ2M-CPU13, CJ2M-CPU14, CJ2M-CPU15 (Simple, RS-232C), CJ2M-CPU31, CJ2M-CPU32, CJ2M-CPU33, CJ2M-CPU34, CJ2M-CPU35 (Standard, EtherNet/IP), CJ2M-MD211 / CJ2M-MD212 Pulse I/O Modules. All start with 'CJ2M-'.",
+      "excluded": "CJ2H CPU Units, CJ1 and CJ3M CPU Units (separate series); CP1W- option boards, CJ1W-BAT01, HMC-EF memory cards and other accessories have other prefixes and are not matched.",
+      "discontinued": "Yes, per Omron Europe notice dated 14 April 2026: CJ2M-CPU3□ last order end of March 2027 / last shipping end of June 2027 (global); CJ2M-CPU1□ last order end of June 2027 / last shipping end of September 2027 (Europe only, CE marking withdrawn). Replacement: CJ3M-CPU1□/3□ (program, I/O units and wiring compatible)."
+    }
+  }
+}
