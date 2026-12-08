@@ -10,22 +10,24 @@ const SLIDE_MS = 600;
 const FETCH_LIMIT = 12;
 const VIEW_MORE_HREF = "/products/latest";
 
-// Cards per view: 4 desktop, 2 tablet, 1 mobile (breakpoints match the
-// existing .product-grid rules in components.css).
-function usePerView() {
-  const get = () => {
-    if (typeof window === "undefined") return 4;
-    if (window.matchMedia("(max-width: 600px)").matches) return 1;
-    if (window.matchMedia("(max-width: 900px)").matches) return 2;
-    return 4;
-  };
-  const [perView, setPerView] = useState(get);
+// Cards per view follow the carousel's own width (it sits beside the section
+// heading on wide screens): one card per ~220px, between 1 and 5.
+const CARD_MIN = 220;
+function usePerView(ref) {
+  const [perView, setPerView] = useState(4);
   useEffect(() => {
-    const queries = [window.matchMedia("(max-width: 600px)"), window.matchMedia("(max-width: 900px)")];
-    const update = () => setPerView(get());
-    queries.forEach((q) => q.addEventListener("change", update));
-    return () => queries.forEach((q) => q.removeEventListener("change", update));
-  }, []);
+    const el = ref.current;
+    if (!el) return undefined;
+    const update = () => {
+      const w = el.clientWidth;
+      if (w) setPerView(Math.max(1, Math.min(5, Math.floor(w / CARD_MIN))));
+    };
+    update();
+    if (typeof ResizeObserver === "undefined") return undefined;
+    const ro = new ResizeObserver(update);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [ref]);
   return perView;
 }
 
@@ -42,9 +44,10 @@ function usePrefersReducedMotion() {
   return reduced;
 }
 
-export default function LatestProductsCarousel() {
+export default function LatestProductsCarousel({ brandLogos = {} }) {
   const { t } = useLanguage();
-  const perView = usePerView();
+  const bodyRef = useRef(null);
+  const perView = usePerView(bodyRef);
   const reducedMotion = usePrefersReducedMotion();
 
   const [products, setProducts] = useState([]);
@@ -147,82 +150,79 @@ export default function LatestProductsCarousel() {
 
   return (
     <section className="section latest-products">
-      <div className="container">
-        <div className="section-head-row latest-products__head">
+      <div className="container pside">
+        <div className="pside__head">
           <SectionLabel title={t("products.latestTitle")} lede={t("products.latestSubtitle")} />
-          <Link to={VIEW_MORE_HREF} className="btn btn-primary">
-            {t("products.viewMore")} <span className="btn-arrow">→</span>
-          </Link>
+          <div className="pside__actions">
+            <Link to={VIEW_MORE_HREF} className="pside__link">
+              {t("products.viewAllNew")} <span aria-hidden="true">→</span>
+            </Link>
+            {status === "ready" && canSlide && (
+              <div className="pside__arrows">
+                <button type="button" aria-label={t("products.latestPrev")} onClick={() => go(-1)}>
+                  ‹
+                </button>
+                <button type="button" aria-label={t("products.latestNext")} onClick={() => go(1)}>
+                  ›
+                </button>
+              </div>
+            )}
+          </div>
         </div>
 
-        {status === "loading" && (
-          <p className="empty-state" role="status">
-            {t("products.loadingProducts")}
-          </p>
-        )}
+        <div className="pside__body" ref={bodyRef}>
+          {status === "loading" && (
+            <p className="empty-state" role="status">
+              {t("products.loadingProducts")}
+            </p>
+          )}
 
-        {status === "error" && (
-          <div className="empty-state" role="alert">
-            <p>{t("products.latestError")}</p>
-            <button type="button" className="btn" onClick={() => setAttempt((a) => a + 1)}>
-              {t("products.latestRetry")}
-            </button>
-          </div>
-        )}
-
-        {status === "ready" && n === 0 && <p className="empty-state">{t("products.latestEmpty")}</p>}
-
-        {status === "ready" && n > 0 && (
-          <div
-            className="latest-carousel"
-            onMouseEnter={() => setPaused(true)}
-            onMouseLeave={() => setPaused(false)}
-          >
-            {canSlide && (
-              <button
-                type="button"
-                className="latest-carousel__arrow latest-carousel__arrow--prev"
-                aria-label={t("products.latestPrev")}
-                onClick={() => go(-1)}
-              >
-                ‹
+          {status === "error" && (
+            <div className="empty-state" role="alert">
+              <p>{t("products.latestError")}</p>
+              <button type="button" className="btn" onClick={() => setAttempt((a) => a + 1)}>
+                {t("products.latestRetry")}
               </button>
-            )}
-            <div className="latest-carousel__viewport">
-              <div
-                className="latest-carousel__track"
-                style={{
-                  transform: `translateX(-${(offset * 100) / perView}%)`,
-                  transition: animate && !reducedMotion ? `transform ${SLIDE_MS}ms cubic-bezier(0.65, 0, 0.35, 1)` : "none",
-                }}
-              >
-                {track.map(({ p, key }) => {
-                  const isClone = key[0] !== "m";
-                  return (
-                    <div
-                      className="latest-carousel__slide"
-                      key={key}
-                      style={{ flexBasis: `${100 / perView}%` }}
-                      aria-hidden={isClone || undefined}
-                    >
-                      <ProductCard product={p} variant="split" />
-                    </div>
-                  );
-                })}
+            </div>
+          )}
+
+          {status === "ready" && n === 0 && <p className="empty-state">{t("products.latestEmpty")}</p>}
+
+          {status === "ready" && n > 0 && (
+            <div
+              className="latest-carousel"
+              onMouseEnter={() => setPaused(true)}
+              onMouseLeave={() => setPaused(false)}
+              onFocus={() => setPaused(true)}
+              onBlur={() => setPaused(false)}
+            >
+              <div className="latest-carousel__viewport">
+                <div
+                  className="latest-carousel__track"
+                  style={{
+                    transform: `translateX(-${(offset * 100) / perView}%)`,
+                    transition: animate && !reducedMotion ? `transform ${SLIDE_MS}ms cubic-bezier(0.65, 0, 0.35, 1)` : "none",
+                  }}
+                >
+                  {track.map(({ p, key }) => {
+                    const isClone = key[0] !== "m";
+                    return (
+                      <div
+                        className="latest-carousel__slide"
+                        key={key}
+                        style={{ flexBasis: `${100 / perView}%` }}
+                        aria-hidden={isClone || undefined}
+                        inert={isClone ? "" : undefined}
+                      >
+                        <ProductCard product={p} variant="showcase" brandLogo={brandLogos[p.brand_slug]} />
+                      </div>
+                    );
+                  })}
+                </div>
               </div>
             </div>
-            {canSlide && (
-              <button
-                type="button"
-                className="latest-carousel__arrow latest-carousel__arrow--next"
-                aria-label={t("products.latestNext")}
-                onClick={() => go(1)}
-              >
-                ›
-              </button>
-            )}
-          </div>
-        )}
+          )}
+        </div>
       </div>
     </section>
   );

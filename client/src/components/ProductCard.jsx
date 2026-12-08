@@ -9,11 +9,37 @@ import { tx } from "../utils/guide.js";
 // carousel). variant="plain" → borderless catalog tile (image, category label,
 // blue model name, short description) used by the Category page grid.
 // Default variant is unchanged.
-export default function ProductCard({ product, variant }) {
-  const { lang } = useLanguage();
+export default function ProductCard({ product, variant, brandLogo }) {
+  const { lang, t } = useLanguage();
   const href = `/products/${product.brand_slug}/${product.category_slug}${
     product.series_slug ? `/${product.series_slug}` : ""
   }/${product.slug}`;
+
+  // variant="showcase" → upright card: brand logo, large picture, model, one-line
+  // description and a "View details" pill (Products page "New Products").
+  if (variant === "showcase") {
+    const title = product.model || product.name;
+    const desc = tx(product, "short_description", lang) || (product.model ? product.name : "");
+    return (
+      <Link to={href} className="product-showcase">
+        <span className="product-showcase__brand">
+          {brandLogo ? <img src={brandLogo} alt={product.brand} loading="lazy" /> : product.brand}
+        </span>
+        {product.is_new && <span className="badge-new">NEW</span>}
+        <span className="product-showcase__image">
+          <ProductImage src={product.image_url} alt={title} />
+        </span>
+        <h3 className="product-showcase__model">{title}</h3>
+        {desc && <p className="product-showcase__desc">{desc}</p>}
+        <span className="product-showcase__cta">
+          {t("products.viewDetails")}
+          <span className="product-showcase__cta-icon" aria-hidden="true">
+            →
+          </span>
+        </span>
+      </Link>
+    );
+  }
 
   if (variant === "plain") {
     const title = product.model || product.name;

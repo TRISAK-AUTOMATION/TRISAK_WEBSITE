@@ -72,6 +72,12 @@ function GuideRedirect() {
   return <Navigate to={pathname.replace(/^\/products\/guide/, "/products/series") + search} replace />;
 }
 
+/** The all-series overview is gone: its address (and ?brand=) lands on /products. */
+function SeriesOverviewRedirect() {
+  const { search } = useLocation();
+  return <Navigate to={`/products${search}`} replace />;
+}
+
 function ScrollToTop() {
   const { pathname, hash, state, key } = useLocation();
   const keepScroll = Boolean(state?.keepScroll);
@@ -180,7 +186,7 @@ export default function App() {
 
         {/* Products guide: the main series grouped by product type. The static
             "series" segment wins over the catalog's :brandSlug routes below. */}
-        <Route path="/products/series" element={<GuideOverview />} />
+        <Route path="/products/series" element={<SeriesOverviewRedirect />} />
         {/* a product type, e.g. /products/series/plc-hmi */}
         <Route path="/products/series/:typeSlug" element={<GuideOverview />} />
         {/* a series, e.g. /products/series/plc-hmi/nx-series */}

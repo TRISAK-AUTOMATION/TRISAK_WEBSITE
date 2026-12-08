@@ -4,8 +4,9 @@ import { useLanguage } from "../i18n/LanguageContext.jsx";
 import { useSiteSettings } from "../contexts/SiteSettingsContext.jsx";
 import { useMenu } from "../contexts/MenuContext.jsx";
 import MenuLink from "./MenuLink.jsx";
+import GlobalSearch, { SearchButton } from "./GlobalSearch.jsx";
 import { prefetchHistory } from "../api/historyData.js";
-import { cachedGuide, GUIDE_BASE, loadGuide, seriesHref, typeHref, typeName } from "../utils/guide.js";
+import { cachedGuide, loadGuide, seriesHref, typeHref, typeName } from "../utils/guide.js";
 
 // Pointer, keyboard focus or a touch reaching a menu link to /history starts
 // loading that page's data and opening photo before the click lands.
@@ -69,7 +70,6 @@ function dropdownItems(url, t, guide, lang = "en") {
   if (url === PRODUCTS_URL)
     return [
       { to: PRODUCTS_URL, title: t("nav.productsAll"), hint: t("nav.productsAllHint") },
-      { to: GUIDE_BASE, title: t("nav.productSeries"), hint: t("nav.productSeriesHint") },
       // every main category at top level, its series in the hover submenu
       ...types.map((tp) => ({
         to: typeHref(tp.slug),
@@ -146,13 +146,27 @@ function ScrollArrows({ listRef }) {
   );
 }
 
-// grid: grouped columns (Products categories) instead of a single list
-function SubList({ children, grid, cols }) {
+// grid: grouped columns (Products categories) instead of a single list.
+// head: the parent row's own page, as the flyout's first line, so the way
+// there stays in reach once the pointer has moved into the flyout.
+function SubList({ children, grid, cols, head }) {
   const listRef = useRef(null);
   const List = grid ? "div" : "ul";
+  const Head = grid ? "div" : "li";
   return (
     <div className={`nav-drop__sub${grid ? " nav-drop__sub--grid" : ""}`}>
-      <List className={`nav-drop__list${grid ? " nav-drop__groups" : ""}`} ref={listRef} style={cols ? { "--cols": cols } : undefined}>
+      <List className={`nav-drop__list${grid ? " nav-drop__groups" : ""}`} ref={listRef} style={cols ? { "--cols": cols } : undefined} data-cols={cols || undefined}>
+        {head && (
+          <Head className="nav-drop__sub-head-row">
+            <Link to={head.to} className="nav-drop__sub-head" onClick={head.onClick}>
+              <span className="nav-drop__sub-head-title">{head.title}</span>
+              <span className="nav-drop__sub-head-go">
+                {head.label}
+                <span aria-hidden="true">→</span>
+              </span>
+            </Link>
+          </Head>
+        )}
         {children}
       </List>
       <ScrollArrows listRef={listRef} />
@@ -160,7 +174,7 @@ function SubList({ children, grid, cols }) {
   );
 }
 
-function NavDropdown({ label, to, items, mega, viewAll }) {
+function NavDropdown({ label, to, items, mega, viewAll, openLabel }) {
   const { pathname } = useLocation();
   const [closed, setClosed] = useState(false); // shut right after a pick, until the pointer leaves
   const activeTo = items
@@ -215,7 +229,16 @@ function NavDropdown({ label, to, items, mega, viewAll }) {
                   )}
                 </Link>
                 {it.groups?.length > 0 && (
-                  <SubList grid cols={Math.min(it.groups.length, 3)}>
+                  <SubList
+                    grid
+                    cols={Math.min(it.groups.length, 3)}
+                    head={{
+                      to: it.to,
+                      title: it.title,
+                      label: openLabel,
+                      onClick: pick,
+                    }}
+                  >
                     {it.groups.map((g) => (
                       <div className="nav-drop__group" key={g.id}>
                         <p className="nav-drop__group-head">
@@ -238,7 +261,7 @@ function NavDropdown({ label, to, items, mega, viewAll }) {
                   </SubList>
                 )}
                 {it.children?.length > 0 && (
-                  <SubList>
+                  <SubList head={{ to: it.to, title: it.title, label: openLabel, onClick: pick }}>
                       {it.children.map((c) => (
                         <li key={c.to}>
                           <Link to={c.to} className="nav-drop__item" onClick={pick}>
@@ -268,6 +291,24 @@ export default function Header() {
   const navItems = menu?.header ?? FALLBACK_NAV_ITEMS;
   const headerRef = useRef(null);
   const [guide, setGuide] = useState(() => cachedGuide());
+  const [searchOpen, setSearchOpen] = useState(false);
+
+  // "/" or Ctrl/⌘+K opens the product search from any page (not while typing)
+  useEffect(() => {
+    const onKey = (e) => {
+      const el = e.target;
+      const typing = el?.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(el?.tagName || "");
+      if ((e.key === "k" || e.key === "K") && (e.ctrlKey || e.metaKey)) {
+        e.preventDefault();
+        setSearchOpen(true);
+      } else if (e.key === "/" && !typing && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        e.preventDefault();
+        setSearchOpen(true);
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
 
   // main product categories + their series for the Products dropdown
   useEffect(() => {
@@ -310,6 +351,7 @@ export default function Header() {
 
   return (
     <header ref={headerRef} className={`site-header ${scrolled || open ? "is-scrolled" : ""}`}>
+      <GlobalSearch open={searchOpen} onClose={() => setSearchOpen(false)} />
       <div className="container site-header__inner">
         <NavLink to="/" className="site-header__logo" onClick={() => setOpen(false)}>
           {headerLogo ? (
@@ -334,6 +376,7 @@ export default function Header() {
                 items={dropdownItems(item.url, t, guide, lang)}
                 mega={item.url === PRODUCTS_URL}
                 viewAll={t("products.viewAll")}
+                openLabel={t("nav.openPage")}
               />
             ) : (
               <MenuLink
@@ -350,6 +393,7 @@ export default function Header() {
         </nav>
 
         <div className="site-header__actions">
+          <SearchButton onClick={() => setSearchOpen(true)} />
           <button
             type="button"
             className="lang-toggle"
@@ -366,6 +410,13 @@ export default function Header() {
           </NavLink>
         </div>
 
+        <SearchButton
+          className="site-search-btn--mobile"
+          onClick={() => {
+            setOpen(false);
+            setSearchOpen(true);
+          }}
+        />
         <button
           className={`site-header__burger ${open ? "is-open" : ""}`}
           aria-label={open ? "Close menu" : "Open menu"}

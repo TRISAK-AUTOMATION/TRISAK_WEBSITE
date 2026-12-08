@@ -278,7 +278,9 @@ export default function AdminCategoryForm() {
 
           {tab === "upload" && (
             <>
-              <div className="admin-edit-notice">รูปภาพหมวดหมู่</div>
+              <div className="admin-edit-notice">
+                รูปภาพหมวดหมู่ — หน้าสินค้า (/products) จะแสดงรูปนี้แทนไอคอน แนะนำภาพสินค้าพื้นหลังโปร่งใส (PNG/WebP)
+              </div>
               <ImageUploadField value={imageUrl} onChange={setImageUrl} />
             </>
           )}
