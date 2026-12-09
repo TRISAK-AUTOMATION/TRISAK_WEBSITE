@@ -9,7 +9,6 @@ import { isVideoUrl } from "../../components/HeroBgMedia.jsx";
 import { iconFor } from "../../components/BrandShowcase.jsx";
 import { cachedGuide, loadGuide, typeHref, typeName } from "../../utils/guide.js";
 import HeroSlideshow from "../../components/HeroSlideshow.jsx";
-import ProductsHeroSearch from "../../components/ProductsHeroSearch.jsx";
 import Reveal from "../../components/Reveal.jsx";
 import AvailabilityBadge from "../../components/AvailabilityBadge.jsx";
 import Pagination from "../../components/Pagination.jsx";
@@ -221,13 +220,6 @@ export default function ProductsOverview() {
   const currentPage = Math.min(requestedPage, totalPages);
   const pageRows = rows.slice((currentPage - 1) * FINDER_PER_PAGE, currentPage * FINDER_PER_PAGE);
 
-  // hero search: fill the finder with the text and bring its table into view
-  const searchFromHero = (term) => {
-    setQueryDraft(term);
-    updateParams({ q: term, page: "" });
-    requestAnimationFrame(() => finderRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }));
-  };
-
   const goToPage = (n) => {
     pageChanged.current = true;
     updateParams({ page: n > 1 ? String(n) : "" });
@@ -264,11 +256,6 @@ export default function ProductsOverview() {
               {heroAccent && <span className="products-hero__accent">{heroAccent}</span>}
             </h1>
             <p className="hero__sub">{pc("hero_sub", t("products.heroSub"))}</p>
-            <ProductsHeroSearch
-              guide={guide}
-              examples={(Array.isArray(searchExamples) ? searchExamples : []).map(exampleTerm)}
-              onSearch={searchFromHero}
-            />
           </div>
           {heroProduct && (
             <div className="products-hero__product">
@@ -397,10 +384,40 @@ export default function ProductsOverview() {
 
           {!hasActiveFilters && (
             <div className="products-finder__start">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M3 5h18l-7 8v6l-4 2v-8z" />
-              </svg>
-              <p>{t("products.finderPrompt")}</p>
+              <p className="products-finder__prompt">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M3 5h18l-7 8v6l-4 2v-8z" />
+                </svg>
+                {t("products.finderPrompt")}
+              </p>
+              {/* same popular searches and help as the hero, for whoever starts here */}
+              {Array.isArray(searchExamples) && searchExamples.length > 0 && (
+                <div className="products-finder__chips">
+                  <span className="products-finder__chips-label">{t("search.popular")}</span>
+                  {searchExamples.map((ex) => {
+                    const term = exampleTerm(ex);
+                    return (
+                      <button
+                        type="button"
+                        key={term}
+                        className="products-finder__chip"
+                        onClick={() => {
+                          setQueryDraft(term);
+                          updateParams({ q: term, page: "" });
+                        }}
+                      >
+                        {term}
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+              <p className="products-finder__help">
+                {t("products.heroHelp")}{" "}
+                <Link to="/contacts?interest=products#quote">
+                  {t("products.heroHelpLink")} <span aria-hidden="true">→</span>
+                </Link>
+              </p>
             </div>
           )}
           {loading && !results &&<p className="empty-state">{t("products.loadingProducts")}</p>}

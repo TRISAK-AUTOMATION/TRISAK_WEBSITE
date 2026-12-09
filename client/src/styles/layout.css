@@ -1488,3 +1488,33 @@
 .nav-drop__sub--grid > .nav-drop__groups[data-cols="1"] {
   grid-template-columns: minmax(0, 300px);
 }
+
+/* quote + LINE buttons: same width (the wider label sets it) and same height */
+.site-footer__actions {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  width: max-content;
+}
+.site-footer__btn {
+  justify-content: center;
+  min-height: 44px;
+}
+@media (max-width: 400px) {
+  .site-footer__actions {
+    grid-auto-flow: row;
+    width: 100%;
+  }
+}
+/* mid widths: the first footer column is narrow, so the buttons get a little tighter */
+@media (min-width: 881px) and (max-width: 1240px) {
+  .site-footer__btn {
+    padding: 0 11px;
+    font-size: 13px;
+  }
+}
+@media (min-width: 881px) and (max-width: 1060px) {
+  .site-footer__actions {
+    grid-auto-flow: row;
+  }
+}
