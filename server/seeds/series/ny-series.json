@@ -1,0 +1,173 @@
+{
+  "name": "NY Series",
+  "slug": "ny-series",
+  "tagline": "Industrial PC platform: IPC Machine Controller with real-time machine control and Windows side by side, plus Industrial Box PC and Panel PC.",
+  "tagline_th": "แพลตฟอร์ม Industrial PC: IPC Machine Controller ที่รวม machine control แบบ real-time กับ Windows ในเครื่องเดียว พร้อม Industrial Box PC และ Panel PC",
+  "description": "The NY series is OMRON's Industrial PC Platform. The NY5 IPC Machine Controller (NY512 Industrial Box PC and NY532 Industrial Panel PC) runs the Sysmac machine automation control software on a real-time operating system next to Windows 10 IoT Enterprise 2019 LTSC on the same Intel Core i5-7440EQ processor, separated by a hypervisor, so control continues even if Windows crashes. It controls 16, 32 or 64 axes with a 500 µs primary task period, connects up to 192 EtherCAT slaves, offers 40 MB program capacity, 4 MB retained and 64 MB non-retained variables, and is programmed in Sysmac Studio according to IEC 61131-3. Each unit has two Gbps Ethernet ports (one EtherNet/IP), one EtherCAT port, DVI, a UPS I/O connector and two USB 2.0 plus two USB 3.0 ports. The NY platform also includes NYB Industrial Box PCs and NYP Industrial Panel PCs (12.1, 15.4 and 18.5 inch multi-touch displays) with industrial Intel processors for visualization, data handling, measuring and controlling.",
+  "description_th": "NY series คือแพลตฟอร์ม Industrial PC ของ OMRON รุ่น NY5 IPC Machine Controller (NY512 แบบ Industrial Box PC และ NY532 แบบ Industrial Panel PC) รันซอฟต์แวร์ machine automation control ของ Sysmac บน real-time OS คู่กับ Windows 10 IoT Enterprise 2019 LTSC บนซีพียู Intel Core i5-7440EQ ตัวเดียวกัน โดยแยกจากกันด้วย hypervisor จึงยังควบคุมเครื่องจักรต่อได้แม้ Windows จะล่ม ควบคุมได้ 16, 32 หรือ 64 แกน primary task period 500 µs ต่อ EtherCAT slave ได้สูงสุด 192 ตัว ความจุโปรแกรม 40 MB ตัวแปรแบบ retain 4 MB และ non-retain 64 MB เขียนโปรแกรมด้วย Sysmac Studio ตามมาตรฐาน IEC 61131-3 ทุกเครื่องมีพอร์ต Gbps Ethernet 2 พอร์ต (EtherNet/IP 1 พอร์ต) พอร์ต EtherCAT 1 พอร์ต DVI ขั้วต่อ UPS I/O และ USB 2.0 2 พอร์ต กับ USB 3.0 2 พอร์ต นอกจากนี้แพลตฟอร์ม NY ยังมี NYB Industrial Box PC และ NYP Industrial Panel PC (จอ multi-touch 12.1, 15.4 และ 18.5 นิ้ว) ที่ใช้ซีพียู Intel เกรดอุตสาหกรรม สำหรับงานแสดงผล จัดการข้อมูล วัดค่า และควบคุม",
+  "key_specs": [
+    { "value": "64 axes", "label_en": "Max. motion control axes (NY5□□-15□□)", "label_th": "จำนวนแกน motion control สูงสุด (NY5□□-15□□)" },
+    { "value": "500 µs", "label_en": "Primary task period (24 axes)", "label_th": "Primary task period (24 แกน)" },
+    { "value": "192 slaves", "label_en": "Max. EtherCAT slaves", "label_th": "จำนวน EtherCAT slave สูงสุด" },
+    { "value": "40 MB", "label_en": "Program capacity", "label_th": "ความจุโปรแกรม" }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Machine control and Windows on one PC, independent of each other",
+      "title_th": "Machine control และ Windows ในเครื่องเดียว ทำงานแยกอิสระกัน",
+      "body_en": "A hypervisor splits the Intel processor cores between the real-time machine automation control software and Windows. The controller continues to control if the Windows OS crashes, so PC technology such as Big Data, NUI and IoT can be used with traditional PLC reliability.",
+      "body_th": "Hypervisor แบ่งคอร์ของซีพียู Intel ให้ซอฟต์แวร์ machine automation control แบบ real-time และ Windows แยกกัน คอนโทรลเลอร์ยังควบคุมเครื่องต่อได้แม้ Windows จะล่ม จึงใช้เทคโนโลยี PC อย่าง Big Data, NUI และ IoT ได้โดยยังคงความเสถียรแบบ PLC"
+    },
+    {
+      "image": "",
+      "title_en": "Up to 64 axes over EtherCAT",
+      "title_th": "ควบคุมได้สูงสุด 64 แกนผ่าน EtherCAT",
+      "body_en": "NY5□□-13□□, -14□□ and -15□□ models control 16, 32 or 64 motion control axes with linear interpolation (4 axes per axes group), circular interpolation (2 axes per axes group), up to 32 axes groups and 640 cam tables. The built-in EtherCAT port connects up to 192 slaves with a 500 µs to 8 ms communications cycle.",
+      "body_th": "รุ่น NY5□□-13□□, -14□□ และ -15□□ ควบคุมแกน motion control ได้ 16, 32 หรือ 64 แกน รองรับ linear interpolation (4 แกนต่อ axes group) และ circular interpolation (2 แกนต่อ axes group) สูงสุด 32 axes group และ cam table 640 ตาราง พอร์ต EtherCAT ในตัวต่อ slave ได้สูงสุด 192 ตัว รอบการสื่อสาร 500 µs ถึง 8 ms"
+    },
+    {
+      "image": "",
+      "title_en": "Robust industrial PC design",
+      "title_th": "ออกแบบเป็น Industrial PC ที่ทนทาน",
+      "body_en": "No internal cables in the PC part and a simplified thermal design reduce faults and downtime. Maintenance parts such as drives, fan, battery and PCIe card are reached from outside the unit. Secure boot and recovery methods are provided.",
+      "body_th": "ไม่มีสายเคเบิลภายในส่วน PC และออกแบบระบายความร้อนให้เรียบง่าย ลดจุดเสียและเวลาหยุดเครื่อง ชิ้นส่วนที่ต้องบำรุงรักษา เช่น ไดรฟ์ พัดลม แบตเตอรี่ และการ์ด PCIe เข้าถึงได้จากภายนอกเครื่อง พร้อมฟังก์ชัน secure boot และการกู้คืนระบบ"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "IPC Machine Controller types (NY5)",
+      "title_th": "ประเภท IPC Machine Controller (NY5)",
+      "rows": [
+        { "value": "NY512: Industrial Box PC; NY532: Industrial Panel PC (12.1, 15.4 or 18.5 inch)", "label_en": "Model types", "label_th": "ประเภทเครื่อง" },
+        { "value": "NY5□□-15□□: 64 axes; NY5□□-14□□: 32 axes; NY5□□-13□□: 16 axes", "label_en": "Motion control axes", "label_th": "จำนวนแกน motion control" },
+        { "value": "Intel Core i5-7440EQ, 4 cores / 4 threads, 2.9 GHz, 6 MB cache, active cooling (fan)", "label_en": "CPU", "label_th": "ซีพียู" },
+        { "value": "8 GB or 32 GB DDR4 (non-ECC)", "label_en": "Main memory", "label_th": "หน่วยความจำหลัก" },
+        { "value": "Windows 10 IoT Enterprise 2019 LTSC - 64 bit", "label_en": "Operating system", "label_th": "ระบบปฏิบัติการ" },
+        { "value": "128 GB / 256 GB CFast MLC; 64 GB SSD SLC, 128 GB SSD MLC or 1 TB SSD 3DTLC (Box PC with PCIe slot)", "label_en": "Storage", "label_th": "หน่วยเก็บข้อมูล" }
+      ]
+    },
+    {
+      "title_en": "Controller performance (NY5)",
+      "title_th": "สมรรถนะคอนโทรลเลอร์ (NY5)",
+      "rows": [
+        { "value": "LD instruction: 0.33 ns; math instructions (long real data): 1.2 ns or more", "label_en": "Instruction execution time", "label_th": "เวลาประมวลผลคำสั่ง" },
+        { "value": "40 MB; 3,000 POU definitions; 24,000 POU instances", "label_en": "Program capacity", "label_th": "ความจุโปรแกรม" },
+        { "value": "4 MB / 40,000 variables (retained); 64 MB / 180,000 variables (not retained)", "label_en": "Memory capacity for variables", "label_th": "ความจุหน่วยความจำตัวแปร" },
+        { "value": "Ladder diagrams (inline ST supported) and structured text (ST), IEC 61131-3", "label_en": "Programming languages", "label_th": "ภาษาโปรแกรม" },
+        { "value": "4 axes per axes group (linear); 2 axes per axes group (circular)", "label_en": "Interpolation", "label_th": "Interpolation" },
+        { "value": "32 axes groups", "label_en": "Max. axes groups", "label_th": "จำนวน axes group สูงสุด" },
+        { "value": "640 tables max.; 65,535 points per table; 1,048,560 points for all tables", "label_en": "Cam tables", "label_th": "Cam table" },
+        { "value": "4,096 (on NX-series EtherCAT Slave Terminals)", "label_en": "Max. NX Units for entire controller", "label_th": "จำนวน NX Unit สูงสุดทั้งระบบ" }
+      ]
+    },
+    {
+      "title_en": "Communication (NY5)",
+      "title_th": "การสื่อสาร (NY5)",
+      "rows": [
+        { "value": "1 port, 10BASE-T/100BASE-TX/1000BASE-T; tag data links: 128 connections, 1 to 10,000 ms packet interval, 20,000 pps; CIP message service: 64 class 3 connections, 32 UCMM clients/servers; 30 TCP sockets", "label_en": "Built-in EtherNet/IP port", "label_th": "พอร์ต EtherNet/IP ในตัว" },
+        { "value": "1 port, 100BASE-TX; up to 192 slaves; communications cycle 500 µs to 8 ms in 250-µs increments; sync jitter 1 µs max.; line, daisy chain and branching topology", "label_en": "Built-in EtherCAT port", "label_th": "พอร์ต EtherCAT ในตัว" },
+        { "value": "3 Ethernet ports (10BASE-T/100BASE-TX/1000BASE-T), DVI-I (up to 1,920 × 1,200 pixels at 60 Hz), 2 × USB 2.0, 2 × USB 3.0, UPS I/O connector (2 inputs, 1 output)", "label_en": "Connectors", "label_th": "ขั้วต่อ" },
+        { "value": "One of RS-232C, DVI-D or NY Monitor Link (RJ45, S/FTP Cat.6A, 100 m)", "label_en": "Optional interface", "label_th": "อินเทอร์เฟซเสริม" },
+        { "value": "Box PC NY51□-1□00-1: 1 slot, x4 up to Gen 3, standard height, half length", "label_en": "PCIe card slot", "label_th": "สล็อตการ์ด PCIe" }
+      ]
+    },
+    {
+      "title_en": "Industrial Box PC and Panel PC (NYB / NYP)",
+      "title_th": "Industrial Box PC และ Panel PC (NYB / NYP)",
+      "rows": [
+        { "value": "NYB: Industrial Box PC; NYP: Industrial Panel PC (12.1, 15.4 or 18.5 inch, projected capacitive multi-touch, front IP65)", "label_en": "Model types", "label_th": "ประเภทเครื่อง" },
+        { "value": "NYB: Intel Xeon W-11865MRE, Core i7-7820EQ, i7-1185GRE, i5-7300U, i5-1145GRE, i3-1115GRE, Celeron 3965U, Atom x5-E3940, Atom x6425RE; NYP: same range except Xeon", "label_en": "Processors", "label_th": "ซีพียู" },
+        { "value": "NYB1E: Intel Xeon E3-1515M v5, 4 cores / 8 threads, 2.8 GHz (3.7 GHz turbo), 8 MB cache, active cooling; 8, 16 or 32 GB DDR4 (ECC available); Windows 10 IoT Enterprise 2016 LTSB or 2021 LTSC - 64 bit; recommended models NYB1E-313K1 and NYB1E-C13K1", "label_en": "NYB1E (Xeon E3-1515M v5)", "label_th": "NYB1E (Xeon E3-1515M v5)" },
+        { "value": "Windows 10 IoT Enterprise 2016 LTSB, 2019 LTSC, 2021 LTSC or Windows 11 IoT Enterprise 2024 LTSC - 64 bit, or no OS", "label_en": "Operating system", "label_th": "ระบบปฏิบัติการ" },
+        { "value": "3 Ethernet ports; USB 3.0; optional RS-232C, DVI-D, DisplayPort++, NY Monitor Link or GigE LAN", "label_en": "Connectivity", "label_th": "การเชื่อมต่อ" }
+      ]
+    },
+    {
+      "title_en": "General specifications",
+      "title_th": "ข้อมูลทั่วไป",
+      "rows": [
+        { "value": "24 VDC (20.4 to 28.8 VDC), non-isolated", "label_en": "Power supply voltage", "label_th": "แรงดันไฟเลี้ยง" },
+        { "value": "NY51□-1□00-0: 85 W; NY51□-1□00-1: 106 W; NY53□ 12.1/15.4 inch: 101 W; NY53□ 18.5 inch: 123 W (incl. drives and expansions); NYB1E: 121 W", "label_en": "Max. power consumption", "label_th": "กำลังไฟสูงสุด" },
+        { "value": "NY51□-1□00-1: 282 × 195 × 88.75 mm, 3.8 kg; NY51□-1□00-0: 282 × 195 × 56 mm, 2.6 kg (W × D × H); NYB1E: 282 × 195 × 88.75 mm, 3.8 kg", "label_en": "Box PC dimensions and weight", "label_th": "ขนาดและน้ำหนัก Box PC" },
+        { "value": "12.1 inch: 332 × 234 mm, 5.1 to 6.1 kg; 15.4 inch: 401 × 277 mm, 6.0 to 7.2 kg; 18.5 inch: 482 × 304 × 88 mm, 7.0 kg", "label_en": "Panel PC dimensions and weight (NY532)", "label_th": "ขนาดและน้ำหนัก Panel PC (NY532)" },
+        { "value": "0 to 55°C (depends on product type, CPU, mounting orientation and storage)", "label_en": "Ambient operating temperature", "label_th": "อุณหภูมิใช้งาน" },
+        { "value": "10% to 90% (with no condensation)", "label_en": "Ambient operating humidity", "label_th": "ความชื้นใช้งาน" },
+        { "value": "Box PC: book mount, wall mount; Panel PC: panel mount (front of monitor IP65)", "label_en": "Installation", "label_th": "การติดตั้ง" },
+        { "value": "CJ1W-BAT01, 5 years at 25°C", "label_en": "Battery", "label_th": "แบตเตอรี่" },
+        { "value": "EU (EMC Directive, RoHS), KC, RCM, cULus", "label_en": "Applicable standards", "label_th": "มาตรฐานที่รองรับ" }
+      ]
+    }
+  ],
+  "applications_en": "Machine control combined with PC applications on one platform\nVisualization and HMI\nData handling, Big Data and IoT\nMeasuring and controlling",
+  "applications_th": "งานควบคุมเครื่องจักรร่วมกับแอปพลิเคชัน PC บนแพลตฟอร์มเดียว\nงานแสดงผลและ HMI\nงานจัดการข้อมูล Big Data และ IoT\nงานวัดค่าและควบคุม",
+  "application_items": [
+    { "image": "", "title_en": "Machine control combined with PC applications on one platform", "title_th": "งานควบคุมเครื่องจักรร่วมกับแอปพลิเคชัน PC บนแพลตฟอร์มเดียว" },
+    { "image": "", "title_en": "Visualization and HMI", "title_th": "งานแสดงผลและ HMI" },
+    { "image": "", "title_en": "Data handling, Big Data and IoT", "title_th": "งานจัดการข้อมูล Big Data และ IoT" },
+    { "image": "", "title_en": "Measuring and controlling", "title_th": "งานวัดค่าและควบคุม" }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/ny5_ipc_machine_controller_datasheet_en.pdf",
+  "model_prefixes": "NY512-, NY532-, NYB1E-, NYB27-, NYB2E-, NYB37-, NYB35-, NYB55-, NYB65-, NYB13-, NYB2C-, NYB2A-, NYB3A-, NYP27-, NYP37-, NYP35-, NYP55-, NYP65-, NYP13-, NYP2C-, NYP2A-, NYP3A-",
+  "sources": [
+    { "label": "NY5□□-1 Industrial PC Platform NY-series IPC Machine Controller datasheet (CSM_NY5__-1_DS_E_5_8, 2025.12)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/ny5_ipc_machine_controller_datasheet_en.pdf" },
+    { "label": "NYB Industrial PC Platform NY-series Industrial Box PC datasheet (CSM_NYB_DS_E_7_2, 2026.7)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/nyb_industrial_box_pc_datasheet_en.pdf" },
+    { "label": "NYB Industrial Box PC datasheet, earlier edition with NYB1E (CSM_NYB_DS_E_5_1)", "url": "https://assets.omron.com/m/3f266e8d5719b1c3/original/NYB-Datasheet.pdf" },
+    { "label": "NYP Industrial PC Platform NY-series Industrial Panel PC datasheet (CSM_NYP_DS_E_8_2, 2026.7)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/nyp_industrial_panel_pc_datasheet_en.pdf" }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "ok",
+    "source_files": [
+      { "file": "ny5_ipc_machine_controller_datasheet_en.pdf", "revision": "CSM_NY5__-1_DS_E_5_8 (2025.12)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/ny5_ipc_machine_controller_datasheet_en.pdf", "pages_used": "p.1 features (OS independency, 500 µs/24 axes, 4 MB/64 MB, 192 slaves, ports) and hypervisor diagram; p.3 model number structure; p.4 recommended models; p.6 notes (NY000-AS02/AH00 no longer available, EoL); p.7 battery/fan; p.9 performance specs (instruction times, program/variable capacity, axes, interpolation, cams, NX Units); p.10 EtherNet/IP and EtherCAT specs; p.11 programming languages; p.15 hardware performance (CPU, memory, OS, storage, connectors, PCIe); p.16 display specs; p.17 electrical specs; p.18 environmental specs and standards; p.20-21 dimensions/weight" },
+      { "file": "nyb_industrial_box_pc_datasheet_en.pdf", "revision": "CSM_NYB_DS_E_7_2 (2026.7)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/nyb_industrial_box_pc_datasheet_en.pdf", "pages_used": "p.1 features and model list; p.3 model number structure (processor codes, OS codes); p.4 recommended models; p.20 related manuals (only place NYB1E appears: W553 'NYB1E-@1@@@')" },
+      { "file": "NYB-Datasheet.pdf", "revision": "CSM_NYB_DS_E_5_1 (no date printed in text extraction)", "url": "https://assets.omron.com/m/3f266e8d5719b1c3/original/NYB-Datasheet.pdf", "pages_used": "p.1 model list incl. NYB1E; p.3 model number structure (1E: Xeon E3-1515M v5, memory codes 3/4/C/D); p.4 recommended models NYB1E-313K1, NYB1E-C13K1; p.9-10 NYB1E performance specs; p.12 NYB1E electrical specs (121 W); p.17 NYB1E dimensions/weight" },
+      { "file": "nyp_industrial_panel_pc_datasheet_en.pdf", "revision": "CSM_NYP_DS_E_8_2 (2026.7)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/nyp_industrial_panel_pc_datasheet_en.pdf", "pages_used": "p.1 features; p.3 model number structure (processors, displays, OS); environmental specs (IP65 front)" }
+    ],
+    "nyb1e": {
+      "documented": "Yes, but only in the earlier NYB datasheet CSM_NYB_DS_E_5_1 (assets.omron.com NYB-Datasheet.pdf): p.3 processor code '1E: Intel Xeon E3-1515M v5, 6th generation, fan', p.4 recommended models NYB1E-313K1 and NYB1E-C13K1, p.9-10/12/17 specs. The current CSM_NYB_DS_E_7_2 (2026.7) dropped NYB1E from model structure, ordering and specs; NYB1E appears there only in the Related Manuals table (W553, p.20).",
+      "db_models": "NYB1E-313K1: listed as recommended model in E_5_1 p.4. NYB1E-413K1 and NYB1E-D13K1: not listed by name; decode per E_5_1 p.3 as 16 GB non-ECC (4) / 16 GB ECC (D), PCIe slot (1), Windows 10 IoT Enterprise 2016 LTSB (3), 128 GB SSD MLC (K), RS-232C (1). Decoding is mine (see inferred)."
+    },
+    "empty_fields": [
+      "highlights[].image",
+      "application_items[].image",
+      "NY5 Panel PC per-model depth for 12.1/15.4 inch varies by PCIe option (121 mm / 88 mm); only width × height given in that row",
+      "NYB/NYP per-processor specs (other than NYB1E) not tabulated; datasheet tables heavily interleaved in text extraction",
+      "No applications list in any datasheet; applications built from feature/intro text",
+      "Hardware user's manuals (W553, W556, W557) not read"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "Whole tagline", "why": "Built from NY5 p.1 intro/features and NYB/NYP titles 'Industrial PC Platform NY-series'." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from NY5 p.1, p.3-4, p.9-10, p.15 and NYB/NYP p.1." },
+      { "field": "highlights", "text": "Three highlight texts", "why": "Paraphrased from NY5 p.1 features/diagram, p.9-10 and NYB E_5_1 'Components and functions' (maintenance parts reachable from outside)." },
+      { "field": "spec_groups wildcards", "text": "NY5□□-15□□ / 14□□ / 13□□, NY51□-1□00-0/-1", "why": "Datasheet uses '@'; replaced with □ by editor. Axis count to model code per NY5 p.3 (3=16, 4=32, 5=64) and p.9 columns." },
+      { "field": "spec_groups 'Storage' (NY5)", "text": "CFast for -0 (no PCIe) and SSD for -1 (PCIe) models", "why": "NY5 p.15 columns interleaved; assignment by column position and p.4 recommended models." },
+      { "field": "spec_groups 'Max. power consumption' NY5", "text": "85/106/101/123 W per model group", "why": "NY5 p.17 header columns interleaved; values paired by position." },
+      { "field": "spec_groups 'Panel PC dimensions'", "text": "Weight ranges 5.1 to 6.1 kg, 6.0 to 7.2 kg", "why": "Ranges combine -0 (88 mm deep) and -1 (121 mm deep) variants from NY5 p.21." },
+      { "field": "spec_groups NYB1E row", "text": "Cores, frequencies, OS, memory", "why": "NYB E_5_1 p.9 column for NYB1E heavily interleaved; values paired by column position." },
+      { "field": "spec_groups 'Processors' NYB/NYP", "text": "Processor lists", "why": "From model number structures (NYB E_7_2 p.3, NYP p.3); NYB1E Xeon E3-1515M v5 only in E_5_1." },
+      { "field": "spec_groups 'Operating humidity'", "text": "10% to 90%", "why": "NY5 p.18 value; NYB E_5_1 p.13 shows same value but rows interleaved." },
+      { "field": "symbols lost in PDF text extraction", "text": "µs, °C, ×, □", "why": "pdftotext dropped these symbols ('500 s' in source); restored by editor." },
+      { "field": "applications_en / application_items", "text": "Four application lines", "why": "No application list in docs; built from NY5 p.1 ('Big Data, NUI and IoT') and NYB/NYP p.1 ('visualization, data handling, measuring and controlling')." },
+      { "field": "model_prefixes", "text": "NYB/NYP processor-code prefixes", "why": "Composed from model number structures (series + processor code + '-'); NYB1E- from E_5_1. Not every combination exists." },
+      { "field": "_report.nyb1e.db_models", "text": "Decoding of NYB1E-413K1 / NYB1E-D13K1", "why": "Per E_5_1 p.3 legend; these exact models are not listed in any doc read." }
+    ],
+    "conflicts": [
+      { "item": "Category fit", "detail": "Only NY5 (NY512/NY532) is a machine controller. NYB/NYP are plain industrial PCs in the same 'Industrial PC Platform NY-series' and were included because the task asked for them; consider whether NYB/NYP belong under 'Machine Automation Controller > Advanced'." },
+      { "item": "End-of-life marks in NY5 p.3", "detail": "Note *2 'End of Life products: only available for service purpose' appears in the 'Standard model' column; text extraction misaligns which options it marks (likely frame type codes, Windows Embedded Standard 7, Core i7-4700EQ). Not stated per model; verify in PDF." },
+      { "item": "Ethernet port count NY5", "detail": "NY5 p.1 says 'Two Gbps Ethernet, one EtherCAT'; p.15 'Number of available ports 3' (Ethernet connectors incl. EtherCAT). Description uses p.1 wording." }
+    ],
+    "needs_manual_download": [
+      { "url": "https://www.fa.omron.co.jp/data_pdf/cat/ny5__-1_ds_e_5_7_csm1054878.pdf", "reason": "403 (not needed: files.omron.eu copy E_5_8 used)" },
+      { "url": "https://www.ia.omron.com/data_pdf/cat/nyb_ds_e_7_2.pdf", "reason": "403 (not needed: files.omron.eu copy used)" },
+      { "url": "https://www.fa.omron.co.jp/data_pdf/cat/industrial-pc-platform_p118-e1_7_1_csm1054452.pdf", "reason": "403; Industrial PC Platform catalog P118 not read" }
+    ],
+    "variants": {
+      "included": "NY512-1300/1400/1500 and NY532-1300/1400/1500 configurations (NY5 p.4); NYB (E_7_2 p.3-4, NYB1E from E_5_1); NYP (NYP p.3).",
+      "excluded": "NYM Industrial Monitors, NY000- accessories, S8BA/S8VK, HMC-SD memory cards: other prefixes, not matched. NY5□□-5 models mentioned only in the version table (NY5 p.22) were not covered.",
+      "discontinued": "NYB1E removed from current NYB datasheet E_7_2 (2026.7) but no explicit discontinuation statement found. NY5 p.6/p.19: NY000-AS00 End of Life; NY000-AS02 and NY000-AH00 no longer available. NY5 p.3 *2 End of Life options (see conflicts)."
+    },
+    "website_category": "Machine Automation Controller > Advanced"
+  }
+}

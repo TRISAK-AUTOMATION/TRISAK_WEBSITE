@@ -1,0 +1,158 @@
+{
+  "name": "NJ Series",
+  "slug": "nj-series",
+  "tagline": "Machine automation controller integrating logic and motion in one CPU, with built-in EtherCAT and EtherNet/IP ports.",
+  "tagline_th": "Machine Automation Controller รวม logic และ motion ไว้ใน CPU เดียว พร้อมพอร์ต EtherCAT และ EtherNet/IP ในตัว",
+  "description": "The NJ-series is a machine automation controller that integrates logic and motion in one CPU. It synchronizes all EtherCAT devices, such as vision sensors, servo drives and field devices, with its PLC and Motion Engines, and conforms to IEC 61131-3 programming with PLCopen Function Blocks for Motion Control. The NJ501 CPU Units have 20 MB of program capacity and control up to 64 axes, with OPC UA as a standard feature on the NJ501-1□00; the NJ301 is ideal for small-scale control with up to 8 axes and the NJ101 for simple machines. Each CPU Unit has a built-in EtherCAT port, a built-in EtherNet/IP port and a USB port, and CJ-series Units can be mounted on the CPU Rack and up to 3 Expansion Racks. Special versions include Database Connection CPU Units (NJ501-1□20, NJ101-□020) that connect directly to SQL databases, the NJ501-1340 SECS/GEM CPU Unit, NJ Robotics CPU Units (NJ501-4□□0), Robot Integrated CPU Units (NJ501-R□□0) and the NJ501-5300 NC Integrated Controller with G-code.",
+  "description_th": "NJ Series คือ Machine Automation Controller ที่รวม logic และ motion ไว้ใน CPU เดียว ทำงานประสานอุปกรณ์ EtherCAT ทั้งหมด เช่น vision sensor, servo drive และอุปกรณ์ภาคสนาม เข้ากับ PLC Engine และ Motion Engine เขียนโปรแกรมตามมาตรฐาน IEC 61131-3 พร้อม PLCopen Function Block สำหรับ motion control รุ่น NJ501 มีความจุโปรแกรม 20 MB ควบคุมได้สูงสุด 64 แกน และมี OPC UA เป็นฟังก์ชันมาตรฐานในรุ่น NJ501-1□00 รุ่น NJ301 เหมาะกับงานควบคุมขนาดเล็กสูงสุด 8 แกน และรุ่น NJ101 เหมาะกับเครื่องจักรแบบง่าย CPU ทุกรุ่นมีพอร์ต EtherCAT, พอร์ต EtherNet/IP และพอร์ต USB ในตัว และต่อ CJ-series Unit ได้บน CPU Rack และ Expansion Rack สูงสุด 3 rack รุ่นพิเศษได้แก่ Database Connection CPU Unit (NJ501-1□20, NJ101-□020) ที่เชื่อมต่อฐานข้อมูล SQL ได้โดยตรง, NJ501-1340 SECS/GEM CPU Unit, NJ Robotics CPU Unit (NJ501-4□□0), Robot Integrated CPU Unit (NJ501-R□□0) และ NJ501-5300 NC Integrated Controller ที่รองรับ G-code",
+  "key_specs": [
+    { "value": "20 MB", "label_en": "Program capacity (NJ501)", "label_th": "ความจุโปรแกรม (NJ501)" },
+    { "value": "64 axes", "label_en": "Max. motion axes (NJ501-□5□0)", "label_th": "จำนวนแกน motion สูงสุด (NJ501-□5□0)" },
+    { "value": "192 slaves", "label_en": "Max. EtherCAT slaves (NJ501/NJ301)", "label_th": "จำนวน EtherCAT slave สูงสุด (NJ501/NJ301)" },
+    { "value": "1.1 ns", "label_en": "LD instruction execution time (NJ501)", "label_th": "เวลาประมวลผลคำสั่ง LD (NJ501)" }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Logic and motion integrated in one CPU",
+      "title_th": "รวม logic และ motion ไว้ใน CPU เดียว",
+      "body_en": "The PLC and Motion Engines synchronize all EtherCAT devices for fast and accurate control. Up to 64 axes (NJ501), with linear and circular interpolation, electronic gear and cam synchronization, and PLCopen Function Blocks for Motion Control.",
+      "body_th": "PLC Engine และ Motion Engine ทำงานประสานอุปกรณ์ EtherCAT ทั้งหมด ให้การควบคุมที่รวดเร็วและแม่นยำ ควบคุมได้สูงสุด 64 แกน (NJ501) รองรับ linear/circular interpolation, electronic gear และ cam synchronization และ PLCopen Function Block สำหรับ motion control"
+    },
+    {
+      "image": "",
+      "title_en": "Built-in EtherCAT, EtherNet/IP and OPC UA",
+      "title_th": "EtherCAT, EtherNet/IP และ OPC UA ในตัว",
+      "body_en": "The built-in EtherCAT port connects up to 192 slaves (NJ501/NJ301). The built-in EtherNet/IP port provides tag data links, CIP message service and socket services, and the NJ501-1□00 has an OPC UA server as a standard feature.",
+      "body_th": "พอร์ต EtherCAT ในตัวต่อ slave ได้สูงสุด 192 ตัว (NJ501/NJ301) พอร์ต EtherNet/IP ในตัวรองรับ tag data link, CIP message และ socket service และรุ่น NJ501-1□00 มี OPC UA server เป็นฟังก์ชันมาตรฐาน"
+    },
+    {
+      "image": "",
+      "title_en": "Special CPU Units for database, SECS/GEM, robotics and CNC",
+      "title_th": "CPU รุ่นพิเศษสำหรับฐานข้อมูล, SECS/GEM, หุ่นยนต์ และ CNC",
+      "body_en": "Database Connection CPU Units connect directly to SQL databases with no special unit, software or middleware. The NJ501-1340 has built-in SECS/GEM communications for the semiconductor industry. NJ501-4□□0 controls parallel link, cartesian and serial link robots, NJ501-R□□0 integrates OMRON robots with V+, and NJ501-5300 combines motion control and numerical control with G-code.",
+      "body_th": "Database Connection CPU Unit เชื่อมต่อฐานข้อมูล SQL ได้โดยตรงโดยไม่ต้องใช้ยูนิตพิเศษ ซอฟต์แวร์ หรือ middleware รุ่น NJ501-1340 มีฟังก์ชันสื่อสาร SECS/GEM ในตัวสำหรับอุตสาหกรรมเซมิคอนดักเตอร์ รุ่น NJ501-4□□0 ควบคุมหุ่นยนต์ parallel link, cartesian และ serial link รุ่น NJ501-R□□0 รวมการควบคุมหุ่นยนต์ OMRON ด้วย V+ และรุ่น NJ501-5300 รวม motion control กับ numerical control ที่รองรับ G-code"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "CPU Unit types",
+      "title_th": "ประเภท CPU",
+      "rows": [
+        { "value": "NJ501-1500/1400/1300: 64/32/16 motion axes (OPC UA); NJ301-1200/1100: 8/4 axes; NJ101-1000/9000: 2/0 axes", "label_en": "Standard CPU Units", "label_th": "CPU รุ่นมาตรฐาน" },
+        { "value": "NJ501-1520/1420/1320: 64/32/16 axes; NJ101-1020/9020: 2/0 axes", "label_en": "Database Connection CPU Units", "label_th": "Database Connection CPU Unit" },
+        { "value": "NJ501-1340 SECS/GEM CPU Unit: 16 axes", "label_en": "SECS/GEM CPU Unit", "label_th": "SECS/GEM CPU Unit" },
+        { "value": "NJ501-4500/4400/4300/4310/4320: 64/32/16/16/16 axes; up to 8 robots (NJ501-4310: 1 robot; NJ501-4320: with database connection)", "label_en": "NJ Robotics CPU Units", "label_th": "NJ Robotics CPU Unit" },
+        { "value": "NJ501-R500/R400/R300 and NJ501-R520/R420/R320 (with database connection): 64/32/16 axes; up to 8 OMRON robots", "label_en": "Robot Integrated CPU Units", "label_th": "Robot Integrated CPU Unit" },
+        { "value": "NJ501-5300: 16 motion axes and 16 CNC axes (up to 32 axes total with CNC version 1.03 or higher and Sysmac Studio 1.60 or higher)", "label_en": "NC Integrated Controller", "label_th": "NC Integrated Controller" }
+      ]
+    },
+    {
+      "title_en": "Performance",
+      "title_th": "ประสิทธิภาพ",
+      "rows": [
+        { "value": "NJ501: 20 MB; NJ301: 5 MB; NJ101: 3 MB", "label_en": "Program capacity", "label_th": "ความจุโปรแกรม" },
+        { "value": "NJ501: 2 MB retained, 4 MB not retained; NJ301/NJ101: 0.5 MB retained, 2 MB not retained", "label_en": "Memory capacity for variables", "label_th": "ความจุหน่วยความจำตัวแปร" },
+        { "value": "LD instruction: NJ501 1.1 ns, NJ301 1.6 ns, NJ101 3.0 ns; math instructions (long real data): NJ501 24 ns, NJ301 35 ns, NJ101 63 ns or more", "label_en": "Instruction execution time", "label_th": "เวลาประมวลผลคำสั่ง" },
+        { "value": "Ladder diagrams and structured text (ST), IEC 61131-3; V+ on NJ501-R□□□", "label_en": "Programming languages", "label_th": "ภาษาโปรแกรม" },
+        { "value": "1 primary periodic task, 3 periodic tasks, 32 event tasks", "label_en": "Tasks", "label_th": "Task" }
+      ]
+    },
+    {
+      "title_en": "Motion control",
+      "title_th": "Motion control",
+      "rows": [
+        { "value": "NJ501-□5□0: 64 axes; NJ501-□4□0: 32 axes; NJ501-□3□0: 16 axes; NJ301: 15 axes (8 or 4 used real axes); NJ101-1□□0: 6 axes (2 used real axes)", "label_en": "Max. controlled axes", "label_th": "จำนวนแกนควบคุมสูงสุด" },
+        { "value": "4 axes per axes group (linear); 2 axes per axes group (circular)", "label_en": "Interpolation", "label_th": "Interpolation" },
+        { "value": "32 groups", "label_en": "Max. axes groups", "label_th": "จำนวน axes group สูงสุด" },
+        { "value": "NJ501: 640 tables, 1,048,560 points for all tables; NJ301/NJ101: 160 tables, 262,140 points; 65,535 points per table", "label_en": "Cam tables", "label_th": "Cam table" },
+        { "value": "Same as the EtherCAT process data communications cycle", "label_en": "Motion control period", "label_th": "คาบเวลา motion control" }
+      ]
+    },
+    {
+      "title_en": "Communication",
+      "title_th": "การสื่อสาร",
+      "rows": [
+        { "value": "1 port, 100BASE-TX; NJ501/NJ301 up to 192 slaves, communications cycle 500/1,000/2,000/4,000 µs; NJ101 up to 64 slaves, 1,000/2,000/4,000 µs; sync jitter 1 µs max.; line, daisy chain, branching and ring topology", "label_en": "Built-in EtherCAT port", "label_th": "พอร์ต EtherCAT ในตัว" },
+        { "value": "1 port, 10BASE-T/100BASE-TX; tag data links: 32 connections, 1 to 10,000 ms packet interval, 3,000 pps; CIP message service; 30 TCP sockets", "label_en": "Built-in EtherNet/IP port", "label_th": "พอร์ต EtherNet/IP ในตัว" },
+        { "value": "NJ501-1□00 only: Embedded 2017 UA Server Profile, PLCopen Information Model 1.00; up to 10,000 published variables; security policies None to SignAndEncrypt - Aes256Sha256RsaPss; X.509 application authentication; user name/password or anonymous user authentication", "label_en": "OPC UA server", "label_th": "OPC UA server" },
+        { "value": "NJ501-1□20 (3 connections) and NJ101-□020 (1 connection): SQL Server, Oracle Database, MySQL Community Edition, DB2, Firebird, PostgreSQL; INSERT, UPDATE, SELECT, DELETE, stored procedure and batch insert", "label_en": "Database connection", "label_th": "การเชื่อมต่อฐานข้อมูล" },
+        { "value": "USB 2.0 B-type connector (Sysmac Studio connection)", "label_en": "Peripheral USB port", "label_th": "พอร์ต USB" }
+      ]
+    },
+    {
+      "title_en": "Expansion",
+      "title_th": "การขยาย",
+      "rows": [
+        { "value": "10 units per Rack, 40 units total; 3 Expansion Racks max.", "label_en": "CJ-series Units", "label_th": "CJ-series Unit" },
+        { "value": "2,560 points max.", "label_en": "Max. I/O points on CJ-series Units", "label_th": "จำนวน I/O สูงสุดบน CJ-series Unit" },
+        { "value": "NJ501/NJ301: 4,096; NJ101: 400 (on NX-series EtherCAT Slave Terminals)", "label_en": "Max. NX Units on the system", "label_th": "จำนวน NX Unit สูงสุดในระบบ" },
+        { "value": "NJ-PA3001 (100 to 240 VAC) or NJ-PD3001 (24 VDC); one per Rack", "label_en": "Power Supply Unit", "label_th": "Power Supply Unit" }
+      ]
+    },
+    {
+      "title_en": "General specifications",
+      "title_th": "ข้อมูลทั่วไป",
+      "rows": [
+        { "value": "5 VDC, 1.90 A (incl. SD Memory Card and End Cover)", "label_en": "Current consumption", "label_th": "กระแสไฟที่ใช้" },
+        { "value": "90 × 90 × 90 mm (H × D × W)", "label_en": "Dimensions", "label_th": "ขนาด" },
+        { "value": "550 g (incl. End Cover)", "label_en": "Weight", "label_th": "น้ำหนัก" },
+        { "value": "0 to 55°C", "label_en": "Ambient operating temperature", "label_th": "อุณหภูมิใช้งาน" },
+        { "value": "10% to 90% (with no condensation)", "label_en": "Ambient operating humidity", "label_th": "ความชื้นใช้งาน" },
+        { "value": "CJ1W-BAT01 (included), 5 years life at 25°C", "label_en": "Battery", "label_th": "แบตเตอรี่" },
+        { "value": "cULus, EU, UKCA, RCM, KC, NK, LR", "label_en": "Applicable standards", "label_th": "มาตรฐานที่รองรับ" }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/p140_nj-series_datasheet_en.pdf",
+  "model_prefixes": "NJ501-, NJ301-, NJ101-",
+  "sources": [
+    { "label": "NJ-Series Machine Automation Controller datasheet (P140-E1-28, 02/2026)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/p140_nj-series_datasheet_en.pdf" },
+    { "label": "NJ501-R Series Machine Automation Controller datasheet (OMRON, 2021)", "url": "https://assets.omron.com/m/992690e1174c2c7/original/NJ501-R-Machine-Automation-Controller-Datasheet.pdf" }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      { "file": "p140_nj-series_datasheet_en.pdf", "revision": "P140-E1-28 0226 (1218)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/p140_nj-series_datasheet_en.pdf", "pages_used": "p.1 Features; p.3 ordering (CPU Units, axes, memory, robots, CNC notes); p.4 accessories, Power Supply Units, Expansion Racks; p.19 general specs; p.20-22 performance specs (instruction times, memory, units, motion, cams, USB, EtherNet/IP, OPC UA, EtherCAT); p.24 function specs (tasks, languages); p.30 Database Connection function specs; p.32 SECS/GEM and Robotics function specs; p.35 Robot integrated function specs" },
+      { "file": "NJ501-R-Machine-Automation-Controller-Datasheet.pdf", "revision": "2021 (no catalog number)", "url": "https://assets.omron.com/m/992690e1174c2c7/original/NJ501-R-Machine-Automation-Controller-Datasheet.pdf", "pages_used": "p.1 features and specification summary (cross-check of 20 MB, 192 slaves, 8 robots, 64/32/16 axes)" }
+    ],
+    "empty_fields": [
+      "highlights[].image",
+      "applications_en / applications_th / application_items: no applications list in P140 or NJ501-R datasheet; left empty",
+      "Primary periodic task period (min. cycle time) for standard CPU Units not given in P140 performance table; left out",
+      "NJ-series CPU Unit Hardware/Software User's Manuals (W500/W501) not read"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "Machine automation controller integrating logic and motion in one CPU, with built-in EtherCAT and EtherNet/IP ports.", "why": "Built from P140 p.1 features ('Integration of Logic and Motion in one CPU') and p.2 system configuration." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from P140 p.1 features, p.3 ordering table, p.20-22 specs." },
+      { "field": "key_specs labels", "text": "Max values taken from the top NJ501 models", "why": "NJ301/NJ101 have lower values (P140 p.3, p.20-22)." },
+      { "field": "highlights", "text": "Three highlight texts", "why": "Paraphrased from P140 p.1 features and p.21-22, p.30-35." },
+      { "field": "spec_groups 'CPU Unit types'", "text": "Model lists and axis/robot counts, wildcard notation (□)", "why": "P140 p.3 ordering table columns interleaved in text extraction; values paired with models by row position. NJ501-4320 database connection and NJ501-4310 '1 robot' read from interleaved rows; verify." },
+      { "field": "spec_groups 'Built-in EtherCAT port' slaves/cycle split", "text": "192 slaves and 500 µs cycle for NJ501/NJ301; 64 slaves and 1,000 µs min. for NJ101", "why": "P140 p.22 table columns interleaved; split by column position. Note *19: NJ301 unit version 1.02 or earlier and NJ501-R□□□ max. cycle 1,000/2,000/4,000 µs; NJ501-4□□0 robot control 1 ms or more." },
+      { "field": "spec_groups 'Built-in EtherNet/IP port'", "text": "32 connections, 3,000 pps, 30 TCP sockets", "why": "P140 p.21 item/value columns interleaved; values paired by order." },
+      { "field": "spec_groups 'Max. NX Units on the system'", "text": "NJ501/NJ301 4,096; NJ101 400", "why": "P140 p.20 table interleaved; split by column position." },
+      { "field": "spec_groups 'OPC UA server'", "text": "Condensed summary", "why": "Summarized from P140 p.22." },
+      { "field": "spec_groups 'Battery' '(included)'", "text": "CJ1W-BAT01 included", "why": "P140 p.4 lists battery among accessories supplied with the CPU Unit." },
+      { "field": "spec_groups grouping and labels", "text": "Group titles", "why": "Grouping chosen by editor." },
+      { "field": "spec_groups symbols lost in PDF text extraction", "text": "×, µs, °C, □ (P140 uses @ as wildcard)", "why": "pdftotext dropped these symbols; restored by editor; @ wildcard written as □ to match house style." }
+    ],
+    "conflicts": [
+      { "item": "Dimensions order", "detail": "P140 p.19 gives 'height×depth×width 90 mm × 90 mm × 90 mm' for all NJ CPU Units; same value in any order." },
+      { "item": "NJ501-R programming", "detail": "NJ501-R datasheet p.1 says 'eV+ Scripting'; P140 p.24 says 'V+ (NJ501-R@@@)'. Used P140 wording." }
+    ],
+    "needs_manual_download": [
+      { "url": "https://www.fa.omron.co.jp/data_pdf/cat/nj-series_p140-e1_6_12_csm1067136.pdf", "why": "403 Forbidden; same catalog (P140) already read from files.omron.eu (P140-E1-28)." }
+    ],
+    "variants": {
+      "included": "NJ501-1500/1400/1300, NJ301-1200/1100, NJ101-1000/9000, NJ501-1520/1420/1320, NJ101-1020/9020, NJ501-1340, NJ501-4500/4400/4300/4310/4320, NJ501-R500/R520/R400/R420/R300/R320, NJ501-5300 (P140 p.3). All start with 'NJ501-', 'NJ301-' or 'NJ101-'.",
+      "excluded": "NJ-PA3001/NJ-PD3001 Power Supply Units (prefix 'NJ-'), CJ-series Units, CJ1W-BAT01, CJ1W-TER01, HMC-SD292/492 have other prefixes and are not matched.",
+      "discontinued": "No discontinuation notice for NJ CPU Units in P140-E1-28 (02/2026). P140 notes only that the CNC Operator software (for NJ501-5300) will not be available in EU member states after the European Cyber Resilience Act takes effect (December 2027)."
+    },
+    "website_category": "Machine Automation Controller"
+  }
+}
