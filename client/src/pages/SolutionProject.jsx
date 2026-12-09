@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { useLanguage } from "../i18n/LanguageContext.jsx";
 import HeroBgMedia from "../components/HeroBgMedia.jsx";
-import Reveal from "../components/Reveal.jsx";
+import HomeClosing from "../components/HomeClosing.jsx";
 import SectionLabel from "../components/SectionLabel.jsx";
 import ProjectCards from "../components/SolutionProjects.jsx";
 import { discussHref } from "./AutomationSolution.jsx";
@@ -34,23 +34,37 @@ export default function SolutionProject() {
 
   const solutionName = (lang === "th" && row.name_th) || row.name;
   const others = projects.filter((p) => p.id !== project.id);
+  // the project's photo, else its solution's card photo
+  const heroImage = project.image || row.image_url || "";
 
   return (
     <>
-      <section className={`hero hero--compact hero--centered${project.image ? " hero--has-bg" : ""}`}>
-        {project.image && (
+      <section className={`hero hero--compact hero--brand sol-hero${heroImage ? " hero--has-bg" : ""}`}>
+        {heroImage && (
           <>
-            <HeroBgMedia src={project.image} />
+            <HeroBgMedia src={heroImage} />
             <div className="hero__bg-scrim" aria-hidden="true" />
           </>
         )}
         <div className="hero__grid-overlay" aria-hidden="true" />
-        <div className="container hero__content">
-          <Link to={`${solutionUrl}#projects`} className="hero__meta">
-            {solutionName}
-          </Link>
-          <h1>{project.title}</h1>
-          {project.client && <p className="hero__sub">{project.client}</p>}
+        <div className="container hero__content hero-brand">
+          <div className="hero-brand__text">
+            <Link to={`${solutionUrl}#projects`} className="hero__meta">
+              {solutionName}
+            </Link>
+            <h1>
+              <span className="hero-brand__title">{project.title}</span>
+            </h1>
+            {project.client && <p className="hero__sub">{project.client}</p>}
+            <div className="hero__actions">
+              <Link to={discussHref(solutionName)} className="btn btn-primary">
+                {t("automationSolution.discuss")} <span className="btn-arrow">→</span>
+              </Link>
+              <Link to={solutionUrl} className="btn btn-light">
+                {solutionName}
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -77,20 +91,15 @@ export default function SolutionProject() {
         </section>
       )}
 
-      <section className="cta-band history-cta">
-        <Reveal className="container cta-band__wrap">
-          <h2>{t("automationSolution.ctaTitle")}</h2>
-          <p className="history-cta__sub">{t("automationSolution.ctaSub")}</p>
-          <div className="history-cta__actions">
-            <Link to={discussHref(solutionName)} className="btn btn-primary">
-              {t("automationSolution.discuss")} <span className="btn-arrow">→</span>
-            </Link>
-            <Link to={solutionUrl} className="btn">
-              {solutionName}
-            </Link>
-          </div>
-        </Reveal>
-      </section>
+      <HomeClosing
+        id="sol-closing-title"
+        title={t("automationSolution.ctaTitle")}
+        labels={{ sub: t("automationSolution.ctaSub") }}
+        actions={[
+          { to: discussHref(solutionName), label: t("automationSolution.discuss"), primary: true },
+          { to: solutionUrl, label: solutionName },
+        ]}
+      />
     </>
   );
 }

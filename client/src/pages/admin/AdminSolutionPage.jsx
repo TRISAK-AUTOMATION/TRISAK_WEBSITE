@@ -188,6 +188,9 @@ export default function AdminSolutionPage() {
     }
   };
 
+  // as on the public page: the page photo, else this solution's card photo
+  const previewImage = detail.image || rows.find((r) => String(r.id) === id)?.image_url || "";
+
   return (
     <div className="sol-admin">
       <AdminBreadcrumb
@@ -224,15 +227,16 @@ export default function AdminSolutionPage() {
 
       <div className="home-admin__page">
         {/* HERO */}
-        <section className={`hero hero--compact hero--centered${detail.image ? " hero--has-bg" : ""}`}>
-          {detail.image && (
+        <section className={`hero hero--compact hero--brand sol-hero${previewImage ? " hero--has-bg" : ""}`}>
+          {previewImage && (
             <>
-              <HeroBgMedia src={detail.image} />
+              <HeroBgMedia src={previewImage} />
               <div className="hero__bg-scrim" aria-hidden="true" />
             </>
           )}
           <div className="hero__grid-overlay" aria-hidden="true" />
-          <div className="container hero__content">
+          <div className="container hero__content hero-brand">
+            <div className="hero-brand__text">
             <span className="hero__meta">{t.heroTitle}</span>
             <h1>
               <InlineInput
@@ -252,11 +256,12 @@ export default function AdminSolutionPage() {
                 {...bind(detail, "tagline", (th ? form.summaryTh : form.summary) || form.summary || "คำโปรยใต้ชื่อ", setD)}
               />
             </p>
+            </div>
           </div>
         </section>
         {!th && !form.name.trim() && <p className="contact-admin__hint sol-admin__required">* จำเป็นต้องมีชื่อภาษาอังกฤษ</p>}
         <div className="panel home-admin__hero-bg">
-          <span className="admin-edit-sidebar__label">ภาพหรือวิดีโอพื้นหลัง (ไม่บังคับ — ใช้ร่วมกันทั้งสองภาษา)</span>
+          <span className="admin-edit-sidebar__label">ภาพหรือวิดีโอพื้นหลัง (ไม่บังคับ — ใช้ร่วมกันทั้งสองภาษา ถ้าไม่ใส่จะใช้รูปการ์ดของ Solution นี้)</span>
           <ImageUploadField accept="image/*,video/mp4" maxSizeMB={10} value={detail.image} onChange={(url) => setD({ image: url })} />
         </div>
 
@@ -371,6 +376,10 @@ export default function AdminSolutionPage() {
                         <span className="sol-work__client">
                           <InlineInput {...bind(p, "client", "ลูกค้า / อุตสาหกรรม (ไม่บังคับ)", edit)} />
                         </span>
+                        <p className="contact-admin__hint sol-admin__privacy">
+                          ใส่ชื่อบริษัทเฉพาะเมื่อลูกค้าอนุญาตเป็นลายลักษณ์อักษรแล้ว ไม่อย่างนั้นใส่ประเภทอุตสาหกรรมแทน เช่น
+                          "โรงงานชิ้นส่วนยานยนต์" — และเลือกรูปที่ไม่มีโลโก้ลูกค้า หน้าคน หรือข้อมูลบนหน้าจอ
+                        </p>
                         <h3 className="sol-work__title">
                           <InlineInput multiline rows={2} {...bind(p, "title", "ชื่องาน (จำเป็น)", edit)} />
                         </h3>

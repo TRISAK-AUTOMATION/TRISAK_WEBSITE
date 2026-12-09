@@ -1,9 +1,11 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import Breadcrumb from "../../components/Breadcrumb.jsx";
 import FilterableProductListing from "../../components/FilterableProductListing.jsx";
 import { useLanguage } from "../../i18n/LanguageContext.jsx";
 import { buildListingUrl } from "../../utils/productFilterUrl.js";
+import HeroSlideshow from "../../components/HeroSlideshow.jsx";
+import { api } from "../../api/client.js";
 
 // Per-category cap on the unfiltered listing (override with ?limit=, 1–24).
 const DEFAULT_PER_CATEGORY = 4;
@@ -37,6 +39,22 @@ export default function ProductListingPage() {
   const [searchParams] = useSearchParams();
   const limit = resolveLimit(searchParams.get("limit"));
   const [selection, setSelection] = useState(null); // live filter state reported by the listing
+  // the Products page's hero photos, so every products page opens the same way
+  const [heroImages, setHeroImages] = useState([]);
+  useEffect(() => {
+    let alive = true;
+    api
+      .getProductsPageContent()
+      .then((c) => {
+        if (!alive) return;
+        const list = Array.isArray(c?.hero_bg_images) && c.hero_bg_images.length ? c.hero_bg_images : c?.hero_bg_image ? [c.hero_bg_image] : [];
+        setHeroImages(list);
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, []);
 
   // No brand, category or search in the URL → the plain "latest products" listing.
   const unfiltered = !brandSlug && !["brand", "category", "q"].some((key) => searchParams.get(key));
@@ -79,27 +97,39 @@ export default function ProductListingPage() {
 
   return (
     <>
-      <section className="hero hero--compact">
+      <section className={`hero hero--compact hero--brand listing-hero${heroImages.length ? " hero--has-bg" : ""}`}>
+        {heroImages.length > 0 && (
+          <>
+            <HeroSlideshow images={heroImages} />
+            <div className="hero__bg-scrim" aria-hidden="true" />
+          </>
+        )}
         <div className="hero__grid-overlay" aria-hidden="true" />
-        <div className="container hero__content">
-          <Breadcrumb items={trail} />
-          {unfiltered ? (
-            <>
-              <span className="hero__meta">{t("products.heroMeta")}</span>
-              <h1>{t("products.latestPageTitle")}</h1>
-              <p className="hero__sub">{t("products.latestPageSub")}</p>
-            </>
-          ) : (
-            <>
-              {activeBrand && <span className="hero__meta">{activeBrand.name}</span>}
-              <h1>{selection ? title : "…"}</h1>
-            </>
-          )}
+        <div className="container hero__content hero-brand">
+          <div className="hero-brand__text">
+            {unfiltered ? (
+              <>
+                <span className="hero__meta">{t("products.heroMeta")}</span>
+                <h1>
+                  <span className="hero-brand__title">{t("products.latestPageTitle")}</span>
+                </h1>
+                <p className="hero__sub">{t("products.latestPageSub")}</p>
+              </>
+            ) : (
+              <>
+                <span className="hero__meta">{activeBrand ? activeBrand.name : t("products.heroMeta")}</span>
+                <h1>
+                  <span className="hero-brand__title">{selection ? title : "…"}</span>
+                </h1>
+              </>
+            )}
+          </div>
         </div>
       </section>
 
       <section className="section product-listing-section">
         <div className="container">
+          <Breadcrumb items={trail} />
           <FilterableProductListing perCategoryLimit={limit} onSelectionChange={setSelection} />
         </div>
       </section>
