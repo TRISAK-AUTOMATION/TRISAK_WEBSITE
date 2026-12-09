@@ -569,3 +569,7 @@ Measuring and controlling",เอกสารไม่มีรายการ�
 2026-12-09,MP2310 Series,mp2310-series,ข้อมูลขาด,category_id,Motion Controllers (95),ไม่มีหมวด MP2000 จึงใช้หมวดที่มีอยู่,-,ยังไม่ตรวจ
 2026-12-09,MP2310 Series,mp2310-series,เลิกผลิต,is_legacy,false,ไม่พบเอกสารว่าเลิกผลิต แต่ yaskawa.com ไม่มีหน้า MP2310 (มีแค่ MP2310iec ที่เป็น legacy) ควรเช็กสถานะ,https://www.yaskawa.com/products/motion/machine-controllers/mp-series,ยังไม่ตรวจ
 2026-12-09,MP2310 Series,mp2310-series,รูป,image_url / highlights.image,,ยังไม่มีรูป,-,ยังไม่ตรวจ
+2026-12-09,MP2100 Series,mp2100-series,ข้อมูลขาด,category_id,PLC & Controllers > PLC > Motion Controller (68),ย้ายจาก Motion Controllers (95) ตามที่ผู้ใช้สั่ง แถว category_id เดิมของ series นี้ล้าสมัยแล้ว,-,ยังไม่ตรวจ
+2026-12-09,MP2300 Series,mp2300-series,ข้อมูลขาด,category_id,PLC & Controllers > PLC > Motion Controller (68),ย้ายจาก Motion Controllers (95) ตามที่ผู้ใช้สั่ง แถว category_id เดิมของ series นี้ล้าสมัยแล้ว,-,ยังไม่ตรวจ
+2026-12-09,MP2200 Series,mp2200-series,ข้อมูลขาด,category_id,PLC & Controllers > PLC > Motion Controller (68),ย้ายจาก Motion Controllers (95) ตามที่ผู้ใช้สั่ง แถว category_id เดิมของ series นี้ล้าสมัยแล้ว,-,ยังไม่ตรวจ
+2026-12-09,MP2310 Series,mp2310-series,ข้อมูลขาด,category_id,PLC & Controllers > PLC > Motion Controller (68),ย้ายจาก Motion Controllers (95) ตามที่ผู้ใช้สั่ง แถว category_id เดิมของ series นี้ล้าสมัยแล้ว,-,ยังไม่ตรวจ
