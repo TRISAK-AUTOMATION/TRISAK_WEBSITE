@@ -70,7 +70,7 @@ export default function GuideOverview() {
 
   return (
     <>
-      <section className={`hero hero--compact hero--products guide-hero ${heroImages.length ? "hero--has-bg" : ""}`}>
+      <section className={`hero hero--compact hero--products hero--brand guide-hero${heroImages.length ? " hero--has-bg" : ""}`}>
         {heroImages.length > 0 && (
           <>
             <HeroSlideshow images={heroImages} />
@@ -78,10 +78,14 @@ export default function GuideOverview() {
           </>
         )}
         <div className="hero__grid-overlay" aria-hidden="true" />
-        <div className="container hero__content">
-          <span className="hero__meta">{t("guide.heroMeta")}</span>
-          <h1>{focus ? typeName(focus, lang) : t("guide.heroTitle")}</h1>
-          <p className="hero__sub">{focus ? tx(focus, "summary", lang, "summary_en") : t("guide.heroSub")}</p>
+        <div className="container hero__content hero-brand">
+          <div className="hero-brand__text">
+            <span className="hero__meta">{t("guide.heroMeta")}</span>
+            <h1>
+              <span className="hero-brand__title">{focus ? typeName(focus, lang) : t("guide.heroTitle")}</span>
+            </h1>
+            <p className="hero__sub">{focus ? tx(focus, "summary", lang, "summary_en") : t("guide.heroSub")}</p>
+          </div>
         </div>
       </section>
 

@@ -67,7 +67,7 @@ export default function ProductLanding({ page }) {
 
   return (
     <>
-      <section className={`hero hero--compact hero--products guide-hero ${heroImages.length ? "hero--has-bg" : ""}`}>
+      <section className={`hero hero--compact hero--products hero--brand guide-hero${heroImages.length ? " hero--has-bg" : ""}`}>
         {heroImages.length > 0 && (
           <>
             <HeroSlideshow images={heroImages} />
@@ -75,15 +75,19 @@ export default function ProductLanding({ page }) {
           </>
         )}
         <div className="hero__grid-overlay" aria-hidden="true" />
-        <div className="container hero__content">
-          <span className="hero__meta">{L(p.meta)}</span>
-          <h1>{title}</h1>
-          <p className="hero__sub">{L(p.tagline)}</p>
-          {p.intro && <p className="landing-hero__intro">{L(p.intro)}</p>}
-          <div className="hero__actions">
-            <Link to={quoteHref(p.quoteTopic)} className="btn btn-primary">
-              {L(UI.quote)} <span className="btn-arrow">→</span>
-            </Link>
+        <div className="container hero__content hero-brand">
+          <div className="hero-brand__text">
+            <span className="hero__meta">{L(p.meta)}</span>
+            <h1>
+              <span className="hero-brand__title">{title}</span>
+            </h1>
+            <p className="hero__sub">{L(p.tagline)}</p>
+            {p.intro && <p className="landing-hero__intro">{L(p.intro)}</p>}
+            <div className="hero__actions">
+              <Link to={quoteHref(p.quoteTopic)} className="btn btn-primary">
+                {L(UI.quote)} <span className="btn-arrow">→</span>
+              </Link>
+            </div>
           </div>
         </div>
       </section>

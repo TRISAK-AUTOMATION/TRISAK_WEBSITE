@@ -10892,3 +10892,225 @@ a.brand-card__chip:focus-visible {
 .hero-brand__accent {
   text-wrap: balance;
 }
+
+/* =========================================================
+   Solution page (/automation-solution/:slug): brand hero with the
+   solution's photo; the solutions switcher sits in the hero's bottom row.
+   ========================================================= */
+.sol-hero .hero__meta {
+  text-decoration: none;
+}
+.hero--has-bg.sol-hero .hero__meta {
+  color: rgba(255, 255, 255, 0.85);
+}
+/* the solution photos are bright at the top: keep the menu readable */
+.hero--has-bg.sol-hero .hero__bg-scrim {
+  background:
+    linear-gradient(180deg, rgba(8, 12, 30, 0.55) 0, rgba(8, 12, 30, 0) 140px),
+    linear-gradient(90deg, rgba(8, 12, 30, 0.72) 0%, rgba(8, 12, 30, 0.4) 55%, rgba(8, 12, 30, 0.15) 100%),
+    linear-gradient(180deg, rgba(10, 14, 32, 0.45) 0%, rgba(10, 14, 32, 0.6) 55%, rgba(10, 14, 32, 0.85) 100%);
+}
+.sol-hero .hero__meta:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.hero--has-bg.sol-hero .btn-light {
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.6);
+  color: #ffffff;
+}
+.hero--has-bg.sol-hero .btn-light:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: var(--accent-signal);
+}
+.sol-hero__tabs {
+  display: block;
+  padding-top: 18px;
+}
+.sol-hero__tabs-inner {
+  position: relative; /* offsetParent for the active-tab auto-scroll */
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.sol-hero__tabs-inner::-webkit-scrollbar {
+  display: none;
+}
+.sol-hero__tab {
+  flex: none;
+  padding: 9px 18px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  color: rgba(255, 255, 255, 0.78);
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.sol-hero__tab:hover,
+.sol-hero__tab:focus-visible {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.4);
+}
+.sol-hero__tab.is-active {
+  background: #ffffff;
+  color: var(--accent-signal);
+}
+/* no photo: light hero */
+.sol-hero:not(.hero--has-bg) .sol-hero__tab {
+  color: #3d4566;
+}
+.sol-hero:not(.hero--has-bg) .sol-hero__tab:hover {
+  border-color: var(--line-strong);
+}
+.sol-hero:not(.hero--has-bg) .sol-hero__tab.is-active {
+  background: var(--accent-signal);
+  color: var(--on-accent);
+}
+
+/* services: a quiet "01 / 04" over each title */
+.sol-svc__titles {
+  display: grid;
+  gap: 2px;
+}
+.sol-svc__num {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--accent-signal);
+  opacity: 0.75;
+}
+
+/* benefits: white cards with the icon in a tinted square */
+.sol-gains__list {
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 16px;
+}
+.sol-gains__list li,
+.sol-gains__list li:first-child {
+  padding: 22px 20px 24px;
+  border: 1px solid rgba(13, 41, 151, 0.08);
+  border-radius: calc(var(--radius) * 1.5);
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(11, 27, 63, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.sol-gains__list li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px -12px rgba(11, 27, 63, 0.18);
+}
+.sol-gains__icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius);
+  background: var(--accent-signal-dim);
+}
+.sol-gains__list .sol-gains__icon .why__icon {
+  width: 24px;
+  height: 24px;
+}
+@media (max-width: 960px) {
+  .sol-gains__list {
+    row-gap: 16px;
+  }
+}
+@media (max-width: 600px) {
+  .sol-gains__list li,
+  .sol-gains__list li:first-child {
+    padding: 18px 16px 20px;
+  }
+}
+
+/* Solution page: the way of working, the Automation Solution strip on mist */
+.sol-process {
+  --as-navy: #0b1b3f;
+  --as-blue: #1a4fe0;
+  background: #f5f8fe;
+}
+.sol-process .as-hero__steps {
+  margin-top: 8px;
+}
+
+/* product listing: the breadcrumb now opens the listing, under the hero */
+.product-listing-section > .container > .breadcrumb,
+.product-listing-section > .container > nav:first-child {
+  margin-bottom: 20px;
+}
+
+/* Servo / Inverter: the intro follows the sub directly (the sub has no bottom margin here) */
+.guide-hero .landing-hero__intro {
+  margin: 12px 0 0;
+}
+.guide-hero .landing-hero__intro + .hero__actions,
+.guide-hero .hero__sub + .hero__actions {
+  margin-top: 24px;
+}
+
+/* admin: project privacy note */
+.sol-admin__privacy {
+  margin: 6px 0 10px;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+/* Solution page benefits: heading and a line on the left, compact cards on
+   the right (icon beside the text), so 3 or 5 outcomes fill the row the same */
+.sol-gains {
+  padding-block: clamp(48px, 6vw, 80px);
+}
+.sol-gains__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: clamp(28px, 5vw, 72px);
+  align-items: start;
+}
+.sol-gains__grid .section-head {
+  margin-bottom: 0;
+}
+.sol-gains__grid .section-head .lede {
+  max-width: 32ch;
+}
+.sol-gains__grid .sol-gains__list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.sol-gains__grid .sol-gains__list li,
+.sol-gains__grid .sol-gains__list li:first-child {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 18px 20px;
+}
+.sol-gains__grid .sol-gains__icon {
+  flex: none;
+  width: 44px;
+  height: 44px;
+}
+.sol-gains__grid .sol-gains__text {
+  align-self: center;
+}
+/* an odd last card spans the row instead of leaving a hole */
+.sol-gains__grid .sol-gains__list li:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+@media (max-width: 960px) {
+  .sol-gains__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+}
+@media (max-width: 600px) {
+  .sol-gains__grid .sol-gains__list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.sol-gains__grid .section-head .lede {
+  font-size: 17px;
+  max-width: 36ch;
+}

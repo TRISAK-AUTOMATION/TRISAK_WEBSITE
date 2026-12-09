@@ -2,11 +2,11 @@ import { useEffect, useRef, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { useLanguage } from "../i18n/LanguageContext.jsx";
 import HeroBgMedia from "../components/HeroBgMedia.jsx";
-import Reveal from "../components/Reveal.jsx";
+import HomeClosing from "../components/HomeClosing.jsx";
 import SectionLabel from "../components/SectionLabel.jsx";
 import ContactIcon from "../components/contactIcons.jsx";
 import { Icon } from "../components/WhyTrisak.jsx";
-import { discussHref } from "./AutomationSolution.jsx";
+import { discussHref, parseProcessSteps, STEP_ICONS } from "./AutomationSolution.jsx";
 import { api } from "../api/client.js";
 import { builtInSolutionDetail, localizeSolutionDetail } from "../utils/solutionDetail.js";
 import ProjectCards from "../components/SolutionProjects.jsx";
@@ -60,13 +60,20 @@ export default function SolutionPage() {
       .getSolutions()
       .then((rows) => setDbSolutions(rows && rows.length ? rows : null))
       .catch(() => setDbSolutions(null));
+    // the way of working, as on the Automation Solution page
+    api
+      .getAutomationSolutionContent()
+      .then(setAsContent)
+      .catch(() => setAsContent(null));
   }, []);
+  const [asContent, setAsContent] = useState(null);
   const solutions = dbSolutions
     ? dbSolutions.map((r) => ({
         slug: r.slug,
         name: (lang === "th" && r.name_th) || r.name,
         summary: (lang === "th" && r.summary_th) || r.summary,
         detail: r.detail,
+        image: r.image_url,
       }))
     : t("automationSolution.solutions");
   const solution = solutions.find((s) => s.slug === slug);
@@ -83,41 +90,68 @@ export default function SolutionPage() {
   }, [slug, dbSolutions]);
   // a slug only the DB knows is not in the built-in list: wait for the DB
   if (!solution) return dbSolutions === undefined ? null : <Navigate to={SOLUTIONS_URL} replace />;
+  // the page's own photo, else the solution's card photo (as on the overview)
+  const heroImage = detail?.image || solution.image || "";
+  const pad = (v) => String(v).padStart(2, "0");
+  const otherLang = lang === "th" ? "en" : "th";
+  const dbSteps = parseProcessSteps(asContent?.process_steps);
+  const process = dbSteps.length
+    ? dbSteps.map((step) => ({
+        icon: step.icon,
+        label: step[`label_${lang}`] || step[`label_${otherLang}`] || "",
+        desc: step[`desc_${lang}`] || step[`desc_${otherLang}`] || "",
+        image: step.image || "",
+      }))
+    : t("automationSolution.process").map((step, i) => ({ ...step, icon: STEP_ICONS[i] }));
+  const asText = (field, fallback) => asContent?.[`${field}_${lang}`] || fallback;
 
   return (
     <>
-      <section className={`hero hero--compact hero--centered ${detail?.image ? "hero--has-bg" : ""}`}>
-        {detail?.image && (
+      <section className={`hero hero--compact hero--brand sol-hero${heroImage ? " hero--has-bg" : ""}`}>
+        {heroImage && (
           <>
-            <HeroBgMedia src={detail.image} />
+            <HeroBgMedia src={heroImage} />
             <div className="hero__bg-scrim" aria-hidden="true" />
           </>
         )}
         <div className="hero__grid-overlay" aria-hidden="true" />
-        <div className="container hero__content">
-          <Link to={SOLUTIONS_URL} className="hero__meta">
-            {t("automationSolution.heroTitle")}
-          </Link>
-          <h1>{solution.name}</h1>
-          <p className="hero__sub">{detail?.tagline || solution.summary}</p>
+        <div className="container hero__content hero-brand">
+          <div className="hero-brand__text">
+            <Link to={SOLUTIONS_URL} className="hero__meta">
+              {t("automationSolution.heroTitle")}
+            </Link>
+            <h1>
+              <span className="hero-brand__title">{solution.name}</span>
+            </h1>
+            <p className="hero__sub">{detail?.tagline || solution.summary}</p>
+            <div className="hero__actions">
+              <Link to={discussHref(solution.name)} className="btn btn-primary">
+                {t("automationSolution.discuss")} <span className="btn-arrow">→</span>
+              </Link>
+              {services.length > 0 && (
+                <Link to="#svc-0" className="btn btn-light">
+                  {t("automationSolution.detailServices")} <span className="btn-arrow">↓</span>
+                </Link>
+              )}
+            </div>
+          </div>
+          {/* switch between the solutions without going back to the overview */}
+          <nav className="hero-brand__row sol-hero__tabs" aria-label={t("automationSolution.navLabel")}>
+            <div className="sol-hero__tabs-inner" ref={tabsRef}>
+              {solutions.map((s) => (
+                <Link
+                  key={s.slug}
+                  to={`${SOLUTIONS_URL}/${s.slug}`}
+                  className={`sol-hero__tab${s.slug === slug ? " is-active" : ""}`}
+                  aria-current={s.slug === slug ? "page" : undefined}
+                >
+                  {s.name}
+                </Link>
+              ))}
+            </div>
+          </nav>
         </div>
       </section>
-
-      {/* switch between the solutions without going back to the overview */}
-      <nav className="sol-nav sol-nav--static" aria-label={t("automationSolution.navLabel")}>
-        <div className="container sol-nav__inner" ref={tabsRef}>
-          {solutions.map((s) => (
-            <Link
-              key={s.slug}
-              to={`${SOLUTIONS_URL}/${s.slug}`}
-              className={`sol-nav__chip${s.slug === slug ? " is-active" : ""}`}
-              aria-current={s.slug === slug ? "page" : undefined}
-            >
-              {s.name}
-            </Link>
-          ))}
-        </div>
-      </nav>
 
       {detail && (
         <>
@@ -163,7 +197,12 @@ export default function SolutionPage() {
                       <span className="sol-svc__icon">
                         <Icon name={svc.icon} />
                       </span>
-                      <h3>{svc.title}</h3>
+                      <span className="sol-svc__titles">
+                        <span className="sol-svc__num">
+                          {pad(i + 1)} / {pad(services.length)}
+                        </span>
+                        <h3>{svc.title}</h3>
+                      </span>
                     </header>
                     <ul className={`sol-svc__list${svc.items.length > 3 ? " sol-svc__list--2col" : ""}`}>
                       {svc.items.map((item, n) => (
@@ -181,6 +220,36 @@ export default function SolutionPage() {
             </div>
           </section>
 
+          {/* how a project runs, start to finish */}
+          {process.length > 0 && (
+            <section className="section sol-process">
+              <div className="container">
+                <SectionLabel
+                  eyebrow={asText("process_eyebrow", t("automationSolution.processEyebrow"))}
+                  title={asText("process_title", t("automationSolution.processTitle"))}
+                />
+                <ol className="as-hero__steps" style={{ "--n": process.length }}>
+                  {process.map((step, i) => (
+                    <li className="as-step" key={i} style={{ "--i": i }}>
+                      <div className={`as-step__visual${step.image ? "" : " as-step__visual--icon"}`}>
+                        {step.image ? (
+                          <img src={step.image} alt="" loading="lazy" decoding="async" />
+                        ) : (
+                          <Icon name={step.icon || "check"} />
+                        )}
+                      </div>
+                      <h3 className="as-step__title">
+                        <span className="as-step__num">{i + 1}</span>
+                        {step.label}
+                      </h3>
+                      <p className="as-step__desc">{step.desc}</p>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            </section>
+          )}
+
           {projects.length > 0 && (
             <section className="section sol-work" id="projects">
               <div className="container">
@@ -191,12 +260,14 @@ export default function SolutionPage() {
           )}
 
           <section className="section sol-gains">
-            <div className="container">
-              <SectionLabel title={t("automationSolution.detailBenefits")} />
+            <div className="container sol-gains__grid">
+              <SectionLabel title={t("automationSolution.detailBenefits")} lede={t("automationSolution.detailBenefitsLede")} />
               <ul className="sol-gains__list">
                 {detail.benefits.map((b, i) => (
                   <li key={i}>
-                    <Icon name={b.icon} />
+                    <span className="sol-gains__icon">
+                      <Icon name={b.icon} />
+                    </span>
                     <span className="sol-gains__text">
                       {b.text}
                       {b.desc && <small>{b.desc}</small>}
@@ -209,20 +280,15 @@ export default function SolutionPage() {
         </>
       )}
 
-      <section className="cta-band history-cta">
-        <Reveal className="container cta-band__wrap">
-          <h2>{t("automationSolution.ctaTitle")}</h2>
-          <p className="history-cta__sub">{t("automationSolution.ctaSub")}</p>
-          <div className="history-cta__actions">
-            <Link to={discussHref(solution.name)} className="btn btn-primary">
-              {t("automationSolution.discuss")} <span className="btn-arrow">→</span>
-            </Link>
-            <Link to={SOLUTIONS_URL} className="btn">
-              {t("automationSolution.heroTitle")}
-            </Link>
-          </div>
-        </Reveal>
-      </section>
+      <HomeClosing
+        id="sol-closing-title"
+        title={t("automationSolution.ctaTitle")}
+        labels={{ sub: t("automationSolution.ctaSub") }}
+        actions={[
+          { to: discussHref(solution.name), label: t("automationSolution.discuss"), primary: true },
+          { to: projects.length ? "#projects" : SOLUTIONS_URL, label: projects.length ? t("automationSolution.ctaWork") : t("automationSolution.heroTitle") },
+        ]}
+      />
     </>
   );
 }
