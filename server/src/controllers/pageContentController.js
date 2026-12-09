@@ -361,11 +361,13 @@ const CAREER_PAGE_FIELDS = [
   "hero_sub_en", "hero_sub_th",
   "hero_bg_image",
   "apply_steps",
+  "why_images",
   "hr_name_en", "hr_name_th",
   "hr_phone", "hr_email", "hr_line_id",
 ];
 
 const MAX_APPLY_STEPS = 20;
+const MAX_WHY_IMAGES = 8;
 
 export async function getCareerPageContent(req, res) {
   try {
@@ -387,6 +389,9 @@ export async function updateCareerPageContent(req, res) {
       .slice(0, MAX_APPLY_STEPS);
     body.apply_steps = JSON.stringify(steps);
     body.hero_bg_image = cleanHeroBg(body.hero_bg_image);
+    // "Why join" card photos: one per card, in order ("" = no photo)
+    const why = Array.isArray(body.why_images) ? body.why_images : [];
+    body.why_images = JSON.stringify(why.slice(0, MAX_WHY_IMAGES).map((u) => cleanHeroBg(u) || ""));
     const row = await upsertSingleton("career_page_content", CAREER_PAGE_FIELDS, body);
     logActivity("career_page_updated", "อัปเดตวิธีการสมัครและข้อมูลติดต่อหน้าร่วมงานกับเรา");
     res.json(row);

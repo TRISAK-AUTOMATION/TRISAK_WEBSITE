@@ -6,6 +6,7 @@ import ApplyJobModal from "../components/ApplyJobModal.jsx";
 import HeroBgMedia from "../components/HeroBgMedia.jsx";
 import Reveal from "../components/Reveal.jsx";
 import ContactIcon from "../components/contactIcons.jsx";
+import HomeClosing from "../components/HomeClosing.jsx";
 import { Icon as LineIcon } from "../components/WhyTrisak.jsx";
 
 const PinIcon = () => (
@@ -29,6 +30,24 @@ const ClockIcon = () => (
     <path d="M12 7v5l3 2" />
   </svg>
 );
+
+// an icon for a welfare item, picked from words in its text (the items are
+// free text typed on each job); anything else gets a tick
+const PERK_ICONS = [
+  [/ประกัน|insurance|social security|health/i, "shield"],
+  [/โบนัส|bonus|incentive|commission/i, "award"],
+  [/เงินเดือน|salary|raise|pay/i, "chart"],
+  [/กาแฟ|ไมโล|เครื่องดื่ม|น้ำดื่ม|อาหาร|coffee|drink|snack|meal|lunch/i, "leaf"],
+  [/เสื้อ|ยูนิฟอร์ม|uniform|shirt/i, "team"],
+  [/อบรม|ฝึก|training|course|learn/i, "graduation"],
+  [/วันหยุด|ลา|holiday|leave|vacation/i, "calendar"],
+  [/ท่องเที่ยว|สัมมนา|outing|trip|party/i, "globe"],
+  [/รถ|เดินทาง|transport|travel|fuel/i, "truck"],
+];
+const perkIcon = (text) => PERK_ICONS.find(([re]) => re.test(text))?.[1] || "check";
+
+// a résumé sent without a position (the server files it as a general application)
+const GENERAL_APPLICATION = { id: "general" };
 
 const CheckIcon = () => (
   <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
@@ -104,7 +123,6 @@ export default function Career() {
   const [applyJob, setApplyJob] = useState(null); // job the popup is open for
   const [pageContent, setPageContent] = useState(null);
   const [founded, setFounded] = useState(null);
-  const [brands, setBrands] = useState([]);
   const [detailInView, setDetailInView] = useState(false);
 
   useEffect(() => {
@@ -112,10 +130,6 @@ export default function Career() {
       .getCareerJobs()
       .then((list) => setCareerJobs(Array.isArray(list) ? list : []))
       .catch(() => setCareerJobs([]));
-    api
-      .getBrands()
-      .then((list) => setBrands(Array.isArray(list) ? list : []))
-      .catch(() => setBrands([]));
     api
       .getCareerPageContent()
       .then(setPageContent)
@@ -188,6 +202,8 @@ export default function Career() {
   // Company-wide welfare: every distinct benefit listed on any open position.
   const allBenefits = [...new Set(jobs.flatMap((job) => (job.benefits || []).map(tr)).filter(Boolean))];
   const years = founded ? new Date().getFullYear() - founded : null;
+  // photos on the "Why join" cards (Admin > ตำแหน่งงาน > Hero), one per card
+  const whyImages = Array.isArray(pageContent?.why_images) ? pageContent.why_images : [];
   // "{years}" in a title needs the founding year; without it use titleNoYears.
   const reasons = t("career.whyReasons").map((r) => ({
     ...r,
@@ -239,36 +255,6 @@ export default function Career() {
             </div>
           )}
           </div>
-          {/* the brands our engineers work with, and a few figures */}
-          {(brands.some((b) => b.logo_url) || jobs.length > 0 || years) && (
-            <div className="hero-brand__row">
-              {brands.some((b) => b.logo_url) && (
-                <ul className="hero-brand__brands" aria-label={t("career.heroBrands")}>
-                  {brands
-                    .filter((b) => b.logo_url)
-                    .map((b) => (
-                      <li key={b.slug}>
-                        <img src={b.logo_url} alt={b.name} loading="lazy" />
-                      </li>
-                    ))}
-                </ul>
-              )}
-              <dl className="hero-brand__figures">
-                {jobs.length > 0 && (
-                  <div>
-                    <dt>{t("career.statOpen")}</dt>
-                    <dd>{jobs.length}</dd>
-                  </div>
-                )}
-                {years > 0 && (
-                  <div>
-                    <dt>{t("career.statYears")}</dt>
-                    <dd>{years}</dd>
-                  </div>
-                )}
-              </dl>
-            </div>
-          )}
         </div>
       </section>
 
@@ -278,7 +264,15 @@ export default function Career() {
           <SectionLabel title={t("career.whyTitle")} lede={t("career.whyLede")} />
           <ul className="career-why__list">
             {reasons.map((r, i) => (
-              <li className="career-why__item" key={r.title} style={{ "--i": i }}>
+              <li className={`career-why__item${whyImages[i] ? " has-photo" : ""}`} key={r.title} style={{ "--i": i }}>
+                {whyImages[i] && (
+                  <span className="career-why__photo">
+                    <img src={whyImages[i]} alt="" loading="lazy" decoding="async" />
+                  </span>
+                )}
+                <span className="career-why__num" aria-hidden="true">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
                 <span className="career-why__icon">
                   <LineIcon name={r.icon} />
                 </span>
@@ -289,15 +283,18 @@ export default function Career() {
           </ul>
           {allBenefits.length > 0 && (
             <div className="career-perks">
-              <h3 className="career-perks__title">
-                <span className="career-detail__section-icon">{sectionIcons.benefits}</span>
-                {t("career.perksTitle")}
-              </h3>
+              <div className="career-perks__head">
+                <span className="career-perks__badge">{sectionIcons.benefits}</span>
+                <h3 className="career-perks__title">{t("career.perksTitle")}</h3>
+                <p className="career-perks__lede">{t("career.perksLede")}</p>
+              </div>
               <ul className="career-perks__list">
-                {allBenefits.map((b) => (
-                  <li key={b}>
-                    <CheckIcon />
-                    {b}
+                {allBenefits.map((b, i) => (
+                  <li key={b} style={{ "--i": i }}>
+                    <span className="career-perks__icon">
+                      <LineIcon name={perkIcon(b)} />
+                    </span>
+                    <span>{b}</span>
                   </li>
                 ))}
               </ul>
@@ -515,6 +512,18 @@ export default function Career() {
         </div>
       </section>
 
+      {/* closing: no position that fits yet? leave a résumé with us */}
+      <HomeClosing
+        id="career-closing-title"
+        eyebrow={t("career.generalEyebrow")}
+        title={t("career.generalTitle")}
+        labels={{ sub: t("career.generalSub") }}
+        actions={[
+          { key: "general", label: t("career.generalApply"), primary: true, onClick: () => setApplyJob(GENERAL_APPLICATION) },
+          ...(jobs.length ? [{ to: "#open-positions", label: t("career.viewPositions") }] : []),
+        ]}
+      />
+
       {/* mobile: apply bar pinned to the bottom while reading a position */}
       {active && (
         <div className={`career-applybar ${detailInView && !applyJob ? "is-shown" : ""}`} aria-hidden={!detailInView}>
@@ -531,7 +540,12 @@ export default function Career() {
       )}
 
       {applyJob && (
-        <ApplyJobModal job={applyJob} jobTitle={tr(applyJob.title)} onClose={() => setApplyJob(null)} />
+        <ApplyJobModal
+          job={applyJob}
+          jobTitle={applyJob === GENERAL_APPLICATION ? t("career.generalJobTitle") : tr(applyJob.title)}
+          eyebrow={applyJob === GENERAL_APPLICATION ? t("career.generalEyebrow") : undefined}
+          onClose={() => setApplyJob(null)}
+        />
       )}
     </>
   );

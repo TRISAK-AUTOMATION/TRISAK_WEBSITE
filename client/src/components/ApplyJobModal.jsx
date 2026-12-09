@@ -19,7 +19,7 @@ const formatSize = (bytes) =>
  * Closes with Cancel / × / Esc (Esc and the backdrop are ignored once the
  * applicant has typed something, so an accidental click never loses the form).
  */
-export default function ApplyJobModal({ job, jobTitle, onClose }) {
+export default function ApplyJobModal({ job, jobTitle, eyebrow, onClose }) {
   const { t } = useLanguage();
   const [form, setForm] = useState(emptyForm);
   const [file, setFile] = useState(null);
@@ -148,7 +148,7 @@ export default function ApplyJobModal({ job, jobTitle, onClose }) {
         ) : (
           <form className="apply-modal__form" onSubmit={submit} noValidate>
             <header className="apply-modal__head">
-              <span className="apply-modal__eyebrow">{t("career.apply.title")}</span>
+              <span className="apply-modal__eyebrow">{eyebrow || t("career.apply.title")}</span>
               <h3 id="apply-modal-title" className="apply-modal__job">{jobTitle}</h3>
             </header>
 

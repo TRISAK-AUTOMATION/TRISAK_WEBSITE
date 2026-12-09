@@ -11114,3 +11114,283 @@ a.brand-card__chip:focus-visible {
   font-size: 17px;
   max-width: 36ch;
 }
+
+/* Contact hero: the call and LINE buttons share one width (the wider one's) */
+.hero .hero__actions.contact-hero__actions {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  width: max-content;
+  max-width: 100%;
+}
+.contact-hero__actions .btn {
+  justify-content: center;
+}
+@media (max-width: 420px) {
+  .hero .hero__actions.contact-hero__actions {
+    grid-auto-flow: row;
+    width: 100%;
+  }
+}
+
+/* =========================================================
+   Career "Why join": reasons as cards (number, tinted icon tile, lift on
+   hover with a blue rule drawing across the top), then the welfare as a
+   navy panel: title on the left, a tile per benefit on the right.
+   ========================================================= */
+.career-why__list {
+  gap: 16px;
+  border-top: 0;
+}
+.career-why__item,
+.career-why__item + .career-why__item {
+  position: relative;
+  overflow: hidden;
+  padding: 28px 24px 26px;
+  border: 1px solid var(--cp-line);
+  border-left: 1px solid var(--cp-line);
+  border-radius: calc(var(--radius) * 1.6);
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(11, 22, 64, 0.04);
+  transition: translate 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+}
+.career-why__item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent-signal), #4f7dff);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.career-why__item:hover {
+  translate: 0 -4px;
+  border-color: rgba(13, 41, 151, 0.22);
+  box-shadow: 0 22px 40px -24px rgba(11, 22, 64, 0.35);
+}
+.career-why__item:hover::before {
+  transform: scaleX(1);
+}
+.career-why__num {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  font-weight: 800;
+  line-height: 1;
+  color: rgba(13, 41, 151, 0.07);
+  pointer-events: none;
+}
+.career-why__icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: var(--accent-signal-dim);
+  color: var(--accent-signal);
+  box-shadow: none;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+.career-why__item:hover .career-why__icon {
+  background: var(--accent-signal);
+  color: var(--on-accent);
+}
+.career-why__item p {
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+@media (max-width: 1100px) {
+  .career-why__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .career-why__list {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .career-why__item,
+  .career-why__item + .career-why__item {
+    padding: 22px 20px;
+  }
+}
+
+/* welfare: navy panel */
+.career-perks {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: clamp(24px, 4vw, 56px);
+  align-items: center;
+  margin-top: 40px;
+  padding: clamp(28px, 3.5vw, 44px);
+  border: 0;
+  border-radius: calc(var(--radius) * 2);
+  background:
+    radial-gradient(ellipse 60% 90% at 100% 0%, rgba(90, 140, 255, 0.35), transparent 60%),
+    linear-gradient(120deg, #071a63 0%, #0c2ba0 55%, #1d4ed8 100%);
+  color: #ffffff;
+}
+/* faint grid, as on the other blue bands */
+.career-perks::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+  -webkit-mask-image: linear-gradient(90deg, transparent 20%, #000);
+  mask-image: linear-gradient(90deg, transparent 20%, #000);
+}
+.career-perks__badge {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 16px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+.career-perks__badge svg {
+  width: 24px;
+  height: 24px;
+}
+.career-perks__title {
+  display: block;
+  margin: 0;
+  font-size: clamp(1.3rem, 2vw, 1.6rem);
+  color: #ffffff;
+}
+.career-perks__lede {
+  margin: 8px 0 0;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.75);
+}
+.career-perks__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+.career-perks__list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.08);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #ffffff;
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+.career-perks__list li:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+.career-perks__icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #ffffff;
+  color: var(--accent-signal);
+}
+.career-perks__icon .why__icon {
+  width: 20px;
+  height: 20px;
+}
+@media (max-width: 900px) {
+  .career-perks {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .career-why .reveal .career-perks__list li {
+    opacity: 0;
+    translate: 0 12px;
+    transition: opacity 0.5s ease, translate 0.6s cubic-bezier(0.16, 1, 0.3, 1), background 0.25s ease, border-color 0.25s ease;
+    transition-delay: calc(0.5s + var(--i, 0) * 70ms), calc(0.5s + var(--i, 0) * 70ms), 0s, 0s;
+  }
+  .career-why .reveal.is-visible .career-perks__list li {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+/* Career "Why join" card with a photo: the photo fills the top (16:10), the
+   icon tile overlaps its lower edge; the number sits on the photo in white */
+.career-why__item.has-photo,
+.career-why__item + .career-why__item.has-photo {
+  padding-top: 0;
+}
+.career-why__item.has-photo {
+  display: flex;
+  flex-direction: column;
+}
+.career-why__photo {
+  display: block;
+  aspect-ratio: 16 / 10;
+  margin: 0 -24px;
+  overflow: hidden;
+  background: #e8efff;
+}
+.career-why__photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: scale 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.career-why__item.has-photo:hover .career-why__photo img {
+  scale: 1.06;
+}
+.career-why__item.has-photo .career-why__icon {
+  position: relative;
+  z-index: 1;
+  margin-top: -26px;
+  background: #ffffff;
+  box-shadow: 0 10px 22px -12px rgba(11, 22, 64, 0.45);
+}
+.career-why__item.has-photo .career-why__num {
+  z-index: 1;
+  color: rgba(255, 255, 255, 0.85);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+.career-why__item.has-photo::before {
+  z-index: 2;
+}
+@media (max-width: 600px) {
+  .career-why__photo {
+    margin: 0 -20px;
+  }
+}
+
+/* admin: one upload per card */
+.career-admin__why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 12px;
+}
+.career-admin__why-title {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #0b1640;
+}
