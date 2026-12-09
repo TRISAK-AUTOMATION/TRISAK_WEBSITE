@@ -1,0 +1,223 @@
+{
+  "name": "MP3000 Series",
+  "slug": "mp3000-series",
+  "tagline": "Machine controllers with MECHATROLINK-III, up to 256 axes and full compatibility with MP2000 series Optional Modules and programs.",
+  "tagline_th": "Machine Controller ที่ใช้ MECHATROLINK-III ควบคุมได้สูงสุด 256 แกน และใช้ Optional Module กับโปรแกรมของ MP2000 series ได้",
+  "description": "The MP3000 series is Yaskawa's machine controller family that succeeds the MP2000 series. It comprises the MP3100 PC board (PCI Express) controller, the MP3200 rack-type controller with CPU-201, CPU-202, CPU-203 and CPU-203F Units, and the MP3300 controller with CPU-301 and CPU-302 Modules on MBU-301 to MBU-304 Base Units. The CPU has a built-in MECHATROLINK-III interface (100 Mbps, communication cycle down to 125 µs) that controls 16 or 32 servo axes, and the system expands up to 256 axes with SVB-01 or SVC-01 Motion Modules or Expansion Racks. All MP2000 series Optional Modules can be used, and MP2000 series programs can be used as they are. Position, speed, torque and synchronous phase control can be switched online, and USB memory can be used for project backup/restore, data logging and register import/export. Programming is done with MPE720 Ver.7.",
+  "description_th": "MP3000 series คือกลุ่ม Machine Controller ของ Yaskawa ที่เป็นรุ่นสืบทอดของ MP2000 series ประกอบด้วย MP3100 แบบบอร์ดสำหรับคอมพิวเตอร์ (PCI Express), MP3200 แบบแร็กที่ใช้ CPU Unit รุ่น CPU-201, CPU-202, CPU-203 และ CPU-203F และ MP3300 ที่ใช้ CPU Module รุ่น CPU-301 และ CPU-302 ติดตั้งบน Base Unit รุ่น MBU-301 ถึง MBU-304 CPU มีพอร์ต MECHATROLINK-III ในตัว (100 Mbps รอบการสื่อสารต่ำสุด 125 µs) ควบคุมเซอร์โวได้ 16 หรือ 32 แกน และขยายได้สูงสุด 256 แกนด้วย Motion Module SVB-01 หรือ SVC-01 หรือแร็กขยาย ใช้ Optional Module ของ MP2000 series ได้ทั้งหมด และนำโปรแกรมของ MP2000 series มาใช้ได้ทันที สลับการควบคุมตำแหน่ง ความเร็ว แรงบิด และ synchronous phase ได้ขณะออนไลน์ ใช้ USB memory สำรอง/กู้คืนโปรเจกต์ เก็บ data logging และนำเข้า/ส่งออกข้อมูลรีจิสเตอร์ได้ เขียนโปรแกรมด้วย MPE720 Ver.7",
+  "key_specs": [
+    { "value": "256 axes", "label_en": "Max. controlled axes (with SVB-01/SVC-01 Modules or Expansion Racks)", "label_th": "จำนวนแกนสูงสุด (เมื่อใช้ SVB-01/SVC-01 Module หรือแร็กขยาย)" },
+    { "value": "32 axes", "label_en": "Built-in MECHATROLINK-III axes per CPU (32-axis models)", "label_th": "จำนวนแกนผ่าน MECHATROLINK-III ในตัวต่อ CPU (รุ่น 32 แกน)" },
+    { "value": "125 µs", "label_en": "Min. MECHATROLINK-III communication cycle (CPU-302, CPU-202, MP3100)", "label_th": "รอบการสื่อสาร MECHATROLINK-III ต่ำสุด (CPU-302, CPU-202, MP3100)" },
+    { "value": "31 MB", "label_en": "Max. user program memory", "label_th": "หน่วยความจำโปรแกรมผู้ใช้สูงสุด" }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Faster CPU and larger program capacity",
+      "title_th": "CPU เร็วขึ้น และความจุโปรแกรมมากขึ้น",
+      "body_en": "Compared with the MP2310 and MP2200/CPU-02, ladder processing is 1.5 times faster with the CPU-301, 4 times with the CPU-302 and CPU-201, and 6 times with the CPU-202. User memory is expanded to 15 MB or 31 MB, with up to 1000 high-speed, 2000 low-speed and 2000 user function drawings.",
+      "body_th": "เมื่อเทียบกับ MP2310 และ MP2200/CPU-02 ประมวลผล ladder เร็วขึ้น 1.5 เท่าเมื่อใช้ CPU-301, 4 เท่าเมื่อใช้ CPU-302 และ CPU-201 และ 6 เท่าเมื่อใช้ CPU-202 หน่วยความจำผู้ใช้เพิ่มเป็น 15 MB หรือ 31 MB รองรับ drawing แบบ high-speed สูงสุด 1000, low-speed 2000 และ user function 2000"
+    },
+    {
+      "image": "",
+      "title_en": "MECHATROLINK-III built in",
+      "title_th": "MECHATROLINK-III ในตัว",
+      "body_en": "The 100 Mbps MECHATROLINK-III motion network has a transmission cycle down to 125 µs (4 stations). The MP3300 controls up to 32 servo axes with up to 42 stations per circuit, so a system can be expanded without adding optional modules.",
+      "body_th": "เครือข่าย motion MECHATROLINK-III ความเร็ว 100 Mbps รอบการส่งข้อมูลต่ำสุด 125 µs (4 สถานี) MP3300 ควบคุมเซอร์โวได้สูงสุด 32 แกน และต่อได้สูงสุด 42 สถานีต่อวงจร จึงขยายระบบได้โดยไม่ต้องเพิ่มโมดูลเสริม"
+    },
+    {
+      "image": "",
+      "title_en": "Four control modes in one CPU",
+      "title_th": "4 โหมดควบคุมใน CPU เดียว",
+      "body_en": "Position, speed, torque and synchronous phase control are all available in one CPU without adding optional modules, and the mode can be switched online, for example from position to torque control without deceleration.",
+      "body_th": "ควบคุมตำแหน่ง ความเร็ว แรงบิด และ synchronous phase ได้ครบใน CPU เดียวโดยไม่ต้องเพิ่มโมดูลเสริม และสลับโหมดได้ขณะออนไลน์ เช่น สลับจากควบคุมตำแหน่งเป็นควบคุมแรงบิดโดยไม่ต้องลดความเร็ว"
+    },
+    {
+      "image": "",
+      "title_en": "Compatible with the MP2000 series",
+      "title_th": "ใช้ร่วมกับ MP2000 series ได้",
+      "body_en": "All MP2000 series Optional Modules can be used, and MP2000 series program applications can be used as they are, so replacing an MP2000 series controller is straightforward.",
+      "body_th": "ใช้ Optional Module ของ MP2000 series ได้ทั้งหมด และนำโปรแกรมของ MP2000 series มาใช้ได้ทันที จึงเปลี่ยนจาก MP2000 series มาใช้ได้ง่าย"
+    },
+    {
+      "image": "",
+      "title_en": "USB memory and data logging",
+      "title_th": "USB memory และ data logging",
+      "body_en": "A USB port for storage devices supports backup/restore of project files, data logging (built-in RAM disk up to 8 MB or USB memory up to 4 GB) and import/export of register data.",
+      "body_th": "พอร์ต USB สำหรับอุปกรณ์จัดเก็บข้อมูล ใช้สำรอง/กู้คืนไฟล์โปรเจกต์ เก็บ data logging (RAM disk ในตัวสูงสุด 8 MB หรือ USB memory สูงสุด 4 GB) และนำเข้า/ส่งออกข้อมูลรีจิสเตอร์ได้"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Lineup",
+      "title_th": "รุ่นในซีรีส์",
+      "rows": [
+        { "value": "JAPMC-MC3100-1-E (16 axes), JAPMC-MC3100-2-E (32 axes)", "label_en": "MP3100 CPU Board (PCI Express)", "label_th": "MP3100 CPU Board (PCI Express)" },
+        { "value": "MP3100EX (JAPMC-EX3100-E), MP3101EX Rack Expansion I/F Board (JAPMC-EX3101-E)", "label_en": "MP3100 expansion boards", "label_th": "บอร์ดขยายของ MP3100" },
+        { "value": "CPU-201 (JEPMC-CP3201-E), CPU-202 (JEPMC-CP3202-E), CPU-203, CPU-203F", "label_en": "MP3200 CPU Units", "label_th": "MP3200 CPU Unit" },
+        { "value": "CPU-301 (16 axes) JAPMC-CP3301-1-E, CPU-301 (32 axes) JAPMC-CP3301-2-E, CPU-302 (16 axes) JAPMC-CP3302-1-E, CPU-302 (32 axes) JAPMC-CP3302-2-E", "label_en": "MP3300 CPU Modules", "label_th": "MP3300 CPU Module" },
+        { "value": "MBU-301 JEPMC-BU3301-E (100/200 VAC, 8 slots), MBU-302 JEPMC-BU3302-E (24 VDC, 8 slots), MBU-303 JEPMC-BU3303-E (24 VDC, 3 slots), MBU-304 JEPMC-BU3304-E (24 VDC, 1 slot)", "label_en": "MP3300 Base Units", "label_th": "MP3300 Base Unit" }
+      ]
+    },
+    {
+      "title_en": "MP3300 and MP3200 CPU comparison",
+      "title_th": "เปรียบเทียบ CPU ของ MP3300 และ MP3200",
+      "rows": [
+        { "value": "CPU-301: 1.5, CPU-302: 4.0, CPU-201: 4.0, CPU-202: 6.0 (compared with MP2310 and MP2200/CPU-02)", "label_en": "CPU performance ratio", "label_th": "อัตราประสิทธิภาพ CPU" },
+        { "value": "MP3300: 1/3/8; MP3200: 3/5/8", "label_en": "Number of slots (main rack)", "label_th": "จำนวนช่องเสียบ (แร็กหลัก)" },
+        { "value": "Possible (MP3300 and MP3200)", "label_en": "Rack expansion", "label_th": "การขยายแร็ก" },
+        { "value": "MP3300: not possible; MP3200: possible (up to 5 modules including the main CPU module)", "label_en": "Multi-CPU configuration", "label_th": "การใช้หลาย CPU" },
+        { "value": "MP3300: 100BASE-TX × 1 port; MP3200: 100BASE-TX × 2 ports (built-in HUB)", "label_en": "Ethernet", "label_th": "Ethernet" },
+        { "value": "CPU-301 and CPU-201: 250 µs; CPU-302 and CPU-202: 125 µs", "label_en": "Min. MECHATROLINK communication cycle", "label_th": "รอบการสื่อสาร MECHATROLINK ต่ำสุด" },
+        { "value": "SVC/SVR: 16 axes (MP3300 16-axis models), 32 axes (MP3300 32-axis models, MP3200 CPU-201/202)", "label_en": "Built-in controlled axes", "label_th": "จำนวนแกนที่ควบคุมได้ในตัว" },
+        { "value": "256 axes (when SVB-01 or SVC-01 Optional Modules are used, or when racks are expanded)", "label_en": "Max. controlled axes", "label_th": "จำนวนแกนสูงสุด" },
+        { "value": "All MP2000 series optional modules available", "label_en": "Optional Modules", "label_th": "Optional Module" }
+      ]
+    },
+    {
+      "title_en": "Memory and programming",
+      "title_th": "หน่วยความจำและการเขียนโปรแกรม",
+      "rows": [
+        { "value": "15 MB (MP3300 16-axis models), 31 MB (MP3300 32-axis models, MP3200 CPU-201/202)", "label_en": "User memory", "label_th": "หน่วยความจำผู้ใช้" },
+        { "value": "M registers: 1 M words, G registers: 2 M words", "label_en": "Register capacity", "label_th": "ความจุรีจิสเตอร์" },
+        { "value": "High-speed scan DWGs: max. 1000, low-speed scan DWGs: max. 2000, user function DWGs: max. 2000, motion programs: max. 512", "label_en": "Number of programs", "label_th": "จำนวนโปรแกรม" },
+        { "value": "CPU-301: 0.25 to 32.0 ms; CPU-302: 0.125 to 32.0 ms (in units of 0.125 ms)", "label_en": "High-speed scan (MP3300)", "label_th": "High-speed scan (MP3300)" },
+        { "value": "2.0 to 300.0 ms (in units of 0.5 ms)", "label_en": "Low-speed scan (MP3300)", "label_th": "Low-speed scan (MP3300)" },
+        { "value": "B/W/L/Q/F/D/A", "label_en": "Data types", "label_th": "ชนิดข้อมูล" },
+        { "value": "1, 2 or 4 groups; 256 k words (MP3300 16-axis models) or 1 M words; 16 points/group", "label_en": "Data tracing", "label_th": "Data tracing" },
+        { "value": "4 groups, 64 points; built-in RAM disk (max. 8 MB) or USB memory device (4 GB)", "label_en": "Data logging", "label_th": "Data logging" },
+        { "value": "MPE720 Ver.7", "label_en": "Programming tool", "label_th": "ซอฟต์แวร์เขียนโปรแกรม" }
+      ]
+    },
+    {
+      "title_en": "MP3300 CPU Module",
+      "title_th": "MP3300 CPU Module",
+      "rows": [
+        { "value": "24 MB (15 MB of user memory) for 16-axis models; 40 MB (31 MB of user memory) for 32-axis models", "label_en": "Flash memory", "label_th": "หน่วยความจำ Flash" },
+        { "value": "4 MB (16-axis models), 8 MB (32-axis models)", "label_en": "SRAM", "label_th": "SRAM" },
+        { "value": "256 MB", "label_en": "DRAM", "label_th": "DRAM" },
+        { "value": "One circuit for MECHATROLINK-III × 2 ports; master and slave functions; 21 stations max. (16-axis models), 42 stations max. (32-axis models)", "label_en": "MECHATROLINK", "label_th": "MECHATROLINK" },
+        { "value": "10BASE-T/100BASE-TX × 1 port", "label_en": "Ethernet", "label_th": "Ethernet" },
+        { "value": "USB 2.0 Type-A host, 1 port (USB storage)", "label_en": "USB", "label_th": "USB" },
+        { "value": "CPU-302 uses 2 slots (CPU slot and option slot 1)", "label_en": "Slot usage", "label_th": "การใช้ช่องเสียบ" },
+        { "value": "CPU-301: approx. 200 g; CPU-302: approx. 300 g", "label_en": "Mass", "label_th": "น้ำหนัก" }
+      ]
+    },
+    {
+      "title_en": "MP3300 Base Units",
+      "title_th": "MP3300 Base Unit",
+      "rows": [
+        { "value": "MBU-301: 100/200 VAC (85 to 132 VAC / 170 to 276 VAC, 47 to 63 Hz); MBU-302/-303/-304: 24 VDC (19.2 to 28.8 VDC)", "label_en": "Input voltage", "label_th": "แรงดันไฟเข้า" },
+        { "value": "MBU-301: 1.2/0.8 A max.; MBU-302: 3.1 A max.; MBU-303: 1.7 A; MBU-304: 1.0 A max.", "label_en": "Input current", "label_th": "กระแสเข้า" },
+        { "value": "MBU-301/-302: 8 slots; MBU-303: 3 slots; MBU-304: 1 slot", "label_en": "Slots for Optional Modules", "label_th": "ช่องเสียบ Optional Module" },
+        { "value": "MBU-301/-302: 240 × 130 × 108 mm; MBU-303: 120 × 130 × 108 mm; MBU-304: 64 × 130 × 108 mm (W × H × D)", "label_en": "Dimensions", "label_th": "ขนาด" },
+        { "value": "MBU-301/-302: approx. 700 g; MBU-303: approx. 500 g; MBU-304: approx. 400 g", "label_en": "Mass", "label_th": "น้ำหนัก" }
+      ]
+    },
+    {
+      "title_en": "MP3100 CPU Board",
+      "title_th": "MP3100 CPU Board",
+      "rows": [
+        { "value": "PCI Express (PCIe half size)", "label_en": "Interface", "label_th": "การเชื่อมต่อกับคอมพิวเตอร์" },
+        { "value": "4 times faster than the MP2100; min. scan time 125 µs", "label_en": "Performance", "label_th": "ประสิทธิภาพ" },
+        { "value": "One circuit for MECHATROLINK-III (2 ports), min. communication cycle 125 µs", "label_en": "MECHATROLINK", "label_th": "MECHATROLINK" },
+        { "value": "5 inputs and 4 outputs (high-speed I/O)", "label_en": "Built-in I/O", "label_th": "I/O ในตัว" },
+        { "value": "One USB 2.0 port (for storage device)", "label_en": "USB", "label_th": "USB" },
+        { "value": "Up to 3 MP2200 Base Units with the MP3101EX Rack Expansion I/F Board (max. 27 Optional Modules)", "label_en": "Rack expansion", "label_th": "การขยายแร็ก" },
+        { "value": "111.15 (W) × 167.65 (D) mm, approx. 250 g", "label_en": "Board size and mass", "label_th": "ขนาดบอร์ดและน้ำหนัก" }
+      ]
+    },
+    {
+      "title_en": "Communication",
+      "title_th": "การสื่อสาร",
+      "rows": [
+        { "value": "Ethernet, DeviceNet, PROFIBUS, FL-net, EtherNet/IP, EtherCAT (slave), CompoNet, PROFINET, CC-Link, CC-Link IE Field, MPLINK, CP-215, RS-232C/RS-422/485 (via Communication Modules)", "label_en": "Optional networks", "label_th": "เครือข่ายเสริม" },
+        { "value": "Automatic reception (max. 10 connections), FTP server/client", "label_en": "Ethernet functions", "label_th": "ฟังก์ชัน Ethernet" }
+      ]
+    },
+    {
+      "title_en": "Environment (MP3300)",
+      "title_th": "สภาพแวดล้อม (MP3300)",
+      "rows": [
+        { "value": "0 to 60°C (forced cooling is required if 55°C is exceeded)", "label_en": "Operating temperature", "label_th": "อุณหภูมิใช้งาน" },
+        { "value": "-25 to 85°C", "label_en": "Storage temperature", "label_th": "อุณหภูมิจัดเก็บ" },
+        { "value": "10% to 95% RH (no condensation)", "label_en": "Operating and storage humidity", "label_th": "ความชื้นใช้งานและจัดเก็บ" },
+        { "value": "2,000 m max.", "label_en": "Operating altitude", "label_th": "ความสูงจากระดับน้ำทะเล" },
+        { "value": "EN 55011 (Group 1, Class A), EN 61000-6-2, EN 61000-6-4", "label_en": "Noise resistance", "label_th": "ความทนทานต่อสัญญาณรบกวน" },
+        { "value": "Natural cooling or forced-air cooling", "label_en": "Cooling method", "label_th": "การระบายความร้อน" }
+      ]
+    }
+  ],
+  "applications_en": "Packaging machines\nInjection molding machines\nGantry and alignment stage mechanisms\nConveyance\nWinders\nDicers and dispensers",
+  "applications_th": "เครื่องบรรจุภัณฑ์\nเครื่องฉีดพลาสติก\nกลไก gantry และ alignment stage\nระบบลำเลียง\nเครื่องม้วน\nเครื่อง dicer และ dispenser",
+  "application_items": [
+    { "image": "", "title_en": "Packaging machines", "title_th": "เครื่องบรรจุภัณฑ์" },
+    { "image": "", "title_en": "Injection molding machines", "title_th": "เครื่องฉีดพลาสติก" },
+    { "image": "", "title_en": "Gantry and alignment stage mechanisms", "title_th": "กลไก gantry และ alignment stage" },
+    { "image": "", "title_en": "Conveyance", "title_th": "ระบบลำเลียง" },
+    { "image": "", "title_en": "Winders", "title_th": "เครื่องม้วน" },
+    { "image": "", "title_en": "Dicers and dispensers", "title_th": "เครื่อง dicer และ dispenser" }
+  ],
+  "catalog_url": "https://www.e-mechatronics.com/download/datas/catalog/kaepc88072503/kaepc88072503f_5_0.pdf",
+  "model_prefixes": "JAPMC-MC3100-, JAPMC-EX3100-, JAPMC-EX3101-, JEPMC-CP3201-, JEPMC-CP3202-, JAPMC-CP3301-, JAPMC-CP3302-, JEPMC-BU3301-, JEPMC-BU3302-, JEPMC-BU3303-, JEPMC-BU3304-",
+  "sources": [
+    { "label": "Machine Controller MP3300 catalog (KAEP C880725 03F)", "url": "https://www.e-mechatronics.com/download/datas/catalog/kaepc88072503/kaepc88072503f_5_0.pdf" },
+    { "label": "Machine Controller MP3100 catalog (CHEP C880725 24C)", "url": "https://www.e-mechatronics.com/download/datas/catalog/chepc88072524/chepc88072524c_2_0.pdf" },
+    { "label": "MP3000 Specifications (Yaskawa America)", "url": "https://www.yaskawa.com/products/motion/machine-controllers/mp-series/mp3000/-/content/_1650c82a-24c9-487f-a9f6-30157afd8b3d_Specifications" },
+    { "label": "Machine Controller MP3000 Series MP3300 Product Manual (SIEP C880725 21E)", "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC88072521&cmd=documents&documentName=siepc88072521e_4_3.pdf" },
+    { "label": "Machine Controller MP3000 Series Troubleshooting Manual (SIEP C880725 01F)", "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC88072501&cmd=documents&documentName=siepc88072501f_5_2.pdf" }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      { "file": "kaepc88072503f_5_0.pdf", "revision": "KAEP C880725 03F <5>-0 (Published in Japan February 2020)", "url": "https://www.e-mechatronics.com/download/datas/catalog/kaepc88072503/kaepc88072503f_5_0.pdf", "pages_used": "2-3 intro/contents (successor to MP2000, compatibility); 4 performance, MECHATROLINK-III, 32 axes/42 stations; 5 four control modes and application examples; 28 installation and operating conditions; 29 MP3300 Base Unit and CPU Module hardware specs; 56 order list" },
+      { "file": "chepc88072524c_2_0.pdf", "revision": "CHEP C880725 24C <2>-0 (Published in Japan April 2018)", "url": "https://www.e-mechatronics.com/download/datas/catalog/chepc88072524/chepc88072524c_2_0.pdf", "pages_used": "single leaflet: models, features, comparison to MP2100" },
+      { "file": "MP3000 Specifications page (HTML)", "revision": "accessed 2026-12-09", "url": "https://www.yaskawa.com/products/motion/machine-controllers/mp-series/mp3000/-/content/_1650c82a-24c9-487f-a9f6-30157afd8b3d_Specifications", "pages_used": "MP3300 CPU-301/302 (16/32 axes) and MP3200 CPU-201/202 comparison tables" },
+      { "file": "siepc88072521e_4_3.pdf", "revision": "SIEP C880725 21E (Published in Japan June 2024)", "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC88072521&cmd=documents&documentName=siepc88072521e_4_3.pdf", "pages_used": "1-9 Optional Module list (communication modules), 1-10 circuit numbers, 2-3 CPU-302 slot usage, MPE720 version 7" },
+      { "file": "siepc88072501f_5_2.pdf", "revision": "SIEP C880725 01F (Published in Japan March 2025)", "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC88072501&cmd=documents&documentName=siepc88072501f_5_2.pdf", "pages_used": "iii-v About this Manual / Related Manuals / Terms: MP3100, MP3200, MP3300 are MP3000 series; CPU-203 and CPU-203F names; MECHATROLINK = MECHATROLINK-III and MECHATROLINK-4; 9 fan replacement" },
+      { "file": "DOC_MP3xxxiec.pdf", "revision": "Declaration of Conformity, May 16, 2017", "url": "https://www.yaskawa.eu.com/Global%20Assets/Downloads/Certificates/MP%20Controller/MPiec/DOC_MP3xxxiec.pdf", "pages_used": "page 1-2: confirms MP3200 hardware base units JEPMC-CP3201-E and JEPMC-CP3202-E (used only for model numbers; not listed in sources)" }
+    ],
+    "empty_fields": [
+      "highlights[].image",
+      "application_items[].image",
+      "MP3200 CPU-203 / CPU-203F model numbers: not found in documents read (MP3200 Product Manual not downloadable); not in model_prefixes",
+      "MP3200 power supply unit, base units, rack expansion unit (EXU-001/002) model numbers and hardware specs (voltage, dimensions, mass, memory sizes): MP3200 Product Manual not available",
+      "MP3200 CPU-203 / CPU-203F performance and specs",
+      "MP3100 electrical specs and environment: only leaflet available",
+      "MP3300 CPU Module current consumption: not in catalog p29"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "Machine controllers with MECHATROLINK-III, up to 256 axes and full compatibility with MP2000 series Optional Modules and programs.", "why": "Built from yaskawa.com spec page (256 axes, all MP2000 optional modules) and catalog p3 compatibility." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from catalog pp. 2-5, 29, MP3100 leaflet, yaskawa.com spec page and troubleshooting manual terms." },
+      { "field": "description", "text": "MP3000 series succeeds the MP2000 series", "why": "Catalog p2 says the MP3300 is 'the successor to the MP2000 series'; applied to the whole MP3000 series by editor." },
+      { "field": "highlights", "text": "Five highlight texts", "why": "Paraphrased from catalog p3-5 and yaskawa.com spec page." },
+      { "field": "key_specs", "text": "32 axes / 125 µs / 31 MB labels", "why": "Labels and grouping chosen by editor from yaskawa.com spec page and MP3100 leaflet." },
+      { "field": "spec_groups 'MP3300 Base Units'", "text": "Input voltage/current, mass per MBU model", "why": "Catalog p29 table columns are interleaved in text extraction; values paired with MBU-301..304 by order and checked against the p56 order list (MBU-301 100/200 VAC 8 slots, MBU-302 24 VDC 8 slots, MBU-303 24 VDC 3 slots, MBU-304 24 VDC 1 slot). Mass 700 g listed once for BU3301 and BU3302 together." },
+      { "field": "spec_groups 'MP3300 CPU Module' Flash/SRAM", "text": "24 MB / 40 MB, 4 MB / 8 MB by 16/32-axis model", "why": "Catalog p29 columns interleaved; paired by order (16-axis = 15 MB user memory per order list)." },
+      { "field": "spec_groups 'MP3300 and MP3200 CPU comparison'", "text": "Column-to-model pairing", "why": "yaskawa.com spec table extracted from HTML; columns read in order MP3300 16 axes, MP3300 32 axes, MP3200 CPU-201, MP3200 CPU-202." },
+      { "field": "spec_groups 'Communication' Optional networks", "text": "Network list", "why": "Compiled from MP3300 manual 1-9/1-10 Communication Module list; module-to-network names abbreviated by editor." },
+      { "field": "spec_groups 'Lineup' MP3200 model numbers", "text": "JEPMC-CP3201-E (CPU-201), JEPMC-CP3202-E (CPU-202)", "why": "Model numbers from Yaskawa Europe MPiec Declaration of Conformity ('hardware base unit series, MP3200'); CPU-201/202 abbreviation pairing by number order, not stated in that document." },
+      { "field": "applications_en / applications_th / application_items", "text": "Six application items", "why": "Taken from catalog p4-5 example applications (dicer, dispenser, packaging, injection molding, gantry/alignment stage, conveyance, winder); wording/grouping by editor." },
+      { "field": "spec_groups grouping and labels", "text": "Group titles", "why": "Grouping chosen by editor." },
+      { "field": "symbols", "text": "×, °C, µs", "why": "pdftotext dropped these symbols; restored by editor." }
+    ],
+    "conflicts": [
+      { "item": "MP3100EX model number", "detail": "MP3100 leaflet header lists 'JAPMC-EX310-E (Rack Expansion I/F Board)', but the body lists MP3100EX = JAPMC-EX3100-E and MP3101EX Rack Expansion I/F Board = JAPMC-EX3101-E. Used the body values." },
+      { "item": "MP3300 high-speed scan units", "detail": "Catalog p29 gives CPU-301 high-speed scan '0.25 ms to 32.0 ms (in units 0.125 ms)'; order list p56 gives min. 250 µs. Kept p29 wording." }
+    ],
+    "needs_manual_download": [
+      { "file": "Machine Controller MP3000 Series MP3200 Product Manual (SIEP C880725 10)", "reason": "16.0 MB on yaskawa.com (>10 MB); e-mechatronics copy (10G) requires login", "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC88072510&cmd=documents&documentName=siepc88072510d_4_0.pdf" },
+      { "file": "Machine Controller MP3000 Series MP3100 Product Manual (SIEP C880725 24C)", "reason": "e-mechatronics requires login", "url": "https://www.e-mechatronics.com/jsp_ssl/download/manual/siepc88072524/siepc88072524c_3_8.pdf" },
+      { "file": "Machine Controller MP3000 Series Machine Controller System Setup Manual (SIEP C880725 00)", "reason": "18.5 MB (yaskawa.com) / 21.5 MB (yaskawa.eu.com), >10 MB; not read", "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC88072500&cmd=documents&documentName=siepc88072500e_5_0.pdf" }
+    ],
+    "variants": {
+      "included": "MP3100 (JAPMC-MC3100-1-E/-2-E, MP3100EX JAPMC-EX3100-E, MP3101EX JAPMC-EX3101-E), MP3200 (CPU-201 JEPMC-CP3201-E, CPU-202 JEPMC-CP3202-E, CPU-203, CPU-203F), MP3300 (JAPMC-CP3301-1-E/-2-E, JAPMC-CP3302-1-E/-2-E, JEPMC-BU3301-E to JEPMC-BU3304-E). MP3100 included because the troubleshooting manual and e-mechatronics lineup list MP3100, MP3200 and MP3300 as MP3000 series. No overlap with existing prefixes JAPMC-MC2100-, JEPMC-MP2300-, JEPMC-BU22x0-, JAPMC-CP22x0-, JAPMC-EX2200-, JEPMC-MP2310-.",
+      "excluded": "MP3200 CPU-203/CPU-203F, power supply and base units (model numbers unknown). MP3110 (mentioned on e-mechatronics MP3100 page, no document read). Accessories/peripherals: JEPMC-GW3100-E gateway, JEPMC-OP3301-E slot cover, JEPMC-OP3101-E/OP3102-E fans. MP2000 Optional Modules (JAPMC-xxxx) and MP2200 base units used with MP3000. MP3000iec / MPiec (PMC-U-MP3xxx) is a separate IEC product line.",
+      "discontinued": "No discontinuation/legacy notice found for MP3000 series in the documents or the yaskawa.com MP3000 page. is_legacy false."
+    },
+    "website_category": "PLC & Controllers > PLC > Motion Controller (same as MP2000 series) - to be confirmed by main agent"
+  }
+}
