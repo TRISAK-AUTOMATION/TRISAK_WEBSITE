@@ -118,7 +118,7 @@ export function parseItemStatus(raw) {
 // Keeps every product-lookup map in step. Used when loading and again after a
 // row of the current batch inserts a product, so later rows see it.
 function registerProduct(lookups, p) {
-  const entry = { id: p.id, slug: p.slug, item_no: p.item_no ?? null, categoryId: p.category_id ?? null,categoryId: p.category_id ?? null, hasReplacement: p.replacement_product_id != null };
+  const entry = { id: p.id, slug: p.slug, item_no: p.item_no ?? null, categoryId: p.category_id ?? null,categoryId: p.category_id ?? null, hasReplacement: p.replacement_product_id != null || Boolean(p.replacement_pending) };
   lookups.bySlug.set(p.slug, entry);
   lookups.bySlugKey.set(p.slug.toLowerCase(), entry);
   if (entry.item_no) lookups.byItemNoKey.set(entry.item_no.toLowerCase(), entry);
@@ -150,7 +150,7 @@ async function loadLookups() {
     pool.query("SELECT id, name FROM brands"),
     pool.query("SELECT id, name FROM categories"),
     pool.query("SELECT id, name, slug, brand_id, category_id FROM series"),
-    pool.query("SELECT id, slug, item_no, category_id, availability_status, replacement_product_id FROM products"),
+    pool.query("SELECT id, slug, item_no, category_id, availability_status, replacement_product_id, replacement_pending FROM products"),
     pool.query(
       `SELECT h.old_slug, p.slug AS current_slug, p.item_no
        FROM product_slug_history h JOIN products p ON p.id = h.product_id`

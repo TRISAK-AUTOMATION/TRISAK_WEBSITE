@@ -699,7 +699,8 @@ export async function getProductAdmin(req, res) {
  *    except that create falls back to `slug` as the ITEM NO for older clients)
  *   shortDescription, description, features: string[], imageUrl,
  *   isNew, sortOrder,
- *   itemStatus ("Active" | "Discontinued"), statusNote, replacementProductId   (all optional)
+ *   itemStatus ("Active" | "Discontinued"), statusNote, replacementProductId,
+ *   replacementPending (boolean)   (all optional)
  *   images: [{ imageUrl, sortOrder }],
  *   specs: [{ label, value, sortOrder }],
  *   relatedProductIds: number[],
@@ -709,7 +710,7 @@ export async function getProductAdmin(req, res) {
  */
 // Item Status is the only stored status; the database derives
 // availability_status from it (Active -> available; Discontinued ->
-// replacement_available when a replacement is linked, else discontinued).
+// replacement_available when a replacement is linked or pending, else discontinued).
 const ITEM_STATUSES = ["Active", "Discontinued"];
 const MAX_STATUS_NOTE = 500;
 
@@ -797,7 +798,7 @@ async function resolveProductIdentity(client, body, current = null) {
 
 /**
  * Status fields: itemStatus, statusNote, replacementProductId.
- * Returns { error } or { provided, itemStatus, note, replacementId }.
+ * Returns { error } or { provided, itemStatus, note, replacementId, pending }.
  * `provided` is false when the payload doesn't mention itemStatus at all
  * (then existing values are left untouched). The replacement is only ever
  * what the admin picked — never inferred.
@@ -830,7 +831,9 @@ async function resolveAvailability(client, body, ownId, prevReplacementId = null
     const exists = await client.query("SELECT 1 FROM products WHERE id = $1", [replacementId]);
     if (!exists.rows.length) return { error: "The selected replacement product does not exist" };
   }
-  return { provided: true, itemStatus, note: note || null, replacementId };
+  // Only a Discontinued product can be "replacement pending" (exists, not linked yet).
+  const pending = itemStatus === "Discontinued" && body.replacementPending === true;
+  return { provided: true, itemStatus, note: note || null, replacementId, pending };
 }
 
 // Product documents (PDFs) are NOT touched here — they're managed
@@ -887,8 +890,8 @@ export async function createProduct(req, res) {
       `INSERT INTO products
         (name, slug, brand_id, category_id, series_id, model, short_description, description, features, image_url, is_new, sort_order,
          item_status, status_note, replacement_product_id, status_updated_at, item_no, has_page,
-         short_description_th, description_th, features_th)
-       VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,now(),$16,$17,$18,$19,$20)
+         short_description_th, description_th, features_th, replacement_pending)
+       VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,now(),$16,$17,$18,$19,$20,$21)
        RETURNING id`,
       [
         body.name,
@@ -911,6 +914,7 @@ export async function createProduct(req, res) {
         body.shortDescriptionTh || null,
         body.descriptionTh || null,
         body.featuresTh || [],
+        avail.provided ? avail.pending : false,
       ]
     );
     const productId = rows[0].id;
@@ -938,7 +942,7 @@ export async function updateProduct(req, res) {
     client = await pool.connect();
     await client.query("BEGIN");
     const current = await client.query(
-      "SELECT id, slug, item_no, item_status, status_note, replacement_product_id FROM products WHERE id = $1 FOR UPDATE",
+      "SELECT id, slug, item_no, item_status, status_note, replacement_product_id, replacement_pending FROM products WHERE id = $1 FOR UPDATE",
       [id]
     );
     if (!current.rows.length) {
@@ -956,11 +960,13 @@ export async function updateProduct(req, res) {
     const nextStatus = avail.provided ? avail.itemStatus : prev.item_status;
     const nextNote = avail.provided ? avail.note : prev.status_note;
     const nextReplacement = avail.provided ? avail.replacementId : prev.replacement_product_id;
+    const nextPending = avail.provided ? avail.pending : prev.replacement_pending;
     const statusChanged =
       avail.provided &&
       (nextStatus !== prev.item_status ||
         (nextNote || null) !== (prev.status_note || null) ||
-        (nextReplacement ?? null) !== (prev.replacement_product_id ?? null));
+        (nextReplacement ?? null) !== (prev.replacement_product_id ?? null) ||
+        nextPending !== prev.replacement_pending);
 
     const result = await client.query(
       `UPDATE products SET
@@ -971,7 +977,8 @@ export async function updateProduct(req, res) {
         status_updated_at = CASE WHEN $17 THEN now() ELSE status_updated_at END,
         item_no = $18,
         has_page = COALESCE($19, has_page),
-        short_description_th = $20, description_th = $21, features_th = $22
+        short_description_th = $20, description_th = $21, features_th = $22,
+        replacement_pending = $23
        WHERE id = $13`,
       [
         body.name,
@@ -996,6 +1003,7 @@ export async function updateProduct(req, res) {
         body.shortDescriptionTh || null,
         body.descriptionTh || null,
         body.featuresTh || [],
+        nextPending,
       ]
     );
     if (result.rowCount === 0) {
