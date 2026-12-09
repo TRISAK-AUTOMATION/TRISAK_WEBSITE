@@ -47,12 +47,25 @@ export default function HomeClosing({ title, labels, actions, id = "home-closing
               {children}
             </div>
             <div className="home-closing__actions">
-              {buttons.map((b) => (
-                <Link key={b.to} to={b.to} className={`home-closing__btn${b.primary ? " home-closing__btn--primary" : ""}`}>
-                  {b.label}
-                  {b.primary && <span aria-hidden="true">→</span>}
-                </Link>
-              ))}
+              {buttons.map((b) => {
+                const cls = `home-closing__btn${b.primary ? " home-closing__btn--primary" : ""}`;
+                const body = (
+                  <>
+                    {b.label}
+                    {b.primary && <span aria-hidden="true">→</span>}
+                  </>
+                );
+                // { onClick } opens something on the page (e.g. a form) instead of a link
+                return b.onClick ? (
+                  <button key={b.key || b.label} type="button" className={cls} onClick={b.onClick}>
+                    {body}
+                  </button>
+                ) : (
+                  <Link key={b.to} to={b.to} className={cls}>
+                    {body}
+                  </Link>
+                );
+              })}
             </div>
           </div>
         </div>

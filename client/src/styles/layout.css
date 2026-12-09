@@ -1518,3 +1518,154 @@
     grid-auto-flow: row;
   }
 }
+
+/* ---- Search: products as a compact table (the Products page columns) ---- */
+.gsearch__panel {
+  transition: width 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.gsearch__panel--wide {
+  width: min(980px, 100%);
+}
+.gsearch__table-head,
+.gsearch__prow {
+  display: grid;
+  grid-template-columns: minmax(0, 2.5fr) minmax(0, 0.8fr) minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  column-gap: 14px;
+}
+.gsearch__table-head {
+  padding: 0 12px 8px;
+  border-bottom: 1px solid rgba(13, 41, 151, 0.1);
+  font-size: 12px;
+  font-weight: 600;
+  color: #6b7392;
+}
+.gsearch__prow {
+  position: relative;
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(13, 41, 151, 0.07);
+  border-radius: 10px;
+  color: #0b1b3f;
+}
+.gsearch__prow.is-active {
+  background: #eef2ff;
+  border-bottom-color: transparent;
+}
+.gsearch__pname {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+/* the whole row opens the product */
+a.gsearch__pname::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+.gsearch__pname:focus-visible {
+  outline: none;
+}
+.gsearch__prow:has(.gsearch__pname:focus-visible) {
+  box-shadow: 0 0 0 2px var(--accent-signal);
+}
+.gsearch__pthumb {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  overflow: hidden;
+  border: 1px solid rgba(13, 41, 151, 0.1);
+  border-radius: 7px;
+  background: #ffffff;
+}
+.gsearch__pthumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.gsearch__pcell {
+  min-width: 0;
+  overflow: hidden;
+  font-size: 13.5px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: #2c3557;
+}
+.gsearch__pstatus .availability-badge {
+  white-space: nowrap;
+}
+.gsearch__replacement {
+  position: relative;
+  z-index: 1; /* above the row link */
+  font-weight: 600;
+  color: var(--accent-signal);
+  text-decoration: none;
+}
+.gsearch__replacement:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.gsearch__none {
+  color: #a3acc8;
+}
+.gsearch__pmeta {
+  display: none;
+}
+
+/* phones: name + code, then brand · category and the status */
+@media (max-width: 720px) {
+  .gsearch__table-head {
+    display: none;
+  }
+  .gsearch__prow {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "name status"
+      "meta meta"
+      "repl repl";
+    row-gap: 4px;
+  }
+  .gsearch__pname {
+    grid-area: name;
+  }
+  .gsearch__pstatus {
+    grid-area: status;
+  }
+  .gsearch__pbrand,
+  .gsearch__pcat {
+    display: none;
+  }
+  .gsearch__pmeta {
+    display: block;
+    grid-area: meta;
+    font-size: 12.5px;
+    color: #6b7392;
+  }
+  .gsearch__prepl {
+    grid-area: repl;
+  }
+  .gsearch__prepl:has(.gsearch__none) {
+    display: none;
+  }
+}
+.gsearch__pstatus {
+  display: flex;
+  align-items: center;
+}
+.gsearch__pstatus .availability-badge {
+  margin: 0;
+}
+@media (max-width: 720px) {
+  .gsearch__prow .gsearch__title {
+    white-space: normal;
+  }
+}
+/* a product without its own page: information only, not a link */
+.gsearch__prow.is-static {
+  cursor: default;
+}

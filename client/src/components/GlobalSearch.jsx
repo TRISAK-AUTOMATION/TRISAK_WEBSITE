@@ -4,6 +4,7 @@ import { useNavigate } from "react-router-dom";
 import { api } from "../api/client.js";
 import { useLanguage } from "../i18n/LanguageContext.jsx";
 import { productHref } from "../utils/productAvailability.js";
+import AvailabilityBadge from "./AvailabilityBadge.jsx";
 import { cachedGuide, loadGuide, seriesHref, typeHref, typeName } from "../utils/guide.js";
 
 /**
@@ -18,6 +19,8 @@ import { cachedGuide, loadGuide, seriesHref, typeHref, typeName } from "../utils
  */
 
 const PRODUCT_LIMIT = 8;
+// fetched to count the matches ("12 found"); this many or more shows as "100+"
+const COUNT_LIMIT = 100; // the API caps limit at 100
 const RECENT_KEY = "trisak-recent-searches";
 const RECENT_MAX = 5;
 
@@ -113,7 +116,7 @@ export default function GlobalSearch({ open, onClose }) {
     let live = true;
     const id = setTimeout(() => {
       api
-        .getProducts({ q: query, limit: PRODUCT_LIMIT + 1 })
+        .getProducts({ q: query, limit: COUNT_LIMIT })
         .then((r) => live && setProducts(Array.isArray(r) ? r : []))
         .catch(() => live && setProducts([]))
         .finally(() => live && setLoading(false));
@@ -144,11 +147,27 @@ export default function GlobalSearch({ open, onClose }) {
     const s = p.series_slug && series.find((x) => x.slug === p.series_slug && (!p.brand_slug || x.brand_slug === p.brand_slug));
     return s ? seriesHref(s) : `/products?q=${encodeURIComponent(p.item_no || p.name)}`;
   };
+  // the replacement model, linked as in the Products page table
+  const replacementLink = (p) =>
+    p.replacement_has_page
+      ? productHref({
+          brand_slug: p.replacement_brand_slug,
+          category_slug: p.replacement_category_slug,
+          series_slug: p.replacement_series_slug,
+          slug: p.replacement_slug,
+        })
+      : `/products?q=${encodeURIComponent(p.replacement_item_no || p.replacement_name)}`;
+  const found = products.length >= COUNT_LIMIT ? `${COUNT_LIMIT}+` : String(products.length);
 
   // every row the arrow keys move through, in screen order
   const rows = [];
   if (query.length >= 2) {
-    products.slice(0, PRODUCT_LIMIT).forEach((p) => rows.push({ key: `p${p.id}`, href: productLink(p) }));
+    // a product row is a link only when the product has its own page (as in
+    // the Products page table); otherwise it would just open its series again
+    products
+      .slice(0, PRODUCT_LIMIT)
+      .filter((p) => p.has_page)
+      .forEach((p) => rows.push({ key: `p${p.id}`, href: productLink(p) }));
     seriesHits.forEach((s) => rows.push({ key: `s${s.id}`, href: seriesHref(s) }));
     categoryHits.forEach((c) => rows.push({ key: `c${c.id}`, href: typeHref(c.slug) }));
     if (products.length || seriesHits.length || categoryHits.length) rows.push({ key: "all", href: allHref });
@@ -218,7 +237,7 @@ export default function GlobalSearch({ open, onClose }) {
   return createPortal(
     <div className="gsearch" role="dialog" aria-modal="true" aria-label={t("search.open")} onKeyDown={onKeyDown}>
       <div className="gsearch__backdrop" onClick={onClose} />
-      <div className="gsearch__panel">
+      <div className={`gsearch__panel${products.length > 0 && query.length >= 2 ? " gsearch__panel--wide" : ""}`}>
         <div className="gsearch__field">
           <SearchIcon />
           <input
@@ -283,29 +302,83 @@ export default function GlobalSearch({ open, onClose }) {
           {products.length > 0 && query.length >= 2 && (
             <div className="gsearch__group">
               <div className="gsearch__group-head">
-                <span>{t("search.products")}</span>
+                <span>
+                  {t("search.products")} · {t("search.found").replace("{n}", found)}
+                </span>
               </div>
-              <ul className="gsearch__list">
-                {products.slice(0, PRODUCT_LIMIT).map((p) =>
-                  row(
-                    `p${p.id}`,
+              {/* the same columns as the Products page table */}
+              <div className="gsearch__table-head" aria-hidden="true">
+                <span>{t("products.colName")}</span>
+                <span>{t("products.colBrand")}</span>
+                <span>{t("products.colCategory")}</span>
+                <span>{t("products.colStatus")}</span>
+                <span>{t("products.colReplacement")}</span>
+              </div>
+              <ul className="gsearch__list gsearch__list--table">
+                {products.slice(0, PRODUCT_LIMIT).map((p) => {
+                  const key = `p${p.id}`;
+                  const i = indexOf(key); // -1: not a link (no page of its own)
+                  const name = (
                     <>
-                      <span className="gsearch__thumb">
-                        {p.image_url ? <img src={p.image_url} alt="" loading="lazy" /> : <SearchIcon />}
-                      </span>
+                      {p.image_url && (
+                        <span className="gsearch__pthumb">
+                          <img src={p.image_url} alt="" loading="lazy" />
+                        </span>
+                      )}
                       <span className="gsearch__text">
                         <span className="gsearch__title">{p.name}</span>
-                        <span className="gsearch__meta">
-                          {[p.brand, p.series, p.category].filter(Boolean).join(" · ")}
-                          {p.item_no ? ` · ${p.item_no}` : ""}
-                        </span>
-                      </span>
-                      <span className="gsearch__go" aria-hidden="true">
-                        ↵
+                        {p.item_no && p.item_no !== p.name && <span className="gsearch__meta">{p.item_no}</span>}
                       </span>
                     </>
-                  )
-                )}
+                  );
+                  return (
+                    <li
+                      key={key}
+                      className={`gsearch__prow${i < 0 ? " is-static" : ""}${i >= 0 && i === active ? " is-active" : ""}`}
+                      onMouseMove={i >= 0 ? () => i !== active && setActive(i) : undefined}
+                    >
+                      {i >= 0 ? (
+                        // the whole row opens the product; the replacement link sits above it
+                        <a
+                          href={rows[i].href}
+                          className="gsearch__pname"
+                          onClick={(e) => {
+                            e.preventDefault();
+                            go(rows[i].href);
+                          }}
+                        >
+                          {name}
+                        </a>
+                      ) : (
+                        <span className="gsearch__pname">{name}</span>
+                      )}
+                      <span className="gsearch__pmeta">{[p.brand, p.category].filter(Boolean).join(" · ")}</span>
+                      <span className="gsearch__pcell gsearch__pbrand">{p.brand}</span>
+                      <span className="gsearch__pcell gsearch__pcat">{p.category}</span>
+                      <span className="gsearch__pcell gsearch__pstatus">
+                        <AvailabilityBadge status={p.availability_status} />
+                      </span>
+                      <span className="gsearch__pcell gsearch__prepl">
+                        {p.replacement_name ? (
+                          <a
+                            href={replacementLink(p)}
+                            className="gsearch__replacement"
+                            onClick={(e) => {
+                              e.preventDefault();
+                              go(replacementLink(p));
+                            }}
+                          >
+                            {p.replacement_name} <span aria-hidden="true">→</span>
+                          </a>
+                        ) : (
+                          <span className="gsearch__none" aria-label={t("products.replacementNone")}>
+                            —
+                          </span>
+                        )}
+                      </span>
+                    </li>
+                  );
+                })}
               </ul>
             </div>
           )}
@@ -366,7 +439,10 @@ export default function GlobalSearch({ open, onClose }) {
               {row(
                 "all",
                 <span className="gsearch__all">
-                  {t("search.seeAll").replace("{q}", query)} <span aria-hidden="true">→</span>
+                  {products.length > PRODUCT_LIMIT
+                    ? t("search.seeAllCount").replace("{n}", found)
+                    : t("search.seeAll").replace("{q}", query)}{" "}
+                  <span aria-hidden="true">→</span>
                 </span>
               )}
             </ul>

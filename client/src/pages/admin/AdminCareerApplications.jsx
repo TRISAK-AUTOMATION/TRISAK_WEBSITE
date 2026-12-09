@@ -88,7 +88,9 @@ function ApplicationModal({ application, onClose, onStatusChange, onDelete, onDo
         <dt>ตำแหน่งที่สมัคร</dt>
         <dd>
           {application.job_title || "—"}
-          {!application.job_id && <span className="app-job-removed"> (ตำแหน่งนี้ถูกลบแล้ว)</span>}
+          {!application.job_id && application.job_title !== "ฝากประวัติ (ไม่ระบุตำแหน่ง)" && (
+            <span className="app-job-removed"> (ตำแหน่งนี้ถูกลบแล้ว)</span>
+          )}
         </dd>
         <dt>ชื่อ-นามสกุล</dt>
         <dd>{application.full_name}</dd>

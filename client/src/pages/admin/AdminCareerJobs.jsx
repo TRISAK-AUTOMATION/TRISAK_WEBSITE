@@ -186,7 +186,12 @@ export default function AdminCareerJobs() {
         setJobs(list || []);
         setActiveId(list?.[0]?.id ?? null);
         if (content) {
-          setShared((s) => ({ ...s, ...content, apply_steps: Array.isArray(content.apply_steps) ? content.apply_steps : [] }));
+          setShared((s) => ({
+            ...s,
+            ...content,
+            apply_steps: Array.isArray(content.apply_steps) ? content.apply_steps : [],
+            why_images: Array.isArray(content.why_images) ? content.why_images : [],
+          }));
         }
       })
       .catch((err) => setError(err.message))
@@ -300,7 +305,12 @@ export default function AdminCareerJobs() {
       }
       if (sharedDirty) {
         const updated = await api.adminUpdateCareerPageContent(shared);
-        setShared((s) => ({ ...s, ...updated, apply_steps: Array.isArray(updated?.apply_steps) ? updated.apply_steps : s.apply_steps }));
+        setShared((s) => ({
+          ...s,
+          ...updated,
+          apply_steps: Array.isArray(updated?.apply_steps) ? updated.apply_steps : s.apply_steps,
+          why_images: Array.isArray(updated?.why_images) ? updated.why_images : s.why_images,
+        }));
         setSharedDirty(false);
       }
       setSuccess(true);
@@ -408,6 +418,34 @@ export default function AdminCareerJobs() {
           <div className="panel career-admin__hero-bg">
             <span className="admin-edit-sidebar__label">ภาพพื้นหลัง Hero (ไม่บังคับ — ใช้ร่วมกันทั้งสองภาษา)</span>
             <ImageUploadField accept="image/*,video/mp4" maxSizeMB={10} value={shared.hero_bg_image || ""} onChange={(url) => updateShared({ hero_bg_image: url })} />
+          </div>
+
+          {/* photos on the "Why join" cards, one per card */}
+          <div className="panel career-admin__why">
+            <span className="admin-edit-sidebar__label">รูปบนการ์ด "ทำไมต้องร่วมงานกับ TRISAK" (ไม่บังคับ — ใช้ร่วมกันทั้งสองภาษา)</span>
+            <p className="contact-admin__hint">
+              การ์ดที่ไม่ใส่รูปจะแสดงแบบไอคอนตามเดิม แนะนำรูปแนวนอนอย่างน้อย 1200 × 750 px เช่น ทีมหน้างาน ตู้คอนโทรล หรือการอบรม
+              — รูปที่มีคนให้ใช้เฉพาะเมื่อได้รับความยินยอมแล้ว
+            </p>
+            <div className="career-admin__why-grid">
+              {(heroDefaults.whyReasons || []).map((r, i) => (
+                <div className="career-admin__why-item" key={i}>
+                  <span className="career-admin__why-title">
+                    {String(i + 1).padStart(2, "0")} · {r.title.includes("{years}") ? r.titleNoYears || r.title : r.title}
+                  </span>
+                  <ImageUploadField
+                    minWidth={1200}
+                    value={(shared.why_images || [])[i] || ""}
+                    onChange={(url) => {
+                      const next = [...(shared.why_images || [])];
+                      while (next.length <= i) next.push("");
+                      next[i] = url || "";
+                      updateShared({ why_images: next });
+                    }}
+                  />
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       )}

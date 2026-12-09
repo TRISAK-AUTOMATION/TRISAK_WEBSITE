@@ -42,6 +42,9 @@ function rateLimited(ip) {
   return recent.length > MAX_PER_WINDOW;
 }
 
+// job_title of a résumé sent without a position (Admin shows it as such)
+export const GENERAL_JOB_TITLE = "ฝากประวัติ (ไม่ระบุตำแหน่ง)";
+
 // ---- public ----
 export async function submitApplication(req, res) {
   const fail = (status, error) => {
@@ -56,7 +59,9 @@ export async function submitApplication(req, res) {
   const phone = clean(b.phone);
   const email = clean(b.email);
   const message = clean(b.message);
-  const jobId = parseId(b.jobId);
+  // "general": a résumé left without a position; filed with no job and this title
+  const general = b.jobId === "general";
+  const jobId = general ? null : parseId(b.jobId);
 
   if (!fullName || !phone || !email) return fail(400, "Full name, phone and email are required.");
   if (fullName.length > 150) return fail(400, "Full name must be 150 characters or fewer.");
@@ -64,13 +69,15 @@ export async function submitApplication(req, res) {
   if (email.length > 150 || !EMAIL_RE.test(email)) return fail(400, "Please enter a valid email address.");
   if (message.length > MAX_MESSAGE) return fail(400, `Message must be ${MAX_MESSAGE} characters or fewer.`);
   if (!req.file) return fail(400, "Please attach your resume.");
-  if (jobId === null) return fail(400, "Please choose a position.");
+  if (jobId === null && !general) return fail(400, "Please choose a position.");
 
   try {
-    const job = await pool.query(
-      "SELECT id, COALESCE(NULLIF(title_th, ''), title_en) AS title FROM career_jobs WHERE id = $1 AND is_active = true",
-      [jobId]
-    );
+    const job = general
+      ? { rows: [{ title: GENERAL_JOB_TITLE }] }
+      : await pool.query(
+          "SELECT id, COALESCE(NULLIF(title_th, ''), title_en) AS title FROM career_jobs WHERE id = $1 AND is_active = true",
+          [jobId]
+        );
     if (!job.rows.length) return fail(400, "This position is no longer open.");
 
     const { rows } = await pool.query(
