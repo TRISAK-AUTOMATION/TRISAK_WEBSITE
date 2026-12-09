@@ -1,0 +1,163 @@
+{
+  "name": "MP2100 Series",
+  "slug": "mp2100-series",
+  "tagline": "PCI-board machine controller with sequence and motion control for MECHATROLINK-II servo systems.",
+  "tagline_th": "Machine Controller แบบบอร์ด PCI รวม sequence control และ motion control สำหรับระบบเซอร์โว MECHATROLINK-II",
+  "description": "The MP2100 is a machine controller of the MP2000 series with complete sequence control and motion control integrated into a half-size PCI board. Installed in a personal computer, it communicates at high speed with servo drives over MECHATROLINK-I or MECHATROLINK-II, controlling up to 21 stations including up to 16 servo axes, and has 5 digital inputs and 4 digital outputs on board. Up to four boards can be installed in one host computer. A library of 50 motion API functions for languages such as C is provided for host computer applications, and the self-configuration function detects connected MECHATROLINK-II devices and sets the required parameters automatically. The MP2101 is a high-speed version of the MP2100.",
+  "description_th": "MP2100 คือ Machine Controller ในตระกูล MP2000 ที่รวม sequence control และ motion control ไว้บนบอร์ด PCI ขนาด half-size ติดตั้งในคอมพิวเตอร์แล้วสื่อสารกับเซอร์โวไดรฟ์ความเร็วสูงผ่าน MECHATROLINK-I หรือ MECHATROLINK-II ควบคุมได้สูงสุด 21 สถานี รวมแกนเซอร์โวสูงสุด 16 แกน มีอินพุตดิจิทัล 5 จุด และเอาต์พุตดิจิทัล 4 จุด บนบอร์ด ติดตั้งได้สูงสุด 4 บอร์ดต่อคอมพิวเตอร์หนึ่งเครื่อง มีไลบรารี motion API 50 ฟังก์ชันสำหรับภาษาอย่าง C เพื่อเขียนโปรแกรมบนคอมพิวเตอร์ และฟังก์ชัน self-configuration ตรวจหาอุปกรณ์ MECHATROLINK-II ที่ต่ออยู่และตั้งค่าพารามิเตอร์ให้อัตโนมัติ รุ่น MP2101 คือรุ่นความเร็วสูงของ MP2100",
+  "key_specs": [
+    { "value": "16 axes", "label_en": "Max. servo axes per board", "label_th": "จำนวนแกนเซอร์โวสูงสุดต่อบอร์ด" },
+    { "value": "21 stations", "label_en": "Max. MECHATROLINK stations per board", "label_th": "จำนวนสถานี MECHATROLINK สูงสุดต่อบอร์ด" },
+    { "value": "4 boards", "label_en": "Max. boards per host computer", "label_th": "จำนวนบอร์ดสูงสุดต่อคอมพิวเตอร์" },
+    { "value": "PCI half-size", "label_en": "Board format", "label_th": "รูปแบบบอร์ด" }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Controller on a half-size PCI board",
+      "title_th": "คอนโทรลเลอร์บนบอร์ด PCI ขนาด half-size",
+      "body_en": "Sequence control and motion control on one half-size PCI board that fits almost any personal computer, powered from the PCI bus. The size is one fourth of the MP910.",
+      "body_th": "sequence control และ motion control อยู่บนบอร์ด PCI ขนาด half-size แผ่นเดียว ใส่ได้กับคอมพิวเตอร์เกือบทุกเครื่อง รับไฟจาก PCI bus ขนาดเหลือหนึ่งในสี่ของ MP910"
+    },
+    {
+      "image": "",
+      "title_en": "Motion API for host computer applications",
+      "title_th": "Motion API สำหรับโปรแกรมบนคอมพิวเตอร์",
+      "body_en": "A library of 50 motion API functions is provided for programming languages such as C, so host computer applications can command the motion system directly.",
+      "body_th": "มีไลบรารี motion API 50 ฟังก์ชันสำหรับภาษาโปรแกรมอย่าง C ให้โปรแกรมบนคอมพิวเตอร์สั่งงานระบบ motion ได้โดยตรง"
+    },
+    {
+      "image": "",
+      "title_en": "MECHATROLINK-II position, speed and torque control",
+      "title_th": "ควบคุมตำแหน่ง ความเร็ว และแรงบิดผ่าน MECHATROLINK-II",
+      "body_en": "MECHATROLINK-II enables position, speed and torque control and precise synchronous control, and the control mode can be changed online. Self-configuration detects connected devices and sets the required parameters automatically.",
+      "body_th": "MECHATROLINK-II รองรับการควบคุมตำแหน่ง ความเร็ว และแรงบิด รวมถึงการควบคุมแบบ synchronous ที่แม่นยำ และเปลี่ยนโหมดควบคุมขณะออนไลน์ได้ ฟังก์ชัน self-configuration ตรวจหาอุปกรณ์ที่ต่ออยู่และตั้งค่าพารามิเตอร์ให้อัตโนมัติ"
+    },
+    {
+      "image": "",
+      "title_en": "Expandable to 64 servo axes",
+      "title_th": "ขยายได้ถึง 64 แกนเซอร์โว",
+      "body_en": "Each board controls up to 21 stations including 16 servo axes. With four boards in one host computer, up to 84 stations including 64 servo axes can be controlled.",
+      "body_th": "แต่ละบอร์ดควบคุมได้สูงสุด 21 สถานี รวมแกนเซอร์โว 16 แกน เมื่อใส่ 4 บอร์ดในคอมพิวเตอร์เครื่องเดียว ควบคุมได้สูงสุด 84 สถานี รวมแกนเซอร์โว 64 แกน"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Hardware",
+      "title_th": "ฮาร์ดแวร์",
+      "rows": [
+        { "value": "MP2100: JAPMC-MC2100-E, JAPMC-MC2100; MP2101 (high-speed version): JAPMC-MC2102-E", "label_en": "Models", "label_th": "รุ่น" },
+        { "value": "+5 VDC supplied from PCI bus, approx. 0.5 A max.", "label_en": "Power supply", "label_th": "แหล่งจ่ายไฟ" },
+        { "value": "MP2100: 8 MBytes (user area 5.5 MBytes); MP2101: 16 MBytes (user area 11.5 MBytes)", "label_en": "Flash memory", "label_th": "หน่วยความจำ Flash" },
+        { "value": "16 MBytes", "label_en": "SDRAM", "label_th": "SDRAM" },
+        { "value": "256 kBytes: M registers, S registers, trace memory, alarm history (battery backup)", "label_en": "SRAM", "label_th": "SRAM" },
+        { "value": "5 digital inputs (1 also used as interrupt input), 24 VDC, 4.1 mA (TYP), source/sink mode; 4 digital outputs, 24 VDC, 100 mA (TYP), open-collector sink mode", "label_en": "I/O signals", "label_th": "สัญญาณ I/O" },
+        { "value": "106.68 × 174.63 mm (W × D), PCI half-size", "label_en": "Dimensions", "label_th": "ขนาด" },
+        { "value": "140 g", "label_en": "Approx. mass", "label_th": "น้ำหนักโดยประมาณ" }
+      ]
+    },
+    {
+      "title_en": "Motion network",
+      "title_th": "เครือข่าย Motion",
+      "rows": [
+        { "value": "MECHATROLINK-I (4 Mbps) or MECHATROLINK-II (10 Mbps), 1 channel", "label_en": "Interface", "label_th": "อินเทอร์เฟซ" },
+        { "value": "Up to 21 stations (SERVOPACK and I/O), SERVOPACK for up to 16 axes", "label_en": "Connectable stations", "label_th": "จำนวนสถานีที่ต่อได้" },
+        { "value": "9 stations max. at 1 ms; 21 stations max. at 2 ms", "label_en": "Stations by communication cycle (built-in SVB)", "label_th": "จำนวนสถานีตามรอบการสื่อสาร (SVB ในตัว)" },
+        { "value": "Up to 4 boards per host computer (84 stations, 64 servo axes)", "label_en": "Boards per host computer", "label_th": "จำนวนบอร์ดต่อคอมพิวเตอร์" }
+      ]
+    },
+    {
+      "title_en": "PLC functions",
+      "title_th": "ฟังก์ชัน PLC",
+      "rows": [
+        { "value": "Ladder diagram (relay circuit); text-type language (numeric and logic operations)", "label_en": "Programming languages", "label_th": "ภาษาโปรแกรม" },
+        { "value": "High-speed scan 1 to 32 ms, low-speed scan 2 to 300 ms (integral multiple of MECHATROLINK communication cycle); MP2101: high-speed scan 0.5 to 32 ms, low-speed scan 2 to 300 ms (0.5 ms units)", "label_en": "Scan time setting", "label_th": "การตั้งเวลา scan" },
+        { "value": "DWG.A 64, DWG.I 64, DWG.H 200, DWG.L 500 drawings max.; up to 1,000 steps per drawing; up to 500 user functions; up to 256 motion/sequence programs", "label_en": "User drawings and programs", "label_th": "Drawing และโปรแกรมผู้ใช้" },
+        { "value": "M registers 64 kwords; S registers 8 kwords; I/O registers 32 kwords each; C registers 16 kwords", "label_en": "Data memory", "label_th": "หน่วยความจำข้อมูล" },
+        { "value": "128 kwords (32 kwords × 4 groups), 16 points defined", "label_en": "Data trace", "label_th": "Data trace" }
+      ]
+    },
+    {
+      "title_en": "Motion control",
+      "title_th": "Motion control",
+      "rows": [
+        { "value": "Up to 16 axes", "label_en": "Controlled axes per module", "label_th": "จำนวนแกนที่ควบคุมต่อโมดูล" },
+        { "value": "Up to 16 linear axes, 2 circular axes, 3 helical axes", "label_en": "Interpolation", "label_th": "Interpolation" },
+        { "value": "Positioning, external positioning, zero point return, interpolation, JOG, STEP; speed, torque and phase control (MECHATROLINK-II only)", "label_en": "Control functions", "label_th": "ฟังก์ชันการควบคุม" },
+        { "value": "mm, inch, deg, pulse, m", "label_en": "Reference unit", "label_th": "หน่วยคำสั่ง" },
+        { "value": "Linear, asymmetric, S-curve, exponent", "label_en": "Acceleration/deceleration type", "label_th": "รูปแบบเร่ง/ลดความเร็ว" }
+      ]
+    },
+    {
+      "title_en": "Environment",
+      "title_th": "สภาพแวดล้อม",
+      "rows": [
+        { "value": "0 to 55 °C", "label_en": "Operating temperature", "label_th": "อุณหภูมิใช้งาน" },
+        { "value": "-25 to 85 °C", "label_en": "Storage temperature", "label_th": "อุณหภูมิเก็บรักษา" },
+        { "value": "30% to 95% (no condensation)", "label_en": "Humidity", "label_th": "ความชื้น" },
+        { "value": "EN 55011, EN 61000-6-2, EN 61000-6-4 (Group 1 Class A)", "label_en": "Conformity standards", "label_th": "มาตรฐาน" }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [],
+  "catalog_url": "https://www.yaskawa.eu.com/Global%20Assets/Downloads/Technical_Documentation/MP_Machine%20Controller/MP2000%20Series/MP2100_MP2100M/MP2100_MP2100M_USER_S_MANUAL_DESIGN_AND_MAINTENANCE_SIEP_C880700_01.pdf",
+  "model_prefixes": "JAPMC-MC2100-",
+  "sources": [
+    {
+      "label": "Machine Controller MP2100/MP2100M User's Manual Design and Maintenance (SIEP C880700 01E <7>-0, August 2022)",
+      "url": "https://www.yaskawa.eu.com/Global%20Assets/Downloads/Technical_Documentation/MP_Machine%20Controller/MP2000%20Series/MP2100_MP2100M/MP2100_MP2100M_USER_S_MANUAL_DESIGN_AND_MAINTENANCE_SIEP_C880700_01.pdf"
+    },
+    {
+      "label": "Machine Controller MP2100/MP2100M, Expansion I/F Board MP2100MEX Safety Precautions (TOBP C880700 01J)",
+      "url": "https://www.yaskawa.eu.com/Global%20Assets/Downloads/Technical_Documentation/MP_Machine%20Controller/MP2000%20Series/MP2100_MP2100M/MP2100MEX%20%20SAFETY%20PRECAUTIONS%20TOBP%20C880700%2001.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      {
+        "file": "MP2100_MP2100M_USER_S_MANUAL_DESIGN_AND_MAINTENANCE_SIEP_C880700_01.pdf",
+        "revision": "SIEP C880700 01E <7>-0, August 2022",
+        "url": "https://www.yaskawa.eu.com/_downloads/machine-controller-mp210-mp210m-user-s-manual-design-and-maintenance_d5323",
+        "pages_used": "p.1-2 MP2100 features; p.1-6 modules/models; p.1-9 system configuration; p.2-2 hardware specs; p.2-3 operating environment; p.2-4 to 2-6 PLC and motion function lists; p.2-17 stations per communication cycle"
+      },
+      {
+        "file": "MP2100MEX SAFETY PRECAUTIONS TOBP C880700 01.pdf",
+        "revision": "TOBP C880700 01J",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d5321",
+        "pages_used": "p.1 model list (JAPMC-MC2100(-E), -MC2102-E, -MC2140(-E), -MC2142-E, -MC2102T-E, -MC2142T-E); Japanese text mostly lost in extraction"
+      }
+    ],
+    "empty_fields": [
+      "applications_en / applications_th / application_items: no application list in the documents",
+      "highlights[].image",
+      "Vibration/shock resistance: 'Depends on the personal computer' (not shown)",
+      "No official product page or catalog for MP2100 found on Yaskawa domains (yaskawa.com MP2100 page returns 404)"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "Whole tagline", "why": "Built from manual p.1-2 features and 'Using this Manual' intro." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from manual p.1-2 features and p.2-2 hardware specs; 'MP2000 series' from download path/folder name and MPE720 manual title." },
+      { "field": "highlights", "text": "Four highlight texts", "why": "Paraphrased from manual p.1-2 features (1)-(5)." },
+      { "field": "key_specs / spec_groups labels and grouping", "text": "Group titles and labels", "why": "Grouping chosen by editor." },
+      { "field": "spec_groups 'Models'", "text": "MP2100 = JAPMC-MC2100-E/-MC2100; MP2101 = JAPMC-MC2102-E", "why": "Pairing from p.2-2 table columns (interleaved in text extraction) and safety precautions model list." },
+      { "field": "spec_groups 'Operating/Storage temperature', 'Humidity', 'Conformity standards'", "text": "Values", "why": "p.2-3 environment table columns interleaved in text extraction; values paired with items by order." },
+      { "field": "spec_groups symbols", "text": "×, °C", "why": "pdftotext dropped these symbols; restored by editor." },
+      { "field": "spec_groups 'Stations by communication cycle (built-in SVB)'", "text": "9 stations at 1 ms; 21 at 2 ms", "why": "Read from MP2100M system configuration figure (built-in SVB of CPU Module) p.1-10 / p.2-17; applied to MP2100 since its CPU board is equivalent (p.1-4)." }
+    ],
+    "conflicts": [
+      { "item": "Battery-backed memory", "detail": "p.2-2 hardware specs: SRAM 256 kBytes (battery backup). p.2-4 PLC function list: battery backup 512 kBytes. Page uses 256 kBytes from hardware specs; verify." },
+      { "item": "Manual cover title", "detail": "PDF cover and EU download page title read 'MP210/MP210M', while body text and file name say MP2100/MP2100M; treated as the MP2100 manual." }
+    ],
+    "needs_manual_download": [],
+    "variants": {
+      "included": "JAPMC-MC2100-E (MP2100), JAPMC-MC2102-E (MP2101 high-speed version) in content; model_prefixes 'JAPMC-MC2100-' matches only JAPMC-MC2100-E (and other JAPMC-MC2100-□ suffixes).",
+      "not_matched": "Base model 'JAPMC-MC2100' (no dash suffix) is NOT matched by prefix 'JAPMC-MC2100-'. MP2101 'JAPMC-MC2102-E' is also not matched; add 'JAPMC-MC2102-' if wanted. MP2100M/MP2101M (JAPMC-MC2140(-E), JAPMC-MC2142-E) and T variants (JAPMC-MC2102T-E, JAPMC-MC2142T-E) are covered by the same manual but left out of prefixes.",
+      "discontinued": "No discontinuation notice found in the documents read. yaskawa.com MP-series page no longer lists MP2100 (MP2100 URL 404), but no legacy statement found; is_legacy left false. Verify."
+    },
+    "website_category": "Machine Controller (PC board type)"
+  }
+}

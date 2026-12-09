@@ -1,0 +1,137 @@
+{
+  "name": "MP2300 Series",
+  "slug": "mp2300-series",
+  "tagline": "Compact all-in-one machine controller combining motion and sequence control, with three option slots.",
+  "tagline_th": "Machine Controller แบบ all-in-one ขนาดกะทัดรัด รวม motion control และ sequence control พร้อมช่องเสียบโมดูลเสริม 3 ช่อง",
+  "description": "The MP2300 is an all-in-one, compact machine controller in the MP2000 family that combines power supply, CPU, MECHATROLINK motion control (SVB), I/O and communication in one system. It consists of a Basic Module (JEPMC-MP2300 / JEPMC-MP2300-E) that performs motion control and sequence control, plus up to three Optional Modules for I/O, motion and communication, which can be inserted into any of the three slots. The built-in MECHATROLINK-I/II port controls up to 16 axes (up to 48 axes with two additional SVB Modules) with position, speed, torque and phase control, and Communication Modules add networks such as Ethernet, DeviceNet, PROFIBUS, EtherNet/IP, EtherCAT, PROFINET and CC-Link. Yaskawa lists the MP2300 as a legacy product that is no longer promoted and not intended for new applications.",
+  "description_th": "MP2300 คือ Machine Controller แบบ all-in-one ขนาดกะทัดรัดในตระกูล MP2000 รวมแหล่งจ่ายไฟ CPU motion control ผ่าน MECHATROLINK (SVB) I/O และการสื่อสารไว้ในระบบเดียว ประกอบด้วย Basic Module (JEPMC-MP2300 / JEPMC-MP2300-E) ที่ทำ motion control และ sequence control และ Optional Module สูงสุด 3 ตัวสำหรับ I/O, motion และการสื่อสาร เสียบได้ทุกช่องจาก 3 ช่อง พอร์ต MECHATROLINK-I/II ในตัวควบคุมได้สูงสุด 16 แกน (สูงสุด 48 แกนเมื่อติดตั้ง SVB Module เพิ่ม 2 ตัว) รองรับการควบคุมตำแหน่ง ความเร็ว แรงบิด และเฟส และเพิ่มเครือข่าย เช่น Ethernet, DeviceNet, PROFIBUS, EtherNet/IP, EtherCAT, PROFINET และ CC-Link ได้ด้วย Communication Module ทั้งนี้ Yaskawa ระบุว่า MP2300 เป็นสินค้า legacy ไม่ได้โปรโมตแล้ว และไม่แนะนำสำหรับงานใหม่",
+  "key_specs": [
+    { "value": "48 axes", "label_en": "Max. controlled axes (with two additional SVB Modules)", "label_th": "จำนวนแกนสูงสุด (เมื่อติดตั้ง SVB Module เพิ่ม 2 ตัว)" },
+    { "value": "3 slots", "label_en": "Option slots for Optional Modules", "label_th": "ช่องเสียบ Optional Module" },
+    { "value": "8 MB", "label_en": "Flash memory (user area 5.5 MB)", "label_th": "หน่วยความจำ Flash (พื้นที่ผู้ใช้ 5.5 MB)" },
+    { "value": "10 Mbps", "label_en": "MECHATROLINK-II baud rate", "label_th": "ความเร็ว MECHATROLINK-II" }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "All-in-one and flexible",
+      "title_th": "All-in-one และยืดหยุ่น",
+      "body_en": "Power supply, CPU, SVB motion control and I/O are combined in one Basic Module. Optional Modules can be inserted into any of the three slots, so the optimum system can be built for the machine.",
+      "body_th": "รวมแหล่งจ่ายไฟ CPU motion control (SVB) และ I/O ไว้ใน Basic Module เดียว เสียบ Optional Module ได้ทุกช่องจาก 3 ช่อง จัดระบบให้เหมาะกับเครื่องจักรได้"
+    },
+    {
+      "image": "",
+      "title_en": "Precise motion over MECHATROLINK-II",
+      "title_th": "Motion control แม่นยำผ่าน MECHATROLINK-II",
+      "body_en": "MECHATROLINK-II enables position, speed and torque control and precise synchronous control, and the control mode can be changed while online. Linear, circular and helical interpolation are supported.",
+      "body_th": "MECHATROLINK-II รองรับการควบคุมตำแหน่ง ความเร็ว และแรงบิด รวมถึง synchronous control ที่แม่นยำ และเปลี่ยนโหมดควบคุมขณะออนไลน์ได้ รองรับ linear, circular และ helical interpolation"
+    },
+    {
+      "image": "",
+      "title_en": "Open networks and self-configuration",
+      "title_th": "เครือข่ายเปิดและตั้งค่าอัตโนมัติ",
+      "body_en": "Communication Modules add Ethernet, DeviceNet, PROFIBUS, MPLINK, CP-215, FL-net, EtherNet/IP, EtherCAT, CompoNet, PROFINET and CC-Link. The self-configuration function detects devices connected to MECHATROLINK and sets the required parameters automatically.",
+      "body_th": "Communication Module เพิ่มเครือข่าย Ethernet, DeviceNet, PROFIBUS, MPLINK, CP-215, FL-net, EtherNet/IP, EtherCAT, CompoNet, PROFINET และ CC-Link ฟังก์ชัน self-configuration ตรวจหาอุปกรณ์ที่ต่อกับ MECHATROLINK และตั้งค่าพารามิเตอร์ที่จำเป็นให้อัตโนมัติ"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Basic Module",
+      "title_th": "Basic Module",
+      "rows": [
+        { "value": "JEPMC-MP2300, JEPMC-MP2300-E", "label_en": "Model", "label_th": "รุ่น" },
+        { "value": "1 Basic Module + up to 3 Optional Modules", "label_en": "Configuration", "label_th": "การประกอบระบบ" },
+        { "value": "24 VDC (±20%)", "label_en": "Input voltage", "label_th": "แรงดันไฟเข้า" },
+        { "value": "1 A max.", "label_en": "Current consumption", "label_th": "กระแสที่ใช้" },
+        { "value": "120 × 130 × 108 mm (W × H × D)", "label_en": "Dimensions", "label_th": "ขนาด" },
+        { "value": "450 g", "label_en": "Mass", "label_th": "น้ำหนัก" }
+      ]
+    },
+    {
+      "title_en": "Memory and programming",
+      "title_th": "หน่วยความจำและการเขียนโปรแกรม",
+      "rows": [
+        { "value": "8 MB (user area 5.5 MB)", "label_en": "Flash memory", "label_th": "หน่วยความจำ Flash" },
+        { "value": "16 MB", "label_en": "SDRAM", "label_th": "SDRAM" },
+        { "value": "256 kB (M registers, S registers, trace memory, alarm history; battery backup)", "label_en": "SRAM", "label_th": "SRAM" },
+        { "value": "Ladder diagram and text-type language", "label_en": "Programming languages", "label_th": "ภาษาโปรแกรม" },
+        { "value": "High-speed scan 1 to 32 ms; low-speed scan 2 to 300 ms (integral multiples of the MECHATROLINK communication cycle)", "label_en": "Scan time setting", "label_th": "การตั้งเวลาสแกน" },
+        { "value": "Up to 256", "label_en": "Motion programs", "label_th": "Motion program" }
+      ]
+    },
+    {
+      "title_en": "Motion control",
+      "title_th": "Motion control",
+      "rows": [
+        { "value": "MECHATROLINK-I, MECHATROLINK-II; 1 channel; up to 21 stations (SERVOPACKs for up to 16 axes); 4 Mbps (MECHATROLINK-I) or 10 Mbps (MECHATROLINK-II)", "label_en": "Built-in motion network", "label_th": "เครือข่าย motion ในตัว" },
+        { "value": "Up to 16 axes per module (up to 48 axes when two SVB Modules are mounted)", "label_en": "Controlled axes", "label_th": "จำนวนแกนที่ควบคุมได้" },
+        { "value": "Up to 16 linear axes, 2 circular axes and 3 helical axes", "label_en": "Interpolation", "label_th": "Interpolation" },
+        { "value": "Position, speed, torque and phase control (speed, torque and phase control only with MECHATROLINK-II)", "label_en": "Control modes", "label_th": "โหมดควบคุม" }
+      ]
+    },
+    {
+      "title_en": "Built-in I/O",
+      "title_th": "I/O ในตัว",
+      "rows": [
+        { "value": "8 points, 24 VDC, sink/source mode (DI-00 shared with interrupts)", "label_en": "Inputs", "label_th": "อินพุต" },
+        { "value": "4 points, transistor open-collector sink mode, 100 mA max.", "label_en": "Outputs", "label_th": "เอาต์พุต" }
+      ]
+    },
+    {
+      "title_en": "Environment",
+      "title_th": "สภาพแวดล้อม",
+      "rows": [
+        { "value": "0 to 55°C", "label_en": "Operating temperature", "label_th": "อุณหภูมิใช้งาน" },
+        { "value": "-25 to 85°C", "label_en": "Storage temperature", "label_th": "อุณหภูมิจัดเก็บ" },
+        { "value": "30% to 95% (no condensation)", "label_en": "Operating humidity", "label_th": "ความชื้นใช้งาน" },
+        { "value": "EN 61000-6-2, EN 61000-6-4, EN 55011 (Group 1, Class A)", "label_en": "Noise resistance", "label_th": "ความทนทานต่อสัญญาณรบกวน" }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [],
+  "catalog_url": null,
+  "model_prefixes": "JEPMC-MP2300-",
+  "sources": [
+    { "label": "MP2300 product page (Yaskawa America)", "url": "https://www.yaskawa.com/products/motion/machine-controllers/mp-series/mp2300" },
+    { "label": "Machine Controller MP2300 Basic Module User's Manual (SIEP C880700 03G)", "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC88070003&cmd=documents&documentName=siepc88070003g_14_0.pdf" }
+  ],
+  "is_new": false,
+  "is_legacy": true,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      { "file": "siepc88070003g_14_0.pdf", "revision": "SIEP C880700 03G", "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC88070003&cmd=documents&documentName=siepc88070003g_14_0.pdf", "pages_used": "1-2 Features; 1-3/1-4 configuration and module list; 2-2 hardware specs; 2-3 environmental conditions; 2-4 PLC function specs; 2-5 motion control specs; 3-15/3-16 CPU I/O input/output circuits" },
+      { "file": "MP2300 product page (HTML)", "revision": "accessed 2026-12-09", "url": "https://www.yaskawa.com/products/motion/machine-controllers/mp-series/mp2300", "pages_used": "Legacy notice, overview text, 'Up to 48 Axes', specifications table" },
+      { "file": "MP2300 Quick Reference Guide Rev1.5", "revision": "Rev1.5 (04/07/2006)", "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=QRG.MP2300.01&cmd=documents&documentName=MP2300%20Quick%20Reference%20Guide%20Rev1.5.pdf", "pages_used": "Checked only for model/family scope; no values used, not listed in sources" }
+    ],
+    "empty_fields": [
+      "applications_en / applications_th / application_items: documents give no application list (product page only says 'a variety of applications')",
+      "highlights[].image",
+      "catalog_url: no MP2300 catalog found on Yaskawa domains"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "Compact all-in-one machine controller combining motion and sequence control, with three option slots.", "why": "Built from manual 1-2 Features and 1-3 configuration." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from manual 1-2 to 1-4 and 2-5; legacy sentence from product page. 'MP2000 family' from product page Manuals list ('MP2000 Series (MP2300-MP2200)')." },
+      { "field": "highlights", "text": "Three highlight texts", "why": "Paraphrased from manual 1-2 Features and 2-5 interpolation spec." },
+      { "field": "spec_groups 'Basic Module' power/dimension/mass and 'Memory' rows", "text": "24 VDC (±20%), 1 A max., 120 × 130 × 108 mm, 450 g, 8 MB / 16 MB / 256 kB", "why": "Manual 2-2 hardware table item and value columns are interleaved in text extraction; values paired with items by order." },
+      { "field": "spec_groups 'Environment' rows", "text": "Temperatures and humidity", "why": "Manual 2-3 table interleaved; operating humidity paired as 30% to 95% and storage humidity (5% to 95%) left out because pairing is uncertain." },
+      { "field": "spec_groups 'Built-in I/O' rows", "text": "8 inputs / 4 outputs details", "why": "Manual 3-15/3-16 tables interleaved; values paired by order." },
+      { "field": "spec_groups grouping and labels", "text": "Group titles", "why": "Grouping chosen by editor." },
+      { "field": "symbols", "text": "±, ×, °C", "why": "pdftotext dropped these symbols; restored by editor." }
+    ],
+    "conflicts": [
+      { "item": "Flash memory", "detail": "Product page specs: '2 Mb internal Flash'. Manual SIEP C880700 03G 2-2/2-4: 8 MBytes (user area 5.5 MBytes). Used manual." },
+      { "item": "Network list", "detail": "Product page lists Ethernet TCP/IP, Modbus TCP, Serial Memobus, Token Ring, DeviceNet, Profibus slave. Manual 1-2 lists a longer Communication Module list (incl. EtherNet/IP, EtherCAT, PROFINET, CC-Link). Used manual." },
+      { "item": "Processor speed", "detail": "Product page: 166 MHz; not found in manual. Left out." }
+    ],
+    "needs_manual_download": [],
+    "variants": {
+      "included": "JEPMC-MP2300-E (manual 1-4, 2-2: 'JEPMC-MP2300 (-E)'). Prefix 'JEPMC-MP2300-' matches only the -E model; a product stored as base 'JEPMC-MP2300' (no dash suffix) will NOT match.",
+      "excluded": "Optional Modules (JAPMC-MC23xx, JAPMC-IO23xx, JAPMC-CM23xx etc.) are shared across the MP2000 family and have other prefixes, not matched. MP2300S (JEPMC-MP2300S-E) and MP2310 are not part of this manual or product page; they are separate products on Yaskawa's site and are not matched ('JEPMC-MP2300-' does not match 'JEPMC-MP2300S-').",
+      "discontinued": "Yaskawa America product page: 'The MP2300 is a legacy product and no longer promoted. Legacy products can still be purchased, but are not intended for new applications.' is_legacy set true."
+    },
+    "website_category": "Machine Controller (Motion) - existing category to be chosen by main agent"
+  }
+}
