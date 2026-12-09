@@ -5,7 +5,7 @@
 -- Safe to run more than once.
 --
 -- Usage:
---   psql -U postgres -d trisak -f migrations/067_career_why_images.sql
+--   psql -U postgres -d trisak_website -f migrations/067_career_why_images.sql
 
 ALTER TABLE career_page_content
   ADD COLUMN IF NOT EXISTS why_images JSONB NOT NULL DEFAULT '[]'::jsonb;

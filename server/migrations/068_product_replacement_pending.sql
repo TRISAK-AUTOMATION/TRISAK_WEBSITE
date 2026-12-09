@@ -11,7 +11,7 @@
 -- is dropped and re-added (values are recomputed; nothing stored is lost).
 -- Apply before deploying the server that saves replacementPending. Safe to run more than once.
 --
--- Run:  psql -U postgres -d trisak_website -f migrations/067_product_replacement_pending.sql
+-- Run:  psql -U postgres -d trisak_website -f migrations/068_product_replacement_pending.sql
 --
 -- Rollback: re-run the generated-column block of 035 (drop + add availability_status
 -- with its original CASE), then ALTER TABLE products DROP COLUMN replacement_pending.
