@@ -3368,3 +3368,31 @@ a.products-finder__name:hover {
   /* the hero grid row gap (24px) is the space above */
   margin-top: 0;
 }
+
+/* =========================================================
+   Products / Contacts / Career heroes: proportions on larger screens.
+   The height grows a little with the screen (was a fixed 412px + header,
+   which read as a thin band on wide screens), the space above and below the
+   copy is balanced, and the sub is sized to sit with the large title.
+   ========================================================= */
+.hero--compact.hero--products,
+.hero--compact.hero--brand {
+  min-height: calc(clamp(412px, 50vh, 520px) + var(--hero-under-header, 0px));
+  --hero-pt: clamp(36px, 6vh, 64px);
+  padding-bottom: clamp(32px, 5vh, 52px);
+}
+.hero--products .hero__sub,
+.hero--brand .hero__sub {
+  font-size: clamp(1.05rem, 0.9rem + 0.35vw, 1.2rem);
+  line-height: 1.6;
+  max-width: 64ch;
+}
+/* bottom row: the logos line up with the numbers, the labels hang below */
+.products-hero__stats,
+.hero-brand__row {
+  align-items: flex-start;
+}
+.products-hero__brands,
+.hero-brand__brands {
+  min-height: clamp(1.54rem, 2.2vw, 2.04rem); /* the numbers' line box */
+}
