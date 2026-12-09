@@ -1,4 +1,6 @@
+import { useRef } from "react";
 import { Link } from "react-router-dom";
+import { useStaggerIn } from "../hooks/useInView.js";
 import { useLanguage } from "../i18n/LanguageContext.jsx";
 import { translations } from "../i18n/translations.js";
 import FeatureIcon from "./featureIcons.jsx";
@@ -144,12 +146,15 @@ function buildFallbackPillars() {
  */
 export default function SolutionPillars({ pillars }) {
   const { lang } = useLanguage();
+  const gridRef = useRef(null);
+  // cards rise in one by one as they scroll into view (once the data is in)
+  useStaggerIn(gridRef, ".pillar-card", [pillars]);
 
   if (pillars === undefined) return <div className="pillar-grid-placeholder" aria-hidden="true" />;
   const cards = pillars === null ? buildFallbackPillars() : pillars;
 
   return (
-    <div className="pillar-grid">
+    <div className="pillar-grid pillar-grid--stagger" ref={gridRef}>
       {cards.map((pillar, i) => (
         <PillarCard key={pillar.id} pillar={pillar} index={i} lang={lang} />
       ))}

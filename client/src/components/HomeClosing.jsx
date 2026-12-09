@@ -1,4 +1,6 @@
+import { useRef } from "react";
 import { Link } from "react-router-dom";
+import useInView from "../hooks/useInView.js";
 
 /**
  * Home: the closing section. A blue card (the same world as the "Why TRISAK"
@@ -20,10 +22,13 @@ export default function HomeClosing({ title, labels, actions, id = "home-closing
     { to: "/contacts", label: labels.contact },
   ];
   const lines = Array.isArray(title) ? title.filter(Boolean) : [title];
+  const cardRef = useRef(null);
+  // the drawing traces itself in, then the text and buttons follow
+  const inView = useInView(cardRef, { threshold: 0.35 });
   return (
-    <section className="home-closing" aria-labelledby={id}>
+    <section className={`home-closing${inView ? " is-in" : ""}`} aria-labelledby={id}>
       <div className="container">
-        <div className="home-closing__card">
+        <div className="home-closing__card" ref={cardRef}>
           <span className="home-closing__drawing" aria-hidden="true" />
           <span className="home-closing__sweep" aria-hidden="true" />
 

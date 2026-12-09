@@ -3362,8 +3362,9 @@ a.products-finder__name:hover {
    then the brands/figures row */
 .products-hero__text::after {
   display: block;
-  margin-top: 24px;
+  margin-top: 18px;
 }
 .products-hero__stats {
-  margin-top: 36px;
+  /* the hero grid row gap (24px) is the space above */
+  margin-top: 0;
 }
