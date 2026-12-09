@@ -1,10 +1,16 @@
-# ขั้นตอนการเพิ่ม Series (Omron)
+# ขั้นตอนการเพิ่ม Series (Omron, Yaskawa)
 
 ใช้กับงานเพิ่มหรือเติมข้อมูลในตาราง `series` ทุกครั้ง ทำตามลำดับ และหยุดรอผู้ใช้ตามที่ระบุ
+ทำทีละแบรนด์ต่อรอบ ห้ามปน Omron กับ Yaskawa ในรอบเดียวกัน
+
+| แบรนด์ | `brands.slug` | `brand_id` | โดเมนเอกสารที่ใช้ได้ |
+|---|---|---|---|
+| Omron | `omron` | 1 | omron.com, files.omron.eu, assets.omron.com, fa.omron.co.jp |
+| Yaskawa | `yaskawa` | 2 | yaskawa.co.jp, yaskawa.com, yaskawa.eu.com, yaskawa-global.com, e-mechatronics.com |
 
 ## ขั้นที่ 1 — สำรวจ (ยังไม่แก้อะไร)
 
-- หาสินค้าที่ `series_id` ว่าง จัดกลุ่มตาม prefix ของรุ่น
+- หาสินค้าของแบรนด์ที่ทำรอบนี้ที่ `series_id` ว่าง จัดกลุ่มตาม prefix ของรุ่น
 - ทำตาราง: **Series ที่น่าจะเป็น | จำนวนสินค้า | ตัวอย่างรุ่น | หมวดที่เสนอ**
 - เรียงจากจำนวนสินค้ามากไปน้อย แล้ว **รอให้ผู้ใช้เลือก** ก่อนทำขั้นต่อไป
 
@@ -15,13 +21,13 @@
   cd server
   "/c/Program Files/PostgreSQL/18/bin/pg_dump.exe" -Fc -f seeds/backup/trisak_website-<YYYYMMDD-HHMMSS>.dump "<DATABASE_URL จาก server/.env>"
   ```
-- เช็กว่า series มีอยู่แล้วหรือยัง ถ้ามีแล้วให้เติมเฉพาะส่วนที่ขาด **ห้ามลบของเดิม**
+- เช็กว่า series มีอยู่แล้วหรือยัง (ในแบรนด์เดียวกัน) ถ้ามีแล้วให้เติมเฉพาะส่วนที่ขาด **ห้ามลบของเดิม**
 - ใช้หมวดที่มีอยู่แล้วเท่านั้น **ห้ามสร้างหมวดใหม่เอง** ถ้าไม่มีหมวดที่เหมาะ ให้ระบุไว้ในรายงาน
 
 ## ขั้นที่ 3 — ดึงข้อมูล
 
 - ใช้ agent ย่อยแยกตามตระกูลสินค้า **ไม่เกิน 6 ตัว**
-- ใช้เอกสารจาก omron.com, files.omron.eu, assets.omron.com, fa.omron.co.jp **เท่านั้น**
+- ใช้เอกสารจากโดเมนของแบรนด์นั้นตามตารางด้านบน **เท่านั้น**
   (ห้ามใช้เว็บสำเนา เช่น dtsheet, alldatasheet และห้ามใช้เว็บตัวแทนจำหน่าย)
 - agent ย่อยอ่าน PDF เอง (`pdftotext -layout`) แล้วเขียนผลเป็น `server/seeds/series/<slug>.json`
   ตามรูปแบบช่องของ CJ Series (id 10) ดูตัวอย่างที่ `_format-example-cj-series.json`
@@ -34,12 +40,13 @@
 
 ## ขั้นที่ 4 — บันทึก
 
-- ตรวจ JSON ทุกไฟล์ก่อนเขียนลง DB (ช่องครบ, หน่วยตรงกัน, แหล่งที่มาเป็นโดเมน Omron, ไม่ซ้ำกับของเดิม)
+- ตรวจ JSON ทุกไฟล์ก่อนเขียนลง DB (ช่องครบ, หน่วยตรงกัน, แหล่งที่มาเป็นโดเมนของแบรนด์นั้น, ไม่ซ้ำกับของเดิม)
   ```
   cd server
   node seeds/series/validate.mjs <slug> [<slug> ...]
-  node seeds/series/apply-json.mjs <category_id> <slug> [<slug> ...]   # series ใหม่ = INSERT, มีอยู่แล้ว = เติมเฉพาะช่องว่าง
+  node seeds/series/apply-json.mjs <brand_slug> <category_id> <slug> [<slug> ...]   # brand_slug = omron | yaskawa; series ใหม่ = INSERT, มีอยู่แล้ว = เติมเฉพาะช่องว่าง
   ```
+  - `validate.mjs` ยอมรับโดเมนของทุกแบรนด์ในตาราง ให้ตรวจเองว่าแหล่งที่มาตรงกับแบรนด์ของ series
 - ตั้ง `model_prefixes` ให้ลงท้ายด้วย `-` (เช่น `E3Z-`) และเช็กว่าไม่จับสินค้าซ้อนกับ series อื่น
   - หมายเหตุ: ระบบผูกสินค้าเทียบ prefix กับ `products.model` และ `products.item_no` เท่านั้น
     ถ้า prefix ที่ลงท้าย `-` ผูกสินค้าไม่ได้ (เช่น `item_no` ไม่มีขีด) ให้รายงานผู้ใช้ ห้ามเปลี่ยนรูปแบบ prefix เอง
@@ -49,7 +56,7 @@
   node seeds/series/export-sql.mjs > seeds/series/series-data.sql
   ```
 - ตรวจไฟล์ที่จะ commit ว่าไม่มีรหัสผ่าน, connection string หรือ path ในเครื่อง
-- commit ลง branch `chore/omron-series-seeds` (**ห้าม push**)
+- commit ลง branch `chore/omron-series-seeds` ทั้งสองแบรนด์ (**ห้าม push**) ข้อความ commit ขึ้นต้นด้วยชื่อแบรนด์
 
 ## ขั้นที่ 5 — รายงาน
 

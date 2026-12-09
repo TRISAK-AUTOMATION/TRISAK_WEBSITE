@@ -3,7 +3,7 @@
 import fs from "node:fs";
 import pool from "../../src/config/db.js";
 
-const OFFICIAL = /^https:\/\/([a-z0-9-]+\.)*(omron\.com|omron\.eu|omron\.co\.jp)\//i;
+const OFFICIAL = /^https:\/\/([a-z0-9-]+\.)*(omron\.com|omron\.eu|omron\.co\.jp|yaskawa\.com|yaskawa\.co\.jp|yaskawa\.eu\.com|yaskawa-global\.com|e-mechatronics\.com)\//i;
 const STR = ["name", "slug", "tagline", "tagline_th", "description", "description_th", "applications_en", "applications_th", "catalog_url", "model_prefixes"];
 const ARR = { key_specs: ["value", "label_en", "label_th"], highlights: ["image", "title_en", "title_th", "body_en", "body_th"],
   spec_groups: ["title_en", "title_th", "rows"], application_items: ["image", "title_en", "title_th"], sources: ["label", "url"] };
