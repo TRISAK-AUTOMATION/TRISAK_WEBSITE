@@ -1,6 +1,7 @@
 import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import Chevron from "./Chevron.jsx";
+import useInView from "../hooks/useInView.js";
 
 // Colors cycled for the fallback slides (when the DB has no data yet, or
 // for the Thai UI, since the database currently only stores English
@@ -65,6 +66,8 @@ const IndustrySlide = memo(function IndustrySlide({ industry, index, offset, onS
     transform: `translate3d(calc(${slotOffsetExpr(offset)} + var(--ind-drag, 0px)), -50%, 0)`,
     opacity: isActive ? 1 : isVisible ? 0.85 : 0,
     zIndex: 10 - Math.abs(offset),
+    // left-to-right slot (0–4), for the entrance cascade
+    "--slot": Math.max(0, Math.min(4, offset + 2)),
   };
 
   const handleSelect = !isActive && isVisible ? () => onSelect(index) : undefined;
@@ -196,11 +199,15 @@ export default function IndustriesSlider({ industries, exploreLabel = "Explore M
   // Autoplay like LatestProductsCarousel: one step every 3s, timer restarts
   // after any move, paused on hover/drag and under reduced motion.
   const [hovered, setHovered] = useState(false);
+  // slides cascade in from the right the first time the slider is seen;
+  // autoplay waits for that, so the first step isn't spent off screen
+  const rootRef = useRef(null);
+  const inView = useInView(rootRef, { threshold: 0.3 }, [n]);
   useEffect(() => {
-    if (n < 2 || hovered || dragging || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return undefined;
+    if (n < 2 || !inView || hovered || dragging || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return undefined;
     const id = setTimeout(next, AUTOPLAY_MS);
     return () => clearTimeout(id);
-  }, [activeIndex, n, hovered, dragging, next]);
+  }, [activeIndex, n, inView, hovered, dragging, next]);
 
   const slides = useMemo(
     () => industries.map((ind, i) => ({ ind, index: i, offset: n ? relativeOffset(i, activeIndex, n) : 0 })),
@@ -210,7 +217,7 @@ export default function IndustriesSlider({ industries, exploreLabel = "Explore M
   if (n === 0) return null;
 
   return (
-    <div className="industries-slider" onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)}>
+    <div ref={rootRef} className={`industries-slider${inView ? " is-in" : ""}`} onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)}>
       <div
         ref={viewportRef}
         className={`industries-slider__viewport${dragging ? " is-dragging" : ""}`}

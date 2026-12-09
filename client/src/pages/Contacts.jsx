@@ -294,7 +294,7 @@ export default function Contacts() {
     <>
       {/* Fragment, not a wrapper: the hero must stay a sibling of .site-header
           so it slides up under the transparent header. */}
-      <section className={`hero hero--compact hero--centered ${heroBgImage ? "hero--has-bg" : ""}`}>
+      <section className={`hero hero--compact hero--brand${heroBgImage ? " hero--has-bg" : ""}`}>
         {heroBgImage && (
           <>
             <HeroBgMedia src={heroBgImage} />
@@ -302,9 +302,13 @@ export default function Contacts() {
           </>
         )}
         <div className="hero__grid-overlay" aria-hidden="true" />
-        <div className="container hero__content">
+        <div className="container hero__content hero-brand">
+          <div className="hero-brand__text">
           <span className="hero__meta">{cc("hero_meta", t("contacts.heroMeta"))}</span>
-          <h1>{cc("hero_title", t("contacts.heroTitle"))}</h1>
+          <h1>
+            <span className="hero-brand__title">{cc("hero_title", t("contacts.heroTitle"))}</span>
+            <span className="hero-brand__accent">{t("contacts.heroAccent")}</span>
+          </h1>
           <p className="hero__sub">{cc("hero_sub", t("contacts.heroSub"))}</p>
           <div className="hero__actions contact-hero__actions">
             {headPhone && (
@@ -327,6 +331,32 @@ export default function Contacts() {
               )
             )}
           </div>
+          </div>
+          {/* the essentials at a glance, along the bottom of the hero */}
+          <dl className="hero-brand__row hero-brand__facts">
+            {headPhone && (
+              <div>
+                <dt>{t("contacts.phoneLabel")}</dt>
+                <dd>
+                  <a href={telHref(headPhone)}>{headPhone}</a>
+                </dd>
+              </div>
+            )}
+            {headEmail && (
+              <div>
+                <dt>{t("contacts.emailLabel")}</dt>
+                <dd>
+                  <a href={`mailto:${headEmail}`}>{headEmail}</a>
+                </dd>
+              </div>
+            )}
+            {officeHours && (
+              <div>
+                <dt>{t("contacts.hoursLabel")}</dt>
+                <dd>{officeHours}</dd>
+              </div>
+            )}
+          </dl>
         </div>
       </section>
 

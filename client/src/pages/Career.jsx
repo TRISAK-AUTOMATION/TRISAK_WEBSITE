@@ -104,6 +104,7 @@ export default function Career() {
   const [applyJob, setApplyJob] = useState(null); // job the popup is open for
   const [pageContent, setPageContent] = useState(null);
   const [founded, setFounded] = useState(null);
+  const [brands, setBrands] = useState([]);
   const [detailInView, setDetailInView] = useState(false);
 
   useEffect(() => {
@@ -111,6 +112,10 @@ export default function Career() {
       .getCareerJobs()
       .then((list) => setCareerJobs(Array.isArray(list) ? list : []))
       .catch(() => setCareerJobs([]));
+    api
+      .getBrands()
+      .then((list) => setBrands(Array.isArray(list) ? list : []))
+      .catch(() => setBrands([]));
     api
       .getCareerPageContent()
       .then(setPageContent)
@@ -210,7 +215,7 @@ export default function Career() {
   return (
     <>
       {/* 1. Hero — admin-editable (Admin > ตำแหน่งงาน > Hero), falls back to translations */}
-      <section className={`hero hero--compact hero--centered career-hero${heroBgImage ? " hero--has-bg" : ""}`}>
+      <section className={`hero hero--compact hero--brand career-hero${heroBgImage ? " hero--has-bg" : ""}`}>
         {heroBgImage && (
           <>
             <HeroBgMedia src={heroBgImage} />
@@ -218,15 +223,50 @@ export default function Career() {
           </>
         )}
         <div className="hero__grid-overlay" aria-hidden="true" />
-        <div className="container hero__content">
+        <div className="container hero__content hero-brand">
+          <div className="hero-brand__text">
           <span className="hero__meta">{hero("hero_meta", t("career.heroMeta"))}</span>
-          <h1>{hero("hero_title", t("career.heroTitle"))}</h1>
+          <h1>
+            <span className="hero-brand__title">{hero("hero_title", t("career.heroTitle"))}</span>
+            <span className="hero-brand__accent">{t("career.heroAccent")}</span>
+          </h1>
           {heroSub && <p className="hero__sub">{heroSub}</p>}
           {jobs.length > 0 && (
             <div className="hero__actions">
               <button type="button" className="btn btn-primary" onClick={scrollToPositions}>
                 {t("career.viewPositions")} ({jobs.length}) <span className="btn-arrow">↓</span>
               </button>
+            </div>
+          )}
+          </div>
+          {/* the brands our engineers work with, and a few figures */}
+          {(brands.some((b) => b.logo_url) || jobs.length > 0 || years) && (
+            <div className="hero-brand__row">
+              {brands.some((b) => b.logo_url) && (
+                <ul className="hero-brand__brands" aria-label={t("career.heroBrands")}>
+                  {brands
+                    .filter((b) => b.logo_url)
+                    .map((b) => (
+                      <li key={b.slug}>
+                        <img src={b.logo_url} alt={b.name} loading="lazy" />
+                      </li>
+                    ))}
+                </ul>
+              )}
+              <dl className="hero-brand__figures">
+                {jobs.length > 0 && (
+                  <div>
+                    <dt>{t("career.statOpen")}</dt>
+                    <dd>{jobs.length}</dd>
+                  </div>
+                )}
+                {years > 0 && (
+                  <div>
+                    <dt>{t("career.statYears")}</dt>
+                    <dd>{years}</dd>
+                  </div>
+                )}
+              </dl>
             </div>
           )}
         </div>
