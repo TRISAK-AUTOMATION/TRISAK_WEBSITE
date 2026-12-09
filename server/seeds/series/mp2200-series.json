@@ -1,0 +1,153 @@
+{
+  "name": "MP2200 Series",
+  "slug": "mp2200-series",
+  "tagline": "Rack-type machine controller of the MP2000 family, expandable to four racks and up to 256 axes.",
+  "tagline_th": "Machine Controller แบบแร็คในตระกูล MP2000 ขยายได้ถึง 4 แร็ค ควบคุมได้สูงสุด 256 แกน",
+  "description": "The MP2200 is a rack-type machine controller in the MP2000 family. It expands the MP2300's capabilities to a rack system of up to nine modules per rack and up to four racks, with up to 256 axes of motion control while keeping position, speed, torque and phase control and electronic camming. A system is built from a Base Unit (JEPMC-BU2200 / -BU2210 / -BU2220, power supply and mounting base), a CPU Module (JAPMC-CP2200 / -CP2210 / -CP2220-E / -CP2230-E) and Optional Modules for motion, I/O and communication; the EXIOIF Module (JAPMC-EX2200) connects the racks. Up to 16 SVB-01 MECHATROLINK-II Motion Modules can be installed, for a total of 256 axes. Yaskawa lists the MP2200 as a legacy product that is no longer promoted and not intended for new applications.",
+  "description_th": "MP2200 คือ Machine Controller แบบแร็คในตระกูล MP2000 ขยายความสามารถของ MP2300 เป็นระบบแร็คที่ติดตั้งได้สูงสุด 9 โมดูลต่อแร็ค และสูงสุด 4 แร็ค ควบคุม motion ได้สูงสุด 256 แกน โดยยังรองรับการควบคุมตำแหน่ง ความเร็ว แรงบิด และเฟส รวมถึง electronic cam ระบบประกอบด้วย Base Unit (JEPMC-BU2200 / -BU2210 / -BU2220 แหล่งจ่ายไฟและฐานติดตั้ง) CPU Module (JAPMC-CP2200 / -CP2210 / -CP2220-E / -CP2230-E) และ Optional Module สำหรับ motion, I/O และการสื่อสาร ส่วน EXIOIF Module (JAPMC-EX2200) ใช้เชื่อมต่อระหว่างแร็ค ติดตั้ง SVB-01 Motion Module (MECHATROLINK-II) ได้สูงสุด 16 ตัว รวม 256 แกน ทั้งนี้ Yaskawa ระบุว่า MP2200 เป็นสินค้า legacy ไม่ได้โปรโมตแล้ว และไม่แนะนำสำหรับงานใหม่",
+  "key_specs": [
+    { "value": "256 axes", "label_en": "Max. controlled axes", "label_th": "จำนวนแกนสูงสุด" },
+    { "value": "9 modules × 4 racks", "label_en": "Modules per rack × max. racks", "label_th": "โมดูลต่อแร็ค × จำนวนแร็คสูงสุด" },
+    { "value": "16 modules", "label_en": "Max. SVB-01 Motion Modules", "label_th": "SVB-01 Motion Module สูงสุด" },
+    { "value": "233 MHz", "label_en": "Processor speed", "label_th": "ความเร็วโปรเซสเซอร์" }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Rack system up to 256 axes",
+      "title_th": "ระบบแร็ค สูงสุด 256 แกน",
+      "body_en": "The MP2200 expands the MP2300 to a rack system with up to nine modules per rack and up to four racks. Up to 16 SVB-01 Modules can be installed for a total of 256 axes.",
+      "body_th": "MP2200 ขยาย MP2300 เป็นระบบแร็ค ติดตั้งได้สูงสุด 9 โมดูลต่อแร็ค และสูงสุด 4 แร็ค ติดตั้ง SVB-01 Module ได้สูงสุด 16 ตัว รวม 256 แกน"
+    },
+    {
+      "image": "",
+      "title_en": "Full motion control",
+      "title_th": "Motion control ครบถ้วน",
+      "body_en": "Position, speed, torque and phase control with electronic camming, plus homing, jogging, point-to-point, registration, gearing and linear, circular and helical interpolation.",
+      "body_th": "ควบคุมตำแหน่ง ความเร็ว แรงบิด และเฟส พร้อม electronic cam รวมถึง homing, jogging, point-to-point, registration, gearing และ linear, circular, helical interpolation"
+    },
+    {
+      "image": "",
+      "title_en": "Self-configuration",
+      "title_th": "ตั้งค่าอัตโนมัติ",
+      "body_en": "The controller rack and devices connected to the MECHATROLINK-II network are configured automatically.",
+      "body_th": "ตั้งค่าแร็คของคอนโทรลเลอร์และอุปกรณ์ที่ต่อกับเครือข่าย MECHATROLINK-II ให้อัตโนมัติ"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Models",
+      "title_th": "รุ่น",
+      "rows": [
+        { "value": "JEPMC-BU2200 (-E) MBU-01, JEPMC-BU2210 (-E) MBU-02, JEPMC-BU2220 (-E) MBU-03", "label_en": "Base Unit (power supply, mounting base)", "label_th": "Base Unit (แหล่งจ่ายไฟ, ฐานติดตั้ง)" },
+        { "value": "JAPMC-CP2200 (-E) CPU-01", "label_en": "CPU Module: CPU", "label_th": "CPU Module: CPU" },
+        { "value": "JAPMC-CP2210 (-E) CPU-02", "label_en": "CPU Module: CPU, USB, CF card slot", "label_th": "CPU Module: CPU, USB, ช่อง CF card" },
+        { "value": "JAPMC-CP2220-E CPU-03", "label_en": "CPU Module: CPU, Ethernet, CF card slot", "label_th": "CPU Module: CPU, Ethernet, ช่อง CF card" },
+        { "value": "JAPMC-CP2230-E CPU-04", "label_en": "CPU Module: CPU, Ethernet", "label_th": "CPU Module: CPU, Ethernet" },
+        { "value": "JAPMC-EX2200 (-E) EXIOIF", "label_en": "Connection Module between racks", "label_th": "โมดูลเชื่อมต่อระหว่างแร็ค" }
+      ]
+    },
+    {
+      "title_en": "System",
+      "title_th": "ระบบ",
+      "rows": [
+        { "value": "Up to 9 modules per rack, up to 4 racks", "label_en": "Hardware configuration", "label_th": "การประกอบระบบ" },
+        { "value": "233 MHz", "label_en": "Processor speed", "label_th": "ความเร็วโปรเซสเซอร์" },
+        { "value": "Removable CompactFlash", "label_en": "Memory", "label_th": "หน่วยความจำ" },
+        { "value": "Automatic configuration of the controller rack and devices on the MECHATROLINK-II network", "label_en": "Configuration", "label_th": "การตั้งค่า" }
+      ]
+    },
+    {
+      "title_en": "Motion control",
+      "title_th": "Motion control",
+      "rows": [
+        { "value": "256", "label_en": "Max. axes", "label_th": "จำนวนแกนสูงสุด" },
+        { "value": "Up to 16 SVB-01 Modules (MECHATROLINK-II), 256 axes total", "label_en": "SVB-01 Motion Modules", "label_th": "SVB-01 Motion Module" },
+        { "value": "Up to 16 SVA-01 Modules on Expansion Racks, up to 32 axes", "label_en": "SVA-01 Motion Modules (analog)", "label_th": "SVA-01 Motion Module (อนาล็อก)" },
+        { "value": "MECHATROLINK-II network, analog speed reference, or pulse and direction signals", "label_en": "Motion interface", "label_th": "อินเทอร์เฟซ motion" },
+        { "value": "Homing, jogging, point-to-point, registration, contouring, gearing, cam profiling, linear, circular and helical interpolation", "label_en": "Motion functions", "label_th": "ฟังก์ชัน motion" },
+        { "value": "3 axes in 0.5 ms, 8 axes in 1 ms or 16 axes in 2 ms per MECHATROLINK-II network module; position loop update 125 µs in the servo amplifier", "label_en": "Servo update rate", "label_th": "อัตราอัปเดตเซอร์โว" },
+        { "value": "Approx. 30,000 cam points (limited by controller memory); cam generation tool with 25 selectable profiles", "label_en": "Electronic cam", "label_th": "Electronic cam" }
+      ]
+    },
+    {
+      "title_en": "Communication and software",
+      "title_th": "การสื่อสารและซอฟต์แวร์",
+      "rows": [
+        { "value": "Ethernet TCP/IP, Modbus TCP, Serial Memobus, Token Ring, DeviceNet master or slave, PROFIBUS slave", "label_en": "Network connectivity", "label_th": "การเชื่อมต่อเครือข่าย" },
+        { "value": "RS-232/422/485, USB, Ethernet, third-party OPC server via Modbus TCP", "label_en": "PC/HMI communication", "label_th": "การสื่อสารกับ PC/HMI" },
+        { "value": "MotionWorks: ladder logic, text or function blocks; up to 256 motion programs; 1 ms high-speed scan synchronized with motion", "label_en": "Software", "label_th": "ซอฟต์แวร์" }
+      ]
+    },
+    {
+      "title_en": "Environment",
+      "title_th": "สภาพแวดล้อม",
+      "rows": [
+        { "value": "0 to 55°C", "label_en": "Operating temperature", "label_th": "อุณหภูมิใช้งาน" },
+        { "value": "-25 to 85°C", "label_en": "Storage temperature", "label_th": "อุณหภูมิจัดเก็บ" },
+        { "value": "30% to 95% RH (no condensation)", "label_en": "Operating humidity", "label_th": "ความชื้นใช้งาน" },
+        { "value": "5% to 95% RH (no condensation)", "label_en": "Storage humidity", "label_th": "ความชื้นจัดเก็บ" },
+        { "value": "Less than 2,000 m", "label_en": "Operating altitude", "label_th": "ความสูงใช้งาน" },
+        { "value": "Peak acceleration of 147 m/s² twice for 11 ms in every direction", "label_en": "Shock resistance", "label_th": "ความทนทานต่อแรงกระแทก" },
+        { "value": "EN 61000-6-2, EN 61000-6-4, EN 55011 (Group 1, Class A)", "label_en": "Noise resistance", "label_th": "ความทนทานต่อสัญญาณรบกวน" },
+        { "value": "Natural cooling", "label_en": "Cooling method", "label_th": "การระบายความร้อน" },
+        { "value": "UL508 (E184524)", "label_en": "UL standard", "label_th": "มาตรฐาน UL" }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [],
+  "catalog_url": null,
+  "model_prefixes": "JEPMC-BU2200-, JEPMC-BU2210-, JEPMC-BU2220-, JAPMC-CP2200-, JAPMC-CP2210-, JAPMC-CP2220-, JAPMC-CP2230-, JAPMC-EX2200-",
+  "sources": [
+    { "label": "MP2200 product page (Yaskawa America)", "url": "https://www.yaskawa.com/products/motion/machine-controllers/mp-series/mp2200" },
+    { "label": "Machine Controller MP2200/MP23□□/MP2400 Safety Precautions (TOMP C880700 02E)", "url": "https://www.yaskawa.eu.com/_downloads/mp2200-mp23xxx-mp2400-series---safety-precautions_d5332" },
+    { "label": "Machine Controller MP2200/MP2300 Safety Precautions (TOBP C880700 02E)", "url": "https://www.yaskawa.eu.com/_downloads/mp2200-mp2300-series_d5331" },
+    { "label": "MP2200/MP2300 Motion Module User's Manual (SIEP C880700 16A)", "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=YEA-SIEPC88070016&cmd=documents&openNewTab=true&documentName=YEA-SIEPC88070016A.pdf" }
+  ],
+  "is_new": false,
+  "is_legacy": true,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      { "file": "MP2200 product page (HTML)", "revision": "accessed 2026-12-09", "url": "https://www.yaskawa.com/products/motion/machine-controllers/mp-series/mp2200", "pages_used": "Overview ('Up to 256 Axes', rack of 9 slots), legacy notice, Specifications table (axes, cam, configuration, memory, motion, interface, networks, PC/HMI, 233 MHz, servo update rate, software)" },
+      { "file": "mp2200-mp23xxx-mp2400-series---safety-precautions_d5332.pdf", "revision": "TOMP C880700 02E <24>-0", "url": "https://www.yaskawa.eu.com/_downloads/mp2200-mp23xxx-mp2400-series---safety-precautions_d5332", "pages_used": "Cover model list; E-6 Receiving (MP2200 model table); E-16 General Specifications; E-17 EMC/UL" },
+      { "file": "mp2200-mp2300-series_d5331.pdf", "revision": "TOBP C880700 02E (Nov 2004)", "url": "https://www.yaskawa.eu.com/_downloads/mp2200-mp2300-series_d5331", "pages_used": "E-6 Receiving (older model table, cross-check); E-9 General Specifications (cross-check only)" },
+      { "file": "YEA-SIEPC88070016A.pdf", "revision": "SIEP C880700 16A (June 2006)", "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=YEA-SIEPC88070016&cmd=documents&openNewTab=true&documentName=YEA-SIEPC88070016A.pdf", "pages_used": "1.2.2 Features (MP2200: up to 16 SVB-01 Modules, 256 axes; up to 16 SVA-01 Modules, 32 axes)" },
+      { "file": "mp2200-mp2300-mp2400-series_d5333.pdf", "revision": "TOGP C880700 02B (German)", "url": "https://www.yaskawa.eu.com/_downloads/mp2200-mp2300-mp2400-series_d5333", "pages_used": "German translation of safety precautions; checked model list only, not listed in sources" }
+    ],
+    "empty_fields": [
+      "applications_en / applications_th / application_items: no application list in the documents",
+      "highlights[].image",
+      "catalog_url: no MP2200 catalog found on Yaskawa domains",
+      "Base Unit power supply input (AC/DC), current, dimensions, mass, and the difference between BU2200 / BU2210 / BU2220: not in the documents used (in the MP2200 User's Manual, which was not used, see needs_manual_download)",
+      "CPU Module memory sizes, scan time, programming specs: same reason"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "Whole tagline", "why": "Built from product page overview and specs ('rack system of 9 slots', 'up to four racks', 256 axes)." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from product page overview/specs, safety precautions E-6 model table and motion module manual 1.2.2; 'MP2000 family' from task brief / sibling MP2300 file, not stated on MP2200 pages used." },
+      { "field": "highlights", "text": "Three highlight texts", "why": "Paraphrased from product page overview and specifications table." },
+      { "field": "spec_groups 'Models'", "text": "Model-to-abbreviation-to-outline pairing", "why": "E-6 Receiving table columns are interleaved in text extraction (TOMP C880700 02E lines show the abbreviation column offset by one row); paired by order: MBU-01..03 = BU2200/2210/2220, CPU-01..04 = CP2200/2210/2220-E/2230-E, EXIOIF = EX2200. The first page of the same doc shows this pairing directly in its Japanese table." },
+      { "field": "spec_groups 'Environment' rows", "text": "Values", "why": "E-16 table interleaved in text extraction; values paired with items by order. Vibration resistance left out because its long text could not be split from noise items with certainty." },
+      { "field": "key_specs '9 modules × 4 racks'", "text": "Format", "why": "Condensed by editor from 'Up to nine modules per rack, up to four racks'." },
+      { "field": "spec_groups grouping and labels", "text": "Group titles", "why": "Grouping chosen by editor." },
+      { "field": "symbols", "text": "×, °C, ², µ", "why": "pdftotext dropped some symbols; restored by editor." }
+    ],
+    "conflicts": [
+      { "item": "Pollution level", "detail": "TOBP C880700 02E (2004): 'Pollution level 1 conforming to JIS B3501'. TOMP C880700 02E (2014): 'Pollution level 2 conforming to JIS B3502'. Row left out." },
+      { "item": "Noise resistance standard", "detail": "TOBP C880700 02E (2004): 'EN 61000-4-2 and EN 65011 (class A)'. TOMP C880700 02E (2014) and its EMC section: EN 61000-6-2, EN 61000-6-4, EN 55011 group 1 class A. Used the newer document." },
+      { "item": "Model list", "detail": "2004 safety precautions list only BU2200, BU2210, CP2200, CP2210, EX2200. 2014 edition adds JEPMC-BU2220 (MBU-03), JAPMC-CP2220-E (CPU-03), JAPMC-CP2230-E (CPU-04) and (-E) versions. Used the newer list." },
+      { "item": "Network list", "detail": "Product page lists Ethernet TCP/IP, Modbus TCP, Serial Memobus, Token Ring, DeviceNet, PROFIBUS slave. Safety precautions list further Communication Modules (e.g. MPLINK via 215AIF-01) shared with MP2300. Used product page list." }
+    ],
+    "needs_manual_download": [
+      { "file": "Machine Controller MP2200 User's Manual (SIEP C880700 14)", "url": "https://www.yaskawa.eu.com/_downloads/machine-controller-mp2200-user-s-manual_d5328", "reason": "11.1 MB (over 10 MB limit); not used. Would fill Base/CPU Module hardware specs (power, dimensions, mass, memory, scan time)." }
+    ],
+    "variants": {
+      "included": "Base Units JEPMC-BU2200(-E), -BU2210(-E), -BU2220(-E); CPU Modules JAPMC-CP2200(-E), -CP2210(-E), -CP2220-E, -CP2230-E; rack connection module JAPMC-EX2200(-E). Prefixes match only the '-E' (or other dash-suffixed) versions; products stored as base models with no dash suffix (JEPMC-BU2200, JEPMC-BU2210, JEPMC-BU2220, JAPMC-CP2200, JAPMC-CP2210, JAPMC-EX2200) will NOT match.",
+      "excluded": "Optional Modules (JAPMC-MC23xx, -IO23xx, -CM23xx, -AN23xx, -PL23xx, -DO2300) and MECHATROLINK I/O (JEPMC-IO23xx, -PL29xx, -AN29xx, -REP2000) are shared across MP2000 family and not matched. No overlap with 'JAPMC-MC2100-' or 'JEPMC-MP2300-'.",
+      "discontinued": "Yaskawa America product page: 'The MP2200 is a legacy product and no longer promoted. Legacy products can still be purchased, but are not intended for new applications.' is_legacy set true."
+    },
+    "website_category": "Machine Controller (Motion) - existing category to be chosen by main agent"
+  }
+}

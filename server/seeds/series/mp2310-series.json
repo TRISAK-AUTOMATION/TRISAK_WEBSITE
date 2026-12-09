@@ -1,0 +1,146 @@
+{
+  "name": "MP2310 Series",
+  "slug": "mp2310-series",
+  "tagline": "Small all-in-one machine controller with built-in MECHATROLINK-II and Ethernet, plus three option slots.",
+  "tagline_th": "Machine Controller แบบ all-in-one ขนาดเล็ก มี MECHATROLINK-II และ Ethernet ในตัว พร้อมช่องเสียบโมดูลเสริม 3 ช่อง",
+  "description": "The MP2310 is a small all-in-one machine controller in the MP2000 series, described by Yaskawa as the successor to the MP2000 series in function and performance. One Basic Module (JEPMC-MP2310-E) has a built-in MECHATROLINK-I/II motion network that controls up to 16 servo axes and connects up to 21 stations including I/O, and a built-in 100 Mbps Ethernet port for the MPE720 engineering tool, touch panels and upper PLCs. Three option slots accept the existing MP2000 series Optional Modules; open networks such as CC-Link, DeviceNet and PROFIBUS can be added, and with three SVB-01 Modules the controller synchronizes up to 64 servo axes. Motion programs can be started from an upper PLC simply by registering execution orders.",
+  "description_th": "MP2310 คือ Machine Controller แบบ all-in-one ขนาดเล็กใน MP2000 series ซึ่ง Yaskawa ระบุว่าเป็นรุ่นสืบทอดของ MP2000 series ด้านฟังก์ชันและประสิทธิภาพ Basic Module (JEPMC-MP2310-E) มีเครือข่าย motion MECHATROLINK-I/II ในตัว ควบคุมเซอร์โวได้สูงสุด 16 แกน และต่ออุปกรณ์รวม I/O ได้สูงสุด 21 สถานี พร้อมพอร์ต Ethernet 100 Mbps ในตัวสำหรับซอฟต์แวร์ MPE720, จอสัมผัส และ PLC ตัวบน ช่องเสียบเสริม 3 ช่องใช้ Optional Module ของ MP2000 series ที่มีอยู่ได้ เพิ่มเครือข่ายเปิด เช่น CC-Link, DeviceNet และ PROFIBUS ได้ และเมื่อติดตั้ง SVB-01 Module 3 ตัว จะควบคุมเซอร์โวแบบซิงโครไนซ์ได้สูงสุด 64 แกน สั่งเริ่ม motion program จาก PLC ตัวบนได้เพียงลงทะเบียนลำดับการทำงาน",
+  "key_specs": [
+    { "value": "64 axes", "label_en": "Max. controlled axes (with three SVB-01 Modules)", "label_th": "จำนวนแกนสูงสุด (เมื่อติดตั้ง SVB-01 Module 3 ตัว)" },
+    { "value": "3 slots", "label_en": "Option slots for Optional Modules", "label_th": "ช่องเสียบ Optional Module" },
+    { "value": "0.5 ms", "label_en": "Min. MECHATROLINK-II communication cycle", "label_th": "รอบการสื่อสาร MECHATROLINK-II ต่ำสุด" },
+    { "value": "100 Mbps", "label_en": "Built-in Ethernet (100BASE-TX)", "label_th": "Ethernet ในตัว (100BASE-TX)" }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "MECHATROLINK-II as standard",
+      "title_th": "MECHATROLINK-II เป็นมาตรฐาน",
+      "body_en": "The built-in motion network controls up to 16 servo axes that support MECHATROLINK-II and connects up to 21 stations including I/O.",
+      "body_th": "เครือข่าย motion ในตัวควบคุมเซอร์โวที่รองรับ MECHATROLINK-II ได้สูงสุด 16 แกน และต่ออุปกรณ์รวม I/O ได้สูงสุด 21 สถานี"
+    },
+    {
+      "image": "",
+      "title_en": "Ethernet (100 Mbps) as standard",
+      "title_th": "Ethernet (100 Mbps) เป็นมาตรฐาน",
+      "body_en": "High-speed communication with the MPE720 engineering tool, and communication with a touch panel or an upper PLC without a ladder program (automatic receive and I/O message communication functions).",
+      "body_th": "สื่อสารความเร็วสูงกับซอฟต์แวร์ MPE720 และสื่อสารกับจอสัมผัสหรือ PLC ตัวบนได้โดยไม่ต้องเขียน ladder program (ฟังก์ชัน automatic receive และ I/O message communication)"
+    },
+    {
+      "image": "",
+      "title_en": "Scalable with three option slots",
+      "title_th": "ขยายได้ด้วยช่องเสียบเสริม 3 ช่อง",
+      "body_en": "Existing MP2000 series Optional Modules can be used. Open networks such as CC-Link, DeviceNet and PROFIBUS can be added, and three SVB-01 Modules allow synchronized control of up to 64 servo axes.",
+      "body_th": "ใช้ Optional Module ของ MP2000 series ที่มีอยู่ได้ เพิ่มเครือข่ายเปิด เช่น CC-Link, DeviceNet และ PROFIBUS ได้ และติดตั้ง SVB-01 Module 3 ตัวเพื่อควบคุมเซอร์โวแบบซิงโครไนซ์ได้สูงสุด 64 แกน"
+    },
+    {
+      "image": "",
+      "title_en": "Simple programming",
+      "title_th": "เขียนโปรแกรมง่าย",
+      "body_en": "The steps needed before a motion operation are significantly reduced, and a motion program can be started from an upper PLC simply by creating it and registering execution orders.",
+      "body_th": "ลดขั้นตอนก่อนเริ่มการเคลื่อนที่ลงอย่างมาก และสั่งเริ่ม motion program จาก PLC ตัวบนได้เพียงสร้างโปรแกรมและลงทะเบียนลำดับการทำงาน"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Basic Module",
+      "title_th": "Basic Module",
+      "rows": [
+        { "value": "JEPMC-MP2310-E", "label_en": "Model", "label_th": "รุ่น" },
+        { "value": "1 Basic Module + 3 option slots", "label_en": "Configuration", "label_th": "การประกอบระบบ" },
+        { "value": "24 VDC (±20%)", "label_en": "Input voltage", "label_th": "แรงดันไฟเข้า" },
+        { "value": "1 A max.", "label_en": "Current consumption", "label_th": "กระแสที่ใช้" },
+        { "value": "120 × 130 × 108 mm (W × H × D)", "label_en": "Dimensions", "label_th": "ขนาด" },
+        { "value": "450 g", "label_en": "Mass", "label_th": "น้ำหนัก" }
+      ]
+    },
+    {
+      "title_en": "Memory and programming",
+      "title_th": "หน่วยความจำและการเขียนโปรแกรม",
+      "rows": [
+        { "value": "12 MB (user area 7.5 MB)", "label_en": "Flash memory", "label_th": "หน่วยความจำ Flash" },
+        { "value": "32 MB", "label_en": "SDRAM", "label_th": "SDRAM" },
+        { "value": "2 MB (M registers, S registers, trace memory, alarm history; battery backup)", "label_en": "SRAM", "label_th": "SRAM" },
+        { "value": "Ladder diagram and text-type language", "label_en": "Programming languages", "label_th": "ภาษาโปรแกรม" },
+        { "value": "High-speed scan 0.5 to 32 ms; low-speed scan 2 to 300 ms (integral multiples of the MECHATROLINK communication cycle)", "label_en": "Scan time setting", "label_th": "การตั้งเวลาสแกน" },
+        { "value": "Up to 256 in total", "label_en": "Motion programs and sequence programs", "label_th": "Motion program และ sequence program" },
+        { "value": "MPE720 (Ver. 5.38 or later), MPE720 Ver.6 (Ver. 6.04 or later), MPE720 Ver.7", "label_en": "Programming tool", "label_th": "ซอฟต์แวร์เขียนโปรแกรม" }
+      ]
+    },
+    {
+      "title_en": "Motion control",
+      "title_th": "Motion control",
+      "rows": [
+        { "value": "MECHATROLINK-I, MECHATROLINK-II; 1 channel; up to 21 stations (SERVOPACKs for up to 16 axes); 4 Mbps (MECHATROLINK-I) or 10 Mbps (MECHATROLINK-II)", "label_en": "Built-in motion network", "label_th": "เครือข่าย motion ในตัว" },
+        { "value": "0.5 ms, 1 ms, 1.5 ms or 2 ms", "label_en": "Communication cycle (MECHATROLINK-II)", "label_th": "รอบการสื่อสาร (MECHATROLINK-II)" },
+        { "value": "Up to 16 axes per module (up to 64 axes when three SVB Modules are mounted)", "label_en": "Controlled axes", "label_th": "จำนวนแกนที่ควบคุมได้" },
+        { "value": "Up to 16 linear axes, 2 circular axes and 3 helical axes", "label_en": "Interpolation", "label_th": "Interpolation" },
+        { "value": "Position, speed, torque and phase control (speed, torque and phase control only with MECHATROLINK-II)", "label_en": "Control modes", "label_th": "โหมดควบคุม" }
+      ]
+    },
+    {
+      "title_en": "Communication",
+      "title_th": "การสื่อสาร",
+      "rows": [
+        { "value": "100BASE-TX/10BASE-T, 1 port", "label_en": "Built-in Ethernet", "label_th": "Ethernet ในตัว" },
+        { "value": "Ethernet, DeviceNet, PROFIBUS, FL-net, EtherNet/IP, EtherCAT, CompoNet, PROFINET, CC-Link, CC-Link IE Field, MPLINK, CP-215, RS-232C/RS-422/485 (via Communication Modules)", "label_en": "Optional networks", "label_th": "เครือข่ายเสริม" }
+      ]
+    },
+    {
+      "title_en": "Environment",
+      "title_th": "สภาพแวดล้อม",
+      "rows": [
+        { "value": "0 to 55°C", "label_en": "Operating temperature", "label_th": "อุณหภูมิใช้งาน" },
+        { "value": "-25 to 85°C", "label_en": "Storage temperature", "label_th": "อุณหภูมิจัดเก็บ" },
+        { "value": "30% to 95% (no condensation)", "label_en": "Operating humidity", "label_th": "ความชื้นใช้งาน" },
+        { "value": "EN 61000-6-2, EN 61000-6-4, EN 55011 (Group 1, Class A), EN 61131-2 (clause 8, Zone B)", "label_en": "Noise resistance", "label_th": "ความทนทานต่อสัญญาณรบกวน" },
+        { "value": "Natural cooling", "label_en": "Cooling method", "label_th": "การระบายความร้อน" }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [],
+  "catalog_url": null,
+  "model_prefixes": "JEPMC-MP2310-",
+  "sources": [
+    { "label": "Machine Controller MP2310 Basic Module User's Manual (SIEP C880732 01G)", "url": "https://www.yaskawa.eu.com/_downloads/machine-controller-mp2310-basic-module-user-s-manual_d5341" }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      { "file": "MP2310_Basic_Module_USER_S_MANUAL_SIEP_C880732_01.pdf", "revision": "SIEP C880732 01G (Published in Japan August 2022)", "url": "https://www.yaskawa.eu.com/Global%20Assets/Downloads/Technical_Documentation/MP_Machine%20Controller/MP2000%20Series/MP2300_MP2310/MP2310_Basic_Module_USER_S_MANUAL_SIEP_C880732_01.pdf", "pages_used": "1-2 Features; 1-3 configuration; 1-5 module/cable list; 1-12 accessories and software; 2-2 general specs; 2-3 product specs; 2-4 PLC function specs; 2-5 motion control specs; 2-10 hardware specs" },
+      { "file": "MP2310iec product page (HTML)", "revision": "accessed 2026-12-09", "url": "https://www.yaskawa.com/products/motion/machine-controllers/mpiec-series/mp2310iec", "pages_used": "Checked only for scope/legacy; different product (IEC variant), no values used, not listed in sources" }
+    ],
+    "empty_fields": [
+      "applications_en / applications_th / application_items: manual gives no application list",
+      "highlights[].image",
+      "catalog_url: no MP2310 catalog found on Yaskawa domains",
+      "Built-in I/O: manual hardware table lists no built-in digital I/O (unlike MP2300); no I/O group added",
+      "Storage humidity (5% to 95%) left out: pairing in interleaved table uncertain"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "Small all-in-one machine controller with built-in MECHATROLINK-II and Ethernet, plus three option slots.", "why": "Built from manual 1-2 Features." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from manual 1-2 Features, 2-3 product specs and 2-10 hardware specs." },
+      { "field": "highlights", "text": "Four highlight texts", "why": "Paraphrased from manual 1-2 Features." },
+      { "field": "spec_groups hardware, memory, product spec and environment rows", "text": "24 VDC (±20%), 1 A max., 120 × 130 × 108 mm, 450 g, 12 MB / 32 MB / 2 MB, communication cycle, temperatures, humidity", "why": "Manual 2-2, 2-3 and 2-10 tables have item and value columns interleaved in text extraction; values paired with items by order." },
+      { "field": "spec_groups 'Communication' Optional networks", "text": "Network list", "why": "Compiled from manual 1-5 module/cable table (interleaved columns) and 1-2 Features; exact module-to-network pairing not verified." },
+      { "field": "spec_groups 'Basic Module' Configuration", "text": "1 Basic Module + 3 option slots", "why": "From 1-3 ('one Basic Module and an optional slot') and 2-3 ('3 slots'); wording by editor." },
+      { "field": "spec_groups grouping and labels", "text": "Group titles", "why": "Grouping chosen by editor." },
+      { "field": "symbols", "text": "±, ×, °C", "why": "pdftotext dropped these symbols; restored by editor." }
+    ],
+    "conflicts": [
+      { "item": "Flash / battery-backup memory", "detail": "Manual 2-3 product specs and 2-10 hardware specs: Flash 12 MB (user area 7.5 MB), SDRAM 32 MB, SRAM 2 MB. Manual 2-4 PLC function specs: Flash 8 MBytes (user area 5.5 MBytes), battery backup 512 kbytes. Used 2-3/2-10 hardware values." },
+      { "item": "Programming languages", "detail": "Manual 2-3 lists Ladder, Motion Language, Sequence Program, C Language with availability symbols that were lost in text extraction; used 2-4 wording 'Ladder diagram and text-type language'." }
+    ],
+    "needs_manual_download": [],
+    "variants": {
+      "included": "JEPMC-MP2310-E only (manual cover and 2-10). Prefix 'JEPMC-MP2310-' matches it; a product stored as base 'JEPMC-MP2310' (no dash suffix) will NOT match. Does not overlap with 'JEPMC-MP2300-' or 'JAPMC-MC2100-'.",
+      "excluded": "MP2310M: not mentioned in the manual, not included. MP2310iec (Yaskawa America, models PMC-U-MP2310x) is a separate IEC product, not matched. Optional Modules (JAPMC-xxxx) are shared across the MP2000 family and have other prefixes, not matched.",
+      "discontinued": "No Yaskawa document found stating JEPMC-MP2310-E is discontinued/legacy (MP2310 has no page on yaskawa.com; only MP2310iec is marked legacy there). is_legacy left false - main agent may want to verify."
+    },
+    "website_category": "Machine Controller (Motion) - existing category to be chosen by main agent"
+  }
+}
