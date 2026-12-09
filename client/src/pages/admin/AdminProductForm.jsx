@@ -31,6 +31,7 @@ const emptyForm = {
   itemStatus: "Active",
   statusNote: "",
   replacementProductId: "",
+  replacementPending: false,
 };
 
 // Turn a raw API/database error into something an admin can act on.
@@ -109,6 +110,7 @@ export default function AdminProductForm({ productId, onClose, onSaved } = {}) {
           itemStatus: p.item_status || "Active",
           statusNote: p.status_note || "",
           replacementProductId: p.replacement_product_id ? String(p.replacement_product_id) : "",
+          replacementPending: Boolean(p.replacement_pending),
           // Preserve the product's existing position — otherwise saving
           // an unrelated edit would silently reset it and undo any
           // reordering done from the product list.
@@ -199,6 +201,8 @@ export default function AdminProductForm({ productId, onClose, onSaved } = {}) {
       // when the admin picked it — nothing is inferred.
       statusNote: form.statusNote.trim(),
       replacementProductId: form.replacementProductId ? Number(form.replacementProductId) : null,
+      // "Has a replacement, not picked yet" — moot once a replacement is linked.
+      replacementPending: form.replacementPending && !form.replacementProductId,
       // New product: append to the end of the current order instead of
       // defaulting to 0, which would jump it in front of every existing
       // product (and collide with whichever product already sits at 0).
@@ -456,9 +460,21 @@ export default function AdminProductForm({ productId, onClose, onSaved } = {}) {
             </div>
           )}
 
+          {canHaveReplacement && !form.replacementProductId && (
+            <label className="admin-form__checkbox">
+              <input
+                type="checkbox"
+                checked={form.replacementPending}
+                onChange={(e) => updateField("replacementPending", e.target.checked)}
+              />
+              <span>เลิกผลิต/มีรุ่นทดแทน (ยังไม่ระบุสินค้าทดแทน)</span>
+            </label>
+          )}
+
           <p className="admin-list-table__muted">
             Same value as the Item Status column in Excel (Active = Active, Discontinued = Discontinued). A
-            Discontinued product with a replacement product selected shows as Replacement Available. An Excel import
+            Discontinued product with a replacement product selected, or ticked as having one, shows as Replacement
+            Available. An Excel import
             with a valid Item Status overwrites it; it never changes the replacement product.
           </p>
 

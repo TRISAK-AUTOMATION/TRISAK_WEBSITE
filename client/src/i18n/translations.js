@@ -353,7 +353,7 @@ export const translations = {
       availability: {
         available: "Active",
         discontinued: "Discontinued",
-        replacement_available: "Replacement Available",
+        replacement_available: "Discontinued / Replacement Available",
       },
       filterShow: "Filters",
       filterSearchPlaceholder: "Search name, model, keyword",
@@ -1263,7 +1263,7 @@ export const translations = {
       availability: {
         available: "พร้อมจำหน่าย",
         discontinued: "เลิกผลิต",
-        replacement_available: "มีรุ่นทดแทน",
+        replacement_available: "เลิกผลิต/มีรุ่นทดแทน",
       },
       filterShow: "ตัวกรอง",
       filterSearchPlaceholder: "ค้นหาชื่อ รุ่น หรือคำสำคัญ",
