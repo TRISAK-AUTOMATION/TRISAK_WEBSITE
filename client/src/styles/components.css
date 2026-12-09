@@ -11524,3 +11524,49 @@ button.home-closing__btn {
     text-align: center;
   }
 }
+
+/* History closing card: the white logo boxes share one width (the widest) */
+.home-closing__logos .partner-logos {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  width: max-content;
+  max-width: 100%;
+}
+.home-closing__logos .partner-logos > li,
+.home-closing__logos .partner-logos__cell {
+  width: 100%;
+}
+@media (max-width: 560px) {
+  .home-closing__logos .partner-logos {
+    width: 100%;
+  }
+}
+
+/* =========================================================
+   "Why TRISAK" band as a blueprint: deep navy (the hero's tone, not a bright
+   royal blue) with a faint white grid, in place of the factory photo. The
+   white company card stands out on it; the white sweep leads into the
+   brand cards below.
+   ========================================================= */
+.group-banner {
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px) 0 0 / 40px 40px,
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px) 0 0 / 40px 40px,
+    linear-gradient(180deg, rgba(5, 14, 42, 0.5) 0, rgba(5, 14, 42, 0) 140px),
+    linear-gradient(180deg, transparent 55%, rgba(3, 10, 42, 0.3) 80%, rgba(3, 10, 42, 0.45) 100%),
+    radial-gradient(ellipse 45% 60% at 80% 30%, rgba(90, 140, 255, 0.22), transparent 70%),
+    linear-gradient(118deg, #061650 0%, #0a2276 45%, #173fa3 100%);
+}
+.group-banner__photo {
+  display: none;
+}
+/* no photo and no drawing behind the copy: the grid alone */
+.group-banner::before {
+  display: none;
+}
+/* the white sweep: tall enough to reach the band's corner on very wide screens */
+.group-banner::after {
+  bottom: -190px;
+  height: 260px;
+}

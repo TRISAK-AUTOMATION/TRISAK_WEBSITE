@@ -4,7 +4,7 @@ import { useLanguage } from "../i18n/LanguageContext.jsx";
 import { useSiteSettings } from "../contexts/SiteSettingsContext.jsx";
 import { useMenu } from "../contexts/MenuContext.jsx";
 import MenuLink from "./MenuLink.jsx";
-import GlobalSearch, { SearchButton } from "./GlobalSearch.jsx";
+import GlobalSearch from "./GlobalSearch.jsx";
 import { prefetchHistory } from "../api/historyData.js";
 import { cachedGuide, loadGuide, seriesHref, typeHref, typeName } from "../utils/guide.js";
 
@@ -393,7 +393,6 @@ export default function Header() {
         </nav>
 
         <div className="site-header__actions">
-          <SearchButton onClick={() => setSearchOpen(true)} />
           <button
             type="button"
             className="lang-toggle"
@@ -410,13 +409,6 @@ export default function Header() {
           </NavLink>
         </div>
 
-        <SearchButton
-          className="site-search-btn--mobile"
-          onClick={() => {
-            setOpen(false);
-            setSearchOpen(true);
-          }}
-        />
         <button
           className={`site-header__burger ${open ? "is-open" : ""}`}
           aria-label={open ? "Close menu" : "Open menu"}
