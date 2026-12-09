@@ -11394,3 +11394,133 @@ a.brand-card__chip:focus-visible {
   font-weight: 600;
   color: #0b1640;
 }
+
+/* =========================================================
+   Contacts / Career motion
+   ========================================================= */
+@media (prefers-reduced-motion: no-preference) {
+  /* page-level scroll entrance (useRiseIn) */
+  [data-rise="wait"] {
+    opacity: 0;
+    translate: 0 22px;
+  }
+  [data-rise="in"] {
+    opacity: 1;
+    translate: 0 0;
+    transition: opacity 0.6s ease, translate 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    transition-delay: calc(var(--stagger, 0) * 80ms);
+  }
+  /* the form card comes in from the side */
+  .contact-form-card[data-rise="wait"] {
+    translate: 28px 0;
+  }
+
+  /* brand heroes: after settling, the photo drifts in very slowly */
+  .hero--brand .hero__bg-image {
+    animation:
+      as-settle 1.6s cubic-bezier(0.16, 1, 0.3, 1) both,
+      hero-drift-zoom 26s ease-in-out 1.6s infinite alternate;
+  }
+
+  /* contact channels: the icon sends out a ring on hover */
+  .contact-channel__icon {
+    position: relative;
+  }
+  .contact-channel__icon::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: 0 0 0 0 rgba(13, 41, 151, 0.35);
+    pointer-events: none;
+  }
+  .contact-channel--link:hover .contact-channel__icon::after,
+  .contact-channel--link:focus-visible .contact-channel__icon::after {
+    animation: icon-ring 0.9s ease-out;
+  }
+  .contact-channel--link:hover .contact-channel__icon {
+    transform: scale(1.08) rotate(-6deg);
+  }
+
+  /* the call button's phone gives a little ring */
+  .contact-hero__actions .btn-primary:hover svg {
+    animation: phone-ring 0.6s ease-in-out;
+  }
+
+  /* job detail: the newly picked position fades in */
+  .career-detail {
+    animation: detail-in 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+@keyframes hero-drift-zoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.07) translate(-1%, -1%);
+  }
+}
+@keyframes icon-ring {
+  from {
+    box-shadow: 0 0 0 0 rgba(13, 41, 151, 0.4);
+  }
+  to {
+    box-shadow: 0 0 0 14px rgba(13, 41, 151, 0);
+  }
+}
+@keyframes phone-ring {
+  0%, 100% { rotate: 0deg; }
+  20% { rotate: -14deg; }
+  40% { rotate: 12deg; }
+  60% { rotate: -8deg; }
+  80% { rotate: 4deg; }
+}
+@keyframes detail-in {
+  from {
+    opacity: 0;
+    translate: 0 10px;
+  }
+}
+
+/* job cards: a blue bar grows down the left edge of the picked one */
+.career-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 4px;
+  background: linear-gradient(180deg, var(--accent-signal), #4f7dff);
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.career-card.is-active::before {
+  transform: scaleY(1);
+}
+.career-card:not(.is-active):hover {
+  transform: translateY(-2px);
+  border-color: rgba(13, 41, 151, 0.3);
+}
+
+/* closing card: an action that is a <button> (e.g. "leave your résumé")
+   looks exactly like the links */
+button.home-closing__btn {
+  font-family: inherit;
+  line-height: inherit;
+  letter-spacing: inherit;
+  cursor: pointer;
+}
+@media (max-width: 480px) {
+  .home-closing__actions {
+    width: 100%;
+  }
+  .home-closing__btn {
+    flex: 1 1 100%;
+    justify-content: center;
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+  }
+}

@@ -5,6 +5,7 @@ import { api } from "../api/client.js";
 import ApplyJobModal from "../components/ApplyJobModal.jsx";
 import HeroBgMedia from "../components/HeroBgMedia.jsx";
 import Reveal from "../components/Reveal.jsx";
+import { useRiseIn } from "../hooks/useInView.js";
 import ContactIcon from "../components/contactIcons.jsx";
 import HomeClosing from "../components/HomeClosing.jsx";
 import { Icon as LineIcon } from "../components/WhyTrisak.jsx";
@@ -114,8 +115,19 @@ function CopyChip({ text, label, doneLabel, icon = "copy" }) {
   );
 }
 
+const RISE_CAREER = [
+  ".career-positions .section-head > *",
+  ".career-list__head",
+  ".career-card",
+  ".career-general",
+  ".career-board > .career-detail",
+  ".career-why .section-head > *",
+].join(",");
+
 export default function Career() {
   const { t, lang } = useLanguage();
+  // sections rise in as they scroll into view
+  useRiseIn(RISE_CAREER);
   const [careerJobs, setCareerJobs] = useState(null); // null = loading
   const [activeId, setActiveId] = useState(jobIdFromUrl);
   const detailRef = useRef(null);
@@ -258,52 +270,7 @@ export default function Career() {
         </div>
       </section>
 
-      {/* 2. Why join — facts the site already states, plus every benefit listed on the open positions */}
-      <section className="section career-why">
-        <Reveal className="container">
-          <SectionLabel title={t("career.whyTitle")} lede={t("career.whyLede")} />
-          <ul className="career-why__list">
-            {reasons.map((r, i) => (
-              <li className={`career-why__item${whyImages[i] ? " has-photo" : ""}`} key={r.title} style={{ "--i": i }}>
-                {whyImages[i] && (
-                  <span className="career-why__photo">
-                    <img src={whyImages[i]} alt="" loading="lazy" decoding="async" />
-                  </span>
-                )}
-                <span className="career-why__num" aria-hidden="true">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-                <span className="career-why__icon">
-                  <LineIcon name={r.icon} />
-                </span>
-                <h3>{r.title}</h3>
-                <p>{r.body}</p>
-              </li>
-            ))}
-          </ul>
-          {allBenefits.length > 0 && (
-            <div className="career-perks">
-              <div className="career-perks__head">
-                <span className="career-perks__badge">{sectionIcons.benefits}</span>
-                <h3 className="career-perks__title">{t("career.perksTitle")}</h3>
-                <p className="career-perks__lede">{t("career.perksLede")}</p>
-              </div>
-              <ul className="career-perks__list">
-                {allBenefits.map((b, i) => (
-                  <li key={b} style={{ "--i": i }}>
-                    <span className="career-perks__icon">
-                      <LineIcon name={perkIcon(b)} />
-                    </span>
-                    <span>{b}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-        </Reveal>
-      </section>
-
-      {/* 3. Open Positions — cards (left) + selected job details (right) */}
+      {/* 2. Open Positions — cards (left) + selected job details (right) */}
       <section className="section career-positions" id="open-positions">
         <div className="container">
           <SectionLabel title={t("career.openPositionsTitle")} lede={t("career.openPositionsLede")} />
@@ -510,6 +477,51 @@ export default function Career() {
             </div>
           )}
         </div>
+      </section>
+
+      {/* 3. Why join — facts the site already states, plus every benefit listed on the open positions */}
+      <section className="section career-why">
+        <Reveal className="container">
+          <SectionLabel title={t("career.whyTitle")} lede={t("career.whyLede")} />
+          <ul className="career-why__list">
+            {reasons.map((r, i) => (
+              <li className={`career-why__item${whyImages[i] ? " has-photo" : ""}`} key={r.title} style={{ "--i": i }}>
+                {whyImages[i] && (
+                  <span className="career-why__photo">
+                    <img src={whyImages[i]} alt="" loading="lazy" decoding="async" />
+                  </span>
+                )}
+                <span className="career-why__num" aria-hidden="true">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <span className="career-why__icon">
+                  <LineIcon name={r.icon} />
+                </span>
+                <h3>{r.title}</h3>
+                <p>{r.body}</p>
+              </li>
+            ))}
+          </ul>
+          {allBenefits.length > 0 && (
+            <div className="career-perks">
+              <div className="career-perks__head">
+                <span className="career-perks__badge">{sectionIcons.benefits}</span>
+                <h3 className="career-perks__title">{t("career.perksTitle")}</h3>
+                <p className="career-perks__lede">{t("career.perksLede")}</p>
+              </div>
+              <ul className="career-perks__list">
+                {allBenefits.map((b, i) => (
+                  <li key={b} style={{ "--i": i }}>
+                    <span className="career-perks__icon">
+                      <LineIcon name={perkIcon(b)} />
+                    </span>
+                    <span>{b}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </Reveal>
       </section>
 
       {/* closing: no position that fits yet? leave a résumé with us */}

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import ContactForm from "../components/ContactForm.jsx";
 import Reveal from "../components/Reveal.jsx";
+import { useRiseIn } from "../hooks/useInView.js";
 import ContactIcon from "../components/contactIcons.jsx";
 import { useLanguage } from "../i18n/LanguageContext.jsx";
 import { api } from "../api/client.js";
@@ -209,8 +210,22 @@ function LocationMedia({ loc, t }) {
   );
 }
 
+const RISE_CONTACTS = [
+  ".contact-main__title",
+  ".contact-main__lede",
+  ".contact-channels__list > li",
+  ".contact-trust",
+  ".contact-form-card",
+  ".contact-procure__title",
+  ".contact-procure__lede",
+  ".contact-procure__facts",
+  ".contact-procure__docs > li",
+].join(",");
+
 export default function Contacts() {
   const { t, lang } = useLanguage();
+  // sections rise in as they scroll into view
+  useRiseIn(RISE_CONTACTS);
   const [pageContent, setPageContent] = useState(null);
   const [brands, setBrands] = useState([]);
 
