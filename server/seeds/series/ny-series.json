@@ -108,7 +108,7 @@
     { "image": "", "title_en": "Measuring and controlling", "title_th": "งานวัดค่าและควบคุม" }
   ],
   "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/ny5_ipc_machine_controller_datasheet_en.pdf",
-  "model_prefixes": "NY512-, NY532-, NYB1E-, NYB27-, NYB2E-, NYB37-, NYB35-, NYB55-, NYB65-, NYB13-, NYB2C-, NYB2A-, NYB3A-, NYP27-, NYP37-, NYP35-, NYP55-, NYP65-, NYP13-, NYP2C-, NYP2A-, NYP3A-",
+  "model_prefixes": "NY512-, NY532-, NYP27-, NYP37-, NYP35-, NYP55-, NYP65-, NYP13-, NYP2C-, NYP2A-, NYP3A-",
   "sources": [
     { "label": "NY5□□-1 Industrial PC Platform NY-series IPC Machine Controller datasheet (CSM_NY5__-1_DS_E_5_8, 2025.12)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/ny5_ipc_machine_controller_datasheet_en.pdf" },
     { "label": "NYB Industrial PC Platform NY-series Industrial Box PC datasheet (CSM_NYB_DS_E_7_2, 2026.7)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/nyb_industrial_box_pc_datasheet_en.pdf" },
