@@ -1,0 +1,150 @@
+{
+  "name": "NX102 Series",
+  "slug": "nx102-series",
+  "tagline": "Compact machine automation controller with three built-in Ethernet ports, motion control and OPC UA.",
+  "tagline_th": "Machine Automation Controller ขนาดกะทัดรัด มีพอร์ต Ethernet ในตัว 3 พอร์ต พร้อม motion control และ OPC UA",
+  "description": "The NX102 is a compact NX-series CPU Unit in the Sysmac machine automation controller range. It synchronizes all machine devices with its PLC and Motion Engines and controls up to 12 axes via EtherCAT, including up to eight motion control axes with linear/circular interpolation and electronic cams. Each CPU Unit has one built-in EtherCAT port (up to 64 slaves) and two built-in EtherNet/IP ports with OPC UA server functionality, and up to 32 NX Units can be mounted directly to the CPU Unit. The NX102 has 5 MB of program capacity, runs on 24 VDC without battery backup and is programmed in Sysmac Studio according to IEC 61131-3. The NX102-□□20 Database Connection CPU Units connect directly to SQL databases with no special unit, software or middleware.",
+  "description_th": "NX102 คือ CPU Unit ตระกูล NX ขนาดกะทัดรัดในกลุ่ม Machine Automation Controller ของ Sysmac ทำงานประสานอุปกรณ์ทั้งเครื่องด้วย PLC Engine และ Motion Engine ควบคุมได้สูงสุด 12 แกนผ่าน EtherCAT โดยเป็นแกน motion control ได้สูงสุด 8 แกน รองรับ linear/circular interpolation และ electronic cam CPU ทุกรุ่นมีพอร์ต EtherCAT ในตัว 1 พอร์ต (สูงสุด 64 slave) และพอร์ต EtherNet/IP ในตัว 2 พอร์ต พร้อมฟังก์ชัน OPC UA server ต่อ NX Unit เข้ากับ CPU ได้โดยตรงสูงสุด 32 ยูนิต NX102 มีความจุโปรแกรม 5 MB ใช้ไฟ 24 VDC โดยไม่ต้องใช้แบตเตอรี่สำรอง และเขียนโปรแกรมด้วย Sysmac Studio ตามมาตรฐาน IEC 61131-3 รุ่น NX102-□□20 (Database Connection CPU Unit) เชื่อมต่อฐานข้อมูล SQL ได้โดยตรงโดยไม่ต้องใช้ยูนิตพิเศษ ซอฟต์แวร์ หรือ middleware",
+  "key_specs": [
+    { "value": "5 MB", "label_en": "Program capacity", "label_th": "ความจุโปรแกรม" },
+    { "value": "12 axes", "label_en": "Max. used real axes via EtherCAT (up to 8 motion control axes)", "label_th": "จำนวนแกนจริงสูงสุดผ่าน EtherCAT (แกน motion control สูงสุด 8 แกน)" },
+    { "value": "64 slaves", "label_en": "Max. EtherCAT slaves", "label_th": "จำนวน EtherCAT slave สูงสุด" },
+    { "value": "32 units", "label_en": "Max. NX Units on the CPU Unit", "label_th": "จำนวน NX Unit สูงสุดที่ต่อกับ CPU" }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Synchronized sequence and motion control over EtherCAT",
+      "title_th": "Sequence control และ motion control ทำงานประสานกันผ่าน EtherCAT",
+      "body_en": "The PLC and Motion Engines synchronize all machine devices. Up to 12 axes via EtherCAT (up to 8 motion control axes plus 4 single-axis position control axes), with linear and circular interpolation, electronic cams and PLCopen Function Blocks for Motion Control.",
+      "body_th": "PLC Engine และ Motion Engine ทำงานประสานอุปกรณ์ทั้งเครื่อง ควบคุมได้สูงสุด 12 แกนผ่าน EtherCAT (แกน motion control สูงสุด 8 แกน และแกน single-axis position control 4 แกน) รองรับ linear/circular interpolation, electronic cam และ PLCopen Function Block สำหรับ motion control"
+    },
+    {
+      "image": "",
+      "title_en": "Three built-in industrial Ethernet ports with OPC UA",
+      "title_th": "พอร์ต Industrial Ethernet ในตัว 3 พอร์ต พร้อม OPC UA",
+      "body_en": "One EtherCAT port connects up to 64 slaves with a 1 to 32 ms communications cycle. Two EtherNet/IP ports provide tag data links, CIP message service, CIP Safety routing, Secure Socket (TLS 1.2) and an OPC UA server for connection to HMIs, host computers and other controllers.",
+      "body_th": "พอร์ต EtherCAT 1 พอร์ตต่อ slave ได้สูงสุด 64 ตัว รอบการสื่อสาร 1 ถึง 32 ms พอร์ต EtherNet/IP 2 พอร์ตรองรับ tag data link, CIP message, CIP Safety routing, Secure Socket (TLS 1.2) และ OPC UA server สำหรับเชื่อมต่อจอ HMI คอมพิวเตอร์ และคอนโทรลเลอร์อื่น"
+    },
+    {
+      "image": "",
+      "title_en": "Direct database connection (NX102-□□20)",
+      "title_th": "เชื่อมต่อฐานข้อมูลโดยตรง (NX102-□□20)",
+      "body_en": "Database Connection CPU Units connect directly to SQL Server, Oracle, DB2, MySQL, Firebird and PostgreSQL databases through the built-in EtherNet/IP port, with no special unit, software or middleware required.",
+      "body_th": "Database Connection CPU Unit เชื่อมต่อฐานข้อมูล SQL Server, Oracle, DB2, MySQL, Firebird และ PostgreSQL ได้โดยตรงผ่านพอร์ต EtherNet/IP ในตัว โดยไม่ต้องใช้ยูนิตพิเศษ ซอฟต์แวร์ หรือ middleware"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "CPU Unit types",
+      "title_th": "ประเภท CPU",
+      "rows": [
+        { "value": "NX102-12□0: 12 axes (8 motion control + 4 single-axis position control); NX102-11□0: 8 axes (4 + 4); NX102-10□0: 6 axes (2 + 4); NX102-90□0: 4 axes (single-axis position control only)", "label_en": "Max. used real axes", "label_th": "จำนวนแกนจริงสูงสุด" },
+        { "value": "NX102-□□00: standard CPU Unit; NX102-□□20: Database Connection CPU Unit (supplied with HMC-SD292 Memory Card)", "label_en": "CPU Unit versions", "label_th": "รุ่นย่อยของ CPU" },
+        { "value": "5 MB", "label_en": "Program capacity", "label_th": "ความจุโปรแกรม" },
+        { "value": "1.5 MB (retained during power interruptions); 32 MB (not retained)", "label_en": "Memory capacity for variables", "label_th": "ความจุหน่วยความจำตัวแปร" },
+        { "value": "LD instruction: 3.3 ns; math instructions (long real data): 70 ns or more", "label_en": "Instruction execution time", "label_th": "เวลาประมวลผลคำสั่ง" },
+        { "value": "Ladder diagrams (inline ST supported) and structured text (ST), IEC 61131-3", "label_en": "Programming languages", "label_th": "ภาษาโปรแกรม" }
+      ]
+    },
+    {
+      "title_en": "Motion control",
+      "title_th": "Motion control",
+      "rows": [
+        { "value": "4 axes per axes group (linear); 2 axes per axes group (circular); not supported on NX102-90□0", "label_en": "Interpolation", "label_th": "Interpolation" },
+        { "value": "8 axes groups (not supported on NX102-90□0)", "label_en": "Max. axes groups", "label_th": "จำนวน axes group สูงสุด" },
+        { "value": "160 tables max.; 65,535 points per table; 262,140 points for all tables", "label_en": "Cam tables", "label_th": "Cam table" },
+        { "value": "Same as the EtherCAT process data communications cycle", "label_en": "Motion control period", "label_th": "คาบเวลา motion control" }
+      ]
+    },
+    {
+      "title_en": "Communication",
+      "title_th": "การสื่อสาร",
+      "rows": [
+        { "value": "1 port, 100BASE-TX; up to 64 slaves; communications cycle 1,000 µs to 32,000 µs in 250-µs increments; sync jitter 1 µs max.; line, daisy chain, branching and ring topology", "label_en": "Built-in EtherCAT port", "label_th": "พอร์ต EtherCAT ในตัว" },
+        { "value": "2 ports, 10BASE-T/100BASE-TX; tag data links: 32 connections per port (64 total), 1 to 10,000 ms packet interval, 12,000 pps; CIP message service; CIP Safety routing: 16 connections; Secure Socket (TLS 1.2)", "label_en": "Built-in EtherNet/IP ports", "label_th": "พอร์ต EtherNet/IP ในตัว" },
+        { "value": "Embedded 2017 UA Server Profile, PLCopen Information Model 1.00; up to 10,000 published variables; security policies None to SignAndEncrypt - Aes256Sha256RsaPss; X.509 application authentication; user name/password or anonymous user authentication", "label_en": "OPC UA server", "label_th": "OPC UA server" },
+        { "value": "NX102-□□20 only: SQL Server, Oracle Database, DB2, MySQL Community Edition, Firebird, PostgreSQL; 2 databases at the same time; INSERT, UPDATE, SELECT, DELETE, stored procedure and batch insert", "label_en": "Database connection", "label_th": "การเชื่อมต่อฐานข้อมูล" }
+      ]
+    },
+    {
+      "title_en": "Expansion",
+      "title_th": "การขยาย",
+      "rows": [
+        { "value": "32 on the CPU Rack; 432 for the entire controller", "label_en": "NX Units", "label_th": "NX Unit" },
+        { "value": "Inputs: 8,192 bytes; outputs: 8,192 bytes", "label_en": "Max. I/O data size allocated in the CPU Unit", "label_th": "ขนาดข้อมูล I/O สูงสุดที่จัดสรรใน CPU" },
+        { "value": "10 W max. (80% efficiency); I/O power supply to NX Units not provided (NX-PF Additional I/O Power Supply Unit required)", "label_en": "NX Unit power supply", "label_th": "ไฟเลี้ยง NX Unit" }
+      ]
+    },
+    {
+      "title_en": "General specifications",
+      "title_th": "ข้อมูลทั่วไป",
+      "rows": [
+        { "value": "24 VDC (20.4 to 28.8 VDC)", "label_en": "Power supply voltage", "label_th": "แรงดันไฟเลี้ยง" },
+        { "value": "5.80 W max. (incl. SD Memory Card)", "label_en": "Unit power consumption", "label_th": "กำลังไฟที่ใช้" },
+        { "value": "72 × 100 × 90 mm (W × H × D, incl. End Cover)", "label_en": "Dimensions", "label_th": "ขนาด" },
+        { "value": "390 g max. (incl. End Cover)", "label_en": "Weight", "label_th": "น้ำหนัก" },
+        { "value": "0 to 55°C", "label_en": "Ambient operating temperature", "label_th": "อุณหภูมิใช้งาน" },
+        { "value": "10% to 95% (with no condensation)", "label_en": "Ambient operating humidity", "label_th": "ความชื้นใช้งาน" },
+        { "value": "CJ1W-BAT01 (sold separately), 5 years life; clock retained by built-in capacitor for 10 days at 40°C", "label_en": "Battery", "label_th": "แบตเตอรี่" },
+        { "value": "cULus, EU, UKCA, RCM, KC, NK, LR", "label_en": "Applicable standards", "label_th": "มาตรฐานที่รองรับ" }
+      ]
+    }
+  ],
+  "applications_en": "Automotive final assembly and material handling\nSemiconductor wafer positioning and inspection\nElectronic assembly including gluing and screwing\nPackaging including sealing and temperature control\nAdditive manufacturing",
+  "applications_th": "งานประกอบขั้นสุดท้ายในอุตสาหกรรมยานยนต์และงานลำเลียงวัสดุ\nการจัดตำแหน่งและตรวจสอบเวเฟอร์เซมิคอนดักเตอร์\nงานประกอบอิเล็กทรอนิกส์ รวมถึงงานทากาวและขันสกรู\nงานบรรจุภัณฑ์ รวมถึงงานซีลและควบคุมอุณหภูมิ\nงาน Additive manufacturing",
+  "application_items": [
+    { "image": "", "title_en": "Automotive final assembly and material handling", "title_th": "งานประกอบขั้นสุดท้ายในอุตสาหกรรมยานยนต์และงานลำเลียงวัสดุ" },
+    { "image": "", "title_en": "Semiconductor wafer positioning and inspection", "title_th": "การจัดตำแหน่งและตรวจสอบเวเฟอร์เซมิคอนดักเตอร์" },
+    { "image": "", "title_en": "Electronic assembly including gluing and screwing", "title_th": "งานประกอบอิเล็กทรอนิกส์ รวมถึงงานทากาวและขันสกรู" },
+    { "image": "", "title_en": "Packaging including sealing and temperature control", "title_th": "งานบรรจุภัณฑ์ รวมถึงงานซีลและควบคุมอุณหภูมิ" },
+    { "image": "", "title_en": "Additive manufacturing", "title_th": "งาน Additive manufacturing" }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/p130_nx1_machine_automation_controller_datasheet_en.pdf",
+  "model_prefixes": "NX102-",
+  "sources": [
+    { "label": "NX1 Machine Automation Controller datasheet (P130-E1-26, 11/2026)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/p130_nx1_machine_automation_controller_datasheet_en.pdf" },
+    { "label": "NX102 Machine Automation Controller Product Guide (OMRON, 2024)", "url": "https://assets.omron.com/m/56e11768adb56d30/original/NX102-Machine-Automation-Controller-Product-Guide.pdf" }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "ok",
+    "source_files": [
+      { "file": "p130_nx1_machine_automation_controller_datasheet_en.pdf", "revision": "P130-E1-26 1126 (0418)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/p130_nx1_machine_automation_controller_datasheet_en.pdf", "pages_used": "p.1 Features; p.3 ordering (NX102 CPU Units, axes, memory, -DH note, accessories); p.17 electrical/mechanical specs (dimensions, weight, power, NX Unit power supply); p.18 general specs (temperature, humidity, battery, standards); p.19-22 performance specs (instruction times, memory, motion, EtherNet/IP, OPC UA, EtherCAT, NX Units, clock); p.23 function specs (languages); p.29-30 Database Connection CPU Unit function specs; p.35 dimensions" },
+      { "file": "NX102-Machine-Automation-Controller-Product-Guide.pdf", "revision": "2024 (no catalog number)", "url": "https://assets.omron.com/m/56e11768adb56d30/original/NX102-Machine-Automation-Controller-Product-Guide.pdf", "pages_used": "p.1 applications list and key features (CIP Safety connections, EtherCAT cycle); p.2 suggested part numbers" }
+    ],
+    "empty_fields": [
+      "highlights[].image",
+      "application_items[].image",
+      "primary periodic task period (min. cycle time) not readable in P130 text extraction; left out",
+      "Max. controlled axes (incl. virtual axes) per model: P130 p.19 table interleaved (only '15 axes' for NX102-12□□ readable); left out",
+      "NX-series NX102 CPU Unit Hardware User's Manual (W593) not read; no hardware-manual details used"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "Compact machine automation controller with three built-in Ethernet ports, motion control and OPC UA.", "why": "Built from P130 p.1 'Powerful functionality in a compact design' and feature list." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from P130 p.1 features, p.3 ordering table and p.17-22 specs; 'Sysmac' from product guide p.1-2." },
+      { "field": "key_specs '12 axes' label", "text": "Max. used real axes via EtherCAT (up to 8 motion control axes)", "why": "Max of NX102-12□0 (P130 p.3); other models have 8, 6 or 4 axes." },
+      { "field": "highlights", "text": "Three highlight texts", "why": "Paraphrased from P130 p.1 features, p.20-22 and p.29 Database Connection function specs." },
+      { "field": "spec_groups 'Max. used real axes' / 'CPU Unit versions'", "text": "NX102-12□0 / 11□0 / 10□0 / 90□0 and □□00 / □□20 wildcards", "why": "Wildcard notation by editor; models per P130 p.3 (NX102-1200/1100/1000/9000 and -1220/1120/1020/9020)." },
+      { "field": "spec_groups 'Interpolation' / 'Max. axes groups' / 'Cam tables'", "text": "Values and '---' for NX102-90□0", "why": "P130 p.19 performance table columns interleaved in text extraction; '---' paired with NX102-90 column by position." },
+      { "field": "spec_groups 'Built-in EtherNet/IP ports' values", "text": "32 connections per port (64 total); 12,000 pps; CIP Safety routing 16 connections; TLS 1.2", "why": "P130 p.20 table item/value columns interleaved; values paired with items by order. CIP Safety 16 consistent with product guide p.1 ('up to 16 CIP Safety Connections')." },
+      { "field": "spec_groups 'OPC UA server'", "text": "Condensed summary", "why": "Summarized by editor from P130 p.21; P130 p.21 table interleaved." },
+      { "field": "spec_groups grouping and labels", "text": "Group titles", "why": "Grouping chosen by editor." },
+      { "field": "spec_groups symbols lost in PDF text extraction", "text": "×, µs, °C, □", "why": "pdftotext dropped these symbols; restored by editor." },
+      { "field": "applications_en / application_items", "text": "Five application lines", "why": "Shortened from product guide p.1 'Applications' list; 'Additive manufacturing' summarizes 'Additional Manufacturing Including: Powderbed Fusion, Water Jetting, Plasma Cutting, Material Extrusion, and Etching'." }
+    ],
+    "conflicts": [
+      { "item": "Max. NX Units for entire controller", "detail": "P130-E1-26 p.22: 432. Product guide p.1-2: '32 local I/O per CPU, 400 total I/O per CPU with Remote NX I/O'. Used P130 (datasheet)." },
+      { "item": "Motion control axes in product guide", "detail": "Product guide p.2 table lists 0/2/4/8 motion axes (4 PTP) against part numbers in an order that does not line up row by row in text extraction; P130 p.3 ordering table used instead." },
+      { "item": "OPC UA / SQL availability", "detail": "Product guide p.1 says 'OPC UA and SQL as standard on select NX102 models'. P130 p.21 OPC UA table header lists all models (12/11/10/90); database connection is only on NX102-□□20 (P130 p.29). Page states OPC UA server without model restriction; verify." }
+    ],
+    "needs_manual_download": [],
+    "variants": {
+      "included": "NX102-1200, NX102-1100, NX102-1000, NX102-9000, NX102-1220, NX102-1120, NX102-1020, NX102-9020 (P130 p.3); also NX102-1220-DH, -1120-DH, -1020-DH, -9020-DH (time series data collection, P130 p.3 note *1). All start with 'NX102-'.",
+      "excluded": "NX- I/O Units, NX-END02 End Cover, HMC-SD292 Memory Card and CJ1W-BAT01 battery have other prefixes and are not matched.",
+      "discontinued": "No discontinuation notice found in the documents read; P130-E1-26 dated 11/2026 still lists all eight models."
+    },
+    "website_category": "Machine Automation Controller > Standard"
+  }
+}

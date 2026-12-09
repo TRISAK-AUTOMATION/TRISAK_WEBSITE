@@ -1,0 +1,341 @@
+{
+  "name": "FHV7 Series",
+  "slug": "fhv7",
+  "tagline": "All-in-one smart camera with the functionality and speed your production site demands.",
+  "tagline_th": "สมาร์ทคาเมราแบบ All-in-one ที่มีทั้งฟังก์ชันและความเร็วตามที่ไลน์ผลิตต้องการ",
+  "description": "FHV7 is an all-in-one smart camera with a robust body that is easy to install. Image sensors from 0.4 to 12 million pixels, color or monochrome, are combined with a C-mount lens, an autofocus lens module (high-speed or standard) and an optional lighting module in white, red, IR or multi color. With a lighting module or waterproof hood the camera is rated IP67. EtherNet/IP, PROFINET, Ethernet (TCP/UDP), RS-232C and parallel I/O are built in, and Smart Camera Data Units add more parallel I/O (FHV-SDU10) or an EtherCAT interface (FHV-SDU30). Scenes are set up with flow editing in the Remote Operation Tool.",
+  "description_th": "FHV7 คือสมาร์ทคาเมราแบบ All-in-one ตัวเครื่องแข็งแรงและติดตั้งง่าย มีเซนเซอร์ภาพตั้งแต่ 0.4 ถึง 12 ล้านพิกเซล ทั้งแบบสีและขาวดำ ใช้ร่วมกับเลนส์ C-mount หรือโมดูลเลนส์ออโต้โฟกัส (แบบความเร็วสูงหรือแบบมาตรฐาน) และเลือกติดโมดูลไฟส่องสว่างสีขาว แดง IR หรือหลายสีได้ เมื่อติดโมดูลไฟหรือฮูดกันน้ำ ตัวกล้องจะได้ระดับการป้องกัน IP67 มี EtherNet/IP, PROFINET, Ethernet (TCP/UDP), RS-232C และ Parallel I/O ในตัว และเพิ่ม Smart Camera Data Unit เพื่อขยาย Parallel I/O (FHV-SDU10) หรือเชื่อมต่อ EtherCAT (FHV-SDU30) ได้ ตั้งค่าการตรวจด้วย Flow editing ผ่าน Remote Operation Tool",
+  "key_specs": [
+    {
+      "value": "0.4 to 12 million pixels",
+      "label_en": "Resolution",
+      "label_th": "ความละเอียด"
+    },
+    {
+      "value": "430 fps (2.3 ms) at 0.4 million pixels",
+      "label_en": "Max. frame rate (image acquisition time)",
+      "label_th": "อัตราเฟรมสูงสุด (เวลาจับภาพ)"
+    },
+    {
+      "value": "EtherNet/IP, PROFINET, Ethernet (TCP/UDP), RS-232C, parallel I/O",
+      "label_en": "Built-in interfaces",
+      "label_th": "อินเทอร์เฟซในตัว"
+    },
+    {
+      "value": "IP67 (with lighting module or waterproof hood)",
+      "label_en": "Degree of protection",
+      "label_th": "ระดับการป้องกัน"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Robust all-in-one body, easy to install",
+      "title_th": "ตัวเครื่อง All-in-one แข็งแรง ติดตั้งง่าย",
+      "body_en": "Camera, lens module and lighting module combine in one aluminum die-cast unit (110 × 68.5 × 55.5 mm). With a lighting module or waterproof hood it is rated IP67.",
+      "body_th": "รวมกล้อง โมดูลเลนส์ และโมดูลไฟไว้ในตัวเครื่องอะลูมิเนียมหล่อขึ้นรูปชิ้นเดียว (110 × 68.5 × 55.5 mm) เมื่อติดโมดูลไฟหรือฮูดกันน้ำจะได้ระดับการป้องกัน IP67"
+    },
+    {
+      "image": "",
+      "title_en": "Flexibly accommodates object changes",
+      "title_th": "รองรับการเปลี่ยนชิ้นงานได้ยืดหยุ่น",
+      "body_en": "Autofocus lens modules (liquid-lens high-speed type or mechanical standard type) and multi-color lighting modules let one camera cover different objects. Up to 128 scenes can be stored (up to 1,024 with the Conversion scene group data tool).",
+      "body_th": "โมดูลเลนส์ออโต้โฟกัส (แบบความเร็วสูงใช้ Liquid lens หรือแบบมาตรฐานเป็นกลไก) และโมดูลไฟหลายสี ทำให้กล้องตัวเดียวรองรับชิ้นงานได้หลายแบบ เก็บ Scene ได้ 128 Scene (ขยายได้ถึง 1,024 ด้วย Conversion scene group data tool)"
+    },
+    {
+      "image": "",
+      "title_en": "Excellent productivity performance",
+      "title_th": "ประสิทธิภาพสูงเพื่อเพิ่มผลผลิต",
+      "body_en": "Up to 430 fps image acquisition, with double-speed multi-input, non-stop adjustment mode and parallel processing.",
+      "body_th": "จับภาพได้สูงสุด 430 fps พร้อมโหมด Double-speed multi-input, Non-stop adjustment และการประมวลผลแบบขนาน"
+    },
+    {
+      "image": "",
+      "title_en": "Networks and Smart Camera Data Units",
+      "title_th": "การเชื่อมต่อเครือข่ายและ Smart Camera Data Unit",
+      "body_en": "EtherNet/IP, PROFINET, Ethernet TCP/UDP and RS-232C are built in. The FHV-SDU10 data unit increases parallel I/O to 12 inputs and 24 outputs; the FHV-SDU30 adds an EtherCAT slave interface.",
+      "body_th": "มี EtherNet/IP, PROFINET, Ethernet TCP/UDP และ RS-232C ในตัว Data Unit รุ่น FHV-SDU10 เพิ่ม Parallel I/O เป็นอินพุต 12 จุด เอาต์พุต 24 จุด และรุ่น FHV-SDU30 เพิ่มอินเทอร์เฟซ EtherCAT slave"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Imaging",
+      "title_th": "การถ่ายภาพ",
+      "rows": [
+        {
+          "value": "0.4 MP: 720 × 540; 1.6 MP: 1440 × 1080; 3.2 MP: 2048 × 1536; 5 MP: 2448 × 2048; 6.3 MP: 3072 × 2048; 12 MP: 4000 × 3000",
+          "label_en": "Effective pixels (H × V)",
+          "label_th": "พิกเซลใช้งาน (H × V)"
+        },
+        {
+          "value": "Color or monochrome CMOS; 1/2.9-inch (0.4/1.6 MP), 1/1.8-inch (3.2 MP), 2/3-inch (5 MP), 1/1.8-inch (6.3 MP), 1/1.7-inch (12 MP) equivalent",
+          "label_en": "Image elements",
+          "label_th": "เซนเซอร์ภาพ"
+        },
+        {
+          "value": "Global shutter (0.4 to 5 MP); rolling shutter, global reset mode compatible (6.3 and 12 MP)",
+          "label_en": "Shutter system",
+          "label_th": "ระบบชัตเตอร์"
+        },
+        {
+          "value": "1 µs to 100 ms (global shutter models); 55 µs to 100 ms (6.3 MP); 84 µs to 100 ms (12 MP)",
+          "label_en": "Electronic shutter speed",
+          "label_th": "ความเร็วชัตเตอร์อิเล็กทรอนิกส์"
+        },
+        {
+          "value": "0.4 MP: 430 fps (2.3 ms); 1.6 MP: 224 fps (4.5 ms); 3.2 MP: 55 fps (18.0 ms); 5 MP: 35 fps (28.0 ms); 6.3 MP: 59 fps (16.7 ms); 12 MP: 19 fps (25.0 ms)",
+          "label_en": "Frame rate (image acquisition time)",
+          "label_th": "อัตราเฟรม (เวลาจับภาพ)"
+        },
+        {
+          "value": "C mount, or FHV lens module: high-speed (liquid lens autofocus) 6/19 mm, standard (mechanical autofocus) 6/9/12/16/25 mm",
+          "label_en": "Lens",
+          "label_th": "เลนส์"
+        },
+        {
+          "value": "Lighting module FHV-LTM: white, red (630 nm), IR (850 nm), multi color (R/G/B/IR)",
+          "label_en": "Internal lighting",
+          "label_th": "ไฟส่องสว่างในตัว"
+        }
+      ]
+    },
+    {
+      "title_en": "Processing",
+      "title_th": "การประมวลผล",
+      "rows": [
+        {
+          "value": "Standard, double-speed multi-input, non-stop adjustment mode; parallel processing",
+          "label_en": "Operation modes",
+          "label_th": "โหมดการทำงาน"
+        },
+        {
+          "value": "128 (up to 1,024 with the Conversion scene group data tool)",
+          "label_en": "Number of scenes",
+          "label_th": "จำนวน Scene"
+        },
+        {
+          "value": "256 (0.4 MP) to 10 (12 MP)",
+          "label_en": "Possible no. of captured images",
+          "label_th": "จำนวนภาพที่จับได้"
+        },
+        {
+          "value": "Remote Operation Tool; processing flow created with flow editing",
+          "label_en": "Setup / UI operation",
+          "label_th": "การตั้งค่า / การใช้งาน"
+        },
+        {
+          "value": "Japanese, English, Simplified Chinese, Traditional Chinese, German, French, Italian, Spanish, Korean, Vietnamese, Polish",
+          "label_en": "Languages",
+          "label_th": "ภาษา"
+        }
+      ]
+    },
+    {
+      "title_en": "Interfaces",
+      "title_th": "อินเทอร์เฟซ",
+      "rows": [
+        {
+          "value": "1000BASE-T × 1; non-procedure (TCP/UDP)",
+          "label_en": "Ethernet",
+          "label_th": "Ethernet"
+        },
+        {
+          "value": "EtherNet/IP (target), PROFINET (slave, conformance class A)",
+          "label_en": "Industrial networks",
+          "label_th": "เครือข่ายอุตสาหกรรม"
+        },
+        {
+          "value": "RS-232C × 1",
+          "label_en": "Serial",
+          "label_th": "Serial"
+        },
+        {
+          "value": "NPN/PNP common; 4 inputs (STEP, DI 0 to 2), 5 outputs (ERROR, OR, BUSY, READY, STGOUT/SHTOUT)",
+          "label_en": "Parallel I/O",
+          "label_th": "Parallel I/O"
+        },
+        {
+          "value": "microSD card: SDHC × 1",
+          "label_en": "SD card",
+          "label_th": "การ์ด SD"
+        },
+        {
+          "value": "FHV-SDU10: parallel I/O 12 inputs / 24 outputs; FHV-SDU30: EtherCAT slave",
+          "label_en": "Smart Camera Data Unit",
+          "label_th": "Smart Camera Data Unit"
+        }
+      ]
+    },
+    {
+      "title_en": "Power and construction",
+      "title_th": "ไฟเลี้ยงและโครงสร้าง",
+      "rows": [
+        {
+          "value": "21.6 to 26.4 VDC (24.0 to 26.4 VDC with a 20 m I/O cable)",
+          "label_en": "Supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "With lighting modules: 4.2 A or less; without lighting modules: 0.60 A",
+          "label_en": "Current consumption",
+          "label_th": "กระแสสิ้นเปลือง"
+        },
+        {
+          "value": "110 × 68.5 × 55.5 mm (H × W × D)",
+          "label_en": "Dimensions",
+          "label_th": "ขนาด"
+        },
+        {
+          "value": "Approx. 670 g",
+          "label_en": "Weight",
+          "label_th": "น้ำหนัก"
+        },
+        {
+          "value": "Aluminum die-casting (ADC12)",
+          "label_en": "Case material",
+          "label_th": "วัสดุตัวเครื่อง"
+        },
+        {
+          "value": "IP67 with lighting modules or waterproof hoods (IEC 60529); IP40 otherwise",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        }
+      ]
+    },
+    {
+      "title_en": "Environment",
+      "title_th": "สภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "Operating: 0 to +40 °C; Storage: -25 to +65 °C (with no icing or condensation)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "Operating and storage: 35% to 85% RH (with no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "10 to 150 Hz, half amplitude 0.35 mm (0.15 mm with FHV-LEM-S), X/Y/Z, 8 min/count, 10 times",
+          "label_en": "Vibration tolerance",
+          "label_th": "ทนการสั่นสะเทือน"
+        },
+        {
+          "value": "150 m/s², 6 directions, 3 times each",
+          "label_en": "Shock resistance",
+          "label_th": "ทนแรงกระแทก"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [],
+  "catalog_url": "https://assets.omron.com/m/5b7b425323354538/original/Smart-Camera-FHV7X-Series-Datasheet-20230523.pdf",
+  "model_prefixes": "FHV7X-,FHV7H-",
+  "sources": [
+    {
+      "label": "FHV7 Series Smart Camera Datasheet (FHV7X models, 2023)",
+      "url": "https://assets.omron.com/m/5b7b425323354538/original/Smart-Camera-FHV7X-Series-Datasheet-20230523.pdf"
+    },
+    {
+      "label": "FHV7 Series Smart Camera Datasheet (FHV7H models, Q239I-E-03)",
+      "url": "https://assets.omron.com/m/df52e4882bc8edc5/original/FHV7-Series-Smart-Camera-Datasheet.pdf"
+    },
+    {
+      "label": "Vision Selection Guide (2023-10)",
+      "url": "https://assets.omron.com/m/5ce5f7670f1ca299/original/Selection-Guide-Vision-202310.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      {
+        "file": "Smart-Camera-FHV7X-Series-Datasheet-20230523.pdf",
+        "revision": "No catalog number printed; (c) 2023, file dated 2023-05-23",
+        "url": "https://assets.omron.com/m/5b7b425323354538/original/Smart-Camera-FHV7X-Series-Datasheet-20230523.pdf",
+        "pages_used": "1-2 (overview, model legend), 12-16 (ratings and specifications: smart camera, lens modules, lighting modules, data units)"
+      },
+      {
+        "file": "FHV7-Series-Smart-Camera-Datasheet.pdf",
+        "revision": "Q239I-E-03 (2019)",
+        "url": "https://assets.omron.com/m/df52e4882bc8edc5/original/FHV7-Series-Smart-Camera-Datasheet.pdf",
+        "pages_used": "1-6 (overview, model legend, ordering), 12-16 (specifications)"
+      },
+      {
+        "file": "Selection-Guide-Vision-202310.pdf",
+        "revision": "2023-10",
+        "url": "https://assets.omron.com/m/5ce5f7670f1ca299/original/Selection-Guide-Vision-202310.pdf",
+        "pages_used": "FHV7 Smart Cameras page (FHV7X common features, 'Which FHV7 Smart Camera Should I Choose?')"
+      }
+    ],
+    "model_numbering": {
+      "standard_fhv7": "FHV7X-[M|C][004|016|032|050|063R|120R]-[C | H06/H19 | S06/S09/S12/S16/S25][-W|-R|-IR|-MC]. 'X' = 64-bit OS model (2023 datasheet legend). Older 2019 datasheet (Q239I-E-03) uses the same structure with 'FHV7H-' (e.g. FHV7H-C004-H06-MC). Examples: FHV7X-C004-C, FHV7X-M063R-S25-W.",
+      "fhv7_ai": "NOT verified from an official document: the FHV7-AI catalogs (ia.omron.com/fa.omron.co.jp Q366) return 403. A web search summary indicates AI models are FHV7X-C016-S□□-W-01 (trailing '-01'), i.e. they also start with 'FHV7X-'.",
+      "overlap": "Prefixes must end with '-', so 'FHV7X-' cannot be narrowed to exclude FHV7 AI models (both would start with FHV7X-C016-S). If the AI models really are FHV7X-...-01, products linked by 'FHV7X-' will include them. Main agent must handle this (e.g. assign AI products first / manually); prefix not changed."
+    },
+    "discontinued": "Neither datasheet marks models as discontinued. The 2023 Selection Guide shows only FHV7X models, so FHV7H models appear superseded by FHV7X, but no discontinuation notice was found. is_legacy left false.",
+    "doc_conflicts": [
+      "Possible no. of logging images differs: FHV7H datasheet 214/52/25/15/12/5, FHV7X datasheet 645/161/79/50/39/19 (by resolution). Not put in spec_groups.",
+      "FHV7H datasheet Lenses table lists 5 MP camera as 'FHV7H-060' while model legend and ordering use '050'."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th / application_items (no applications section in the documents)",
+      "highlights[].image"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "All-in-one smart camera with the functionality and speed your production site demands.",
+        "why": "Reworded from datasheet p.1 headline 'The functionality and speed that your production site demands packed in an all-in-one device'."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from datasheet p.1-2, 12-16 and Selection Guide."
+      },
+      {
+        "field": "highlights body text",
+        "text": "All bodies",
+        "why": "Datasheet p.1 has only three one-line bullets (titles used); bodies built from spec tables and Selection Guide feature list. Fourth highlight from Selection Guide."
+      },
+      {
+        "field": "spec_groups merged rows",
+        "text": "Per-resolution columns merged into one row each; 'Possible no. of captured images' written as range 256 to 10",
+        "why": "Spec table has 12 model columns; grouped by resolution by editor."
+      },
+      {
+        "field": "spec_groups symbols lost in PDF text extraction",
+        "text": "µ, °, ×, ²",
+        "why": "Extraction was latin1; symbols restored by editor, check against PDF."
+      },
+      {
+        "field": "key_specs / spec_groups grouping and labels",
+        "text": "Group titles and key spec choice",
+        "why": "Chosen by editor."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "fhv7_q264-e1_8_4.pdf (FHV7 catalog, 403)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/fhv7_q264-e1_8_4.pdf"
+      },
+      {
+        "file": "fhv7-ai_q366-e1_1_1_csm1132672.pdf (FHV7 AI catalog, 403; needed to confirm AI model numbering)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/fhv7-ai_q366-e1_1_1_csm1132672.pdf"
+      },
+      {
+        "file": "fhv7-ai_q366-e1_3_1_csm1132672.pdf (403)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/fhv7-ai_q366-e1_3_1_csm1132672.pdf"
+      },
+      {
+        "file": "fhv7_q264-e1_8_2_csm1066920.pdf (403)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/fhv7_q264-e1_8_2_csm1066920.pdf"
+      }
+    ],
+    "file_name_note": "File is fhv7.json but slug is fhv7-series as instructed; validate.mjs checks slug == file name and will report that mismatch."
+  }
+}

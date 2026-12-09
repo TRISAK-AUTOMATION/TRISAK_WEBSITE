@@ -1,0 +1,148 @@
+{
+  "name": "CP1E Series",
+  "slug": "cp1e-series",
+  "tagline": "Economic compact PLC for small and compact machines.",
+  "tagline_th": "PLC ขนาดกะทัดรัด ราคาประหยัด สำหรับเครื่องจักรขนาดเล็ก",
+  "description": "The SYSMAC CP1E is a package-type PLC designed for easy application. E(S)-type CPU Units (basic models) handle standard control with basic, movement, arithmetic and comparison instructions, with 2K steps of program and 2K words of DM. N/NA(S)-type CPU Units (application models) add 8K steps of program and 8K words of DM, a built-in clock (with optional battery), high-speed counters, 100 kHz pulse outputs and serial ports for Programmable Terminals, Inverters and Servo Drives. NA-type CPU Units also have built-in analog I/O. All CPU Units have a USB peripheral port, and CPU Units with 30 or more I/O points accept up to 3 Expansion I/O Units or Expansion Units.",
+  "description_th": "SYSMAC CP1E คือ PLC แบบแพ็กเกจที่ออกแบบให้ใช้งานง่าย CPU แบบ E(S) (รุ่นพื้นฐาน) ใช้กับงานควบคุมทั่วไปด้วยคำสั่งพื้นฐาน คำสั่งย้ายข้อมูล คำสั่งคำนวณ และคำสั่งเปรียบเทียบ มีความจุโปรแกรม 2K steps และหน่วยความจำ DM 2K words ส่วน CPU แบบ N/NA(S) (รุ่นแอปพลิเคชัน) มีความจุโปรแกรม 8K steps และ DM 8K words มีนาฬิกาในตัว (ใช้ร่วมกับแบตเตอรี่เสริม) ไฮสปีดเคาน์เตอร์ พัลส์เอาต์พุต 100 kHz และพอร์ตอนุกรมสำหรับต่อจอ HMI อินเวอร์เตอร์ และเซอร์โวไดรฟ์ รุ่น NA มีอนาล็อก I/O ในตัวด้วย CPU ทุกรุ่นมีพอร์ต USB สำหรับต่อคอมพิวเตอร์ และรุ่นที่มี I/O ตั้งแต่ 30 จุดขึ้นไปต่อยูนิตขยายได้สูงสุด 3 ยูนิต",
+  "key_specs": [
+    { "value": "2K / 8K steps", "label_en": "Program capacity (E(S)-type / N/NA(S)-type)", "label_th": "ความจุโปรแกรม (แบบ E(S) / แบบ N/NA(S))" },
+    { "value": "10 to 60 points", "label_en": "Built-in I/O points per CPU Unit", "label_th": "จำนวน I/O ในตัวต่อ CPU" },
+    { "value": "100 kHz × 2", "label_en": "Pulse outputs (N/NA(S)-type, transistor outputs)", "label_th": "พัลส์เอาต์พุต (แบบ N/NA(S) รุ่นเอาต์พุตทรานซิสเตอร์)" },
+    { "value": "3 units", "label_en": "Max. Expansion (I/O) Units", "label_th": "จำนวนยูนิตขยายสูงสุด" }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Basic and application models",
+      "title_th": "มีทั้งรุ่นพื้นฐานและรุ่นแอปพลิเคชัน",
+      "body_en": "E(S)-type CPU Units (2K steps, 2K words DM) for standard control; N/NA(S)-type CPU Units (8K steps, 8K words DM) for connections to Programmable Terminals, Inverters and Servo Drives.",
+      "body_th": "CPU แบบ E(S) (2K steps, DM 2K words) สำหรับงานควบคุมทั่วไป และแบบ N/NA(S) (8K steps, DM 8K words) สำหรับงานที่ต้องต่อกับจอ HMI อินเวอร์เตอร์ และเซอร์โวไดรฟ์"
+    },
+    {
+      "image": "",
+      "title_en": "Positioning and high-speed counting",
+      "title_th": "กำหนดตำแหน่งและนับความเร็วสูง",
+      "body_en": "N/NA(S)-type CPU Units with transistor outputs have two 100 kHz pulse outputs, plus incremental high-speed counters of 100 kHz × 2 and 10 kHz × 4.",
+      "body_th": "CPU แบบ N/NA(S) รุ่นเอาต์พุตทรานซิสเตอร์มีพัลส์เอาต์พุต 100 kHz 2 ช่อง และไฮสปีดเคาน์เตอร์แบบ incremental 100 kHz 2 ช่อง กับ 10 kHz 4 ช่อง"
+    },
+    {
+      "image": "",
+      "title_en": "Serial PLC Links and Modbus-RTU Easy Master",
+      "title_th": "Serial PLC Link และ Modbus-RTU Easy Master",
+      "body_en": "Link up to 10 words per CPU Unit among up to 9 Units (1 Polling Unit and 8 Polled Units), and control inverters over RS-485 with the Modbus-RTU Easy Master function.",
+      "body_th": "เชื่อมข้อมูลได้สูงสุด 10 words ต่อ CPU ระหว่าง PLC สูงสุด 9 ตัว (Polling Unit 1 ตัว และ Polled Unit 8 ตัว) และสั่งงานอินเวอร์เตอร์ผ่าน RS-485 ด้วยฟังก์ชัน Modbus-RTU Easy Master"
+    },
+    {
+      "image": "",
+      "title_en": "Standard USB programming port",
+      "title_th": "พอร์ต USB มาตรฐานสำหรับเขียนโปรแกรม",
+      "body_en": "CP1E CPU Units use USB for the peripheral port, so computers connect with commercially available USB cables without conversion or special cables.",
+      "body_th": "CPU ของ CP1E ใช้พอร์ต USB เป็นพอร์ตต่อพ่วง ต่อคอมพิวเตอร์ด้วยสาย USB ทั่วไปได้เลย ไม่ต้องใช้สายแปลงหรือสายพิเศษ"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "CPU Unit types",
+      "title_th": "ประเภท CPU",
+      "rows": [
+        { "value": "E: 10/14/20/30/40; ES: 14/20/30/40/60", "label_en": "E(S)-type I/O points", "label_th": "จำนวน I/O แบบ E(S)" },
+        { "value": "N: 14/20/30/40/60; NS(1): 30/40/60; NA: 20", "label_en": "N/NA(S)-type I/O points", "label_th": "จำนวน I/O แบบ N/NA(S)" },
+        { "value": "E(S)-type: 2K steps; N/NA(S)-type: 8K steps", "label_en": "Program capacity", "label_th": "ความจุโปรแกรม" },
+        { "value": "E(S)-type: 2K words (1,500 words writable to built-in EEPROM); N/NA(S)-type: 8K words (7,000 words writable to built-in EEPROM)", "label_en": "DM Area capacity", "label_th": "ความจุ DM Area" },
+        { "value": "256 each", "label_en": "Timers / Counters", "label_th": "ไทเมอร์ / เคาน์เตอร์" },
+        { "value": "Relay; transistor (sinking); transistor (sourcing)", "label_en": "Output types", "label_th": "ประเภทเอาต์พุต" },
+        { "value": "100 to 240 VAC or 24 VDC", "label_en": "Power supply", "label_th": "แหล่งจ่ายไฟ" }
+      ]
+    },
+    {
+      "title_en": "Expansion",
+      "title_th": "การขยาย",
+      "rows": [
+        { "value": "E10/14/20, N14/20: not possible; E30/40, N30/40/60, NA20: 3 Units max.", "label_en": "Expansion I/O Units and Expansion Units", "label_th": "Expansion I/O Unit และ Expansion Unit" },
+        { "value": "1 slot (N30/40/60, NA20 CPU Units only): CP1W-CIF01 RS-232C, CP1W-CIF11/12 RS-422A/485, CP1W-CIF41 Ethernet, CP1W-ADB21/DAB21V/MAB221 Analog", "label_en": "Option Board", "label_th": "Option Board" },
+        { "value": "CP1W-BAT01, N/NA(S)-type only (sold separately)", "label_en": "Battery", "label_th": "แบตเตอรี่" }
+      ]
+    },
+    {
+      "title_en": "Built-in functions",
+      "title_th": "ฟังก์ชันในตัว",
+      "rows": [
+        { "value": "E(S)-type: incremental 10 kHz × 6 (E10: × 5), up/down 10 kHz × 2, pulse + direction 10 kHz × 2, differential phases (4×) 5 kHz × 2; N/NA(S)-type: incremental 100 kHz × 2 and 10 kHz × 4, up/down 100 kHz × 1 and 10 kHz × 1, pulse + direction 100 kHz × 2, differential phases (4×) 50 kHz × 1 and 5 kHz × 1", "label_en": "High-speed counters", "label_th": "ไฮสปีดเคาน์เตอร์" },
+        { "value": "N/NA(S)-type (transistor outputs): 2 outputs, 1 Hz to 100 kHz (pulse + direction only); E(S)-type: not supported", "label_en": "Pulse outputs", "label_th": "พัลส์เอาต์พุต" },
+        { "value": "N/NA(S)-type: 1 output; E(S)-type: not supported", "label_en": "PWM output", "label_th": "เอาต์พุต PWM" },
+        { "value": "E10: 4 inputs; other CPU Units: 6 inputs", "label_en": "Quick-response inputs / input interrupts", "label_th": "อินพุตตอบสนองเร็ว / อินพุตอินเตอร์รัปต์" },
+        { "value": "NA-type: 2 analog inputs, 1 analog output", "label_en": "Built-in analog I/O", "label_th": "อนาล็อก I/O ในตัว" },
+        { "value": "N/NA(S)-type only", "label_en": "Clock", "label_th": "นาฬิกา" },
+        { "value": "E-type, N/NA-type: 2 adjusters; ES-type, NS(1)-type: none", "label_en": "Analog adjusters", "label_th": "ตัวปรับค่าอนาล็อก" }
+      ]
+    },
+    {
+      "title_en": "Communication",
+      "title_th": "การสื่อสาร",
+      "rows": [
+        { "value": "USB (all CPU Units)", "label_en": "Peripheral port", "label_th": "พอร์ตต่อพ่วง" },
+        { "value": "N14/20: 1 port; N30/40/60, NA20: RS-232C + option slot; N30/40/60S: RS-232C; N30/40/60S1: RS-232C + RS-485; E(S)-type: none", "label_en": "Serial ports", "label_th": "พอร์ตอนุกรม" },
+        { "value": "Up to 9 Units (1 Polling Unit + 8 Polled Units), up to 10 words per CPU Unit", "label_en": "Serial PLC Links", "label_th": "Serial PLC Link" },
+        { "value": "N/NA(S)-type", "label_en": "Modbus-RTU Easy Master", "label_th": "Modbus-RTU Easy Master" }
+      ]
+    }
+  ],
+  "applications_en": "Small and compact machines\nStand-alone machines\nModules within a larger machine",
+  "applications_th": "เครื่องจักรขนาดเล็กและกะทัดรัด\nเครื่องจักรแบบสแตนด์อโลน\nโมดูลย่อยในเครื่องจักรขนาดใหญ่",
+  "application_items": [
+    { "image": "", "title_en": "Small and compact machines", "title_th": "เครื่องจักรขนาดเล็กและกะทัดรัด" },
+    { "image": "", "title_en": "Stand-alone machines", "title_th": "เครื่องจักรแบบสแตนด์อโลน" },
+    { "image": "", "title_en": "Modules within a larger machine", "title_th": "โมดูลย่อยในเครื่องจักรขนาดใหญ่" }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/brochure/en/cp1e_brochure_en.pdf",
+  "model_prefixes": "CP1E-",
+  "sources": [
+    { "label": "CP1E PLC brochure - The economic machine controller (CD_EN_01, Omron Europe)", "url": "https://files.omron.eu/downloads/latest/brochure/en/cp1e_brochure_en.pdf" },
+    { "label": "CP1E CPU Unit Software User's Manual (W480-E1-07, 11/2014)", "url": "https://files.omron.eu/downloads/latest/manual/en/w480_cp1e_cpu_unit_software_users_manual_en.pdf" },
+    { "label": "CP1 Series brochure (P082-E1-10, 04/2025)", "url": "https://files.omron.eu/downloads/latest/brochure/en/p082_cp1_series_brochure_en.pdf" }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      { "file": "cp1e_brochure_en.pdf", "revision": "CD_EN_01 (undated, mentions 'CP1E-NA model available early 2010')", "url": "https://files.omron.eu/downloads/latest/brochure/en/cp1e_brochure_en.pdf", "pages_used": "all (4-page spread): Economical, Easy, Efficient, ordering tables" },
+      { "file": "w480_cp1e_cpu_unit_software_users_manual_en.pdf", "revision": "W480-E1-07, November 2014", "url": "https://files.omron.eu/downloads/latest/manual/en/w480_cp1e_cpu_unit_software_users_manual_en.pdf", "pages_used": "1-2 to 1-7, 6-1-2 (I/O allocation table), 8-1 (built-in functions), 14-5-4 (Serial PLC Links), Revision History" },
+      { "file": "p082_cp1_series_brochure_en.pdf", "revision": "P082-E1-10 (0425)", "url": "https://files.omron.eu/downloads/latest/brochure/en/p082_cp1_series_brochure_en.pdf", "pages_used": "overview tables (only to check whether CP1E is still listed; no values used)" }
+    ],
+    "empty_fields": [
+      "highlights[].image",
+      "application_items[].image",
+      "max. total I/O points with expansion (not stated in sources read)",
+      "general specs: dimensions per model, weight, ambient temperature, power consumption, instruction execution time (these are in datasheet P061 / Hardware Manual W479, not downloaded)",
+      "ES/NS(1)-type model ordering list (brochure only lists original E/N/NA models)"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "Economic compact PLC for small and compact machines.", "why": "Built from brochure title 'The economic machine controller' and text 'automating small and compact machines'." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from W480 1-1-1 Overview of Features table and brochure." },
+      { "field": "key_specs '10 to 60 points'", "text": "10 to 60 points", "why": "Range derived by editor from W480 1-1-1 I/O points row (E10 ... N60/ES60)." },
+      { "field": "key_specs / spec_groups 'Max. Expansion Units 3'", "text": "3 units", "why": "W480: 3 Units maximum for CPU Units with 30/40/60 I/O points and NA20; not possible for 10/14/20 (except NA20). Key spec shows the max only." },
+      { "field": "spec_groups 'Output types', 'Power supply'", "text": "Relay / transistor sinking / sourcing; 100 to 240 VAC or 24 VDC", "why": "Read from brochure ordering tables (E-type listed with AC only in brochure; W480 1-3 lineup shows AC and DC for E/ES)." },
+      { "field": "spec_groups 'Timers / Counters 256 each'", "text": "256 each", "why": "From brochure (E-type and N-type boxes); not cross-checked against W479/P061." },
+      { "field": "spec_groups 'High-speed counters' / 'Serial ports'", "text": "Table values", "why": "W480 8-1 table columns are interleaved in text extraction; pairing of values to E(S) vs N/NA(S) read from column order and confirmed with brochure (N: 100 kHz × 2 + 10 kHz × 4; E: 10 kHz × 6)." },
+      { "field": "spec_groups 'Built-in analog I/O'", "text": "NA-type: 2 analog inputs, 1 analog output", "why": "From brochure ordering note '12 Digital + 2 Analog / 8 Digital + 1 Analog' for NA20 models." },
+      { "field": "spec_groups 'Option Board' list", "text": "CP1W-CIF01/CIF11/CIF12/CIF41/ADB21/DAB21V/MAB221", "why": "Combined from W480 1-3 table and brochure option-board list." },
+      { "field": "spec_groups symbols lost in PDF text extraction", "text": "×", "why": "pdftotext dropped × symbols; restored by editor." },
+      { "field": "spec_groups grouping and labels", "text": "Group titles", "why": "Grouping chosen by editor." },
+      { "field": "applications_en / application_items", "text": "Three application items", "why": "Taken from brochure text 'automating small and compact machines ... stand-alone machines or modules within a larger machine'." },
+      { "field": "catalog_url", "text": "CP1E brochure (files.omron.eu)", "why": "Official datasheet P061 could not be downloaded (403); brochure used instead. Replace with P061 once downloaded manually." }
+    ],
+    "needs_manual_download": [
+      { "file": "cp1e_p061-e1_17_6_csm2118.pdf (CP1E datasheet P061, 403 for scripts)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/cp1e_p061-e1_17_6_csm2118.pdf" },
+      { "file": "w479_cp1e_cpu_unit_hardware_users_manual_en.pdf (CP1E Hardware User's Manual W479, 12.4 MB > 10 MB)", "url": "https://files.omron.eu/downloads/latest/manual/en/w479_cp1e_cpu_unit_hardware_users_manual_en.pdf" },
+      { "file": "ia.omron.com CP1E specification / lineup pages (403 for scripts)", "url": "https://www.ia.omron.com/products/family/2064/specification.html" },
+      { "file": "industrial.omron.eu CP1E product page (404)", "url": "https://industrial.omron.eu/en/products/cp1e" }
+    ],
+    "variants": {
+      "included": "Brochure ordering tables: CP1E-E20DR-A, CP1E-E30DR-A, CP1E-E40DR-A, CP1E-N20DR-A, CP1E-N20DT-A, CP1E-N20DT1-A, CP1E-N20DR-D, CP1E-N20DT-D, CP1E-N20DT1-D, CP1E-N30DR-A/DT-A/DT1-A/DR-D/DT-D/DT1-D, CP1E-N40DR-A/DT-A/DT1-A/DR-D/DT-D/DT1-D, CP1E-NA20DR-A, CP1E-NA20DT-D, CP1E-NA20DT1-D. W480 also covers E10/14, N14/60, ES-type (E14/20/30/40/60S) and NS(1)-type (N30/40/60S/S1) CPU Units. All start with 'CP1E-'.",
+      "excluded": "CP1W-/CPM1A- expansion units, option boards and CP1W-BAT01 have other prefixes and are not matched.",
+      "discontinued": "No discontinuation notice found in the documents read. Note: CP1E is not listed in the current CP1 Series brochure P082-E1-10 (04/2025, lists CP2E/CP1L/CP1H only) and the industrial.omron.eu CP1E page returns 404. A search snippet of fa.omron.co.jp P061 mentions original (non-S) E/N types as no longer available to order, but this was not verified (PDF 403). Not marked discontinued; check P061."
+    }
+  }
+}

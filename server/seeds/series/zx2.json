@@ -1,0 +1,428 @@
+{
+  "name": "ZX2",
+  "slug": "zx2",
+  "tagline": "CMOS laser displacement sensor for stable measurement regardless of workpiece color, material or movement, with one-button smart tuning.",
+  "tagline_th": "เซนเซอร์วัดระยะด้วยเลเซอร์แบบ CMOS วัดได้เสถียรไม่ว่าชิ้นงานจะเปลี่ยนสี วัสดุ หรือกำลังเคลื่อนที่ ตั้งค่าง่ายด้วยปุ่ม Smart Tuning ปุ่มเดียว",
+  "description": "ZX2 is a CMOS-type laser displacement sensor in the Smart Sensor series. OMRON's HSDR-CMOS (high-speed and dynamic range) image sensor, with a dynamic range of two million times, and step-less laser power adjustment give stable measurement on metals, substrates, rubber and transparent objects, and on moving workpieces with a measurement period of 30 μs. The lineup has diffuse-reflective sensor heads with a 50 mm or 100 mm measurement center in spot or line beam (ZX2-LD50/LD50L/LD100/LD100L) and a regular-reflective spot-beam head for wafer measurement (ZX2-LD50V). Resolution is 1.5 μm on the 50 mm types. Sensor heads are IP67 with a robot cable as standard. The amplifier unit (NPN ZX2-LDA11 or PNP ZX2-LDA41) has an 11-segment display, smart tuning with one button, four banks, and analog current or voltage output. The ZX2-CAL calculating unit adds thickness and subtraction calculations between two amplifiers, and the ZX2-SF11 interface unit adds RS-232C communications.",
+  "description_th": "ZX2 คือเซนเซอร์วัดระยะ (Displacement Sensor) ด้วยเลเซอร์แบบ CMOS ในกลุ่ม Smart Sensor ใช้อิมเมจเซนเซอร์ HSDR-CMOS ของ OMRON ที่มีไดนามิกเรนจ์สองล้านเท่า ร่วมกับการปรับกำลังเลเซอร์แบบต่อเนื่อง จึงวัดได้เสถียรทั้งบนโลหะ แผ่นวงจร ยาง และวัตถุโปร่งใส รวมถึงชิ้นงานที่กำลังเคลื่อนที่ ด้วยรอบการวัด 30 μs มีหัววัดแบบ Diffuse-reflective ระยะกึ่งกลางการวัด 50 mm และ 100 mm ทั้งแบบลำแสงจุด (Spot) และลำแสงเส้น (Line) (ZX2-LD50/LD50L/LD100/LD100L) และหัววัดแบบ Regular-reflective ลำแสงจุดสำหรับวัดเวเฟอร์ (ZX2-LD50V) ความละเอียด 1.5 μm สำหรับรุ่น 50 mm หัววัดกันน้ำกันฝุ่นระดับ IP67 และใช้สายแบบ Robot cable เป็นมาตรฐาน แอมพลิฟายเออร์ (NPN ZX2-LDA11 หรือ PNP ZX2-LDA41) มีจอแสดงผล 11 ส่วน ตั้งค่าด้วยปุ่ม Smart Tuning ปุ่มเดียว มี 4 แบงก์ และเอาต์พุตอนาล็อกแบบกระแสหรือแรงดัน เพิ่มหน่วยคำนวณ ZX2-CAL เพื่อคำนวณความหนาและผลต่างระหว่างแอมพลิฟายเออร์ 2 ตัว และหน่วยอินเทอร์เฟซ ZX2-SF11 สำหรับสื่อสารผ่าน RS-232C",
+  "key_specs": [
+    {
+      "value": "1.5 μm (ZX2-LD50/LD50L/LD50V), 5 μm (ZX2-LD100/LD100L)",
+      "label_en": "Resolution",
+      "label_th": "ความละเอียด"
+    },
+    {
+      "value": "50 ±10 mm, 100 ±35 mm, 48 ±5 mm (regular-reflective)",
+      "label_en": "Measurement range",
+      "label_th": "ช่วงการวัด"
+    },
+    {
+      "value": "Min. 30 μs",
+      "label_en": "Measurement period",
+      "label_th": "รอบการวัด"
+    },
+    {
+      "value": "IP67 (sensor head)",
+      "label_en": "Degree of protection",
+      "label_th": "ระดับการป้องกัน"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Stable on any color or material",
+      "title_th": "วัดได้เสถียรทุกสีและทุกวัสดุ",
+      "body_en": "The HSDR-CMOS image sensor with a dynamic range of two million times and a step-less laser power adjustment algorithm keep the received light constant, so metals, substrates, rubber and transparent objects can be measured stably.",
+      "body_th": "อิมเมจเซนเซอร์ HSDR-CMOS ที่มีไดนามิกเรนจ์สองล้านเท่า ร่วมกับอัลกอริทึมปรับกำลังเลเซอร์แบบต่อเนื่อง รักษาปริมาณแสงที่รับได้ให้คงที่ จึงวัดโลหะ แผ่นวงจร ยาง และวัตถุโปร่งใสได้อย่างเสถียร"
+    },
+    {
+      "image": "",
+      "title_en": "Stable measurement of moving objects",
+      "title_th": "วัดชิ้นงานที่กำลังเคลื่อนที่ได้เสถียร",
+      "body_en": "A line beam averages the reflected light on rough surfaces, and a high-speed measurement period of 30 μs reduces variation in received light, so moving workpieces can be measured stably.",
+      "body_th": "ลำแสงเส้นช่วยเฉลี่ยแสงสะท้อนบนผิวหยาบ และรอบการวัดความเร็วสูง 30 μs ช่วยลดความแปรปรวนของแสงที่รับได้ จึงวัดชิ้นงานที่กำลังเคลื่อนที่ได้อย่างเสถียร"
+    },
+    {
+      "image": "",
+      "title_en": "One-button smart tuning",
+      "title_th": "Smart Tuning ด้วยปุ่มเดียว",
+      "body_en": "Optimum settings are made with the SMART button and do not depend on the skill of the user. Three tuning methods are selectable: single smart tuning (1 s), multi-smart tuning (3 s) and active smart tuning (5 s).",
+      "body_th": "ตั้งค่าที่เหมาะสมได้ด้วยปุ่ม SMART โดยไม่ต้องอาศัยความชำนาญของผู้ใช้ เลือกได้ 3 แบบ คือ Single smart tuning (กด 1 วินาที) Multi-smart tuning (กด 3 วินาที) และ Active smart tuning (กด 5 วินาที)"
+    },
+    {
+      "image": "",
+      "title_en": "Regular-reflective head for wafer measurement",
+      "title_th": "หัววัดแบบ Regular-reflective สำหรับวัดเวเฟอร์",
+      "body_en": "The ZX2-LD50V regular-reflective spot-beam sensor head is designed for stable wafer measurement, with a 48 ±5 mm measurement range and 1.5 μm resolution.",
+      "body_th": "หัววัด ZX2-LD50V แบบ Regular-reflective ลำแสงจุด ออกแบบมาเพื่อวัดเวเฟอร์ได้อย่างเสถียร ช่วงการวัด 48 ±5 mm ความละเอียด 1.5 μm"
+    },
+    {
+      "image": "",
+      "title_en": "IP67 head with robot cable",
+      "title_th": "หัววัด IP67 พร้อมสาย Robot cable",
+      "body_en": "Sensor heads are IP67 for harsh environments, and a robot cable is used as standard between head and amplifier for use on moving parts. Optical parts fixed with 3D UV bond give a temperature characteristic of 0.02% F.S./°C.",
+      "body_th": "หัววัดระดับ IP67 ใช้งานในสภาพแวดล้อมที่รุนแรงได้ และใช้สาย Robot cable ระหว่างหัววัดกับแอมพลิฟายเออร์เป็นมาตรฐาน ติดตั้งบนชิ้นส่วนที่เคลื่อนที่ได้ ชิ้นส่วนออปติกยึดด้วยกาว 3D UV ทำให้ค่าคุณลักษณะทางอุณหภูมิอยู่ที่ 0.02% F.S./°C"
+    },
+    {
+      "image": "",
+      "title_en": "11-segment display and calculating unit",
+      "title_th": "จอแสดงผล 11 ส่วนและหน่วยคำนวณ",
+      "body_en": "The 11-segment LED display shows alphanumeric characters clearly in the compact amplifier, and four banks make changeovers easy. Adding the ZX2-CAL calculating unit gives thickness or subtraction calculation between two sensor heads and mutual interference prevention for up to five amplifiers.",
+      "body_th": "จอ LED แบบ 11 ส่วนแสดงตัวอักษรและตัวเลขได้ชัดเจนในแอมพลิฟายเออร์ขนาดเล็ก และมี 4 แบงก์ช่วยให้เปลี่ยนงานได้ง่าย เมื่อเพิ่มหน่วยคำนวณ ZX2-CAL จะคำนวณความหนาหรือผลต่างระหว่างหัววัด 2 ตัวได้ และป้องกันการรบกวนกันระหว่างแอมพลิฟายเออร์ได้สูงสุด 5 ตัว"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Lineup",
+      "title_th": "รุ่นในซีรีส์",
+      "rows": [
+        {
+          "value": "ZX2-LD50L (line), ZX2-LD50 (spot), ZX2-LD100L (line), ZX2-LD100 (spot)",
+          "label_en": "Diffuse-reflective sensor heads",
+          "label_th": "หัววัดแบบ Diffuse-reflective"
+        },
+        {
+          "value": "ZX2-LD50V (spot)",
+          "label_en": "Regular-reflective sensor head",
+          "label_th": "หัววัดแบบ Regular-reflective"
+        },
+        {
+          "value": "ZX2-LDA11 (NPN), ZX2-LDA41 (PNP)",
+          "label_en": "Amplifier units",
+          "label_th": "แอมพลิฟายเออร์"
+        },
+        {
+          "value": "ZX2-CAL calculating unit; ZX2-SF11 communications interface unit (RS-232C)",
+          "label_en": "Optional units",
+          "label_th": "หน่วยเสริม"
+        },
+        {
+          "value": "ZX2-XC1R (1 m), ZX2-XC4R (4 m), ZX2-XC9R (9 m), ZX2-XC20R (20 m); cannot be coupled together",
+          "label_en": "Sensor head extension cables",
+          "label_th": "สายต่อขยายหัววัด"
+        }
+      ]
+    },
+    {
+      "title_en": "Sensor heads",
+      "title_th": "หัววัด",
+      "rows": [
+        {
+          "value": "Visible-light semiconductor laser, 660 nm; output 1 mW max. (diffuse-reflective), 0.24 mW max. (ZX2-LD50V)",
+          "label_en": "Light source",
+          "label_th": "แหล่งกำเนิดแสง"
+        },
+        {
+          "value": "Class 1 (JIS, IEC/EN, FDA, GB/T)",
+          "label_en": "Laser class",
+          "label_th": "คลาสเลเซอร์"
+        },
+        {
+          "value": "ZX2-LD50/LD50L: 50 ±10 mm; ZX2-LD100/LD100L: 100 ±35 mm; ZX2-LD50V: 48 ±5 mm",
+          "label_en": "Measurement center point / range",
+          "label_th": "ระยะกึ่งกลางการวัด / ช่วงการวัด"
+        },
+        {
+          "value": "ZX2-LD50L: approx. 60 μm × 2.6 mm; ZX2-LD50 and ZX2-LD50V: approx. 60 μm dia.; ZX2-LD100L: approx. 110 μm × 2.7 mm; ZX2-LD100: approx. 110 μm dia.",
+          "label_en": "Beam size",
+          "label_th": "ขนาดลำแสง"
+        },
+        {
+          "value": "1.5 μm (ZX2-LD50/LD50L/LD50V), 5 μm (ZX2-LD100/LD100L)",
+          "label_en": "Resolution",
+          "label_th": "ความละเอียด"
+        },
+        {
+          "value": "ZX2-LD50L: ±0.05% F.S. (40 to 50 mm); ZX2-LD50: ±0.1% F.S. (40 to 50 mm); ZX2-LD100L: ±0.05% F.S. (65 to 100 mm); ZX2-LD100: ±0.1% F.S. (65 to 100 mm); ZX2-LD50V: ±0.3% F.S. (entire range)",
+          "label_en": "Linearity",
+          "label_th": "ความเป็นเชิงเส้น"
+        },
+        {
+          "value": "0.02% F.S./°C (diffuse-reflective), 0.06% F.S./°C (ZX2-LD50V)",
+          "label_en": "Temperature characteristic",
+          "label_th": "คุณลักษณะทางอุณหภูมิ"
+        },
+        {
+          "value": "Incandescent lamp: 10,000 lx max. (on light receiving side)",
+          "label_en": "Ambient illumination",
+          "label_th": "แสงรบกวนจากภายนอก"
+        },
+        {
+          "value": "Connector connection (standard cable length: 500 mm)",
+          "label_en": "Connection method",
+          "label_th": "วิธีการเชื่อมต่อ"
+        },
+        {
+          "value": "IEC 60529, IP67",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "Approx. 160 g packed (sensor head only: approx. 75 g)",
+          "label_en": "Weight",
+          "label_th": "น้ำหนัก"
+        }
+      ]
+    },
+    {
+      "title_en": "Amplifier units (ZX2-LDA11 / ZX2-LDA41)",
+      "title_th": "แอมพลิฟายเออร์ (ZX2-LDA11 / ZX2-LDA41)",
+      "rows": [
+        {
+          "value": "Min. 30 μs",
+          "label_en": "Measurement period",
+          "label_th": "รอบการวัด"
+        },
+        {
+          "value": "60 μs, 120 μs, 240 μs, 500 μs, 1 ms, 2 ms, 4 ms, 8 ms, 12 ms, 20 ms, 36 ms, 66 ms, 128 ms, 250 ms, 500 ms",
+          "label_en": "Response time",
+          "label_th": "เวลาตอบสนอง"
+        },
+        {
+          "value": "4 to 20 mA (max. load resistance 300 Ω), ±5 VDC or 1 to 5 VDC (output impedance 100 Ω), selected in MENU mode",
+          "label_en": "Analog output",
+          "label_th": "เอาต์พุตอนาล็อก"
+        },
+        {
+          "value": "HIGH/PASS/LOW (3 outputs) and error output; NPN (ZX2-LDA11) or PNP (ZX2-LDA41) open-collector, 30 VDC, 50 mA max.",
+          "label_en": "Judgement outputs",
+          "label_th": "เอาต์พุตผลการตัดสิน"
+        },
+        {
+          "value": "Laser OFF, zero reset, timing, reset, bank",
+          "label_en": "Inputs",
+          "label_th": "อินพุต"
+        },
+        {
+          "value": "Smart tuning, scaling, sample/peak/bottom/peak-to-peak/self-peak/self-bottom/average hold, zero reset, ON-delay and OFF-delay timer, keep/clamp switch, (A-B) and thickness calculation and mutual interference prevention (with ZX2-CAL), laser deterioration detection, bank function (4 banks), differential function",
+          "label_en": "Functions",
+          "label_th": "ฟังก์ชัน"
+        },
+        {
+          "value": "11-segment main display (red), 11-segment sub-display (orange), HIGH/PASS/LOW judgement indicators",
+          "label_en": "Display",
+          "label_th": "การแสดงผล"
+        },
+        {
+          "value": "10 to 30 VDC, including 10% ripple (p-p)",
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "3,000 mW max. (at 24 VDC: 125 mA max., at 12 VDC: 250 mA max.)",
+          "label_en": "Power consumption",
+          "label_th": "กำลังไฟฟ้าที่ใช้"
+        },
+        {
+          "value": "Prewired (standard cable length: 2 m)",
+          "label_en": "Connection method",
+          "label_th": "วิธีการเชื่อมต่อ"
+        },
+        {
+          "value": "IEC 60529, IP40",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "Approx. 200 g packed (main unit only: approx. 135 g)",
+          "label_en": "Weight",
+          "label_th": "น้ำหนัก"
+        }
+      ]
+    },
+    {
+      "title_en": "Calculating and communications units",
+      "title_th": "หน่วยคำนวณและหน่วยสื่อสาร",
+      "rows": [
+        {
+          "value": "Thickness and subtraction calculation for up to 2 amplifier units; mutual interference prevention for up to 5 amplifier units; 12 mA max. supplied from the amplifier unit",
+          "label_en": "ZX2-CAL calculating unit",
+          "label_th": "หน่วยคำนวณ ZX2-CAL"
+        },
+        {
+          "value": "RS-232C (9-pin D-Sub), 38,400 bps (at shipping)/9,600 bps switchable; up to 5 amplifier units; ZX2-LDA amplifiers version V1.330 or higher",
+          "label_en": "ZX2-SF11 communications interface unit",
+          "label_th": "หน่วยอินเทอร์เฟซสื่อสาร ZX2-SF11"
+        },
+        {
+          "value": "10 to 30 VDC ±10% (including 10% ripple (p-p)), 720 mW max.",
+          "label_en": "ZX2-SF11 power supply",
+          "label_th": "แหล่งจ่ายไฟ ZX2-SF11"
+        }
+      ]
+    },
+    {
+      "title_en": "Environment",
+      "title_th": "สภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "Operating: 0 to 50 °C; Storage: -15 to 70 °C (with no icing or condensation)",
+          "label_en": "Ambient temperature (sensor head, amplifier)",
+          "label_th": "อุณหภูมิแวดล้อม (หัววัด แอมพลิฟายเออร์)"
+        },
+        {
+          "value": "Operating and storage: 35% to 85% (with no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "1,000 VAC, 50/60 Hz for 1 min",
+          "label_en": "Dielectric strength",
+          "label_th": "ความทนแรงดันไฟฟ้า"
+        },
+        {
+          "value": "10 to 150 Hz, 0.7 mm double amplitude, 80 min each in X, Y and Z directions",
+          "label_en": "Vibration resistance (destruction)",
+          "label_th": "ทนการสั่นสะเทือน (ไม่เสียหาย)"
+        },
+        {
+          "value": "300 m/s², 3 times each in six directions",
+          "label_en": "Shock resistance (destruction)",
+          "label_th": "ทนแรงกระแทก (ไม่เสียหาย)"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Thin connector assembly height check",
+      "title_th": "ตรวจความสูงการประกอบคอนเนกเตอร์บาง"
+    },
+    {
+      "image": "",
+      "title_en": "Shape validation for molded parts",
+      "title_th": "ตรวจรูปทรงชิ้นงานขึ้นรูป"
+    },
+    {
+      "image": "",
+      "title_en": "Tray warpage measurement",
+      "title_th": "วัดการโก่งงอของถาด"
+    },
+    {
+      "image": "",
+      "title_en": "Robot hand positioning",
+      "title_th": "ตรวจตำแหน่งมือหุ่นยนต์"
+    },
+    {
+      "image": "",
+      "title_en": "PCB double feed detection",
+      "title_th": "ตรวจจับแผ่น PCB ซ้อนกัน"
+    },
+    {
+      "image": "",
+      "title_en": "Wafer thickness measurement",
+      "title_th": "วัดความหนาเวเฟอร์"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/zx2_-_smart_sensors_laser_sensors_cmos_type_datasheet_en.pdf",
+  "model_prefixes": "ZX2-",
+  "sources": [
+    {
+      "label": "ZX2 Smart Sensors Laser Sensors CMOS Type datasheet (CSM_ZX2_DS_E_6_7)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/zx2_-_smart_sensors_laser_sensors_cmos_type_datasheet_en.pdf"
+    },
+    {
+      "label": "ZX2 Smart Sensor Series brochure (Cat. No. E406-E1-06)",
+      "url": "https://files.omron.eu/downloads/latest/brochure/en/e406_zx2_smart_sensor_series_brochure_en.pdf"
+    },
+    {
+      "label": "ZX2-LD discontinuation notice (Dec 1, 2026)",
+      "url": "https://files.omron.eu/downloads/latest/discontinuation_notice/en/20261030_zx2-ld_laser_displacement_sensor_discontinuation_notice_en.pdf"
+    },
+    {
+      "label": "ZX2 product page (Omron Europe)",
+      "url": "https://industrial.omron.eu/en/products/zx2"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "ok",
+    "family_name": "ZX2 is correct: datasheet title 'ZX2 Smart Sensors Laser Sensors CMOS Type'; brochure 'Laser Displacement Sensor CMOS Type Model ZX2 Series'. All parts in the datasheet ordering table (heads, amplifiers, ZX2-CAL, ZX2-SF11, ZX2-XC cables) start with 'ZX2-'.",
+    "source_files": [
+      {
+        "file": "zx2_-_smart_sensors_laser_sensors_cmos_type_datasheet_en.pdf",
+        "revision": "CSM_ZX2_DS_E_6_7",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/zx2_-_smart_sensors_laser_sensors_cmos_type_datasheet_en.pdf",
+        "pages_used": "1 (features), 2 (ordering), 3-4 (sensor head / amplifier features), 5-6 (ratings and specifications)"
+      },
+      {
+        "file": "e406_zx2_smart_sensor_series_brochure_en.pdf",
+        "revision": "Cat. No. E406-E1-06",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/e406_zx2_smart_sensor_series_brochure_en.pdf",
+        "pages_used": "1-4 (applications, features, sensor head lineup)"
+      },
+      {
+        "file": "20261030_zx2-ld_laser_displacement_sensor_discontinuation_notice_en.pdf",
+        "revision": "20261030_DOP_00001, issue date Dec 1, 2026",
+        "url": "https://files.omron.eu/downloads/latest/discontinuation_notice/en/20261030_zx2-ld_laser_displacement_sensor_discontinuation_notice_en.pdf",
+        "pages_used": "1-2"
+      },
+      {
+        "file": "industrial.omron.eu/en/products/zx2 (HTML)",
+        "revision": "",
+        "url": "https://industrial.omron.eu/en/products/zx2",
+        "pages_used": "download links only"
+      }
+    ],
+    "discontinued": "Discontinuation notice (issued Dec 1, 2026): ZX2-LD50 0.5M, ZX2-LD50L 0.5M, ZX2-LD100 0.5M, ZX2-LD100L 0.5M sensor heads discontinued. Made to order from October 2027, final order entry end of March 2028, last shipping end of September 2028. Recommended replacement: ZP-L series (ZP-LS050S/LS050L/LS100S/LS100L heads; not fully compatible, head and amplifier must be switched as a set). ZX2-LDA11/LDA41 amplifiers and ZX2-SF11 are stated as NOT discontinued. ZX2-LD50V is not mentioned in the notice. is_legacy left false because products are still orderable until March 2028; decide manually.",
+    "doc_conflicts": [
+      "Datasheet p.3 / brochure p.4 sensor head summary gives spot-beam linearity as ±0.10% F.S.; ratings table p.5 gives ±0.1% F.S. (same value, different notation).",
+      "ZX2-LD50V is listed in datasheet and brochure but not in the discontinuation notice; its status is unclear."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (no applications paragraph; application examples from brochure p.1 put in application_items)",
+      "highlights[].image / application_items[].image"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "CMOS laser displacement sensor for stable measurement regardless of workpiece color, material or movement...",
+        "why": "Built from datasheet p.1 headline bullets."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from datasheet p.1-6 and brochure p.1-4."
+      },
+      {
+        "field": "highlights",
+        "text": "All 6 titles and bodies",
+        "why": "Condensed from datasheet p.1, 3-4 and brochure p.2-4. Titles chosen by editor."
+      },
+      {
+        "field": "spec_groups 'Amplifier units' and 'Calculating and communications units'",
+        "text": "Values mapped to rows",
+        "why": "pdftotext -layout scrambled the p.6 tables; rows re-read with -raw and mapped by editor. ZX2-SF11 / ZX2-CAL table is two-column and interleaved; only values clearly readable were used. Check against PDF p.6."
+      },
+      {
+        "field": "symbols lost in PDF text extraction",
+        "text": "μm, μs, °C, ±, ×, Ω, m/s²",
+        "why": "pdftotext dropped or replaced these (e.g. 'Min. 30 s', '60 m dia.', '300/'); restored by editor based on context and the brochure (which shows 30 μs, 1.5 μm)."
+      },
+      {
+        "field": "spec_groups 'Environment' and key_specs",
+        "text": "Common environment values for sensor head and amplifier",
+        "why": "Datasheet p.5-6 gives the same values for diffuse heads, ZX2-LD50V and amplifiers, so merged into one group. ZX2-SF11 storage temperature differs (-15 to 60 °C)."
+      },
+      {
+        "field": "application_items",
+        "text": "6 short titles",
+        "why": "Taken from brochure p.1 'One Solution for Any Application' examples, shortened by editor."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles",
+        "why": "Grouping chosen by editor."
+      }
+    ],
+    "needs_manual_download": [],
+    "variants": {
+      "included": "ZX2-LD50, ZX2-LD50L, ZX2-LD100, ZX2-LD100L, ZX2-LD50V sensor heads; ZX2-LDA11/LDA41 amplifiers; ZX2-CAL calculating unit; ZX2-SF11 communications interface unit; ZX2-XC1R/XC4R/XC9R/XC20R extension cables. All start with 'ZX2-'.",
+      "other_prefixes_used_in_system": "E39-L178 (for ZX2-LD50/LD50L/LD50V) and E39-L179 (for ZX2-LD100/LD100L) mounting brackets. Not caught by 'ZX2-'. Prefix not changed."
+    }
+  }
+}

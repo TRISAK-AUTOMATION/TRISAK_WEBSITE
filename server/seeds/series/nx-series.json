@@ -1,0 +1,150 @@
+{
+  "name": "NX Series",
+  "slug": "nx-series",
+  "tagline": "EtherCAT remote I/O: one coupler, up to 63 NX I/O units, communications cycle down to 125 µs.",
+  "tagline_th": "EtherCAT Remote I/O: Coupler 1 ตัวต่อ NX I/O Unit ได้สูงสุด 63 ยูนิต รอบการสื่อสารเร็วสุด 125 µs",
+  "description": "The NX-series EtherCAT Coupler Unit is the link between the EtherCAT machine control network and the NX-series I/O Units. Up to 63 NX Units can be connected to one coupler, and each coupler plus its I/O forms a single EtherCAT node. The coupler supports the EtherCAT Distributed Clock and propagates it to synchronous I/O units; with the NX-ECC203 the communications cycle in DC mode is 125 to 10,000 µs. The NX I/O range covers standard, high-speed and time stamp digital I/O, analog I/O, temperature inputs, heater burnout detection, encoder inputs, pulse outputs, load cell input, serial communication and safety units, with up to 16 digital or 8 analog signals in 12 mm width and detachable screwless push-in front connectors. Slave Terminals are configured in Sysmac Studio, centrally via the controller or on the spot through the coupler's built-in USB port.",
+  "description_th": "EtherCAT Coupler Unit ตระกูล NX เป็นตัวเชื่อมระหว่างเครือข่าย EtherCAT ของเครื่องจักรกับ NX I/O Unit ต่อ NX Unit กับ Coupler ได้สูงสุด 63 ยูนิต และ Coupler พร้อม I/O ทั้งชุดนับเป็น EtherCAT node เดียว Coupler รองรับ Distributed Clock ของ EtherCAT และส่งต่อให้ I/O แบบ synchronous โดยรุ่น NX-ECC203 มีรอบการสื่อสารใน DC mode 125 ถึง 10,000 µs กลุ่ม NX I/O มีทั้ง digital I/O แบบมาตรฐาน ความเร็วสูง และ time stamp, analog I/O, temperature input, heater burnout detection, encoder input, pulse output, load cell input, ยูนิตสื่อสาร serial และยูนิต safety ใส่สัญญาณ digital ได้สูงสุด 16 จุด หรือ analog 8 จุด ในความกว้าง 12 mm พร้อมขั้วต่อด้านหน้าแบบ screwless push-in ที่ถอดได้ ตั้งค่า Slave Terminal ด้วย Sysmac Studio ได้ทั้งผ่านคอนโทรลเลอร์ หรือต่อตรงที่พอร์ต USB ของ Coupler",
+  "key_specs": [
+    { "value": "63 units", "label_en": "Max. NX Units per EtherCAT Coupler", "label_th": "จำนวน NX Unit สูงสุดต่อ EtherCAT Coupler" },
+    { "value": "125 µs", "label_en": "Fastest communications cycle in DC mode (NX-ECC203)", "label_th": "รอบการสื่อสารเร็วสุดใน DC mode (NX-ECC203)" },
+    { "value": "1,024 bytes", "label_en": "Max. input / output data per coupler (each)", "label_th": "ขนาดข้อมูล input / output สูงสุดต่อ Coupler (อย่างละ)" },
+    { "value": "16 points", "label_en": "Max. digital signals in 12 mm width (8 analog)", "label_th": "สัญญาณ digital สูงสุดในความกว้าง 12 mm (analog 8 จุด)" }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "High-speed remote I/O over EtherCAT",
+      "title_th": "Remote I/O ความเร็วสูงผ่าน EtherCAT",
+      "body_en": "Up to 63 NX I/O Units on one EtherCAT Coupler Unit, with standard and high-performance units mixed. The coupler supports the EtherCAT Distributed Clock and propagates it to synchronous I/O units, and the fastest communications cycle is 125 µs (NX7 CPU Unit combined with NX-ECC203).",
+      "body_th": "ต่อ NX I/O Unit ได้สูงสุด 63 ยูนิตต่อ EtherCAT Coupler Unit 1 ตัว ผสมยูนิตแบบมาตรฐานและประสิทธิภาพสูงได้ Coupler รองรับ Distributed Clock ของ EtherCAT และส่งต่อให้ I/O แบบ synchronous รอบการสื่อสารเร็วสุด 125 µs (ใช้ CPU NX7 ร่วมกับ NX-ECC203)"
+    },
+    {
+      "image": "",
+      "title_en": "Full range of I/O units",
+      "title_th": "I/O Unit ครบทุกประเภท",
+      "body_en": "Standard, high-speed and time stamp digital I/O, analog I/O up to 1/30,000 resolution, thermocouple and RTD inputs, heater burnout detection, incremental and SSI encoder inputs, pulse outputs, load cell input, RS-232C/RS-422A/485 interfaces, IO-Link master and safety units.",
+      "body_th": "มีทั้ง digital I/O แบบมาตรฐาน ความเร็วสูง และ time stamp, analog I/O ความละเอียดสูงสุด 1/30,000, input เทอร์โมคัปเปิลและ RTD, heater burnout detection, encoder input แบบ incremental และ SSI, pulse output, load cell input, อินเทอร์เฟซ RS-232C/RS-422A/485, IO-Link master และยูนิต safety"
+    },
+    {
+      "image": "",
+      "title_en": "Integrated safety control",
+      "title_th": "รวม safety control ไว้ในระบบเดียว",
+      "body_en": "I/O control and safety control can be integrated by connecting NX safety units to the coupler: NX-SL3500/NX-SL3300 safety controllers (FSoE) and safety input/output units.",
+      "body_th": "รวม I/O control และ safety control ได้โดยต่อยูนิต safety ของ NX เข้ากับ Coupler ได้แก่ safety controller NX-SL3500/NX-SL3300 (FSoE) และ safety input/output unit"
+    },
+    {
+      "image": "",
+      "title_en": "Compact, fast wiring",
+      "title_th": "กะทัดรัด เดินสายรวดเร็ว",
+      "body_en": "Up to 16 digital or 8 analog signals in 12 mm width. Detachable front connectors with screwless push-in terminals for direct field wiring, and digital I/O models with MIL or Fujitsu flat-cable connectors for fast connection to custom wiring looms.",
+      "body_th": "ใส่สัญญาณ digital ได้สูงสุด 16 จุด หรือ analog 8 จุด ในความกว้าง 12 mm ขั้วต่อด้านหน้าแบบ screwless push-in ถอดได้ เดินสายภาคสนามได้โดยตรง และมีรุ่น digital I/O แบบขั้วต่อ MIL หรือ Fujitsu สำหรับต่อสายแพกับชุดสายไฟสำเร็จรูปได้รวดเร็ว"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "EtherCAT Coupler Unit",
+      "title_th": "EtherCAT Coupler Unit",
+      "rows": [
+        { "value": "NX-ECC201 (I/O power supply current 4 A), NX-ECC202 (10 A), NX-ECC203 (10 A)", "label_en": "Models", "label_th": "รุ่น" },
+        { "value": "63 units max.", "label_en": "Number of connectable NX Units", "label_th": "จำนวน NX Unit ที่ต่อได้" },
+        { "value": "Input: 1,024 bytes max. (incl. input data, status and unused areas); output: 1,024 bytes max.", "label_en": "PDO data sizes", "label_th": "ขนาดข้อมูล PDO" },
+        { "value": "NX-ECC201/202: 250 to 4,000 µs; NX-ECC203: 125 to 10,000 µs (depends on the EtherCAT master and Unit configuration)", "label_en": "Communications cycle in DC mode", "label_th": "รอบการสื่อสารใน DC mode" },
+        { "value": "Free-Run, Synchronous I/O and Time stamp refreshing; Task period prioritized refreshing (NX-ECC203 only)", "label_en": "Refreshing methods", "label_th": "วิธี refresh" },
+        { "value": "Inputs: 1 µs max.; outputs: 1 µs max.", "label_en": "I/O jitter performance", "label_th": "I/O jitter" },
+        { "value": "Set on switches: 1 to 199; set with Sysmac Studio: 1 to 512 (when the built-in EtherCAT port supports 1 to 512)", "label_en": "Node address setting range", "label_th": "ช่วงตั้งค่า node address" },
+        { "value": "10 W max. (efficiency 70%)", "label_en": "NX Unit power supply capacity", "label_th": "กำลังไฟเลี้ยง NX Unit" },
+        { "value": "5 to 24 VDC (4.5 to 28.8 VDC); max. current NX-ECC201: 4 A, NX-ECC202/203: 10 A", "label_en": "I/O power supply", "label_th": "ไฟเลี้ยง I/O" },
+        { "value": "NX-ECC201/202: 1.45 W max.; NX-ECC203: 1.25 W max.", "label_en": "NX Unit power consumption", "label_th": "กำลังไฟที่ใช้" },
+        { "value": "Peripheral USB port (USB 2.0, B-type, 5 m max.) for Sysmac Studio", "label_en": "Support software connection", "label_th": "การเชื่อมต่อซอฟต์แวร์" }
+      ]
+    },
+    {
+      "title_en": "EtherCAT communications",
+      "title_th": "การสื่อสาร EtherCAT",
+      "rows": [
+        { "value": "IEC 61158 Type 12", "label_en": "Communications standard", "label_th": "มาตรฐานการสื่อสาร" },
+        { "value": "100BASE-TX (IEEE 802.3), 100 Mbps; RJ45 × 2 (shielded)", "label_en": "Physical layer / connectors", "label_th": "Physical layer / ขั้วต่อ" },
+        { "value": "Depends on the EtherCAT master; ring topology only with NX-ECC203 (Ver. 1.5 or later)", "label_en": "Topology", "label_th": "Topology" },
+        { "value": "Category 5 or higher twisted-pair cable; 100 m or less between nodes", "label_en": "Transmission media / distance", "label_th": "สายสื่อสาร / ระยะทาง" }
+      ]
+    },
+    {
+      "title_en": "NX I/O Units",
+      "title_th": "NX I/O Unit",
+      "rows": [
+        { "value": "DC inputs 4 to 32 points; AC inputs 4 points (200-240 VAC); transistor outputs 2 to 32 points; relay outputs 2 to 8 points (2.0 A); DC I/O 16 inputs + 16 outputs (NX-ID / NX-IA / NX-OD / NX-OC / NX-MD)", "label_en": "Digital I/O", "label_th": "Digital I/O" },
+        { "value": "High-speed input: 100 ns/100 ns; standard PNP/NPN input: 0.02 ms/0.4 ms; high-speed output: 300 ns/300 ns", "label_en": "Digital I/O ON/OFF delay", "label_th": "ON/OFF delay ของ digital I/O" },
+        { "value": "Inputs and outputs, 4 to 20 mA or ±10 V, 2 to 8 channels; 1/8,000 resolution at 250 µs/channel or 1/30,000 resolution at 10 µs/channel (NX-AD / NX-DA)", "label_en": "Analog I/O", "label_th": "Analog I/O" },
+        { "value": "Thermocouple (B/E/J/K/L/N/R/S/T/U/WRe5-26/PLII) and RTD (Pt100 3-wire/Pt1000/Ni508.4), 2 or 4 channels; resolution 0.1°C, 0.01°C or 0.001°C (NX-TS)", "label_en": "Temperature input", "label_th": "Temperature input" },
+        { "value": "4 CT inputs + 4 control outputs (NX-HB)", "label_en": "Heater burnout detection", "label_th": "Heater burnout detection" },
+        { "value": "Incremental encoder inputs (line driver 4 MHz, open collector 500 kHz), SSI encoder inputs (2 MHz), pulse outputs (open collector 500 kHz, line driver 4 MHz) (NX-EC / NX-ECS / NX-PG)", "label_en": "Position interface", "label_th": "Position interface" },
+        { "value": "1 load cell input, 125 µs conversion cycle (NX-RS1201)", "label_en": "Load cell input", "label_th": "Load cell input" },
+        { "value": "RS-232C (1 or 2 ports), RS-422A/485 (1 port) (NX-CIF)", "label_en": "Communication interface", "label_th": "Communication interface" },
+        { "value": "Safety controller NX-SL3500 (1,024 safety I/O points, 128 safety connections) / NX-SL3300 (256 points, 32 connections); safety inputs and outputs (NX-SIH / NX-SID / NX-SOH / NX-SOD)", "label_en": "Safety", "label_th": "Safety" },
+        { "value": "12 mm, 24 mm or 30 mm per unit", "label_en": "I/O unit width", "label_th": "ความกว้างยูนิต I/O" }
+      ]
+    },
+    {
+      "title_en": "General specifications",
+      "title_th": "ข้อมูลทั่วไป",
+      "rows": [
+        { "value": "24 VDC (20.4 to 28.8 VDC)", "label_en": "Coupler Unit power supply voltage", "label_th": "แรงดันไฟเลี้ยง Coupler" },
+        { "value": "46 × 100 × 71 mm (W × H × D)", "label_en": "Coupler dimensions", "label_th": "ขนาด Coupler" },
+        { "value": "170 g max.", "label_en": "Coupler weight", "label_th": "น้ำหนัก Coupler" },
+        { "value": "0 to 55°C", "label_en": "Ambient operating temperature", "label_th": "อุณหภูมิใช้งาน" },
+        { "value": "10% to 95% (with no condensation or icing)", "label_en": "Ambient operating humidity", "label_th": "ความชื้นใช้งาน" },
+        { "value": "cULus, EU (EN 61131-2), RCM, KC, NK, LR", "label_en": "Applicable standards", "label_th": "มาตรฐานที่รองรับ" }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/i182e_nx-_nx-series_i_o_datasheet_en.pdf",
+  "model_prefixes": "NX-",
+  "sources": [
+    { "label": "NX-series EtherCAT Coupler Unit NX-ECC datasheet (CSM_NX-ECC_DS_E_8_15)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/nx-ecc_nx-series_ethercat_coupler_unit_datasheet_en.pdf" },
+    { "label": "NX series I/O datasheet (I182E-EN-03C)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/i182e_nx-_nx-series_i_o_datasheet_en.pdf" }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "ok",
+    "source_files": [
+      { "file": "nx-ecc_nx-series_ethercat_coupler_unit_datasheet_en.pdf", "revision": "CSM_NX-ECC_DS_E_8_15", "url": "https://files.omron.eu/downloads/latest/datasheet/en/nx-ecc_nx-series_ethercat_coupler_unit_datasheet_en.pdf", "pages_used": "p.1 features (63 units, 125 µs, single node, safety, DC, node address, USB); p.3 ordering (models, DC cycle, power consumption, I/O current); p.5 general specs and coupler specs (PDO, refreshing, node address, jitter, power supply); p.6 dimensions, weight, USB port; p.7 EtherCAT communications specs (ring topology note)" },
+      { "file": "i182e_nx-_nx-series_i_o_datasheet_en.pdf", "revision": "I182E-EN-03C", "url": "https://files.omron.eu/downloads/latest/datasheet/en/i182e_nx-_nx-series_i_o_datasheet_en.pdf", "pages_used": "p.1 features (unit range, push-in terminals, MIL/Fujitsu connectors, 16 digital / 8 analog in 12 mm); p.48 ordering (coupler, digital I/O, ON/OFF delay footnote); p.49 ordering (analog, temperature, heater burnout); p.50 ordering (position interface, load cell, safety, communication interface, power/system units)" }
+    ],
+    "empty_fields": [
+      "applications_en / applications_th / application_items: neither document lists applications",
+      "highlights[].image",
+      "R183 NX-series I/O System catalog (ia.omron.com) not read: 403"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "EtherCAT remote I/O: one coupler, up to 63 NX I/O units, communications cycle down to 125 µs.", "why": "Built from NX-ECC datasheet p.1 features." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from NX-ECC p.1/p.3 and I182E p.1/p.48-50." },
+      { "field": "key_specs '16 points' label", "text": "Max. digital signals in 12 mm width (8 analog)", "why": "Reworded from I182E p.1 'Up to 16 digital or 8 analog signals in 12 mm width'." },
+      { "field": "highlights", "text": "Four highlight texts", "why": "Paraphrased from NX-ECC p.1 and I182E p.1, p.48-50." },
+      { "field": "spec_groups 'NX I/O Units' rows", "text": "Ranges (point counts, channels, resolutions, frequencies, unit widths)", "why": "Condensed by editor from I182E p.48-50 ordering tables; tables are interleaved in text extraction, so per-model pairing (esp. analog input/output rows and position interface rows) was not verified row by row." },
+      { "field": "spec_groups 'NX I/O Units' model families in brackets", "text": "NX-ID / NX-IA / NX-OD / NX-OC / NX-MD / NX-AD / NX-DA / NX-TS / NX-HB / NX-EC / NX-ECS / NX-PG / NX-CIF / NX-SIH ...", "why": "Family prefixes grouped by editor from model numbers on I182E p.48-50." },
+      { "field": "spec_groups 'Communications cycle in DC mode' / 'NX Unit power consumption'", "text": "NX-ECC201/202 vs NX-ECC203 values", "why": "NX-ECC p.3 ordering table columns interleaved; paired by row order (250 to 4,000 µs + 1.45 W for ECC201/202; 125 to 10,000 µs + 1.25 W for ECC203), consistent with I182E p.48 listing NX-ECC203 with 125 to 10,000 µs." },
+      { "field": "spec_groups 'Node address setting range'", "text": "Only the 1 to 512 case shown", "why": "Datasheet also gives 1 to 192 (switches and Sysmac Studio) when the master port supports only 1 to 192; shortened by editor." },
+      { "field": "spec_groups 'Applicable standards'", "text": "cULus, EU (EN 61131-2), RCM, KC, NK, LR", "why": "Condensed from NX-ECC p.5 ('cULus: Listed (UL 508 or UL61010-2-201), ANSI/ISA 12.12.01, EU: EN 61131-2, C-Tick or RCM, KC Registration, NK, and LR')." },
+      { "field": "spec_groups grouping and labels", "text": "Group titles", "why": "Grouping chosen by editor." },
+      { "field": "symbols lost in PDF text extraction", "text": "µs, °C, ×, ±", "why": "pdftotext dropped these symbols ('125 s', '0 to 55 C', '10 V'); restored by editor." }
+    ],
+    "conflicts": [
+      { "item": "Coupler models offered", "detail": "NX-ECC datasheet (E_8_15) p.3 lists NX-ECC201, NX-ECC202 and NX-ECC203. I182E-EN-03C p.48 ordering lists only NX-ECC203 (plus NX-EIC202 EtherNet/IP coupler). Page shows all three; check whether NX-ECC201/202 are still sold." },
+      { "item": "Fastest cycle 125 µs", "detail": "NX-ECC p.1 footnote: 125 µs only with NX7 CPU Unit and NX-ECC203 combined; key_specs label states NX-ECC203." }
+    ],
+    "needs_manual_download": [
+      { "url": "https://www.ia.omron.com/data_pdf/cat/nx_series_r183-e1_7_16_csm1040123.pdf", "reason": "403 Forbidden (NX-series I/O System catalog R183, possible source for applications)" }
+    ],
+    "variants": {
+      "included": "NX-ECC201, NX-ECC202, NX-ECC203 EtherCAT Coupler Units and all NX I/O Units listed on I182E p.48-50 (NX-ID, NX-IA, NX-OD, NX-OC, NX-MD, NX-AD, NX-DA, NX-TS, NX-HB, NX-ECS, NX-EC, NX-PG, NX-RS, NX-CIF, NX-SL, NX-SI/SO, NX-ILM, NX-PD/PF/PC, NX-TB*, NX-END01, NX-AUX). All start with 'NX-'.",
+      "excluded": "None excluded by prefix. Warning: 'NX-' also matches NX-EIC202 (EtherNet/IP coupler), NX-SL/NX-SI/NX-SO safety units, NX-ILM400 IO-Link master, and NX7/NX1 controller accessories such as NX-PA9001, NX-PD7001 and NX-END02 if present in products; check overlap with other series before applying. NX102-/NX1P2-/NX701- CPU models do not start with 'NX-' and are not matched.",
+      "discontinued": "No discontinuation notice found in the documents read."
+    },
+    "website_category": "Remote I/O > EtherCAT I/O"
+  }
+}

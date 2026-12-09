@@ -1,0 +1,394 @@
+{
+  "name": "V780",
+  "slug": "v780",
+  "tagline": "3-in-1 UHF RFID reader/writer with long-range communications and built-in Ethernet.",
+  "tagline_th": "เครื่องอ่าน/เขียน RFID ย่าน UHF แบบ 3-in-1 สื่อสารระยะไกล พร้อม Ethernet ในตัว",
+  "description": "V780 is a UHF RFID system that conforms to ISO/IEC 18000-63: 2013 (EPCglobal Class-1 Generation-2). The 250 × 250 × 70 mm reader/writer integrates antenna, amplifier and controller in one unit and has Ethernet (Modbus TCP or EtherNet/IP) as a standard feature. Country-specific models operate in the 865 to 927 MHz bands according to local radio regulations, and up to 64 RF Tags can be read at once. Communications status is shown by LED indicators. Slave reader/writers (-S models) can be added with the Multi-Reader/Writer function, so up to 8 reader/writers work like one reader/writer with a wider communication range.",
+  "description_th": "V780 คือระบบ RFID ย่าน UHF ที่เป็นไปตามมาตรฐาน ISO/IEC 18000-63: 2013 (EPCglobal Class-1 Generation-2) เครื่องอ่าน/เขียนขนาด 250 × 250 × 70 mm รวมเสาอากาศ ชุดขยายสัญญาณ และคอนโทรลเลอร์ไว้ในตัวเดียว และมี Ethernet (Modbus TCP หรือ EtherNet/IP) มาให้เป็นมาตรฐาน มีรุ่นแยกตามประเทศซึ่งทำงานในย่านความถี่ 865 ถึง 927 MHz ตามกฎหมายวิทยุของแต่ละประเทศ และอ่าน RF Tag ได้พร้อมกันสูงสุด 64 ตัว มีไฟ LED แสดงสถานะการสื่อสาร สามารถเพิ่มเครื่องอ่าน/เขียนแบบ Slave (รุ่น -S) ด้วยฟังก์ชัน Multi-Reader/Writer ทำให้เครื่องอ่าน/เขียนสูงสุด 8 ตัวทำงานเหมือนเครื่องเดียวที่มีพื้นที่สื่อสารกว้างขึ้น",
+  "key_specs": [
+    {
+      "value": "865 to 927 MHz (depending on country model)",
+      "label_en": "Frequency",
+      "label_th": "ความถี่"
+    },
+    {
+      "value": "ISO/IEC 18000-63: 2013 (EPCglobal Class-1 Generation-2)",
+      "label_en": "RFID standard",
+      "label_th": "มาตรฐาน RFID"
+    },
+    {
+      "value": "Modbus TCP, EtherNet/IP",
+      "label_en": "Host communications protocol",
+      "label_th": "โปรโตคอลสื่อสารกับโฮสต์"
+    },
+    {
+      "value": "24 VDC (-15% to +10%) Class2",
+      "label_en": "Power supply voltage (reader/writer)",
+      "label_th": "แรงดันไฟเลี้ยง (เครื่องอ่าน/เขียน)"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "3 in 1: antenna, amplifier and controller",
+      "title_th": "3 in 1: เสาอากาศ ชุดขยายสัญญาณ และคอนโทรลเลอร์",
+      "body_en": "Reader/writer with integrated antenna, amplifier and controller in one unit.",
+      "body_th": "เครื่องอ่าน/เขียนที่รวมเสาอากาศ ชุดขยายสัญญาณ และคอนโทรลเลอร์ไว้ในตัวเดียว"
+    },
+    {
+      "image": "",
+      "title_en": "Long range and stable communications",
+      "title_th": "สื่อสารระยะไกลและเสถียร",
+      "body_en": "UHF communications conforming to ISO/IEC 18000-63: 2013. Up to 64 RF Tags can be read in multi-access communications.",
+      "body_th": "สื่อสารย่าน UHF ตามมาตรฐาน ISO/IEC 18000-63: 2013 และอ่าน RF Tag ได้สูงสุด 64 ตัวในการสื่อสารแบบหลายแท็ก"
+    },
+    {
+      "image": "",
+      "title_en": "Standard-feature Ethernet",
+      "title_th": "Ethernet มาให้เป็นมาตรฐาน",
+      "body_en": "Modbus TCP (V780-HMD68-ETN-) or EtherNet/IP (V780-HMD68-EIP-) is provided as a standard feature over Ethernet 10BASE-T/100BASE-TX.",
+      "body_th": "มี Modbus TCP (V780-HMD68-ETN-) หรือ EtherNet/IP (V780-HMD68-EIP-) มาให้เป็นมาตรฐานผ่าน Ethernet 10BASE-T/100BASE-TX"
+    },
+    {
+      "image": "",
+      "title_en": "Communications status visualized by LED indicators",
+      "title_th": "แสดงสถานะการสื่อสารด้วยไฟ LED",
+      "body_en": "LED indicators show the communications status of the reader/writer.",
+      "body_th": "ไฟ LED แสดงสถานะการสื่อสารของเครื่องอ่าน/เขียน"
+    },
+    {
+      "image": "",
+      "title_en": "Multi-Reader/Writer function",
+      "title_th": "ฟังก์ชัน Multi-Reader/Writer",
+      "body_en": "One reader/writer is set as a master and up to 7 others as slaves. When the host device sends commands to the master, the reader/writers work like one reader/writer with a wide communication range. Slave reader/writers (V780-HMD68-ETN-□-S) are a cost-effective way to build this system (version 3 or later).",
+      "body_th": "ตั้งเครื่องอ่าน/เขียนหนึ่งตัวเป็น Master และอีกสูงสุด 7 ตัวเป็น Slave เมื่อโฮสต์ส่งคำสั่งไปที่ Master เครื่องทั้งหมดจะทำงานเหมือนเครื่องเดียวที่มีพื้นที่สื่อสารกว้าง เครื่องอ่าน/เขียนแบบ Slave (V780-HMD68-ETN-□-S) ช่วยลดต้นทุนในการสร้างระบบนี้ (เวอร์ชัน 3 ขึ้นไป)"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Communication",
+      "title_th": "การสื่อสาร",
+      "rows": [
+        {
+          "value": "ISO/IEC 18000-63: 2013 (EPCglobal Class-1 Generation-2)",
+          "label_en": "Tag communications protocol",
+          "label_th": "โปรโตคอลสื่อสารกับ RF Tag"
+        },
+        {
+          "value": "JP: 916.8/918.0/919.2 MHz; KR: 917.3 to 920.3 MHz; CN: 920.625 to 924.375 MHz; TW: 922.75 to 927.25 MHz; IN: 865.7/866.3/866.9 MHz; ID: 923.25 to 924.75 MHz; MY: 919.25 to 922.75 MHz; SG (Singapore and Thailand): 920.75 to 924.25 MHz; EU: 865.7/866.3/866.9/867.5 MHz; RU: 866.3/866.9/867.5 MHz; US/MX: 902.75 to 927.25 MHz",
+          "label_en": "Used frequencies (by country model)",
+          "label_th": "ความถี่ที่ใช้ (ตามรุ่นประเทศ)"
+        },
+        {
+          "value": "2 W e.r.p (CN, IN, ID, MY, SG, EU, RU); 4 W e.i.r.p (JP, KR, TW, US, MX)",
+          "label_en": "Maximum radiated power",
+          "label_th": "กำลังแผ่คลื่นสูงสุด"
+        },
+        {
+          "value": "15 to 27 dBm (switchable in 1-dB increments)",
+          "label_en": "Output power",
+          "label_th": "กำลังส่ง"
+        },
+        {
+          "value": "Reader/writer to RF Tag: 40 kbps (fixed); RF Tag to reader/writer: 80 kbps (high-speed mode), 20 or 31.25 kbps (standard mode, depending on country model)",
+          "label_en": "Transmission speed",
+          "label_th": "ความเร็วการส่งข้อมูล"
+        },
+        {
+          "value": "RHCP",
+          "label_en": "Polarization characteristic",
+          "label_th": "คุณลักษณะโพลาไรเซชัน"
+        },
+        {
+          "value": "Up to 64 RF Tags can be read",
+          "label_en": "Multiaccess communications",
+          "label_th": "การสื่อสารหลายแท็ก"
+        },
+        {
+          "value": "Ethernet 10BASE-T/100BASE-TX",
+          "label_en": "Host device communications interface",
+          "label_th": "อินเทอร์เฟซสื่อสารกับโฮสต์"
+        },
+        {
+          "value": "-ETN: Modbus/TCP base; -EIP: EtherNet/IP; -S (slave): via master reader/writer only",
+          "label_en": "Host device communications protocol",
+          "label_th": "โปรโตคอลสื่อสารกับโฮสต์"
+        },
+        {
+          "value": "SG model (Singapore and Thailand) with V780-A-JIME-Z3BLI-10 on metal with V780-A-TA-133-10: Read 6.80 m, Write 5.34 m (reference)",
+          "label_en": "Communication range (example)",
+          "label_th": "ระยะสื่อสาร (ตัวอย่าง)"
+        }
+      ]
+    },
+    {
+      "title_en": "Reader/writer",
+      "title_th": "เครื่องอ่าน/เขียน",
+      "rows": [
+        {
+          "value": "250 × 250 × 70 mm (D × H × W, excluding protruding parts and cables)",
+          "label_en": "Dimensions",
+          "label_th": "ขนาด"
+        },
+        {
+          "value": "24 VDC (-15% to +10%) Class2",
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "10 W max.",
+          "label_en": "Power consumption",
+          "label_th": "กำลังไฟสิ้นเปลือง"
+        },
+        {
+          "value": "20 MΩ min. (at 500 VDC) between cable terminals and case",
+          "label_en": "Insulation resistance",
+          "label_th": "ความต้านทานฉนวน"
+        },
+        {
+          "value": "1,000 VAC, 50/60 Hz for 1 min between cable terminals and case",
+          "label_en": "Dielectric strength",
+          "label_th": "ความทนแรงดันไฟฟ้า"
+        },
+        {
+          "value": "Plastic case: PBT; Metal case: Die-cast aluminum (ADC12)",
+          "label_en": "Materials",
+          "label_th": "วัสดุ"
+        },
+        {
+          "value": "Approx. 3 kg",
+          "label_en": "Weight",
+          "label_th": "น้ำหนัก"
+        },
+        {
+          "value": "Four M6 bolts",
+          "label_en": "Mounting method",
+          "label_th": "วิธีการติดตั้ง"
+        },
+        {
+          "value": "-ETN/-EIP: Master/Slave; -S: Slave (up to 7 slaves per master)",
+          "label_en": "Multi-Reader/Writer function",
+          "label_th": "ฟังก์ชัน Multi-Reader/Writer"
+        }
+      ]
+    },
+    {
+      "title_en": "Environment (reader/writer)",
+      "title_th": "สภาพแวดล้อม (เครื่องอ่าน/เขียน)",
+      "rows": [
+        {
+          "value": "Operating: -10 to 55 °C; Storage: -25 to 70 °C (with no icing)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "Operating/Storage: 25% to 85% (with no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "IP54 (IEC 60529:2001)",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "10 to 500 Hz, double amplitude 1.5 mm, acceleration 100 m/s², 10 sweeps in each of 3 axis directions for 11 min each",
+          "label_en": "Vibration resistance",
+          "label_th": "ทนการสั่นสะเทือน"
+        },
+        {
+          "value": "500 m/s², 3 times each in 6 directions (total 18 times)",
+          "label_en": "Shock resistance",
+          "label_th": "ทนแรงกระแทก"
+        }
+      ]
+    },
+    {
+      "title_en": "RF Tag (V780-A-JIME-Z3BLI-10, recommended)",
+      "title_th": "RF Tag (V780-A-JIME-Z3BLI-10, รุ่นแนะนำ)",
+      "rows": [
+        {
+          "value": "Monza X 8K; UII (EPC): 128 bits; User memory: 8,192 bits",
+          "label_en": "IC chip, memory",
+          "label_th": "ชิป IC และหน่วยความจำ"
+        },
+        {
+          "value": "10,000 writes / 10 years; 100,000 writes / 1 year",
+          "label_en": "Write life / Data retention",
+          "label_th": "อายุการเขียน / ระยะเก็บข้อมูล"
+        },
+        {
+          "value": "150 × 14 × 6 mm (W × H × D)",
+          "label_en": "Dimensions",
+          "label_th": "ขนาด"
+        },
+        {
+          "value": "Operating: -20 to 65 °C; Storage: -30 to 70 °C",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "Operating/Storage: 5% to 95%",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "IP68 (IEC 60529: 2001)",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "Polycarbonate plastic",
+          "label_en": "Materials",
+          "label_th": "วัสดุ"
+        },
+        {
+          "value": "Approx. 15 g",
+          "label_en": "Weight",
+          "label_th": "น้ำหนัก"
+        },
+        {
+          "value": "Use RF Tag Attachment V780-A-TA-133-10 (180 × 50 × 30 mm, polycarbonate, approx. 128 g) when mounting on metal surface",
+          "label_en": "Metal countermeasures",
+          "label_th": "รองรับการติดบนโลหะ"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Detection of passing pallets (reader/writers on both sides of a portal)",
+      "title_th": "ตรวจจับพาเลทที่เคลื่อนผ่าน (ติดเครื่องอ่าน/เขียนทั้งสองข้างของประตู)"
+    },
+    {
+      "image": "",
+      "title_en": "Location of vehicles (RF Tag on each vehicle's dashboard)",
+      "title_th": "ระบุตำแหน่งรถยนต์ (ติด RF Tag ที่แผงหน้าปัดของรถแต่ละคัน)"
+    }
+  ],
+  "catalog_url": "https://assets.omron.com/m/5ad31edae92bd141/original/V780-Series-UHF-RFID-System-Datasheet.pdf",
+  "model_prefixes": "V780-",
+  "sources": [
+    {
+      "label": "V780 Series UHF RFID System Datasheet (Q279I-E-02)",
+      "url": "https://assets.omron.com/m/5ad31edae92bd141/original/V780-Series-UHF-RFID-System-Datasheet.pdf"
+    },
+    {
+      "label": "V780 Slave Reader/Writer Flyer (Q271I-E3-01)",
+      "url": "https://assets.omron.com/m/cf54ab9b544fc8/original/V780-Slave-Reader-Writer-Flyer.pdf"
+    },
+    {
+      "label": "RFID Selection Guide (V780 UHF RFID Reader/Writer)",
+      "url": "https://assets.omron.com/m/8ae6817ad97cee3/original/RFID-Selection-Guide.pdf"
+    },
+    {
+      "label": "V780 RFID System Discontinuation Notice (EU models, April 1, 2026)",
+      "url": "https://files.omron.eu/downloads/latest/discontinuation_notice/en/20260401_v780_rfid_system_discontinuation_notice_en.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      {
+        "file": "V780-Series-UHF-RFID-System-Datasheet.pdf",
+        "revision": "Q279I-E-02 (2019)",
+        "url": "https://assets.omron.com/m/5ad31edae92bd141/original/V780-Series-UHF-RFID-System-Datasheet.pdf",
+        "pages_used": "PDF p.1-8, 15 (printed p.11-18, 25); 22-page extract, printed page numbers start at 11"
+      },
+      {
+        "file": "V780-Slave-Reader-Writer-Flyer.pdf",
+        "revision": "Q271I-E3-01 (2019)",
+        "url": "https://assets.omron.com/m/cf54ab9b544fc8/original/V780-Slave-Reader-Writer-Flyer.pdf",
+        "pages_used": "1-2"
+      },
+      {
+        "file": "RFID-Selection-Guide.pdf",
+        "revision": "",
+        "url": "https://assets.omron.com/m/8ae6817ad97cee3/original/RFID-Selection-Guide.pdf",
+        "pages_used": "V780 entry"
+      },
+      {
+        "file": "20260401_v780_rfid_system_discontinuation_notice_en.pdf",
+        "revision": "Issue date April 1, 2026",
+        "url": "https://files.omron.eu/downloads/latest/discontinuation_notice/en/20260401_v780_rfid_system_discontinuation_notice_en.pdf",
+        "pages_used": "1"
+      }
+    ],
+    "discontinued": "Discontinuation notice (files.omron.eu, April 1, 2026) covers EU models only: V780-HMD68-EIP-EU, V780-HMD68-ETN-EU, V780-HMD68-ETN-EU-S. Final order end of March 2027, last shipping end of September 2027, maintenance close end of March 2030. No recommended replacement. Other country models (incl. SG for Singapore/Thailand) not mentioned, so is_legacy left false; main agent should decide.",
+    "doc_conflicts": [
+      "Frequency: RFID Selection Guide says '865 to 927 MHz'; datasheet channel tables give 865.7 to 927.25 MHz across country models. key_specs uses the Selection Guide wording.",
+      "Datasheet ordering table lists no V780-HMD68-EIP-SG (EtherNet/IP) for Singapore and Thailand; only V780-HMD68-ETN-SG and -SG-S. Regulations table also shows no EIP-SG.",
+      "Datasheet p.1 lists 'Modbus TCP, EtherNet/IP'; general specs table writes 'Modbus/TCP base'."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (no applications paragraph in documents; two application examples from the flyer put in application_items)",
+      "highlights[].image / application_items[].image"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "3-in-1 UHF RFID reader/writer with long-range communications and built-in Ethernet.",
+        "why": "Built from datasheet p.1 heading '3 in 1 UHF RFID System: Antenna, Amplifier & Controller' and its feature bullets."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from datasheet p.1-8, slave flyer and Selection Guide."
+      },
+      {
+        "field": "highlights body text",
+        "text": "Bodies for 'Long range', 'Standard-feature Ethernet', 'LED indicators'",
+        "why": "Datasheet p.1 has only one-line bullets; bodies expanded from the spec tables. Feature pages with more detail (if any) were not in the extract (printed pages 1-10 missing)."
+      },
+      {
+        "field": "spec_groups symbols lost in PDF text extraction",
+        "text": "20 MΩ min.; °C; × in dimensions; m/s²",
+        "why": "pdftotext dropped Ω, °, × and superscripts. Restored by editor; check against the PDF."
+      },
+      {
+        "field": "spec_groups 'Used frequencies' / 'Maximum radiated power' / 'Transmission speed'",
+        "text": "Per-country tables merged into one row each",
+        "why": "Datasheet p.4-7 has a separate table per country model; KR (6 channels) and ID (4 channels) written as ranges of the listed channels. Standard-mode speed 20 kbps (JP, CN, ...) or 31.25 kbps (KR, TW, SG, ...) per table."
+      },
+      {
+        "field": "spec_groups 'Communication range (example)'",
+        "text": "SG model read 6.80 m / write 5.34 m",
+        "why": "Picked the Singapore/Thailand model from the characteristic-data charts (p.15, reference only) as the example relevant for Thailand. Values read from chart labels."
+      },
+      {
+        "field": "spec_groups 'Write life / Data retention'",
+        "text": "10,000 writes / 10 years; 100,000 writes / 1 year",
+        "why": "Copied as listed; the datasheet does not say which condition applies to which pair."
+      },
+      {
+        "field": "application_items",
+        "text": "Pallet detection, vehicle location",
+        "why": "Short titles condensed from the 'Applications' section of the slave reader/writer flyer."
+      },
+      {
+        "field": "key_specs / spec_groups grouping and labels",
+        "text": "Group titles Communication/Reader/writer/Environment/RF Tag",
+        "why": "Grouping chosen by editor."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "v780_q256-e1_1_13_csm1054509.pdf (fa.omron.co.jp V780 catalog; 403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/v780_q256-e1_1_13_csm1054509.pdf"
+      },
+      {
+        "file": "v780_sdgr-008_1_24.pdf (fa.omron.co.jp V780 document; not tried, same host returns 403)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/v780_sdgr-008_1_24.pdf"
+      }
+    ],
+    "variants": {
+      "included": "Standard reader/writers V780-HMD68-ETN-□□ (JP, KR, CN, TW, IN, ID, MY, SG, EU, RU, US, MX) and V780-HMD68-EIP-□□ (same minus SG); slave reader/writers V780-HMD68-ETN-□□-S; RF Tag V780-A-JIME-Z3BLI-10 and attachment V780-A-TA-133-10 (both made by Toppan Forms). All start with 'V780-'.",
+      "other_prefixes_used_in_system": "Ethernet cables XS5W-T421-□ME-K; power cables XS5F-D421/D422-□80-F; switching hubs W4S1-03B/-05B/-05C. Not caught by 'V780-'. Prefix not changed."
+    }
+  }
+}

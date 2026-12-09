@@ -1,0 +1,384 @@
+{
+  "name": "ZFX",
+  "slug": "zfx",
+  "tagline": "Vision sensor with a built-in touch-screen LCD for setup without a PC: touch, connect and go.",
+  "tagline_th": "เซนเซอร์วิชันพร้อมจอ LCD ระบบสัมผัสในตัว ตั้งค่าได้โดยไม่ต้องใช้ PC: Touch, Connect & Go",
+  "description": "ZFX is a vision sensor whose controller has a built-in 3.5\" TFT color LCD touch screen. Interactive menus guide setup in three steps (select inspection tools, choose inspection regions, set inspection parameters), and the AUTO function sets lighting, color filter and other parameters automatically, so no PC is needed for setup, maintenance or operation. ZFX-C10/C15 controllers connect one camera and ZFX-C20/C25 controllers connect two; -CD models add barcode and 2D code reading. Cameras with built-in lighting cover detection ranges from 5 × 4.9 mm to 150 × 148 mm, in monochrome or color, and C-mount cameras take any lens. Ethernet, USB, RS-232C/RS-422 and parallel I/O are provided for integration into the production line.",
+  "description_th": "ZFX คือเซนเซอร์วิชันที่คอนโทรลเลอร์มีจอ LCD สี TFT ขนาด 3.5 นิ้ว ระบบสัมผัสในตัว เมนูแบบโต้ตอบช่วยนำทางการตั้งค่า 3 ขั้นตอน (เลือกเครื่องมือตรวจสอบ เลือกพื้นที่ตรวจสอบ และตั้งพารามิเตอร์) และฟังก์ชัน AUTO ตั้งค่าแสง ฟิลเตอร์สี และพารามิเตอร์อื่นให้อัตโนมัติ จึงไม่ต้องต่อ PC เพื่อตั้งค่า บำรุงรักษา หรือใช้งาน คอนโทรลเลอร์ ZFX-C10/C15 ต่อกล้องได้ 1 ตัว และ ZFX-C20/C25 ต่อได้ 2 ตัว รุ่น -CD อ่านบาร์โค้ดและโค้ด 2 มิติได้ด้วย กล้องแบบมีไฟส่องสว่างในตัวครอบคลุมพื้นที่ตรวจจับตั้งแต่ 5 × 4.9 mm ถึง 150 × 148 mm มีทั้งแบบขาวดำและแบบสี ส่วนกล้อง C-mount ใส่เลนส์ได้ตามต้องการ มี Ethernet, USB, RS-232C/RS-422 และ I/O แบบขนาน สำหรับเชื่อมต่อกับสายการผลิต",
+  "key_specs": [
+    {
+      "value": "3.5\" TFT color LCD (320 × 240 pixels), touch panel",
+      "label_en": "Built-in monitor",
+      "label_th": "จอแสดงผลในตัว"
+    },
+    {
+      "value": "1 (ZFX-C10/C15) / 2 (ZFX-C20/C25)",
+      "label_en": "Connected cameras",
+      "label_th": "จำนวนกล้องที่ต่อได้"
+    },
+    {
+      "value": "32 (ZFX-C10/C15) / 128 (ZFX-C20/C25) items per bank",
+      "label_en": "Inspection items",
+      "label_th": "จำนวนรายการตรวจสอบ"
+    },
+    {
+      "value": "Barcode and 2D code (-CD models)",
+      "label_en": "Code reading",
+      "label_th": "การอ่านโค้ด"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Setup in three steps on the touch screen",
+      "title_th": "ตั้งค่า 3 ขั้นตอนบนจอสัมผัส",
+      "body_en": "Interactive menus on the built-in LCD guide setup: 1. select inspection tools, 2. choose inspection regions, 3. set inspection parameters. No PC is needed for setup, maintenance or operation, and live images and system messages give immediate feedback.",
+      "body_th": "เมนูแบบโต้ตอบบนจอ LCD ในตัวช่วยนำทางการตั้งค่า: 1. เลือกเครื่องมือตรวจสอบ 2. เลือกพื้นที่ตรวจสอบ 3. ตั้งพารามิเตอร์ ไม่ต้องใช้ PC ในการตั้งค่า บำรุงรักษา หรือใช้งาน และแสดงภาพสดพร้อมข้อความของระบบให้เห็นผลทันที"
+    },
+    {
+      "image": "",
+      "title_en": "AUTO settings",
+      "title_th": "ตั้งค่าอัตโนมัติด้วยปุ่ม AUTO",
+      "body_en": "Pressing AUTO applies optimum measurement conditions, such as selecting the best of seven color filters for contrast and setting the lighting. Automatic settings can be checked and changed in each setup screen.",
+      "body_th": "กดปุ่ม AUTO เพื่อให้ระบบเลือกเงื่อนไขการวัดที่เหมาะสม เช่น เลือกฟิลเตอร์สีที่ดีที่สุดจาก 7 แบบเพื่อเพิ่มคอนทราสต์ และตั้งค่าแสง ค่าที่ตั้งอัตโนมัติตรวจสอบและแก้ไขได้ในแต่ละหน้าจอตั้งค่า"
+    },
+    {
+      "image": "",
+      "title_en": "Multiple inspections per image",
+      "title_th": "ตรวจสอบหลายรายการในภาพเดียว",
+      "body_en": "Up to 20 inspection and support tools, including position compensation, pattern matching, area, edge, defect, brightness/hue and calculation tools, with image pre-processing, calibration and data logging.",
+      "body_th": "มีเครื่องมือตรวจสอบและเครื่องมือช่วยสูงสุด 20 แบบ เช่น ชดเชยตำแหน่ง Pattern Matching พื้นที่ ขอบ ตำหนิ ความสว่าง/สี (HUE) และการคำนวณ พร้อมการประมวลผลภาพเบื้องต้น การสอบเทียบ และการบันทึกข้อมูล"
+    },
+    {
+      "image": "",
+      "title_en": "Code reading combined with inspection",
+      "title_th": "อ่านโค้ดควบคู่กับการตรวจสอบ",
+      "body_en": "-CD models read barcodes and 2D codes such as Data Matrix and QR Code together with the other inspection items, saving space for mechanical integration.",
+      "body_th": "รุ่น -CD อ่านบาร์โค้ดและโค้ด 2 มิติ เช่น Data Matrix และ QR Code ร่วมกับรายการตรวจสอบอื่น ช่วยประหยัดพื้นที่ติดตั้ง"
+    },
+    {
+      "image": "",
+      "title_en": "Ethernet and more",
+      "title_th": "Ethernet และอินเทอร์เฟซอื่น",
+      "body_en": "Ethernet, USB, RS-232C/RS-422 and parallel I/O send result data and images over the network, upload and download configurations and change settings. Documented communication commands are available on every port.",
+      "body_th": "Ethernet, USB, RS-232C/RS-422 และ I/O แบบขนาน ใช้ส่งผลการตรวจและภาพผ่านเครือข่าย อัปโหลด/ดาวน์โหลดการตั้งค่า และเปลี่ยนค่าต่าง ๆ มีชุดคำสั่งสื่อสารพร้อมเอกสารใช้ได้ทุกพอร์ต"
+    },
+    {
+      "image": "",
+      "title_en": "One or two cameras, monochrome or color",
+      "title_th": "กล้อง 1 หรือ 2 ตัว ขาวดำหรือสี",
+      "body_en": "Cameras with integrated lighting and adjustable focus, or C-mount cameras for any lens and light combination. Depending on the connected camera, the controller works in monochrome or color mode; ZFX-C20/C25 is a two-camera system.",
+      "body_th": "เลือกได้ทั้งกล้องที่มีไฟส่องสว่างในตัวและปรับโฟกัสได้ หรือกล้อง C-mount สำหรับเลนส์และไฟแบบใดก็ได้ คอนโทรลเลอร์ทำงานแบบขาวดำหรือสีตามกล้องที่ต่อ และ ZFX-C20/C25 เป็นระบบ 2 กล้อง"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Controller",
+      "title_th": "คอนโทรลเลอร์",
+      "rows": [
+        {
+          "value": "ZFX-C10 (NPN), ZFX-C15 (PNP), ZFX-C20 (NPN), ZFX-C25 (PNP); code reading models ZFX-C10-CD/C15-CD/C20-CD/C25-CD",
+          "label_en": "Models",
+          "label_th": "รุ่น"
+        },
+        {
+          "value": "1 (ZFX-C10/C15) / 2 (ZFX-C20/C25)",
+          "label_en": "Number of connected cameras",
+          "label_th": "จำนวนกล้องที่ต่อได้"
+        },
+        {
+          "value": "ZFX-SR□/SC□/S/SC",
+          "label_en": "Connectable cameras",
+          "label_th": "กล้องที่ใช้ได้"
+        },
+        {
+          "value": "464 (H) × 464 (V) with ZFX-SR□/SC□; 608 (H) × 464 (V) with ZFX-S/SC",
+          "label_en": "Processing resolution",
+          "label_th": "ความละเอียดในการประมวลผล"
+        },
+        {
+          "value": "3.5\" TFT color LCD (320 × 240 pixels)",
+          "label_en": "LCD monitor",
+          "label_th": "จอ LCD"
+        },
+        {
+          "value": "Touch panel, key operation, console connection",
+          "label_en": "Operation interface",
+          "label_th": "การใช้งาน"
+        },
+        {
+          "value": "32 banks",
+          "label_en": "Number of registered banks",
+          "label_th": "จำนวน Bank ที่บันทึกได้"
+        },
+        {
+          "value": "32 items/bank (ZFX-C10/C15) / 128 items/bank (ZFX-C20/C25)",
+          "label_en": "Number of setup items",
+          "label_th": "จำนวนรายการตั้งค่า"
+        },
+        {
+          "value": "Max. 100 images (ZFX-C20/C25: 50 with 2 cameras)",
+          "label_en": "Image memory",
+          "label_th": "หน่วยความจำภาพ"
+        }
+      ]
+    },
+    {
+      "title_en": "Measurement",
+      "title_th": "การวัด",
+      "rows": [
+        {
+          "value": "ZFX-C10/C15: pattern, sensitive search; ZFX-C20/C25: pattern, sensitive, graphic, flexible search",
+          "label_en": "Shape inspection",
+          "label_th": "ตรวจรูปร่าง"
+        },
+        {
+          "value": "ZFX-C10/C15: area; ZFX-C20/C25: area, labeling",
+          "label_en": "Size inspection",
+          "label_th": "ตรวจขนาด"
+        },
+        {
+          "value": "Position, width, count",
+          "label_en": "Edge inspection",
+          "label_th": "ตรวจขอบ"
+        },
+        {
+          "value": "Brightness, HUE",
+          "label_en": "Brightness/color inspection",
+          "label_th": "ตรวจความสว่าง/สี"
+        },
+        {
+          "value": "ZFX-C10/C15: defects; ZFX-C20/C25: defects, grouping",
+          "label_en": "Application-based inspection",
+          "label_th": "ตรวจตามงานประยุกต์"
+        },
+        {
+          "value": "1 model search, 2 model search, position, area",
+          "label_en": "Position correction",
+          "label_th": "การชดเชยตำแหน่ง"
+        },
+        {
+          "value": "Barcode: WPC (JAN/EAN/UPC), Code 39, Codabar (NW-7), ITF (Interleaved 2 of 5), Code 93, Code 128, GS1-128, GS1 DataBar, Pharmacode; 2D: Data Matrix (ECC200), QR Code, MicroQR Code, PDF417, MicroPDF417, MaxiCode, Aztec Code, Codablock",
+          "label_en": "Code reading (-CD models only)",
+          "label_th": "การอ่านโค้ด (เฉพาะรุ่น -CD)"
+        }
+      ]
+    },
+    {
+      "title_en": "Interfaces",
+      "title_th": "อินเทอร์เฟซ",
+      "rows": [
+        {
+          "value": "Input 12 points (RESET, DSA, DI0 to 8, TRIG); output 22 points (OR, ERROR, RUN, ENABLE, GATE, STGOUT0, DO0 to 15)",
+          "label_en": "Parallel I/O",
+          "label_th": "I/O แบบขนาน"
+        },
+        {
+          "value": "USB 2.0, 1 port, full speed, mini-B connector",
+          "label_en": "USB",
+          "label_th": "USB"
+        },
+        {
+          "value": "1 port each, max. 115,200 bps (cannot be used at the same time)",
+          "label_en": "RS-232C / RS-422",
+          "label_th": "RS-232C / RS-422"
+        },
+        {
+          "value": "1 port, 100BASE-TX/10BASE-T",
+          "label_en": "Ethernet",
+          "label_th": "Ethernet"
+        },
+        {
+          "value": "Analog RGB, 1 ch (VGA 640 × 480)",
+          "label_en": "Monitor output",
+          "label_th": "เอาต์พุตจอภาพ"
+        },
+        {
+          "value": "SD card slot, 1 ch",
+          "label_en": "Memory card",
+          "label_th": "การ์ดหน่วยความจำ"
+        }
+      ]
+    },
+    {
+      "title_en": "Ratings and environment (controller)",
+      "title_th": "พิกัดและสภาพแวดล้อม (คอนโทรลเลอร์)",
+      "rows": [
+        {
+          "value": "21.6 to 26.4 VDC (including ripple)",
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "1.0 A max. (ZFX-C10/C15) / 1.5 A max. (ZFX-C20/C25)",
+          "label_en": "Current consumption",
+          "label_th": "กระแสที่ใช้"
+        },
+        {
+          "value": "Operating: 0 to +50°C; storage: -15 to +60°C (no icing or condensation)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "Operating and storage: 35% to 85% (no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "IP20 (IEC 60529)",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        }
+      ]
+    },
+    {
+      "title_en": "Cameras",
+      "title_th": "กล้อง",
+      "rows": [
+        {
+          "value": "ZFX-SR10 (monochrome) / ZFX-SC10 (color): 5 × 4.9 mm to 9 × 8.9 mm at 34 to 49 mm",
+          "label_en": "Detection range / setting distance (narrow view)",
+          "label_th": "พื้นที่ตรวจจับ / ระยะติดตั้ง (มุมแคบ)"
+        },
+        {
+          "value": "ZFX-SR50 (monochrome): 10 × 9.8 mm to 50 × 49 mm at 38 to 194 mm; ZFX-SC50/SC50W (color): 10 × 9.8 mm to 50 × 49 mm at 31 to 187 mm",
+          "label_en": "Detection range / setting distance (standard view)",
+          "label_th": "พื้นที่ตรวจจับ / ระยะติดตั้ง (มุมมาตรฐาน)"
+        },
+        {
+          "value": "ZFX-SC90/SC90W (color): 50 × 49 mm to 90 × 89 mm at 67 to 142 mm; ZFX-SC150/SC150W (color): 90 × 89 mm to 150 × 148 mm at 115 to 227 mm",
+          "label_en": "Detection range / setting distance (wide view)",
+          "label_th": "พื้นที่ตรวจจับ / ระยะติดตั้ง (มุมกว้าง)"
+        },
+        {
+          "value": "ZFX-S (monochrome), ZFX-SC (color); C mount, lens selected according to detection range and setting distance",
+          "label_en": "C-mount cameras",
+          "label_th": "กล้อง C-mount"
+        },
+        {
+          "value": "All-pixel capture inter-line transfer 1/3\" CCD",
+          "label_en": "Image element",
+          "label_th": "เซนเซอร์ภาพ"
+        },
+        {
+          "value": "ZFX-SR□/SC□: IP65; ZFX-SC□W: IP67 (IEC 60529)",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "ZFX-SR□/SC□: cable built-in (2 m); ZFX-S/SC: connector (camera cable ZFX-VS/VSR required)",
+          "label_en": "Connection method",
+          "label_th": "วิธีการต่อ"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Code reading combined with inspection",
+      "title_th": "อ่านโค้ดควบคู่กับการตรวจสอบ"
+    },
+    {
+      "image": "",
+      "title_en": "Brake system assembly check (correct model, presence of left and right parts)",
+      "title_th": "ตรวจการประกอบระบบเบรก (รุ่นถูกต้อง มีชิ้นส่วนซ้ายและขวาครบ)"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/brochure/en/zfx_brochure_en.pdf",
+  "model_prefixes": "ZFX-",
+  "sources": [
+    {
+      "label": "ZFX Vision Sensor brochure (KPP_ZFX_EN_INT02, includes datasheet Cat. No. E381-E1-02)",
+      "url": "https://files.omron.eu/downloads/latest/brochure/en/zfx_brochure_en.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      {
+        "file": "zfx_brochure_en.pdf",
+        "revision": "KPP_ZFX_EN_INT02; datasheet part Cat. No. E381-E1-02",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/zfx_brochure_en.pdf",
+        "pages_used": "PDF p.1-7 (features), p.8 (ordering information), p.9-10 (specifications), p.11 (Cat. No.)"
+      }
+    ],
+    "discontinued": "Not confirmed from a document read. Search results point to an Omron Japan notice (fa.omron.co.jp/data_pdf/closed/2012185.pdf, 2012) that reportedly covers ZFX-C□□-CD models with FQ-CR1 and FZ4-L35□ as replacements, but the file returns 403 to scripts and could not be read. is_legacy left false; main agent should read the notice and decide (likely true).",
+    "doc_conflicts": [
+      "Brochure p.6 says '20 digital I/O ports'; spec table p.9 lists 12 inputs and 22 outputs. spec_groups uses the spec table.",
+      "Brochure p.7 says cameras give a field of view 'from 10 mm to 150 mm'; spec table p.9 gives 5 × 4.9 mm for ZFX-SR10/SC10. spec_groups uses the spec table.",
+      "ZFX-SC50 setting distance: ordering table p.8 says 34 to 187 mm, spec table p.9 says 31 to 187 mm. spec_groups uses the spec table.",
+      "Brochure p.4 says 'up to 20' tools, p.8 says 'app. 20 tools'.",
+      "Brochure datasheet is E381-E1-02; a newer catalog E381-E1-05 exists on ia.omron.com (not readable, see needs_manual_download)."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (no applications list in the brochure; two examples from p.5 put in application_items)",
+      "highlights[].image / application_items[].image"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "Vision sensor with a built-in touch-screen LCD for setup without a PC: touch, connect and go.",
+        "why": "Built from brochure cover 'Easy vision at a touch' and p.2 text."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from brochure p.2-8 and spec table p.9-10."
+      },
+      {
+        "field": "spec_groups per-model split (ZFX-C10/C15 vs ZFX-C20/C25)",
+        "text": "Setup items, shape/size/application inspection, image memory, current consumption",
+        "why": "Spec table p.9 has two value columns under headers ZFX-C10/C15/C20/C25; assigned left column to C10/C15 and right to C20/C25 by column position (matches '1 / 2' cameras row and '32/128 inspections' on p.8). Check against PDF."
+      },
+      {
+        "field": "spec_groups 'Models' circuit type",
+        "text": "C10 NPN, C15 PNP, C20 NPN, C25 PNP",
+        "why": "From spec table 'Circuit type' row p.9 (NPN PNP NPN PNP); ordering table text on p.8 is jumbled by extraction."
+      },
+      {
+        "field": "spec_groups camera rows",
+        "text": "Grouped as narrow/standard/wide view; image element applied to all cameras",
+        "why": "Group labels chosen by editor. Camera spec table p.9-10 is badly garbled by text extraction (an 'IP20' value appears whose column is unclear, so ZFX-S/SC protection left out; CCD row); check against PDF."
+      },
+      {
+        "field": "symbols lost in PDF extraction",
+        "text": "°C, ×, MΩ, 360°",
+        "why": "pdftotext dropped these; restored by editor. Insulation resistance (20 MΩ) not included."
+      },
+      {
+        "field": "code reading list spelling",
+        "text": "Codabar, GS1 DataBar, MaxiCode, Aztec Code, Data Matrix (ECC200)",
+        "why": "Brochure spells 'Codebar', 'GS1 Databar', 'Maxi Code', 'AZtec Code' and lists QR/PDF417 under 'Datamatrix'; normalized and grouped as 2D codes."
+      },
+      {
+        "field": "application_items",
+        "text": "Code reading with inspection; brake system assembly check",
+        "why": "Short titles condensed from brochure p.5 examples."
+      },
+      {
+        "field": "highlights / key_specs grouping and titles",
+        "text": "All titles",
+        "why": "Chosen by editor from brochure section headings."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "zfx_e381-e1_5_1_csm1405.pdf (ZFX-C catalog E381-E1-05; 403 for scripts)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/zfx_e381-e1_5_1_csm1405.pdf"
+      },
+      {
+        "file": "2012185.pdf (Omron Japan discontinuation notice, reportedly ZFX-C□□-CD; 403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/closed/2012185.pdf"
+      }
+    ],
+    "variants": {
+      "included": "Controllers ZFX-C10/C15/C20/C25 and -CD versions; cameras ZFX-SR10/SR50, ZFX-SC10/SC50/SC90/SC150 (+W IP67 versions), ZFX-S, ZFX-SC; cables ZFX-VS/VSR/XC3A/XC8A/XC3AR/VP/XPT2A/XPT2B; console ZFX-KP; ZFX-XPM. All start with 'ZFX-'.",
+      "other_prefixes_used_in_system": "Monitor cable FZ-VM, console FZ-M08, panel mount adapters / LCD monitor ZFV-LT□, external lighting 3Z4S-LT. Not caught by 'ZFX-'. Prefix not changed."
+    }
+  }
+}

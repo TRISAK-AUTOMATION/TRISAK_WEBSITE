@@ -1,0 +1,398 @@
+{
+  "name": "FHV7-AI Series",
+  "slug": "fhv7-ai",
+  "tagline": "AI Vision Made Easy: Smarter Detection, Simple Setup",
+  "tagline_th": "AI Vision ใช้งานง่าย: ตรวจจับได้ฉลาดขึ้น ตั้งค่าง่าย",
+  "description": "The FHV7-AI Series AI Detection Camera is an all-in-one camera with built-in lighting and lens that uses a self-learning AI for OK/NG judgment. Setup follows an on-screen guide: select the inspection content (presence detection, product type or defect check), record images for learning, sort them into OK/NG folders and click \"Start Learning\". The AI selects the right images to learn and sets threshold values automatically, so no AI expertise is required. The camera has a 1.6-megapixel color global-shutter sensor, white lighting, an autofocus lens (6, 9, 12, 16 or 25 mm), an IP67 housing, and Ethernet (EtherNet/IP, PROFINET, non-procedure TCP) and parallel I/O interfaces. It is configured from a PC or touch screen PC with the Remote Operation Tool software, which can be downloaded free after purchase and member registration.",
+  "description_th": "กล้องตรวจจับด้วย AI รุ่น FHV7-AI Series เป็นกล้องแบบ All-in-One ที่มีไฟส่องสว่างและเลนส์ในตัว ใช้ AI แบบเรียนรู้ด้วยตัวเองในการตัดสิน OK/NG การตั้งค่าทำตามขั้นตอนบนหน้าจอ: เลือกรูปแบบการตรวจ (ตรวจการมีอยู่ของชิ้นงาน ตรวจชนิดสินค้า หรือตรวจตำหนิ) บันทึกภาพสำหรับการเรียนรู้ จัดภาพลงโฟลเดอร์ OK/NG แล้วกดปุ่ม \"Start Learning\" AI จะเลือกภาพที่เหมาะสมมาเรียนรู้และตั้งค่า Threshold ให้เองอัตโนมัติ จึงไม่ต้องมีความเชี่ยวชาญด้าน AI ตัวกล้องใช้เซนเซอร์สี 1.6 ล้านพิกเซลแบบ Global Shutter ไฟสีขาว เลนส์ออโต้โฟกัส (6, 9, 12, 16 หรือ 25 mm) ตัวเครื่องกันน้ำ IP67 และมีอินเทอร์เฟซ Ethernet (EtherNet/IP, PROFINET, TCP แบบ Non-procedure) และ Parallel I/O ตั้งค่าผ่าน PC หรือ Touch Screen PC ด้วยซอฟต์แวร์ Remote Operation Tool ซึ่งดาวน์โหลดได้ฟรีหลังซื้อสินค้าและลงทะเบียนสมาชิก",
+  "key_specs": [
+    {
+      "value": "1.6 million pixels, color (1440 × 1080)",
+      "label_en": "Resolution",
+      "label_th": "ความละเอียด"
+    },
+    {
+      "value": "6, 9, 12, 16, 25 mm (autofocus)",
+      "label_en": "Lens focal length",
+      "label_th": "ความยาวโฟกัสเลนส์"
+    },
+    {
+      "value": "EtherNet/IP, PROFINET, Non-procedure (TCP), Parallel I/O",
+      "label_en": "External interface",
+      "label_th": "อินเทอร์เฟซภายนอก"
+    },
+    {
+      "value": "IEC60529 - IP67",
+      "label_en": "Ingress protection rating",
+      "label_th": "ระดับการป้องกัน"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Setup completed in just a few minutes",
+      "title_th": "ตั้งค่าเสร็จได้ในไม่กี่นาที",
+      "body_en": "The intuitive UI lets even first-time users set up the camera. Select the inspection content (Presence Detection, Product Type or Defect Check), record images for learning and sort them into OK/NG folders, then click \"Start Learning\".",
+      "body_th": "UI ใช้งานง่าย แม้ผู้ใช้ครั้งแรกก็ตั้งค่ากล้องได้ เลือกรูปแบบการตรวจ (Presence Detection, Product Type หรือ Defect Check) บันทึกภาพสำหรับการเรียนรู้และจัดลงโฟลเดอร์ OK/NG แล้วกด \"Start Learning\""
+    },
+    {
+      "image": "",
+      "title_en": "AI itself selects the right images to learn",
+      "title_th": "AI เลือกภาพที่เหมาะสมมาเรียนรู้เอง",
+      "body_en": "With the new self-learning AI, you only provide a few images and the right ones are selected automatically. Learning that took one whole day to a few days with conventional AI takes a mere few minutes.",
+      "body_th": "ด้วย AI แบบเรียนรู้ด้วยตัวเองรุ่นใหม่ เพียงให้ภาพไม่กี่ภาพ ระบบจะเลือกภาพที่เหมาะสมให้อัตโนมัติ การเรียนรู้ที่ AI แบบเดิมใช้เวลาหนึ่งวันถึงหลายวันจะเหลือเพียงไม่กี่นาที"
+    },
+    {
+      "image": "",
+      "title_en": "AI itself sets threshold values",
+      "title_th": "AI ตั้งค่า Threshold เอง",
+      "body_en": "AI automatically sets threshold values based on the distribution of learning results, without repeated testing and fine-tuning.",
+      "body_th": "AI ตั้งค่า Threshold อัตโนมัติจากการกระจายของผลการเรียนรู้ ไม่ต้องทดสอบและปรับจูนซ้ำหลายรอบ"
+    },
+    {
+      "image": "",
+      "title_en": "All-in-One lighting and lenses",
+      "title_th": "ไฟส่องสว่างและเลนส์ในตัว",
+      "body_en": "Camera, white lighting and lens are integrated in one unit for effortless selection.",
+      "body_th": "รวมกล้อง ไฟส่องสว่างสีขาว และเลนส์ไว้ในตัวเดียว เลือกรุ่นได้ง่าย"
+    },
+    {
+      "image": "",
+      "title_en": "IP67 waterproof structure",
+      "title_th": "โครงสร้างกันน้ำ IP67",
+      "body_en": "IP67 compatible to allow use in wet conditions, such as regular wash-downs at the sites where the cameras are installed.",
+      "body_th": "รองรับ IP67 ใช้งานในสภาพเปียกได้ เช่น พื้นที่ที่มีการฉีดล้างทำความสะอาดเป็นประจำ"
+    },
+    {
+      "image": "",
+      "title_en": "Easy switching with autofocus",
+      "title_th": "เปลี่ยนงานง่ายด้วยออโต้โฟกัส",
+      "body_en": "The autofocus lens lets you perform changeover just by switching your condition settings, even in high-mix production of items of varying sizes.",
+      "body_th": "เลนส์ออโต้โฟกัสช่วยให้เปลี่ยนงานได้เพียงสลับการตั้งค่าเงื่อนไข แม้ในการผลิตแบบหลากหลายรุ่นที่ชิ้นงานมีขนาดต่างกัน"
+    },
+    {
+      "image": "",
+      "title_en": "Operation from PC or touch screen PC",
+      "title_th": "ใช้งานผ่าน PC หรือ Touch Screen PC",
+      "body_en": "The software for the AI Detection Camera can be downloaded for free after purchasing the product and signing up online.",
+      "body_th": "ดาวน์โหลดซอฟต์แวร์สำหรับ AI Detection Camera ได้ฟรีหลังซื้อสินค้าและลงทะเบียนออนไลน์"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Imaging",
+      "title_th": "การถ่ายภาพ",
+      "rows": [
+        {
+          "value": "1/2.9-inch equivalent CMOS, color",
+          "label_en": "Image element",
+          "label_th": "เซนเซอร์ภาพ"
+        },
+        {
+          "value": "1440 (H) × 1080 (V)",
+          "label_en": "Effective pixels",
+          "label_th": "จำนวนพิกเซลที่ใช้งาน"
+        },
+        {
+          "value": "3.45 × 3.45 µm",
+          "label_en": "Pixel size",
+          "label_th": "ขนาดพิกเซล"
+        },
+        {
+          "value": "Global Shutter",
+          "label_en": "Shutter system",
+          "label_th": "ระบบชัตเตอร์"
+        },
+        {
+          "value": "224 fps (4.5 ms)",
+          "label_en": "Frame rate (image acquisition time)",
+          "label_th": "เฟรมเรต (เวลาจับภาพ)"
+        },
+        {
+          "value": "White (LED risk group 2)",
+          "label_en": "Light color",
+          "label_th": "สีของไฟส่องสว่าง"
+        },
+        {
+          "value": "S06: 6 mm; S09: 9 mm; S12: 12 mm; S16: 16 mm; S25: 25 mm",
+          "label_en": "Lens focal length",
+          "label_th": "ความยาวโฟกัสเลนส์"
+        },
+        {
+          "value": "S06: 59 to 1,000 mm, 39 × 29 to 845 × 624 mm; S09: 60 to 1,000 mm, 23.5 × 17.5 to 543 × 407 mm; S12: 60 to 1,000 mm, 16.5 × 12.5 to 407 × 305 mm; S16: 110 to 2,000 mm, 27 × 20 to 614 × 460 mm; S25: 188 to 2,000 mm, 30 × 23 to 390 × 290 mm",
+          "label_en": "Installation distance and field of view (X × Y)",
+          "label_th": "ระยะติดตั้งและมุมมองภาพ (X × Y)"
+        },
+        {
+          "value": "180 pixels (X) × 180 pixels (Y) (reference value; size in mm depends on FOV)",
+          "label_en": "Minimum inspectable size",
+          "label_th": "ขนาดเล็กสุดที่ตรวจได้"
+        }
+      ]
+    },
+    {
+      "title_en": "Interface",
+      "title_th": "อินเทอร์เฟซ",
+      "rows": [
+        {
+          "value": "I/F: 1000BASE-T; Protocol: Non-procedure (TCP)",
+          "label_en": "Ethernet",
+          "label_th": "Ethernet"
+        },
+        {
+          "value": "Yes (Target/Ethernet port)",
+          "label_en": "EtherNet/IP",
+          "label_th": "EtherNet/IP"
+        },
+        {
+          "value": "Yes (Slave/Ethernet port), Conformance class A",
+          "label_en": "PROFINET",
+          "label_th": "PROFINET"
+        },
+        {
+          "value": "N/A",
+          "label_en": "EtherCAT / Serial",
+          "label_th": "EtherCAT / Serial"
+        },
+        {
+          "value": "NPN/PNP common; High-speed input: 1, General input: 3, High-speed output: 1, General output: 4",
+          "label_en": "Parallel I/O",
+          "label_th": "Parallel I/O"
+        },
+        {
+          "value": "microSD card: SDHC",
+          "label_en": "SD card I/F",
+          "label_th": "ช่องการ์ด SD"
+        },
+        {
+          "value": "PWR: Green, RUN: Green, LINK: Yellow, BUSY: Green, OR: Yellow, ERR: Red, SD ACCESS: Yellow",
+          "label_en": "Indicator lamps",
+          "label_th": "ไฟแสดงสถานะ"
+        }
+      ]
+    },
+    {
+      "title_en": "Electrical and mechanical",
+      "title_th": "ไฟฟ้าและโครงสร้าง",
+      "rows": [
+        {
+          "value": "21.6 to 26.4 VDC (24.0 to 26.4 VDC when a 20 m I/O cable is connected)",
+          "label_en": "Supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "4.2 A or less",
+          "label_en": "Current consumption",
+          "label_th": "กระแสไฟสิ้นเปลือง"
+        },
+        {
+          "value": "Class D grounding (100 Ω or less grounding resistance)",
+          "label_en": "Grounding",
+          "label_th": "การต่อสายดิน"
+        },
+        {
+          "value": "113.5 × 91.0 × 103.4 mm (H × W × D)",
+          "label_en": "Dimensions",
+          "label_th": "ขนาด"
+        },
+        {
+          "value": "Approx. 990 g",
+          "label_en": "Weight",
+          "label_th": "น้ำหนัก"
+        },
+        {
+          "value": "Housing: Aluminum die-casting (ADC12); Imaging part: Polycarbonate",
+          "label_en": "Case material",
+          "label_th": "วัสดุตัวเครื่อง"
+        }
+      ]
+    },
+    {
+      "title_en": "Environment",
+      "title_th": "สภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "Operating: 0 to +40 °C; Storage: -25 to +65 °C (with no icing or condensation)",
+          "label_en": "Ambient temperature range",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "Operating and Storage: 35 to 85 %RH (with no condensation)",
+          "label_en": "Ambient humidity range",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "No corrosive gases",
+          "label_en": "Ambient atmosphere",
+          "label_th": "บรรยากาศแวดล้อม"
+        },
+        {
+          "value": "10 to 150 Hz, half amplitude 0.15 mm, X/Y/Z, sweep time 8 min/count, 10 sweeps",
+          "label_en": "Vibration tolerance",
+          "label_th": "ทนการสั่นสะเทือน"
+        },
+        {
+          "value": "150 m/s², 6 directions, three times each",
+          "label_en": "Shock resistance",
+          "label_th": "ทนแรงกระแทก"
+        },
+        {
+          "value": "IEC60529 - IP67 (IP40 when a connector cap is removed)",
+          "label_en": "Ingress protection rating",
+          "label_th": "ระดับการป้องกัน"
+        }
+      ]
+    },
+    {
+      "title_en": "Software",
+      "title_th": "ซอฟต์แวร์",
+      "rows": [
+        {
+          "value": "Remote Operation Tool",
+          "label_en": "UI operation",
+          "label_th": "การใช้งาน UI"
+        },
+        {
+          "value": "Japanese, English, Simplified Chinese, Traditional Chinese, German, French, Italian, Spanish, Korean, Vietnamese, Polish",
+          "label_en": "Language",
+          "label_th": "ภาษา"
+        },
+        {
+          "value": "Windows 10 Pro/Enterprise (32/64-bit) or Windows 11 Pro/Enterprise (64-bit); 8 GB memory (16 GB or more recommended); 2 GB disk; 1280 × 800 display or more; Microsoft .NET Framework 3.5",
+          "label_en": "PC requirements (Remote Operation Tool)",
+          "label_th": "ความต้องการของ PC (Remote Operation Tool)"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Presence detection: assembly components on molded products, printing on food containers",
+      "title_th": "ตรวจการมีอยู่: ชิ้นส่วนประกอบบนชิ้นงานขึ้นรูป, การพิมพ์บนภาชนะบรรจุอาหาร"
+    },
+    {
+      "image": "",
+      "title_en": "Orientation detection: orientation of component positioning/placement",
+      "title_th": "ตรวจทิศทาง: ทิศทางการวางตำแหน่งชิ้นส่วน"
+    },
+    {
+      "image": "",
+      "title_en": "Front/back detection: front/back of machine components",
+      "title_th": "ตรวจด้านหน้า/หลัง: ด้านหน้า/หลังของชิ้นส่วนเครื่องจักร"
+    },
+    {
+      "image": "",
+      "title_en": "Type detection: incorrect cap types for tube containers",
+      "title_th": "ตรวจชนิด: ฝาผิดชนิดของภาชนะแบบหลอด"
+    },
+    {
+      "image": "",
+      "title_en": "Simple defect detection: pre-shipment inspection of dents in cardboard",
+      "title_th": "ตรวจตำหนิอย่างง่าย: ตรวจรอยบุบของกล่องกระดาษก่อนส่งสินค้า"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/fhv7-ai_ai_detection_camera_datasheet_en.pdf",
+  "model_prefixes": "",
+  "sources": [
+    {
+      "label": "FHV7-AI Series AI Detection Camera Datasheet (Q366-E1-03)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/fhv7-ai_ai_detection_camera_datasheet_en.pdf"
+    },
+    {
+      "label": "FHV7-C016-S-W-01 Instruction Sheet",
+      "url": "https://files.omron.eu/downloads/latest/manual/en/5834967-9_fhv7_-c016-s_-w-01_instruction_sheet_en.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      {
+        "file": "fhv7-ai_ai_detection_camera_datasheet_en.pdf",
+        "revision": "Cat. No. Q366-E1-03 0226 (1025), (c) OMRON 2025-2026",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/fhv7-ai_ai_detection_camera_datasheet_en.pdf",
+        "pages_used": "2-15, 18"
+      },
+      {
+        "file": "fhv7x_a_discontinuation_notice_en.pdf",
+        "revision": "Issue date December 1st, 2026 (20260731_DOP_00003)",
+        "url": "https://files.omron.eu/downloads/latest/discontinuation_notice/en/fhv7x_a_discontinuation_notice_en.pdf",
+        "pages_used": "model list (checked only whether -W-01 AI models are listed)"
+      },
+      {
+        "file": "5834967-9_fhv7_-c016-s_-w-01_instruction_sheet_en.pdf",
+        "revision": "5834967-9",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/5834967-9_fhv7_-c016-s_-w-01_instruction_sheet_en.pdf",
+        "pages_used": "title only (confirms model naming FHV7-C016-S-W-01)"
+      }
+    ],
+    "slug_note": "Task asked slug fhv7-ai-series, but validate.mjs requires slug == file name (fhv7-ai), same as other seed files (v780). Set slug to fhv7-ai; rename file + slug if fhv7-ai-series is wanted.",
+    "product_status": "FHV7-AI is a separate official product line ('AI Detection Camera FHV7-AI series', own datasheet Q366 and user's manual Z507), not just a firmware feature of standard FHV7.",
+    "model_numbering": "AI models: FHV7X-C016-S{06|09|12|16|25}-W-01 (FHV7X body, C016 = 1.6 MP color, S## = autofocus lens focal length, W = white light, -01 = AI Detection Camera variant). Standard FHV7 uses the same FHV7X- (and FHV7H-, FHV7Y-) start, e.g. standard FHV7X-C016-S06-W exists. The only difference is the trailing '-01'. A prefix ending in '-' (FHV7X-, FHV7X-C016-, FHV7X-C016-S06-) cannot separate AI from standard models, so model_prefixes is left empty. Main agent: map AI products by exact model list or suffix '-W-01'; keep FHV7X- in the standard FHV7 series.",
+    "discontinued": "FHV7X discontinuation notice (files.omron.eu, issue date Dec 1, 2026; final order end of Aug 2027, last shipping end of Dec 2027, replacement FHV7Y) lists standard FHV7X models incl. FHV7X-C016-S##-W, but does NOT list any -W-01 AI model. AI models' status after this notice is unclear; is_legacy left false. Main agent should check.",
+    "doc_conflicts": [
+      "Ratings table: 'Current consumption 4.2 A or less' looks high for a 24 VDC camera, but copied as written.",
+      "Datasheet ordering table text extraction is jumbled; FOV/distance per model taken from the matching ordering rows and the 'Camera installation distance and field of view' drawings, which agree."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (datasheet has only application examples; put in application_items)",
+      "model_prefixes (see model_numbering)",
+      "highlights[].image / application_items[].image"
+    ],
+    "inferred": [
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from datasheet p.2-12."
+      },
+      {
+        "field": "highlights body text",
+        "text": "Bodies of 'All-in-One lighting and lenses', 'AI itself sets threshold values', 'Setup completed in just a few minutes'",
+        "why": "Condensed from datasheet p.3-5 marketing text."
+      },
+      {
+        "field": "key_specs / spec_groups 'Lens focal length'",
+        "text": "S06: 6 mm ... S25: 25 mm; 'autofocus'",
+        "why": "Ratings table lists 6/9/12/16/25 mm columns without model labels; mapping to S06..S25 by column order and model code. 'Autofocus' from p.7 text."
+      },
+      {
+        "field": "spec_groups 'Vibration tolerance'",
+        "text": "half amplitude 0.15 mm",
+        "why": "Camera table says 0.15 mm; filter and cable tables say 0.35 mm. Copied camera value."
+      },
+      {
+        "field": "symbols lost in PDF text extraction",
+        "text": "×, °C, µm, Ω, m/s²",
+        "why": "pdftotext dropped these characters; restored by editor."
+      },
+      {
+        "field": "spec_groups grouping and labels, application_items titles",
+        "text": "Group titles Imaging/Interface/Electrical and mechanical/Environment/Software",
+        "why": "Grouping chosen by editor; application titles joined from datasheet p.6 labels."
+      },
+      {
+        "field": "is_new",
+        "text": "false",
+        "why": "Datasheet does not mark the product as new (only 'New Self-learning AI' feature)."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "fhv7-ai_q366-e1_3_1_csm1132672.pdf (fa.omron.co.jp FHV7-AI catalog; 403 for scripts, probably same as Q366-E1-03 used here)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/fhv7-ai_q366-e1_3_1_csm1132672.pdf"
+      },
+      {
+        "file": "fhv7-ai_sdnc-052_1_1.pdf (fa.omron.co.jp FHV7-AI document; 403)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/fhv7-ai_sdnc-052_1_1.pdf"
+      }
+    ],
+    "variants": {
+      "included": "AI Detection Cameras FHV7X-C016-S06-W-01, -S09-W-01, -S12-W-01, -S16-W-01, -S25-W-01 (1.6 MP color, white light).",
+      "other_prefixes_used_in_system": "Cables FHV-VDB2/VDLB2/VNB2/VNLB2/VUB2/VULB2, data unit FHV-SDU10, filters FHV-XPL/XDF, accessories FHV-X..., XW2Z-/XW2R- cables, hub W4S1-05D. Shared with standard FHV7; not included."
+    }
+  }
+}

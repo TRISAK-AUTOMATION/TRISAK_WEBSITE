@@ -1,0 +1,471 @@
+{
+  "name": "ZX",
+  "slug": "zx",
+  "tagline": "Compact laser displacement and through-beam measurement smart sensors with interchangeable sensor heads on one amplifier.",
+  "tagline_th": "สมาร์ทเซนเซอร์เลเซอร์วัดระยะและวัดความกว้างแบบลำแสงผ่าน ขนาดกะทัดรัด เปลี่ยนหัวเซนเซอร์ได้โดยใช้แอมพลิฟายเออร์ตัวเดิม",
+  "description": "The ZX-L-N Smart Sensors (Laser Type) measure with a laser beam: reflective sensor heads (ZX-LD) measure the distance between the sensor head and the object for displacement, height and positioning, and through-beam sensor heads (ZX-LT) measure width and edges. Sensor heads connect to the ZX-LDA11-N (NPN) or ZX-LDA41-N (PNP) Amplifier Unit, which shows the measured value and outputs HIGH/PASS/LOW judgements plus a current or voltage linear output. The units are as small as photoelectric sensors and are ready to measure as soon as the power is turned on. Reflective heads cover measuring center distances of 30 to 300 mm with a resolution down to 0.25 µm, and the measurement cycle is 150 µs. A ZX-CAL2 Calculating Unit adds thickness and A+B / A-B calculations between amplifiers and mutual interference prevention, and the ZX-SF11 Interface Unit with Smart Monitor software connects the sensor to a personal computer.",
+  "description_th": "ZX-L-N Smart Sensor (Laser Type) วัดด้วยลำแสงเลเซอร์ หัวเซนเซอร์แบบสะท้อน (ZX-LD) วัดระยะระหว่างหัวเซนเซอร์กับชิ้นงาน ใช้วัดการเคลื่อนที่ ความสูง และการหาตำแหน่ง ส่วนหัวเซนเซอร์แบบลำแสงผ่าน (ZX-LT) ใช้วัดความกว้างและขอบชิ้นงาน หัวเซนเซอร์ต่อเข้ากับแอมพลิฟายเออร์ ZX-LDA11-N (NPN) หรือ ZX-LDA41-N (PNP) ซึ่งแสดงค่าที่วัดได้ ให้เอาต์พุตตัดสินผล HIGH/PASS/LOW และเอาต์พุตเชิงเส้นแบบกระแสหรือแรงดัน ตัวเครื่องเล็กเท่าเซนเซอร์โฟโตอิเล็กทริก เปิดไฟก็พร้อมวัดทันที หัวแบบสะท้อนมีระยะกึ่งกลางการวัด 30 ถึง 300 mm ความละเอียดสูงสุด 0.25 µm และรอบการวัด 150 µs เมื่อใช้ Calculating Unit ZX-CAL2 จะคำนวณความหนาและค่า A+B / A-B ระหว่างแอมพลิฟายเออร์ และป้องกันการรบกวนกันระหว่างหัวเซนเซอร์ได้ ส่วน Interface Unit ZX-SF11 กับซอฟต์แวร์ Smart Monitor ใช้เชื่อมต่อกับคอมพิวเตอร์",
+  "key_specs": [
+    {
+      "value": "30 ±2 mm, 40 ±10 mm, 100 ±40 mm, 300 ±200 mm (reflective)",
+      "label_en": "Measuring range",
+      "label_th": "ช่วงการวัด"
+    },
+    {
+      "value": "0.25 µm (ZX-LD30V/LD30VL)",
+      "label_en": "Best resolution",
+      "label_th": "ความละเอียดสูงสุด"
+    },
+    {
+      "value": "150 µs",
+      "label_en": "Measurement cycle",
+      "label_th": "รอบการวัด"
+    },
+    {
+      "value": "12 to 24 VDC ±10%",
+      "label_en": "Power supply voltage",
+      "label_th": "แรงดันไฟเลี้ยง"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Interchangeable sensor heads",
+      "title_th": "เปลี่ยนหัวเซนเซอร์ได้",
+      "body_en": "Reflective and through-beam sensor heads connect to the same Amplifier Unit, so the amplifier does not need to be changed when a sensor head is replaced for maintenance or a different head is chosen.",
+      "body_th": "หัวเซนเซอร์แบบสะท้อนและแบบลำแสงผ่านต่อกับแอมพลิฟายเออร์ตัวเดียวกันได้ เมื่อเปลี่ยนหัวเพื่อซ่อมบำรุงหรือเปลี่ยนรุ่นหัว ก็ไม่ต้องเปลี่ยนแอมพลิฟายเออร์"
+    },
+    {
+      "image": "",
+      "title_en": "Compact body, ready at power ON",
+      "title_th": "ตัวเล็ก เปิดไฟก็พร้อมวัด",
+      "body_en": "The units are as small as photoelectric sensors, making good use of limited installation space. Just install, wire and turn on the power; measurement results are shown on the Amplifier Unit.",
+      "body_th": "ตัวเครื่องเล็กเท่าเซนเซอร์โฟโตอิเล็กทริก ใช้พื้นที่ติดตั้งที่จำกัดได้คุ้มค่า เพียงติดตั้ง เดินสาย และเปิดไฟก็ใช้งานได้ ผลการวัดแสดงบนแอมพลิฟายเออร์"
+    },
+    {
+      "image": "",
+      "title_en": "Thickness and A+B / A-B calculation",
+      "title_th": "คำนวณความหนาและค่า A+B / A-B",
+      "body_en": "A ZX-CAL2 Calculating Unit between two Amplifier Units measures thickness and calculates the sum or difference of two measurements without a separate digital panel meter. Up to 8 Amplifier Units can be joined for calculation.",
+      "body_th": "ใส่ Calculating Unit ZX-CAL2 ระหว่างแอมพลิฟายเออร์สองตัว เพื่อวัดความหนาและคำนวณผลรวมหรือผลต่างของการวัดสองจุด โดยไม่ต้องใช้มิเตอร์แสดงผลแยก ต่อแอมพลิฟายเออร์เพื่อคำนวณได้สูงสุด 8 ตัว"
+    },
+    {
+      "image": "",
+      "title_en": "Mutual interference prevention",
+      "title_th": "ป้องกันการรบกวนกันของหัวเซนเซอร์",
+      "body_en": "Two sensor heads can be mounted close to each other using ZX-CAL2 Calculating Units, with the mutual interference prevention function.",
+      "body_th": "ติดตั้งหัวเซนเซอร์สองตัวใกล้กันได้ ด้วยฟังก์ชันป้องกันการรบกวนกันผ่าน Calculating Unit ZX-CAL2"
+    },
+    {
+      "image": "",
+      "title_en": "Resolution display and three teaching methods",
+      "title_th": "แสดงค่าความละเอียดและสอนค่าได้ 3 แบบ",
+      "body_en": "The resolution for the actual sensing object can be displayed, so detection margins can be judged while setting thresholds. Position teaching, two-point teaching and automatic teaching are provided.",
+      "body_th": "แสดงค่าความละเอียดของชิ้นงานจริงได้ ช่วยประเมินช่วงเผื่อขณะตั้งค่าเกณฑ์ และมีการสอนค่า 3 แบบ ได้แก่ Position teaching, Two-point teaching และ Automatic teaching"
+    },
+    {
+      "image": "",
+      "title_en": "Laser life monitor and PC monitoring",
+      "title_th": "เตือนอายุเลเซอร์และเฝ้าดูผ่านคอมพิวเตอร์",
+      "body_en": "When the laser deteriorates, [LDDWN] appears on the display at power ON as a sign to replace the sensor head. With the ZX-SF11 Interface Unit and Smart Monitor software, measurement waveforms can be viewed and data logged on a personal computer.",
+      "body_th": "เมื่อเลเซอร์เสื่อม จอจะแสดง [LDDWN] ตอนเปิดเครื่อง เพื่อเตือนให้เปลี่ยนหัวเซนเซอร์ และเมื่อใช้ Interface Unit ZX-SF11 กับซอฟต์แวร์ Smart Monitor จะดูรูปคลื่นการวัดและบันทึกข้อมูลบนคอมพิวเตอร์ได้"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Lineup",
+      "title_th": "รุ่นในซีรีส์",
+      "rows": [
+        {
+          "value": "ZX-LDA11-N (NPN), ZX-LDA41-N (PNP)",
+          "label_en": "Amplifier Units",
+          "label_th": "แอมพลิฟายเออร์"
+        },
+        {
+          "value": "ZX-LD40, ZX-LD100, ZX-LD300 (spot beam); ZX-LD40L, ZX-LD100L, ZX-LD300L (line beam)",
+          "label_en": "Reflective sensor heads (diffuse)",
+          "label_th": "หัวเซนเซอร์แบบสะท้อน (Diffuse)"
+        },
+        {
+          "value": "ZX-LD30V (spot beam), ZX-LD30VL (line beam)",
+          "label_en": "Reflective sensor heads (regular reflection)",
+          "label_th": "หัวเซนเซอร์แบบสะท้อน (Regular reflection)"
+        },
+        {
+          "value": "ZX-LT001, ZX-LT005, ZX-LT010, ZX-LT030",
+          "label_en": "Through-beam sensor heads",
+          "label_th": "หัวเซนเซอร์แบบลำแสงผ่าน"
+        },
+        {
+          "value": "ZX-CAL2 Calculating Unit; ZX-SF11 Interface Unit; ZX-SW11 Smart Monitor software (Ver. 3.0 or later)",
+          "label_en": "Calculating / interface units",
+          "label_th": "ชุดคำนวณ / ชุดเชื่อมต่อ"
+        },
+        {
+          "value": "Extension cables ZX-XC1A (1 m), ZX-XC4A (4 m), ZX-XC8A (8 m), ZX-XC9 (9 m, ZX-LD only); side view attachments ZX-XF12, ZX-XF22",
+          "label_en": "Accessories",
+          "label_th": "อุปกรณ์เสริม"
+        }
+      ]
+    },
+    {
+      "title_en": "Reflective sensor heads (ZX-LD)",
+      "title_th": "หัวเซนเซอร์แบบสะท้อน (ZX-LD)",
+      "rows": [
+        {
+          "value": "ZX-LD40(L): 40 ±10 mm; ZX-LD100(L): 100 ±40 mm; ZX-LD300(L): 300 ±200 mm; ZX-LD30V(L): 30 ±2 mm",
+          "label_en": "Measuring center distance and range",
+          "label_th": "ระยะกึ่งกลางและช่วงการวัด"
+        },
+        {
+          "value": "Red semiconductor laser, 650 nm, 1 mW max., JIS class 2 (Class 2 EN 60825-1 / Class II FDA)",
+          "label_en": "Light source",
+          "label_th": "แหล่งกำเนิดแสง"
+        },
+        {
+          "value": "ZX-LD40: 50 µm; ZX-LD100: 100 µm; ZX-LD300: 300 µm; ZX-LD40L: 75 µm × 2 mm; ZX-LD100L: 150 µm × 2 mm; ZX-LD300L: 450 µm × 2 mm; ZX-LD30V: 50 µm; ZX-LD30VL: 75 µm × 2 mm",
+          "label_en": "Beam diameter",
+          "label_th": "ขนาดลำแสง"
+        },
+        {
+          "value": "ZX-LD40(L): 2 µm; ZX-LD100(L): 16 µm; ZX-LD300(L): 300 µm; ZX-LD30V(L): 0.25 µm (averaging 4096)",
+          "label_en": "Resolution",
+          "label_th": "ความละเอียด"
+        },
+        {
+          "value": "±0.2% F.S. (ZX-LD40(L), ZX-LD100(L), ZX-LD30V(L)); ±2% F.S. (ZX-LD300(L))",
+          "label_en": "Linearity",
+          "label_th": "ความเป็นเชิงเส้น"
+        },
+        {
+          "value": "±0.03% F.S./°C (ZX-LD40(L), ZX-LD100(L), ZX-LD30V(L)); ±0.1% F.S./°C (ZX-LD300(L))",
+          "label_en": "Temperature characteristic",
+          "label_th": "คุณลักษณะต่ออุณหภูมิ"
+        },
+        {
+          "value": "IP50 (ZX-LD□/LD□L); IP40 (ZX-LD30V/LD30VL)",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "Approx. 150 g (ZX-LD□/LD□L); approx. 250 g (ZX-LD30V/LD30VL) (packed state)",
+          "label_en": "Weight",
+          "label_th": "น้ำหนัก"
+        }
+      ]
+    },
+    {
+      "title_en": "Through-beam sensor heads (ZX-LT)",
+      "title_th": "หัวเซนเซอร์แบบลำแสงผ่าน (ZX-LT)",
+      "rows": [
+        {
+          "value": "ZX-LT001: 1 mm (0 to 500 mm) / 2.5 mm (500 to 2,000 mm); ZX-LT005: 5 mm; ZX-LT010: 10 mm; ZX-LT030: 30 mm",
+          "label_en": "Detection width (detection distance)",
+          "label_th": "ความกว้างการตรวจจับ (ระยะตรวจจับ)"
+        },
+        {
+          "value": "Visible semiconductor laser, 650 nm, 1 mW max., JIS class 1",
+          "label_en": "Light source",
+          "label_th": "แหล่งกำเนิดแสง"
+        },
+        {
+          "value": "ZX-LT001: 8 µm (0 to 500 mm), 8 to 50 µm (500 to 2,000 mm); ZX-LT005: 0.05 mm; ZX-LT010: 0.1 mm; ZX-LT030: 0.3 mm (opaque body)",
+          "label_en": "Minimum sensing object",
+          "label_th": "ขนาดชิ้นงานเล็กสุดที่ตรวจจับได้"
+        },
+        {
+          "value": "4 µm (ZX-LT001 at 0 to 500 mm, ZX-LT005, ZX-LT010); 12 µm (ZX-LT030) (averaging 64)",
+          "label_en": "Resolution",
+          "label_th": "ความละเอียด"
+        },
+        {
+          "value": "IP40",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "Up to 10 m with special extension cable (except ZX-LT030)",
+          "label_en": "Cable extension",
+          "label_th": "การต่อสายเพิ่ม"
+        }
+      ]
+    },
+    {
+      "title_en": "Amplifier Unit (ZX-LDA11-N / ZX-LDA41-N)",
+      "title_th": "แอมพลิฟายเออร์ (ZX-LDA11-N / ZX-LDA41-N)",
+      "rows": [
+        {
+          "value": "150 µs",
+          "label_en": "Measurement cycle",
+          "label_th": "รอบการวัด"
+        },
+        {
+          "value": "1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048 or 4096",
+          "label_en": "Number of samples to average",
+          "label_th": "จำนวนครั้งเฉลี่ย"
+        },
+        {
+          "value": "Current: 4 to 20 mA/F.S., max. load 300 Ω; voltage: ±4 V (±5 V, 1 to 5 V), output impedance 100 Ω (switchable)",
+          "label_en": "Linear output",
+          "label_th": "เอาต์พุตเชิงเส้น"
+        },
+        {
+          "value": "HIGH/PASS/LOW, 3 outputs; NPN open collector (ZX-LDA11-N) or PNP open collector (ZX-LDA41-N), 30 VDC, 50 mA max.",
+          "label_en": "Judgement outputs",
+          "label_th": "เอาต์พุตตัดสินผล"
+        },
+        {
+          "value": "LD-OFF, zero reset, timing, reset",
+          "label_en": "Inputs",
+          "label_th": "อินพุต"
+        },
+        {
+          "value": "Hold (peak, bottom, peak-to-peak, average, sample, delay), self-up/down trigger, differentiation, position/two-point/automatic teaching, zero reset, scaling, resolution display, intensity mode, auto scale, A-B / A+B / thickness calculation (with Calculating Unit), mutual interference prevention, laser deterioration detection",
+          "label_en": "Main functions",
+          "label_th": "ฟังก์ชันหลัก"
+        },
+        {
+          "value": "12 to 24 VDC ±10%, ripple (p-p) 10% max.",
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "3.4 W max. (sensor connected; at 24 V, 140 mA max.)",
+          "label_en": "Power consumption",
+          "label_th": "กำลังไฟที่ใช้"
+        },
+        {
+          "value": "Prewired (standard cable length 2 m); approx. 350 g (packed state)",
+          "label_en": "Connection / Weight",
+          "label_th": "การต่อสาย / น้ำหนัก"
+        }
+      ]
+    },
+    {
+      "title_en": "Environment",
+      "title_th": "สภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "Operating: 0 to 50 °C; storage: -15 to 60 °C (sensor heads ZX-LD, ZX-CAL2), -25 to 70 °C (ZX-LT), 0 to 50 °C (amplifier) (with no icing or condensation)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "Operating and storage: 35% to 85% (with no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "3,000 lx (ZX-LD, incandescent light); 10,000 lx (ZX-LT, incandescent light)",
+          "label_en": "Ambient illumination",
+          "label_th": "ความสว่างแวดล้อม"
+        },
+        {
+          "value": "10 to 150 Hz, 0.7 mm double amplitude, 80 min each in X, Y and Z directions",
+          "label_en": "Vibration resistance (destruction)",
+          "label_th": "ทนการสั่นสะเทือน (ไม่เสียหาย)"
+        },
+        {
+          "value": "300 m/s², 3 times each in six directions",
+          "label_en": "Shock resistance (destruction)",
+          "label_th": "ทนแรงกระแทก (ไม่เสียหาย)"
+        }
+      ]
+    },
+    {
+      "title_en": "Calculating and Interface Units",
+      "title_th": "Calculating Unit และ Interface Unit",
+      "rows": [
+        {
+          "value": "Calculation: max. 8 Amplifier Units; mutual interference prevention: max. 2; communication with ZX-SF11: max. 5",
+          "label_en": "Connectable Amplifier Units",
+          "label_th": "จำนวนแอมพลิฟายเออร์ที่ต่อได้"
+        },
+        {
+          "value": "12 mA max. (supplied from the Amplifier Unit); approx. 50 g",
+          "label_en": "ZX-CAL2 current consumption / weight",
+          "label_th": "ZX-CAL2 กระแสสิ้นเปลือง / น้ำหนัก"
+        },
+        {
+          "value": "RS-232C (9-pin D-sub), CompoWay/F, 38,400 bps",
+          "label_en": "ZX-SF11 communications",
+          "label_th": "การสื่อสาร ZX-SF11"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Measuring height (e.g. PCB mold height)",
+      "title_th": "วัดความสูง (เช่น ความสูงชิ้นงานบน PCB)"
+    },
+    {
+      "image": "",
+      "title_en": "Measuring thickness with two sensors and a Calculating Unit",
+      "title_th": "วัดความหนาด้วยเซนเซอร์สองตัวและ Calculating Unit"
+    },
+    {
+      "image": "",
+      "title_en": "Measuring eccentricity and vibration of rotating objects",
+      "title_th": "วัดการเยื้องศูนย์และการสั่นของชิ้นงานหมุน"
+    },
+    {
+      "image": "",
+      "title_en": "Measuring edges, width and gaps (through-beam)",
+      "title_th": "วัดขอบ ความกว้าง และช่องว่าง (แบบลำแสงผ่าน)"
+    },
+    {
+      "image": "",
+      "title_en": "Detecting cap floating or inclination",
+      "title_th": "ตรวจฝาลอยหรือฝาเอียง"
+    },
+    {
+      "image": "",
+      "title_en": "Measuring warp",
+      "title_th": "วัดการโก่งงอ"
+    },
+    {
+      "image": "",
+      "title_en": "Sheet counting (single sheet detection)",
+      "title_th": "นับแผ่น (ตรวจจับกระดาษแผ่นเดียว)"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/manual/en/z197_zx-l-n_users_manual_en.pdf",
+  "model_prefixes": "ZX-",
+  "sources": [
+    {
+      "label": "ZX-L-N Smart Sensors (Laser Type) User's Manual (Cat. No. Z197-E1-04)",
+      "url": "https://files.omron.eu/downloads/latest/manual/en/z197_zx-l-n_users_manual_en.pdf"
+    },
+    {
+      "label": "ZX laser sensors brochure (Omron Europe)",
+      "url": "https://files.omron.eu/downloads/latest/brochure/en/zx-l_brochure_en.pdf"
+    },
+    {
+      "label": "ZX-L product page (Omron Europe)",
+      "url": "https://industrial.omron.eu/en/products/zx-l"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "family_name": "Series named 'ZX' on the website; documents call it ZX-L-N Smart Sensors (Laser Type) / ZX-L series. Manual p.10: ZX-L cannot be used with ZX-E, ZX-W and ZX-T Smart Sensors.",
+    "source_files": [
+      {
+        "file": "z197_zx-l-n_users_manual_en.pdf",
+        "revision": "Cat. No. Z197-E1-04 (rev. 04, November; rev. 03 July 2015)",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/z197_zx-l-n_users_manual_en.pdf",
+        "pages_used": "intro (laser safety), 2-7 (features), 10-14 (configuration, part names), 24 (Calculating Unit connections), 49 (applications list), 132-143 (specifications)"
+      },
+      {
+        "file": "zx-l_brochure_en.pdf",
+        "revision": "SF8P_ZXSensor_ENG01_0702 (old brochure, predates -N amplifiers)",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/zx-l_brochure_en.pdf",
+        "pages_used": "all (applications, features)"
+      },
+      {
+        "file": "industrial.omron.eu/en/products/zx-l (HTML)",
+        "revision": "",
+        "url": "https://industrial.omron.eu/en/products/zx-l",
+        "pages_used": "download links and model list only"
+      }
+    ],
+    "discontinued": "No discontinuation notice found in the downloaded documents or on the Omron Europe ZX-L page (models ZX-LD100, ZX-LD100L, ZX-LD30V, ZX-LD40, ZX-LD40L, ZX-LDA11-N, ZX-LDA41-N, ZX-LT001, ZX-LT005 listed without notice). ia.omron.com product page (family 1503), which may carry an end-of-production or ZX2 replacement notice, returned 403 and could not be checked. is_legacy left false; verify manually.",
+    "doc_conflicts": [
+      "Old brochure (pre -N) states analog output -5 to 5 V or 0 to 20 mA and resolution 0.2 µm; manual Z197-E1-04 states 4 to 20 mA / ±4 V (±5 V, 1 to 5 V) and 0.25 µm. Manual values used.",
+      "Brochure lists ZX-LT001/LT005/LT010 only; manual adds ZX-LT030. Brochure names the 30 mm heads 'ZX-LD_V' with 'definite reflection type'.",
+      "Manual intro says ZX-LT heads are Class 1 (EN) and Class II (FDA); spec table says JIS class 1. Revision 04 notes 'Page 159: changed classification under class 3R for eye protection' - not checked in detail.",
+      "ZX-CAL2 spec says 'Applicable Amplifier Units: ZX Series', while manual p.10 says ZX-L is not compatible with ZX-E/ZX-W/ZX-T.",
+      "Sensor head spec tables list ZX-LDA11/41 (old amplifiers without -N) as also applicable."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (no applications paragraph; examples put in application_items)",
+      "highlights[].image / application_items[].image",
+      "ZX-LT005/LT010/LT030 detection distance not put per model (table column alignment unclear in text extraction)"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "Compact laser displacement and through-beam measurement smart sensors...",
+        "why": "Written by editor from manual p.2-5."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from manual p.2-7, 10, 132-141."
+      },
+      {
+        "field": "highlights",
+        "text": "All 6 titles and bodies",
+        "why": "Condensed from manual p.3-7, 24 and brochure (teaching methods). Titles chosen by editor."
+      },
+      {
+        "field": "key_specs 'Measuring range'",
+        "text": "30 ±2 mm ... 300 ±200 mm",
+        "why": "Combined from the ZX-LD and ZX-LD30V spec tables (p.135, 137)."
+      },
+      {
+        "field": "spec_groups 'Lineup' spot/line and diffuse/regular reflection labels",
+        "text": "spot beam / line beam, diffuse / regular reflection",
+        "why": "From brochure table (beam shape, 'definite reflection type') and manual beam diameter (× 2 mm = line). Brochure table text was column-scrambled."
+      },
+      {
+        "field": "spec_groups 'Through-beam' detection width and distance, minimum sensing object, resolution",
+        "text": "ZX-LT001 1 mm (0 to 500 mm) / 2.5 mm (500 to 2,000 mm) etc.",
+        "why": "Manual p.140 table columns misaligned in pdftotext; mapping to models done by editor with brochure ('1 mm: up to 500 mm, 2.5 mm: 500 to 2000 mm'). Verify against PDF."
+      },
+      {
+        "field": "symbols lost in PDF text extraction",
+        "text": "µ, ±, °, Ω, ×, ²",
+        "why": "pdftotext output these as '?' or dropped; restored by editor (e.g. measurement cycle '150s' = 150 µs, confirmed by brochure 'max. 0.15 ms')."
+      },
+      {
+        "field": "spec_groups 'Amplifier' main functions",
+        "text": "Shortened function list",
+        "why": "Selected and grouped by editor from manual p.133 function table."
+      },
+      {
+        "field": "spec_groups 'Environment' ambient temperature",
+        "text": "Combined storage temperatures",
+        "why": "Merged by editor from separate spec tables p.133-141."
+      },
+      {
+        "field": "application_items",
+        "text": "7 short titles",
+        "why": "From manual p.2 and p.49 (Section 4 list) and brochure application examples."
+      },
+      {
+        "field": "catalog_url",
+        "text": "User's manual URL",
+        "why": "English catalog E349 not downloadable (403); manual is the most complete Omron document available. Replace with catalog if downloaded."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles",
+        "why": "Grouping chosen by editor."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "zx-l-n_e349-e1_1_13_csm2061.pdf (ZX-L-N English catalog/datasheet, 403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/zx-l-n_e349-e1_1_13_csm2061.pdf"
+      },
+      {
+        "file": "zx-l-n_ds_j_3_6.pdf (Japanese datasheet, 403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/zx-l-n_ds_j_3_6.pdf"
+      },
+      {
+        "file": "ia.omron.com ZX-L-N product page (lineup / discontinuation status, 403)",
+        "url": "https://www.ia.omron.com/products/family/1503/"
+      }
+    ],
+    "variants": {
+      "included": "Amplifiers ZX-LDA11-N, ZX-LDA41-N; reflective heads ZX-LD40, ZX-LD100, ZX-LD300, ZX-LD40L, ZX-LD100L, ZX-LD300L, ZX-LD30V, ZX-LD30VL; through-beam heads ZX-LT001, ZX-LT005, ZX-LT010, ZX-LT030; Calculating Unit ZX-CAL2; Interface Unit ZX-SF11; Smart Monitor ZX-SW11; extension cables ZX-XC1A/XC4A/XC8A/XC9; side view attachments ZX-XF12/XF22. Older amplifiers ZX-LDA11/ZX-LDA41 (no -N) also named as applicable in head spec tables.",
+      "prefix_warning": "'ZX-' also catches other ZX families: ZX-E (inductive displacement), ZX-T (contact), ZX-W and their amplifiers/accessories (family types not checked in documents). Successor-type models with 'ZX2-' are NOT caught. Prefix not changed per instructions; check overlap with any existing ZX-E/ZX-T series before applying."
+    }
+  }
+}

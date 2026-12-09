@@ -1,0 +1,166 @@
+{
+  "name": "NX1P2 Series",
+  "slug": "nx1p2-series",
+  "tagline": "Compact machine automation controller with built-in I/O, motion and networks.",
+  "tagline_th": "Machine Automation Controller ขนาดกะทัดรัด มี I/O, motion control และเน็ตเวิร์กในตัว",
+  "description": "The NX1P2 is a compact package-type machine automation controller in the Sysmac entry range. It integrates sequence control and motion control, with up to eight axes over EtherCAT and up to four synchronized axes with electronic gear/cam and linear/circular interpolation. Each CPU Unit has a built-in EtherCAT port, a built-in EtherNet/IP port and 24 or 40 points of built-in I/O, accepts up to eight NX Units on the CPU Rack and up to two Option Boards for serial communications or analog I/O. The NX1P2 needs no battery to retain the user program, set values and variables during power interruptions, and is programmed in Sysmac Studio according to IEC 61131-3.",
+  "description_th": "NX1P2 คือ Machine Automation Controller แบบแพ็กเกจขนาดกะทัดรัดในกลุ่ม Sysmac รุ่นเริ่มต้น รวมงาน sequence control และ motion control ไว้ในตัวเดียว ควบคุมได้สูงสุด 8 แกนผ่าน EtherCAT และทำงานแบบ synchronized ได้สูงสุด 4 แกน รองรับ electronic gear/cam และ linear/circular interpolation CPU ทุกรุ่นมีพอร์ต EtherCAT และพอร์ต EtherNet/IP ในตัว มี I/O ในตัว 24 หรือ 40 จุด ต่อ NX Unit บน CPU Rack ได้สูงสุด 8 ยูนิต และใส่ Option Board ได้สูงสุด 2 ช่องสำหรับเพิ่มการสื่อสารอนุกรมหรืออนาล็อก I/O NX1P2 ไม่ต้องใช้แบตเตอรี่ในการเก็บโปรแกรม ค่าที่ตั้งไว้ และตัวแปรขณะไฟดับ และเขียนโปรแกรมด้วย Sysmac Studio ตามมาตรฐาน IEC 61131-3",
+  "key_specs": [
+    { "value": "1.5 MB", "label_en": "Program capacity", "label_th": "ความจุโปรแกรม" },
+    { "value": "8 axes", "label_en": "Max. used real axes via EtherCAT (up to 4 synchronized)", "label_th": "จำนวนแกนจริงสูงสุดผ่าน EtherCAT (synchronized ได้สูงสุด 4 แกน)" },
+    { "value": "24 / 40 points", "label_en": "Built-in I/O points", "label_th": "จำนวน I/O ในตัว" },
+    { "value": "8 units", "label_en": "Max. NX Units on the CPU Unit", "label_th": "จำนวน NX Unit สูงสุดที่ต่อกับ CPU" }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Integrated motion control over EtherCAT",
+      "title_th": "Motion control ในตัวผ่าน EtherCAT",
+      "body_en": "Up to eight axes via EtherCAT, including up to four motion control axes with electronic gear/cam and linear/circular interpolation, without a dedicated motion controller or special unit.",
+      "body_th": "ควบคุมได้สูงสุด 8 แกนผ่าน EtherCAT โดยเป็นแกน motion control ได้สูงสุด 4 แกน รองรับ electronic gear/cam และ linear/circular interpolation โดยไม่ต้องใช้ motion controller แยกหรือยูนิตพิเศษ"
+    },
+    {
+      "image": "",
+      "title_en": "Built-in EtherCAT and EtherNet/IP ports",
+      "title_th": "พอร์ต EtherCAT และ EtherNet/IP ในตัว",
+      "body_en": "EtherCAT connects I/O, motion, safety and vision devices with a single cable (up to 16 slaves), while EtherNet/IP links HMIs, host PCs and other NJ/NX Controllers and CJ PLCs. Option Boards add RS-232C or RS-422A/485 serial communications (Host link, Modbus-RTU master, no-protocol) or analog I/O.",
+      "body_th": "EtherCAT ต่ออุปกรณ์ I/O, motion, safety และ vision ด้วยสายเส้นเดียว (สูงสุด 16 slave) ส่วน EtherNet/IP ใช้เชื่อมจอ HMI คอมพิวเตอร์ และคอนโทรลเลอร์ NJ/NX หรือ PLC รุ่น CJ ใส่ Option Board เพิ่มพอร์ตอนุกรม RS-232C หรือ RS-422A/485 (Host link, Modbus-RTU master, no-protocol) หรืออนาล็อก I/O ได้"
+    },
+    {
+      "image": "",
+      "title_en": "Battery-free operation",
+      "title_th": "ทำงานได้โดยไม่ต้องใช้แบตเตอรี่",
+      "body_en": "The user program, set values and variables are retained in built-in memory during power interruptions without a battery. An optional CJ1W-BAT01 Battery is needed only to retain clock data.",
+      "body_th": "เก็บโปรแกรม ค่าที่ตั้งไว้ และตัวแปรไว้ในหน่วยความจำในตัวขณะไฟดับโดยไม่ต้องใช้แบตเตอรี่ ใช้แบตเตอรี่ CJ1W-BAT01 (ซื้อแยก) เฉพาะเมื่อต้องการเก็บข้อมูลนาฬิกา"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "CPU Unit types",
+      "title_th": "ประเภท CPU",
+      "rows": [
+        { "value": "NX1P2-1140DT□: 8 axes (4 motion control + 4 single-axis position control); NX1P2-1040DT□: 6 axes (2 + 4); NX1P2-9024DT□: 4 axes (single-axis position control only)", "label_en": "Max. used real axes", "label_th": "จำนวนแกนจริงสูงสุด" },
+        { "value": "NX1P2-1□40DT□: 40 points (24 inputs, 16 outputs); NX1P2-9024DT□: 24 points (14 inputs, 10 outputs)", "label_en": "Built-in I/O points", "label_th": "จำนวน I/O ในตัว" },
+        { "value": "DT: NPN transistor; DT1: PNP transistor (with load short-circuit protection)", "label_en": "Output types", "label_th": "ประเภทเอาต์พุต" },
+        { "value": "1.5 MB", "label_en": "Program capacity", "label_th": "ความจุโปรแกรม" },
+        { "value": "32 kB (retained during power interruptions); 2 MB (not retained)", "label_en": "Memory capacity for variables", "label_th": "ความจุหน่วยความจำตัวแปร" },
+        { "value": "LD instruction: 3.3 ns; math instructions (long real data): 70 ns or more", "label_en": "Instruction execution time", "label_th": "เวลาประมวลผลคำสั่ง" },
+        { "value": "Ladder diagrams and structured text (ST), IEC 61131-3", "label_en": "Programming languages", "label_th": "ภาษาโปรแกรม" }
+      ]
+    },
+    {
+      "title_en": "Motion control",
+      "title_th": "Motion control",
+      "rows": [
+        { "value": "NX1P2-11□□: 12 axes; NX1P2-10□□: 10 axes", "label_en": "Max. controlled axes (incl. virtual axes)", "label_th": "จำนวนแกนที่ควบคุมได้สูงสุด (รวมแกนเสมือน)" },
+        { "value": "4 axes per axes group (linear); 2 axes per axes group (circular); not supported on NX1P2-90□□", "label_en": "Interpolation", "label_th": "Interpolation" },
+        { "value": "80 tables max.; 65,535 points per table; 262,140 points for all tables", "label_en": "Cam tables", "label_th": "Cam table" },
+        { "value": "Same as the period for primary periodic task", "label_en": "Motion control period", "label_th": "คาบเวลา motion control" }
+      ]
+    },
+    {
+      "title_en": "Communication",
+      "title_th": "การสื่อสาร",
+      "rows": [
+        { "value": "1 port, 100BASE-TX; up to 16 slaves; communications cycle 2,000 µs to 8,000 µs in 250-µs increments; sync jitter 1 µs max.; line, daisy chain, branching and ring topology", "label_en": "Built-in EtherCAT port", "label_th": "พอร์ต EtherCAT ในตัว" },
+        { "value": "1 port, 10BASE-T/100BASE-TX; tag data links: 32 connections, 2 to 10,000 ms packet interval; CIP message service; Secure Socket (TLS 1.2)", "label_en": "Built-in EtherNet/IP port", "label_th": "พอร์ต EtherNet/IP ในตัว" },
+        { "value": "NX1W-CIF01 RS-232C (15 m); NX1W-CIF11 RS-422A/485 (50 m); NX1W-CIF12 RS-422A/485 isolated (500 m); Host link, Modbus-RTU master and no-protocol; 1.2 to 115.2 kbps", "label_en": "Serial communications (Option Board)", "label_th": "การสื่อสารอนุกรม (Option Board)" }
+      ]
+    },
+    {
+      "title_en": "Expansion",
+      "title_th": "การขยาย",
+      "rows": [
+        { "value": "8 on the CPU Rack; 16 on EtherCAT Slave Terminals; 24 for the entire controller", "label_en": "NX Units", "label_th": "NX Unit" },
+        { "value": "NX1P2-1□40DT□: 2 slots; NX1P2-9024DT□: 1 slot", "label_en": "Option Board slots", "label_th": "ช่อง Option Board" },
+        { "value": "NX1W-ADB21 (2 analog inputs), NX1W-DAB21V (2 analog outputs), NX1W-MAB221 (2 inputs / 2 outputs); 0 to 10 V (1/4,000), 0 to 20 mA input (1/2,000)", "label_en": "Analog I/O Option Boards", "label_th": "Option Board อนาล็อก I/O" }
+      ]
+    },
+    {
+      "title_en": "Built-in I/O",
+      "title_th": "I/O ในตัว",
+      "rows": [
+        { "value": "24 VDC (15 to 28.8 VDC), for both NPN/PNP", "label_en": "Input voltage", "label_th": "แรงดันอินพุต" },
+        { "value": "General-purpose input A: 2.5 µs max.; general-purpose input B: 1 ms max. (plus filter time)", "label_en": "Input ON/OFF response time", "label_th": "เวลาตอบสนองอินพุต ON/OFF" },
+        { "value": "No filter, 0.25 ms to 256 ms (default 1 ms)", "label_en": "Input ON/OFF filter time", "label_th": "เวลา filter อินพุต ON/OFF" },
+        { "value": "NPN: 12 to 24 VDC (10.2 to 28.8 VDC); PNP: 24 VDC (15 to 28.8 VDC); 300 mA per point", "label_en": "Output rating", "label_th": "พิกัดเอาต์พุต" },
+        { "value": "DT (NPN): 0.1 ms max. / 0.8 ms max.; DT1 (PNP): 0.5 ms max. / 1.0 ms max.", "label_en": "Output ON/OFF response time", "label_th": "เวลาตอบสนองเอาต์พุต ON/OFF" }
+      ]
+    },
+    {
+      "title_en": "General specifications",
+      "title_th": "ข้อมูลทั่วไป",
+      "rows": [
+        { "value": "24 VDC (20.4 to 28.8 VDC)", "label_en": "Power supply voltage", "label_th": "แรงดันไฟเลี้ยง" },
+        { "value": "NX1P2-1□40DT: 7.05 W; NX1P2-1□40DT1: 6.85 W; NX1P2-9024DT: 6.70 W; NX1P2-9024DT1: 6.40 W", "label_en": "Unit power consumption", "label_th": "กำลังไฟที่ใช้" },
+        { "value": "40-point type: 154 × 100 × 71 mm; 24-point type: 130 × 100 × 71 mm (W × H × D, incl. End Cover)", "label_en": "Dimensions", "label_th": "ขนาด" },
+        { "value": "NX1P2-1□40DT: 650 g; NX1P2-1□40DT1: 660 g; NX1P2-9024DT□: 590 g (incl. End Cover)", "label_en": "Weight", "label_th": "น้ำหนัก" },
+        { "value": "0 to 55°C", "label_en": "Ambient operating temperature", "label_th": "อุณหภูมิใช้งาน" },
+        { "value": "10% to 95% (with no condensation)", "label_en": "Ambient operating humidity", "label_th": "ความชื้นใช้งาน" },
+        { "value": "CJ1W-BAT01 (sold separately), 5 years life; clock retained by built-in capacitor for 10 days at 40°C", "label_en": "Battery", "label_th": "แบตเตอรี่" },
+        { "value": "cULus, EU, UKCA, RCM, KC, NK, LR", "label_en": "Applicable standards", "label_th": "มาตรฐานที่รองรับ" }
+      ]
+    }
+  ],
+  "applications_en": "Packaging and filling machines\nWelding for secondary batteries and bonding\nTemperature control systems\nWeighing and measurement systems",
+  "applications_th": "เครื่องบรรจุภัณฑ์และเครื่องบรรจุของเหลว\nงานเชื่อมแบตเตอรี่สำรองและงาน bonding\nระบบควบคุมอุณหภูมิ\nระบบชั่งน้ำหนักและการวัด",
+  "application_items": [
+    { "image": "", "title_en": "Packaging and filling machines", "title_th": "เครื่องบรรจุภัณฑ์และเครื่องบรรจุของเหลว" },
+    { "image": "", "title_en": "Welding for secondary batteries and bonding", "title_th": "งานเชื่อมแบตเตอรี่สำรองและงาน bonding" },
+    { "image": "", "title_en": "Temperature control systems", "title_th": "ระบบควบคุมอุณหภูมิ" },
+    { "image": "", "title_en": "Weighing and measurement systems", "title_th": "ระบบชั่งน้ำหนักและการวัด" }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/p116_nx1p_machine_automation_controller_datasheet_en.pdf",
+  "model_prefixes": "NX1P2-",
+  "sources": [
+    { "label": "NX1P Machine Automation Controller datasheet (P116-E1-25, 11/2026)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/p116_nx1p_machine_automation_controller_datasheet_en.pdf" },
+    { "label": "NX-series NX1P2 CPU Unit Hardware User's Manual (W578-E1-14, 10/2023)", "url": "https://files.omron.eu/downloads/latest/manual/en/w578_nx-series_nx1p2_cpu_unit_hardware_users_manual_en.pdf" },
+    { "label": "NX1P Machine Automation Controller brochure (P115-E1-06, 12/2024)", "url": "https://files.omron.eu/downloads/latest/brochure/en/p115_nx1p_machine_automation_controller_brochure_en.pdf" },
+    { "label": "SYSMAC NX1P2 and NX1W series instruction sheet (9609418-8E)", "url": "https://files.omron.eu/downloads/latest/manual/en/9609418_nx1p2_nx1w-series_instruction_sheet_en.pdf" }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "ok",
+    "source_files": [
+      { "file": "p116_nx1p_machine_automation_controller_datasheet_en.pdf", "revision": "P116-E1-25 1126 (0916)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/p116_nx1p_machine_automation_controller_datasheet_en.pdf", "pages_used": "p.1 Features; p.2 model number legend; p.3 ordering (axes, I/O, memory, option boards); p.17 electrical/mechanical and general specs (dimensions, weight, power, temperature, humidity, battery, standards); p.18-19 performance specs (instruction times, program/variable memory, motion, EtherNet/IP, EtherCAT, serial, NX Units, option slots); p.20 function specs (languages)" },
+      { "file": "w578_nx-series_nx1p2_cpu_unit_hardware_users_manual_en.pdf", "revision": "W578-E1-14 1023 (7.5 MB)", "url": "https://files.omron.eu/downloads/latest/manual/en/w578_nx-series_nx1p2_cpu_unit_hardware_users_manual_en.pdf", "pages_used": "3-14 to 3-15 Input Specifications (PDF p.96-97); 3-17 to 3-18 Output Specifications (PDF p.99-100)" },
+      { "file": "p115_nx1p_machine_automation_controller_brochure_en.pdf", "revision": "P115-E1-06 1224 (0916)", "url": "https://files.omron.eu/downloads/latest/brochure/en/p115_nx1p_machine_automation_controller_brochure_en.pdf", "pages_used": "p.2-5 features (battery-free, motion, networks, application examples); p.6 lineup/dimensions; p.7 ordering" },
+      { "file": "9609418_nx1p2_nx1w-series_instruction_sheet_en.pdf", "revision": "9609418-8E (2016-2020)", "url": "https://files.omron.eu/downloads/latest/manual/en/9609418_nx1p2_nx1w-series_instruction_sheet_en.pdf", "pages_used": "battery note (CJ1W-BAT01 only for clock data); cross-check of I/O ratings" }
+    ],
+    "empty_fields": [
+      "highlights[].image",
+      "application_items[].image",
+      "primary periodic task period (min. cycle time) not found in the text of P116/W578 read; left out",
+      "output leakage current / residual voltage not shown (W578 p.3-17 table interleaved, only NPN values readable)"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "Compact machine automation controller with built-in I/O, motion and networks.", "why": "Built from P116 p.1 'Compact package-type machine automation controller' and feature list." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from P116 p.1 features list and brochure P115 p.2-5; 'Sysmac entry' from brochure 'onsite IoT in a Sysmac entry model'." },
+      { "field": "key_specs '8 axes' label", "text": "Max. used real axes via EtherCAT (up to 4 synchronized)", "why": "Max of NX1P2-1140DT□ (P116 p.3); other models have 6 or 4 axes." },
+      { "field": "key_specs '24 / 40 points'", "text": "24 / 40 points", "why": "Combined from the two CPU types (P116 p.3)." },
+      { "field": "highlights", "text": "Three highlight texts", "why": "Paraphrased from P116 p.1 features, P115 p.2-5 and instruction sheet battery note." },
+      { "field": "spec_groups 'Max. used real axes' / 'Max. controlled axes' / 'Interpolation'", "text": "Per-model values", "why": "P116 p.18 performance table columns (11/111, 10/101, 90/901) are interleaved in text extraction; values paired with models by matching to p.3 ordering table (8/6/4 used real axes). 'Max. controlled axes' column for 90/901 not readable; omitted." },
+      { "field": "spec_groups 'Input ON/OFF response time'", "text": "Input A 2.5 µs max.; input B 1 ms max.", "why": "W578 3-14 table interleaved; read as input A (NX1P2-1□40: 00-15, 9024: 00-13) = 2.5 µs, input B (16-23) = 1 ms." },
+      { "field": "spec_groups 'Output ON/OFF response time'", "text": "DT: 0.1 / 0.8 ms; DT1: 0.5 / 1.0 ms", "why": "W578 3-17 table columns interleaved in text extraction; NPN/PNP values paired by column order (NPN left, PNP right). Verify in W578 p.3-17." },
+      { "field": "spec_groups grouping and labels", "text": "Group titles", "why": "Grouping chosen by editor." },
+      { "field": "spec_groups symbols lost in PDF text extraction", "text": "×, µs, °C, □", "why": "pdftotext dropped these symbols; restored by editor." },
+      { "field": "applications_en / application_items", "text": "Packaging and filling machines; Welding for secondary batteries and bonding; Temperature control systems; Weighing and measurement systems", "why": "Taken from brochure P115 p.3-4 examples (electronic cam applications; 'Build a temperature control system'; 'weighing/measurement system by using load cells'), not an official applications list." }
+    ],
+    "conflicts": [
+      { "item": "Applicable standards", "detail": "P116-E1-25 p.17: cULus, EU, UKCA, RCM, KC, NK, LR. Brochure P115-E1-06 p.7: UC1 (cULus Class I Div 2), L (Lloyd), CE, RCM, KC. Used P116 (newer)." },
+      { "item": "Built-in input current / impedance", "detail": "W578-E1-14: 4.22 mA / 4.3 kΩ for current lots; 5.3 mA / 4.0 kΩ for lot numbers earlier than 31321M. Instruction sheet 9609418-8E states 5.8 mA. Not used on the page." },
+      { "item": "Model names", "detail": "P116 cover and instruction sheet print 'NX1P2-140DT' (wildcard digit lost); actual models are NX1P2-1140DT/1140DT1/1040DT/1040DT1 per P116 p.3, written as NX1P2-1□40DT□." }
+    ],
+    "needs_manual_download": [
+      { "file": "nx1p_p116-e1_9_7_csm1055399.pdf (older NX1P datasheet on fa.omron.co.jp, 403 for scripts; newer P116-E1-25 from files.omron.eu used instead)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/nx1p_p116-e1_9_7_csm1055399.pdf" },
+      { "file": "nx1p_p115-e1_2_5_csm1055395.pdf (brochure on fa.omron.co.jp, 403; same content from files.omron.eu used)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/nx1p_p115-e1_2_5_csm1055395.pdf" }
+    ],
+    "variants": {
+      "included": "NX1P2-1140DT, NX1P2-1140DT1, NX1P2-1040DT, NX1P2-1040DT1, NX1P2-9024DT, NX1P2-9024DT1 (P116 p.3). All start with 'NX1P2-'.",
+      "excluded": "NX1W- Option Boards, NX- I/O Units, NX-END02 End Cover and CJ1W-BAT01 battery have other prefixes and are not matched.",
+      "discontinued": "No discontinuation notice found in the documents read; P116-E1-25 dated 11/2026 still lists all six models."
+    },
+    "website_category": "Machine Automation Controller > Entry"
+  }
+}

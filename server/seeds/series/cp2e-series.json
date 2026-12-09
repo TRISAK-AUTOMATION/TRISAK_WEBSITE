@@ -1,0 +1,173 @@
+{
+  "name": "CP2E Series",
+  "slug": "cp2e-series",
+  "tagline": "Micro PLC designed to support data collection and Machine to Machine communication.",
+  "tagline_th": "Micro PLC สำหรับเก็บข้อมูลและสื่อสารระหว่างเครื่องจักร (Machine to Machine)",
+  "description": "CP2E is a micro PLC offered in three types. The CP2E-N Network Model has built-in Ethernet (two ports with a built-in switching hub on 30/40/60-point CPU Units), up to three serial ports through Option Boards and positioning with linear interpolation for up to four axes. The CP2E-S Standard Model has built-in RS-232C and RS-485 ports and two pulse outputs, and the CP2E-E Essential Model covers basic control with one RS-232C port. CPU Units come with 14, 20, 30, 40 or 60 I/O points; 30/40/60-point units take up to three CP1W Expansion I/O Units or Expansion Units. Programs and data are backed up without a battery, and the operating temperature range is -20 to 60 °C.",
+  "description_th": "CP2E คือ Micro PLC ที่มีให้เลือก 3 แบบ รุ่น CP2E-N (Network Model) มี Ethernet ในตัว (2 พอร์ตพร้อมฟังก์ชันสวิตชิงฮับในตัวสำหรับ CPU Unit 30/40/60 จุด) ขยายพอร์ตอนุกรมได้สูงสุด 3 พอร์ตด้วย Option Board และควบคุมตำแหน่งแบบ linear interpolation ได้สูงสุด 4 แกน รุ่น CP2E-S (Standard Model) มีพอร์ต RS-232C และ RS-485 ในตัว พร้อมพัลส์เอาต์พุต 2 ช่อง ส่วนรุ่น CP2E-E (Essential Model) เหมาะกับงานควบคุมพื้นฐาน มีพอร์ต RS-232C 1 พอร์ต CPU Unit มีขนาด 14, 20, 30, 40 และ 60 จุด I/O โดยรุ่น 30/40/60 จุดต่อ CP1W Expansion I/O Unit หรือ Expansion Unit ได้สูงสุด 3 ยูนิต สำรองโปรแกรมและข้อมูลได้โดยไม่ต้องใช้แบตเตอรี่ และใช้งานได้ที่อุณหภูมิ -20 ถึง 60 °C",
+  "key_specs": [
+    {
+      "value": "10K steps",
+      "label_en": "Max. program capacity (CP2E-N)",
+      "label_th": "ความจุโปรแกรมสูงสุด (CP2E-N)"
+    },
+    {
+      "value": "180",
+      "label_en": "Max. I/O points (60-point CPU + 3 expansion units)",
+      "label_th": "จำนวน I/O สูงสุด (CPU 60 จุด + ยูนิตขยาย 3 ยูนิต)"
+    },
+    {
+      "value": "2 ports",
+      "label_en": "Built-in Ethernet (CP2E-N30/40/60)",
+      "label_th": "Ethernet ในตัว (CP2E-N30/40/60)"
+    },
+    {
+      "value": "-20 to 60 °C",
+      "label_en": "Ambient operating temperature",
+      "label_th": "อุณหภูมิใช้งาน"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Two built-in Ethernet ports",
+      "title_th": "Ethernet ในตัว 2 พอร์ต",
+      "body_en": "CP2E-N has two built-in Ethernet ports with an Ethernet switching function, ready for Machine to Machine communication without a separate switching hub. One port connects to the host, the other to an HMI, PLC or PC running support software. The two ports share the same IP address.",
+      "body_th": "CP2E-N มี Ethernet ในตัว 2 พอร์ต พร้อมฟังก์ชันสวิตชิง พร้อมสื่อสารระหว่างเครื่องจักรโดยไม่ต้องใช้สวิตชิงฮับแยก พอร์ตหนึ่งต่อกับระบบโฮสต์ อีกพอร์ตต่อกับ HMI, PLC หรือ PC ที่รันซอฟต์แวร์ ทั้งสองพอร์ตใช้ IP address เดียวกัน"
+    },
+    {
+      "image": "",
+      "title_en": "Up to three serial ports",
+      "title_th": "พอร์ตอนุกรมสูงสุด 3 พอร์ต",
+      "body_en": "CP2E-N can use up to three serial ports by mounting Option Boards, for open connectivity to serial devices such as bar code readers, measurement devices and inverters, with Modbus-RTU Easy Master and Slave support.",
+      "body_th": "CP2E-N ใช้พอร์ตอนุกรมได้สูงสุด 3 พอร์ตด้วยการติดตั้ง Option Board เชื่อมต่ออุปกรณ์อนุกรม เช่น เครื่องอ่านบาร์โค้ด เครื่องวัด และอินเวอร์เตอร์ได้ง่าย รองรับ Modbus-RTU Easy Master และ Slave"
+    },
+    {
+      "image": "",
+      "title_en": "4-axis positioning with linear interpolation",
+      "title_th": "ควบคุมตำแหน่ง 4 แกนแบบ linear interpolation",
+      "body_en": "CP2E-N30/40/60 transistor-output models provide four pulse outputs up to 100 kHz and linear interpolation for up to four axes; CP2E-N14/20 support two axes. Fixed positioning on an interrupt input (IFEED instruction) suits packaging machines.",
+      "body_th": "CP2E-N30/40/60 รุ่นเอาต์พุตทรานซิสเตอร์ มีพัลส์เอาต์พุต 4 ช่อง สูงสุด 100 kHz และทำ linear interpolation ได้สูงสุด 4 แกน ส่วน CP2E-N14/20 รองรับ 2 แกน คำสั่ง IFEED สั่งเคลื่อนที่ระยะคงที่เมื่อมีสัญญาณอินเทอร์รัปต์ เหมาะกับเครื่องบรรจุภัณฑ์"
+    },
+    {
+      "image": "",
+      "title_en": "Battery-free operation and wide temperature range",
+      "title_th": "ไม่ต้องใช้แบตเตอรี่ ใช้งานได้ในช่วงอุณหภูมิกว้าง",
+      "body_en": "Programs are saved to built-in Flash Memory and the DM, Holding, Counter and Auxiliary areas to built-in non-volatile memory, so no battery is needed except for the clock function. The operating temperature range is -20 to 60 °C, and input/output LED indicators help quick troubleshooting.",
+      "body_th": "โปรแกรมบันทึกลง Flash Memory ในตัว และพื้นที่ DM, Holding, Counter และ Auxiliary บันทึกลงหน่วยความจำแบบ non-volatile ในตัว จึงไม่ต้องใช้แบตเตอรี่ ยกเว้นเมื่อใช้ฟังก์ชันนาฬิกา ใช้งานได้ที่อุณหภูมิ -20 ถึง 60 °C และมีไฟ LED แสดงสถานะอินพุต/เอาต์พุต ช่วยหาจุดผิดพลาดได้เร็ว"
+    },
+    {
+      "image": "",
+      "title_en": "Function blocks and structured text",
+      "title_th": "รองรับ Function Block และ Structured Text",
+      "body_en": "Function blocks written in ladder or structured text (ST) improve programming efficiency, with up to 64 function block definitions and 128 instances. Omron function blocks for positioning, Ethernet send/receive, Modbus-RTU master and PID with autotuning are available.",
+      "body_th": "เขียน Function Block ได้ทั้งแบบแลดเดอร์และ Structured Text (ST) ช่วยให้เขียนโปรแกรมได้เร็วขึ้น รองรับได้สูงสุด 64 definition และ 128 instance และมี Function Block ของ Omron สำหรับควบคุมตำแหน่ง รับส่งข้อมูลผ่าน Ethernet, Modbus-RTU master และ PID พร้อม autotuning"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "CPU and memory",
+      "title_th": "CPU และหน่วยความจำ",
+      "rows": [
+        { "value": "CP2E-E: 4K steps; CP2E-S: 8K steps; CP2E-N: 10K steps", "label_en": "Program capacity", "label_th": "ความจุโปรแกรม" },
+        { "value": "CP2E-E: 4K words; CP2E-S: 8K words; CP2E-N: 16K words", "label_en": "Data Memory (DM) Area", "label_th": "พื้นที่ Data Memory (DM)" },
+        { "value": "Ladder diagram; function blocks in ladder or structured text (ST)", "label_en": "Program language", "label_th": "ภาษาโปรแกรม" },
+        { "value": "Approximately 220", "label_en": "Instructions", "label_th": "จำนวนคำสั่ง" },
+        { "value": "LD 0.23 µs, MOV 1.76 µs", "label_en": "Instruction execution time", "label_th": "เวลาประมวลผลคำสั่ง" },
+        { "value": "CP2E-E: 0.1 ms; CP2E-S: 0.15 ms; CP2E-N: 0.2 ms", "label_en": "Overhead processing time", "label_th": "เวลา overhead" },
+        { "value": "Programs: built-in Flash Memory; D, H, C and A areas: built-in non-volatile memory", "label_en": "Memory backup", "label_th": "การสำรองหน่วยความจำ" },
+        { "value": "CP2E-S/N: supported (with optional CP2W-BAT02 Battery); CP2E-E: none", "label_en": "Clock", "label_th": "นาฬิกา" }
+      ]
+    },
+    {
+      "title_en": "I/O",
+      "title_th": "อินพุต/เอาต์พุต",
+      "rows": [
+        { "value": "14, 20, 30, 40, 60 points (CP2E-S: 30, 40, 60 points)", "label_en": "Built-in I/O points", "label_th": "จำนวน I/O ในตัว" },
+        { "value": "30/40/60-point CPU Units: 3 units; 14/20-point CPU Units: none", "label_en": "CP1W Expansion I/O Units / Expansion Units", "label_th": "จำนวน Expansion I/O Unit / Expansion Unit" },
+        { "value": "14, 20, 150, 160, 180 points", "label_en": "Max. I/O points", "label_th": "จำนวน I/O สูงสุด" },
+        { "value": "Relay, transistor (sinking), transistor (sourcing)", "label_en": "Output types", "label_th": "ชนิดเอาต์พุต" },
+        { "value": "Incremental pulse inputs: 100 kHz × 2 counters, 10 kHz × 4 counters (N30/40/60: 100 kHz × 3, 10 kHz × 3)", "label_en": "High-speed counters", "label_th": "High-speed counter" },
+        { "value": "CP2E-S: 1 Hz to 100 kHz × 2 outputs; CP2E-N14/20: 2 outputs; CP2E-N30/40/60: 4 outputs; CP2E-E: none (transistor-output models only)", "label_en": "Pulse outputs", "label_th": "พัลส์เอาต์พุต" },
+        { "value": "CP2E-N14/20: 2 axes max.; CP2E-N30/40/60: 4 axes max.", "label_en": "Linear interpolation", "label_th": "Linear interpolation" }
+      ]
+    },
+    {
+      "title_en": "Communication",
+      "title_th": "การสื่อสาร",
+      "rows": [
+        { "value": "CP2E-N14/20: 1 port; CP2E-N30/40/60: 2 ports (switching hub built in); 100BASE-TX/10BASE-T", "label_en": "Built-in Ethernet", "label_th": "Ethernet ในตัว" },
+        { "value": "FINS, Socket, SNTP, DNS (Client)", "label_en": "Ethernet applications", "label_th": "แอปพลิเคชันบน Ethernet" },
+        { "value": "CP2E-E: RS-232C; CP2E-S: RS-232C, RS-485 (not isolated)", "label_en": "Built-in serial ports", "label_th": "พอร์ตอนุกรมในตัว" },
+        { "value": "CP2E-N14/20: 1 Option Board (2 ports max.); CP2E-N30/40/60: 2 Option Boards (3 ports max.)", "label_en": "Serial Option Boards (CP2E-N)", "label_th": "Option Board อนุกรม (CP2E-N)" },
+        { "value": "Host Link, 1:N NT Link, No-protocol, Serial PLC Links, Modbus-RTU Easy Master, Modbus-RTU Slave", "label_en": "Serial protocols", "label_th": "โปรโตคอลอนุกรม" },
+        { "value": "CP2E-E/S: USB 2.0 B-type; CP2E-N: none", "label_en": "Peripheral USB port", "label_th": "พอร์ต USB" }
+      ]
+    },
+    {
+      "title_en": "General",
+      "title_th": "ทั่วไป",
+      "rows": [
+        { "value": "100 to 240 VAC 50/60 Hz or 24 VDC", "label_en": "Power supply voltage", "label_th": "แรงดันไฟเลี้ยง" },
+        { "value": "-20 to 60 °C", "label_en": "Ambient operating temperature", "label_th": "อุณหภูมิใช้งาน" },
+        { "value": "10% to 90%", "label_en": "Ambient humidity", "label_th": "ความชื้นใช้งาน" },
+        { "value": "-20 to 75 °C (excluding battery)", "label_en": "Ambient storage temperature", "label_th": "อุณหภูมิจัดเก็บ" },
+        { "value": "90 × 80 × 86 mm (14/20 points) to 90 × 80 × 195 mm (60 points)", "label_en": "Dimensions (H × D × W)", "label_th": "ขนาด (สูง × ลึก × กว้าง)" },
+        { "value": "Conforms to EC Directives, KC and UL", "label_en": "Applicable standards", "label_th": "มาตรฐาน" }
+      ]
+    }
+  ],
+  "applications_en": "Packaging machines\nPick and place\nAssembling lines and semiautomatic assembling machines\nSmall extrusion machines\nMulti-level parking\nWaste disposal equipment\nGrain storage facilities",
+  "applications_th": "เครื่องบรรจุภัณฑ์\nเครื่องหยิบและวาง (Pick and Place)\nสายการประกอบและเครื่องประกอบกึ่งอัตโนมัติ\nเครื่องอัดรีดขนาดเล็ก\nอาคารจอดรถหลายชั้น\nอุปกรณ์กำจัดขยะ\nสถานที่เก็บรักษาเมล็ดพืช",
+  "application_items": [
+    { "image": "", "title_en": "Packaging machines", "title_th": "เครื่องบรรจุภัณฑ์" },
+    { "image": "", "title_en": "Pick and place", "title_th": "เครื่องหยิบและวาง (Pick and Place)" },
+    { "image": "", "title_en": "Assembling lines and semiautomatic assembling machines", "title_th": "สายการประกอบและเครื่องประกอบกึ่งอัตโนมัติ" },
+    { "image": "", "title_en": "Small extrusion machines", "title_th": "เครื่องอัดรีดขนาดเล็ก" },
+    { "image": "", "title_en": "Multi-level parking", "title_th": "อาคารจอดรถหลายชั้น" },
+    { "image": "", "title_en": "Waste disposal equipment", "title_th": "อุปกรณ์กำจัดขยะ" },
+    { "image": "", "title_en": "Grain storage facilities", "title_th": "สถานที่เก็บรักษาเมล็ดพืช" }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/p145_cp2e_datasheet_en.pdf",
+  "model_prefixes": "CP2E-",
+  "sources": [
+    { "label": "CP2E Programmable Controller Datasheet (Cat. No. P145-E1-07)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/p145_cp2e_datasheet_en.pdf" },
+    { "label": "CP2E Brochure (Cat. No. P144-E1-02)", "url": "https://files.omron.eu/downloads/latest/brochure/en/p144_cp2e_brochure_en.pdf?v=1734935642" }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "success",
+    "source_files": [
+      { "file": "p145_cp2e_datasheet_en.pdf", "revision": "P145-E1-07 1126 (0919), CSM_2_8", "url": "https://files.omron.eu/downloads/latest/datasheet/en/p145_cp2e_datasheet_en.pdf", "pages_used": "1, 10-14, 15 (Ethernet), 43 (CP1E comparison)" },
+      { "file": "p144_cp2e_brochure_en.pdf", "revision": "P144-E1-02 1224 (0919)", "url": "https://files.omron.eu/downloads/latest/brochure/en/p144_cp2e_brochure_en.pdf?v=1734935642", "pages_used": "2-11" }
+    ],
+    "discovery_note": "PDF links found via Omron EU product page https://industrial.omron.eu/en/products/cp2e (used only to locate files.omron.eu links, not as a data source). https://www.ia.omron.com product pages return 403 to scripts.",
+    "empty_fields": [
+      "highlights[].image",
+      "application_items[].image"
+    ],
+    "inferred": [
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from datasheet p.1 features and p.10-14 general/performance specs and brochure lineup p.8." },
+      { "field": "tagline_th", "text": "Micro PLC สำหรับเก็บข้อมูลและสื่อสารระหว่างเครื่องจักร (Machine to Machine)", "why": "Translation of datasheet subtitle 'Micro PLC designed to support data collection and Machine to Machine communication'." },
+      { "field": "highlights", "text": "Titles and bodies", "why": "Condensed from datasheet features list p.1 and brochure p.4-7; grouping and wording by editor." },
+      { "field": "highlights 'Function blocks' body", "text": "Omron function blocks for positioning, Ethernet send/receive, Modbus-RTU master and PID with autotuning", "why": "Collected from FB callouts in brochure p.3-7 (downloadable from www.ia.omron.com/cp_fb)." },
+      { "field": "key_specs '180'", "text": "Max. I/O points 180", "why": "Datasheet p.11: CP2E-@60D@-@: 180 (60 built in, 40 x 3 expansion); largest value chosen as series max." },
+      { "field": "spec_groups 'High-speed counters'", "text": "Incremental pulse input counts only", "why": "Simplified from datasheet p.11 table (up/down, pulse+direction and differential phase modes omitted). Column layout garbled in text extraction; E/S column vs N14/20 vs N30/40/60 split read from table order." },
+      { "field": "spec_groups 'Pulse outputs' for CP2E-N", "text": "CP2E-N14/20: 2 outputs; N30/40/60: 4 outputs (1 Hz to 100 kHz)", "why": "Datasheet p.12; brochure p.8 describes CP2E-N14/20 as 2-axis and N30/40/60 as 4-axis positioning." },
+      { "field": "spec_groups 'Peripheral USB port'", "text": "CP2E-N: none", "why": "Datasheet p.12 table shows USB 'Conforming to USB 2.0 B-type' spanning E/S columns and 'None' in N column; brochure p.8 lineup icons show 'USB port' for N type too (likely greyed-out icon). Check against PDF." },
+      { "field": "spec_groups 'Built-in serial ports'", "text": "CP2E-E: RS-232C; CP2E-S: RS-232C, RS-485", "why": "Datasheet p.12 and brochure p.8 (CP2E-E: 1 x RS-232C port; CP2E-S: 1 x RS-232C + 1 x RS-485)." },
+      { "field": "spec_groups 'Dimensions'", "text": "Range 86 to 195 mm width", "why": "Condensed from datasheet p.10 per-size dimensions (30 pt: 130 mm, 40 pt: 150 mm widths omitted)." },
+      { "field": "spec_groups symbols", "text": "°C, ×, µs", "why": "Restored from latin1 PDF text extraction." },
+      { "field": "spec_groups grouping and labels", "text": "Group titles CPU and memory / I/O / Communication / General", "why": "Grouping chosen by editor." },
+      { "field": "applications_en / application_items", "text": "Seven application items", "why": "Taken from application examples in brochure p.5-7 (packaging machine, pick and place, assembling lines, semiautomatic assembling machines, small extrusion machine, multi-level parking, waste disposal equipment, grain storage facility)." }
+    ],
+    "needs_manual_download": [],
+    "variants": {
+      "included": "CP2E-N14/20/30/40/60 DR-A, DT-A, DR-D, DT-D, DT1-D; CP2E-S30/40/60 DR-A, DT-D, DT1-D; CP2E-E14/20/30/40/60 DR-A (datasheet P145-E1-07 and brochure P144-E1-02). All start with 'CP2E-'.",
+      "excluded": "Optional products CP2W-BAT02, CP2W-CIFD1/2/3, CP1W-* Option Boards and Expansion Units, CXONE-* software have other prefixes and are not matched.",
+      "discontinued": "No CP2E model is documented as discontinued in the sources used.",
+      "note": "Not every CP2E model has Ethernet: only CP2E-N has built-in Ethernet; CP2E-S and CP2E-E do not. Datasheet text also contains typos 'CP2E-30DT-D/40DT-D/60DT-D' (missing type letter), ignored."
+    }
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "name": "NYP Series",
+  "slug": "nyp-series",
+  "tagline": "NY-series Industrial Panel PC: works great, looks great. Powerful, tough and future-proof PC technology with an industrial multi-touch display.",
+  "tagline_th": "Industrial Panel PC ตระกูล NY ใช้งานดี ดูดี ด้วยเทคโนโลยี PC ที่แรง ทนทาน พร้อมสำหรับอนาคต พร้อมจอสัมผัสแบบ multi-touch เกรดอุตสาหกรรม",
+  "description": "The NYP is Omron's NY-series Industrial Panel PC. It lets operators and maintenance engineers interact more effectively with the machine, using powerful, tough and future-proof PC technology for visualization, data handling, measuring and controlling. The PC part has no internal cables and a simplified thermal design, and uses industrial Intel CPUs with long availability (100% operation, minimal 10 years): Atom x5-E3940 and x6425RE, Celeron 3965U and Core i3/i5/i7, with fanless (passive) or fan-cooled models and 2 to 64 GB memory. The front is a 12.1 inch or 15.4 inch (1,280 × 800 pixels) or 18.5 inch (1,920 × 1,080 pixels) TFT LCD with a projected capacitive multi-touch screen (up to 5 simultaneous touches) that detects water and palms and can be used with gloves, rated IP65 at the front for panel mounting. Every model has three Ethernet ports, four USB ports, a watchdog and TPM, and runs on 24 VDC. One optional interface can be selected per system: RS-232C, DVI-D, DisplayPort++, NY Monitor Link (monitor up to 100 m over an Ethernet cable) or GigE LAN, and models with a PCIe slot take a standard-height, half-length card. Windows 10 IoT Enterprise LTSB/LTSC or Windows 11 IoT Enterprise 2024 LTSC (64 bit) is pre-installed, together with Omron's Industrial PC support utilities.",
+  "description_th": "NYP คือ Industrial Panel PC ตระกูล NY ของ Omron ช่วยให้ผู้ควบคุมเครื่องและวิศวกรซ่อมบำรุงทำงานกับเครื่องจักรได้มีประสิทธิภาพมากขึ้น ด้วยเทคโนโลยี PC ที่แรง ทนทาน และพร้อมสำหรับอนาคต สำหรับงานแสดงผล จัดการข้อมูล วัดค่า และควบคุม ส่วน PC ไม่มีสายเคเบิลภายใน ใช้การระบายความร้อนแบบเรียบง่าย และใช้ CPU Intel เกรดอุตสาหกรรมที่มีจำหน่ายยาวนาน (ทำงาน 100% ได้อย่างน้อย 10 ปี) ได้แก่ Atom x5-E3940 และ x6425RE, Celeron 3965U และ Core i3/i5/i7 มีทั้งรุ่นไม่มีพัดลม (passive cooling) และรุ่นมีพัดลม หน่วยความจำ 2 ถึง 64 GB ด้านหน้าเป็นจอ TFT LCD ขนาด 12.1 นิ้วหรือ 15.4 นิ้ว (1,280 × 800 pixels) หรือ 18.5 นิ้ว (1,920 × 1,080 pixels) พร้อมจอสัมผัสแบบ projected capacitive multi-touch (สัมผัสพร้อมกันได้สูงสุด 5 จุด) ที่ตรวจจับน้ำและฝ่ามือได้ และใช้งานขณะสวมถุงมือได้ ด้านหน้ากันน้ำกันฝุ่นระดับ IP65 สำหรับติดตั้งบนหน้าตู้ ทุกรุ่นมีพอร์ต Ethernet 3 พอร์ต พอร์ต USB 4 พอร์ต มี watchdog และ TPM และใช้ไฟ 24 VDC เลือกพอร์ตเสริมได้ 1 แบบต่อระบบ ได้แก่ RS-232C, DVI-D, DisplayPort++, NY Monitor Link (ต่อจอได้ไกลถึง 100 m ด้วยสาย Ethernet) หรือ GigE LAN รุ่นที่มีช่อง PCIe ใส่การ์ดแบบ standard height ยาวครึ่งความยาว (half length) ได้ ติดตั้ง Windows 10 IoT Enterprise LTSB/LTSC หรือ Windows 11 IoT Enterprise 2024 LTSC (64 bit) มาให้ พร้อมยูทิลิตีสำหรับ Industrial PC ของ Omron",
+  "key_specs": [
+    { "value": "12.1, 15.4, 18.5 inch", "label_en": "Display size", "label_th": "ขนาดจอ" },
+    { "value": "Projected capacitive, up to 5 touches", "label_en": "Touchscreen", "label_th": "จอสัมผัส" },
+    { "value": "Atom x5-E3940 to Core i7-1185GRE", "label_en": "CPU range (Intel, industrial grade)", "label_th": "CPU ที่เลือกได้ (Intel เกรดอุตสาหกรรม)" },
+    { "value": "IP65 (front)", "label_en": "Degree of protection", "label_th": "ระดับการป้องกัน" }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Built for uptime",
+      "title_th": "ออกแบบให้เครื่องหยุดน้อยที่สุด",
+      "body_en": "No internal cables in the PC part and a unique simplified thermal design cut faults and downtime. Fanless models have no moving parts, and storage devices and the PCIe card are added or changed quickly and simply.",
+      "body_th": "ส่วน PC ไม่มีสายเคเบิลภายใน และใช้การระบายความร้อนแบบเรียบง่าย ช่วยลดจุดเสียและเวลาที่เครื่องหยุด รุ่นไม่มีพัดลมไม่มีชิ้นส่วนเคลื่อนไหว และเพิ่มหรือเปลี่ยนอุปกรณ์เก็บข้อมูลและการ์ด PCIe ได้รวดเร็วและง่าย"
+    },
+    {
+      "image": "",
+      "title_en": "Industrial multi-touch display",
+      "title_th": "จอสัมผัส multi-touch เกรดอุตสาหกรรม",
+      "body_en": "12.1, 15.4 and 18.5 inch anti-glare TFT LCDs with a projected capacitive touchscreen for up to 5 simultaneous touches. False touch detection ignores water and palms, the operator can wear gloves, and the front is rated IP65.",
+      "body_th": "จอ TFT LCD ขนาด 12.1, 15.4 และ 18.5 นิ้ว ผิวป้องกันแสงสะท้อน พร้อมจอสัมผัสแบบ projected capacitive สัมผัสพร้อมกันได้สูงสุด 5 จุด ตรวจจับการสัมผัสผิดพลาดจากน้ำและฝ่ามือได้ ผู้ใช้สวมถุงมือใช้งานได้ และด้านหน้ากันน้ำกันฝุ่นระดับ IP65"
+    },
+    {
+      "image": "",
+      "title_en": "Industrial CPUs, fanless or fan-cooled",
+      "title_th": "CPU เกรดอุตสาหกรรม เลือกได้ทั้งแบบไม่มีพัดลมและมีพัดลม",
+      "body_en": "Choose from Intel Atom, Celeron and Core i3/i5/i7 processors with long availability, rated for 100% operation for a minimum of 10 years. Fan-cooled models use a replaceable Fan Unit (NY000-AF00).",
+      "body_th": "เลือก CPU Intel ได้ตั้งแต่ Atom, Celeron ถึง Core i3/i5/i7 ที่มีจำหน่ายยาวนาน รองรับการทำงาน 100% อย่างน้อย 10 ปี รุ่นที่มีพัดลมใช้ Fan Unit แบบเปลี่ยนได้ (NY000-AF00)"
+    },
+    {
+      "image": "",
+      "title_en": "Connectivity and NY Monitor Link",
+      "title_th": "เชื่อมต่อได้หลากหลาย และ NY Monitor Link",
+      "body_en": "Three Ethernet ports and four USB ports come standard. Add one optional interface per system: RS-232C, DVI-D, DisplayPort++, GigE LAN or NY Monitor Link, which connects an Industrial Monitor up to 100 m away over an S/FTP Cat.6A cable.",
+      "body_th": "มีพอร์ต Ethernet 3 พอร์ตและ USB 4 พอร์ตมาให้ เพิ่มพอร์ตเสริมได้ 1 แบบต่อระบบ ได้แก่ RS-232C, DVI-D, DisplayPort++, GigE LAN หรือ NY Monitor Link ที่ต่อ Industrial Monitor ได้ไกลถึง 100 m ผ่านสาย S/FTP Cat.6A"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Models",
+      "title_th": "รุ่น",
+      "rows": [
+        { "value": "NYP65-40620: Core i5-1145GRE (fanless), 16 GB, 256 GB CFast 3DTLC, no option; NYP65-30616: 8 GB, 128 GB CFast 3DTLC, NY Monitor Link; NYP13-40620: Core i3-1115GRE, 16 GB, 256 GB CFast 3DTLC, no option; NYP13-30616: 8 GB, 128 GB CFast 3DTLC, NY Monitor Link; NYP3A-40626: Atom x6425RE, 16 GB, 256 GB CFast 3DTLC, NY Monitor Link; NYP3A-30616: 8 GB, 128 GB CFast 3DTLC, NY Monitor Link (all -12WC1000, Windows 11 IoT Enterprise 2024 LTSC)", "label_en": "12.1 inch recommended models", "label_th": "รุ่นแนะนำ จอ 12.1 นิ้ว" },
+        { "value": "NYP65-40626: Core i5-1145GRE (fanless), 16 GB, 256 GB CFast 3DTLC, NY Monitor Link; NYP65-30610: 8 GB, 128 GB CFast 3DTLC, no option; NYP13-40626: Core i3-1115GRE, 16 GB, 256 GB CFast 3DTLC, NY Monitor Link; NYP13-30610: 8 GB, 128 GB CFast 3DTLC, no option; NYP3A-40626: Atom x6425RE, 16 GB, 256 GB CFast 3DTLC, NY Monitor Link; NYP3A-30610: 8 GB, 128 GB CFast 3DTLC, no option (all -15WC1000, Windows 11 IoT Enterprise 2024 LTSC)", "label_en": "15.4 inch recommended models", "label_th": "รุ่นแนะนำ จอ 15.4 นิ้ว" },
+        { "value": "NYP37-60620: Core i7-1185GRE, 64 GB, 256 GB CFast 3DTLC, no option; NYP37-40610: 16 GB, 128 GB CFast 3DTLC, no option; NYP65-40626: Core i5-1145GRE (fanless), 16 GB, 256 GB CFast 3DTLC, NY Monitor Link; NYP65-30610: 8 GB, 128 GB CFast 3DTLC, no option; NYP13-40626: Core i3-1115GRE, 16 GB, 256 GB CFast 3DTLC, NY Monitor Link; NYP13-30610: 8 GB, 128 GB CFast 3DTLC, no option (all -19WC1000, Windows 11 IoT Enterprise 2024 LTSC)", "label_en": "18.5 inch recommended models", "label_th": "รุ่นแนะนำ จอ 18.5 นิ้ว" },
+        { "value": "NYP55 (Core i5-1145GRE, fan), NYP27 (Core i7-7820EQ), NYP35 (Core i5-7300U), NYP2C (Celeron 3965U), NYP2A (Atom x5-E3940); configured by model number, no recommended model in the 2026 datasheet", "label_en": "Other processor codes", "label_th": "รหัส CPU อื่น" },
+        { "value": "NYP □□-□□□□□-□□□□□□□: processor, main memory, expansion slot, operating system, storage and optional interface codes, then display size (12, 15, 19), display ratio (W: wide), touchscreen (C: projected capacitive), frame type (1: panel mounted), material/finish (0: aluminum, black paint; 1: aluminum, nickel plating, 18.5 inch only, not with Windows 11), built-in options and logo; not all combinations are available", "label_en": "Model number structure", "label_th": "โครงสร้างรหัสรุ่น" }
+      ]
+    },
+    {
+      "title_en": "Display and touchscreen",
+      "title_th": "จอแสดงผลและจอสัมผัส",
+      "rows": [
+        { "value": "TFT LCD, 12.1, 15.4 or 18.5 inches, anti-glare treatment, surface hardness Mohs 5 to 6", "label_en": "Display", "label_th": "จอแสดงผล" },
+        { "value": "12.1 / 15.4 inch: 1,280 × 800 pixels at 60 Hz; 18.5 inch: 1,920 × 1,080 pixels at 60 Hz; 16,770,000 colors", "label_en": "Resolution / colors", "label_th": "ความละเอียด / จำนวนสี" },
+        { "value": "12.1 inch: 261 × 163 mm; 15.4 inch: 331 × 207 mm; 18.5 inch: 409 × 230 mm (horizontal × vertical)", "label_en": "Effective display area", "label_th": "พื้นที่แสดงผล" },
+        { "value": "12.1 / 15.4 inch: 60° left, right, top and bottom; 18.5 inch: 89° left, right, top and bottom", "label_en": "View angles", "label_th": "มุมมอง" },
+        { "value": "12.1 inch: 1,500 cd/m²; 15.4 inch: 400 cd/m²; 18.5 inch: 500 cd/m²; 200 brightness levels", "label_en": "Typical LCD brightness (initial)", "label_th": "ความสว่างจอ (เริ่มต้น)" },
+        { "value": "50,000 hours min. (until brightness is reduced by half at room temperature and humidity)", "label_en": "Backlight life", "label_th": "อายุจอ" },
+        { "value": "Projected capacitive, up to 5 simultaneous touches, touch accuracy 1.5% (4 to 5 mm); water detection, palm rejection, gloves", "label_en": "Touchscreen", "label_th": "จอสัมผัส" },
+        { "value": "50,000,000 operations min.", "label_en": "Touch life", "label_th": "อายุการสัมผัส" }
+      ]
+    },
+    {
+      "title_en": "CPU and memory",
+      "title_th": "CPU และหน่วยความจำ",
+      "rows": [
+        { "value": "NYP37: Core i7-1185GRE (4 / 8, 1.8 GHz, turbo 4.4 GHz, 12 MB); NYP55/NYP65: Core i5-1145GRE (4 / 8, 1.5 GHz, turbo 4.1 GHz, 8 MB); NYP13: Core i3-1115GRE (2 / 4, 2.2 GHz, turbo 3.9 GHz, 6 MB); NYP3A: Atom x6425RE (4 / 4, 1.9 GHz, 1.5 MB)", "label_en": "11th generation CPUs (cores / threads, base, turbo, cache)", "label_th": "CPU Gen 11 (คอร์ / เธรด, ความถี่, เทอร์โบ, แคช)" },
+        { "value": "NYP27: Core i7-7820EQ (4 / 8, 3.0 GHz, turbo 3.7 GHz, 8 MB); NYP35: Core i5-7300U (2 / 4, 2.6 GHz, turbo 3.5 GHz, 3 MB); NYP2C: Celeron 3965U (2 / 2, 2.2 GHz, 2 MB); NYP2A: Atom x5-E3940 (4 / 4, 1.6 GHz, turbo 1.8 GHz, 2 MB)", "label_en": "7th generation / Atom CPUs", "label_th": "CPU Gen 7 / Atom" },
+        { "value": "Industrial (100% operation minimal 10yr)", "label_en": "Intel CPU category", "label_th": "เกรด CPU" },
+        { "value": "Active cooling (fan): NYP37, NYP55, NYP27; passive cooling (fanless): NYP65, NYP13, NYP3A, NYP35, NYP2C, NYP2A", "label_en": "Cooling", "label_th": "การระบายความร้อน" },
+        { "value": "NYP37/55/65/13: 8, 16, 32 or 64 GB DDR4 SO-DIMM 3200 MT/s; NYP3A: 4, 8, 16 or 32 GB; NYP27: 8, 16 or 32 GB DDR4; NYP35: 8 or 16 GB; NYP2C: 4 or 8 GB; NYP2A: 2, 4 or 8 GB DDR3L (non-ECC)", "label_en": "Main memory", "label_th": "หน่วยความจำหลัก" },
+        { "value": "11th generation: Intel Iris Xe or UHD Graphics, up to four independent screens; 7th generation: Intel HD Graphics 630/620/610, up to two independent screens; NYP2A: Intel HD Graphics 500", "label_en": "Graphics", "label_th": "กราฟิก" },
+        { "value": "Yes", "label_en": "Watchdog / TPM", "label_th": "Watchdog / TPM" }
+      ]
+    },
+    {
+      "title_en": "Storage and operating system",
+      "title_th": "หน่วยเก็บข้อมูลและระบบปฏิบัติการ",
+      "rows": [
+        { "value": "PCIe-slot models: 2 drive bays, 2.5 inch SSD (SLC, MLC or 3DTLC, up to 1 TB); models without PCIe slot: CFast slot (MLC or 3DTLC, up to 512 GB)", "label_en": "Drives", "label_th": "ไดรฟ์" },
+        { "value": "Windows 10 IoT Enterprise 2016 LTSB, 2019 LTSC or 2021 LTSC, Windows 11 IoT Enterprise 2024 LTSC (64 bit), depending on CPU; also available without operating system", "label_en": "Operating system", "label_th": "ระบบปฏิบัติการ" },
+        { "value": "Industrial PC Support Utility, Tray Utility, System API, Industrial Monitor Utility, Monitor Brightness Utility, Monitor API, Rescue Disk Creator", "label_en": "Pre-installed software", "label_th": "ซอฟต์แวร์ที่ติดตั้งมา" },
+        { "value": "7th generation / Atom models only (11th generation models have no SD Memory Card slot)", "label_en": "SD Memory Card slot", "label_th": "ช่อง SD Memory Card" }
+      ]
+    },
+    {
+      "title_en": "Interfaces",
+      "title_th": "พอร์ตเชื่อมต่อ",
+      "rows": [
+        { "value": "3 ports; 11th generation: 10BASE-T, 100BASE-TX, 1000BASE-T or 2500BASE-T; 7th generation / NYP2A: 10BASE-T, 100BASE-TX or 1000BASE-T; 100 m", "label_en": "Ethernet", "label_th": "Ethernet" },
+        { "value": "11th generation: 4 × USB 3.0 Type-A (900 mA, 3 m); 7th generation / NYP2A: 2 × USB 3.0 (900 mA, 3 m) and 2 × USB 2.0 (500 mA, 5 m)", "label_en": "USB", "label_th": "USB" },
+        { "value": "11th generation: DisplayPort++, up to 4,096 × 2,304 at 60 Hz, 3 m; 7th generation / NYP2A: DVI-I (digital only), up to 1,920 × 1,200 pixels at 60 Hz", "label_en": "Video output", "label_th": "พอร์ตภาพ" },
+        { "value": "One per system: RS-232C (D-Sub 9-pin, non-isolated), DVI-D, DisplayPort++, NY Monitor Link (1,280 × 800 pixels at 60 Hz, RJ45, S/FTP Cat.6A 100 m, USB data 280 Mbps max.) or GigE LAN", "label_en": "Optional interface", "label_th": "พอร์ตเสริม" },
+        { "value": "11th generation (NYP65/NYP13 with slot): X4 (4 lanes) up to Gen 3; NYP35/NYP2C with slot: X2 (2 lanes) up to Gen 3; standard height 4.20 inches (106.7 mm), half length 6.6 inches (167.65 mm); low profile cards not supported", "label_en": "PCIe card slot", "label_th": "ช่อง PCIe" },
+        { "value": "2 inputs (Power ON/OFF input and UPS mode input), 1 output (power status output)", "label_en": "I/O connector (UPS)", "label_th": "I/O connector (UPS)" },
+        { "value": "PWR, ERR, HDD, RUN", "label_en": "LED indicators", "label_th": "ไฟแสดงสถานะ" }
+      ]
+    },
+    {
+      "title_en": "Electrical specifications",
+      "title_th": "ข้อมูลทางไฟฟ้า",
+      "rows": [
+        { "value": "24 VDC, non-isolated (allowable range 20.4 to 28.8 VDC)", "label_en": "Power supply voltage", "label_th": "แรงดันไฟเลี้ยง" },
+        { "value": "At 24 VDC: 12 A / 6 ms max. for cold start at room temperature", "label_en": "Inrush current", "label_th": "กระแสกระชาก" },
+        { "value": "NYP27: 240 W; NYP35, NYP2C, NYP2A and 11th generation models: 120 W", "label_en": "Min. power supply / UPS", "label_th": "แหล่งจ่ายไฟ / UPS ขั้นต่ำ" },
+        { "value": "IEC 61131-2: Zone B", "label_en": "EMC immunity level", "label_th": "ระดับ EMC immunity" },
+        { "value": "CJ1W-BAT01, 5 years at 25°C (fanless 7th generation / Atom x5 models: non-replaceable, 10 years at 40°C)", "label_en": "RTC battery", "label_th": "แบตเตอรี่ RTC" },
+        { "value": "NY000-AF00, 70,000 hours of continuous operation at 40°C (fan-cooled models)", "label_en": "Fan unit", "label_th": "Fan unit" }
+      ]
+    },
+    {
+      "title_en": "General specifications",
+      "title_th": "ข้อมูลทั่วไป",
+      "rows": [
+        { "value": "0 to 55°C (depends on product type, CPU, mounting orientation and storage device)", "label_en": "Ambient operating temperature", "label_th": "อุณหภูมิใช้งาน" },
+        { "value": "-20 to 70°C", "label_en": "Ambient storage temperature", "label_th": "อุณหภูมิเก็บรักษา" },
+        { "value": "10% to 90% (no condensation)", "label_en": "Ambient operating humidity", "label_th": "ความชื้นใช้งาน" },
+        { "value": "2,000 m max.", "label_en": "Altitude", "label_th": "ความสูงจากระดับน้ำทะเล" },
+        { "value": "Conforms to IEC 60068-2-6 (SSD only: 5 to 8.4 Hz, 3.5 mm single amplitude; 8.4 to 150 Hz, 9.8 m/s²)", "label_en": "Vibration resistance", "label_th": "ทนการสั่นสะเทือน" },
+        { "value": "Conforms to IEC 60068-2-27, 147 m/s², 3 times in each X, Y and Z direction", "label_en": "Shock resistance", "label_th": "ทนแรงกระแทก" },
+        { "value": "Front of monitor: IP65", "label_en": "Degree of protection", "label_th": "ระดับการป้องกัน" },
+        { "value": "Panel mounting; VESA mount brackets NY000-AB06 to NY000-AB11, handle NY000-AB12", "label_en": "Installation", "label_th": "การติดตั้ง" },
+        { "value": "12.1 inch: 314 × 216 mm; 15.4 inch: 383 × 259 mm; 18.5 inch: 463 × 285 mm (+1/-0 mm); panel thickness 1.6 to 6.0 mm", "label_en": "Panel cutout (W × H)", "label_th": "ขนาดช่องเจาะหน้าตู้ (กว้าง × สูง)" },
+        { "value": "12.1 inch: 332 × 234 mm; 15.4 inch: 401 × 277 mm; 18.5 inch: 482 × 304 mm; depth 105 mm (fanless with PCIe slot), 88 mm (fan-cooled) or 73 mm (fanless without PCIe slot)", "label_en": "Dimensions (W × H, depth)", "label_th": "ขนาด (กว้าง × สูง, ลึก)" },
+        { "value": "12.1 inch: 5.6 / 5.1 / 4.7 kg; 15.4 inch: 6.6 / 6.0 / 5.6 kg; 18.5 inch: 7.0 (fan-cooled) / 6.6 kg (fanless) (fanless with PCIe slot / fan-cooled / fanless without PCIe slot)", "label_en": "Weight", "label_th": "น้ำหนัก" },
+        { "value": "EU EMC Directive 2014/30/EU (EN 61131-2), RoHS, KC, RCM, cULus", "label_en": "Standards", "label_th": "มาตรฐาน" }
+      ]
+    },
+    {
+      "title_en": "Accessories",
+      "title_th": "อุปกรณ์เสริม",
+      "rows": [
+        { "value": "NY000-AB06 to NY000-AB11 (VESA mount, per display size and model), NY000-AB12 (handle for AB06 to AB11)", "label_en": "Mounting brackets", "label_th": "ขายึด" },
+        { "value": "SSD NY000-AS□□ (32 GB to 2 TB); CFast NY000-AT□□ (64 to 512 GB)", "label_en": "Storage devices", "label_th": "อุปกรณ์เก็บข้อมูล" },
+        { "value": "HMC-SD292 (2 GB), HMC-SD492 (4 GB), HMC-SD1A2 (16 GB)", "label_en": "SD memory cards", "label_th": "SD memory card" },
+        { "value": "FZ-MEM2G (2 GB), FZ-MEM16G (16 GB)", "label_en": "USB flash drives", "label_th": "USB flash drive" },
+        { "value": "NY000-AC00 2M (2 m), NY000-AC00 5M-V1 (5 m)", "label_en": "DVI cables", "label_th": "สาย DVI" },
+        { "value": "NY000-LOGO (customer logo, 50 × 8 mm)", "label_en": "Logo customization", "label_th": "ใส่โลโก้ลูกค้า" },
+        { "value": "S8VK power supplies; S8BA UPS with S8BW-C02 communication cable; NA-RT Soft-NA licenses", "label_en": "Related products", "label_th": "สินค้าที่ใช้ร่วมกัน" },
+        { "value": "CJ1W-BAT01 battery, NY000-AF00 fan unit, NY000-AK00 accessory kit, NY000-AK01 power connectors (10 pcs)", "label_en": "Spare parts", "label_th": "อะไหล่" }
+      ]
+    }
+  ],
+  "applications_en": "Visualization (SCADA, HMI with Soft-NA)\nData handling (MES/ERP connection)\nMeasuring\nMachine control",
+  "applications_th": "งานแสดงผล (SCADA, HMI ด้วย Soft-NA)\nงานจัดการข้อมูล (เชื่อมต่อ MES/ERP)\nงานวัดค่า\nงานควบคุมเครื่องจักร",
+  "application_items": [
+    { "image": "", "title_en": "Visualization (SCADA, HMI with Soft-NA)", "title_th": "งานแสดงผล (SCADA, HMI ด้วย Soft-NA)" },
+    { "image": "", "title_en": "Data handling (MES/ERP connection)", "title_th": "งานจัดการข้อมูล (เชื่อมต่อ MES/ERP)" },
+    { "image": "", "title_en": "Measuring", "title_th": "งานวัดค่า" },
+    { "image": "", "title_en": "Machine control", "title_th": "งานควบคุมเครื่องจักร" }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/nyp_industrial_panel_pc_datasheet_en.pdf",
+  "model_prefixes": "NYP27-, NYP37-, NYP35-, NYP55-, NYP65-, NYP13-, NYP2C-, NYP2A-, NYP3A-",
+  "sources": [
+    { "label": "NYP Industrial PC Platform NY-series Industrial Panel PC datasheet (CSM_NYP_DS_E_8_2, 2026.7)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/nyp_industrial_panel_pc_datasheet_en.pdf" }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      { "file": "nyp_industrial_panel_pc_datasheet_en.pdf", "revision": "CSM_NYP_DS_E_8_2 (2026.7)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/nyp_industrial_panel_pc_datasheet_en.pdf", "pages_used": "p.1 features; p.2 system configuration; p.3 model number structure; p.4 recommended models; p.5-6 accessories, spare parts; p.6-7 installed software, Soft-NA; p.8-10 performance specs; p.11 display specs; p.12-13 electrical specs; p.14 components and environmental specs; p.15 storage devices; p.16 dimensions; p.17 brackets; p.19 related manuals" }
+    ],
+    "empty_fields": [
+      "highlights[].image",
+      "application_items[].image",
+      "Max. power consumption per model: p.12-13 tables (three values per model for 12.1/15.4/18.5 inch) are too interleaved in text extraction to pair reliably; row left out",
+      "NYP1C and any NYP processor code not in E_8_2: no official older revision could be fetched (see needs_manual_download)",
+      "Item-code mapping not in any document read"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "Whole tagline", "why": "Built from E_8_2 p.1 ('Works great, looks great.', 'powerful, tough and future-proof PC technology') and features list.", "source": "nyp_industrial_panel_pc_datasheet_en.pdf p.1" },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from E_8_2 p.1, p.3, p.8-11, p.14.", "source": "nyp_industrial_panel_pc_datasheet_en.pdf p.1-14" },
+      { "field": "highlights", "text": "Four highlight texts", "why": "Paraphrased from E_8_2 p.1, p.6, p.11, p.14.", "source": "nyp_industrial_panel_pc_datasheet_en.pdf p.1, 6, 11, 14" },
+      { "field": "key_specs 'Atom x5-E3940 to Core i7-1185GRE'", "text": "CPU range", "why": "Editor's summary of the processor list on p.3.", "source": "nyp_industrial_panel_pc_datasheet_en.pdf p.3" },
+      { "field": "description '2 to 64 GB memory'", "text": "Memory range", "why": "From model legend (1: 2 GB ... 6: 64 GB) and per-CPU memory sizes p.8, p.10.", "source": "nyp_industrial_panel_pc_datasheet_en.pdf p.3, 8, 10" },
+      { "field": "spec_groups 'Models' recommended model rows", "text": "Model-to-spec pairing", "why": "Recommended-model table p.4 is misaligned in extraction (CPU, memory and interface columns do not line up with model numbers); each model's memory, storage and interface decoded from its model number with the p.3 legend.", "source": "nyp_industrial_panel_pc_datasheet_en.pdf p.3-4" },
+      { "field": "spec_groups 'Models' Other processor codes", "text": "no recommended model in the 2026 datasheet", "why": "p.4 recommended table lists only NYP65, NYP13, NYP3A and NYP37; NYP55/27/35/2C/2A appear in legend and spec tables only.", "source": "nyp_industrial_panel_pc_datasheet_en.pdf p.3-4, 8-10" },
+      { "field": "spec_groups CPU rows", "text": "Per-model cores/frequency/cache", "why": "Table columns offset in extraction (p.8, p.10); paired by column order. NYP55 base frequency shows 2.6 GHz in p.8 extraction while NYP65 (same i5-1145GRE) shows 1.5 GHz; 1.5 GHz used for both (see uncertain).", "source": "nyp_industrial_panel_pc_datasheet_en.pdf p.8, 10" },
+      { "field": "spec_groups 'Main memory'", "text": "NYP3A 4, 8, 16 or 32 GB", "why": "Read from right-most column of p.8 ('4, 8, 16, 32 GB'), misaligned in extraction.", "source": "nyp_industrial_panel_pc_datasheet_en.pdf p.8" },
+      { "field": "spec_groups 'Drives'", "text": "PCIe-slot vs CFast summary", "why": "Simplified from per-model drive tables p.8, p.10 and storage legend p.3.", "source": "nyp_industrial_panel_pc_datasheet_en.pdf p.3, 8, 10" },
+      { "field": "spec_groups 'USB' 11th generation 4 × USB 3.0", "text": "4 × USB 3.0", "why": "p.8 shows USB2.0 '-' and USB3.0 4 ports (extraction misaligned); p.12 'USB 18 W max. (4 x 900 mA at 5 V)' supports it.", "source": "nyp_industrial_panel_pc_datasheet_en.pdf p.8, 12" },
+      { "field": "spec_groups 'SD Memory Card slot'", "text": "7th generation / Atom models only", "why": "p.14 footnote: 11th generation CPU equipped with DisplayPort++ instead of DVI, but no SD Memory Card slot. NYP3A (Atom x6425RE) is grouped with 11th gen tables; treated as no SD slot is not stated, so label says 7th generation / Atom.", "source": "nyp_industrial_panel_pc_datasheet_en.pdf p.14" },
+      { "field": "spec_groups 'Min. power supply / UPS'", "text": "11th generation 120 W", "why": "p.12 table shows a single 120 W value spanning all 11th gen columns; p.13 NYP27 240 W, NYP35/2C/2A 120 W.", "source": "nyp_industrial_panel_pc_datasheet_en.pdf p.12-13" },
+      { "field": "spec_groups 'RTC battery'", "text": "fanless 7th generation / Atom x5 non-replaceable", "why": "p.11 battery row: NYP35/2C and NYP35/2C/2A columns 'Non replaceable battery, 10 years at 40°C', NYP27 CJ1W-BAT01.", "source": "nyp_industrial_panel_pc_datasheet_en.pdf p.11" },
+      { "field": "spec_groups 'Dimensions' / 'Weight'", "text": "Grouping by fan/PCIe", "why": "p.16 columns paired by order: 12.1/15.4 inch col 1 (NYP35/2C/65/13-□1, fanless with PCIe) 105 mm, col 2 (NYP27/37/55) 88 mm, col 3 (fanless without PCIe) 73 mm; 18.5 inch only two columns (fan 88 mm, fanless 73 mm). Group labels by editor.", "source": "nyp_industrial_panel_pc_datasheet_en.pdf p.16" },
+      { "field": "spec_groups symbols ×, °, ², □", "text": "Symbols", "why": "pdftotext dropped these characters; restored by editor. '@' wildcard written as '□'.", "source": "nyp_industrial_panel_pc_datasheet_en.pdf all pages" },
+      { "field": "applications_en / application_items", "text": "Four application lines", "why": "Derived from p.1 ('visualization, data-handling, measuring and controlling'), p.2 system configuration (SCADA, MES/ERP) and p.7 Soft-NA; same wording as nyb-series.json.", "source": "nyp_industrial_panel_pc_datasheet_en.pdf p.1, 2, 7" },
+      { "field": "model_prefixes format", "text": "Comma-separated", "why": "Task said 'newline-separated like NYB' but nyb-series.json uses comma + space; mirrored the actual NYB file.", "source": "nyb-series.json" },
+      { "field": "website_category", "text": "Industrial PC / Panel PC", "why": "Suggested by editor.", "source": "-" }
+    ],
+    "uncertain": [
+      { "item": "Recommended models CPU label", "detail": "p.4 CPU column names 'Intel Atom x5-E3940 Processor' next to NYP3A models, but the p.3 legend defines 3A as Atom x6425RE (2A is x5-E3940). Model numbers trusted, so NYP3A shown as Atom x6425RE." },
+      { "item": "Recommended model interface", "detail": "p.4 interface column order does not match model codes (e.g. 'NY Monitor Link' printed next to NYP13-40620, whose last digit 0 = no option). Interface taken from the model number." },
+      { "item": "LCD brightness 12.1 inch", "detail": "p.11 extraction reads '1,500 cd/m2' for 12.1 inch next to 400 cd/m2 (15.4) and 500 cd/m2 (18.5). Value written as extracted; possibly a layout artefact, check the PDF visually." },
+      { "item": "NYP55 base frequency", "detail": "p.8 extraction shows 2.6 GHz under NYP55 but NYP65 with the same Core i5-1145GRE shows 1.5 GHz; 1.5 GHz used." },
+      { "item": "Overvoltage category", "detail": "p.12 (11th gen): 'JIS B3502 and IEC 61131-2: Category II'; p.13 (7th gen): 'Meets IEC 61010-2-201: Category II'. Row left out." },
+      { "item": "Overlap with existing NY Series", "detail": "server/seeds/series/ny-series.json model_prefixes already include NYP27-, NYP37-, NYP35-, NYP55-, NYP65-, NYP13-, NYP2C-, NYP2A-, NYP3A-. Move them off NY Series (as done for NYB) before applying." },
+      { "item": "Expected prefixes NYP1C-, NYP2E-", "detail": "Not in the E_8_2 legend. NYP2E (Xeon) does not appear in any NYP document read. NYP1C reportedly existed in an older revision (Celeron 2980U per non-official copies, not used); not added." }
+    ],
+    "needs_manual_download": [
+      { "url": "https://www.fa.omron.co.jp/data_pdf/cat/nyp_ds_e_6_2_csm1054447.pdf", "reason": "403 Forbidden (older datasheet E_6_2, may list discontinued NYP1C models)" },
+      { "url": "https://www.ia.omron.com/data_pdf/cat/nyp_ds_e_8_2.pdf?id=3633", "reason": "403 Forbidden (same E_8_2 as files.omron.eu copy)" },
+      { "url": "https://www.fa.omron.co.jp/data_pdf/cat/industrial-pc-platform_p118-e1_7_1_csm1054452.pdf?id=3636", "reason": "403 Forbidden (Industrial PC Platform brochure P118-E1-07)" }
+    ],
+    "discontinued": [
+      { "model": "NYP1C (older processor code)", "detail": "Not in E_8_2; no official older revision could be fetched to confirm specs or status." },
+      { "model": "NY000-AS02", "detail": "E_8_2 p.6/p.15: orders no longer accepted as of November 30, 2018." },
+      { "model": "NY000-AH00/-AH01/-AH02 (HDD)", "detail": "E_8_2 p.15: orders accepted until the end of December 2025." }
+    ],
+    "variants": {
+      "included": "All NYP panel PCs by processor code in E_8_2: NYP27, NYP37, NYP35, NYP55, NYP65, NYP13, NYP2C, NYP2A, NYP3A; display sizes 12, 15, 19.",
+      "excluded": "NY532 (Industrial Panel PC controller, in NY Series), NYB (Box PC), NYM (Industrial Monitor), NY000- accessories, NA-RT Soft-NA licenses.",
+      "item_code_mapping": "None of the documents read map Omron item codes to model numbers."
+    },
+    "website_category": "Industrial PC > Panel PC (check existing categories; do not create new)"
+  }
+}

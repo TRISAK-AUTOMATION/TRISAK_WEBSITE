@@ -1,0 +1,205 @@
+{
+  "name": "NYB Series",
+  "slug": "nyb-series",
+  "tagline": "NY-series Industrial Box PC: powerful, tough and future-proof, for visualization, data handling, measuring and controlling.",
+  "tagline_th": "Industrial Box PC ตระกูล NY แรง ทนทาน พร้อมสำหรับอนาคต เหมาะกับงานแสดงผล จัดการข้อมูล วัดค่า และควบคุม",
+  "description": "The NYB is Omron's NY-series Industrial Box PC, designed to be powerful, reliable and scalable for visualization, data handling, measuring and controlling. It has no internal cables, a simplified thermal design and industrial Intel CPUs with long availability (100% operation, minimal 10 years). Processor options range from Intel Atom x5-E3940 and x6425RE, Celeron 3965U and Core i3/i5/i7 to Xeon W-11865MRE, with fanless (passive) or fan-cooled models, 2 to 96 GB DDR4 or DDR3L memory (ECC available on Xeon models), SSD or CFast storage and hardware RAID1 on selected models. Every model has three Ethernet ports, USB 3.0 and USB 2.0 ports, a watchdog and TPM, and runs on 24 VDC. One optional interface can be selected per system: RS-232C, DVI-D, DisplayPort++, NY Monitor Link (monitor up to 100 m over an Ethernet cable) or GigE LAN, and models with a PCIe slot take a standard-height, half-length card. Windows 10 IoT Enterprise LTSB/LTSC or Windows 11 IoT Enterprise 2024 LTSC (64 bit) is pre-installed, together with Omron's Industrial PC support utilities.",
+  "description_th": "NYB คือ Industrial Box PC ตระกูล NY ของ Omron ออกแบบให้แรง เชื่อถือได้ และขยายได้ สำหรับงานแสดงผล จัดการข้อมูล วัดค่า และควบคุม ภายในไม่มีสายเคเบิล ใช้การระบายความร้อนแบบเรียบง่าย และใช้ CPU Intel เกรดอุตสาหกรรมที่มีจำหน่ายยาวนาน (ทำงาน 100% ได้อย่างน้อย 10 ปี) มี CPU ให้เลือกตั้งแต่ Intel Atom x5-E3940 และ x6425RE, Celeron 3965U, Core i3/i5/i7 ไปจนถึง Xeon W-11865MRE ทั้งรุ่นไม่มีพัดลม (passive cooling) และรุ่นมีพัดลม หน่วยความจำ DDR4 หรือ DDR3L ตั้งแต่ 2 ถึง 96 GB (รุ่น Xeon เลือกแบบ ECC ได้) ใช้ SSD หรือ CFast และบางรุ่นรองรับ hardware RAID1 ทุกรุ่นมีพอร์ต Ethernet 3 พอร์ต พอร์ต USB 3.0 และ USB 2.0 มี watchdog และ TPM และใช้ไฟ 24 VDC เลือกพอร์ตเสริมได้ 1 แบบต่อระบบ ได้แก่ RS-232C, DVI-D, DisplayPort++, NY Monitor Link (ต่อจอได้ไกลถึง 100 m ด้วยสาย Ethernet) หรือ GigE LAN รุ่นที่มีช่อง PCIe ใส่การ์ดแบบ standard height ยาวครึ่งความยาว (half length) ได้ ติดตั้ง Windows 10 IoT Enterprise LTSB/LTSC หรือ Windows 11 IoT Enterprise 2024 LTSC (64 bit) มาให้ พร้อมยูทิลิตีสำหรับ Industrial PC ของ Omron",
+  "key_specs": [
+    { "value": "Atom x5-E3940 to Xeon W-11865MRE", "label_en": "CPU range (Intel, industrial grade)", "label_th": "CPU ที่เลือกได้ (Intel เกรดอุตสาหกรรม)" },
+    { "value": "Up to 96 GB", "label_en": "Max. main memory", "label_th": "หน่วยความจำหลักสูงสุด" },
+    { "value": "3 ports", "label_en": "Ethernet", "label_th": "พอร์ต Ethernet" },
+    { "value": "24 VDC", "label_en": "Power supply", "label_th": "แรงดันไฟเลี้ยง" }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Built for uptime",
+      "title_th": "ออกแบบให้เครื่องหยุดน้อยที่สุด",
+      "body_en": "No internal cables and a simplified thermal design cut faults and downtime. The HDD/SSD, fan, battery and PCIe card are all reached from the outside, without opening the electronics compartment, in a full metal housing.",
+      "body_th": "ภายในไม่มีสายเคเบิล และใช้การระบายความร้อนแบบเรียบง่าย ช่วยลดจุดเสียและเวลาที่เครื่องหยุด เปลี่ยน HDD/SSD พัดลม แบตเตอรี่ และการ์ด PCIe ได้จากภายนอกโดยไม่ต้องเปิดส่วนวงจร ตัวเครื่องเป็นโลหะทั้งหมด"
+    },
+    {
+      "image": "",
+      "title_en": "Industrial CPUs, fanless or fan-cooled",
+      "title_th": "CPU เกรดอุตสาหกรรม เลือกได้ทั้งแบบไม่มีพัดลมและมีพัดลม",
+      "body_en": "Choose from Intel Atom, Celeron, Core i3/i5/i7 and Xeon processors with long availability, rated for 100% operation for a minimum of 10 years. Fanless models need no fan; fan-cooled models use a replaceable Fan Unit (NY000-AF00).",
+      "body_th": "เลือก CPU Intel ได้ตั้งแต่ Atom, Celeron, Core i3/i5/i7 ถึง Xeon ที่มีจำหน่ายยาวนาน รองรับการทำงาน 100% อย่างน้อย 10 ปี รุ่นไม่มีพัดลมไม่ต้องดูแลพัดลม ส่วนรุ่นที่มีพัดลมใช้ Fan Unit แบบเปลี่ยนได้ (NY000-AF00)"
+    },
+    {
+      "image": "",
+      "title_en": "Connectivity and NY Monitor Link",
+      "title_th": "เชื่อมต่อได้หลากหลาย และ NY Monitor Link",
+      "body_en": "Three Ethernet ports and USB 3.0 come standard. Add one optional interface per system: RS-232C, DVI-D, DisplayPort++, GigE LAN or NY Monitor Link, which carries video and USB data to an Industrial Monitor up to 100 m away over an S/FTP Cat.6A cable.",
+      "body_th": "มีพอร์ต Ethernet 3 พอร์ตและ USB 3.0 มาให้ เพิ่มพอร์ตเสริมได้ 1 แบบต่อระบบ ได้แก่ RS-232C, DVI-D, DisplayPort++, GigE LAN หรือ NY Monitor Link ที่ส่งภาพและข้อมูล USB ไปยัง Industrial Monitor ได้ไกลถึง 100 m ผ่านสาย S/FTP Cat.6A"
+    },
+    {
+      "image": "",
+      "title_en": "Pre-installed support software",
+      "title_th": "มีซอฟต์แวร์สนับสนุนติดตั้งมาให้",
+      "body_en": "The Industrial PC Support Utility, Tray Utility and System API help diagnose problems and read the PC's status, Industrial Monitor utilities control connected monitors, and the Rescue Disk Creator backs up and restores the operating system to a USB disk.",
+      "body_th": "มี Industrial PC Support Utility, Tray Utility และ System API ช่วยวิเคราะห์ปัญหาและอ่านสถานะของ PC มียูทิลิตีควบคุม Industrial Monitor ที่ต่ออยู่ และ Rescue Disk Creator สำหรับสำรองและกู้คืนระบบปฏิบัติการผ่าน USB"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Models",
+      "title_th": "รุ่น",
+      "rows": [
+        { "value": "NYB2E-416H6: Xeon W-11865MRE, 16 GB, 512 GB SSD 3DTLC, NY Monitor Link, PCIe slot", "label_en": "NYB2E (Xeon W-11865MRE)", "label_th": "NYB2E (Xeon W-11865MRE)" },
+        { "value": "NYB37-416G6: Core i7-1185GRE, 16 GB, 256 GB SSD 3DTLC, NY Monitor Link, PCIe slot", "label_en": "NYB37 (Core i7-1185GRE)", "label_th": "NYB37 (Core i7-1185GRE)" },
+        { "value": "NYB55-416G6: Core i5-1145GRE (active cooling), 16 GB, 256 GB SSD 3DTLC, NY Monitor Link, PCIe slot", "label_en": "NYB55 (Core i5-1145GRE, fan)", "label_th": "NYB55 (Core i5-1145GRE, มีพัดลม)" },
+        { "value": "NYB65-30610: 8 GB, 128 GB CFast 3DTLC, no option; NYB65-316G6: 8 GB, 256 GB SSD 3DTLC, NY Monitor Link, PCIe slot", "label_en": "NYB65 (Core i5-1145GRE, fanless)", "label_th": "NYB65 (Core i5-1145GRE, ไม่มีพัดลม)" },
+        { "value": "NYB13-30611: 8 GB, 128 GB CFast 3DTLC, RS-232C; NYB13-30626: 8 GB, 256 GB CFast 3DTLC, NY Monitor Link", "label_en": "NYB13 (Core i3-1115GRE)", "label_th": "NYB13 (Core i3-1115GRE)" },
+        { "value": "NYB3A-30610: 8 GB, 128 GB CFast 3DTLC, no option; NYB3A-30626: 8 GB, 256 GB CFast 3DTLC, NY Monitor Link", "label_en": "NYB3A (Atom x6425RE)", "label_th": "NYB3A (Atom x6425RE)" },
+        { "value": "NYB27 (Core i7-7820EQ), NYB35 (Core i5-7300U), NYB2C (Celeron 3965U), NYB2A (Atom x5-E3940); configured by model number, no recommended model in the 2026 datasheet", "label_en": "7th generation / Atom models", "label_th": "รุ่น Gen 7 / Atom" },
+        { "value": "NYB1E-313K1 (8 GB non-ECC), NYB1E-C13K1 (8 GB ECC): Xeon E3-1515M v5, 128 GB SSD MLC, Windows 10 IoT Enterprise 2016 LTSB, RS-232C, PCIe slot", "label_en": "NYB1E (Xeon E3-1515M v5, earlier datasheet)", "label_th": "NYB1E (Xeon E3-1515M v5, จาก datasheet ฉบับก่อน)" },
+        { "value": "NYB □□-□□□□□: processor code, then optional interface, main memory, storage, operating system and expansion slot codes; not all combinations are available", "label_en": "Model number structure", "label_th": "โครงสร้างรหัสรุ่น" }
+      ]
+    },
+    {
+      "title_en": "CPU and memory",
+      "title_th": "CPU และหน่วยความจำ",
+      "rows": [
+        { "value": "NYB2E: Xeon W-11865MRE (8 / 16, 2.6 GHz, turbo 4.7 GHz, 24 MB); NYB37: Core i7-1185GRE (4 / 8, 1.8 GHz, turbo 4.4 GHz, 12 MB); NYB55/NYB65: Core i5-1145GRE (4 / 8, 1.5 GHz, turbo 4.1 GHz, 8 MB); NYB13: Core i3-1115GRE (2 / 4, 2.2 GHz, turbo 3.9 GHz, 6 MB); NYB3A: Atom x6425RE (4 / 4, 1.9 GHz, 1.5 MB)", "label_en": "11th generation CPUs (cores / threads, base, turbo, cache)", "label_th": "CPU Gen 11 (คอร์ / เธรด, ความถี่, เทอร์โบ, แคช)" },
+        { "value": "NYB27: Core i7-7820EQ (4 / 8, 3.0 GHz, turbo 3.7 GHz, 8 MB); NYB35: Core i5-7300U (2 / 4, 2.6 GHz, turbo 3.5 GHz, 3 MB); NYB2C: Celeron 3965U (2 / 2, 2.2 GHz, 2 MB); NYB2A: Atom x5-E3940 (4 / 4, 1.6 GHz, turbo 1.8 GHz, 2 MB)", "label_en": "7th generation / Atom CPUs", "label_th": "CPU Gen 7 / Atom" },
+        { "value": "Industrial (100% operation minimal 10yr)", "label_en": "Intel CPU category", "label_th": "เกรด CPU" },
+        { "value": "Active cooling (fan): NYB2E, NYB37, NYB55, NYB27; passive cooling (fanless): NYB65, NYB13, NYB3A, NYB35, NYB2C, NYB2A", "label_en": "Cooling", "label_th": "การระบายความร้อน" },
+        { "value": "NYB2E: 8 to 96 GB DDR4 SO-DIMM 3200 MT/s (ECC available); NYB37/55/65/13: 8 to 64 GB DDR4; NYB3A: 4 to 32 GB; NYB27: 8, 16 or 32 GB DDR4; NYB35: 8 or 16 GB; NYB2C: 4 or 8 GB; NYB2A: 2, 4 or 8 GB DDR3L", "label_en": "Main memory", "label_th": "หน่วยความจำหลัก" },
+        { "value": "11th generation: Intel Iris Xe or UHD Graphics, up to four independent screens; 7th generation: Intel HD Graphics 630/620/610, up to two independent screens; NYB2A: Intel HD Graphics 500", "label_en": "Graphics", "label_th": "กราฟิก" },
+        { "value": "Yes (TPM available on all models except NYB2A)", "label_en": "Watchdog / TPM", "label_th": "Watchdog / TPM" }
+      ]
+    },
+    {
+      "title_en": "Storage and operating system",
+      "title_th": "หน่วยเก็บข้อมูลและระบบปฏิบัติการ",
+      "rows": [
+        { "value": "PCIe-slot models: 2 drive bays, 2.5 inch SSD (SLC, MLC or 3DTLC, up to 1 TB); models without PCIe slot: CFast slot (MLC or 3DTLC, up to 512 GB)", "label_en": "Drives", "label_th": "ไดรฟ์" },
+        { "value": "Models with expansion code 2 (PCIe slot + HW-RAID1)", "label_en": "Hardware RAID1", "label_th": "Hardware RAID1" },
+        { "value": "Windows 10 IoT Enterprise 2016 LTSB, 2019 LTSC or 2021 LTSC, Windows 11 IoT Enterprise 2024 LTSC (64 bit), depending on CPU; also available without operating system", "label_en": "Operating system", "label_th": "ระบบปฏิบัติการ" },
+        { "value": "Industrial PC Support Utility, Tray Utility, System API, Industrial Monitor Utility, Monitor Brightness Utility, Monitor API, Rescue Disk Creator", "label_en": "Pre-installed software", "label_th": "ซอฟต์แวร์ที่ติดตั้งมา" }
+      ]
+    },
+    {
+      "title_en": "Interfaces",
+      "title_th": "พอร์ตเชื่อมต่อ",
+      "rows": [
+        { "value": "3 ports; 11th generation: 10BASE-T, 100BASE-TX, 1000BASE-T or 2500BASE-T; 7th generation / NYB2A: 10BASE-T, 100BASE-TX or 1000BASE-T; 100 m", "label_en": "Ethernet", "label_th": "Ethernet" },
+        { "value": "11th generation: 4 × USB 3.0 Type-A (900 mA, 3 m); 7th generation / NYB2A: 2 × USB 3.0 (900 mA, 3 m) and 2 × USB 2.0 (500 mA, 5 m)", "label_en": "USB", "label_th": "USB" },
+        { "value": "11th generation: DisplayPort++, up to 4,096 × 2,304 at 60 Hz; 7th generation / NYB2A: DVI-I, up to 1,920 × 1,200 pixels at 60 Hz (digital or analog on NYB27, digital only on others)", "label_en": "Video output", "label_th": "พอร์ตภาพ" },
+        { "value": "One per system: RS-232C (D-Sub 9-pin, non-isolated), DVI-D, DisplayPort++, NY Monitor Link (1,280 × 800 pixels at 60 Hz, RJ45, S/FTP Cat.6A 100 m, USB data 280 Mbps max.) or GigE LAN", "label_en": "Optional interface", "label_th": "พอร์ตเสริม" },
+        { "value": "Xeon / Core i7: X4 (4 lanes) up to Gen 3; others: X2 (NYB35) or X1; standard height 4.20 inches (106.7 mm), half length 6.6 inches (167.65 mm); low profile cards not supported", "label_en": "PCIe card slot", "label_th": "ช่อง PCIe" },
+        { "value": "2 inputs (UPS signal and power OFF control), 1 output (power state), SPST-NO, 24 VDC at 2 A", "label_en": "I/O connector (UPS)", "label_th": "I/O connector (UPS)" },
+        { "value": "PWR, ERR, HDD, RUN", "label_en": "LED indicators", "label_th": "ไฟแสดงสถานะ" }
+      ]
+    },
+    {
+      "title_en": "Electrical specifications",
+      "title_th": "ข้อมูลทางไฟฟ้า",
+      "rows": [
+        { "value": "24 VDC, non-isolated (allowable range 20.4 to 28.8 VDC)", "label_en": "Power supply voltage", "label_th": "แรงดันไฟเลี้ยง" },
+        { "value": "At 24 VDC: 12 A / 6 ms max. for cold start at room temperature", "label_en": "Inrush current", "label_th": "กระแสกระชาก" },
+        { "value": "NYB2E 167 W, NYB37 123 W, NYB55 108 W, NYB65 89 W, NYB13 68 W (PCIe models); NYB27 121 W, NYB35 69 W, NYB2C 50 W; NYB3A 44 W, NYB2A 41 W", "label_en": "Max. power consumption incl. drives and expansions", "label_th": "กำลังไฟสูงสุด (รวมไดรฟ์และอุปกรณ์เสริม)" },
+        { "value": "NYB2E: 240 W; NYB27 (PCIe models): 240 W; NYB37, NYB55, NYB35, NYB2C, NYB27-□0, NYB2A: 120 W", "label_en": "Min. power supply / UPS", "label_th": "แหล่งจ่ายไฟ / UPS ขั้นต่ำ" },
+        { "value": "CJ1W-BAT01, 5 years at 25°C (fanless 7th generation models: non-replaceable, 10 years at 40°C)", "label_en": "RTC battery", "label_th": "แบตเตอรี่ RTC" },
+        { "value": "NY000-AF00, 70,000 hours of continuous operation at 40°C (fan-cooled models)", "label_en": "Fan unit", "label_th": "Fan unit" }
+      ]
+    },
+    {
+      "title_en": "General specifications",
+      "title_th": "ข้อมูลทั่วไป",
+      "rows": [
+        { "value": "0 to 55°C (depends on product type, CPU, mounting orientation and storage device)", "label_en": "Ambient operating temperature", "label_th": "อุณหภูมิใช้งาน" },
+        { "value": "-20 to 70°C", "label_en": "Ambient storage temperature", "label_th": "อุณหภูมิเก็บรักษา" },
+        { "value": "10% to 90% (no condensation)", "label_en": "Ambient operating humidity", "label_th": "ความชื้นใช้งาน" },
+        { "value": "Conforms to IEC 60068-2-6 (SSD: 5 to 8.4 Hz, 3.5 mm single amplitude; 8.4 to 150 Hz, 9.8 m/s²)", "label_en": "Vibration resistance", "label_th": "ทนการสั่นสะเทือน" },
+        { "value": "Conforms to IEC 60068-2-27, 147 m/s², 3 times in each X, Y and Z direction", "label_en": "Shock resistance", "label_th": "ทนแรงกระแทก" },
+        { "value": "Book mount, wall mount (NY000-AB00 to NY000-AB05 brackets)", "label_en": "Installation", "label_th": "การติดตั้ง" },
+        { "value": "PCIe models with fan (NYB2E/37/55/27-□1/□2): 282 × 195 × 89 mm, 3.8 kg; fanless PCIe models: 282 × 195 × 73 mm, 3.0 kg; fan models without PCIe: 282 × 195 × 56 mm, 2.6 kg; fanless models without PCIe: 282 × 195 × 41 mm, 2.1 kg (W × D × H)", "label_en": "Dimensions / weight", "label_th": "ขนาด / น้ำหนัก" },
+        { "value": "EU EMC Directive (EN 61131-2), RoHS, KC, RCM, cULus", "label_en": "Standards", "label_th": "มาตรฐาน" }
+      ]
+    },
+    {
+      "title_en": "Accessories",
+      "title_th": "อุปกรณ์เสริม",
+      "rows": [
+        { "value": "NY000-AB00, NY000-AB02, NY000-AB04, NY000-AB05 (book mount); NY000-AB01 (wall mount)", "label_en": "Mounting brackets", "label_th": "ขายึด" },
+        { "value": "SSD NY000-AS□□ (32 GB to 2 TB); CFast NY000-AT□□ (64 to 512 GB)", "label_en": "Storage devices", "label_th": "อุปกรณ์เก็บข้อมูล" },
+        { "value": "NY000-AC00 2M (2 m), NY000-AC00 5M-V1 (5 m)", "label_en": "DVI cables", "label_th": "สาย DVI" },
+        { "value": "NYM1□W-C10□□ Industrial Monitor; S8VK power supplies; S8BA UPS with S8BW-C02 communication cable", "label_en": "Related products", "label_th": "สินค้าที่ใช้ร่วมกัน" },
+        { "value": "CJ1W-BAT01 battery, NY000-AF00 fan unit, NY000-AK00 accessory kit, NY000-AK01 power connectors (10 pcs)", "label_en": "Spare parts", "label_th": "อะไหล่" }
+      ]
+    }
+  ],
+  "applications_en": "Visualization (SCADA, HMI with Soft-NA)\nData handling (MES/ERP connection)\nMeasuring\nMachine control",
+  "applications_th": "งานแสดงผล (SCADA, HMI ด้วย Soft-NA)\nงานจัดการข้อมูล (เชื่อมต่อ MES/ERP)\nงานวัดค่า\nงานควบคุมเครื่องจักร",
+  "application_items": [
+    { "image": "", "title_en": "Visualization (SCADA, HMI with Soft-NA)", "title_th": "งานแสดงผล (SCADA, HMI ด้วย Soft-NA)" },
+    { "image": "", "title_en": "Data handling (MES/ERP connection)", "title_th": "งานจัดการข้อมูล (เชื่อมต่อ MES/ERP)" },
+    { "image": "", "title_en": "Measuring", "title_th": "งานวัดค่า" },
+    { "image": "", "title_en": "Machine control", "title_th": "งานควบคุมเครื่องจักร" }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/nyb_industrial_box_pc_datasheet_en.pdf",
+  "model_prefixes": "NYB1E-, NYB27-, NYB2E-, NYB37-, NYB35-, NYB55-, NYB65-, NYB13-, NYB2C-, NYB2A-, NYB3A-",
+  "sources": [
+    { "label": "NY-series Industrial Box PC NYB datasheet (CSM_NYB_DS_E_7_2, 2026.7)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/nyb_industrial_box_pc_datasheet_en.pdf" },
+    { "label": "NY-series Industrial Box PC NYB datasheet (CSM_NYB_DS_E_5_1)", "url": "https://assets.omron.com/m/3f266e8d5719b1c3/original/NYB-Datasheet.pdf" }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      { "file": "nyb_industrial_box_pc_datasheet_en.pdf", "revision": "CSM_NYB_DS_E_7_2 (2026.7)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/nyb_industrial_box_pc_datasheet_en.pdf", "pages_used": "p.1 features; p.2 system configuration; p.3 model number structure; p.4 recommended models; p.5-6 accessories, spare parts, installed software; p.7 Soft-NA; p.8-11 performance specs; p.12-13 electrical specs; p.14 components and functions; p.15 environmental specs; p.16 storage devices; p.17 dimensions; p.18 brackets; p.20 related manuals" },
+      { "file": "NYB-Datasheet.pdf", "revision": "CSM_NYB_DS_E_5_1", "url": "https://assets.omron.com/m/3f266e8d5719b1c3/original/NYB-Datasheet.pdf", "pages_used": "p.1 header (NYB1E listed); p.3 model number structure incl. 1E Xeon E3-1515M v5 and HDD codes C/D/E; p.4 recommended models incl. NYB1E-313K1, NYB1E-C13K1 and 7th gen models; NYB1E spec/power/dimension columns" }
+    ],
+    "empty_fields": [
+      "highlights[].image",
+      "application_items[].image",
+      "NYB1E-413K1 and NYB1E-D13K1 (named in task) are not listed as recommended models in either datasheet; per model number legend in E_5_1, 4 = 16 GB non-ECC and D = 16 GB ECC memory, so they are valid code combinations but not documented as orderable models.",
+      "Item-code mapping not in any document read"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "Whole tagline", "why": "Built from E_7_2 p.1 ('Powerful. Tough. Future-Proof.' and 'visualization, data handling, measuring and controlling')." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from E_7_2 p.1, p.3, p.8-14." },
+      { "field": "highlights", "text": "Four highlight texts", "why": "Paraphrased from E_7_2 p.1, p.6, p.8-11, p.14." },
+      { "field": "key_specs 'Atom x5-E3940 to Xeon W-11865MRE'", "text": "CPU range", "why": "Editor's summary of the processor list on p.3." },
+      { "field": "key_specs / spec_groups memory '2 to 96 GB'", "text": "Memory range", "why": "From model legend (1: 2 GB ... 7/G: 96 GB) and NYB2A '2, 4 or 8 GB' spec; per-model ranges written by editor as 'X to Y GB' from lists like '8, 16, 32, 64 or 96 GB'." },
+      { "field": "spec_groups 'Models' 7th generation / Atom row", "text": "no recommended model in the 2026 datasheet", "why": "E_7_2 p.4 recommended table lists only 11th gen + Atom x6425RE models; NYB27/35/2C/2A still appear in its spec tables. E_5_1 listed NYB27-30460/314M1/314P1/324M1, NYB35-30370/313K1, NYB2C-30370/313K1, NYB2A-20460/30470 as recommended." },
+      { "field": "spec_groups 'Models' recommended model rows", "text": "Model-to-spec pairing", "why": "Recommended-model table (E_7_2 p.4) columns are misaligned in text extraction; CPU/storage/interface paired with model by row order and checked against the model-number legend (p.3)." },
+      { "field": "spec_groups CPU rows", "text": "Per-model cores/frequency/cache", "why": "Table columns offset in extraction (E_7_2 p.8, p.10); paired by column order. NYB37 base 1.8 GHz and NYB55/65 1.5 GHz assigned by order; NYB3A turbo shown as '-'." },
+      { "field": "spec_groups 'Watchdog / TPM'", "text": "TPM on all models except NYB2A", "why": "NYB2A column shows N/A in the TPM row region (E_7_2 p.10, extraction misaligned)." },
+      { "field": "spec_groups 'Drives'", "text": "PCIe-slot vs CFast summary", "why": "Simplified from per-model drive tables E_7_2 p.8, p.10." },
+      { "field": "spec_groups 'USB' 11th generation 4 × USB 3.0", "text": "4 × USB 3.0", "why": "E_7_2 p.8 shows USB2.0 '-' and USB3.0 4 ports for 11th gen (extraction misaligned); p.12 'USB 18 W max. (4 x 900 mA at 5 V)' supports it." },
+      { "field": "spec_groups 'PCIe card slot'", "text": "X4 / X2 (NYB35) / X1", "why": "E_7_2 p.11 lists X4 for NYB27 and X2 for NYB35; p.14 says 'Other CPUs: X1 (1 lane)'. Conflict for NYB35 kept as stated in p.11." },
+      { "field": "spec_groups 'Max. power consumption'", "text": "Per-model watts", "why": "Paired by column order (E_7_2 p.12-13); NYB3A 44 W and NYB2A 41 W read from right-side column; values are for PCIe-slot variants where both exist." },
+      { "field": "spec_groups 'Min. power supply / UPS'", "text": "Per-model watts", "why": "E_7_2 p.12 table misaligned; NYB2E 240 W and NYB37/55 120 W assigned by order; NYB65/13/3A not stated." },
+      { "field": "spec_groups 'Dimensions / weight'", "text": "Grouping by fan/PCIe", "why": "E_7_2 p.17 four columns paired by order (89 mm 3.8 kg, 73 mm 3.0 kg, 56 mm 2.6 kg, 41 mm 2.1 kg); group labels by editor." },
+      { "field": "spec_groups symbols ×, °, ², □", "text": "Symbols", "why": "pdftotext dropped these characters; restored by editor. '@' wildcard written as '□'." },
+      { "field": "applications_en / application_items", "text": "Four application lines", "why": "Derived from E_7_2 p.1 ('visualization, data handling, measuring and controlling') and p.2 system configuration (SCADA, MES/ERP) and p.7 Soft-NA." },
+      { "field": "website_category", "text": "Industrial PC / Box PC", "why": "Suggested by editor." }
+    ],
+    "conflicts": [
+      { "item": "Overvoltage category", "detail": "E_7_2 p.12 (11th gen): 'JIS B3502 and IEC 61131-2: Category II'; p.13 (7th gen): 'Meets IEC 61010-2-201: Category II'. Row left out." },
+      { "item": "PCIe lanes NYB35", "detail": "E_7_2 p.11 table: X2 (2 lanes) for NYB35; p.14 components page: 'Other CPUs: X1 (1 lane)'." },
+      { "item": "Bracket assignment", "detail": "E_7_2 p.5 note *1 maps NY000-AB00/AB02/AB04/AB05 to model groups; p.18 bracket table rows are misaligned in extraction. Brackets listed without per-model mapping." },
+      { "item": "Validator slug check", "detail": "validate.mjs requires slug == file name; task requires slug 'nyb-series' in nyb.json, so 'node seeds/series/validate.mjs nyb' reports only 'slug \"nyb-series\" != file name'. All other checks (fields, units, sources, not in DB) pass. Rename file to nyb-series.json or change slug to 'nyb'." },
+      { "item": "Overlap with existing NY Series", "detail": "server/seeds/series/ny-series.json already has model_prefixes including all of NYB1E-, NYB27-, NYB2E-, NYB37-, NYB35-, NYB55-, NYB65-, NYB13-, NYB2C-, NYB2A-, NYB3A-. Products would match both series; decide which keeps the NYB prefixes before applying." }
+    ],
+    "needs_manual_download": [
+      { "url": "https://www.ia.omron.com/data_pdf/cat/nyb_ds_e_7_2.pdf", "reason": "403 Forbidden (same E_7_2 as files.omron.eu copy)" },
+      { "url": "https://www.fa.omron.co.jp/data_pdf/cat/nyb_ds_e_6_4_csm1054446.pdf", "reason": "403 Forbidden (datasheet E_6_4)" }
+    ],
+    "discontinued": [
+      { "model": "NYB1E (Xeon E3-1515M v5): NYB1E-313K1, NYB1E-C13K1", "detail": "Listed in E_5_1 (header, p.3 legend, p.4 recommended models) but removed from E_7_2 header, legend and specs; E_7_2 only mentions NYB1E-@1@@@ in the W553 related-manuals table (p.20). Discontinuation not stated explicitly; check before marking legacy." },
+      { "model": "NY000-AS02", "detail": "E_7_2 p.5: orders no longer accepted as of November 30, 2018." },
+      { "model": "NY000-AH00/-AH01/-AH02 (HDD)", "detail": "E_7_2 p.16: orders accepted until the end of December 2025. HDD storage codes C/D/E present in E_5_1 legend are gone from E_7_2." }
+    ],
+    "variants": {
+      "included": "All NYB box PCs by processor code: NYB1E, NYB27, NYB2E, NYB37, NYB35, NYB55, NYB65, NYB13, NYB2C, NYB2A, NYB3A.",
+      "excluded": "NY512/NY532 (Industrial PC controllers), NYP (Panel PC), NYM (Industrial Monitor), NY000- accessories, NA-RT Soft-NA licenses.",
+      "item_code_mapping": "None of the documents read map Omron item codes to model numbers."
+    },
+    "website_category": "Industrial PC > Box PC (check existing categories; do not create new)"
+  }
+}

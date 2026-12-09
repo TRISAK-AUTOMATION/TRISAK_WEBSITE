@@ -1,0 +1,158 @@
+{
+  "name": "CS1 Series",
+  "slug": "cs1-series",
+  "tagline": "Rack-mounted modular PLC with high capacity and duplex options.",
+  "tagline_th": "PLC แบบติดตั้งบนแร็ค ความจุสูง พร้อมตัวเลือกระบบสำรองคู่ (Duplex)",
+  "description": "The SYSMAC CS1 is a rack (backplane) PLC that mounts a CPU Unit, Power Supply Unit and I/O Units on a CPU Backplane, with up to 7 Expansion Racks. CS1-H CPU Units (CS1H-CPU6□H and CS1G-CPU4□H) offer up to 5,120 I/O points, 250K steps of program and 448K words of data memory, with basic instructions executed in 0.02 μs min. Programs can be written in ladder, SFC and ST, and function blocks are supported. CS1D CPU Units add a duplex system: in a Duplex CPU System two CPU Units run the same program with the hot standby method, so control continues on the standby CPU Unit if the active one fails. Duplex Power Supply Units, duplex Communications Units and online Unit replacement are also possible. The CS1 can use CS-series Units as well as many C200H Units, and accepts programs from earlier OMRON PLCs such as the C200H and CV Series.",
+  "description_th": "SYSMAC CS1 คือ PLC แบบแร็ค (Backplane) ที่ติดตั้ง CPU ยูนิตแหล่งจ่ายไฟ และ I/O ยูนิตบน CPU Backplane และต่อแร็คขยายได้สูงสุด 7 ชุด CPU ตระกูล CS1-H (CS1H-CPU6□H และ CS1G-CPU4□H) รองรับ I/O ได้สูงสุด 5,120 จุด ความจุโปรแกรมสูงสุด 250K steps และหน่วยความจำข้อมูลสูงสุด 448K words ประมวลผลคำสั่งพื้นฐานเร็วสุด 0.02 μs เขียนโปรแกรมได้ทั้ง Ladder, SFC และ ST และรองรับ Function Block ส่วน CPU รุ่น CS1D เพิ่มระบบ Duplex โดยในระบบ Duplex CPU จะมี CPU 2 ตัวรันโปรแกรมเดียวกันแบบ Hot Standby หาก CPU ที่ทำงานอยู่เกิดขัดข้อง CPU สำรองจะรับช่วงควบคุมต่อทันที นอกจากนี้ยังใช้แหล่งจ่ายไฟคู่ ยูนิตสื่อสารคู่ และเปลี่ยนยูนิตขณะระบบทำงานได้ CS1 ใช้ได้ทั้งยูนิตตระกูล CS และยูนิต C200H หลายรุ่น และนำโปรแกรมจาก PLC รุ่นเก่าของ OMRON เช่น C200H และ CV Series มาใช้ต่อได้",
+  "key_specs": [
+    { "value": "5,120", "label_en": "Max. I/O points (7 Expansion Racks)", "label_th": "จำนวน I/O สูงสุด (แร็คขยาย 7 ชุด)" },
+    { "value": "250K steps", "label_en": "Max. program capacity (CS1H-CPU67H; CS1D-CPU68HA: 400K steps)", "label_th": "ความจุโปรแกรมสูงสุด (CS1H-CPU67H; CS1D-CPU68HA: 400K steps)" },
+    { "value": "0.02 μs", "label_en": "Basic instruction execution time (CS1H, min.)", "label_th": "เวลาประมวลผลคำสั่งพื้นฐาน (CS1H, ต่ำสุด)" },
+    { "value": "Duplex", "label_en": "CPU, power supply and communications redundancy (CS1D)", "label_th": "ระบบสำรองคู่ทั้ง CPU แหล่งจ่ายไฟ และการสื่อสาร (CS1D)" }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "High capacity for large systems",
+      "title_th": "ความจุสูงสำหรับระบบขนาดใหญ่",
+      "body_en": "Up to 250,000 program steps, up to 448,000 words of data memory and up to 5,120 I/O points, with basic instructions in 0.02 μs min. and special instructions in 0.06 μs min. (CS1-H CPU Units).",
+      "body_th": "ความจุโปรแกรมสูงสุด 250,000 steps หน่วยความจำข้อมูลสูงสุด 448,000 words และ I/O สูงสุด 5,120 จุด ประมวลผลคำสั่งพื้นฐานเร็วสุด 0.02 μs และคำสั่งพิเศษเร็วสุด 0.06 μs (CPU ตระกูล CS1-H)"
+    },
+    {
+      "image": "",
+      "title_en": "Duplex CPU with hot standby (CS1D)",
+      "title_th": "CPU คู่แบบ Hot Standby (CS1D)",
+      "body_en": "Two CPU Units run the same program. If an error occurs in the active CPU Unit, the standby CPU Unit takes over control without special programming, and the system returns to Duplex Mode automatically once the error is cleared.",
+      "body_th": "CPU 2 ตัวรันโปรแกรมเดียวกัน หาก CPU ที่ทำงานอยู่เกิดข้อผิดพลาด CPU สำรองจะรับช่วงควบคุมต่อโดยไม่ต้องเขียนโปรแกรมพิเศษ และระบบจะกลับเข้าโหมด Duplex เองเมื่อแก้ไขข้อผิดพลาดแล้ว"
+    },
+    {
+      "image": "",
+      "title_en": "Duplex power supplies and online replacement",
+      "title_th": "แหล่งจ่ายไฟคู่และเปลี่ยนยูนิตขณะระบบทำงาน",
+      "body_en": "CS1D Power Supply Units supply power in parallel, so one keeps the system running if the other fails. Faulty Units can be replaced online without stopping operation.",
+      "body_th": "แหล่งจ่ายไฟ CS1D จ่ายไฟแบบขนาน หากตัวหนึ่งเสีย อีกตัวยังจ่ายไฟให้ระบบทำงานต่อได้ และเปลี่ยนยูนิตที่เสียได้โดยไม่ต้องหยุดระบบ"
+    },
+    {
+      "image": "",
+      "title_en": "Long-distance Expansion Racks and C200H compatibility",
+      "title_th": "แร็คขยายระยะไกลและใช้ร่วมกับ C200H ได้",
+      "body_en": "Up to two series of Long-distance Expansion Racks, each up to 50 m, for a total of 100 m. CS-series Units can be used together with about 90 models of C200H Units, and programs from C200H, C200HS, C200HX/HG/HE and CV Series PLCs can be imported.",
+      "body_th": "ต่อแร็คขยายระยะไกลได้ 2 สาย สายละไม่เกิน 50 m รวมระยะ 100 m ใช้ยูนิตตระกูล CS ร่วมกับยูนิต C200H ได้ราว 90 รุ่น และนำโปรแกรมจาก PLC รุ่น C200H, C200HS, C200HX/HG/HE และ CV Series มาใช้ได้"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "CS1-H CPU Units (CS1H / CS1G)",
+      "title_th": "CPU ตระกูล CS1-H (CS1H / CS1G)",
+      "rows": [
+        { "value": "CS1H-CPU67H/66H/65H/64H/63H; CS1G-CPU45H: 5,120 (7 Expansion Racks); CS1G-CPU44H: 1,280 (3 Expansion Racks); CS1G-CPU43H/42H: 960 (2 Expansion Racks)", "label_en": "I/O points", "label_th": "จำนวน I/O" },
+        { "value": "CS1H-CPU67H: 250K; CPU66H: 120K; CPU65H: 60K; CPU64H: 30K; CPU63H: 20K; CS1G-CPU45H: 60K; CPU44H: 30K; CPU43H: 20K; CPU42H: 10K steps", "label_en": "Program capacity", "label_th": "ความจุโปรแกรม" },
+        { "value": "CS1H-CPU67H: 448K; CPU66H: 256K; CPU65H: 128K; CPU64H/63H: 64K; CS1G-CPU45H: 128K; CPU44H/43H/42H: 64K words", "label_en": "Data memory (DM + EM)", "label_th": "หน่วยความจำข้อมูล (DM + EM)" },
+        { "value": "CS1H: 0.02 μs; CS1G: 0.04 μs", "label_en": "Basic instruction execution time (min.)", "label_th": "เวลาประมวลผลคำสั่งพื้นฐาน (ต่ำสุด)" },
+        { "value": "0.06 μs min.", "label_en": "Special instruction execution time", "label_th": "เวลาประมวลผลคำสั่งพิเศษ" },
+        { "value": "Normal mode: 0.3 ms min.; parallel processing: 0.2 ms min.", "label_en": "Overhead processing time", "label_th": "เวลาประมวลผลส่วน Overhead" },
+        { "value": "CS1H: 0.82 A at 5 VDC; CS1G: 0.78 A at 5 VDC", "label_en": "Current consumption", "label_th": "กระแสไฟที่ใช้" }
+      ]
+    },
+    {
+      "title_en": "CS1D CPU Units (Duplex System)",
+      "title_th": "CPU รุ่น CS1D (ระบบ Duplex)",
+      "rows": [
+        { "value": "CS1D-CPU67HA, CS1D-CPU68HA, CS1D-CPU65H, CS1D-CPU67H; Process-control: CS1D-CPU65P, CS1D-CPU67P", "label_en": "Duplex CPU System models", "label_th": "รุ่นสำหรับระบบ Duplex CPU" },
+        { "value": "CS1D-CPU44SA, CS1D-CPU67SA, CS1D-CPU42S, CS1D-CPU44S, CS1D-CPU65S, CS1D-CPU67S", "label_en": "Single CPU System models", "label_th": "รุ่นสำหรับระบบ Single CPU" },
+        { "value": "CPU68HA: 400K; CPU67HA/67H/67SA/67S: 250K; CPU65H/65S: 60K; CPU44SA/44S: 30K; CPU42S: 10K steps", "label_en": "Program capacity", "label_th": "ความจุโปรแกรม" },
+        { "value": "CPU42S: 960 (2 Racks); CPU44SA/44S: 1,280 (3 Racks); other models: 5,120 (7 Racks)", "label_en": "I/O points (Expansion Racks)", "label_th": "จำนวน I/O (แร็คขยาย)" },
+        { "value": "CS1D-DPL01 (Duplex CPU, Single I/O Expansion); CS1D-DPL02D (Duplex CPU, Dual I/O Expansion)", "label_en": "Duplex Unit", "label_th": "Duplex Unit" },
+        { "value": "Hot standby; automatic recovery to Duplex Mode (up to 10 times); online CPU Unit replacement", "label_en": "Duplex functions", "label_th": "ฟังก์ชัน Duplex" },
+        { "value": "Duplex Controller Link (CS1W-CLK12-V1/CLK13/CLK52-V1/CLK53) and Ethernet Units", "label_en": "Duplex Communications Units", "label_th": "ยูนิตสื่อสารแบบคู่" }
+      ]
+    },
+    {
+      "title_en": "Common specifications",
+      "title_th": "สเปกทั่วไป",
+      "rows": [
+        { "value": "Ladder, SFC, ST, mnemonics; function blocks (ladder, ST)", "label_en": "Programming languages", "label_th": "ภาษาโปรแกรม" },
+        { "value": "Approx. 400", "label_en": "Ladder instructions", "label_th": "จำนวนคำสั่ง Ladder" },
+        { "value": "288 (cyclic tasks: 32, interrupt tasks: 256)", "label_en": "Number of tasks", "label_th": "จำนวน Task" },
+        { "value": "4,096 each", "label_en": "Timers / Counters", "label_th": "ไทเมอร์ / เคาน์เตอร์" },
+        { "value": "Peripheral port and RS-232C port; Serial Communications Board (sold separately)", "label_en": "Built-in communications", "label_th": "พอร์ตสื่อสารในตัว" },
+        { "value": "CompactFlash Memory Cards; EM file memory", "label_en": "File memory", "label_th": "หน่วยความจำไฟล์" },
+        { "value": "CS1W-BAT01", "label_en": "Battery", "label_th": "แบตเตอรี่" }
+      ]
+    },
+    {
+      "title_en": "Racks and general specifications",
+      "title_th": "แร็คและสเปกทั่วไป",
+      "rows": [
+        { "value": "2, 3, 5, 8 or 10 slots (2-slot: no Expansion Racks)", "label_en": "CPU Backplane", "label_th": "CPU Backplane" },
+        { "value": "7 max. (C200H Expansion I/O Racks: 3 max.)", "label_en": "Expansion Racks", "label_th": "แร็คขยาย" },
+        { "value": "80 (CPU Rack and Expansion Racks)", "label_en": "Max. number of Units", "label_th": "จำนวนยูนิตสูงสุด" },
+        { "value": "2 series, up to 50 m each (100 m total)", "label_en": "Long-distance Expansion Racks", "label_th": "แร็คขยายระยะไกล" },
+        { "value": "2 slots: 198.5 × 157 × 123 mm; 3 slots: 260 × 130 × 123 mm; 5 slots: 330 × 130 × 123 mm; 8 slots: 435 × 130 × 123 mm; 10 slots: 505 × 130 × 123 mm (W × H × D)", "label_en": "CPU Rack dimensions", "label_th": "ขนาด CPU Rack" },
+        { "value": "100 to 240 VAC, 100 to 120 / 200 to 240 VAC, or 24 VDC (C200HW-PA/PD Power Supply Units)", "label_en": "Power supply", "label_th": "แหล่งจ่ายไฟ" },
+        { "value": "0 to 55 °C", "label_en": "Ambient operating temperature", "label_th": "อุณหภูมิใช้งาน" },
+        { "value": "10% to 90% (with no condensation)", "label_en": "Ambient operating humidity", "label_th": "ความชื้นใช้งาน" },
+        { "value": "UL, CSA, cULus, cUL, NK, Lloyds, EC directives", "label_en": "Standards", "label_th": "มาตรฐาน" }
+      ]
+    }
+  ],
+  "applications_en": "Large machines and production lines with many I/O points\nSystems that must keep running (duplex CS1D)\nExpansion and maintenance of existing CS1 / C200H systems",
+  "applications_th": "เครื่องจักรขนาดใหญ่และไลน์ผลิตที่มี I/O จำนวนมาก\nระบบที่ต้องทำงานต่อเนื่องห้ามหยุด (CS1D แบบ Duplex)\nขยายและบำรุงรักษาระบบ CS1 / C200H เดิม",
+  "application_items": [
+    { "image": "", "title_en": "Large machines and production lines with many I/O points", "title_th": "เครื่องจักรขนาดใหญ่และไลน์ผลิตที่มี I/O จำนวนมาก" },
+    { "image": "", "title_en": "Systems that must keep running (duplex CS1D)", "title_th": "ระบบที่ต้องทำงานต่อเนื่องห้ามหยุด (CS1D แบบ Duplex)" },
+    { "image": "", "title_en": "Expansion and maintenance of existing CS1 / C200H systems", "title_th": "ขยายและบำรุงรักษาระบบ CS1 / C200H เดิม" }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/manual/en/w339_cs1g_h_cpu_units_operation_manual_en.pdf",
+  "model_prefixes": "CS1G-,CS1H-,CS1D-,CS1W-",
+  "sources": [
+    { "label": "CS1G/H-CPU□□H Operation Manual (W339-E1-22, 09/2024)", "url": "https://files.omron.eu/downloads/latest/manual/en/w339_cs1g_h_cpu_units_operation_manual_en.pdf" },
+    { "label": "CS1D Duplex System Operation Manual (W405-E1-16, 09/2024)", "url": "https://files.omron.eu/downloads/latest/manual/en/w405_cs1d_duplex_system_operation_manual_en.pdf" },
+    { "label": "CS1 series Product Discontinuation Notice (issued 11/2023, reissued 05/2024)", "url": "https://files.omron.eu/downloads/latest/discontinuation_notice/en/cs1-series_discontinuation_notice_en.pdf" },
+    { "label": "CJ1 + CS1 CPUs leaflet (Omron Europe)", "url": "https://files.omron.eu/downloads/latest/brochure/en/cj1_cs1_cpus_leaflet_en.pdf" }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      { "file": "w339_cs1g_h_cpu_units_operation_manual_en.pdf", "revision": "W339-E1-22, September 2024", "url": "https://files.omron.eu/downloads/latest/manual/en/w339_cs1g_h_cpu_units_operation_manual_en.pdf", "pages_used": "1-2-1 Features (p. 2-3), 2-1-1 CPU Unit Specifications (p. 70-78), 2-1-2 General Specifications (p. 78-80), 2-2-2 CPU Unit Capabilities (p. 83), 2-2-4 Data Communications (p. 85-86), 2-3 Basic System Configuration (CPU Backplanes)" },
+      { "file": "w405_cs1d_duplex_system_operation_manual_en.pdf", "revision": "W405-E1-16, September 2024", "url": "https://files.omron.eu/downloads/latest/manual/en/w405_cs1d_duplex_system_operation_manual_en.pdf", "pages_used": "1-1 CS1D Duplex System Overview and Features (p. 1-5), 2-1-1 Individual Specifications (p. 20-21), 2-1-2 Duplex Specifications (p. 22-23)" },
+      { "file": "cs1-series_discontinuation_notice_en.pdf", "revision": "20231031_DOP_00001, issued 6 Nov 2023, reissued May 2024", "url": "https://files.omron.eu/downloads/latest/discontinuation_notice/en/cs1-series_discontinuation_notice_en.pdf", "pages_used": "all (discontinued models, dates, recommended replacements)" },
+      { "file": "cj1_cs1_cpus_leaflet_en.pdf", "revision": "SF2P_CJ1+CS1_CPUs_EN_INT01_0305", "url": "https://files.omron.eu/downloads/latest/brochure/en/cj1_cs1_cpus_leaflet_en.pdf", "pages_used": "comparison table (only to cross-check CS1H/CS1G I/O, program capacity and 20/40 ns; CJ1 values not used)" }
+    ],
+    "empty_fields": [
+      "highlights[].image",
+      "application_items[].image",
+      "CPU Unit dimensions and weight (W339 gives only CPU Rack dimensions; datasheet P047 not downloaded)",
+      "CS1D Power Supply Unit (CS1D-PA/PD) and CS1D Backplane specifications (not read)",
+      "CS1W I/O, Special I/O and CPU Bus Unit lineup (in datasheet P047, not downloaded)",
+      "CS1D-CPU□□S/SA instruction execution times (W405 9-5, not read)"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "Rack-mounted modular PLC with high capacity and duplex options.", "why": "Written by editor from W339 1-2 features and W405 1-1 overview." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from W339 1-2-1 Features, 2-1-1 specs and W405 1-1." },
+      { "field": "key_specs 'Duplex'", "text": "Duplex", "why": "Label value chosen by editor to summarize W405 duplex CPU / power supply / communications features." },
+      { "field": "spec_groups 'CS1-H CPU Units' I/O points / program / data memory per model", "text": "Per-model values", "why": "W339 2-2-2 table columns are misaligned in text extraction; values paired to models by row order and cross-checked against the leaflet (CS1H: 5120 points, 20-250K steps, 64-448K words; CS1G: 960-5120, 10-60K, 64-128K) and W405 equivalents (CS1D-CPU44S = CS1G-CPU44H 1,280 points / 30K steps)." },
+      { "field": "spec_groups 'Basic instruction execution time' CS1G 0.04 μs", "text": "CS1G: 0.04 μs", "why": "From W339 2-2-2 table (0.02 / 0.04 column) and leaflet (20 ns / 40 ns); pairing CS1G = 0.04 by row order." },
+      { "field": "spec_groups symbol restoration", "text": "μs, ×, °C", "why": "pdftotext dropped μ, × and ° symbols (shown as 's', '�'); restored by editor." },
+      { "field": "spec_groups 'CS1D CPU Units' program capacity / I/O per model", "text": "Per-model values", "why": "W405 2-1-1 table columns are misaligned in text extraction; pairing by column order, cross-checked with W405 2-1-2 functional equivalence list (e.g. CPU65S = CS1H-CPU65H, CPU42S = CS1G-CPU42H)." },
+      { "field": "spec_groups 'Duplex Communications Units' Ethernet Units", "text": "and Ethernet Units", "why": "W405 1-1-1 figure shows Ethernet Units as duplex Communications Units; model numbers for duplex Ethernet not read." },
+      { "field": "spec_groups 'Power supply'", "text": "100 to 240 VAC, 100 to 120 / 200 to 240 VAC, or 24 VDC", "why": "Combined from W339 2-1-2 C200HW-PA204/PA204C/PA204R/PA204S/PA209R/PD024/PD025 columns." },
+      { "field": "spec_groups grouping and labels", "text": "Group titles", "why": "Grouping chosen by editor." },
+      { "field": "applications_en / application_items", "text": "Three application items", "why": "Written by editor from W339 (high capacity, C200H compatibility) and W405 (duplex for systems that must not stop); no application list in sources." },
+      { "field": "catalog_url", "text": "W339 operation manual", "why": "Datasheet P047 could not be downloaded (403); manual used instead. Replace with P047 once downloaded manually." },
+      { "field": "is_legacy", "text": "false", "why": "Discontinuation notice (final order end of March 2025, last shipping end of March 2026, maintenance close end of March 2032) covers ALL CS1H-CPU□□H and CS1G-CPU□□H CPU Units, CS1D-CPU65H/67H/65P/67P, all CS1W-BC/BI backplanes and 'a part of' CS1D and CS1W. CS1D-CPU67HA (recommended replacement) and other CS1D/CS1W models are not listed, so the whole series is not discontinued. Main agent may decide to mark legacy since the standard CS1H/CS1G CPUs are gone." }
+    ],
+    "needs_manual_download": [
+      { "file": "cs1g_cs1h_cs1w_cs1d_p047-e1_14_11_csm1004120.pdf (CS1 datasheet P047, 403 for scripts)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/cs1g_cs1h_cs1w_cs1d_p047-e1_14_11_csm1004120.pdf" },
+      { "file": "industrial.omron.eu CS1 product page (404 for /en/products/cs1, cs1h, cs1g, cs1d, cs1-series)", "url": "https://industrial.omron.eu/en/products/cs1" }
+    ],
+    "variants": {
+      "included": "CS1H-CPU67H/66H/65H/64H/63H, CS1G-CPU45H/44H/43H/42H (W339); CS1D-CPU67HA/68HA/65H/67H/65P/67P, CS1D-CPU44SA/67SA/42S/44S/65S/67S, CS1D-DPL01/DPL02D, CS1D-PA/PD (W405); CS1W- backplanes, I/O and CPU Bus Units.",
+      "excluded": "C200H-/C200HW- Units usable on CS1 racks (e.g. C200HW-PA204 Power Supply Units) have other prefixes and are not matched. CJ1W-/CJ2 units are not included.",
+      "discontinued": "Per CS1 series Product Discontinuation Notice (issued 6 Nov 2023, reissued May 2024): final order end of March 2025, last shipping end of March 2026, maintenance close end of March 2032. Discontinued: CS1H-CPU67H/66H/65H/64H/63H, CS1G-CPU45H/44H/43H/42H (replacement NX102-9000 or CJ2H/CJ2M), CS1D-CPU67H/65H/67P/65P (replacement CS1D-CPU67HA), CS1W-BC/BI backplanes, CS1W-OC201S/OC211S, CS1W-DRM21-V1, PRM21, CORT21, EIP21, PNT21, ETN21, SLK11/21, SPU01-V2/02-V2, CT021/CT041/CTS21, V680-C11/C12, NCF71, NC271 and others, plus some CS1W-CN cables and C200HW-PA204C. Earlier -V1 CPU Units (CS1G/H-CPU□□-V1) are older and covered by fa.omron.co.jp notices (not downloaded). Prefix CS1W- is shared by units still sold for CS1D (e.g. CS1W-OC201/OC211)."
+    }
+  }
+}

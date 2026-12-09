@@ -1,0 +1,189 @@
+{
+  "name": "NA",
+  "slug": "na",
+  "tagline": "Sysmac HMI with 7 to 15 inch widescreen displays, 16.77 million colors and full integration with NJ/NX/NY controllers in Sysmac Studio.",
+  "tagline_th": "Sysmac HMI จอ widescreen 7 ถึง 15 นิ้ว แสดงผล 16.77 ล้านสี ทำงานร่วมกับคอนโทรลเลอร์ NJ/NX/NY ใน Sysmac Studio ได้อย่างสมบูรณ์",
+  "description": "The NA Series is Omron's Programmable Terminal (Machine Interface) of the Sysmac automation platform. The NA5 is offered as widescreen 7-inch (NA5-7W), 9-inch (NA5-9W), 12.1-inch (NA5-12W) and 15.4-inch (NA5-15W) models with a TFT LCD of 16,770,000 colors (24 bit full color), 1,280 × 800 dots on the 12 and 15-inch models and 800 × 480 dots on the 7 and 9-inch models, an analog resistive touch panel that works with gloves, three capacitive function keys and silver or black frames. Every model has two Ethernet ports (10/100/1000BASE-T) that separate the control-device and maintenance segments, two USB Type-A ports, a USB Type-B port, an RS-232C port and an SD card slot. Together with NJ/NX/NY-series controllers and Sysmac Studio, the NA Series shares controller variables, runs Visual Basic code, and can be tested with the controller program in the Integrated Simulator. The current NA5-V2 is up to about 80% lighter than its predecessor NA5-V1 and keeps the clock running for up to 10 days without a battery. Soft-NA (NA-RTLD□□) provides NA5-equivalent functionality as a Windows application on a PC or panel PC.",
+  "description_th": "NA Series คือ Programmable Terminal (Machine Interface) ของแพลตฟอร์ม Sysmac จาก Omron รุ่น NA5 มีจอ widescreen ขนาด 7 นิ้ว (NA5-7W), 9 นิ้ว (NA5-9W), 12.1 นิ้ว (NA5-12W) และ 15.4 นิ้ว (NA5-15W) ใช้จอ TFT LCD 16,770,000 สี (24 bit full color) ความละเอียด 1,280 × 800 dots ในรุ่น 12 และ 15 นิ้ว และ 800 × 480 dots ในรุ่น 7 และ 9 นิ้ว ทัชพาเนลแบบ analog resistive ใช้งานขณะสวมถุงมือได้ มี function key แบบ capacitive 3 ปุ่ม และมีกรอบสีเงินหรือสีดำให้เลือก ทุกรุ่นมีพอร์ต Ethernet 2 พอร์ต (10/100/1000BASE-T) แยกเครือข่ายอุปกรณ์ควบคุมกับเครือข่ายงานบำรุงรักษา พอร์ต USB Type-A 2 พอร์ต พอร์ต USB Type-B พอร์ต RS-232C และช่อง SD card เมื่อใช้ร่วมกับคอนโทรลเลอร์ NJ/NX/NY และ Sysmac Studio จะใช้ตัวแปรของคอนโทรลเลอร์ร่วมกันได้ เขียนโค้ดด้วย Visual Basic และทดสอบพร้อมโปรแกรมคอนโทรลเลอร์ใน Integrated Simulator รุ่นปัจจุบัน NA5-V2 เบากว่ารุ่นก่อนหน้า NA5-V1 ได้ถึงประมาณ 80% และนาฬิกา RTC ทำงานต่อได้สูงสุด 10 วันโดยไม่ต้องใช้แบตเตอรี่ นอกจากนี้ Soft-NA (NA-RTLD□□) ให้ฟังก์ชันเทียบเท่า NA5 ในรูปแบบแอปพลิเคชัน Windows บน PC หรือ panel PC",
+  "key_specs": [
+    { "value": "7 to 15.4 inch (widescreen)", "label_en": "Screen size (TFT LCD)", "label_th": "ขนาดจอ (TFT LCD)" },
+    { "value": "16,770,000 (24 bit full color)", "label_en": "Display colors", "label_th": "จำนวนสีที่แสดงผล" },
+    { "value": "1,280 × 800 dots (12/15 inch)", "label_en": "Max. resolution", "label_th": "ความละเอียดสูงสุด" },
+    { "value": "2 × 10/100/1000BASE-T", "label_en": "Ethernet ports", "label_th": "พอร์ต Ethernet" }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "One integrated environment with Sysmac Studio",
+      "title_th": "สภาพแวดล้อมเดียวด้วย Sysmac Studio",
+      "body_en": "Design NA screens in the same Sysmac Studio project as NJ/NX/NY controllers, share controller variables, and debug the controller program and the HMI application together in the Integrated Simulator. Cross references, search and replace, and the built-in Troubleshooter speed up development and maintenance.",
+      "body_th": "ออกแบบหน้าจอ NA ใน project เดียวกับคอนโทรลเลอร์ NJ/NX/NY ใน Sysmac Studio ใช้ตัวแปรของคอนโทรลเลอร์ร่วมกัน และ debug โปรแกรมคอนโทรลเลอร์พร้อมแอปพลิเคชัน HMI ได้ใน Integrated Simulator ฟังก์ชัน cross reference, search and replace และ Troubleshooter ในตัว ช่วยให้พัฒนาและบำรุงรักษาได้เร็วขึ้น"
+    },
+    {
+      "image": "",
+      "title_en": "Visual Basic, IAGs and custom keypads",
+      "title_th": "Visual Basic, IAG และ keypad ที่ปรับแต่งเองได้",
+      "body_en": "Program advanced functions with Visual Basic, including subroutines that run in multiple threads without slowing screen updates. Reuse designs with Intelligent Application Gadgets (IAGs), page libraries and custom Toolbox objects, and create keypads with only the keys and size you need.",
+      "body_th": "เขียนฟังก์ชันขั้นสูงด้วย Visual Basic รวมถึง subroutine ที่ทำงานแบบ multi-thread โดยไม่ทำให้การอัปเดตหน้าจอช้าลง นำงานออกแบบกลับมาใช้ซ้ำด้วย Intelligent Application Gadgets (IAG), page library และ object ใน Toolbox และสร้าง keypad ที่มีเฉพาะปุ่มและขนาดที่ต้องการ"
+    },
+    {
+      "image": "",
+      "title_en": "Secure remote access and multilingual operation",
+      "title_th": "เข้าถึงระยะไกลอย่างปลอดภัย และรองรับหลายภาษา",
+      "body_en": "View and operate the HMI from a tablet over Ethernet or WiFi with IP/MAC white-list filtering, user accounts with multiple password-protected access levels, FTP server/client for logs and alarms, and an operation log saved as CSV. The keypad supports nine system languages including Japanese, simplified and traditional Chinese, and Korean.",
+      "body_th": "ดูและสั่งงาน HMI จากแท็บเล็ตผ่าน Ethernet หรือ WiFi พร้อมกรองอุปกรณ์ด้วย white list (IP/MAC address) กำหนด user account ได้หลายระดับพร้อมรหัสผ่าน มี FTP server/client สำหรับ log และ alarm และบันทึก operation log เป็นไฟล์ CSV ส่วน keypad รองรับ system language 9 ภาษา รวมถึงญี่ปุ่น จีนตัวย่อ จีนตัวเต็ม และเกาหลี"
+    },
+    {
+      "image": "",
+      "title_en": "No battery replacement needed (NA5-V2)",
+      "title_th": "ไม่ต้องเปลี่ยนแบตเตอรี่ (NA5-V2)",
+      "body_en": "Without a battery, the NA5-V2 backs up its RTC for a maximum of 10 days after power-off (under certain conditions), saving battery replacement work and easing export formalities. An optional CJ1W-BAT01 battery gives 5 years of life at 25°C.",
+      "body_th": "NA5-V2 สำรองนาฬิกา RTC ได้สูงสุด 10 วันหลังปิดเครื่องโดยไม่ต้องใส่แบตเตอรี่ (ภายใต้เงื่อนไขที่กำหนด) ลดงานเปลี่ยนแบตเตอรี่และช่วยให้ขั้นตอนส่งออกง่ายขึ้น หากต้องการสามารถใส่แบตเตอรี่ CJ1W-BAT01 (อายุ 5 ปีที่ 25°C) เพิ่มได้"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Models",
+      "title_th": "รุ่น",
+      "rows": [
+        { "value": "NA5-15W101S-V2 (silver), NA5-15W101B-V2 (black): 15.4 inch, 1,280 × 800 dots", "label_en": "NA5-15W", "label_th": "NA5-15W" },
+        { "value": "NA5-12W101S-V2 (silver), NA5-12W101B-V2 (black): 12.1 inch, 1,280 × 800 dots", "label_en": "NA5-12W", "label_th": "NA5-12W" },
+        { "value": "NA5-9W001S-V2 (silver), NA5-9W001B-V2 (black): 9 inch, 800 × 480 dots", "label_en": "NA5-9W", "label_th": "NA5-9W" },
+        { "value": "NA5-7W001S-V2 (silver), NA5-7W001B-V2 (black): 7 inch, 800 × 480 dots", "label_en": "NA5-7W", "label_th": "NA5-7W" },
+        { "value": "NA5-15W101S/B, NA5-12W101S/B, NA5-9W001S/B, NA5-7W001S/B (NA5 -V1, predecessor of NA5-V2)", "label_en": "Previous version (-V1)", "label_th": "รุ่นก่อนหน้า (-V1)" },
+        { "value": "NA-RTSM: DVD (media only); NA-RTLD01: 1 license; NA-RTLD03: 3 licenses; NA-RTLD10: 10 licenses (USB dongle)", "label_en": "Soft-NA (runtime for Windows)", "label_th": "Soft-NA (runtime บน Windows)" }
+      ]
+    },
+    {
+      "title_en": "Display and operation",
+      "title_th": "จอแสดงผลและการสั่งงาน",
+      "rows": [
+        { "value": "TFT LCD, 16,770,000 colors (24 bit full colors)", "label_en": "Display device", "label_th": "ชนิดจอ" },
+        { "value": "NA5-15W: 331 × 207 mm; NA5-12W: 261 × 163 mm; NA5-9W: 197 × 118 mm; NA5-7W: 152 × 91 mm (H × V)", "label_en": "Effective display area", "label_th": "พื้นที่แสดงผล" },
+        { "value": "Left/right/top/bottom: 60°", "label_en": "View angles", "label_th": "มุมมอง" },
+        { "value": "LED, 200 brightness levels, life 50,000 hours min. (until brightness is reduced by half at room temperature and humidity)", "label_en": "Backlight", "label_th": "Backlight" },
+        { "value": "Analog resistive membrane type, life 1,000,000 operations (-V1: resolution 16,384 × 16,384)", "label_en": "Touch panel", "label_th": "ทัชพาเนล" },
+        { "value": "3 inputs (F1, F2, F3; capacitance inputs, blue indicators)", "label_en": "Function keys", "label_th": "Function key" },
+        { "value": "Lit green: normal operation; lit red: error", "label_en": "RUN indicator", "label_th": "ไฟแสดงสถานะ RUN" },
+        { "value": "256 MB", "label_en": "User data capacity", "label_th": "ความจุข้อมูลผู้ใช้" }
+      ]
+    },
+    {
+      "title_en": "External interfaces",
+      "title_th": "พอร์ตเชื่อมต่อ",
+      "rows": [
+        { "value": "2 ports, IEEE 802.3i/802.3u/802.3ab (10BASE-T/100BASE-TX/1000BASE-T), RJ-45, 100 m; port 1: devices and VNC clients; port 2: also Sysmac Studio", "label_en": "Ethernet", "label_th": "Ethernet" },
+        { "value": "2 ports, USB 2.0, 5 m max. (USB memory, keyboard or mouse)", "label_en": "USB Type-A", "label_th": "USB Type-A" },
+        { "value": "1 port, USB 2.0, 5 m max. (Sysmac Studio connection)", "label_en": "USB Type-B", "label_th": "USB Type-B" },
+        { "value": "1 port, RS-232C, 15 m max., D-Sub 9-pin female (device connection)", "label_en": "Serial port", "label_th": "พอร์ต Serial" },
+        { "value": "1 slot, SD/SDHC (project transfer/storage and log data)", "label_en": "SD memory card slot", "label_th": "ช่อง SD memory card" }
+      ]
+    },
+    {
+      "title_en": "General specifications",
+      "title_th": "ข้อมูลทั่วไป",
+      "rows": [
+        { "value": "24 VDC (allowable range 19.2 to 28.8 VDC, 24 VDC ±20%)", "label_en": "Power supply voltage", "label_th": "แรงดันไฟเลี้ยง" },
+        { "value": "-V2: NA5-15W 29 W, NA5-12W 28 W, NA5-9W 23 W, NA5-7W 19 W max.; -V1: NA5-15W 47 W, NA5-12W 45 W, NA5-9W 40 W, NA5-7W 35 W max.", "label_en": "Power consumption", "label_th": "กำลังไฟที่ใช้" },
+        { "value": "-V2: NA5-15W 414 × 287 × 69 mm, NA5-12W 333 × 240 × 69 mm, NA5-9W 283 × 185 × 69 mm, NA5-7W 220 × 160 × 69 mm; -V1: 420 × 291 × 69 mm, 340 × 244 × 69 mm, 290 × 190 × 69 mm, 236 × 165 × 69 mm (W × H × D)", "label_en": "Dimensions", "label_th": "ขนาด" },
+        { "value": "NA5-15W: 392 × 268 mm; NA5-12W: 310 × 221 mm; NA5-9W: 261 × 166 mm (+1/-0); NA5-7W: 197 × 141 mm (+0.5/-0); panel thickness 1.6 to 6.0 mm", "label_en": "Panel cutout", "label_th": "ขนาดช่องเจาะแผง" },
+        { "value": "-V2: NA5-15W 2.6 kg, NA5-12W 1.9 kg, NA5-9W 1.3 kg, NA5-7W 1.0 kg max.; -V1: 3.2 kg, 2.3 kg, 1.7 kg, 1.3 kg max.", "label_en": "Weight", "label_th": "น้ำหนัก" },
+        { "value": "Front-panel controls: IP65, UL Type 4X (UL Type 4X may require the NA-□WATW01 High-pressure Waterproof Attachment or NA-ATT01 brackets)", "label_en": "Degree of protection", "label_th": "มาตรฐานการป้องกัน" },
+        { "value": "CJ1W-BAT01, 5 years at 25°C; -V2 RTC backed up by built-in capacitor for max. 10 days without battery", "label_en": "Battery", "label_th": "แบตเตอรี่" },
+        { "value": "2 kV on power supply line (IEC 61000-4-4)", "label_en": "Noise immunity", "label_th": "ความทนสัญญาณรบกวน" },
+        { "value": "0 to 50°C (0 to 40°C when mounted at less than 45° to the horizontal)", "label_en": "Ambient operating temperature", "label_th": "อุณหภูมิใช้งาน" },
+        { "value": "-20 to +60°C", "label_en": "Ambient storage temperature", "label_th": "อุณหภูมิเก็บรักษา" },
+        { "value": "10% to 90% (no condensation)", "label_en": "Ambient operating humidity", "label_th": "ความชื้นใช้งาน" },
+        { "value": "-V2: UL61010-2-201/CSA C22.2 No.61010-2-201, EN61131-2, NK, UL121201/CSA C22.2 No.213, UKCA, KC, RCM; -V1: UL 508/CSA C22.2 No.142, EN 61131-2, LR, DNV, NK, ANSI 12.12.01 Class 1 Division 2, RoHS, KC, RCM, EAC", "label_en": "International standards", "label_th": "มาตรฐานสากล" }
+      ]
+    },
+    {
+      "title_en": "Software and compatibility",
+      "title_th": "ซอฟต์แวร์และความเข้ากันได้",
+      "rows": [
+        { "value": "Sysmac Studio (-V2: version 1.64 or higher, NA system version 1.18 or later)", "label_en": "Programming software", "label_th": "ซอฟต์แวร์เขียนหน้าจอ" },
+        { "value": "NJ/NX/NY-series controllers (NX701, NX502, NX102, NX1P2, NX-CSG320, NY512, NY532, NJ501, NJ301, NJ101), CK3E/CK3M (Ethernet Modbus/TCP), CJ series (Ethernet CIP/FINS), CS/CJ/CP series (RS-232C Host Link)", "label_en": "Connectable controllers", "label_th": "คอนโทรลเลอร์ที่เชื่อมต่อได้" },
+        { "value": "Windows 10 Pro version 1903 or later 64 bit, Windows 11 Pro version 24H2 or later; Intel Atom x5-E3940 / Celeron N4000 equivalent or higher; 4 GB RAM; also runs on NY-series Industrial PCs", "label_en": "Soft-NA system requirements", "label_th": "ความต้องการระบบของ Soft-NA" }
+      ]
+    },
+    {
+      "title_en": "Options",
+      "title_th": "อุปกรณ์เสริม",
+      "rows": [
+        { "value": "NA-15WKBA04-V2, NA-12WKBA04-V2, NA-9WKBA04-V2, NA-7WKBA04-V2 (-V1 era: NA-15WKBA04, NA-12WKBA04, NA-9WKBA04, NA-7WKBA04); colorless, transparent, 5 sheets per set", "label_en": "Anti-reflection sheets", "label_th": "แผ่นกันแสงสะท้อน" },
+        { "value": "NA-9WATW01, NA-7WATW01 (UL Type 4X, high-pressure wash-down); NA-ATT01 panel mounting bracket for NA5-15W/12W", "label_en": "High-pressure waterproof attachment / mounting bracket", "label_th": "อุปกรณ์กันน้ำแรงดันสูง / ขายึดแผง" },
+        { "value": "SD card HMC-SD292 (2 GB), HMC-SD492 (4 GB), HMC-SD1A2 (16 GB); USB memory FZ-MEM2G (2 GB), FZ-MEM16G (16 GB)", "label_en": "Memory", "label_th": "หน่วยความจำ" },
+        { "value": "XW2Z-200T / XW2Z-500T (D-Sub 9-pin to D-Sub 9-pin, 2 m / 5 m); XW2Z-200T-3 / XW2Z-500T-3 (D-Sub 9-pin to discrete wire, 2 m / 5 m)", "label_en": "RS-232C cables", "label_th": "สาย RS-232C" }
+      ]
+    }
+  ],
+  "applications_en": "Operator interfaces for machines controlled by NJ/NX/NY-series controllers at FA manufacturing sites\nFood packaging machines with multilingual recipe entry\nHigh-pressure wash-down applications (UL Type 4X with waterproof attachment)\nPC-based or large-monitor HMI with Soft-NA",
+  "applications_th": "หน้าจอควบคุมเครื่องจักรที่ใช้คอนโทรลเลอร์ NJ/NX/NY ในโรงงาน FA\nเครื่องบรรจุภัณฑ์อาหารที่ต้องป้อน recipe ได้หลายภาษา\nงานที่ต้องล้างด้วยน้ำแรงดันสูง (UL Type 4X เมื่อใช้ waterproof attachment)\nHMI บน PC หรือจอขนาดใหญ่ด้วย Soft-NA",
+  "application_items": [
+    { "image": "", "title_en": "Operator interfaces for machines controlled by NJ/NX/NY-series controllers at FA manufacturing sites", "title_th": "หน้าจอควบคุมเครื่องจักรที่ใช้คอนโทรลเลอร์ NJ/NX/NY ในโรงงาน FA" },
+    { "image": "", "title_en": "Food packaging machines with multilingual recipe entry", "title_th": "เครื่องบรรจุภัณฑ์อาหารที่ต้องป้อน recipe ได้หลายภาษา" },
+    { "image": "", "title_en": "High-pressure wash-down applications (UL Type 4X with waterproof attachment)", "title_th": "งานที่ต้องล้างด้วยน้ำแรงดันสูง (UL Type 4X เมื่อใช้ waterproof attachment)" },
+    { "image": "", "title_en": "PC-based or large-monitor HMI with Soft-NA", "title_th": "HMI บน PC หรือจอขนาดใหญ่ด้วย Soft-NA" }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/v471_na5-v2_machine_interface_datasheet_en.pdf",
+  "model_prefixes": "NA5-, NA-",
+  "sources": [
+    { "label": "Machine Interface NA Series (-V2) datasheet (V471-E1-04)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/v471_na5-v2_machine_interface_datasheet_en.pdf" },
+    { "label": "NA Series Programmable Terminal Datasheet (V017-E-01, 2020)", "url": "https://assets.omron.com/m/2a7397f252945475/original/NA-Series-Programmable-Terminal-Datasheet.pdf" }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      { "file": "v471_na5-v2_machine_interface_datasheet_en.pdf", "revision": "V471-E1-04, CSM_3_1 0926 (1225)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/v471_na5-v2_machine_interface_datasheet_en.pdf", "pages_used": "p.2-3 Sysmac concept; p.4 NA5-V2 lineup, 80% lighter, glove touch; p.5 Soft-NA; p.6-11 VB, keypad, IAG, simulator, languages, resources; p.12-15 troubleshooter, safety monitor, battery-free RTC, remote access, FTP, operation log, alarms; p.16 features; p.17-18 system configuration; p.19 ordering and options; p.20 Soft-NA ordering and system requirements; p.21 Sysmac Studio, cables; p.22 performance specs; p.23 general specs; p.24 version information; related manuals" },
+      { "file": "NA-Series-Programmable-Terminal-Datasheet.pdf", "revision": "V017-E-01 (2020, U.S.)", "url": "https://assets.omron.com/m/2a7397f252945475/original/NA-Series-Programmable-Terminal-Datasheet.pdf", "pages_used": "p.1 features; p.2 system configuration; p.3 ordering (models without -V2 suffix, NA5-@U no longer available, options incl. NA-□WKBA04, Soft-NA NA-RTLD01/03/10); p.5 performance specs (touch resolution 16,384 × 16,384); p.6 general specs (power, dimensions, weight, standards); version information; related manuals listing these models as (-V1)" }
+    ],
+    "empty_fields": [
+      "highlights[].image",
+      "application_items[].image",
+      "-V1 suffix itself is not printed in V017 ordering table; V017 related-manuals list the same model numbers as NA5-...(-V1). V017 specs are taken as the -V1 values.",
+      "NA5-V1 datasheet V457 (fa.omron.co.jp) not read (403); -V1 values come from V017 only",
+      "Item-code mapping not in any document read"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "Whole tagline", "why": "Built from V471 p.4 and p.16 features (widescreen 7-15 inch, 16 million colors, Sysmac Studio integration)." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from V471 p.2-5, p.13, p.16-23 and V017 p.1." },
+      { "field": "highlights", "text": "Four highlight texts", "why": "Paraphrased from V471 p.6-15." },
+      { "field": "key_specs '2 × 10/100/1000BASE-T'", "text": "10/100/1000BASE-T", "why": "Written by editor from V471 p.22 'IEEE 802.3i (10BASE-T), 802.3u (100BASE-TX), 802.3ab (1000Base-T)'." },
+      { "field": "spec_groups 'Previous version (-V1)'", "text": "Model list labeled -V1", "why": "V017 ordering lists NA5-15W101S etc. without suffix; its related-manuals table labels them NA5-...(-V1); V471 p.4 calls NA5-V1 the predecessor." },
+      { "field": "spec_groups 'Soft-NA'", "text": "NA-RTSM DVD media only; NA-RTLD01 1 license; NA-RTLD03 3 licenses; NA-RTLD10 10 licenses", "why": "Table columns are offset by one row in text extraction (V471 p.20, V017 p.3); paired by order: media only/1/3/10 licenses with NA-RTSM/RTLD01/RTLD03/RTLD10." },
+      { "field": "spec_groups per-model values (power, dimensions, weight, cutout, display area)", "text": "Per-model values", "why": "Values listed left to right in column order NA5-15W/12W/9W/7W; paired by position. -V1 values from V017, -V2 from V471." },
+      { "field": "spec_groups 'Panel cutout' tolerances", "text": "(+1/-0), (+0.5/-0)", "why": "Extracted as '392 0+1'; rewritten by editor. NA5-15W/12W tolerance also +1/-0 per document." },
+      { "field": "spec_groups 'Battery'", "text": "CJ1W-BAT01 ... 10 days", "why": "Combined from V471 p.13, p.19 and p.23 note *7; 10 days only under conditions in manual V128. In V017 the battery is supplied as accessory." },
+      { "field": "spec_groups 'Degree of protection' note", "text": "UL Type 4X may require NA-□WATW01 or NA-ATT01", "why": "Shortened from V471 p.19 note *1 and p.23 note *6." },
+      { "field": "spec_groups 'Options' anti-reflection sheets", "text": "-V1 era NA-□WKBA04 without suffix", "why": "V017 p.3 lists NA-15/12/9/7WKBA04; V471 p.19 lists the -V2 versions. 'era' grouping by editor." },
+      { "field": "spec_groups 'Connectable controllers'", "text": "Controller list", "why": "Combined from V471 p.17 system configuration and p.24 version table; third-party device list (V471 connectable devices pages) not summarized." },
+      { "field": "spec_groups grouping and labels; symbols ×, °, ±, □", "text": "Group titles; symbols", "why": "Grouping chosen by editor; pdftotext dropped ×, °, ± symbols, restored by editor. '@' wildcard written as '□'. 'D-DUB' (typo in doc) written as 'D-Sub'." },
+      { "field": "applications_en / application_items", "text": "Four application lines", "why": "Datasheets have no application list; derived by editor from V471 p.3 ('FA manufacturing sites'), p.10 (food packaging machine recipe example), p.19 (high-pressure wash-down, UL Type 4X) and p.5 (Soft-NA on large monitors)." },
+      { "field": "website_category", "text": "HMI / Programmable Terminal", "why": "Suggested by editor." }
+    ],
+    "conflicts": [
+      { "item": "Vibration standard", "detail": "V017 states 'Conforms to IEC 60068-2-6'; V471 omits it. Vibration and shock rows not included." },
+      { "item": "Shock standard", "detail": "Both documents print 'IEC 60028-2-27' (likely meaning IEC 60068-2-27); row left out rather than corrected." },
+      { "item": "SD card / USB memory options", "detail": "V017 lists HMC-SD291/HMC-SD491 and FZ-MEM2G/FZ-MEM8G; V471 lists HMC-SD292/HMC-SD492/HMC-SD1A2 and FZ-MEM2G/FZ-MEM16G. Used V471." },
+      { "item": "High-pressure waterproof attachment", "detail": "V017 lists NA-15WATW01, NA-12WATW01, NA-9WATW01, NA-7WATW01; V471 lists only NA-9WATW01, NA-7WATW01 and says not to use them on NA5-15W/12W-V2 (use NA-ATT01 brackets). Used V471." },
+      { "item": "Soft-NA OS", "detail": "V017: Windows 10 Pro 1903+ 64 bit only; V471 adds Windows 11 Pro 24H2+. Used V471." }
+    ],
+    "needs_manual_download": [
+      { "url": "https://www.fa.omron.co.jp/data_pdf/cat/na_v457-e1_3_8_csm1100516.pdf", "reason": "403 Forbidden (NA5-V1 datasheet V457)" },
+      { "url": "https://www.ia.omron.com/data_pdf/cat/na5-v2_v471-e1_3_1.pdf", "reason": "403 Forbidden (same V471 as files.omron.eu copy)" }
+    ],
+    "discontinued": [
+      { "model": "NA5-□U (NA5-@U)", "detail": "V017 p.3 note: 'NA5-@U is no longer available to order.' Not in our DB." },
+      { "model": "NA5-□W... (-V1)", "detail": "Not stated as discontinued in either document; V471 p.4 only calls NA5-V1 the predecessor of NA5-V2. Check lineup page before marking legacy." }
+    ],
+    "variants": {
+      "included": "NA5-15W101S/B, NA5-12W101S/B, NA5-9W001S/B, NA5-7W001S/B with -V1 and -V2 suffixes; NA-15/12/9/7WKBA04 and -V2; NA-RTLD01/03/10 and NA-RTSM; all matched by prefixes NA5- and NA-.",
+      "excluded": "NA- also matches NA-9WATW01, NA-7WATW01, NA-ATT01 options. HMC-SD□, FZ-MEM□, CJ1W-BAT01, XW2Z-□ not matched.",
+      "item_code_mapping": "None of the documents read map Omron item codes to model numbers.",
+      "discontinued": "See _report.discontinued."
+    },
+    "website_category": "HMI > Programmable Terminal (series already in DB as id 8 NA; keep existing DB category)"
+  }
+}

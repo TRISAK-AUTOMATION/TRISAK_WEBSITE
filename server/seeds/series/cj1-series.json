@@ -1,0 +1,164 @@
+{
+  "name": "CJ1 Series",
+  "slug": "cj1-series",
+  "tagline": "Compact modular PLC family from 160 to 2,560 I/O points, mounted on DIN track without a backplane.",
+  "tagline_th": "PLC แบบโมดูลาร์ขนาดกะทัดรัด รองรับ I/O ตั้งแต่ 160 ถึง 2,560 จุด ติดตั้งบนราง DIN โดยไม่ต้องใช้แบ็คเพลน",
+  "description": "The SYSMAC CJ1 Series is a modular PLC family whose Units connect directly to each other without a backplane and mount on DIN track. It covers three CPU groups: CJ1M CPU Units (160 to 640 I/O points, 5K to 20K steps, with built-in pulse I/O on CPU2@ models), CJ1G CPU Units (960 to 1,280 I/O points, 10K to 60K steps) and high-speed CJ1H CPU Units (up to 2,560 I/O points and 250K steps, basic instructions from 0.016 μs on CJ1-H-R models). Programs can be written in ladder, SFC, ST and mnemonics, with function blocks on CPU Units of unit version 3.0 or later. Omron provides a replacement guide for moving CJ1M/CJ1G systems to the CJ2M Series.",
+  "description_th": "SYSMAC CJ1 Series คือ PLC แบบโมดูลาร์ที่ต่อยูนิตเข้าหากันโดยตรงโดยไม่ต้องใช้แบ็คเพลน และติดตั้งบนราง DIN แบ่ง CPU เป็น 3 กลุ่ม ได้แก่ CJ1M (I/O 160 ถึง 640 จุด โปรแกรม 5K ถึง 20K steps รุ่น CPU2@ มีพัลส์ I/O ในตัว) CJ1G (I/O 960 ถึง 1,280 จุด โปรแกรม 10K ถึง 60K steps) และ CJ1H ความเร็วสูง (I/O สูงสุด 2,560 จุด โปรแกรมสูงสุด 250K steps รุ่น CJ1-H-R ประมวลผลคำสั่งพื้นฐานได้เร็วสุด 0.016 μs) เขียนโปรแกรมได้ทั้ง Ladder, SFC, ST และ Mnemonic และใช้ Function Block ได้ใน CPU ยูนิตเวอร์ชัน 3.0 ขึ้นไป ปัจจุบัน Omron มีคู่มือสำหรับเปลี่ยนระบบ CJ1M/CJ1G ไปใช้ CJ2M Series",
+  "key_specs": [
+    { "value": "160 to 2,560 points", "label_en": "Max. I/O points (by CPU Unit)", "label_th": "จำนวน I/O สูงสุด (ตามรุ่น CPU)" },
+    { "value": "5K to 250K steps", "label_en": "Program capacity", "label_th": "ความจุโปรแกรม" },
+    { "value": "0.016 μs", "label_en": "Basic instruction execution time (CJ1-H-R, min.)", "label_th": "เวลาประมวลผลคำสั่งพื้นฐาน (CJ1-H-R, ต่ำสุด)" },
+    { "value": "40 Units", "label_en": "Max. connectable Units (CJ1-H / CJ1; CJ1M: 20)", "label_th": "จำนวนยูนิตที่ต่อได้สูงสุด (CJ1-H / CJ1; CJ1M: 20)" }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Backplane-free modular design",
+      "title_th": "ออกแบบแบบโมดูลาร์ ไม่ต้องใช้แบ็คเพลน",
+      "body_en": "Units connect directly to each other and mount on DIN track. Up to 10 Units per rack, with up to 3 Expansion Racks on CJ1-H and CJ1 CPU Units (40 Units total) and 1 Expansion Rack on CJ1M-CPU13/23 (20 Units total).",
+      "body_th": "ยูนิตต่อเข้าหากันโดยตรงและติดตั้งบนราง DIN ได้สูงสุด 10 ยูนิตต่อแร็ค CPU แบบ CJ1-H และ CJ1 ต่อแร็คขยายได้สูงสุด 3 ชุด (รวม 40 ยูนิต) ส่วน CJ1M-CPU13/23 ต่อแร็คขยายได้ 1 ชุด (รวม 20 ยูนิต)"
+    },
+    {
+      "image": "",
+      "title_en": "Wide range of CPU capacities",
+      "title_th": "มี CPU ให้เลือกหลายขนาด",
+      "body_en": "From CJ1M CPU Units with 160 I/O points and 5K steps up to CJ1H-CPU67H-R with 2,560 I/O points, 250K steps and 448 Kwords of data memory.",
+      "body_th": "ตั้งแต่ CJ1M ที่มี I/O 160 จุด โปรแกรม 5K steps ไปจนถึง CJ1H-CPU67H-R ที่มี I/O 2,560 จุด โปรแกรม 250K steps และหน่วยความจำข้อมูล 448 Kwords"
+    },
+    {
+      "image": "",
+      "title_en": "Built-in pulse I/O on CJ1M-CPU2@",
+      "title_th": "พัลส์ I/O ในตัวสำหรับ CJ1M-CPU2@",
+      "body_en": "10 built-in inputs and 6 built-in outputs, with 4 quick-response interrupt inputs, 2 high-speed counters (50 kHz differential phase or 100 kHz single phase) and 2 pulse outputs at 100 kHz.",
+      "body_th": "มีอินพุตในตัว 10 จุด และเอาต์พุตในตัว 6 จุด รองรับอินพุตอินเตอร์รัปต์ตอบสนองเร็ว 4 จุด ไฮสปีดเคาน์เตอร์ 2 ช่อง (differential phase 50 kHz หรือ single phase 100 kHz) และพัลส์เอาต์พุต 100 kHz 2 ช่อง"
+    },
+    {
+      "image": "",
+      "title_en": "Function blocks and structured text",
+      "title_th": "รองรับ Function Block และ Structured Text",
+      "body_en": "Ladder, SFC, ST and mnemonic programming, with user-defined function blocks written in ladder or structured text on CPU Units of unit version 3.0 or later.",
+      "body_th": "เขียนโปรแกรมได้ทั้ง Ladder, SFC, ST และ Mnemonic และสร้าง Function Block เองด้วย Ladder หรือ Structured Text ได้ใน CPU ยูนิตเวอร์ชัน 3.0 ขึ้นไป"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "CPU Unit lineup",
+      "title_th": "รุ่น CPU",
+      "rows": [
+        { "value": "CJ1H-CPU67H-R / 66H-R / 65H-R / 64H-R: 250K / 120K / 60K / 30K steps, 2,560 I/O points", "label_en": "CJ1-H-R CPU Units", "label_th": "CPU แบบ CJ1-H-R" },
+        { "value": "CJ1H-CPU67H / 66H / 65H: 250K / 120K / 60K steps; CJ1G-CPU45H / 44H / 43H / 42H: 60K / 30K / 20K / 10K steps", "label_en": "CJ1-H CPU Units", "label_th": "CPU แบบ CJ1-H" },
+        { "value": "CJ1G-CPU45 / 44: 60K / 30K steps, 1,280 I/O points", "label_en": "CJ1 CPU Units", "label_th": "CPU แบบ CJ1" },
+        { "value": "CJ1M-CPU23 / 13: 640 points, 20K steps; CPU22 / 12: 320 points, 10K steps; CPU21 / 11: 160 points, 5K steps", "label_en": "CJ1M CPU Units", "label_th": "CPU แบบ CJ1M" },
+        { "value": "CJ1M-CPU13 / 12 / 11 (-ETN)", "label_en": "CJ1M with Ethernet functions", "label_th": "CJ1M รุ่นมีฟังก์ชัน Ethernet" },
+        { "value": "CJ1G-CPU45P / 44P / 43P / 42P", "label_en": "Loop-control CPU Units", "label_th": "CPU สำหรับงานควบคุมลูป" }
+      ]
+    },
+    {
+      "title_en": "Performance",
+      "title_th": "ประสิทธิภาพ",
+      "rows": [
+        { "value": "CJ1-H-R: 0.016 μs; CJ1-H: 0.02 μs; CJ1: 0.08 μs; CJ1M: 0.10 μs", "label_en": "Basic instruction execution time (min.)", "label_th": "เวลาประมวลผลคำสั่งพื้นฐาน (ต่ำสุด)" },
+        { "value": "CJ1-H-R: 0.048 μs; CJ1-H: 0.06 μs; CJ1: 0.12 μs; CJ1M: 0.15 μs", "label_en": "Special instruction execution time (min.)", "label_th": "เวลาประมวลผลคำสั่งพิเศษ (ต่ำสุด)" },
+        { "value": "CJ1M: 32 Kwords (DM only, no EM); CJ1-H / CJ1: 64 to 448 Kwords (DM 32 Kwords + EM)", "label_en": "Data memory", "label_th": "หน่วยความจำข้อมูล" },
+        { "value": "Approx. 400", "label_en": "Ladder instructions", "label_th": "จำนวนคำสั่ง Ladder" },
+        { "value": "288 (cyclic tasks: 32, interrupt tasks: 256)", "label_en": "Number of tasks", "label_th": "จำนวน Task" },
+        { "value": "Ladder, SFC, ST, mnemonics", "label_en": "Programming languages", "label_th": "ภาษาที่ใช้เขียนโปรแกรม" }
+      ]
+    },
+    {
+      "title_en": "System configuration",
+      "title_th": "การจัดระบบ",
+      "rows": [
+        { "value": "No backplane; Units connected directly to each other, DIN track mounting", "label_en": "Unit connection / mounting", "label_th": "การต่อยูนิต / การติดตั้ง" },
+        { "value": "CJ1-H / CJ1: 40 (10 per rack); CJ1M: 20", "label_en": "Max. connectable Units", "label_th": "จำนวนยูนิตที่ต่อได้สูงสุด" },
+        { "value": "CJ1-H / CJ1: 3; CJ1M-CPU13/23: 1; CJ1M-CPU11/12/21/22: not possible", "label_en": "Max. Expansion Racks", "label_th": "จำนวนแร็คขยายสูงสุด" },
+        { "value": "Peripheral port and RS-232C port (all CPU Units)", "label_en": "Built-in communication ports", "label_th": "พอร์ตสื่อสารในตัว" },
+        { "value": "CJ1M CPU Units only", "label_en": "Serial PLC Links", "label_th": "Serial PLC Link" }
+      ]
+    },
+    {
+      "title_en": "CJ1M built-in I/O (CPU21/22/23)",
+      "title_th": "I/O ในตัวของ CJ1M (CPU21/22/23)",
+      "rows": [
+        { "value": "10 inputs, 6 outputs", "label_en": "Built-in I/O points", "label_th": "จำนวน I/O ในตัว" },
+        { "value": "4 inputs", "label_en": "Quick-response interrupt inputs", "label_th": "อินพุตอินเตอร์รัปต์ตอบสนองเร็ว" },
+        { "value": "2 inputs (differential phase 50 kHz or single phase 100 kHz)", "label_en": "High-speed counters", "label_th": "ไฮสปีดเคาน์เตอร์" },
+        { "value": "2 outputs at 100 kHz", "label_en": "Pulse outputs", "label_th": "พัลส์เอาต์พุต" },
+        { "value": "CPU22/23: 2; CPU21: 1", "label_en": "PWM outputs", "label_th": "เอาต์พุต PWM" }
+      ]
+    },
+    {
+      "title_en": "General specifications",
+      "title_th": "ข้อมูลทั่วไป",
+      "rows": [
+        { "value": "0 to 55 °C", "label_en": "Ambient operating temperature", "label_th": "อุณหภูมิใช้งาน" },
+        { "value": "10% to 90% (no condensation)", "label_en": "Ambient operating humidity", "label_th": "ความชื้นใช้งาน" },
+        { "value": "-20 to 70 °C (excluding battery)", "label_en": "Ambient storage temperature", "label_th": "อุณหภูมิจัดเก็บ" },
+        { "value": "CJ1-H / CJ1: 62 mm; CJ1M-CPU1@: 31 mm; CJ1M-CPU2@: 49 mm (H 90 mm × D 65 mm)", "label_en": "CPU Unit width", "label_th": "ความกว้าง CPU" },
+        { "value": "CJ1-H-R: 0.99 A; CJ1-H (CJ1G): 0.91 A; CJ1: 0.91 A; CJ1M: 0.58 A (0.64 A with built-in I/O), at 5 VDC", "label_en": "CPU Unit current consumption", "label_th": "กระแสที่ CPU ใช้" },
+        { "value": "cULus, EC Directives", "label_en": "Standards", "label_th": "มาตรฐาน" }
+      ]
+    }
+  ],
+  "applications_en": "Small to large machine control\nPositioning with built-in pulse outputs (CJ1M)\nHigh-speed sequence control (CJ1H)",
+  "applications_th": "ควบคุมเครื่องจักรขนาดเล็กถึงขนาดใหญ่\nงานกำหนดตำแหน่งด้วยพัลส์เอาต์พุตในตัว (CJ1M)\nงานควบคุมลำดับขั้นความเร็วสูง (CJ1H)",
+  "application_items": [
+    { "image": "", "title_en": "Small to large machine control", "title_th": "ควบคุมเครื่องจักรขนาดเล็กถึงขนาดใหญ่" },
+    { "image": "", "title_en": "Positioning with built-in pulse outputs (CJ1M)", "title_th": "งานกำหนดตำแหน่งด้วยพัลส์เอาต์พุตในตัว (CJ1M)" },
+    { "image": "", "title_en": "High-speed sequence control (CJ1H)", "title_th": "งานควบคุมลำดับขั้นความเร็วสูง (CJ1H)" }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/manual/en/w393_cj1m_g_h_cpu_units_operation_manual_en.pdf",
+  "model_prefixes": "CJ1M-,CJ1G-,CJ1H-",
+  "sources": [
+    { "label": "CJ Series Programmable Controllers Operation Manual (W393-E1-14, 09/2009)", "url": "https://files.omron.eu/downloads/latest/manual/en/w393_cj1m_g_h_cpu_units_operation_manual_en.pdf" },
+    { "label": "Replacement Guide from CJ1M/CJ1G to CJ2M (P068-E1-03)", "url": "https://files.omron.eu/downloads/latest/manual/en/p068_from_cj1m_cj1g_to_cj2m_replacement_guide_en.pdf" },
+    { "label": "CJ1 + CS1 CPUs leaflet (Omron Europe, SF2P_CJ1+CS1_CPUs_EN_INT01_0305)", "url": "https://files.omron.eu/downloads/latest/brochure/en/cj1_cs1_cpus_leaflet_en.pdf" },
+    { "label": "CJ Series various models discontinuation notice (Europe only, rev. Nov. 2025)", "url": "https://files.omron.eu/downloads/latest/discontinuation_notice/en/cj-series_various_models_(europe_only)_discontinuation_notice_en.pdf" }
+  ],
+  "is_new": false,
+  "is_legacy": true,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      { "file": "w393_cj1m_g_h_cpu_units_operation_manual_en.pdf", "revision": "W393-E1-14, revised September 2009", "url": "https://files.omron.eu/downloads/latest/manual/en/w393_cj1m_g_h_cpu_units_operation_manual_en.pdf", "pages_used": "Unit versions table, 2-1-1 Performance Specifications (p. 76-80), 2-1-2 General Specifications (p. 88-89), 2-2-2 CPU Unit Capabilities (p. 92), 2-3-2 CPU Rack unit list (p. 96)" },
+      { "file": "p068_from_cj1m_cj1g_to_cj2m_replacement_guide_en.pdf", "revision": "P068-E1-03", "url": "https://files.omron.eu/downloads/latest/manual/en/p068_from_cj1m_cj1g_to_cj2m_replacement_guide_en.pdf", "pages_used": "cover, p. 1-4 (1.1 CJ1M/CJ2M and 1.2 CJ1G/CJ2M specification comparison), used to cross-check I/O points and execution times and as legacy evidence" },
+      { "file": "cj1_cs1_cpus_leaflet_en.pdf", "revision": "SF2P_CJ1+CS1_CPUs_EN_INT01_0305", "url": "https://files.omron.eu/downloads/latest/brochure/en/cj1_cs1_cpus_leaflet_en.pdf", "pages_used": "overview text only (table text is scrambled in extraction; no values taken from it)" },
+      { "file": "cj-series_various_models_(europe_only)_discontinuation_notice_en.pdf", "revision": "Issue May 30, 2024, revision Nov. 2025", "url": "https://files.omron.eu/downloads/latest/discontinuation_notice/en/cj-series_various_models_(europe_only)_discontinuation_notice_en.pdf", "pages_used": "CJ1G-CPU42P/43P/44P/45P rows (final order Mar-25, no alternative replacement)" }
+    ],
+    "empty_fields": [
+      "highlights[].image",
+      "application_items[].image",
+      "CPU Unit weights per model (not read)",
+      "CJ1M-ETN Ethernet specifications (in W441, not downloaded)",
+      "CJ1M built-in I/O electrical specifications (in W395, not downloaded)",
+      "official CJ1M / CJ1-H datasheets (only available on fa.omron.co.jp / ia.omron.com, 403 for scripts)"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "Compact modular PLC family from 160 to 2,560 I/O points, mounted on DIN track without a backplane.", "why": "Built by editor from W393 unit connection method (no backplane, DIN track) and I/O bit range of the CPU lineup." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from W393 2-1-1 / 2-2-2 and P068 cover/intro." },
+      { "field": "key_specs '160 to 2,560 points', '5K to 250K steps'", "text": "Ranges", "why": "Range derived by editor from W393 CPU lineup (CJ1M-CPU11/21: 160 points, 5K steps; CJ1H-CPU67H-R: 2,560 points, 250K steps)." },
+      { "field": "spec_groups 'CJ1-H-R / CJ1-H' I/O points", "text": "CJ1H: 2,560 points; CJ1G-H: not shown per model", "why": "W393 tables are interleaved in text extraction; W393 2-1-1 and 2-3-2 give 2,560 for CJ1H-H(-R), but 2-2-2 table shows 1,280 bits next to CJ1H-CPU67H. P068 gives CJ1G-CPU42H/43H: 960, CPU44/45/44H/45H: 1,280 (used in description). Check against datasheet." },
+      { "field": "spec_groups 'CJ1M basic instruction execution time 0.10 μs'", "text": "0.10 μs", "why": "W393 lists 0.10 μs for CPU12/13/22/23 and 0.1 μs for the other CJ1M group (heading reads 'CPU11/12', likely CPU11/21); P068 shows 0.10 μs LD for CJ1M. Shown as one value." },
+      { "field": "spec_groups 'CJ1M with Ethernet functions'", "text": "CJ1M-CPU13 / 12 / 11 (-ETN)", "why": "Read from W393 2-3-2 unit list 'CJ1M-CPU13(-ETN)' etc.; Ethernet specs not read (W441)." },
+      { "field": "spec_groups 'Data memory' / 'Current consumption'", "text": "Grouped values", "why": "W393 tables interleaved in extraction; values paired by column order with 2-2-2 table and 2-3-2 list." },
+      { "field": "spec_groups 'CPU Unit width'", "text": "62 / 31 / 49 mm, H 90 mm × D 65 mm", "why": "From W393 CPU Rack dimensions note (b: CJ1-H or CJ1 = 62; CJ1M-CPU1@ = 31; CJ1M-CPU2@ = 49) and rack size 90 × 65 mm." },
+      { "field": "spec_groups symbols lost in PDF text extraction", "text": "μs, °C, ×", "why": "pdftotext dropped these symbols; restored by editor." },
+      { "field": "spec_groups grouping and labels", "text": "Group titles", "why": "Grouping chosen by editor." },
+      { "field": "applications_en / application_items", "text": "Three application items", "why": "No application list in sources; written by editor from CPU capabilities (CJ1M pulse I/O, CJ1H high-speed processing, 160 to 2,560 I/O range)." },
+      { "field": "is_legacy", "text": "true", "why": "Omron publishes P068 'Replacement Guide from CJ1M/CJ1G to CJ2M' (CJ2M replaces CJ1 functions); Omron Europe notice lists CJ1G-CPU4@P final order Mar-25 with no replacement; CJ1 CPU datasheets no longer on the Omron EU CJ series page. A fa.omron.co.jp notice 2020017c (CJ1M end of production, CJ2M recommended) was seen only in a search snippet (403). No verified global discontinuation notice for CJ1H/CJ1G-H." },
+      { "field": "catalog_url", "text": "W393 operation manual", "why": "No CJ1 datasheet available from allowed domains for scripts; W393 used instead." }
+    ],
+    "needs_manual_download": [
+      { "file": "CJ1M CPU Unit datasheet (cj1m-cpu2_ds_e_5_3_csm2075.pdf, 403 for scripts)", "url": "https://www.ia.omron.com/data_pdf/cat/cj1m-cpu2_ds_e_5_3_csm2075.pdf" },
+      { "file": "CJ1M CPU Unit datasheet (cj1m-cpu1_ds_e_5_1_csm2074.pdf, 403 for scripts)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/cj1m-cpu1_ds_e_5_1_csm2074.pdf" },
+      { "file": "CJ1M end-of-production notice 2020017c.pdf (403 for scripts)", "url": "https://www.fa.omron.co.jp/data_pdf/closed/2020017c.pdf" },
+      { "file": "ia.omron.com CJ1M specification page (not fetched, 403 expected)", "url": "https://www.ia.omron.com/products/family/2712/specification.html" }
+    ],
+    "variants": {
+      "included": "CJ1H-CPU67H-R/66H-R/65H-R/64H-R, CJ1H-CPU67H/66H/65H, CJ1G-CPU45H/44H/43H/42H, CJ1G-CPU45/44, CJ1G-CPU45P/44P/43P/42P (loop control), CJ1M-CPU23/22/21, CJ1M-CPU13/12/11 and -ETN versions. All start with CJ1M-, CJ1G- or CJ1H-.",
+      "excluded": "CJ1W- I/O, power supply and special units (shared with CJ2/CJ3 systems) and CJ2M/CJ2H/CJ3M CPU Units are not matched.",
+      "discontinued": "CJ1G-CPU4@P: final order Mar-25 (Europe notice, rev. Nov. 2025). CJ1M/CJ1G: Omron replacement guide P068 to CJ2M. CJ1M end of production notice (fa.omron.co.jp 2020017c) not verified (403)."
+    }
+  }
+}
