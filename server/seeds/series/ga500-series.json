@@ -1,0 +1,445 @@
+{
+  "name": "GA500 Series",
+  "slug": "ga500-series",
+  "tagline": "Industrial AC microdrive for induction, permanent magnet and synchronous reluctance motors, with built-in Safe Torque Off (SIL3, PL e), up to 30 kW.",
+  "tagline_th": "อินเวอร์เตอร์ขนาดเล็กสำหรับงานอุตสาหกรรม ขับได้ทั้งมอเตอร์เหนี่ยวนำ มอเตอร์แม่เหล็กถาวร และมอเตอร์ synchronous reluctance มี Safe Torque Off (SIL3, PL e) ในตัว พิกัดสูงสุด 30 kW",
+  "description": "GA500 is an industrial AC microdrive for single-phase 240 V class (0.1 to 3.7 kW), three-phase 240 V class (0.1 to 22 kW) and three-phase 480 V class (0.2 to 30 kW) supplies. Each model has a Heavy Duty rating (150% for 1 min) and a Normal Duty rating (110% for 1 min). It offers V/f, open loop vector, PM open loop vector, PM advanced open loop vector and EZ open loop vector control for induction, IPM, SPM and synchronous reluctance motors, with output frequency up to 590 Hz. Dual-channel Safe Torque Off (SIL3, PL e), a braking transistor, coated PCBs and a 24 VDC control power input are built in, and DriveWorksEZ adds custom logic inside the drive. RS-485 (Modbus RTU) is standard, and option cards add CANopen, CC-Link, DeviceNet, EtherCAT, EtherNet/IP, MECHATROLINK-II/III, Modbus TCP, PROFIBUS-DP, PROFINET and LONWORKS.",
+  "description_th": "GA500 คืออินเวอร์เตอร์ขนาดเล็ก (microdrive) สำหรับงานอุตสาหกรรม ใช้กับไฟ 240 V 1 เฟส (0.1 ถึง 3.7 kW) 240 V 3 เฟส (0.1 ถึง 22 kW) และ 480 V 3 เฟส (0.2 ถึง 30 kW) ทุกรุ่นมีพิกัด Heavy Duty (150% 1 นาที) และพิกัด Normal Duty (110% 1 นาที) ควบคุมได้แบบ V/f, open loop vector, PM open loop vector, PM advanced open loop vector และ EZ open loop vector ขับได้ทั้งมอเตอร์เหนี่ยวนำ มอเตอร์ IPM, SPM และมอเตอร์ synchronous reluctance ความถี่เอาต์พุตสูงสุด 590 Hz มี Safe Torque Off แบบ 2 ช่อง (SIL3, PL e) ทรานซิสเตอร์เบรก แผงวงจรเคลือบ และอินพุตไฟเลี้ยงวงจรควบคุม 24 VDC ในตัว และใช้ DriveWorksEZ สร้างลอจิกเองในอินเวอร์เตอร์ได้ มี RS-485 (Modbus RTU) เป็นมาตรฐาน และเพิ่ม CANopen, CC-Link, DeviceNet, EtherCAT, EtherNet/IP, MECHATROLINK-II/III, Modbus TCP, PROFIBUS-DP, PROFINET และ LONWORKS ได้ด้วยการ์ดเสริม",
+  "key_specs": [
+    {
+      "value": "0.1 to 30 kW",
+      "label_en": "Rated motor output",
+      "label_th": "พิกัดมอเตอร์"
+    },
+    {
+      "value": "1-phase 240 V / 3-phase 240 V / 3-phase 480 V",
+      "label_en": "Power supply",
+      "label_th": "แหล่งจ่ายไฟ"
+    },
+    {
+      "value": "V/f, open loop vector (IM/PM), advanced open loop vector (PM), EZ open loop vector",
+      "label_en": "Control method",
+      "label_th": "วิธีควบคุม"
+    },
+    {
+      "value": "RS-485 Modbus RTU (built in); fieldbus option cards",
+      "label_en": "Communications",
+      "label_th": "การสื่อสาร"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Safe Torque Off built in",
+      "title_th": "มี Safe Torque Off ในตัว",
+      "body_en": "A dual-channel Safe Torque Off function (IEC/EN 61800-5-2 STO, IEC/EN 61508 SIL3, EN ISO 13849-1 PL e) is built in for easy machine integration of emergency stop functions.",
+      "body_th": "มีฟังก์ชัน Safe Torque Off แบบ 2 ช่องในตัว (IEC/EN 61800-5-2 STO, IEC/EN 61508 SIL3, EN ISO 13849-1 PL e) ช่วยให้รวมฟังก์ชันหยุดฉุกเฉินเข้ากับเครื่องจักรได้ง่าย"
+    },
+    {
+      "image": "",
+      "title_en": "One drive for many motor types",
+      "title_th": "อินเวอร์เตอร์ตัวเดียวขับมอเตอร์ได้หลายแบบ",
+      "body_en": "GA500 controls induction, interior and surface permanent magnet, and synchronous reluctance motors. It gives 590 Hz output frequency and open loop zero speed and torque control of permanent magnet motors.",
+      "body_th": "GA500 ควบคุมได้ทั้งมอเตอร์เหนี่ยวนำ มอเตอร์แม่เหล็กถาวรแบบ IPM และ SPM และมอเตอร์ synchronous reluctance ความถี่เอาต์พุตสูงสุด 590 Hz และควบคุมแรงบิดที่ความเร็วศูนย์ของมอเตอร์แม่เหล็กถาวรได้โดยไม่ต้องใช้ feedback"
+    },
+    {
+      "image": "",
+      "title_en": "Easy network integration",
+      "title_th": "เชื่อมต่อเครือข่ายได้ง่าย",
+      "body_en": "Modbus RTU over RS-485 is built in, and GA500 supports all major industrial networks with option cards. Up to 5 drives can share one network option card through the RS-485 terminals, cutting the number of option cards by up to 80%.",
+      "body_th": "มี Modbus RTU ผ่าน RS-485 ในตัว และรองรับเครือข่ายอุตสาหกรรมหลักทั้งหมดด้วยการ์ดเสริม อินเวอร์เตอร์สูงสุด 5 ตัวใช้การ์ดเครือข่ายร่วมกัน 1 ใบผ่านขั้ว RS-485 ได้ ลดจำนวนการ์ดเสริมได้สูงสุด 80%"
+    },
+    {
+      "image": "",
+      "title_en": "Programming without main power",
+      "title_th": "ตั้งค่าได้โดยไม่ต้องจ่ายไฟหลัก",
+      "body_en": "The drive can be programmed through its USB port from a PC or mobile device without main power, even while still in the box. A 24 VDC input keeps the controller and network communication running during loss of main power.",
+      "body_th": "ตั้งค่าอินเวอร์เตอร์ผ่านพอร์ต USB จาก PC หรืออุปกรณ์มือถือได้โดยไม่ต้องจ่ายไฟหลัก แม้ยังอยู่ในกล่อง และอินพุต 24 VDC ช่วยให้วงจรควบคุมและการสื่อสารเครือข่ายยังทำงานได้เมื่อไฟหลักดับ"
+    },
+    {
+      "image": "",
+      "title_en": "DriveWorksEZ and software tools",
+      "title_th": "DriveWorksEZ และซอฟต์แวร์",
+      "body_en": "DriveWorksEZ creates custom logic with a drag-and-drop interface and 400+ function blocks, removing the need for an external controller. DriveWizard Industrial and the DriveWizard Mobile app handle parameter setup, backup and monitoring.",
+      "body_th": "DriveWorksEZ สร้างลอจิกเองได้ด้วยการลากวาง มีบล็อกฟังก์ชันมากกว่า 400 แบบ จึงไม่ต้องใช้ตัวควบคุมภายนอก และใช้ DriveWizard Industrial กับแอป DriveWizard Mobile ตั้งค่า สำรองพารามิเตอร์ และมอนิเตอร์อินเวอร์เตอร์ได้"
+    },
+    {
+      "image": "",
+      "title_en": "Flexible installation, rugged design",
+      "title_th": "ติดตั้งได้หลายแบบ ทนทาน",
+      "body_en": "GA500 supports side-by-side mounting, DIN rail mounting (up to 7.5 HP) and external heatsink mounting, with a UL Type 1 kit and a built-in EMC filter version available. Coated PCBs are standard, and the drive works in ambient temperatures from -10 to 50°C without derating (up to 60°C with derating).",
+      "body_th": "GA500 ติดตั้งชิดกันได้ ติดราง DIN ได้ (ถึง 7.5 HP) และติดตั้งฮีตซิงก์ไว้นอกตู้ได้ มีชุด UL Type 1 และรุ่นที่มี EMC filter ในตัวให้เลือก แผงวงจรเคลือบเป็นมาตรฐาน ใช้งานได้ที่อุณหภูมิแวดล้อม -10 ถึง 50°C โดยไม่ต้องลดพิกัด (ถึง 60°C เมื่อลดพิกัด)"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Ratings",
+      "title_th": "พิกัด",
+      "rows": [
+        {
+          "value": "1/6 to 5 HP (0.1 to 3.7 kW)",
+          "label_en": "240 V class single-phase",
+          "label_th": "240 V 1 เฟส"
+        },
+        {
+          "value": "1/6 to 30 HP (0.1 to 22 kW)",
+          "label_en": "240 V class three-phase",
+          "label_th": "240 V 3 เฟส"
+        },
+        {
+          "value": "1/2 to 40 HP (0.2 to 30 kW)",
+          "label_en": "480 V class three-phase",
+          "label_th": "480 V 3 เฟส"
+        },
+        {
+          "value": "200 to 240 V, 380 to 480 V (-15% to +10%), 50/60 Hz ±5%",
+          "label_en": "Rated input voltage",
+          "label_th": "แรงดันไฟเข้า"
+        },
+        {
+          "value": "HD 150% 1 min; ND 110% 1 min",
+          "label_en": "Overload capability",
+          "label_th": "พิกัดโหลดเกิน"
+        },
+        {
+          "value": "0 to 590 Hz (special software for up to 1000 Hz)",
+          "label_en": "Output frequency",
+          "label_th": "ความถี่เอาต์พุต"
+        },
+        {
+          "value": "Built-in braking transistor; approx. 20% without resistor, approx. 125% with dynamic braking option",
+          "label_en": "Braking",
+          "label_th": "การเบรก"
+        },
+        {
+          "value": "Built-in EMC filter (optional version); external EMC filters, AC reactors and DC chokes (options)",
+          "label_en": "EMC and harmonic countermeasures",
+          "label_th": "EMC และการลดฮาร์มอนิก"
+        }
+      ]
+    },
+    {
+      "title_en": "Control",
+      "title_th": "การควบคุม",
+      "rows": [
+        {
+          "value": "V/f control, open loop vector, PM open loop vector, PM advanced open loop vector, EZ vector control",
+          "label_en": "Control method",
+          "label_th": "วิธีควบคุม"
+        },
+        {
+          "value": "Induction (IM), interior or surface permanent magnet (IPM/SPM), synchronous reluctance (SynRM)",
+          "label_en": "Motor types",
+          "label_th": "ชนิดมอเตอร์"
+        },
+        {
+          "value": "Digital: 0.01 Hz; analog: 1/2048 of max. output frequency (11-bit signed)",
+          "label_en": "Frequency setting resolution",
+          "label_th": "ความละเอียดการตั้งความถี่"
+        },
+        {
+          "value": "150%/3 Hz (V/f), 150%/1 Hz (OLV), 100%/5% speed (OLV/PM), 100%/0 min⁻¹ (AOLV/PM with high frequency injection), 100%/10% speed (EZOLV)",
+          "label_en": "Starting torque",
+          "label_th": "แรงบิดเริ่มต้น"
+        },
+        {
+          "value": "1:40 (V/f), 1:100 (OLV), 1:10 (OLV/PM), 1:100 (AOLV/PM with high frequency injection), 1:10 (EZOLV)",
+          "label_en": "Speed control range",
+          "label_th": "ช่วงควบคุมความเร็ว"
+        },
+        {
+          "value": "0.0 to 6000.0 s (4 pairs of settings)",
+          "label_en": "Accel/decel time",
+          "label_th": "เวลาเร่ง/ลดความเร็ว"
+        },
+        {
+          "value": "PID control with sleep function, droop control, momentary power loss ride-thru, speed search, overexcitation braking, energy saving, auto restart, overvoltage suppression, application presets, vibration suppression, 17-step speed (max.), auto-tuning, DriveWorksEZ",
+          "label_en": "Functions",
+          "label_th": "ฟังก์ชัน"
+        }
+      ]
+    },
+    {
+      "title_en": "I/O and communication",
+      "title_th": "I/O และการสื่อสาร",
+      "rows": [
+        {
+          "value": "7 (S1 to S7, 24 VDC)",
+          "label_en": "Multi-function digital inputs",
+          "label_th": "อินพุตดิจิทัลอเนกประสงค์"
+        },
+        {
+          "value": "2 (H1, H2, Safe Torque Off)",
+          "label_en": "Safe disable inputs",
+          "label_th": "อินพุต safe disable"
+        },
+        {
+          "value": "2 (A1: 0 to 10 V or -10 to +10 V; A2: 0 to 10 V, -10 to +10 V, 4 to 20 mA or 0 to 20 mA)",
+          "label_en": "Analog inputs",
+          "label_th": "อินพุตอนาล็อก"
+        },
+        {
+          "value": "1 (RP, 0 to 32 kHz)",
+          "label_en": "Pulse train input",
+          "label_th": "อินพุต pulse train"
+        },
+        {
+          "value": "1 fault relay (MA/MB/MC, form C, 250 VAC/30 VDC, 10 mA to 1 A), 2 photocoupler outputs (P1/P2, 48 V, 2 to 50 mA)",
+          "label_en": "Outputs",
+          "label_th": "เอาต์พุต"
+        },
+        {
+          "value": "Pulse train output (MP, max. 32 kHz), analog output (AM, 0 to 10 V or 4 to 20 mA)",
+          "label_en": "Monitor outputs",
+          "label_th": "เอาต์พุตมอนิเตอร์"
+        },
+        {
+          "value": "RS-485 MEMOBUS/Modbus RTU, max. 115.2 kbps",
+          "label_en": "Communication (built in)",
+          "label_th": "การสื่อสาร (ในตัว)"
+        },
+        {
+          "value": "CANopen, CC-Link, DeviceNet, EtherCAT, EtherNet/IP, EtherNet/IP dual port, MECHATROLINK-II, MECHATROLINK-III, Modbus TCP, Modbus TCP dual port, PROFIBUS-DP, PROFINET, LONWORKS (requires option card carrier JOHB-GA50)",
+          "label_en": "Communication options",
+          "label_th": "การ์ดสื่อสารเสริม"
+        },
+        {
+          "value": "DriveWizard Industrial, DriveWizard Mobile, DriveWorksEZ",
+          "label_en": "PC tool",
+          "label_th": "ซอฟต์แวร์ตั้งค่า"
+        }
+      ]
+    },
+    {
+      "title_en": "Protection and environment",
+      "title_th": "การป้องกันและสภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "IP20/Protected Chassis (standard), IP20/UL Type 1 kit (optional)",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "-10 to 50°C (IP20/Protected Chassis), -10 to 40°C (IP20/UL Type 1), up to 60°C with derating",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "-40 to 70°C (short-term transport)",
+          "label_en": "Storage temperature",
+          "label_th": "อุณหภูมิเก็บรักษา"
+        },
+        {
+          "value": "95% RH or less (no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "Up to 1000 m without derating; up to 4000 m with derating",
+          "label_en": "Altitude",
+          "label_th": "ความสูงติดตั้ง"
+        },
+        {
+          "value": "10 to 20 Hz: 9.8 m/s²; 20 to 55 Hz: 5.9 m/s²",
+          "label_en": "Vibration",
+          "label_th": "ความสั่นสะเทือน"
+        },
+        {
+          "value": "Side-by-side, DIN rail, external heatsink",
+          "label_en": "Mounting",
+          "label_th": "การติดตั้ง"
+        },
+        {
+          "value": "IEC 60721-3-3, Class 3C2 (chemical gases), Class 3S2 (solid particles)",
+          "label_en": "PCB conformal coating",
+          "label_th": "การเคลือบแผงวงจร"
+        },
+        {
+          "value": "IEC/EN 61800-5-2 STO, IEC/EN 61508 SIL3, EN ISO 13849-1 PL e; CE, UL, cUL, KC, RCM, EAC, RoHS",
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Conveyors",
+      "title_th": "สายพานลำเลียง"
+    },
+    {
+      "image": "",
+      "title_en": "Pumps",
+      "title_th": "ปั๊ม"
+    },
+    {
+      "image": "",
+      "title_en": "Fans",
+      "title_th": "พัดลม"
+    },
+    {
+      "image": "",
+      "title_en": "Mixers",
+      "title_th": "เครื่องผสม"
+    },
+    {
+      "image": "",
+      "title_en": "Machining centers",
+      "title_th": "เครื่องจักรกลซีเอ็นซี (machining center)"
+    }
+  ],
+  "catalog_url": "https://www.yaskawa.com/delegate/getAttachment?documentId=BL.GA500.01&cmd=documents&documentName=BL.GA500.01.pdf",
+  "model_prefixes": "",
+  "sources": [
+    {
+      "label": "GA500 AC Microdrive brochure (BL.GA500.01, 04/25/2022), p.2-15",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=BL.GA500.01&cmd=documents&documentName=BL.GA500.01.pdf"
+    },
+    {
+      "label": "GA500 Industrial AC Microdrive data sheet (DT.GA500.01, 03/09/2021), p.1-2",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=DT.GA500.01&cmd=documents&documentName=DT.GA500.01.pdf"
+    },
+    {
+      "label": "Microdrive Selection Guide (SL.GA500.01, Nov. 2026), p.16-17",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SL.GA500.01&cmd=documents&documentName=SL.GA500.01.pdf"
+    },
+    {
+      "label": "YASKAWA AC Drive GA500 Installation & Primary Operation, finless-type (TOEPC7106170YB), p.11-15, 76-77",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=TOEPC7106170Y&cmd=documents&documentName=TOEPC7106170Y.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "family_name": "GA500 Series is correct: brochure and data sheet title 'GA500 Industrial AC Microdrive', manual 'YASKAWA AC Drive GA500'. Catalog code GA50U... (brochure p.14); manual uses CIPR-GA50...",
+    "source_files": [
+      {
+        "file": "BL.GA500.01.pdf",
+        "revision": "BL.GA500.01, 04/25/2022, 2,915,611 bytes",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=BL.GA500.01&cmd=documents&documentName=BL.GA500.01.pdf",
+        "pages_used": "2-3 (features, power range), 4-5 (keypad, USB, 24 VDC), 6-7 (networks, motor types, 590 Hz), 8-9 (STO, EMC filter, mounting, coated PCB, ambient), 10-11 (software tools), 12-13 (applications), 14-15 (catalog code, ratings table, specifications)"
+      },
+      {
+        "file": "DT.GA500.01.pdf",
+        "revision": "DT.GA500.01, 03/09/2021, 144,268 bytes",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=DT.GA500.01&cmd=documents&documentName=DT.GA500.01.pdf",
+        "pages_used": "1 (ratings table), 2 (specifications)"
+      },
+      {
+        "file": "SL.GA500.01.pdf",
+        "revision": "SL.GA500.01 revision 1, November 2026, 1,815,573 bytes",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SL.GA500.01&cmd=documents&documentName=SL.GA500.01.pdf",
+        "pages_used": "16 (GA500 specifications), 17 (network communication options, option card carrier JOHB-GA50)"
+      },
+      {
+        "file": "TOEPC7106170Y.pdf",
+        "revision": "TOEPC7106170YB (finless-type, CIPR-GA50UxxxxAJxx), revision 3 June 2025, 9,276,195 bytes",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=TOEPC7106170Y&cmd=documents&documentName=TOEPC7106170Y.pdf",
+        "pages_used": "12 (standards, overload protection), 13-15 (Table 4.4 control characteristics: control methods, frequency resolution, starting torque, speed control range, accel/decel, braking torque, main functions), 76-77 (Tables 10.4-10.6 control circuit terminals)"
+      }
+    ],
+    "discontinued": "No discontinuation notice in the documents read; GA500 is the current product (V1000 product page says it is replaced by GA500). is_legacy false.",
+    "doc_conflicts": [
+      "480 V three-phase minimum: data sheet p.2 and brochure p.15 spec table say '1/4 to 40 HP (0.2 to 30 kW)'; brochure p.2/p.5 and selection guide p.16 say '1/2 to 40 HP'; ratings tables show smallest 480 V model GA50U4001 at 1/2 HP. Used '1/2 to 40 HP (0.2 to 30 kW)' as in the selection guide; kW value 0.2 kept as written in all three documents. The GA501 page of the selection guide says 0.4 kW.",
+      "Max. output frequency: data sheet/brochure/selection guide spec tables say 0 to 590 Hz (special software for up to 1000 Hz); brochure p.6 says '590 Hz output frequency (optional: up to 2000 Hz)' and selection guide ratings tables have a '2000 Hz' column. Used the spec table value.",
+      "Advanced open loop: data sheet and brochure say 'Advanced Open Loop (PM)'; selection guide p.16 says 'Advanced Open Loop (IM/PM)'; manual lists only 'PM Advanced Open Loop Vector'. Used manual wording.",
+      "Spec tables in data sheet, brochure and selection guide have labels shifted by one row in text extraction (e.g. 'Shock' next to vibration values); values were re-paired with their labels by editor.",
+      "Control characteristics come from the finless-type installation manual (TOEPC7106170Y); the standard-type Technical Manual (SIEPC71061752) was not read (see needs_manual_download). Finless-type environment rows (ambient -10 to +35°C, storage -20 to +70°C) were not used; environment values are from data sheet/brochure/selection guide for standard IP20/Protected Chassis models."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (no applications paragraph; list put in application_items)",
+      "highlights[].image / application_items[].image",
+      "model_prefixes (left empty by instruction; no GA500 products in DB)",
+      "Carrier frequency (not found in the documents read)",
+      "HD/ND kW split per voltage class (documents give HP per model only; overall kW range used)",
+      "Weight/dimensions not put on page (per-frame table only)"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "Industrial AC microdrive for induction, permanent magnet and synchronous reluctance motors, with built-in Safe Torque Off (SIL3, PL e), up to 30 kW.",
+        "why": "Built from brochure p.2-9 feature list and data sheet capacity range."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from data sheet p.2, brochure p.2-15 and manual p.13-15."
+      },
+      {
+        "field": "highlights",
+        "text": "All 6 titles and bodies",
+        "why": "Condensed from brochure p.2-11; titles chosen by editor."
+      },
+      {
+        "field": "key_specs 'Rated motor output'",
+        "text": "0.1 to 30 kW",
+        "why": "Combined smallest and largest kW of all voltage classes from data sheet p.2."
+      },
+      {
+        "field": "spec_groups 'Ratings' Rated input voltage",
+        "text": "200 to 240 V, 380 to 480 V (-15% to +10%), 50/60 Hz ±5%",
+        "why": "Combined rated voltage and input frequency rows of data sheet p.2."
+      },
+      {
+        "field": "spec_groups 'Ratings' EMC and harmonic countermeasures",
+        "text": "Built-in EMC filter (optional version); external EMC filters, AC reactors and DC chokes (options)",
+        "why": "Combined brochure p.8 (with/without built-in EMC filter, catalog code E) and data sheet 'Additional Options' list."
+      },
+      {
+        "field": "spec_groups 'Control' (control method, resolution, starting torque, speed range, accel/decel, braking torque)",
+        "text": "Values from Table 4.4",
+        "why": "Taken from the finless-type installation manual; assumed same for standard GA500 models because the standard Technical Manual was not read."
+      },
+      {
+        "field": "spec_groups 'Control' Functions",
+        "text": "PID control with sleep function, droop control, ...",
+        "why": "Selected by editor from data sheet 'Additional Functions' and manual p.15 main control functions list."
+      },
+      {
+        "field": "spec_groups 'I/O and communication' terminal details",
+        "text": "Signal levels of S1-S7, H1/H2, A1/A2, RP, MA/MB/MC, P1/P2, MP, AM",
+        "why": "Counts from data sheet p.2; signal levels from finless-type manual Tables 10.4-10.6 (p.76-77), assumed same for standard models."
+      },
+      {
+        "field": "spec_groups 'I/O and communication' PC tool",
+        "text": "DriveWizard Industrial, DriveWizard Mobile, DriveWorksEZ",
+        "why": "From brochure p.10-11 software tools page; no dedicated software table."
+      },
+      {
+        "field": "spec_groups 'Protection and environment' Standards",
+        "text": "IEC/EN 61800-5-2 STO, IEC/EN 61508 SIL3, EN ISO 13849-1 PL e; CE, UL, cUL, KC, RCM, EAC, RoHS",
+        "why": "Combined data sheet p.2 'Functional Safety' and 'Standards' rows."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles",
+        "why": "Grouping chosen by editor, mirrors V1000 Series file."
+      },
+      {
+        "field": "application_items",
+        "text": "Conveyors, Pumps, Fans, Mixers, Machining centers",
+        "why": "Taken from brochure p.12-13 application list; Thai titles by editor."
+      },
+      {
+        "field": "symbols lost in PDF text extraction",
+        "text": "°, ±, ², ⁻¹",
+        "why": "pdftotext output these as replacement characters; restored by editor."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "GA500 Technical Manual SIEPC71061752 (15.3 MB, over 10 MB limit)",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC71061752&cmd=documents&documentName=SIEPC71061752.pdf"
+      }
+    ],
+    "variants": {
+      "model_code_pattern": "GA50{region}{voltage}{current}{EMC filter}{enclosure}{environment} (brochure p.14), manual form CIPR-GA50{region}xxxx... Region: A Japan, B China, C Europe, T Asia, U Americas. Voltage: B = 1-phase 240 V (B001-B018), 2 = 3-phase 240 V (2001-2082), 4 = 3-phase 480 V (4001-4060). EMC filter: A none, E built-in. Enclosure: B IP20/Protected Chassis, J finless (IP20/UL Open Type). Environment: A standard; manual also lists K, M, N, P, S. Examples: GA50UB001ABA, GA50U2082ABA, GA50U4060ABA.",
+      "prefix_note": "model_prefixes left empty by instruction (no GA500 products in DB). Possible prefixes 'GA50' / 'CIPR-GA50' would also match GA501 models listed in the same selection guide.",
+      "other_prefixes_used_in_system": "Option cards SI-P3, SI-N3, SI-S3, SI-C3, SI-T3, SI-ET3, JOHB-SMP3-MB; option card carrier JOHB-GA50; keypads JVOP-KPLCA04MEB, JVOP-KPLCC04MBB; not part of this series."
+    }
+  }
+}

@@ -1,0 +1,433 @@
+{
+  "name": "GA700 Series",
+  "slug": "ga700-series",
+  "tagline": "Industrial AC drive for induction, PM and synchronous reluctance motors, with tuning-less EZ Vector control and STO SIL3, up to 630 kW.",
+  "tagline_th": "อินเวอร์เตอร์สำหรับงานอุตสาหกรรม ขับได้ทั้งมอเตอร์เหนี่ยวนำ มอเตอร์ PM และมอเตอร์ synchronous reluctance ควบคุมแบบ EZ Vector โดยไม่ต้อง tuning มี STO SIL3 พิกัดสูงสุด 630 kW",
+  "description": "GA700 is a general-purpose AC drive for industrial applications on three-phase 200 V class (0.55 to 110 kW) and three-phase 400 V class (0.55 to 630 kW) supplies. Each model has a Heavy Duty rating (150% for 60 s) and a Normal Duty rating (110% for 60 s). One drive controls induction motors, interior and surface permanent magnet motors and synchronous reluctance motors, with V/f, open loop and closed loop vector, PM vector and EZ Vector control, a speed control range of up to 1:1500 in closed loop and an output frequency of up to 590 Hz. A dual-channel Safe Torque Off with EDM output (SIL3, PL e) is built in. MEMOBUS/Modbus RS-485 is standard, and option cards add CC-Link, DeviceNet, CANopen, PROFIBUS-DP, MECHATROLINK-II/III, POWERLINK, EtherCAT, EtherNet/IP, Modbus TCP/IP and PROFINET. Setup is made easy by the LCD keypad with start-up wizards, DriveWizard, DriveWizard Mobile and DriveWorksEZ.",
+  "description_th": "GA700 คืออินเวอร์เตอร์อเนกประสงค์สำหรับงานอุตสาหกรรม ใช้กับไฟ 200 V 3 เฟส (0.55 ถึง 110 kW) และ 400 V 3 เฟส (0.55 ถึง 630 kW) ทุกรุ่นมีพิกัด Heavy Duty (150% 60 วินาที) และพิกัด Normal Duty (110% 60 วินาที) อินเวอร์เตอร์ตัวเดียวควบคุมได้ทั้งมอเตอร์เหนี่ยวนำ มอเตอร์แม่เหล็กถาวรแบบ IPM และ SPM และมอเตอร์ synchronous reluctance ด้วยการควบคุมแบบ V/f, open loop และ closed loop vector, PM vector และ EZ Vector ช่วงควบคุมความเร็วสูงสุด 1:1500 ในโหมด closed loop และความถี่เอาต์พุตสูงสุด 590 Hz มี Safe Torque Off แบบ 2 ช่องพร้อมเอาต์พุต EDM (SIL3, PL e) ในตัว มี MEMOBUS/Modbus RS-485 เป็นมาตรฐาน และเพิ่ม CC-Link, DeviceNet, CANopen, PROFIBUS-DP, MECHATROLINK-II/III, POWERLINK, EtherCAT, EtherNet/IP, Modbus TCP/IP และ PROFINET ได้ด้วยการ์ดเสริม ตั้งค่าง่ายด้วยคีย์แพด LCD ที่มี start-up wizard, DriveWizard, DriveWizard Mobile และ DriveWorksEZ",
+  "key_specs": [
+    {
+      "value": "0.55 to 630 kW",
+      "label_en": "Rated motor output",
+      "label_th": "พิกัดมอเตอร์"
+    },
+    {
+      "value": "3-phase 200 V / 3-phase 400 V",
+      "label_en": "Power supply",
+      "label_th": "แหล่งจ่ายไฟ"
+    },
+    {
+      "value": "V/f, open/closed loop vector, PM vector, EZ Vector",
+      "label_en": "Control method",
+      "label_th": "วิธีควบคุม"
+    },
+    {
+      "value": "MEMOBUS/Modbus RS-485 (built in); fieldbus option cards",
+      "label_en": "Communications",
+      "label_th": "การสื่อสาร"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "One drive for all motor types",
+      "title_th": "อินเวอร์เตอร์ตัวเดียวสำหรับมอเตอร์ทุกแบบ",
+      "body_en": "GA700 controls induction motors, interior and surface permanent magnet motors and synchronous reluctance motors. EZ Vector control runs these motors without comprehensive tuning, and closed loop control reaches a speed control range of 1:1500. Zero speed control is possible without an encoder.",
+      "body_th": "GA700 ควบคุมได้ทั้งมอเตอร์เหนี่ยวนำ มอเตอร์แม่เหล็กถาวรแบบ IPM และ SPM และมอเตอร์ synchronous reluctance การควบคุมแบบ EZ Vector ขับมอเตอร์เหล่านี้ได้โดยไม่ต้อง tuning อย่างละเอียด การควบคุมแบบ closed loop ให้ช่วงควบคุมความเร็ว 1:1500 และควบคุมที่ความเร็วศูนย์ได้โดยไม่ต้องใช้ encoder"
+    },
+    {
+      "image": "",
+      "title_en": "Integrated functional safety",
+      "title_th": "มีความปลอดภัยเชิงฟังก์ชันในตัว",
+      "body_en": "A built-in dual-channel Safe Torque Off circuit with EDM output meets SIL3 and PL e (IEC 61800-5-2, IEC 61508, ISO 13849-1) and is TÜV Süd certified. It replaces mechanical emergency relays and reduces the number of parts.",
+      "body_th": "มีวงจร Safe Torque Off แบบ 2 ช่องพร้อมเอาต์พุต EDM ในตัว ผ่านมาตรฐาน SIL3 และ PL e (IEC 61800-5-2, IEC 61508, ISO 13849-1) และได้รับการรับรองจาก TÜV Süd ใช้แทนรีเลย์หยุดฉุกเฉินแบบกลไก และลดจำนวนอุปกรณ์ในระบบ"
+    },
+    {
+      "image": "",
+      "title_en": "Effortless network integration",
+      "title_th": "เชื่อมต่อเครือข่ายได้ง่าย",
+      "body_en": "MEMOBUS/Modbus RS-485 up to 115.2 kbit/s is built in, and option cards support all major fieldbus and Ethernet networks. Up to five drives can be connected through one fieldbus option card, and the embedded 24 VDC control power input keeps communication running during main power loss.",
+      "body_th": "มี MEMOBUS/Modbus RS-485 ความเร็วสูงสุด 115.2 kbit/s ในตัว และรองรับ fieldbus และเครือข่าย Ethernet หลักทุกแบบด้วยการ์ดเสริม เชื่อมอินเวอร์เตอร์ได้สูงสุด 5 ตัวผ่านการ์ด fieldbus ใบเดียว และอินพุตไฟเลี้ยงควบคุม 24 VDC ในตัวช่วยให้สื่อสารได้ต่อเนื่องแม้ไฟหลักดับ"
+    },
+    {
+      "image": "",
+      "title_en": "Quick and easy setup",
+      "title_th": "ตั้งค่าได้รวดเร็วและง่าย",
+      "body_en": "The LCD keypad has start-up wizards, a copy function for up to 4 parameter sets, a real-time clock and data logging to a micro SD card. The drive can be programmed through USB without main power, and DriveWizard Mobile lets users set up and monitor the drive from a smartphone or tablet.",
+      "body_th": "คีย์แพด LCD มี start-up wizard ฟังก์ชันคัดลอกค่าพารามิเตอร์ได้สูงสุด 4 ชุด นาฬิกาเวลาจริง และบันทึกข้อมูลลงการ์ด micro SD ตั้งโปรแกรมผ่าน USB ได้โดยไม่ต้องจ่ายไฟหลัก และใช้ DriveWizard Mobile ตั้งค่าและมอนิเตอร์อินเวอร์เตอร์จากสมาร์ทโฟนหรือแท็บเล็ตได้"
+    },
+    {
+      "image": "",
+      "title_en": "DriveWizard and DriveWorksEZ",
+      "title_th": "DriveWizard และ DriveWorksEZ",
+      "body_en": "DriveWizard manages parameters, monitors in real time and has a 6-channel scope function. DriveWorksEZ offers drag-and-drop programming with more than 300 function blocks, so custom functions can be added without an external PLC.",
+      "body_th": "DriveWizard ใช้จัดการพารามิเตอร์ มอนิเตอร์แบบเวลาจริง และมีฟังก์ชัน scope 6 ช่อง ส่วน DriveWorksEZ ให้เขียนโปรแกรมแบบลากวางด้วยบล็อกฟังก์ชันมากกว่า 300 แบบ เพิ่มฟังก์ชันเฉพาะงานได้โดยไม่ต้องใช้ PLC ภายนอก"
+    },
+    {
+      "image": "",
+      "title_en": "Flexible and reliable package",
+      "title_th": "ติดตั้งยืดหยุ่นและเชื่อถือได้",
+      "body_en": "Coated boards are standard, an EMC filter and a DC reactor (22 kW HD and above) are built in, and a braking transistor is built in on smaller models. The drive supports side-by-side and horizontal mounting, an optional NEMA Type 1 kit and an IP55/NEMA Type 12 external heatsink, with up to 50% smaller footprint than previous drives.",
+      "body_th": "มีแผงวงจรเคลือบป้องกันเป็นมาตรฐาน มี EMC filter และ DC reactor (ตั้งแต่ 22 kW HD ขึ้นไป) ในตัว และมีทรานซิสเตอร์เบรกในตัวสำหรับรุ่นเล็ก ติดตั้งชิดกันและติดตั้งแนวนอนได้ มีชุด NEMA Type 1 เสริม และแบบฮีตซิงก์ภายนอก IP55/NEMA Type 12 ขนาดพื้นที่ติดตั้งเล็กลงสูงสุด 50% เมื่อเทียบกับรุ่นก่อน"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Ratings",
+      "title_th": "พิกัด",
+      "rows": [
+        {
+          "value": "0.55 to 110 kW (HD), 0.75 to 110 kW (ND)",
+          "label_en": "200 V class three-phase",
+          "label_th": "200 V 3 เฟส"
+        },
+        {
+          "value": "0.55 to 560 kW (HD), 0.75 to 630 kW (ND)",
+          "label_en": "400 V class three-phase",
+          "label_th": "400 V 3 เฟส"
+        },
+        {
+          "value": "Three-phase 200 to 240 VAC, three-phase 380 to 480 VAC, 50/60 Hz (-15% to +10%, frequency ±5%)",
+          "label_en": "Rated input voltage",
+          "label_th": "แรงดันไฟเข้า"
+        },
+        {
+          "value": "HD 150% 60 s; ND 110% 60 s",
+          "label_en": "Overload capability",
+          "label_th": "พิกัดโหลดเกิน"
+        },
+        {
+          "value": "590 Hz",
+          "label_en": "Max. output frequency",
+          "label_th": "ความถี่เอาต์พุตสูงสุด"
+        },
+        {
+          "value": "Built-in braking transistor (models 2004 to 2138, 4002 to 4168); approx. 125% braking torque with dynamic braking option (10% ED, 10 s)",
+          "label_en": "Braking",
+          "label_th": "การเบรก"
+        },
+        {
+          "value": "Built-in DC reactor (22 kW HD and above); built-in EMC filter (C3, 400 V class)",
+          "label_en": "Harmonic countermeasures",
+          "label_th": "การลดฮาร์มอนิก"
+        }
+      ]
+    },
+    {
+      "title_en": "Control",
+      "title_th": "การควบคุม",
+      "rows": [
+        {
+          "value": "V/f, V/f with encoder, open loop vector, closed loop vector, advanced open loop vector, PM open loop vector, PM advanced open loop vector, PM closed loop vector, EZ Vector",
+          "label_en": "Control method",
+          "label_th": "วิธีควบคุม"
+        },
+        {
+          "value": "Induction motor (IM), permanent magnet motor (IPM/SPM), synchronous reluctance motor (SynRM)",
+          "label_en": "Motor types",
+          "label_th": "ชนิดมอเตอร์"
+        },
+        {
+          "value": "0.01 to 590 Hz (V/f, OLV, OLV/PM); 0.01 to 400 Hz (CL-V/f, CLV, AOLV/PM, CLV/PM); 0.01 to 120 Hz (AOLV, EZOLV)",
+          "label_en": "Frequency control range",
+          "label_th": "ช่วงควบคุมความถี่"
+        },
+        {
+          "value": "Digital: 0.01 Hz; analog: 1/2048 of max. frequency (11-bit signed)",
+          "label_en": "Frequency setting resolution",
+          "label_th": "ความละเอียดการตั้งความถี่"
+        },
+        {
+          "value": "200%/0.3 Hz (OLV, AOLV); 200%/0 r/min (CLV, AOLV/PM, CLV/PM); 150%/3 Hz (V/f)",
+          "label_en": "Starting torque",
+          "label_th": "แรงบิดเริ่มต้น"
+        },
+        {
+          "value": "1:1500 (CLV, CLV/PM), 1:200 (OLV, AOLV), 1:100 (AOLV/PM, EZOLV), 1:40 (V/f)",
+          "label_en": "Speed control range",
+          "label_th": "ช่วงควบคุมความเร็ว"
+        },
+        {
+          "value": "0.0 to 6000.0 s (4 separate settings)",
+          "label_en": "Accel/decel time",
+          "label_th": "เวลาเร่ง/ลดความเร็ว"
+        },
+        {
+          "value": "8 kHz (HD) or 2 kHz (ND) default; max. 15 kHz",
+          "label_en": "Carrier frequency",
+          "label_th": "ความถี่ carrier"
+        },
+        {
+          "value": "PID control with sleep function, droop control, momentary power loss ride-thru (KEB), speed search, overexcitation braking, energy saving, overvoltage suppression, auto restart, 17-step speed (max.), auto-tuning, application presets, DriveWorksEZ",
+          "label_en": "Functions",
+          "label_th": "ฟังก์ชัน"
+        }
+      ]
+    },
+    {
+      "title_en": "I/O and communication",
+      "title_th": "I/O และการสื่อสาร",
+      "rows": [
+        {
+          "value": "8 (S1 to S8, sink/source selectable)",
+          "label_en": "Multi-function digital inputs",
+          "label_th": "อินพุตดิจิทัลอเนกประสงค์"
+        },
+        {
+          "value": "2 (H1, H2, Safe Torque Off SIL3) and 1 EDM output",
+          "label_en": "Safe disable input",
+          "label_th": "อินพุต safe disable"
+        },
+        {
+          "value": "3 (A1 to A3): -10 to +10 V, 0 to 10 V (20 kΩ), 4 to 20 mA or 0 to 20 mA (250 Ω)",
+          "label_en": "Analog inputs",
+          "label_th": "อินพุตอนาล็อก"
+        },
+        {
+          "value": "1 (RP, HTL, max. 32 kHz)",
+          "label_en": "Pulse train input",
+          "label_th": "อินพุต pulse train"
+        },
+        {
+          "value": "4 relay outputs (MA/MB/MC fault, M1-M2, M3-M4, M5-M6; 250 VAC/30 VDC, 10 mA to 1 A); 24 VDC for external sensors (max. 150 mA)",
+          "label_en": "Outputs",
+          "label_th": "เอาต์พุต"
+        },
+        {
+          "value": "Pulse train output (MP, max. 32 kHz), 2 analog outputs (FM, AM: -10 to +10 V, 0 to 10 V or 4 to 20 mA)",
+          "label_en": "Monitor outputs",
+          "label_th": "เอาต์พุตมอนิเตอร์"
+        },
+        {
+          "value": "MEMOBUS/Modbus RS-485, max. 115.2 kbps; Mini-USB port",
+          "label_en": "Communication (built in)",
+          "label_th": "การสื่อสาร (ในตัว)"
+        },
+        {
+          "value": "CC-Link (SI-C3), DeviceNet (SI-N3), CANopen (SI-S3), PROFIBUS-DP (SI-P3), MECHATROLINK-II (SI-T3), MECHATROLINK-III (SI-ET3), POWERLINK (SI-EL3), EtherNet/IP (SI-EN3), Modbus TCP/IP (SI-EM3), PROFINET (SI-EP3), EtherCAT (SI-ES3), multi-protocol Ethernet (JOHB-SMP3)",
+          "label_en": "Communication option cards",
+          "label_th": "การ์ดสื่อสารเสริม"
+        },
+        {
+          "value": "Incremental encoder line driver (PG-X3), complementary encoder HTL/open collector (PG-B3), resolver (PG-RT3)",
+          "label_en": "Encoder option cards",
+          "label_th": "การ์ด encoder เสริม"
+        },
+        {
+          "value": "DriveWizard, DriveWizard Mobile, DriveWorksEZ",
+          "label_en": "PC tool",
+          "label_th": "ซอฟต์แวร์ตั้งค่า"
+        }
+      ]
+    },
+    {
+      "title_en": "Protection and environment",
+      "title_th": "การป้องกันและสภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "IP20 standard, IP00, NEMA Type 1 kit (option), IP55/NEMA Type 12 external heatsink (factory option)",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "-10 to 50°C (IP20/IP00); -10 to 40°C (NEMA Type 1); up to 60°C with derating",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "-20 to 70°C (short-term transport)",
+          "label_en": "Storage temperature",
+          "label_th": "อุณหภูมิเก็บรักษา"
+        },
+        {
+          "value": "95% RH or less (no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "Up to 1000 m without derating; up to 4000 m with derating",
+          "label_en": "Altitude",
+          "label_th": "ความสูงติดตั้ง"
+        },
+        {
+          "value": "10 to 20 Hz: 9.8 m/s² (4810 to 4H12: 5.9 m/s²); 20 to 55 Hz: 5.9 m/s² (2004 to 2211, 4002 to 4168), 2.0 m/s² (2257 to 2415, 4208 to 4H12)",
+          "label_en": "Vibration",
+          "label_th": "ความสั่นสะเทือน"
+        },
+        {
+          "value": "Coated boards, IEC 60721-3-3 Class 3C2 (chemical gases), 3S2 (solid particles)",
+          "label_en": "Environmental conditions",
+          "label_th": "สภาพแวดล้อมการใช้งาน"
+        },
+        {
+          "value": "UL 61800-5-1, EN 61800-3, IEC/EN 61800-5-1, EN ISO 13849-1 PL e (Cat. 3), IEC/EN 61508 SIL3; CE, UL, cUL, EAC, RoHS",
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Water supply pumps",
+      "title_th": "ปั๊มน้ำประปา"
+    },
+    {
+      "image": "",
+      "title_en": "Conveyors",
+      "title_th": "สายพานลำเลียง"
+    },
+    {
+      "image": "",
+      "title_en": "Exhaust and HVAC fans",
+      "title_th": "พัดลมระบายอากาศและพัดลม HVAC"
+    },
+    {
+      "image": "",
+      "title_en": "Air compressors",
+      "title_th": "เครื่องอัดอากาศ"
+    },
+    {
+      "image": "",
+      "title_en": "Cranes (hoist and traveling)",
+      "title_th": "เครน (รอกยกและเคลื่อนที่)"
+    }
+  ],
+  "catalog_url": "https://www.yaskawa.eu.com/_downloads/download_d2124",
+  "model_prefixes": "",
+  "sources": [
+    {
+      "label": "GA700 AC Drives for Industrial Applications brochure (YEU_INV_GA700_EN_v11, 05/2026), p.1-17",
+      "url": "https://www.yaskawa.eu.com/_downloads/download_d2124"
+    },
+    {
+      "label": "YASKAWA GA700 Series Technical Manual (SIEP C710617 05I), p.24-25, 107, 299, 467-469, 663-664",
+      "url": "https://www.yaskawa.eu.com/_downloads/download_d5212"
+    },
+    {
+      "label": "Yaskawa Europe GA700 Series product page",
+      "url": "https://www.yaskawa.eu.com/_/productdetail/product/ga700-series_511"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "success",
+    "family_name": "GA700 Series is correct: brochure title 'GA700 AC Drives for Industrial Applications', technical manual 'GA700 Series AC Drive for Industrial Applications Technical Manual'; Yaskawa Europe product page 'GA700 Series'.",
+    "source_files": [
+      {
+        "file": "download_d2124 (GA700 brochure, EN)",
+        "revision": "YEU_INV_GA700_EN_v11, 05/2026, 2,956,445 bytes",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d2124",
+        "pages_used": "1-2 (intro, kW ranges, feature overview), 3-4 (network integration), 5-6 (motor control, energy saving), 7-10 (keypad, DriveWizard, DriveWorksEZ, DriveWizard Mobile), 11-13 (package, coated boards, mounting, EMC filter, DC reactor), 14 (functional safety, specifications), 15 (specification overview, options), 16 (connection diagram), 17 (catalog code, ratings tables)"
+      },
+      {
+        "file": "download_d5212 (SIEPC71061705I)",
+        "revision": "SIEP C710617 05I, 96,756,304 bytes (downloaded without problems despite size)",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d5212",
+        "pages_used": "cover (kW ranges), 24-25 (Tables 1.2/1.3 HD/ND kW per model), 107 (Tables 3.7/3.8 output terminals), 299 (Table 6.1 communication options), 467-469 (Tables 10.9-10.12 control, protection, environment, standards), 663-664 (A1-06 application presets)"
+      },
+      {
+        "file": "ga700-series_511 (HTML product page)",
+        "revision": "fetched 2026-12-10",
+        "url": "https://www.yaskawa.eu.com/_/productdetail/product/ga700-series_511",
+        "pages_used": "series name and download list (brochure and technical manual links)"
+      }
+    ],
+    "discontinued": "No discontinuation notice found. Yaskawa Europe lists GA700 Series under current general-purpose AC drives with a brochure revised 05/2026. is_legacy false. is_new false: brochure intro says 'our new GA700' but no new-product date/launch statement; left at default.",
+    "doc_conflicts": [
+      "Braking transistor: brochure p.12/14 says built in up to 90 kW and lists '2004 to 2313; 4002 to 4168'; manual p.468 note says models 2004 to 2138 and 4002 to 4168. Manual value used.",
+      "Environmental class: brochure p.14 prints 'Class 3CS (chemical gases)' in the spec table but '3C2, 3S2' on p.11; 3C2 used.",
+      "Vibration: brochure p.14 omits models 4810 to 4H12; manual p.469 values used.",
+      "Carrier frequency default: brochure p.14 says 8 kHz (HD) or 2 kHz (ND); manual derating tables show HD default of 5 kHz without derating for some larger models. Brochure value used.",
+      "Yaskawa America product URL (yaskawa.com .../general-purpose-drives/ga700-drive) returned 404; not used."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (no applications paragraph; application presets put in application_items)",
+      "highlights[].image / application_items[].image",
+      "model_prefixes (left empty by instruction; no GA products in DB yet)",
+      "Weight/dimensions and per-model current not put on page (per-model table only)"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "Industrial AC drive for induction, PM and synchronous reluctance motors, with tuning-less EZ Vector control and STO SIL3, up to 630 kW.",
+        "why": "Built from brochure p.1-6, 14 feature lists and kW range."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from brochure p.1-17 and manual p.24-25, 299, 467-469."
+      },
+      {
+        "field": "highlights",
+        "text": "All 6 titles and bodies",
+        "why": "Condensed from brochure p.2-14; titles chosen by editor. Braking transistor wording 'smaller models' summarizes manual p.468 model list."
+      },
+      {
+        "field": "key_specs 'Rated motor output'",
+        "text": "0.55 to 630 kW",
+        "why": "Combined smallest HD and largest ND kW of both voltage classes (brochure p.2, manual cover)."
+      },
+      {
+        "field": "spec_groups 'Ratings' kW ranges per voltage class",
+        "text": "HD/ND ranges",
+        "why": "Read from brochure p.17 ratings tables and manual p.24-25 (2415 is HD only, 110 kW; 4H12 HD 560 / ND 630 kW). Text extraction of the 200 V tables is misaligned."
+      },
+      {
+        "field": "spec_groups 'Ratings' Harmonic countermeasures",
+        "text": "Built-in DC reactor (22 kW HD and above); built-in EMC filter (C3, 400 V class)",
+        "why": "Combined brochure p.12 feature list and p.17 catalog code (EMC filter B = C3 built-in, 400 V class only, up to 675 A)."
+      },
+      {
+        "field": "spec_groups 'Control' Starting torque / Speed control range / Frequency control range",
+        "text": "Selected control methods",
+        "why": "Selected by editor from manual Table 10.9 p.467; abbreviations kept as in manual."
+      },
+      {
+        "field": "spec_groups 'Control' Functions",
+        "text": "PID control with sleep function, droop control, ...",
+        "why": "Selected by editor from brochure p.15 'Further Functions' and manual p.468 main control functions."
+      },
+      {
+        "field": "spec_groups 'I/O and communication' Outputs / Monitor outputs",
+        "text": "4 relay outputs (MA/MB/MC fault, M1-M2, M3-M4, M5-M6; ...)",
+        "why": "Combined brochure p.14 (4 digital, 2 analog, 1 pulse output) and manual Table 3.7/3.8 (control circuit output terminals, all relay)."
+      },
+      {
+        "field": "spec_groups 'I/O and communication' Communication option cards",
+        "text": "List with model codes",
+        "why": "Combined manual Table 6.1 p.299 and brochure p.15 options table."
+      },
+      {
+        "field": "spec_groups 'Protection and environment' Degree of protection / Ambient temperature / Standards",
+        "text": "Combined wording",
+        "why": "Combined brochure p.14 and manual p.469 rows; wording by editor."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles",
+        "why": "Grouping chosen by editor, mirrors V1000 Series file. Added rows 'Motor types', 'Encoder option cards', 'Environmental conditions'."
+      },
+      {
+        "field": "application_items",
+        "text": "Water supply pumps, Conveyors, Exhaust and HVAC fans, Air compressors, Cranes (hoist and traveling)",
+        "why": "Taken from manual p.663-664 A1-06 application preset list (exhaust fan and HVAC fan merged, crane hoist and traveling merged); Thai titles by editor."
+      },
+      {
+        "field": "symbols lost in PDF text extraction",
+        "text": "°, ±, Ω, ², Ü",
+        "why": "pdftotext output these as replacement characters; restored by editor."
+      }
+    ],
+    "needs_manual_download": [],
+    "variants": {
+      "model_code_pattern": "GA70{region}{voltage}{current code}{EMC filter}{enclosure}{environment}. Region: C = Europe. Voltage: 2 = 3-phase 200 V (2004-2415), 4 = 3-phase 400 V (4002-4H12). EMC filter: A no built-in filter, B C3 built-in (400 V class up to 675 A). Enclosure: A IP00, B IP20, W NEMA Type 12 heatsink. Environment: A standard, M moisture and dust. Examples: GA70C4004BBA, GA70C4250BBA; large 400 V models (4810 to 4H12) listed as GA70CxxxxAAM.",
+      "prefix_note": "model_prefixes left empty by instruction. A candidate prefix would be 'GA70' (or 'GA70C' for Europe); check against GA500 ('GA50') and other GA products before setting.",
+      "other_prefixes_used_in_system": "Option cards SI-xx3, JOHB-SMP3, PG-X3/PG-B3/PG-RT3, AI-A3/AO-A3/DI-A3/DO-A3; not part of this series."
+    }
+  }
+}

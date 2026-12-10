@@ -1,0 +1,442 @@
+{
+  "name": "GA800 Series",
+  "slug": "ga800-series",
+  "tagline": "Industrial AC drive for induction, PM and synchronous reluctance motors, with open and closed loop vector control and built-in Safe Torque Off, up to 1000 HP.",
+  "tagline_th": "อินเวอร์เตอร์สำหรับงานอุตสาหกรรม ขับได้ทั้งมอเตอร์เหนี่ยวนำ มอเตอร์ PM และมอเตอร์ synchronous reluctance ควบคุมแบบ vector ทั้ง open loop และ closed loop มี Safe Torque Off ในตัว พิกัดสูงสุด 1000 HP",
+  "description": "GA800 is a general-purpose AC drive for industrial applications, for three-phase 240 V class (1 to 150 HP), 480 V class (1 to 1000 HP) and 600 V class (1 to 500 HP) supplies. Each model has a Heavy Duty rating (150% for 60 s) and a Normal Duty rating (110% for 60 s). It offers open and closed loop current vector and open and closed loop V/f control for induction, surface and interior permanent magnet, and synchronous reluctance motors, with output frequency up to 590 Hz. Safe Torque Off (SIL3 according to IEC 62061, PLe according to ISO 13849-1) is built in, and DriveWorksEZ adds custom functions with function block programming. Modbus RTU (RS-485) is standard, and option cards add EtherNet/IP, Modbus TCP/IP, PROFINET, EtherCAT, BACnet, PROFIBUS-DP, DeviceNet, CANopen, CC-Link, LonWorks and MECHATROLINK. Applications range from simple fans and pumps to high performance test dynamometers.",
+  "description_th": "GA800 คืออินเวอร์เตอร์อเนกประสงค์สำหรับงานอุตสาหกรรม สำหรับไฟ 3 เฟส 240 V (1 ถึง 150 HP) 480 V (1 ถึง 1000 HP) และ 600 V (1 ถึง 500 HP) ทุกรุ่นมีพิกัด Heavy Duty (150% 60 วินาที) และพิกัด Normal Duty (110% 60 วินาที) ควบคุมได้แบบ current vector และ V/f ทั้ง open loop และ closed loop ขับได้ทั้งมอเตอร์เหนี่ยวนำ มอเตอร์แม่เหล็กถาวรแบบ SPM และ IPM และมอเตอร์ synchronous reluctance ความถี่เอาต์พุตสูงสุด 590 Hz มี Safe Torque Off ในตัว (SIL3 ตาม IEC 62061, PLe ตาม ISO 13849-1) และใช้ DriveWorksEZ สร้างฟังก์ชันเองด้วยการเขียนโปรแกรมแบบบล็อกฟังก์ชันได้ มี Modbus RTU (RS-485) เป็นมาตรฐาน และเพิ่ม EtherNet/IP, Modbus TCP/IP, PROFINET, EtherCAT, BACnet, PROFIBUS-DP, DeviceNet, CANopen, CC-Link, LonWorks และ MECHATROLINK ได้ด้วยการ์ดเสริม ใช้งานได้ตั้งแต่พัดลมและปั๊มทั่วไป ไปจนถึงไดนาโมมิเตอร์ทดสอบที่ต้องการสมรรถนะสูง",
+  "key_specs": [
+    {
+      "value": "0.75 to 1000 HP",
+      "label_en": "Rated motor output",
+      "label_th": "พิกัดมอเตอร์"
+    },
+    {
+      "value": "3-phase 240 V / 3-phase 480 V / 3-phase 600 V",
+      "label_en": "Power supply",
+      "label_th": "แหล่งจ่ายไฟ"
+    },
+    {
+      "value": "Open and closed loop current vector, open and closed loop V/f",
+      "label_en": "Control method",
+      "label_th": "วิธีควบคุม"
+    },
+    {
+      "value": "Modbus RTU RS-485 (built in); fieldbus option cards",
+      "label_en": "Communications",
+      "label_th": "การสื่อสาร"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "One drive for all motor types",
+      "title_th": "อินเวอร์เตอร์ตัวเดียวสำหรับมอเตอร์ทุกแบบ",
+      "body_en": "GA800 controls induction, interior and surface permanent magnet, and synchronous reluctance motors. Easy and accurate auto-tuning optimizes performance for each connected motor, with open loop vector control and precise, high response closed loop vector control.",
+      "body_th": "GA800 ควบคุมได้ทั้งมอเตอร์เหนี่ยวนำ มอเตอร์แม่เหล็กถาวรแบบ IPM และ SPM และมอเตอร์ synchronous reluctance ฟังก์ชัน auto-tuning ที่ง่ายและแม่นยำช่วยปรับสมรรถนะให้เหมาะกับมอเตอร์แต่ละตัว มีทั้งการควบคุมแบบ open loop vector และ closed loop vector ที่แม่นยำและตอบสนองเร็ว"
+    },
+    {
+      "image": "",
+      "title_en": "Safe Torque Off built in",
+      "title_th": "มี Safe Torque Off ในตัว",
+      "body_en": "Safe Torque Off is a standard feature, certified by TÜV to SIL3 (IEC 62061) and PLe (ISO 13849-1), with a programmable EDM monitor output. It prevents torque to the motor while main input power stays on, so normal operation resumes faster after people enter the safety zone.",
+      "body_th": "Safe Torque Off เป็นฟังก์ชันมาตรฐาน ผ่านการรับรองจาก TÜV ระดับ SIL3 (IEC 62061) และ PLe (ISO 13849-1) มีเอาต์พุตมอนิเตอร์ EDM ที่ตั้งโปรแกรมได้ ตัดแรงบิดไปยังมอเตอร์ได้โดยไม่ต้องตัดไฟหลัก จึงกลับมาทำงานปกติได้เร็วขึ้นหลังมีคนเข้าไปในพื้นที่อันตราย"
+    },
+    {
+      "image": "",
+      "title_en": "Easy setup on keypad, PC or mobile",
+      "title_th": "ตั้งค่าง่ายผ่านคีย์แพด PC หรือมือถือ",
+      "body_en": "A high-resolution multi-language keypad with a setup wizard, real-time clock, data logging to micro SD and automatic parameter backup shortens commissioning. An optional Bluetooth keypad connects to DriveWizard Mobile, DriveWizard Desktop connects via USB even without main power, and drive settings can be stored in the Yaskawa Drive Cloud.",
+      "body_th": "คีย์แพดจอความละเอียดสูงหลายภาษา มี setup wizard นาฬิกาเวลาจริง บันทึกข้อมูลลง micro SD และสำรองพารามิเตอร์อัตโนมัติ ช่วยลดเวลาตั้งค่าเครื่อง คีย์แพด Bluetooth (เสริม) เชื่อมต่อกับ DriveWizard Mobile ได้ ส่วน DriveWizard Desktop ต่อผ่าน USB ได้แม้ไม่มีไฟหลัก และเก็บค่าตั้งของอินเวอร์เตอร์ไว้ใน Yaskawa Drive Cloud ได้"
+    },
+    {
+      "image": "",
+      "title_en": "DriveWorksEZ function blocks",
+      "title_th": "บล็อกฟังก์ชัน DriveWorksEZ",
+      "body_en": "DriveWorksEZ drag-and-drop programming offers 280+ function blocks, including logic/math functions and timers/counters, with up to 200 connections and 400 blocks and a constant scan cycle.",
+      "body_th": "DriveWorksEZ เขียนโปรแกรมด้วยการลากวาง มีบล็อกฟังก์ชันมากกว่า 280 แบบ รวมถึงฟังก์ชันลอจิก/คณิตศาสตร์ และไทเมอร์/เคานต์เตอร์ ใช้ได้สูงสุด 200 การเชื่อมต่อและ 400 บล็อก พร้อมรอบสแกนคงที่"
+    },
+    {
+      "image": "",
+      "title_en": "Flexible installation",
+      "title_th": "ติดตั้งได้หลายแบบ",
+      "body_en": "Standard IP20 drives mount side by side in cabinets (small ratings with zero side clearance), a NEMA 1 kit allows cabinet-less installation, and flange drives with the heatsink outside suit NEMA 12 (dusty) environments.",
+      "body_th": "อินเวอร์เตอร์ IP20 มาตรฐานติดตั้งชิดกันในตู้ได้ (รุ่นเล็กไม่ต้องเว้นระยะด้านข้าง) ใช้ชุด NEMA 1 เพื่อติดตั้งนอกตู้ได้ และรุ่น flange ที่ให้ฮีตซิงก์อยู่นอกตู้เหมาะกับสภาพแวดล้อมที่มีฝุ่นแบบ NEMA 12"
+    },
+    {
+      "image": "",
+      "title_en": "Rugged and power-friendly",
+      "title_th": "ทนทานและเป็นมิตรกับระบบไฟ",
+      "body_en": "Conformal coating on all circuit boards meets IEC 60721-3-3 3C2 and 3S3. Integrated DC reactors on 40 HP and larger models and a 12-pulse version improve power factor and reduce harmonic distortion, and a brake transistor is integrated up to 125 HP (ND).",
+      "body_th": "แผงวงจรทุกแผ่นเคลือบ conformal coating ตามมาตรฐาน IEC 60721-3-3 3C2 และ 3S3 รุ่น 40 HP ขึ้นไปมี DC reactor ในตัว และมีรุ่น 12-pulse ช่วยเพิ่ม power factor และลดฮาร์มอนิก มีทรานซิสเตอร์เบรกในตัวถึงรุ่น 125 HP (ND)"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Ratings",
+      "title_th": "พิกัด",
+      "rows": [
+        {
+          "value": "0.75 to 150 HP (HD), 1 to 150 HP (ND)",
+          "label_en": "240 V class three-phase",
+          "label_th": "240 V 3 เฟส"
+        },
+        {
+          "value": "0.75 to 900 HP (HD), 1 to 1000 HP (ND)",
+          "label_en": "480 V class three-phase",
+          "label_th": "480 V 3 เฟส"
+        },
+        {
+          "value": "0.75 to 450 HP (HD), 1 to 500 HP (ND)",
+          "label_en": "600 V class three-phase",
+          "label_th": "600 V 3 เฟส"
+        },
+        {
+          "value": "75 to 1000 HP (ND)",
+          "label_en": "480 V class 12-pulse",
+          "label_th": "480 V 12-pulse"
+        },
+        {
+          "value": "240 V class: 200 V -15% to 240 V +10%; 480 V class: 380 V -15% to 480 V +10%; 600 V class: 480 V -10% to 600 V +10%; 50/60 Hz ±5%",
+          "label_en": "Rated input voltage",
+          "label_th": "แรงดันไฟเข้า"
+        },
+        {
+          "value": "HD 150% 60 s; ND 110% 60 s",
+          "label_en": "Overload capability",
+          "label_th": "พิกัดโหลดเกิน"
+        },
+        {
+          "value": "0 to 590 Hz",
+          "label_en": "Output frequency",
+          "label_th": "ความถี่เอาต์พุต"
+        },
+        {
+          "value": "Integrated brake transistor up to 125 HP (ND) / 100 HP (HD)",
+          "label_en": "Braking",
+          "label_th": "การเบรก"
+        },
+        {
+          "value": "Integrated DC reactor on 40 HP and larger models; 12-pulse version",
+          "label_en": "Harmonic countermeasures",
+          "label_th": "การลดฮาร์มอนิก"
+        }
+      ]
+    },
+    {
+      "title_en": "Control",
+      "title_th": "การควบคุม",
+      "rows": [
+        {
+          "value": "Open and closed loop current vector, open and closed loop V/f",
+          "label_en": "Control method",
+          "label_th": "วิธีควบคุม"
+        },
+        {
+          "value": "Induction, surface permanent magnet, interior permanent magnet, synchronous reluctance",
+          "label_en": "Motor types",
+          "label_th": "ชนิดมอเตอร์"
+        },
+        {
+          "value": "1500:1 closed loop vector (IM and PM motors), 200:1 open loop vector (IM motors), 100:1 open loop vector (PM motors)",
+          "label_en": "Speed control range",
+          "label_th": "ช่วงควบคุมความเร็ว"
+        },
+        {
+          "value": "0.02% closed loop vector; 0.2% open loop vector",
+          "label_en": "Speed control accuracy",
+          "label_th": "ความแม่นยำการควบคุมความเร็ว"
+        },
+        {
+          "value": "50 Hz closed loop vector (IM), 250 Hz closed loop vector (PM), 20 Hz open loop vector (IM), 40 Hz open loop vector (PM)",
+          "label_en": "Speed response",
+          "label_th": "การตอบสนองความเร็ว"
+        },
+        {
+          "value": "DriveWorksEZ: 280+ function blocks, up to 200 connections, 500 ms program scan time",
+          "label_en": "Function block programming",
+          "label_th": "การเขียนโปรแกรมแบบบล็อกฟังก์ชัน"
+        },
+        {
+          "value": "Smart Power Saver, setup wizard, real-time clock, data logging (micro SD up to 32 GB), parameter copy and automatic backup",
+          "label_en": "Functions",
+          "label_th": "ฟังก์ชัน"
+        }
+      ]
+    },
+    {
+      "title_en": "I/O and communication",
+      "title_th": "I/O และการสื่อสาร",
+      "rows": [
+        {
+          "value": "8 multi-function digital inputs (24 VDC), 3 multi-function analog inputs (0 to ±10 VDC, 4 to 20 mA), 1 multi-function pulse input",
+          "label_en": "Inputs",
+          "label_th": "อินพุต"
+        },
+        {
+          "value": "2 (Safe Torque Off)",
+          "label_en": "Safe disable inputs",
+          "label_th": "อินพุต safe disable"
+        },
+        {
+          "value": "1 fault relay output (form C), 3 multi-function relay outputs (form A), 2 multi-function analog outputs (0 to ±10 VDC, 4 to 20 mA), 1 multi-function pulse output",
+          "label_en": "Outputs",
+          "label_th": "เอาต์พุต"
+        },
+        {
+          "value": "24 VDC auxiliary power input (control power with main power removed)",
+          "label_en": "Auxiliary power",
+          "label_th": "ไฟเลี้ยงเสริม"
+        },
+        {
+          "value": "Analog input AI-A3 (3 inputs), analog output AO-A3 (2 outputs), digital input DI-A3 (16 inputs), 120 V digital interface DI-101, digital output DO-A3 (8 outputs)",
+          "label_en": "I/O expansion options",
+          "label_th": "การ์ดขยาย I/O"
+        },
+        {
+          "value": "Incremental (PG-X3, PG-B3), resolver (PG-RT3), absolute EnDat/Hiperface (PG-F3)",
+          "label_en": "Encoder feedback options",
+          "label_th": "การ์ด feedback encoder"
+        },
+        {
+          "value": "Modbus RTU RS-485, 115 kbps",
+          "label_en": "Communication (built in)",
+          "label_th": "การสื่อสาร (ในตัว)"
+        },
+        {
+          "value": "Multi-protocol dual-port Ethernet JOHB-SMP3-MA (EtherNet/IP, Modbus TCP/IP, PROFINET, EtherCAT, BACnet/IP, MECHATROLINK-4), PROFIBUS-DP (SI-P3), DeviceNet (SI-N3), LonWorks (SI-W3), BACnet MS/TP (SI-B3), APOGEE/Metasys (SI-J3), CANopen (SI-S3), CC-Link (SI-C3), MECHATROLINK-II (SI-T3), MECHATROLINK-III (SI-ET3)",
+          "label_en": "Communication option cards",
+          "label_th": "การ์ดสื่อสารเสริม"
+        },
+        {
+          "value": "DriveWizard Desktop, DriveWizard Mobile, DriveWorksEZ",
+          "label_en": "PC tool",
+          "label_th": "ซอฟต์แวร์ตั้งค่า"
+        }
+      ]
+    },
+    {
+      "title_en": "Protection and environment",
+      "title_th": "การป้องกันและสภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "IP20 (NEMA 1 kit available), IP00 (model dependent), flange (Type 12 backside)",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "-10 to 50°C (IP20 and flange types); -10 to 40°C (with NEMA 1 kit); up to 60°C with derating",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "-40 to 70°C (short-term during transportation)",
+          "label_en": "Storage temperature",
+          "label_th": "อุณหภูมิเก็บรักษา"
+        },
+        {
+          "value": "95% RH or less (non-condensing)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "Up to 1000 m without derating; up to 4000 m with derating",
+          "label_en": "Altitude",
+          "label_th": "ความสูงติดตั้ง"
+        },
+        {
+          "value": "10 to 20 Hz: 9.8 m/s²; 20 to 55 Hz: 5.9 m/s² (2004 to 2211, 4002 to 4168, 5002 to 5099) or 2.0 m/s² (2257 to 2415, 4208 to 4H12, 5125 to 5472)",
+          "label_en": "Vibration",
+          "label_th": "ความสั่นสะเทือน"
+        },
+        {
+          "value": "Pollution degree 2 or less; IEC 60721-3-3 Class 3C2 (chemical gases), Class 3S3 (solid particles); conformal coated boards",
+          "label_en": "Contamination resistance",
+          "label_th": "ความทนต่อสิ่งปนเปื้อน"
+        },
+        {
+          "value": "Safe Torque Off, SIL3 (IEC 62061), PLe (ISO 13849-1)",
+          "label_en": "Functional safety",
+          "label_th": "ความปลอดภัยเชิงฟังก์ชัน"
+        },
+        {
+          "value": "UL, CSA, CE, RCM, RoHS, SEMI-F47, IEEE1668",
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Fans",
+      "title_th": "พัดลม"
+    },
+    {
+      "image": "",
+      "title_en": "Pumps",
+      "title_th": "ปั๊ม"
+    },
+    {
+      "image": "",
+      "title_en": "Test dynamometers",
+      "title_th": "ไดนาโมมิเตอร์ทดสอบ"
+    }
+  ],
+  "catalog_url": "https://www.yaskawa.com/delegate/getAttachment?documentId=BL.GA800.01&cmd=documents&openNewTab=true&documentName=BL.GA800.01.pdf",
+  "model_prefixes": "",
+  "sources": [
+    {
+      "label": "GA800 AC Drive for Industrial Applications brochure (BL.GA800.01, 01/15/2026), p.2-15",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=BL.GA800.01&cmd=documents&openNewTab=true&documentName=BL.GA800.01.pdf"
+    },
+    {
+      "label": "GA800 datasheet (DT.GA800.01, 01/15/2026), p.1-2",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=DT.GA800.01&cmd=documents&openNewTab=true&documentName=DT.GA800.01.pdf"
+    },
+    {
+      "label": "GA800 Selection Guide (SL.GA800.01 rev. 2, November 2026), p.4-9, 13-15",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SL.GA800.01&cmd=documents&openNewTab=true&documentName=SL.GA800.01.pdf"
+    },
+    {
+      "label": "Yaskawa America GA800 Drive product page",
+      "url": "https://www.yaskawa.com/products/drives/industrial-ac-drives/general-purpose-drives/ga800-drive"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "family_name": "GA800 Series is correct: brochure/datasheet title 'GA800 AC Drive for Industrial Applications'; catalog code designation 'GA800 Series' (GA80U...). Yaskawa America product page 'GA800 Drive'.",
+    "source_files": [
+      {
+        "file": "BL.GA800.01.pdf",
+        "revision": "BL.GA800.01, 01/15/2026, 2,391,941 bytes",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=BL.GA800.01&cmd=documents&openNewTab=true&documentName=BL.GA800.01.pdf",
+        "pages_used": "2-3 (overview, HP ranges, applications fans/pumps/test dynamometers), 4-5 (motor types, installation, 590 Hz, overloads, brake transistor, Smart Power Saver), 6-7 (networks, STO, standard I/O, 24 VDC aux), 8-9 (testing, conformal coating, certifications, DC reactors, 12-pulse, RoHS), 10-13 (DriveWizard Mobile/Desktop, cloud, keypad, DriveWorksEZ), 14-15 (catalog code, ratings, specifications)"
+      },
+      {
+        "file": "DT.GA800.01.pdf",
+        "revision": "DT.GA800.01, 01/15/2026, 145,528 bytes",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=DT.GA800.01&cmd=documents&openNewTab=true&documentName=DT.GA800.01.pdf",
+        "pages_used": "1 (ratings, dimensions), 2 (specifications)"
+      },
+      {
+        "file": "SL.GA800.01.pdf",
+        "revision": "SL.GA800.01 revision 2, November 2026, 1,356,612 bytes",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SL.GA800.01&cmd=documents&openNewTab=true&documentName=SL.GA800.01.pdf",
+        "pages_used": "6-9 (Tables 2.1-2.4 ratings per voltage class, 12-pulse, flange AWM codes), 10 (1000/2000 Hz application-specific drives), 13-14 (I/O, feedback, network option cards), 15 (keypads)"
+      },
+      {
+        "file": "FL.GA800.01.pdf",
+        "revision": "FL.GA800.01, 01/15/2026, 866,342 bytes",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=FL.GA800.01&cmd=documents&openNewTab=true&documentName=FL.GA800.01.pdf",
+        "pages_used": "1-2 (power range, feature summary; confirms brochure, not listed in sources)"
+      },
+      {
+        "file": "ga800-drive (HTML product page)",
+        "revision": "fetched 2026-12-10",
+        "url": "https://www.yaskawa.com/products/drives/industrial-ac-drives/general-purpose-drives/ga800-drive",
+        "pages_used": "feature list (3/4 to 1000 HP, integrated DC reactor 40 HP and larger, brake transistor up to 125 HP ND, STO SIL CL3/PLe/Cat. 3), document list"
+      }
+    ],
+    "discontinued": "No legacy or discontinued statement found on the Yaskawa America product page or in documents dated 2026. is_legacy false. is_new false (no 'new' statement in the documents).",
+    "doc_conflicts": [
+      "All official GA800 documents found are Yaskawa America (region code U, GA80U) and give power in HP only; no kW ratings found, so ratings are left in HP and not converted.",
+      "Datasheet/brochure ratings table shows 240 V ND 7.5 HP model 2021ABM at 21 A; Selection Guide Table 2.1 shows 22 A. Per-model amps not used on the page.",
+      "Brochure p.15 specifications column labels are misaligned with values in text extraction (labels shifted against values); values matched by content (e.g. 0 to 590 Hz = output frequency, IP20 = protective design).",
+      "Datasheet/brochure list optional network cards as EtherNet/IP, DeviceNet, Modbus TCP/IP, PROFINET, PROFIBUS-DP; Selection Guide (newer, rev. 2 Nov 2026) lists more cards. Selection Guide list used.",
+      "Product page lists STO as 'SIL CL3, PLe, Category 3'; datasheet says 'SIL3 according to IEC 62061, PLe according to ISO 13849-1' and '600 V models pending, consult factory'. Datasheet wording used."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (no applications paragraph; application list put in application_items)",
+      "highlights[].image / application_items[].image",
+      "model_prefixes (left empty by instruction; see variants)",
+      "kW ratings, carrier frequency, frequency accuracy/resolution, accel/decel time, starting torque (in technical manual only, not downloaded)",
+      "Weight/dimensions not put on page (per-frame table only)"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "Industrial AC drive for induction, PM and synchronous reluctance motors, with open and closed loop vector control and built-in Safe Torque Off, up to 1000 HP.",
+        "why": "Built from brochure p.2-7 feature list and HP range."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from brochure p.2-15, datasheet p.2 and Selection Guide p.6-9, 13-14."
+      },
+      {
+        "field": "highlights",
+        "text": "All 6 titles and bodies",
+        "why": "Condensed from brochure p.4-13 and product page; titles chosen by editor."
+      },
+      {
+        "field": "key_specs 'Rated motor output'",
+        "text": "0.75 to 1000 HP",
+        "why": "Combined smallest HD and largest ND HP of all voltage classes from Selection Guide Tables 2.1-2.4 (product page says 3/4 to 1000 HP)."
+      },
+      {
+        "field": "spec_groups 'Ratings' HP ranges per voltage class and 12-pulse row",
+        "text": "HD/ND ranges",
+        "why": "Read from Selection Guide Tables 2.1-2.4 (p.6-9)."
+      },
+      {
+        "field": "spec_groups 'Ratings' Rated input voltage",
+        "text": "Combined voltage tolerances",
+        "why": "Reworded from datasheet p.2 input voltage row."
+      },
+      {
+        "field": "spec_groups 'Ratings' Braking",
+        "text": "up to 125 HP (ND) / 100 HP (HD)",
+        "why": "From brochure p.5 'Integrated brake transistor up to 125 HP (ND) / 100 HP (HD)'."
+      },
+      {
+        "field": "spec_groups 'Control' Functions and Function block programming",
+        "text": "Smart Power Saver, setup wizard, ... ; 280+ blocks, 200 connections, 500 ms scan",
+        "why": "Selected by editor from brochure p.4, 12-13 and datasheet p.2 'Function Block Diagrams' row."
+      },
+      {
+        "field": "spec_groups 'I/O and communication' options rows and PC tool",
+        "text": "I/O, encoder, network option card lists; DriveWizard Desktop/Mobile, DriveWorksEZ",
+        "why": "Option name/part number pairs read from Selection Guide p.13-14 (text extraction columns partly misaligned; pairs taken in listed order). PC tools from brochure p.10-13."
+      },
+      {
+        "field": "spec_groups 'Protection and environment' Vibration",
+        "text": "Model-range split",
+        "why": "From datasheet p.2; G values dropped, m/s² kept."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles",
+        "why": "Grouping chosen by editor, mirrors V1000 Series file."
+      },
+      {
+        "field": "application_items",
+        "text": "Fans, Pumps, Test dynamometers",
+        "why": "From brochure p.2 'applications ranging from simple fans and pumps to high performance test dynamometers'; Thai titles by editor."
+      },
+      {
+        "field": "symbols lost in PDF text extraction",
+        "text": "°, ±, ², Ü",
+        "why": "pdftotext output these as replacement characters; restored by editor."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "SIEPC71061737.pdf (GA800 Technical Manual)",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC71061737&cmd=documents&openNewTab=true&documentName=SIEPC71061737.pdf",
+        "reason": "Larger than 10 MB (download stopped at 10 MB). Needed for kW ratings, carrier frequency, frequency accuracy, accel/decel time and starting torque."
+      }
+    ],
+    "variants": {
+      "model_code_pattern": "GA80{region}{voltage}{current}{enclosure}{environment}[-option]. Region: U = Americas. Voltage: 2 = 240 V three-phase (2004-2415), 4 = 480 V three-phase (4002-4H12), 5 = 600 V three-phase (5002-5472), T = 480 V twelve-pulse (T103-T720). Enclosure: B = IP20, A = IP00, W = flange (Type 12 backside). Environment: M = resistant to dust/humidity. EMC filter option: A = no built-in filter. Suffix -056 = 1000/2000 Hz high frequency firmware. Models 4810AAM to 4H12AAM are user-configurable 6-pulse or 12-pulse. Examples: GA80U4004ABM, GA80U2004AWM, GA80UT103AAM.",
+      "prefix_note": "model_prefixes left empty by instruction (no GA800 products in DB yet). Candidate would be 'GA80U' / 'GA80' prefix, to be confirmed against product data.",
+      "other_prefixes_used_in_system": "Option cards SI-xx3, JOHB-SMP3-MA, AI-A3, AO-A3, DI-A3, DI-101, DO-A3, PG-X3/B3/RT3/F3; keypads JVOP-KPLCA04MEB, JVOP-KPLCC04MBB; not part of this series.",
+      "category_note": "Category requested: General Purpose Drive. Yaskawa America lists GA800 under Industrial AC Drives > General Purpose Drives."
+    }
+  }
+}
