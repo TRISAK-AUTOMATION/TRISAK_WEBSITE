@@ -227,6 +227,14 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
           </div>
 
         </div>
+
+        {/* mouse cue: tells first-time visitors the page scrolls; fades once they start */}
+        {!preview && (
+          <div className={`story__scroll-cue${chapter === 0 ? "" : " is-hidden"}`} aria-hidden="true">
+            <span className="story__scroll-mouse" />
+            <span className="story__scroll-label">{labels.scroll}</span>
+          </div>
+        )}
       </div>
     </section>
   );
