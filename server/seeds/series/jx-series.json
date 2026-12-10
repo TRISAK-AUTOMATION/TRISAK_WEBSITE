@@ -1,0 +1,354 @@
+{
+  "name": "JX Series",
+  "slug": "jx-series",
+  "tagline": "Compact and complete V/f inverter with built-in EMC filter and RS485 Modbus, for simple applications such as conveyors, pumps and fans.",
+  "tagline_th": "อินเวอร์เตอร์ V/f ขนาดกะทัดรัด มี EMC filter และ RS485 Modbus ในตัว สำหรับงานทั่วไป เช่น สายพานลำเลียง ปั๊ม และพัดลม",
+  "description": "JX (3G3JX) is a compact V/f controlled inverter with ratings up to 7.5 kW: 200 V class single-phase 0.2 to 2.2 kW, 200 V class three-phase 0.2 to 7.5 kW and 400 V class three-phase 0.4 to 7.5 kW. The EMC filter is built in (EN61800-3 cat. C1 on single-phase, cat. C2 on three-phase models) and RS485 Modbus is built into the RJ45 port on the front, so inverters can be added to a network without option boards. PID control, automatic energy saving, emergency shut-off, second motor setting, micro-surge voltage suppression and PTC thermistor input are standard, and units can be mounted side by side. Parameters are set with the CX-Drive PC tool.",
+  "description_th": "JX (3G3JX) คืออินเวอร์เตอร์ขนาดกะทัดรัดแบบควบคุม V/f พิกัดสูงสุด 7.5 kW มีรุ่น 200 V 1 เฟส 0.2 ถึง 2.2 kW, 200 V 3 เฟส 0.2 ถึง 7.5 kW และ 400 V 3 เฟส 0.4 ถึง 7.5 kW มี EMC filter ในตัว (EN61800-3 cat. C1 สำหรับรุ่น 1 เฟส และ cat. C2 สำหรับรุ่น 3 เฟส) และมี RS485 Modbus ในตัวผ่านพอร์ต RJ45 ด้านหน้า จึงต่อเข้าเครือข่ายได้โดยไม่ต้องใช้บอร์ดเสริม มีฟังก์ชัน PID, Automatic energy saving, Emergency shut-off, ตั้งค่ามอเตอร์ตัวที่ 2, ลด micro-surge voltage และอินพุต PTC thermistor เป็นมาตรฐาน ติดตั้งแบบ side-by-side ได้ และตั้งค่าพารามิเตอร์ด้วยซอฟต์แวร์ CX-Drive",
+  "key_specs": [
+    {
+      "value": "0.2 to 7.5 kW",
+      "label_en": "Rated motor output",
+      "label_th": "พิกัดมอเตอร์"
+    },
+    {
+      "value": "1-phase 200 V / 3-phase 200 V / 3-phase 400 V",
+      "label_en": "Power supply",
+      "label_th": "แหล่งจ่ายไฟ"
+    },
+    {
+      "value": "V/f",
+      "label_en": "Control method",
+      "label_th": "วิธีควบคุม"
+    },
+    {
+      "value": "RS485 Modbus (built in)",
+      "label_en": "Communications",
+      "label_th": "การสื่อสาร"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Built-in EMC filter",
+      "title_th": "EMC filter ในตัว",
+      "body_en": "The built-in EMC filter saves cost and space compared with an external filter: EN61800-3 cat. C1 on single-phase and cat. C2 on three-phase models.",
+      "body_th": "EMC filter ในตัวช่วยประหยัดค่าใช้จ่ายและพื้นที่เมื่อเทียบกับการใช้ฟิลเตอร์ภายนอก ได้มาตรฐาน EN61800-3 cat. C1 สำหรับรุ่น 1 เฟส และ cat. C2 สำหรับรุ่น 3 เฟส"
+    },
+    {
+      "image": "",
+      "title_en": "RS485 Modbus on board",
+      "title_th": "RS485 Modbus ในตัว",
+      "body_en": "RS485 Modbus is built into the RJ45 port on the front of the inverter, so inverters can be added to a network without extra option boards. Even CP1 PLCs can drive them with the Modbus-RTU Easy Master function.",
+      "body_th": "มี RS485 Modbus ในตัวผ่านพอร์ต RJ45 ด้านหน้าอินเวอร์เตอร์ เพิ่มอินเวอร์เตอร์เข้าเครือข่ายได้โดยไม่ต้องใช้บอร์ดเสริม แม้แต่ PLC รุ่น CP1 ก็สั่งงานได้ด้วยฟังก์ชัน Modbus-RTU Easy Master"
+    },
+    {
+      "image": "",
+      "title_en": "PID control as standard",
+      "title_th": "PID control เป็นมาตรฐาน",
+      "body_en": "PID control is standard, so pumps and fans that control pressure, flow and other processes need no additional devices.",
+      "body_th": "มี PID control เป็นมาตรฐาน งานปั๊มและพัดลมที่ต้องควบคุมแรงดัน อัตราการไหล และกระบวนการอื่น ๆ จึงไม่ต้องใช้อุปกรณ์เพิ่ม"
+    },
+    {
+      "image": "",
+      "title_en": "Hardware emergency shut-off",
+      "title_th": "Emergency shut-off ระดับฮาร์ดแวร์",
+      "body_en": "The IGBT output is switched off directly from an external input, so no energy is supplied to the motor. This hardware-based solution is more reliable than CPU-dependent solutions.",
+      "body_th": "สั่งตัดเอาต์พุต IGBT ได้โดยตรงจากอินพุตภายนอก จึงไม่มีพลังงานจ่ายไปที่มอเตอร์ เป็นโซลูชันระดับฮาร์ดแวร์ที่เชื่อถือได้มากกว่าแบบที่พึ่ง CPU"
+    },
+    {
+      "image": "",
+      "title_en": "Automatic energy saving",
+      "title_th": "ประหยัดพลังงานอัตโนมัติ",
+      "body_en": "The inverter always adopts the optimum energy-saving setting for fans and pumps, and can reduce energy consumption by 61% compared with standard mechanical systems.",
+      "body_th": "อินเวอร์เตอร์เลือกค่าประหยัดพลังงานที่เหมาะสมที่สุดให้เสมอสำหรับงานพัดลมและปั๊ม ลดการใช้พลังงานได้ 61% เมื่อเทียบกับระบบเชิงกลแบบมาตรฐาน"
+    },
+    {
+      "image": "",
+      "title_en": "Longer motor and inverter life",
+      "title_th": "ยืดอายุมอเตอร์และอินเวอร์เตอร์",
+      "body_en": "Advanced PWM control suppresses micro-surge voltages on 400 V motors, even with long motor wiring. The cooling fan switches off depending on inverter temperature for quiet operation and longer product life.",
+      "body_th": "การควบคุม PWM ขั้นสูงช่วยลด micro-surge voltage ในมอเตอร์ 400 V แม้สายไฟไปมอเตอร์จะยาว และพัดลมระบายความร้อนจะปิดเองตามอุณหภูมิของอินเวอร์เตอร์ ทำให้เงียบและยืดอายุการใช้งาน"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Ratings",
+      "title_th": "พิกัด",
+      "rows": [
+        {
+          "value": "0.2 to 2.2 kW",
+          "label_en": "200 V class single-phase",
+          "label_th": "200 V 1 เฟส"
+        },
+        {
+          "value": "0.2 to 7.5 kW",
+          "label_en": "200 V class three-phase",
+          "label_th": "200 V 3 เฟส"
+        },
+        {
+          "value": "0.4 to 7.5 kW",
+          "label_en": "400 V class three-phase",
+          "label_th": "400 V 3 เฟส"
+        },
+        {
+          "value": "-15% to +10%",
+          "label_en": "Allowable voltage fluctuation",
+          "label_th": "แรงดันไฟเปลี่ยนแปลงได้"
+        },
+        {
+          "value": "EMC filter (C1 single-phase, C2 three-phase)",
+          "label_en": "Built-in filter",
+          "label_th": "ฟิลเตอร์ในตัว"
+        }
+      ]
+    },
+    {
+      "title_en": "Control",
+      "title_th": "การควบคุม",
+      "rows": [
+        {
+          "value": "Phase-to-phase sinusoidal modulation PWM (V/f)",
+          "label_en": "Control method",
+          "label_th": "วิธีควบคุม"
+        },
+        {
+          "value": "0.5 to 400 Hz",
+          "label_en": "Output frequency range",
+          "label_th": "ช่วงความถี่เอาต์พุต"
+        },
+        {
+          "value": "0.1 Hz",
+          "label_en": "Output frequency resolution",
+          "label_th": "ความละเอียดความถี่เอาต์พุต"
+        },
+        {
+          "value": "150% of rated output current for 1 minute",
+          "label_en": "Overload capability",
+          "label_th": "ทนโหลดเกิน"
+        },
+        {
+          "value": "0 to 10 VDC, 4 to 20 mA, frequency setting volume, RS485 Modbus",
+          "label_en": "Frequency setting",
+          "label_th": "การตั้งความถี่"
+        },
+        {
+          "value": "0.01 to 3000 s, 2nd accel/decel available",
+          "label_en": "Accel/decel time",
+          "label_th": "เวลาเร่ง/ลดความเร็ว"
+        },
+        {
+          "value": "Constant / reduced torque",
+          "label_en": "V/f characteristics",
+          "label_th": "คุณลักษณะ V/f"
+        }
+      ]
+    },
+    {
+      "title_en": "I/O and communication",
+      "title_th": "I/O และการสื่อสาร",
+      "rows": [
+        {
+          "value": "5",
+          "label_en": "Multi-function inputs",
+          "label_th": "อินพุตอเนกประสงค์"
+        },
+        {
+          "value": "2 (0 to 10 V, 4 to 20 mA)",
+          "label_en": "Analog inputs",
+          "label_th": "อินพุตอนาล็อก"
+        },
+        {
+          "value": "1 relay output, 1 multi-function output (27 VDC, 50 mA max)",
+          "label_en": "Outputs",
+          "label_th": "เอาต์พุต"
+        },
+        {
+          "value": "RS485 Modbus (RJ45 port)",
+          "label_en": "Communication",
+          "label_th": "การสื่อสาร"
+        },
+        {
+          "value": "CX-Drive",
+          "label_en": "PC tool",
+          "label_th": "ซอฟต์แวร์ตั้งค่า"
+        }
+      ]
+    },
+    {
+      "title_en": "Protection and environment",
+      "title_th": "การป้องกันและสภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "Electronic thermal overload relay and PTC thermistor input",
+          "label_en": "Motor overload protection",
+          "label_th": "ป้องกันมอเตอร์โหลดเกิน"
+        },
+        {
+          "value": "180% of rated current",
+          "label_en": "Instantaneous overcurrent",
+          "label_th": "กระแสเกินชั่วขณะ"
+        },
+        {
+          "value": "IP20",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "Up to 50°C (carrier frequency and output current must be reduced above 40°C)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "90% RH or less (no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "Max. 1000 m",
+          "label_en": "Altitude",
+          "label_th": "ความสูงติดตั้ง"
+        },
+        {
+          "value": "CE, UL, cUL, RoHS",
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Conveyors",
+      "title_th": "สายพานลำเลียง"
+    },
+    {
+      "image": "",
+      "title_en": "Pumps",
+      "title_th": "ปั๊ม"
+    },
+    {
+      "image": "",
+      "title_en": "Fans",
+      "title_th": "พัดลม"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/brochure/en/jx_brochure_en.pdf",
+  "model_prefixes": "3G3JX-",
+  "sources": [
+    {
+      "label": "JX Inverter brochure (Cat. No. I110E-EN-02), p.1-8, 11-12, 14",
+      "url": "https://files.omron.eu/downloads/latest/brochure/en/jx_brochure_en.pdf"
+    },
+    {
+      "label": "JX-series replace guide, from 3G3JX to 3G3MX2-V1 (Cat. No. I924-E1-01), p.7, 10-11",
+      "url": "https://files.omron.eu/downloads/latest/manual/en/i924_from_3g3jx_to_3g3mx2_replacement_guide_en.pdf?v=1"
+    },
+    {
+      "label": "JX/MX2-V1/RX-V1 Series brochure (Cat. No. I917-E1-02), p.2, 6",
+      "url": "https://assets.omron.com/m/3414bd3450c75722/original/MX2-V1_Brochure_EN_201212_I917-E1-02-pdf.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "family_name": "JX Series is correct: brochure I110E-EN-02 title 'JX INVERTER', type designation 3G3JX-□□□□-E(F); replace guide I924 calls it '3G3JX series Compact Simplified Inverter'. All inverter models start with '3G3JX-'. Accessories (AX-FIJ, AX-RAI, AX-RC, AX-RAO, AX-FER, 3G3AX-) use other prefixes and are not caught.",
+    "source_files": [
+      {
+        "file": "jx_brochure_en.pdf",
+        "revision": "Cat. No. I110E-EN-02 (KPP_JX_EN_INT03)",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/jx_brochure_en.pdf",
+        "pages_used": "1-2 (features), 3-5 (EMC filter, Modbus, PID, emergency shut-off, energy saving, micro-surge), 6 (feature list, ratings), 7 (ratings tables), 8 (common specifications), 11-12 (terminals), 14-15 (ordering, accessories)"
+      },
+      {
+        "file": "i924_from_3g3jx_to_3g3mx2_replacement_guide_en.pdf",
+        "revision": "Cat. No. I924-E1-01 (July 2019)",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/i924_from_3g3jx_to_3g3mx2_replacement_guide_en.pdf?v=1",
+        "pages_used": "7 (related manuals: user's manual I558), 10-11 (target model, replacement precautions)"
+      },
+      {
+        "file": "MX2-V1_Brochure_EN_201212_I917-E1-02-pdf.pdf",
+        "revision": "Cat. No. I917-E1-02",
+        "url": "https://assets.omron.com/m/3414bd3450c75722/original/MX2-V1_Brochure_EN_201212_I917-E1-02-pdf.pdf",
+        "pages_used": "2, 6 (JX in family lineup; checked only, no values taken)"
+      }
+    ],
+    "discontinued": "No document states that JX is discontinued. Omron published replace guide I924-E1-01 (July 2019) 'From 3G3JX to 3G3MX2-V1' naming 3G3JX as 'Replaced (old) model' and 3G3MX2-V1 as 'New model'. JX no longer appears in industrial.omron.eu variable-speed-drives list (only MX2, RX2, M1, J1, etc.). is_legacy left false because discontinuation is not stated; decide manually (likely legacy).",
+    "doc_conflicts": [
+      "Brochure p.7 ratings tables (output current, kVA, input current, braking torque) were column-scrambled by pdftotext, and p.14 ordering table shifts rated current against model rows; per-model current values were not used.",
+      "Brochure p.6 system configuration note says filter needed 'only for 3 phase 200 V or to comply C1 on 3 phase 400 V models', while p.9 says 'Filter only needed by the 1-phase 200 V or 3-phase 400 V to comply with C1'. Not used.",
+      "Brochure p.8 overvoltage row: '790 V for 400 V type and 395 for 200 V type' (unit missing on 200 V value). Not used.",
+      "Replace guide I924 p.11 mentions a 3G3JX 3-phase 400 V 3.7 kW model; brochure lists A4040 (4.0 kW). Not used."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (no applications paragraph; brochure mentions conveyor control, pumps and fans, put in application_items)",
+      "highlights[].image / application_items[].image",
+      "Ambient temperature lower limit (minus sign / degree symbol lost in extraction: '10C to 50C')"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "Compact and complete V/f inverter with built-in EMC filter and RS485 Modbus, for simple applications such as conveyors, pumps and fans.",
+        "why": "Built from brochure p.1 title 'Compact and complete', p.2 and p.4 application mentions."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from brochure p.2-6."
+      },
+      {
+        "field": "highlights",
+        "text": "All 6 titles and bodies",
+        "why": "Condensed from brochure p.3-5; titles chosen by editor."
+      },
+      {
+        "field": "spec_groups 'I/O and communication' Multi-function inputs '5' and Outputs",
+        "text": "5 / 1 relay output, 1 multi-function output (27 VDC, 50 mA max)",
+        "why": "Counted from control circuit terminal table brochure p.12 (inputs 1-5, relay AL0/AL1/AL2, output 11 with 27 VDC 50 mA max)."
+      },
+      {
+        "field": "spec_groups 'Protection and environment' Ambient temperature",
+        "text": "Up to 50°C (carrier frequency and output current must be reduced above 40°C)",
+        "why": "Brochure p.8 text extraction shows '10C to 50C'; lower limit not read reliably, so only the upper limit is stated. Check PDF p.8."
+      },
+      {
+        "field": "key_specs 'Power supply'",
+        "text": "1-phase 200 V / 3-phase 200 V / 3-phase 400 V",
+        "why": "Condensed from brochure p.6 ratings list."
+      },
+      {
+        "field": "application_items",
+        "text": "Conveyors, Pumps, Fans",
+        "why": "From brochure p.2 ('such as conveyor control') and p.4-5 ('pumps & fans')."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles",
+        "why": "Grouping chosen by editor."
+      },
+      {
+        "field": "symbols lost in PDF text extraction",
+        "text": "°, Ω",
+        "why": "pdftotext output these as replacement characters; restored by editor."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "3G3JX User's Manual (Cat. No. I558) - URL not found on files.omron.eu",
+        "url": "https://industrial.omron.eu/en/products/jx (404)"
+      },
+      {
+        "file": "JX/MX2-V1/RX-V1 catalog I917-E1-08 (ia.omron.com, 403 for scripts)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/jx_mx2-v1_rx-v1_i917-e1_8_2_csm1007299.pdf"
+      }
+    ],
+    "variants": {
+      "included": "3G3JX-AB□□□-EF (single-phase 200 V, built-in filter), 3G3JX-A2□□□-E (three-phase 200 V), 3G3JX-A4□□□-EF (three-phase 400 V, built-in filter). Brochure p.14 prints two 400 V models as '3G3JXA4055-EF' / '3G3JXA4075-EF' without the hyphen (likely typo); these would not match '3G3JX-' if stored that way in products.",
+      "other_prefixes_used_in_system": "AX-FIJ (filters), AX-RAI/AX-RC/AX-RAO (reactors), AX-FER (chokes), AX-OP05-E, 3G3AX-OP01, 3G3AX-CAJOP300-EE, 3G3AX-PCACN2, 3G3AX-CTB020-EE, 3G3AX-CTR150-EE, 4X-KITMINI. Not caught by '3G3JX-'. Prefix not changed."
+    }
+  }
+}

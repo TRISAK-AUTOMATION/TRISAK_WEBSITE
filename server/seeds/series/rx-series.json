@@ -1,0 +1,386 @@
+{
+  "name": "RX Series",
+  "slug": "rx-series",
+  "tagline": "High-performance inverter with sensorless and closed-loop vector control, double rating, built-in EMC filter and Drive Programming, up to 132 kW.",
+  "tagline_th": "อินเวอร์เตอร์สมรรถนะสูง ควบคุมแบบ sensorless vector และ vector แบบ closed loop มีพิกัด 2 ระดับ EMC filter ในตัว และ Drive Programming พิกัดสูงสุด 132 kW",
+  "description": "RX (3G3RX) is a high-performance general-purpose inverter for three-phase 200 V class motors from 0.4 to 55 kW and three-phase 400 V class motors from 0.4 to 132 kW (Constant Torque). Each model has a double rating: Constant Torque (150% for 60 s) and Variable Torque (120% for 60 s), so it can drive a motor one frame size bigger in variable torque applications such as pumps and fans. It offers V/f, sensorless vector, 0 Hz sensorless vector and closed-loop vector control, with 200% starting torque at 0.3 Hz in open loop and full torque at 0 Hz in closed loop. An EMC filter is built in. Drive Programming runs user programs of up to 1000 lines in the inverter, and simple positioning works without an external motion controller. RS485 Modbus is standard, and option boards add DeviceNet, PROFIBUS, EtherCAT, CompoNet, MECHATROLINK-II and encoder feedback.",
+  "description_th": "RX (3G3RX) คืออินเวอร์เตอร์อเนกประสงค์สมรรถนะสูง สำหรับมอเตอร์ 200 V 3 เฟส 0.4 ถึง 55 kW และ 400 V 3 เฟส 0.4 ถึง 132 kW (พิกัด Constant Torque) ทุกรุ่นมีพิกัด 2 ระดับ ได้แก่ Constant Torque (150% 60 วินาที) และ Variable Torque (120% 60 วินาที) จึงขับมอเตอร์ที่ใหญ่ขึ้น 1 ขนาดได้ในงานโหลดแบบ variable torque เช่น ปั๊มและพัดลม ควบคุมได้แบบ V/f, sensorless vector, sensorless vector ที่ 0 Hz และ vector แบบ closed loop ให้แรงบิดเริ่มต้น 200% ที่ 0.3 Hz แบบ open loop และแรงบิดเต็มที่ 0 Hz แบบ closed loop มี EMC filter ในตัว Drive Programming รันโปรแกรมของผู้ใช้ได้สูงสุด 1000 บรรทัดในอินเวอร์เตอร์ และทำงาน positioning อย่างง่ายได้โดยไม่ต้องใช้ motion controller ภายนอก มี RS485 Modbus เป็นมาตรฐาน และเพิ่ม DeviceNet, PROFIBUS, EtherCAT, CompoNet, MECHATROLINK-II และ encoder feedback ได้ด้วยบอร์ดเสริม",
+  "key_specs": [
+    {
+      "value": "0.4 to 132 kW (CT)",
+      "label_en": "Rated motor output",
+      "label_th": "พิกัดมอเตอร์"
+    },
+    {
+      "value": "3-phase 200 V / 3-phase 400 V",
+      "label_en": "Power supply",
+      "label_th": "แหล่งจ่ายไฟ"
+    },
+    {
+      "value": "V/f, sensorless vector, 0 Hz sensorless vector, closed-loop vector",
+      "label_en": "Control method",
+      "label_th": "วิธีควบคุม"
+    },
+    {
+      "value": "RS485 Modbus (built in); DeviceNet, PROFIBUS, EtherCAT, CompoNet, MECHATROLINK-II (option)",
+      "label_en": "Communications",
+      "label_th": "การสื่อสาร"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Double rating CT/VT",
+      "title_th": "พิกัด 2 ระดับ CT/VT",
+      "body_en": "Each model can be used at Constant Torque (150% for 1 min) or Variable Torque (120% for 1 min). Moving to Variable Torque raises the output current by around 20%, so the RX can drive a motor one frame size bigger, with higher energy saving in pump and fan applications.",
+      "body_th": "แต่ละรุ่นใช้งานได้ที่พิกัด Constant Torque (150% 1 นาที) หรือ Variable Torque (120% 1 นาที) เมื่อใช้แบบ Variable Torque กระแสเอาต์พุตเพิ่มขึ้นประมาณ 20% จึงขับมอเตอร์ที่ใหญ่ขึ้น 1 ขนาดได้ และประหยัดพลังงานได้มากขึ้นในงานปั๊มและพัดลม"
+    },
+    {
+      "image": "",
+      "title_en": "High torque at low speed",
+      "title_th": "แรงบิดสูงที่ความเร็วต่ำ",
+      "body_en": "The improved sensorless vector control gives more than 200% starting torque at 0.3 Hz. The patented 0 Hz domain open-loop mode develops 150% torque at 0 Hz for zero-speed load holding, and closed-loop vector control gives full torque at 0 Hz.",
+      "body_th": "sensorless vector control ที่ปรับปรุงใหม่ให้แรงบิดเริ่มต้นมากกว่า 200% ที่ 0.3 Hz โหมด open loop ช่วง 0 Hz ที่จดสิทธิบัตรให้แรงบิด 150% ที่ 0 Hz จึงยึดโหลดที่ความเร็วศูนย์ได้ และ vector control แบบ closed loop ให้แรงบิดเต็มที่ 0 Hz"
+    },
+    {
+      "image": "",
+      "title_en": "Drive Programming",
+      "title_th": "Drive Programming",
+      "body_en": "Users write their own programs for the machine, for example an unwinding application: up to 1000 lines of code and 5 tasks in parallel, in flow chart or text editor programming.",
+      "body_th": "ผู้ใช้เขียนโปรแกรมให้เหมาะกับเครื่องจักรได้เอง เช่น งานคลายม้วน รองรับโค้ดสูงสุด 1000 บรรทัด และ 5 task ทำงานพร้อมกัน เขียนได้ทั้งแบบ flow chart และแบบ text editor"
+    },
+    {
+      "image": "",
+      "title_en": "Positioning functionality",
+      "title_th": "ฟังก์ชัน positioning",
+      "body_en": "Simple positioning is handled by the inverter itself without an external motion controller, including pulse train position control mode, homing and position teaching.",
+      "body_th": "อินเวอร์เตอร์ทำ positioning อย่างง่ายได้เองโดยไม่ต้องใช้ motion controller ภายนอก มีโหมดควบคุมตำแหน่งด้วย pulse train, homing และ position teaching"
+    },
+    {
+      "image": "",
+      "title_en": "Built-in EMC filter",
+      "title_th": "EMC filter ในตัว",
+      "body_en": "All 3G3RX-□-E1F models have a built-in EMC filter, and the RX also has micro-surge voltage suppression.",
+      "body_th": "ทุกรุ่น 3G3RX-□-E1F มี EMC filter ในตัว และมีฟังก์ชันลดแรงดันกระชาก (micro-surge voltage suppression)"
+    },
+    {
+      "image": "",
+      "title_en": "Long life design",
+      "title_th": "ออกแบบให้อายุการใช้งานยาว",
+      "body_en": "High-quality components give a long operating life. A maintenance function warns the user when the DC bus capacitor temperature rises or the cooling fan speed drops.",
+      "body_th": "ใช้ชิ้นส่วนคุณภาพสูงเพื่ออายุการใช้งานที่ยาวนาน มีฟังก์ชันบำรุงรักษาที่เตือนผู้ใช้เมื่ออุณหภูมิ capacitor ของ DC bus สูงขึ้นหรือความเร็วพัดลมระบายความร้อนลดลง"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Ratings",
+      "title_th": "พิกัด",
+      "rows": [
+        {
+          "value": "0.4 to 55 kW (CT), 0.75 to 75 kW (VT)",
+          "label_en": "200 V class three-phase",
+          "label_th": "200 V 3 เฟส"
+        },
+        {
+          "value": "0.4 to 132 kW (CT), 0.75 to 160 kW (VT)",
+          "label_en": "400 V class three-phase",
+          "label_th": "400 V 3 เฟส"
+        },
+        {
+          "value": "200 to 240 V / 380 to 480 V, 50/60 Hz (-15% to +10%)",
+          "label_en": "Rated input voltage",
+          "label_th": "แรงดันไฟเข้า"
+        },
+        {
+          "value": "CT 150% 60 s / 200% 3 s; VT 120% 60 s",
+          "label_en": "Overload capability",
+          "label_th": "พิกัดโหลดเกิน"
+        },
+        {
+          "value": "EMC filter (3G3RX-□-E1F)",
+          "label_en": "Built-in filter",
+          "label_th": "ฟิลเตอร์ในตัว"
+        },
+        {
+          "value": "Built-in regenerative braking circuit on 22 kW or less models (external braking resistor); external regenerative braking unit on larger models",
+          "label_en": "Braking",
+          "label_th": "การเบรก"
+        }
+      ]
+    },
+    {
+      "title_en": "Control",
+      "title_th": "การควบคุม",
+      "rows": [
+        {
+          "value": "Sinusoidal PWM: V/f, sensorless vector, 0 Hz sensorless vector, closed-loop vector with motor feedback",
+          "label_en": "Control method",
+          "label_th": "วิธีควบคุม"
+        },
+        {
+          "value": "0.1 to 400 Hz",
+          "label_en": "Output frequency range",
+          "label_th": "ช่วงความถี่เอาต์พุต"
+        },
+        {
+          "value": "Digital: 0.01 Hz; analog: maximum frequency/4000",
+          "label_en": "Frequency resolution",
+          "label_th": "ความละเอียดความถี่"
+        },
+        {
+          "value": "200%/0.3 Hz (sensorless vector)",
+          "label_en": "Starting torque",
+          "label_th": "แรงบิดเริ่มต้น"
+        },
+        {
+          "value": "0.01 to 3600.0 s (line/curve selection)",
+          "label_en": "Accel/decel time",
+          "label_th": "เวลาเร่ง/ลดความเร็ว"
+        },
+        {
+          "value": "0.5 to 15 kHz (CT), 0.5 to 12 kHz (VT)",
+          "label_en": "Carrier frequency",
+          "label_th": "ความถี่ carrier"
+        },
+        {
+          "value": "V/f free setting (7 points), energy-saving operation, PID control, auto-tuning (online/offline), high-torque multi-motor operation",
+          "label_en": "Functions",
+          "label_th": "ฟังก์ชัน"
+        }
+      ]
+    },
+    {
+      "title_en": "I/O and communication",
+      "title_th": "I/O และการสื่อสาร",
+      "rows": [
+        {
+          "value": "8 (NO/NC and sink/source switchable, 61 functions)",
+          "label_en": "Multi-function inputs",
+          "label_th": "อินพุตอเนกประสงค์"
+        },
+        {
+          "value": "0 to 10 V, -10 to 10 V (10 kΩ), 4 to 20 mA (100 Ω)",
+          "label_en": "Analog inputs",
+          "label_th": "อินพุตอนาล็อก"
+        },
+        {
+          "value": "5 open collector outputs, 1 relay (SPDT) output",
+          "label_en": "Outputs",
+          "label_th": "เอาต์พุต"
+        },
+        {
+          "value": "Analog voltage, analog current, pulse train",
+          "label_en": "Monitor outputs",
+          "label_th": "เอาต์พุตมอนิเตอร์"
+        },
+        {
+          "value": "1 (PTC/NTC switchable)",
+          "label_en": "Thermistor input",
+          "label_th": "อินพุตเทอร์มิสเตอร์"
+        },
+        {
+          "value": "RS485 Modbus",
+          "label_en": "Communication (built in)",
+          "label_th": "การสื่อสาร (ในตัว)"
+        },
+        {
+          "value": "DeviceNet (3G3AX-RX-DRT), PROFIBUS (3G3AX-RX-PRT), EtherCAT (3G3AX-RX-ECT), CompoNet (3G3AX-RX-CRT), MECHATROLINK-II (3G3AX-RX-MRT), PG encoder feedback (3G3AX-PG), extra I/O (3G3AX-EIO21-ROE)",
+          "label_en": "Option boards",
+          "label_th": "บอร์ดเสริม"
+        },
+        {
+          "value": "CX-Drive, CX-One, Saver",
+          "label_en": "PC tool",
+          "label_th": "ซอฟต์แวร์ตั้งค่า"
+        }
+      ]
+    },
+    {
+      "title_en": "Protection and environment",
+      "title_th": "การป้องกันและสภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "IP20 (A models) / IP00 (B4750 to B413K)",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "-10 to 50°C",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "-20 to 65°C",
+          "label_en": "Storage temperature",
+          "label_th": "อุณหภูมิเก็บรักษา"
+        },
+        {
+          "value": "20 to 90% RH (no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "Max. 1000 m",
+          "label_en": "Altitude",
+          "label_th": "ความสูงติดตั้ง"
+        },
+        {
+          "value": "5.9 m/s² (A2004 to A2220, A4004 to A4220); 2.94 m/s² (A2300 and up, A4300 and up, B models), 10 to 55 Hz",
+          "label_en": "Vibration",
+          "label_th": "ความสั่นสะเทือน"
+        },
+        {
+          "value": "CE (EN61800-3, EN61800-5-1), UL/cUL (UL508C), RoHS",
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Unwinding",
+      "title_th": "งานคลายม้วน"
+    },
+    {
+      "image": "",
+      "title_en": "Pumps and fans",
+      "title_th": "ปั๊มและพัดลม"
+    },
+    {
+      "image": "",
+      "title_en": "Simple positioning",
+      "title_th": "งาน positioning อย่างง่าย"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/brochure/en/rx_inverter_brochure_en.pdf",
+  "model_prefixes": "3G3RX-",
+  "sources": [
+    {
+      "label": "RX Inverter brochure (Cat. No. I116E-EN-05), p.2-8, 21-22",
+      "url": "https://files.omron.eu/downloads/latest/brochure/en/rx_inverter_brochure_en.pdf"
+    },
+    {
+      "label": "RX Series User's Manual (Cat. No. I560-E2-05A), section 1 (applicable standards), p.7-4 to 7-6",
+      "url": "https://files.omron.eu/downloads/latest/manual/en/i560_rx_users_manual_en.pdf"
+    },
+    {
+      "label": "3G3RX Instruction Manual (NT209XF-EN), standard connection diagram",
+      "url": "https://files.omron.eu/downloads/latest/manual/en/rx_instruction_manual_en.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "success",
+    "family_name": "RX Series is correct: brochure I116E title 'RX Inverter', manual I560 'RX Series User's Manual, Model: 3G3RX'. Type designation 3G3RX-A2/A4/B4□□□-E1F (A: IP20, B: IP00, E: Europe standard, F: built-in filter). All 34 inverter models in the brochure start with '3G3RX-'. RX2 models start with '3G3RX2-' and are NOT caught by '3G3RX-' (prefix check is on the literal '3G3RX-'). Option boards (3G3AX-RX-..., 3G3AX-PG, 3G3AX-OP..) use other prefixes and are not caught.",
+    "source_files": [
+      {
+        "file": "rx_inverter_brochure_en.pdf",
+        "revision": "Cat. No. I116E-EN-05 (KPP_RX_EN_INT03_2012)",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/rx_inverter_brochure_en.pdf",
+        "pages_used": "2-3 (key features, Drive Programming, positioning, networks), 4 (0 Hz sensorless vector, motor efficiency CT/VT, long life design), 5 (feature list, ratings, system configuration), 6 (type designation, 200 V ratings), 7 (400 V ratings), 8 (common specifications), 21 (option boards), 22 (software)"
+      },
+      {
+        "file": "i560_rx_users_manual_en.pdf",
+        "revision": "Cat. No. I560-E2-05A",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/i560_rx_users_manual_en.pdf",
+        "pages_used": "cover (ratings), section 1 (EC Directives EN61800-3, EN61800-5-1; UL/cUL UL508C), 7-1 Standard Specification List p.7-4 to 7-6 (output frequency, resolution, starting torque, thermistor input, carrier frequency, environment)"
+      },
+      {
+        "file": "rx_instruction_manual_en.pdf",
+        "revision": "NT209XF-EN",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/rx_instruction_manual_en.pdf",
+        "pages_used": "standard connection diagram ('A built-in regenerative braking circuit for 22 kW or less models')"
+      }
+    ],
+    "discontinued": "No Omron document read states that RX (3G3RX) is discontinued or replaced by RX2. The RX2 brochure I923-E1-05 p.2 only says RX2 has the same mounting dimensions as 'the previous model' (RX Series) for easy replacement; this is not a discontinuation notice, so is_legacy left false. Note: industrial.omron.eu/en/products/rx returned HTTP 404 on 2026-12-10 (page may have been removed) and ia.omron.com family 3764 pages returned 403; neither could be checked for a discontinuation notice.",
+    "doc_conflicts": [
+      "Starting torque: brochure p.8 common specifications says '150%/0.3 Hz' and '200%/Torque at 0 Hz (... motor one rank lower)'; brochure p.2, p.4-5 and manual I560 p.7-4 say '200%/0.3 Hz' and '150% torque at 0 Hz'. Used 200%/0.3 Hz (manual and brochure feature text).",
+      "Output frequency range: brochure p.8 '0.10 to 400.00 Hz', manual p.7-4 '0.1 to 400 Hz' (same range). Used manual.",
+      "Frequency set value resolution: brochure p.8 'Analog input: 12 bit', manual p.7-4 'Analog setting: Max. frequency/4000'. Used manual.",
+      "Ambient temperature: brochure p.8 and manual p.7-6 say -10 to 50°C; manual (UL installation notes, around section 2) says -10 to +40°C for a specific condition. Used -10 to 50°C."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (no applications paragraph in documents; application examples put in application_items)",
+      "highlights[].image / application_items[].image",
+      "Expected life / design life values (no number found in documents), STO/safety rating (not found for RX)"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "High-performance inverter with sensorless and closed-loop vector control, double rating, built-in EMC filter and Drive Programming, up to 132 kW.",
+        "why": "Built from brochure p.2 and p.5 feature list."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from brochure p.2-8 and manual I560 p.7-4 to 7-6."
+      },
+      {
+        "field": "highlights",
+        "text": "All 6 titles and bodies",
+        "why": "Condensed from brochure p.2-5; titles chosen by editor. 'All 3G3RX-□-E1F models have a built-in EMC filter' from type designation (F: built-in filter) and p.5 feature list."
+      },
+      {
+        "field": "key_specs 'Rated motor output'",
+        "text": "0.4 to 132 kW (CT)",
+        "why": "Combined from brochure p.5 ratings (200 V 0.4-55 kW, 400 V 0.4-132 kW), which match CT rows of p.6-7 tables."
+      },
+      {
+        "field": "spec_groups 'Ratings' VT ranges",
+        "text": "0.75 to 75 kW (VT), 0.75 to 160 kW (VT)",
+        "why": "Read from 'Max applicable motor at VT' rows of brochure p.6-7 tables. The 200 V table is badly misaligned in text extraction; check PDF p.6."
+      },
+      {
+        "field": "spec_groups 'Ratings' Rated input voltage",
+        "text": "200 to 240 V / 380 to 480 V, 50/60 Hz (-15% to +10%)",
+        "why": "Combined 200 V and 400 V rows of brochure p.6-7."
+      },
+      {
+        "field": "spec_groups 'Ratings' Braking",
+        "text": "Built-in regenerative braking circuit on 22 kW or less models ...",
+        "why": "Instruction manual NT209XF says '22 kW or less models'; brochure p.6-7 shows internal BRD circuit for smaller models and external regenerative braking unit for the rest. 'Larger models' wording by editor."
+      },
+      {
+        "field": "spec_groups 'Control' Functions",
+        "text": "V/f free setting (7 points), energy-saving operation, PID control, auto-tuning (online/offline), high-torque multi-motor operation",
+        "why": "Selected from the long standard/other functions list (brochure p.8, manual p.7-5); PID from the input terminal functions list."
+      },
+      {
+        "field": "spec_groups 'Protection and environment' Vibration",
+        "text": "5.9 m/s² (A2004 to A2220, A4004 to A4220); 2.94 m/s² (A2300 and up, A4300 and up, B models)",
+        "why": "Documents write '3G3RX-A004 to A220' and 'A300 to B13K'; expanded to full model codes by editor."
+      },
+      {
+        "field": "spec_groups 'Protection and environment' Standards",
+        "text": "CE (EN61800-3, EN61800-5-1), UL/cUL (UL508C), RoHS",
+        "why": "Combined brochure p.5 'CE, cULus, RoHS' and manual section 1 standards table."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles",
+        "why": "Grouping chosen by editor, mirrors RX2 Series."
+      },
+      {
+        "field": "application_items",
+        "text": "Unwinding, Pumps and fans, Simple positioning",
+        "why": "From brochure p.2 (unwinding example for Drive Programming, positioning functionality) and p.4 (pumps and fans for variable torque). No application list in documents."
+      },
+      {
+        "field": "symbols lost in PDF text extraction",
+        "text": "°, ±, Ω, ², □",
+        "why": "pdftotext output these as replacement characters; restored by editor."
+      }
+    ],
+    "needs_manual_download": [],
+    "variants": {
+      "included": "3G3RX-A2□□□-E1F (three-phase 200 V, IP20, 0.4-55 kW CT), 3G3RX-A4□□□-E1F (three-phase 400 V, IP20, 0.4-55 kW CT), 3G3RX-B4□□□-E1F (three-phase 400 V, IP00, 75-132 kW CT: B4750, B4900, B411K, B413K).",
+      "other_prefixes_used_in_system": "3G3AX-RX-DRT/PRT/ECT/CRT/MRT (communication boards), 3G3AX-PG (encoder), 3G3AX-EIO21-ROE (I/O), 3G3AX-OP.. (operators), AX- filters/reactors/braking units. Not caught by '3G3RX-'. Prefix not changed.",
+      "not_found": "No RX datasheet (I113E/I919) found on files.omron.eu; I919 V1-type datasheet only seen on a distributor mirror (not used). Brochure I116E and manual I560 used instead."
+    }
+  }
+}

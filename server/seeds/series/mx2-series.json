@@ -1,0 +1,205 @@
+{
+  "name": "MX2 Series",
+  "slug": "mx2-series",
+  "tagline": "General purpose inverter born to drive machines: sensorless vector control, 200% starting torque at 0.5 Hz and built-in safety.",
+  "tagline_th": "อินเวอร์เตอร์อเนกประสงค์ที่ออกแบบมาเพื่อขับเครื่องจักร ควบคุมแบบ sensorless vector แรงบิดเริ่มต้น 200% ที่ 0.5 Hz และมีฟังก์ชันความปลอดภัยในตัว",
+  "description": "MX2 (3G3MX2) is a general purpose inverter designed to drive machines, with ratings of 200 V class single-phase 0.1 to 2.2 kW, 200 V class three-phase 0.1 to 15 kW and 400 V class three-phase 0.4 to 15 kW. It uses sensorless vector (current vector) control and V/f control, delivers 200% starting torque at 0.5 Hz, offers torque control in open loop and can drive both induction (IM) and permanent magnet (PM) motors. A double rating (CT 150% for 1 minute, VT 120% for 1 minute) is standard. Positioning functions, brake control, built-in logic programming, safe torque off with two safety inputs and EDM output (ISO 13849-1), a USB port for PC programming, a 24 VDC backup supply for the control board and built-in RS485 Modbus are standard. EtherCAT is available as an option board, and parameters are set with the CX-Drive PC tool. The current European version is MX2 Series Type EV2 (3G3MX2-A□□□□-EV2); the MX2 Series V1 type (3G3MX2-□-V1) is sold in other regions.",
+  "description_th": "MX2 (3G3MX2) คืออินเวอร์เตอร์อเนกประสงค์ที่ออกแบบมาเพื่อขับเครื่องจักร มีรุ่น 200 V 1 เฟส 0.1 ถึง 2.2 kW, 200 V 3 เฟส 0.1 ถึง 15 kW และ 400 V 3 เฟส 0.4 ถึง 15 kW ควบคุมแบบ sensorless vector (current vector) และ V/f ให้แรงบิดเริ่มต้น 200% ที่ 0.5 Hz ควบคุมแรงบิดแบบ open loop ได้ และขับได้ทั้งมอเตอร์เหนี่ยวนำ (IM) และมอเตอร์แม่เหล็กถาวร (PM) มีพิกัดคู่ (CT 150% 1 นาที, VT 120% 1 นาที) เป็นมาตรฐาน มีฟังก์ชันกำหนดตำแหน่ง ควบคุมเบรก เขียนโปรแกรมลอจิกในตัว Safe torque off พร้อมอินพุตความปลอดภัย 2 ช่องและเอาต์พุต EDM (ISO 13849-1) พอร์ต USB สำหรับตั้งค่าผ่าน PC ไฟเลี้ยงสำรอง 24 VDC สำหรับบอร์ดควบคุม และ RS485 Modbus ในตัว ต่อ EtherCAT ได้ด้วยบอร์ดเสริม และตั้งค่าพารามิเตอร์ด้วยซอฟต์แวร์ CX-Drive รุ่นปัจจุบันในยุโรปคือ MX2 Series Type EV2 (3G3MX2-A□□□□-EV2) ส่วน MX2 Series V1 type (3G3MX2-□-V1) จำหน่ายในภูมิภาคอื่น",
+  "key_specs": [
+    { "value": "0.1 to 15 kW (CT)", "label_en": "Rated motor output", "label_th": "พิกัดมอเตอร์" },
+    { "value": "1-phase 200 V / 3-phase 200 V / 3-phase 400 V", "label_en": "Power supply", "label_th": "แหล่งจ่ายไฟ" },
+    { "value": "Sensorless vector, V/f", "label_en": "Control method", "label_th": "วิธีควบคุม" },
+    { "value": "RS485 Modbus (built in), EtherCAT (option)", "label_en": "Communications", "label_th": "การสื่อสาร" }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "200% starting torque at 0.5 Hz",
+      "title_th": "แรงบิดเริ่มต้น 200% ที่ 0.5 Hz",
+      "body_en": "Current vector control delivers 200% starting torque near stand-still (0.5 Hz) and torque control in open loop, so the MX2 can be used where closed loop vector drives were previously used.",
+      "body_th": "การควบคุมแบบ current vector ให้แรงบิดเริ่มต้น 200% ที่ความเร็วใกล้หยุดนิ่ง (0.5 Hz) และควบคุมแรงบิดแบบ open loop ได้ จึงใช้แทนไดรฟ์ vector แบบ closed loop ในงานที่เคยต้องใช้ได้"
+    },
+    {
+      "image": "",
+      "title_en": "Safety embedded",
+      "title_th": "ฟังก์ชันความปลอดภัยในตัว",
+      "body_en": "Safe torque off with two safety inputs and an External Device Monitoring (EDM) output, compliant with ISO 13849-1. Dual contactors at the inverter output are no longer required, and safety inputs can be linked from one inverter to another without additional safety relays.",
+      "body_th": "มี Safe torque off พร้อมอินพุตความปลอดภัย 2 ช่องและเอาต์พุต External Device Monitoring (EDM) ตามมาตรฐาน ISO 13849-1 ไม่ต้องใช้คอนแทคเตอร์คู่ที่เอาต์พุตอินเวอร์เตอร์ และต่ออินพุตความปลอดภัยจากอินเวอร์เตอร์หนึ่งไปอีกตัวได้โดยไม่ต้องใช้รีเลย์ความปลอดภัยเพิ่ม"
+    },
+    {
+      "image": "",
+      "title_en": "Positioning and speed synchronisation",
+      "title_th": "กำหนดตำแหน่งและซิงโครไนซ์ความเร็ว",
+      "body_en": "Simple positioning without an external controller: up to 8 preset positions plus homing, with switching between speed and position mode. The MX2 can also follow an external pulse generator or encoder signal up to 32 kHz for speed synchronisation.",
+      "body_th": "กำหนดตำแหน่งแบบง่ายได้โดยไม่ต้องใช้คอนโทรลเลอร์ภายนอก ตั้งได้สูงสุด 8 ตำแหน่งพร้อม homing และสลับโหมดความเร็วกับตำแหน่งได้ อีกทั้งซิงโครไนซ์ความเร็วตามสัญญาณ pulse generator หรือ encoder ภายนอกได้สูงสุด 32 kHz"
+    },
+    {
+      "image": "",
+      "title_en": "Built-in logic programming",
+      "title_th": "เขียนโปรแกรมลอจิกในตัว",
+      "body_en": "PLC functionality as standard: flow chart or text programming in CX-Drive, up to 1000 lines of code with 5 tasks running in parallel.",
+      "body_th": "มีความสามารถแบบ PLC เป็นมาตรฐาน เขียนโปรแกรมแบบ flow chart หรือข้อความใน CX-Drive ได้สูงสุด 1000 บรรทัด และรัน 5 task พร้อมกัน"
+    },
+    {
+      "image": "",
+      "title_en": "IM and PM motor control",
+      "title_th": "ควบคุมมอเตอร์ IM และ PM",
+      "body_en": "Drives both induction motors and permanent magnet motors, with one-parameter auto-tuning.",
+      "body_th": "ขับได้ทั้งมอเตอร์เหนี่ยวนำและมอเตอร์แม่เหล็กถาวร พร้อม auto-tuning ด้วยการตั้งค่าเพียงพารามิเตอร์เดียว"
+    },
+    {
+      "image": "",
+      "title_en": "Network integration and 24 VDC backup",
+      "title_th": "ต่อเครือข่ายและไฟสำรอง 24 VDC",
+      "body_en": "RS485 Modbus is built in and EtherCAT is available as an option board. A USB port allows PC programming, and an external 24 VDC supply keeps the control board and network communication running even if the main input is removed.",
+      "body_th": "มี RS485 Modbus ในตัวและต่อ EtherCAT ได้ด้วยบอร์ดเสริม มีพอร์ต USB สำหรับตั้งค่าผ่าน PC และไฟเลี้ยง 24 VDC ภายนอกช่วยให้บอร์ดควบคุมและการสื่อสารทำงานต่อได้แม้ไฟหลักถูกตัด"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Ratings",
+      "title_th": "พิกัด",
+      "rows": [
+        { "value": "0.1 to 2.2 kW", "label_en": "200 V class single-phase", "label_th": "200 V 1 เฟส" },
+        { "value": "0.1 to 15 kW", "label_en": "200 V class three-phase", "label_th": "200 V 3 เฟส" },
+        { "value": "0.4 to 15 kW", "label_en": "400 V class three-phase", "label_th": "400 V 3 เฟส" },
+        { "value": "200 to 240 V 50/60 Hz (200 V class), 380 to 480 V 50/60 Hz (400 V class)", "label_en": "Rated input voltage", "label_th": "แรงดันไฟเข้า" },
+        { "value": "-15% to +10%", "label_en": "Allowable voltage fluctuation", "label_th": "แรงดันไฟเปลี่ยนแปลงได้" },
+        { "value": "CT 150% for 1 minute, VT 120% for 1 minute", "label_en": "Overload capability", "label_th": "ทนโหลดเกิน" }
+      ]
+    },
+    {
+      "title_en": "Control",
+      "title_th": "การควบคุม",
+      "rows": [
+        { "value": "Phase-to-phase sinusoidal PWM (sensorless vector control, V/f)", "label_en": "Control method", "label_th": "วิธีควบคุม" },
+        { "value": "Induction (IM) and permanent magnet (PM) motors", "label_en": "Motor type", "label_th": "ชนิดมอเตอร์" },
+        { "value": "200% at 0.5 Hz", "label_en": "Starting torque", "label_th": "แรงบิดเริ่มต้น" },
+        { "value": "0.10 to 590.00 Hz", "label_en": "Output frequency range", "label_th": "ช่วงความถี่เอาต์พุต" },
+        { "value": "0.01 Hz", "label_en": "Output frequency resolution", "label_th": "ความละเอียดความถี่เอาต์พุต" },
+        { "value": "0 to 10 VDC, 4 to 20 mA, RS485 Modbus, network options", "label_en": "Frequency setting", "label_th": "การตั้งความถี่" },
+        { "value": "0.01 to 3600.0 s, 2nd accel/decel available", "label_en": "Accel/decel time", "label_th": "เวลาเร่ง/ลดความเร็ว" },
+        { "value": "Constant / reduced torque, free V/f", "label_en": "V/f characteristics", "label_th": "คุณลักษณะ V/f" }
+      ]
+    },
+    {
+      "title_en": "I/O and communication",
+      "title_th": "I/O และการสื่อสาร",
+      "rows": [
+        { "value": "7", "label_en": "Multi-function inputs", "label_th": "อินพุตอเนกประสงค์" },
+        { "value": "2 (0 to 10 V, 4 to 20 mA)", "label_en": "Analog inputs", "label_th": "อินพุตอนาล็อก" },
+        { "value": "0 to 24 V, up to 32 kHz", "label_en": "Pulse train input", "label_th": "อินพุตพัลส์" },
+        { "value": "2 transistor outputs (27 VDC, 50 mA max), 1 relay output (250 VAC 2.5 A), analog voltage output, pulse train output", "label_en": "Outputs", "label_th": "เอาต์พุต" },
+        { "value": "Safe torque off, 2 safety inputs, EDM output (ISO 13849-1)", "label_en": "Safety", "label_th": "ความปลอดภัย" },
+        { "value": "RS485 Modbus (built in), USB, EtherCAT option board 3G3AX-MX2-ECT", "label_en": "Communication", "label_th": "การสื่อสาร" },
+        { "value": "CX-Drive", "label_en": "PC tool", "label_th": "ซอฟต์แวร์ตั้งค่า" }
+      ]
+    },
+    {
+      "title_en": "Protection and environment",
+      "title_th": "การป้องกันและสภาพแวดล้อม",
+      "rows": [
+        { "value": "Electronic thermal overload relay and PTC thermistor input", "label_en": "Motor overload protection", "label_th": "ป้องกันมอเตอร์โหลดเกิน" },
+        { "value": "200% of rated current", "label_en": "Instantaneous overcurrent", "label_th": "กระแสเกินชั่วขณะ" },
+        { "value": "IP20", "label_en": "Degree of protection", "label_th": "ระดับการป้องกัน" },
+        { "value": "Up to 50°C (carrier frequency and output current must be reduced above 40°C)", "label_en": "Ambient temperature", "label_th": "อุณหภูมิแวดล้อม" },
+        { "value": "90% RH or less (no condensation)", "label_en": "Ambient humidity", "label_th": "ความชื้นแวดล้อม" },
+        { "value": "Max. 1000 m", "label_en": "Altitude", "label_th": "ความสูงติดตั้ง" },
+        { "value": "5.9 m/s² (0.6G), 10 to 55 Hz", "label_en": "Vibration", "label_th": "การสั่นสะเทือน" },
+        { "value": "RoHS, CE, cULus", "label_en": "Standards", "label_th": "มาตรฐาน" }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    { "image": "", "title_en": "Cranes", "title_th": "เครน" },
+    { "image": "", "title_en": "Winders", "title_th": "เครื่องม้วน" },
+    { "image": "", "title_en": "Pumps", "title_th": "ปั๊ม" }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/i115e_mx2-ev2_-_variable_speed_drives_datasheet_en.pdf",
+  "model_prefixes": "3G3MX2-",
+  "sources": [
+    {
+      "label": "MX2-EV2 Variable Speed Drives datasheet (Cat. No. I115E-EN-02B), p.1-3, 12, 17",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/i115e_mx2-ev2_-_variable_speed_drives_datasheet_en.pdf"
+    },
+    {
+      "label": "MX2 Inverter brochure (Cat. No. I113E-EN-05), p.2-8",
+      "url": "https://files.omron.eu/downloads/latest/brochure/en/mx2_inverter_brochure_en.pdf"
+    },
+    {
+      "label": "JX/MX2-V1/RX-V1 Series brochure (Cat. No. I917-E1-02), p.2, 4, 6",
+      "url": "https://assets.omron.com/m/3414bd3450c75722/original/MX2-V1_Brochure_EN_201212_I917-E1-02-pdf.pdf"
+    },
+    {
+      "label": "MX2 Series Type EV2 product page (industrial.omron.eu)",
+      "url": "https://industrial.omron.eu/en/products/mx2"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "family_name": "MX2 Series is correct. Current EU product page is titled 'MX2 Series Type EV2' and lists 27 models 3G3MX2-AB001-EV2 .. 3G3MX2-A4150-EV2. Older EU models (3G3MX2-A□□□□-E, IP54 -D-/-C-, finless -P-) appear in brochure I113E p.9 type designation; Asia/US version is 'MX2 Series V1 type' (3G3MX2-A□□□□-V1, brochure I917). All start with '3G3MX2-'.",
+    "versions": "EV2 = current EU version (datasheet I115E-EN-02B, user's manual I666). V1 type = version in I917 brochure (2012, USA): same capacity range (3-phase 200 V 0.1-15 kW CT, 3-phase 400 V 0.4-15 kW CT, 1-phase 200 V 0.1-2.2 kW CT), EN ISO13849-1:2008 Cat.3/PLd, EtherCAT option, PM motor control (I917 p.4, 6). No 'MX2 V2' naming found; the 'V2' in EV2 is the EU type suffix. Spec values in this file are taken from the EV2 datasheet.",
+    "source_files": [
+      {
+        "file": "i115e_mx2-ev2_-_variable_speed_drives_datasheet_en.pdf",
+        "revision": "Cat. No. I115E-EN-02B",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/i115e_mx2-ev2_-_variable_speed_drives_datasheet_en.pdf",
+        "pages_used": "1 (features, ratings, standards), 2 (type designation, ratings tables, input voltage), 3 (common specifications, protection, environment), 11-12 (connection diagram, terminal specifications), 17 (communication option board 3G3AX-MX2-ECT)"
+      },
+      {
+        "file": "mx2_inverter_brochure_en.pdf",
+        "revision": "Cat. No. I113E-EN-05",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/mx2_inverter_brochure_en.pdf",
+        "pages_used": "2 (motor control, PM motors, auto-tuning), 3 (safety Cat3 PL d, logic programming, positioning), 4 (torque master, network, 24 VDC), 5 (safety embedded), 6 (positioning, speed sync 32 kHz), 7 (programming 1000 lines, 5 tasks), 8 (feature list), 9 (type designation incl. IP54/finless)"
+      },
+      {
+        "file": "MX2-V1_Brochure_EN_201212_I917-E1-02-pdf.pdf",
+        "revision": "Cat. No. I917-E1-02 (12/12)",
+        "url": "https://assets.omron.com/m/3414bd3450c75722/original/MX2-V1_Brochure_EN_201212_I917-E1-02-pdf.pdf",
+        "pages_used": "2, 4, 6 (MX2 V1 type features and lineup; used for version note only)"
+      },
+      {
+        "file": "industrial.omron.eu/en/products/mx2 (HTML)",
+        "revision": "fetched 2026-12-10",
+        "url": "https://industrial.omron.eu/en/products/mx2",
+        "pages_used": "model list (EV2), application software list (crane, winder, pump sequencer)"
+      }
+    ],
+    "discontinued": "No document states MX2 is discontinued. EU page shows only -EV2 models; some model pages carry a generic 'This model has been discontinued' notice string in the page script (not tied to a specific model in the extracted text). Older -E / -V1 model codes may be discontinued in the EU; not confirmed.",
+    "doc_conflicts": [
+      "Max. output frequency: datasheet I115E p.2 ratings tables say '400 Hz', p.3 common specifications say 'Output frequency range 0.10..590.00 Hz', EU product page model descriptions say 'max. output freq. 590Hz', brochure I113E p.2 says 'High speed motors up to 1000 Hz', I917 p.6 (V1) says 0.1 to 400 Hz. Used 0.10 to 590.00 Hz (p.3). Check.",
+      "Datasheet p.2 ratings tables (output current, kVA, input current, braking) are column-scrambled by pdftotext; per-model values not used. Max VT rating 18.5 kW for 15 kW CT models seen in table but not used.",
+      "Safety level: brochure I113E p.3/p.5 and I917 p.6 state ISO 13849-1 Cat.3 / PL d; EV2 datasheet I115E p.1 only says 'compliant with ISO13849-1'. Category/PL not put in spec rows.",
+      "Communication options: EV2 datasheet p.1 and p.17 list only EtherCAT (3G3AX-MX2-ECT); brochure I113E p.4/p.8 and EU page list also DeviceNet, PROFIBUS, CompoNet, MECHATROLINK-II, EtherNet/IP. Only EtherCAT used."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (no applications paragraph in documents)",
+      "highlights[].image / application_items[].image",
+      "Ambient temperature lower limit (sign lost in extraction: '� 10�C to 50�C', likely -10°C; not stated)"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "General purpose inverter born to drive machines...", "why": "Built from datasheet p.1 'Born to drive machines' and feature list." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from datasheet I115E p.1-3, EU product page and brochure I917 p.6." },
+      { "field": "highlights", "text": "All 6 titles and bodies", "why": "Condensed from brochure I113E p.2-7 and datasheet p.1; titles chosen by editor." },
+      { "field": "key_specs 'Rated motor output'", "text": "0.1 to 15 kW (CT)", "why": "Combined from datasheet p.1 ratings list; CT label from p.2 table headings." },
+      { "field": "spec_groups 'I/O and communication' Multi-function inputs '7'", "text": "7", "why": "Counted from control circuit terminals 1-7 in datasheet p.12." },
+      { "field": "spec_groups 'I/O and communication' Outputs", "text": "2 transistor outputs (27 VDC, 50 mA max), 1 relay output (250 VAC 2.5 A), analog voltage output, pulse train output", "why": "Counted from datasheet p.12 terminal table (11/EDM, 12, AL0/AL1/AL2, AM analog output 10 VDC, EO pulse output); table extraction was scrambled." },
+      { "field": "spec_groups 'Protection and environment' Ambient temperature", "text": "Up to 50°C (...)", "why": "Lower limit sign unreadable in datasheet p.3 extraction; only upper limit stated." },
+      { "field": "application_items", "text": "Cranes, Winders, Pumps", "why": "From application software listed on EU product page (Crane solutions, RX/MX2 Winder application software, MX2 Pump Sequencer); not an applications list in a datasheet." },
+      { "field": "spec_groups grouping and labels", "text": "Group titles", "why": "Grouping chosen by editor." },
+      { "field": "symbols lost in PDF text extraction", "text": "°, ², Ω", "why": "pdftotext output replacement characters; restored by editor." }
+    ],
+    "needs_manual_download": [
+      { "file": "MX2 Series Type EV2 User's Manual (Cat. No. I666), 28.5 MB (>10 MB)", "url": "https://files.omron.eu/downloads/latest/manual/en/i666_mx2_series_type_ev2_users_manual_en.pdf" },
+      { "file": "JX/MX2-V1/RX-V1 catalog I917-E1-08 (ia.omron.com, 403 for scripts, per JX run)", "url": "https://www.ia.omron.com/data_pdf/cat/jx_mx2-v1_rx-v1_i917-e1_8_2_csm1007299.pdf" }
+    ],
+    "variants": {
+      "included": "3G3MX2-AB□□□-EV2 (1-phase 200 V), 3G3MX2-A2□□□-EV2 (3-phase 200 V), 3G3MX2-A4□□□-EV2 (3-phase 400 V); also older 3G3MX2-A□□□□-E, IP54 3G3MX2-D/-C, finless -P- and 3G3MX2-A□□□□-V1 if present in products.",
+      "other_prefixes_used_in_system": "3G3AX-MX2-ECT (EtherCAT option), 3G3AX-OP01, 3G3AX-CAJOP300-EE, AX-FIC (filters), AX-FER (chokes), braking resistors. Not caught by '3G3MX2-'. Prefix not changed."
+    }
+  }
+}

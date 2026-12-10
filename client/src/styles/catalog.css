@@ -2461,25 +2461,37 @@ a.products-finder__name:hover {
 .brand-logo-cell:has(.brand-logo-cell__caption) .brand-logo-cell__caption {
   align-self: start;
 }
-/* with captions, up to three brands share the row in equal columns (the
-   captions need the width), and a logo never outgrows its card */
+/* with captions, up to three brands share the row: each card starts at its
+   logo's width and all get the same extra share, so the gap between logos is
+   equal even though NITTO is narrow. The caption wraps to its card instead of
+   widening it (contain), and a logo never outgrows its card */
 .brand-logo-grid:not(:has(> :nth-child(4))):has(.brand-logo-cell__caption) {
-  display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: minmax(0, 1fr);
+  display: flex;
 }
 .brand-logo-grid:not(:has(> :nth-child(4))) > .brand-logo-cell:has(.brand-logo-cell__caption) {
+  flex: 1 1 auto;
   min-width: 0;
+}
+.brand-logo-grid:not(:has(> :nth-child(4))) .brand-logo-cell:has(.brand-logo-cell__caption) .brand-logo-cell__caption {
+  contain: inline-size;
+  width: min(100%, 260px);
 }
 .brand-logo-grid .brand-logo-cell:has(.brand-logo-cell__caption) .brand-logo-cell__image[alt] {
   max-width: min(100%, 300px);
 }
+/* flat wordmarks get a fixed width (a % cap would let the card size to the raw image);
+   YASKAWA is wider so its letters stand as tall as OMRON's */
+.brand-logo-grid .brand-logo-cell:has(.brand-logo-cell__caption) .brand-logo-cell__image[alt="omron" i] {
+  width: 250px;
+}
 .brand-logo-grid .brand-logo-cell:has(.brand-logo-cell__caption) .brand-logo-cell__image[alt="yaskawa" i] {
-  max-width: min(100%, 366px);
+  width: 310px;
+  max-width: 100%;
 }
 /* phones: one brand per row, so a caption keeps whole words on a line */
 @media (max-width: 600px) {
   .brand-logo-grid:not(:has(> :nth-child(4))):has(.brand-logo-cell__caption) {
+    display: grid;
     grid-auto-flow: row;
     grid-template-columns: minmax(0, 1fr);
     gap: 8px;

@@ -1,0 +1,436 @@
+{
+  "name": "J1000 Series",
+  "slug": "j1000-series",
+  "tagline": "Compact V/f control AC drive with Heavy Duty and Normal Duty ratings and side-by-side mounting, up to 5.5 kW.",
+  "tagline_th": "อินเวอร์เตอร์ขนาดกะทัดรัดควบคุมแบบ V/f มีพิกัด Heavy Duty และ Normal Duty ติดตั้งชิดกันได้ พิกัดสูงสุด 5.5 kW",
+  "description": "J1000 is a compact V/f control AC drive for simple variable speed applications. It covers three-phase 200 V class motors from 0.1 to 5.5 kW, single-phase 200 V class input from 0.1 to 2.2 kW and three-phase 400 V class motors from 0.2 to 5.5 kW. Each model has two ratings: Heavy Duty (150% of rated output current for 60 s) and Normal Duty (120% for 60 s), so a smaller drive can do the job of a bigger one in fan and pump applications. It gives 150% starting torque at 3 Hz, and functions such as speed search, stall prevention, slip compensation, overexcitation braking and momentary power loss ride-thru. Drives can be mounted side by side, and a built-in digital operator with 5-digit display is standard. MEMOBUS/Modbus over RS-422/485 is available with an option interface, and DriveWizard Plus is used for setup and maintenance. A finless type is available for cold plate mounting.",
+  "description_th": "J1000 คืออินเวอร์เตอร์ขนาดกะทัดรัดควบคุมแบบ V/f สำหรับงานปรับความเร็วทั่วไป รองรับมอเตอร์ 200 V 3 เฟส 0.1 ถึง 5.5 kW ไฟเข้า 200 V 1 เฟส 0.1 ถึง 2.2 kW และมอเตอร์ 400 V 3 เฟส 0.2 ถึง 5.5 kW ทุกรุ่นมีพิกัด 2 ระดับ คือ Heavy Duty (150% ของกระแสพิกัด 60 วินาที) และ Normal Duty (120% 60 วินาที) จึงใช้อินเวอร์เตอร์ขนาดเล็กลงแทนรุ่นใหญ่ได้ในงานพัดลมและปั๊ม ให้แรงบิดเริ่มต้น 150% ที่ 3 Hz มีฟังก์ชัน speed search, stall prevention, slip compensation, overexcitation braking และ momentary power loss ride-thru ติดตั้งชิดกันได้ มีชุดปุ่มควบคุมจอ 5 หลักในตัวเป็นมาตรฐาน สื่อสาร MEMOBUS/Modbus ผ่าน RS-422/485 ได้ด้วยอินเทอร์เฟซเสริม และใช้ DriveWizard Plus ตั้งค่าและบำรุงรักษา มีรุ่น finless สำหรับติดตั้งแบบ cold plate",
+  "key_specs": [
+    {
+      "value": "0.1 to 5.5 kW",
+      "label_en": "Rated motor output",
+      "label_th": "พิกัดมอเตอร์"
+    },
+    {
+      "value": "1-phase 200 V / 3-phase 200 V / 3-phase 400 V",
+      "label_en": "Power supply",
+      "label_th": "แหล่งจ่ายไฟ"
+    },
+    {
+      "value": "V/f control",
+      "label_en": "Control method",
+      "label_th": "วิธีควบคุม"
+    },
+    {
+      "value": "HD 150% 60 s / ND 120% 60 s",
+      "label_en": "Overload capability",
+      "label_th": "พิกัดโหลดเกิน"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Small size, side-by-side mounting",
+      "title_th": "ขนาดเล็ก ติดตั้งชิดกันได้",
+      "body_en": "An outstanding power to size ratio and gapless side-by-side installation reduce the mounting space to a minimum.",
+      "body_th": "อัตรากำลังต่อขนาดสูง และติดตั้งชิดกันได้โดยไม่เว้นช่องว่าง ช่วยลดพื้นที่ติดตั้งในตู้ให้น้อยที่สุด"
+    },
+    {
+      "image": "",
+      "title_en": "Heavy Duty and Normal Duty ratings",
+      "title_th": "พิกัด Heavy Duty และ Normal Duty",
+      "body_en": "150% overload in Heavy Duty mode and 120% overload in Normal Duty mode, which allows a smaller drive to do the job of a bigger one. Normal Duty is the default and is meant for fans, pumps and blowers.",
+      "body_th": "รับโหลดเกินได้ 150% ในโหมด Heavy Duty และ 120% ในโหมด Normal Duty จึงใช้อินเวอร์เตอร์ขนาดเล็กลงแทนรุ่นใหญ่ได้ ค่าเริ่มต้นเป็น Normal Duty ซึ่งเหมาะกับพัดลม ปั๊ม และโบลเวอร์"
+    },
+    {
+      "image": "",
+      "title_en": "Reliable motor control",
+      "title_th": "ควบคุมมอเตอร์ได้เสถียร",
+      "body_en": "High starting torque (150% at 3 Hz), accurate speed regardless of load conditions, speed search for a smooth start of coasting motors, and stall prevention for reliable handling of overload conditions.",
+      "body_th": "แรงบิดเริ่มต้นสูง (150% ที่ 3 Hz) ความเร็วแม่นยำไม่ว่าโหลดจะเป็นอย่างไร มี speed search ให้สตาร์ทมอเตอร์ที่ยังหมุนฟรีอยู่ได้นุ่มนวล และ stall prevention รับมือกับภาวะโหลดเกินได้อย่างเชื่อถือได้"
+    },
+    {
+      "image": "",
+      "title_en": "Easy setup",
+      "title_th": "ตั้งค่าง่าย",
+      "body_en": "J1000 automatically sets the parameters needed for major applications and uses the same parameter structure as other Yaskawa 1000 series drives. Parameter Verify lists changed settings, and the built-in digital operator has a 5-digit display.",
+      "body_th": "J1000 ตั้งค่าพารามิเตอร์ที่จำเป็นสำหรับงานหลักให้อัตโนมัติ และใช้โครงสร้างพารามิเตอร์เดียวกับอินเวอร์เตอร์ Yaskawa ตระกูล 1000 รุ่นอื่น ฟังก์ชัน Parameter Verify แสดงรายการค่าที่ถูกเปลี่ยน และมีชุดปุ่มควบคุมจอ 5 หลักในตัว"
+    },
+    {
+      "image": "",
+      "title_en": "Options and PC tool",
+      "title_th": "อุปกรณ์เสริมและซอฟต์แวร์",
+      "body_en": "Options include a parameter copy unit, remote LED operator, RS-422/485 interface for MEMOBUS/Modbus communication, speed potentiometer, EMC filter and braking resistors. DriveWizard Plus is a freely available parameter setup and maintenance tool.",
+      "body_th": "มีอุปกรณ์เสริม เช่น ชุดคัดลอกพารามิเตอร์ ชุดปุ่มควบคุมระยะไกลแบบ LED อินเทอร์เฟซ RS-422/485 สำหรับสื่อสาร MEMOBUS/Modbus โพเทนชิโอมิเตอร์ปรับความเร็ว EMC filter และตัวต้านทานเบรก และมี DriveWizard Plus เป็นซอฟต์แวร์ตั้งค่าและบำรุงรักษาที่ใช้ได้ฟรี"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Ratings",
+      "title_th": "พิกัด",
+      "rows": [
+        {
+          "value": "0.1 to 5.5 kW (CIMR-J□2A0001 to 2A0020)",
+          "label_en": "200 V class three-phase",
+          "label_th": "200 V 3 เฟส"
+        },
+        {
+          "value": "0.1 to 2.2 kW (CIMR-J□BA0001 to BA0010)",
+          "label_en": "200 V class single-phase",
+          "label_th": "200 V 1 เฟส"
+        },
+        {
+          "value": "0.2 to 5.5 kW (CIMR-J□4A0001 to 4A0011)",
+          "label_en": "400 V class three-phase",
+          "label_th": "400 V 3 เฟส"
+        },
+        {
+          "value": "200 to 240 V (single/three-phase), 380 to 480 V (three-phase), 50/60 Hz, -15% to +10%",
+          "label_en": "Rated input voltage",
+          "label_th": "แรงดันไฟเข้า"
+        },
+        {
+          "value": "HD: 150% of rated output current for 60 s; ND: 120% for 60 s",
+          "label_en": "Overload capability",
+          "label_th": "พิกัดโหลดเกิน"
+        },
+        {
+          "value": "400 Hz (user-adjustable)",
+          "label_en": "Max. output frequency",
+          "label_th": "ความถี่เอาต์พุตสูงสุด"
+        },
+        {
+          "value": "Optional DC link choke",
+          "label_en": "Harmonic countermeasure",
+          "label_th": "การลดฮาร์มอนิก"
+        }
+      ]
+    },
+    {
+      "title_en": "Control",
+      "title_th": "การควบคุม",
+      "rows": [
+        {
+          "value": "V/f control",
+          "label_en": "Control method",
+          "label_th": "วิธีควบคุม"
+        },
+        {
+          "value": "0.01 to 400 Hz",
+          "label_en": "Frequency control range",
+          "label_th": "ช่วงควบคุมความถี่"
+        },
+        {
+          "value": "Digital: ±0.01% of max. output frequency (-10 to +50°C); analog: ±0.5% (25°C ±10°C)",
+          "label_en": "Frequency accuracy",
+          "label_th": "ความแม่นยำความถี่"
+        },
+        {
+          "value": "Digital: 0.01 Hz; analog: 1/1000 of max. output frequency",
+          "label_en": "Frequency setting resolution",
+          "label_th": "ความละเอียดการตั้งความถี่"
+        },
+        {
+          "value": "150%/3 Hz",
+          "label_en": "Starting torque",
+          "label_th": "แรงบิดเริ่มต้น"
+        },
+        {
+          "value": "1:20 to 1:40",
+          "label_en": "Speed control range",
+          "label_th": "ช่วงควบคุมความเร็ว"
+        },
+        {
+          "value": "0.00 to 6000.0 s (4 separate accel/decel settings)",
+          "label_en": "Accel/decel time",
+          "label_th": "เวลาเร่ง/ลดความเร็ว"
+        },
+        {
+          "value": "2 kHz (user-set, 2 to 15 kHz)",
+          "label_en": "Carrier frequency",
+          "label_th": "ความถี่ carrier"
+        },
+        {
+          "value": "Momentary power loss ride-thru, speed search, multi-step speed (9 steps max.), S-curve accel/decel, 2-wire/3-wire sequence, slip compensation, torque compensation, jump frequencies, DC injection braking, overexcitation braking, fault reset, stall prevention",
+          "label_en": "Functions",
+          "label_th": "ฟังก์ชัน"
+        }
+      ]
+    },
+    {
+      "title_en": "I/O and communication",
+      "title_th": "I/O และการสื่อสาร",
+      "rows": [
+        {
+          "value": "5 (S1 to S5), 24 VDC 8 mA, sink/source selectable",
+          "label_en": "Multi-function digital inputs",
+          "label_th": "อินพุตดิจิทัลอเนกประสงค์"
+        },
+        {
+          "value": "1 (A1): 0 to 10 VDC (20 kΩ), 4 to 20 mA or 0 to 20 mA (250 Ω)",
+          "label_en": "Analog input",
+          "label_th": "อินพุตอนาล็อก"
+        },
+        {
+          "value": "1 relay output (MA/MB/MC), 250 VAC / 30 VDC, 10 mA to 1 A",
+          "label_en": "Multi-function output",
+          "label_th": "เอาต์พุตอเนกประสงค์"
+        },
+        {
+          "value": "1 (AM): 0 to 10 VDC (2 mA or less)",
+          "label_en": "Analog monitor output",
+          "label_th": "เอาต์พุตมอนิเตอร์อนาล็อก"
+        },
+        {
+          "value": "MEMOBUS/Modbus over RS-422/485 (SI-485/J option)",
+          "label_en": "Communication",
+          "label_th": "การสื่อสาร"
+        },
+        {
+          "value": "Remote LED operator (JVOP-182), USB/copy unit (JVOP-181), RS-232C interface (SI-232/JC, SI-232/J), potentiometer option (AI-V3/J), DIN rail attachment (EZZ08122), heatsink external mounting attachment (EZZ020568)",
+          "label_en": "Options",
+          "label_th": "อุปกรณ์เสริม"
+        },
+        {
+          "value": "DriveWizard Plus",
+          "label_en": "PC tool",
+          "label_th": "ซอฟต์แวร์ตั้งค่า"
+        }
+      ]
+    },
+    {
+      "title_en": "Protection and environment",
+      "title_th": "การป้องกันและสภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "Motor overheat (via output current), overcurrent (200% of HD rated current), overload, overvoltage, undervoltage, heatsink overheat, braking resistor overheat, stall prevention, cooling fan failure, ground fault",
+          "label_en": "Protection functions",
+          "label_th": "ฟังก์ชันป้องกัน"
+        },
+        {
+          "value": "IP20/Open-Chassis (standard); IP20/NEMA Type 1 with kit option",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "-10 to +50°C (IP20/Open-Chassis, finless type); -10 to +40°C (IP20/NEMA Type 1)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "-20 to +60°C",
+          "label_en": "Storage temperature",
+          "label_th": "อุณหภูมิเก็บรักษา"
+        },
+        {
+          "value": "95% RH or less (no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "Up to 1000 m without derating; up to 3000 m with derating",
+          "label_en": "Altitude",
+          "label_th": "ความสูงติดตั้ง"
+        },
+        {
+          "value": "10 to 20 Hz: 9.8 m/s²; 20 to 55 Hz: 5.9 m/s²",
+          "label_en": "Shock/vibration",
+          "label_th": "ความสั่นสะเทือน"
+        },
+        {
+          "value": "Self-cooled: BA0001 to BA0006, 2A0001 to 2A0004, 4A0001 to 4A0004; fan-cooled: other models",
+          "label_en": "Cooling",
+          "label_th": "การระบายความร้อน"
+        },
+        {
+          "value": "CE (EN 61800-3, IEC/EN 61800-5-1), UL/cUL (UL508C), RoHS",
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Conveyor",
+      "title_th": "สายพานลำเลียง"
+    },
+    {
+      "image": "",
+      "title_en": "Pump",
+      "title_th": "ปั๊ม"
+    },
+    {
+      "image": "",
+      "title_en": "Fan",
+      "title_th": "พัดลม"
+    },
+    {
+      "image": "",
+      "title_en": "Hoist",
+      "title_th": "รอกยก"
+    },
+    {
+      "image": "",
+      "title_en": "Crane",
+      "title_th": "เครน"
+    },
+    {
+      "image": "",
+      "title_en": "Escalator",
+      "title_th": "บันไดเลื่อน"
+    },
+    {
+      "image": "",
+      "title_en": "Grinder",
+      "title_th": "เครื่องเจียร"
+    },
+    {
+      "image": "",
+      "title_en": "Screw feeder",
+      "title_th": "สกรูฟีดเดอร์"
+    },
+    {
+      "image": "",
+      "title_en": "Drilling",
+      "title_th": "งานเจาะ"
+    }
+  ],
+  "catalog_url": "https://www.yaskawa.eu.com/_downloads/download_d2134",
+  "model_prefixes": "",
+  "sources": [
+    {
+      "label": "J1000 Compact Inverter Series brochure (YEU_Inv_J1000_EN_v8, 02/2017), p.2-7",
+      "url": "https://www.yaskawa.eu.com/_downloads/download_d2134"
+    },
+    {
+      "label": "YASKAWA AC Drive-J1000 Technical Manual (SIEP C710606 31D), sections 1.2, 3.7, 8.2, Appendix A",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC71060631&cmd=documents&openNewTab=true&documentName=SIEPC71060631.pdf"
+    },
+    {
+      "label": "Yaskawa Europe J1000 Series product page (Legacy Drives)",
+      "url": "https://www.yaskawa.eu.com/products/ac-drives/legacy-drives/seriesdetail/serie/j1000-series_516"
+    },
+    {
+      "label": "Yaskawa America J1000 Drive product page",
+      "url": "https://www.yaskawa.com/products/drives/industrial-ac-drives/microdrives/j1000-drive"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": true,
+  "_report": {
+    "status": "success",
+    "family_name": "J1000 Series is correct: brochure title 'J1000 Compact Inverter Series', manual title 'YASKAWA AC Drive-J1000 Compact V/f Control Drive', Yaskawa Europe page title 'J1000 Series'.",
+    "source_files": [
+      {
+        "file": "download_d2134 (J1000 brochure, English)",
+        "revision": "YEU_Inv_J1000_EN_v8, 02/2017",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d2134",
+        "pages_used": "2 (intro, applications), 3 (features & functions, options), 4 (connection diagram, model code), 5-6 (dimensions, cooling), 6-7 (specifications)"
+      },
+      {
+        "file": "SIEPC71060631.pdf",
+        "revision": "SIEP C710606 31D (CIMR-JU)",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC71060631&cmd=documents&openNewTab=true&documentName=SIEPC71060631.pdf",
+        "pages_used": "cover (kW ranges), p.17-18 (model number), p.44-45 (control circuit terminals), 8.2 (options table), p.182-186 (A.1-A.4 ratings and drive specifications)"
+      },
+      {
+        "file": "download_d5236 (J1000 Technical Manual, Europe)",
+        "revision": "SIEP C710606 32C (CIMR-JC)",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d5236",
+        "pages_used": "cover only (identification); content taken from 31D"
+      },
+      {
+        "file": "Product web pages (HTML)",
+        "revision": "fetched 2026-12-10",
+        "url": "https://www.yaskawa.eu.com/products/ac-drives/legacy-drives/seriesdetail/serie/j1000-series_516 ; https://www.yaskawa.com/products/drives/industrial-ac-drives/microdrives/j1000-drive",
+        "pages_used": "legacy status text"
+      }
+    ],
+    "discontinued": "is_legacy set true. Yaskawa America page states: 'The J1000 Drive is a legacy product no longer promoted in the Americas.' Yaskawa Europe lists J1000 Series under 'Legacy Drives' (URL path /ac-drives/legacy-drives/). Neither page uses the word 'discontinued' nor names a replacement (GA500 is not named as successor on the J1000 pages). If 'legacy / no longer promoted' is not enough for the house rule, set is_legacy back to false.",
+    "doc_conflicts": [
+      "Speed control range: brochure p.6-7 says '1:20', manual 31D A.4 says '1: 20~40'. Used manual ('1:20 to 1:40').",
+      "Ambient temperature: brochure says '-10 to +50°C (IP20 open chassis)'; manual A.4 adds '-10 to +40°C' for IP20/NEMA Type 1. Used manual (both).",
+      "Overload tolerance: manual A.2 says 'for 1 minute', A.3 and brochure say 'for 60 s' (same). Used 60 s.",
+      "Storage temperature: manual adds 'allowed for short-term transport'; brochure just -20 to +60°C."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (no applications paragraph; brochure application list put in application_items)",
+      "highlights[].image / application_items[].image",
+      "model_prefixes (left empty on purpose: codes are CIMR-JA/JB/JC/JT/JU..., common prefix 'CIMR-' overlaps other Yaskawa drives)",
+      "Built-in EMC filter: not built in on the standard models in these documents (brochure lists EMC filter as option); no row written",
+      "Per-model rated currents / kVA not written (brochure 400 V table badly garbled in text extraction; see manual A.2/A.3 if needed)"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "Compact V/f control AC drive with Heavy Duty and Normal Duty ratings and side-by-side mounting, up to 5.5 kW.",
+        "why": "Built from brochure p.3 features and manual cover kW ranges."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from brochure p.2-7 and manual 31D cover, A.1-A.4, 8.2. 'Finless type for cold plate mounting' from brochure model code (J: Finless) and 'Cold Plate' dimension tables."
+      },
+      {
+        "field": "highlights",
+        "text": "All 5 titles and bodies",
+        "why": "Condensed from brochure p.3 Features & Functions; titles chosen by editor. 'Normal Duty is the default ... fans, pumps and blowers' from manual A.1 note."
+      },
+      {
+        "field": "key_specs 'Rated motor output'",
+        "text": "0.1 to 5.5 kW",
+        "why": "Combined from manual cover (200 V 3-phase 0.1-5.5 kW, 1-phase 0.1-2.2 kW, 400 V 0.2-5.5 kW)."
+      },
+      {
+        "field": "spec_groups 'Ratings' per-class rows",
+        "text": "Model ranges CIMR-J□2A0001 to 2A0020 etc.",
+        "why": "Model numbers from manual A.2/A.3 tables; kW from cover; '□' stands for region code (A/B/C/T/U) — written by editor."
+      },
+      {
+        "field": "spec_groups 'Ratings' Rated input voltage",
+        "text": "200 to 240 V (single/three-phase), 380 to 480 V (three-phase), 50/60 Hz, -15% to +10%",
+        "why": "Combined manual A.2 and A.3 rows."
+      },
+      {
+        "field": "spec_groups 'Control' Functions",
+        "text": "Function list",
+        "why": "Selected from manual A.4 Functions list; stall prevention from protection functions row."
+      },
+      {
+        "field": "spec_groups 'Protection and environment' Protection functions / Cooling",
+        "text": "Shortened list; 'fan-cooled: other models'",
+        "why": "Condensed from manual A.4; 'other models' wording by editor (BA0010, 2A0006-2A0020, 4A0005-4A0011 are fan-cooled)."
+      },
+      {
+        "field": "spec_groups 'Protection and environment' Standards",
+        "text": "CE (EN 61800-3, IEC/EN 61800-5-1), UL/cUL (UL508C), RoHS",
+        "why": "Combined brochure 'CE, UL, cUL, RoHS' and manual A.4 standards row; 'CE' label for EN standards by editor."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles",
+        "why": "Grouping chosen by editor, mirrors RX/MX2 seeds."
+      },
+      {
+        "field": "application_items Thai titles",
+        "text": "All Thai translations",
+        "why": "English titles from brochure p.2 applications list; Thai by editor."
+      },
+      {
+        "field": "symbols lost in PDF text extraction",
+        "text": "±, °, Ω, ²",
+        "why": "pdftotext output replacement characters; restored by editor."
+      }
+    ],
+    "needs_manual_download": [],
+    "variants": {
+      "model_code_pattern": "CIMR-J{region}{voltage}A{model}{enclosure}{env}{rev}, e.g. CIMR-JU2A0001BAA / CIMR-JC2A0001BAA. Region: A Japan, B China, C Europe, T Asia, U USA (manual 31D p.17). Voltage: B single-phase 200 V, 2 three-phase 200 V, 4 three-phase 400 V. Models: BA0001-BA0010, 2A0001-2A0020, 4A0001-4A0011. Enclosure: B IP20/Open-Chassis, J finless (brochure).",
+      "prefix_note": "model_prefixes left empty: the only common literal prefix ending in '-' is 'CIMR-', which also matches V1000, A1000, GA500 etc. Per-region prefixes without '-' (CIMR-JA, CIMR-JB, CIMR-JC, CIMR-JT, CIMR-JU) would be needed; house rule requires '-' ending, so main agent/user must decide.",
+      "other_docs_seen": "Yaskawa Europe also hosts German (download_d2133) and Polish (download_d2138) brochures, J1000 Finless Installation Manual (download_d5225) and Quick Start Guide CIMR-JC (download_d5228); not needed for content."
+    }
+  }
+}
