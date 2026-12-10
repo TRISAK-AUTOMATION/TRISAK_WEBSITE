@@ -2548,7 +2548,7 @@ a.products-finder__name:hover {
   color: var(--accent-signal);
 }
 .hero--has-bg .products-hero__accent {
-  color: #79a8ff;
+  color: var(--hero-royal);
 }
 /* short signature rule under the text, as on the other inner pages */
 .products-hero__text::after {
@@ -3150,18 +3150,18 @@ a.products-finder__name:hover {
 }
 
 /* hero without a photo: light background, dark text */
-.hero--products:not(.hero--has-bg) .products-hero__figures dt {
+.hero--products .products-hero__figures dt {
   color: var(--text-muted);
 }
 
-.hero--products:not(.hero--has-bg) .products-hero__figures dd {
+.hero--products .products-hero__figures dd {
   color: var(--accent-signal);
 }
-.hero--products:not(.hero--has-bg) .products-hero__brands img {
+.hero--products .products-hero__brands img {
   filter: none;
   opacity: 1;
 }
-.hero--products:not(.hero--has-bg) .products-hero__stats {
+.hero--products .products-hero__stats {
   border-top-color: var(--line);
 }
 

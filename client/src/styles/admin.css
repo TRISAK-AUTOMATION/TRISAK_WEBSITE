@@ -2736,13 +2736,6 @@ a.admin-edit-tab {
   border-color: var(--accent-signal);
   background: rgba(255, 255, 255, 0.6);
 }
-.hero--has-bg .career-admin__hero-input:hover {
-  border-color: rgba(255, 255, 255, 0.5);
-}
-.hero--has-bg .career-admin__hero-input:focus {
-  border-color: #ffffff;
-  background: rgba(0, 0, 0, 0.25);
-}
 .career-admin__hero-input::placeholder {
   color: inherit;
   opacity: 0.45;
@@ -2876,16 +2869,6 @@ a.admin-edit-tab {
 .home-admin__input::placeholder {
   color: inherit;
   opacity: 0.45;
-}
-.hero--has-bg .home-admin__input {
-  border-color: rgba(255, 255, 255, 0.25);
-}
-.hero--has-bg .home-admin__input:hover:hover {
-  border-color: rgba(255, 255, 255, 0.5);
-}
-.hero--has-bg .home-admin__input:focus:focus {
-  border-color: #ffffff;
-  background: rgba(0, 0, 0, 0.25);
 }
 .home-admin__page .eyebrow .home-admin__input {
   margin-left: 0;

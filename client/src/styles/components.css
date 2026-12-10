@@ -23,6 +23,8 @@
    Hero
    ========================================================= */
 .hero {
+  --hero-navy: #0b1b3f; /* deep navy: photo-hero titles */
+  --hero-royal: #1a4fe0; /* royal blue: accents */
   position: relative;
   min-height: 88vh;
   display: flex;
@@ -82,24 +84,26 @@
   }
 }
 
-/* Dark, bottom-weighted scrim: keeps the heading/body text (anchored
-   to the bottom of the hero) readable over any photo, while letting
-   more of the image show through near the top. */
+/* Light wash (Corporate Blue & Clean Industrial): white behind the copy on
+   the left and under the menu, clear on the right so the photo shows. Text on
+   photo heroes is deep navy + royal blue. */
 .hero__bg-scrim {
   position: absolute;
   inset: 0;
   z-index: 1;
-  background: linear-gradient(
-    180deg,
-    rgba(10, 14, 32, 0.55) 0%,
-    rgba(10, 14, 32, 0.72) 55%,
-    rgba(10, 14, 32, 0.88) 100%
-  );
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.85) 0, rgba(255, 255, 255, 0) calc(var(--header-offset, 72px) * 1.7)),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.94) 0%, rgba(240, 245, 255, 0.86) 34%, rgba(232, 240, 255, 0.45) 56%, rgba(232, 240, 255, 0) 74%),
+    linear-gradient(0deg, rgba(240, 245, 255, 0.6) 0%, rgba(240, 245, 255, 0) 28%);
+}
+@media (max-width: 1024px) {
+  .hero__bg-scrim {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.82) 0%, rgba(240, 245, 255, 0.78) 100%);
+  }
 }
 
 .hero--has-bg .hero__grid-overlay {
-  opacity: 0.15;
-  mix-blend-mode: screen;
+  opacity: 0.2;
 }
 
 .hero--has-bg .hero__content {
@@ -107,17 +111,15 @@
 }
 
 .hero--has-bg .hero__meta {
-  color: #ffffff;
+  color: var(--hero-navy);
 }
 
 .hero--has-bg h1 {
-  color: #ffffff;
-  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45);
+  color: var(--hero-navy);
 }
 
 .hero--has-bg .hero__sub {
-  color: rgba(255, 255, 255, 0.88);
-  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.35);
+  color: var(--text);
 }
 
 .hero__grid-overlay {
@@ -213,15 +215,7 @@
 }
 
 .hero--home .hero__title-accent {
-  color: #8fa6ff; /* light brand blue: navy is unreadable on the dark photo */
-}
-
-.hero--has-bg.hero--home .hero__title-accent {
-  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.35);
-}
-
-.hero--home:not(.hero--has-bg) .hero__title-accent {
-  color: var(--accent-signal);
+  color: var(--hero-royal);
 }
 
 .hero--home .hero__sub {
@@ -284,20 +278,11 @@
   color: var(--text-muted);
 }
 
-.hero--has-bg .hero-stats {
-  border-top-color: rgba(255, 255, 255, 0.22);
-}
-.hero--has-bg .hero-stats__cell + .hero-stats__cell {
-  border-left-color: rgba(255, 255, 255, 0.22);
-}
 .hero--has-bg .hero-stats__label {
-  color: rgba(255, 255, 255, 0.6);
+  color: var(--hero-navy);
 }
 .hero--has-bg .hero-stats__num {
-  color: #ffffff;
-}
-.hero--has-bg .hero-stats__name {
-  color: rgba(255, 255, 255, 0.75);
+  color: var(--hero-navy);
 }
 
 /* Automation Solution hero: the same row as links to each solution section */
@@ -315,10 +300,6 @@
 .hero-stats--links .hero-stats__cell:hover .hero-stats__num,
 .hero-stats--links .hero-stats__cell:focus-visible .hero-stats__num {
   color: var(--accent-signal);
-}
-.hero--has-bg .hero-stats--links .hero-stats__cell:hover .hero-stats__num,
-.hero--has-bg .hero-stats--links .hero-stats__cell:focus-visible .hero-stats__num {
-  color: #8fa6ff;
 }
 @media (max-width: 640px) {
   .hero-stats--links .hero-stats__row {
@@ -346,8 +327,7 @@
   color: var(--text-faint);
 }
 .hero--has-bg .hero__scroll {
-  color: rgba(255, 255, 255, 0.85);
-  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
+  color: var(--hero-navy);
 }
 
 /* scroll cue: a chevron under the label that bobs down, so the eye catches it */
@@ -393,9 +373,9 @@
      left, clear by ~72% so the products on the right show at full strength;
      a short band at the top for the menu and a soft fade at the bottom */
   background:
-    linear-gradient(180deg, rgba(5, 14, 42, 0.55) 0, rgba(5, 14, 42, 0) calc(var(--header-offset, 72px) * 1.7)),
-    linear-gradient(90deg, rgba(5, 14, 42, 0.86) 0%, rgba(7, 20, 60, 0.74) 34%, rgba(7, 20, 60, 0.36) 56%, rgba(7, 20, 60, 0) 72%),
-    linear-gradient(0deg, rgba(5, 14, 42, 0.4) 0%, rgba(5, 14, 42, 0) 28%);
+    linear-gradient(180deg, rgba(255, 255, 255, 0.85) 0, rgba(255, 255, 255, 0) calc(var(--header-offset, 72px) * 1.7)),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.94) 0%, rgba(240, 245, 255, 0.86) 34%, rgba(232, 240, 255, 0.45) 56%, rgba(232, 240, 255, 0) 74%),
+    linear-gradient(0deg, rgba(240, 245, 255, 0.6) 0%, rgba(240, 245, 255, 0) 28%);
 }
 
 /* the grid's screen blend lifts the shadows and makes the photo look hazy */
@@ -410,11 +390,7 @@
 /* Tablet / phone: the text spans most of the width, so use an even tint. */
 @media (max-width: 1024px) {
   .hero--home .hero__bg-scrim {
-    background: linear-gradient(
-      180deg,
-      rgba(5, 14, 42, 0.5) 0%,
-      rgba(5, 14, 42, 0.56) 100%
-    );
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.82) 0%, rgba(240, 245, 255, 0.78) 100%);
   }
 }
 
@@ -429,23 +405,18 @@
   justify-content: flex-start;
 }
 
-/* Home hero secondary CTA: white outline on the photo, fills on hover. */
+/* Home hero secondary CTA: navy outline, fills on hover. */
 .hero--home .btn-light {
   background: transparent;
-  border-color: rgba(255, 255, 255, 0.6);
-  color: #ffffff;
+  border-color: var(--accent-signal);
+  color: var(--accent-signal);
   font-weight: 600;
 }
 
 .hero--home .btn-light:hover {
-  background: #ffffff;
-  border-color: #ffffff;
-  color: var(--accent-signal);
-}
-
-.hero--home:not(.hero--has-bg) .btn-light {
-  border-color: var(--line-strong);
-  color: var(--text);
+  background: var(--accent-signal);
+  border-color: var(--accent-signal);
+  color: var(--on-accent);
 }
 
 /* Phones: slightly smaller heading and compact buttons so both CTAs fit on one
@@ -3959,9 +3930,6 @@
     transform-origin: left;
     animation: hero-rule 0.7s cubic-bezier(0.65, 0, 0.35, 1) 0.7s backwards;
   }
-  .hero--home.hero--has-bg .hero-stats::before {
-    background: rgba(255, 255, 255, 0.22);
-  }
   .hero--home .hero-stats__label {
     animation-delay: 0.8s;
   }
@@ -4610,17 +4578,6 @@
 /* ---------- Contact hero: quick actions ---------- */
 .contact-hero__actions .btn {
   gap: 8px;
-}
-
-html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost {
-  color: #ffffff;
-  border-color: rgba(255, 255, 255, 0.55);
-}
-
-html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
-  background: rgba(255, 255, 255, 0.12);
-  border-color: #ffffff;
-  color: #ffffff;
 }
 
 /* LINE quick action in the hero: LINE's own green so it reads as "chat on
@@ -6991,7 +6948,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   position: relative;
   isolation: isolate;
   overflow: clip; /* clip, not hidden: hidden would make it a scroll container and freeze the scroll-driven effects inside */
-  color: #ffffff;
+  color: var(--gb-ink);
   padding: clamp(64px, 8vw, 112px) 0 calc(var(--brands-overlap) + 56px);
   /* deeper navy toward the bottom, so the brands heading reads as its own
      zone below the company cards */
@@ -7066,7 +7023,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.88);
+  color: var(--gb-blue);
 }
 .group-banner__eyebrow::before {
   content: "";
@@ -7085,10 +7042,13 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   line-height: 0.94;
   letter-spacing: -0.01em;
   text-transform: uppercase;
-  color: #ffffff;
+  color: var(--gb-ink);
 }
 .group-banner__title span {
   display: block;
+}
+.group-banner__title span:last-child {
+  color: var(--gb-blue);
 }
 
 .group-banner__sub {
@@ -7096,7 +7056,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   margin: 22px 0 30px;
   font-size: 17px;
   line-height: 1.55;
-  color: rgba(255, 255, 255, 0.86);
+  color: var(--text);
 }
 
 .group-banner__more {
@@ -7104,11 +7064,11 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   align-items: center;
   gap: 12px;
   padding: 12px 24px;
-  border: 1.5px solid rgba(255, 255, 255, 0.78);
+  border: 1.5px solid var(--gb-ink);
   border-radius: 999px;
   font-size: 15px;
   font-weight: 600;
-  color: #ffffff;
+  color: var(--gb-ink);
   transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 .group-banner__more-arrow {
@@ -7116,9 +7076,9 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 }
 .group-banner__more:hover,
 .group-banner__more:focus-visible {
-  background: #ffffff;
-  border-color: #ffffff;
-  color: var(--gb-ink);
+  background: var(--gb-ink);
+  border-color: var(--gb-ink);
+  color: #ffffff;
 }
 .group-banner__more:hover .group-banner__more-arrow {
   transform: translateX(3px);
@@ -7140,7 +7100,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   width: 11px;
   height: 11px;
   padding: 0;
-  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  border: 1.5px solid var(--gb-blue);
   border-radius: 50%;
   background: transparent;
   cursor: pointer;
@@ -7150,19 +7110,19 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   transform: scale(1.15);
 }
 .group-banner__dot.is-active {
-  background: #ffffff;
+  background: var(--gb-blue);
 }
 .group-banner__progress {
   width: 110px;
   height: 2px;
   border-radius: 1px;
   overflow: hidden;
-  background: rgba(255, 255, 255, 0.25);
+  background: rgba(11, 26, 92, 0.15);
 }
 .group-banner__progress i {
   display: block;
   height: 100%;
-  background: #ffffff;
+  background: var(--gb-blue);
   transform: scaleX(0);
   transform-origin: left;
 }
@@ -7197,8 +7157,8 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   background: rgba(255, 255, 255, 0.97);
   color: var(--gb-ink);
   box-shadow:
-    0 0 0 1px rgba(255, 255, 255, 0.5),
-    0 40px 80px -36px rgba(2, 10, 48, 0.75);
+    0 0 0 1px rgba(11, 26, 92, 0.1),
+    0 40px 80px -36px rgba(11, 26, 92, 0.35);
   opacity: 0;
   visibility: hidden;
   transform: translateX(28px);
@@ -8506,8 +8466,8 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   isolation: isolate;
   overflow: hidden;
   padding: clamp(36px, 4.2vw, 64px) 0 0;
-  background: linear-gradient(160deg, #0b1b3f 0%, #0d2560 100%);
-  color: #ffffff;
+  background: linear-gradient(160deg, #ffffff 0%, #eef3ff 100%);
+  color: var(--as-navy);
 }
 
 /* first on the page: it runs up under the fixed header (transparent at
@@ -8543,9 +8503,9 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(5, 14, 42, 0.6) 0, rgba(5, 14, 42, 0) calc(var(--header-offset, 72px) * 1.7)),
-    linear-gradient(90deg, rgba(5, 14, 42, 0.86) 0%, rgba(7, 20, 60, 0.72) 30%, rgba(7, 20, 60, 0.3) 52%, rgba(7, 20, 60, 0) 68%),
-    linear-gradient(0deg, rgba(5, 14, 42, 0.45) 0%, rgba(5, 14, 42, 0) 30%);
+    linear-gradient(180deg, rgba(255, 255, 255, 0.85) 0, rgba(255, 255, 255, 0) calc(var(--header-offset, 72px) * 1.7)),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.94) 0%, rgba(240, 245, 255, 0.86) 34%, rgba(232, 240, 255, 0.45) 56%, rgba(232, 240, 255, 0) 74%),
+    linear-gradient(0deg, rgba(240, 245, 255, 0.6) 0%, rgba(240, 245, 255, 0) 28%);
 }
 .as-hero__swoosh {
   display: none;
@@ -8606,7 +8566,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   font-weight: 700;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.9);
+  color: var(--as-navy);
 }
 .as-hero__meta::after {
   content: "";
@@ -8625,8 +8585,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   font-weight: 800;
   line-height: 1.05;
   letter-spacing: -0.02em;
-  color: #ffffff;
-  text-shadow: 0 2px 24px rgba(5, 14, 42, 0.45);
+  color: var(--as-navy);
 }
 .as-hero__line:first-child {
   text-transform: uppercase;
@@ -8634,7 +8593,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 .as-hero__accent {
   margin-top: 0.06em;
   text-transform: none;
-  color: #7fa8ff;
+  color: var(--as-blue);
 }
 
 .as-hero__sub {
@@ -8642,7 +8601,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   max-width: 52ch;
   font-size: clamp(1.02rem, 1.35vw, 1.22rem);
   line-height: 1.6;
-  color: rgba(255, 255, 255, 0.9);
+  color: var(--text);
   text-wrap: pretty;
 }
 
@@ -8659,7 +8618,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 .as-hero__brands li + li {
   margin-left: 28px;
   padding-left: 28px;
-  border-left: 2px solid rgba(255, 255, 255, 0.55);
+  border-left: 2px solid var(--line-strong);
 }
 /* logos are marks here, not links */
 .as-hero__brand {
@@ -8673,7 +8632,6 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   width: auto;
   max-width: 200px;
   object-fit: contain;
-  filter: brightness(0) invert(1); /* white marks on the dark side */
 }
 @supports (height: calc(sqrt(4) * 1px)) {
   .as-hero__brand img.is-sized {
@@ -8684,7 +8642,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
 .as-hero__brand span {
   font-size: 28px;
   font-weight: 800;
-  color: #ffffff;
+  color: var(--as-navy);
 }
 @media (max-width: 860px) {
   .as-hero__brand {
@@ -8712,18 +8670,18 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
   font-size: 14px;
   font-weight: 700;
   line-height: 1.3;
-  color: #ffffff;
+  color: var(--as-navy);
 }
 .as-hero__values li:first-child {
   padding-left: 0;
 }
 .as-hero__values li + li {
-  border-left: 1px solid rgba(255, 255, 255, 0.3);
+  border-left: 1px solid var(--line-strong);
 }
 .as-hero__values .why__icon {
   width: 34px;
   height: 34px;
-  color: #8fb3ff;
+  color: var(--as-blue);
   stroke-width: 1.4;
 }
 
@@ -8886,7 +8844,7 @@ html:not(.glass-buttons) .hero--has-bg .contact-hero__ghost:hover {
     mask-image: linear-gradient(180deg, #000 55%, transparent);
   }
   .as-hero__media::after {
-    background: linear-gradient(180deg, rgba(5, 14, 42, 0.6) 0, rgba(5, 14, 42, 0) calc(var(--header-offset, 64px) * 1.6));
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.85) 0, rgba(255, 255, 255, 0) calc(var(--header-offset, 64px) * 1.6));
   }
   .as-hero__swoosh--right {
     display: none;
@@ -9729,16 +9687,6 @@ a.sol-work__link:focus-visible {
   font-weight: 700;
   color: var(--text);
 }
-.hero--has-bg .hero-brands__item + .hero-brands__item {
-  border-left-color: rgba(255, 255, 255, 0.4);
-}
-/* logos are colored on white; render them white on the photo */
-.hero--has-bg .hero-brands__item img {
-  filter: brightness(0) invert(1);
-}
-.hero--has-bg .hero-brands__item span {
-  color: #ffffff;
-}
 @media (max-width: 560px) {
   .hero-brands__item {
     padding: 4px 12px;
@@ -9770,7 +9718,7 @@ a.sol-work__link:focus-visible {
   justify-content: space-between;
   gap: clamp(24px, 5vw, 72px);
   padding-top: clamp(28px, 4vw, 44px);
-  border-top: 1px solid rgba(255, 255, 255, 0.24);
+  border-top: 1px solid rgba(11, 26, 92, 0.14);
 }
 
 /* Thai: wide tracking splits vowels and tone marks from their letters.
@@ -9784,27 +9732,27 @@ a.sol-work__link:focus-visible {
   font-size: clamp(30px, 3.4vw, 44px);
   font-weight: 700;
   line-height: 1.1;
-  color: #ffffff;
+  color: var(--gb-ink);
 }
 .brands-head__text p {
   max-width: 56ch;
   margin: 12px 0 0;
   font-size: 15.5px;
   line-height: 1.6;
-  color: rgba(255, 255, 255, 0.82);
+  color: var(--text);
 }
 .brands-head .group-banner__more {
   flex-shrink: 0;
 }
 .group-banner__more--solid {
-  border-color: #ffffff;
-  background: #ffffff;
-  color: #0b1a5c;
+  border-color: var(--gb-ink);
+  background: var(--gb-ink);
+  color: #ffffff;
 }
 .group-banner__more--solid:hover,
 .group-banner__more--solid:focus-visible {
   background: transparent;
-  color: #ffffff;
+  color: var(--gb-ink);
 }
 
 /* the cards' section: pulled up so the cards straddle the band's edge.
@@ -10719,7 +10667,7 @@ a.brand-card__chip:focus-visible {
   color: var(--accent-signal);
 }
 .hero--has-bg .hero-brand__accent {
-  color: #79a8ff;
+  color: var(--hero-royal);
 }
 .hero--brand .hero__sub {
   max-width: 62ch;
@@ -10772,7 +10720,7 @@ a.brand-card__chip:focus-visible {
 }
 .hero-brand__facts a:hover,
 .hero-brand__facts a:focus-visible {
-  border-bottom-color: rgba(255, 255, 255, 0.6);
+  border-bottom-color: currentColor;
 }
 .hero-brand__brands {
   display: flex;
@@ -10811,18 +10759,18 @@ a.brand-card__chip:focus-visible {
 }
 
 /* no photo: light background, dark text */
-.hero--brand:not(.hero--has-bg) .hero-brand__row {
+.hero--brand .hero-brand__row {
   border-top-color: var(--line);
 }
-.hero--brand:not(.hero--has-bg) .hero-brand__facts dt,
-.hero--brand:not(.hero--has-bg) .hero-brand__figures dt {
+.hero--brand .hero-brand__facts dt,
+.hero--brand .hero-brand__figures dt {
   color: var(--text-muted);
 }
-.hero--brand:not(.hero--has-bg) .hero-brand__facts dd,
-.hero--brand:not(.hero--has-bg) .hero-brand__figures dd {
+.hero--brand .hero-brand__facts dd,
+.hero--brand .hero-brand__figures dd {
   color: var(--accent-signal);
 }
-.hero--brand:not(.hero--has-bg) .hero-brand__brands img {
+.hero--brand .hero-brand__brands img {
   filter: none;
   opacity: 1;
 }
@@ -10881,12 +10829,6 @@ a.brand-card__chip:focus-visible {
   }
 }
 
-/* brand hero: deeper shade behind the text column so it reads over busy photos */
-.hero--brand .hero__bg-scrim {
-  background:
-    linear-gradient(90deg, rgba(8, 12, 30, 0.7) 0%, rgba(8, 12, 30, 0.35) 55%, rgba(8, 12, 30, 0.1) 100%),
-    linear-gradient(180deg, rgba(10, 14, 32, 0.45) 0%, rgba(10, 14, 32, 0.6) 55%, rgba(10, 14, 32, 0.85) 100%);
-}
 /* even line breaks when a title line wraps (phones) */
 .hero-brand__title,
 .hero-brand__accent {
@@ -10900,29 +10842,9 @@ a.brand-card__chip:focus-visible {
 .sol-hero .hero__meta {
   text-decoration: none;
 }
-.hero--has-bg.sol-hero .hero__meta {
-  color: rgba(255, 255, 255, 0.85);
-}
-/* the solution photos are bright at the top: keep the menu readable */
-.hero--has-bg.sol-hero .hero__bg-scrim {
-  background:
-    linear-gradient(180deg, rgba(8, 12, 30, 0.55) 0, rgba(8, 12, 30, 0) 140px),
-    linear-gradient(90deg, rgba(8, 12, 30, 0.72) 0%, rgba(8, 12, 30, 0.4) 55%, rgba(8, 12, 30, 0.15) 100%),
-    linear-gradient(180deg, rgba(10, 14, 32, 0.45) 0%, rgba(10, 14, 32, 0.6) 55%, rgba(10, 14, 32, 0.85) 100%);
-}
 .sol-hero .hero__meta:hover {
   text-decoration: underline;
   text-underline-offset: 3px;
-}
-.hero--has-bg.sol-hero .btn-light {
-  background: transparent;
-  border-color: rgba(255, 255, 255, 0.6);
-  color: #ffffff;
-}
-.hero--has-bg.sol-hero .btn-light:hover {
-  background: #ffffff;
-  border-color: #ffffff;
-  color: var(--accent-signal);
 }
 .sol-hero__tabs {
   display: block;
@@ -10960,13 +10882,13 @@ a.brand-card__chip:focus-visible {
   color: var(--accent-signal);
 }
 /* no photo: light hero */
-.sol-hero:not(.hero--has-bg) .sol-hero__tab {
+.sol-hero .sol-hero__tab {
   color: #3d4566;
 }
-.sol-hero:not(.hero--has-bg) .sol-hero__tab:hover {
+.sol-hero .sol-hero__tab:hover {
   border-color: var(--line-strong);
 }
-.sol-hero:not(.hero--has-bg) .sol-hero__tab.is-active {
+.sol-hero .sol-hero__tab.is-active {
   background: var(--accent-signal);
   color: var(--on-accent);
 }
@@ -11544,19 +11466,17 @@ button.home-closing__btn {
 }
 
 /* =========================================================
-   "Why TRISAK" band as a blueprint: deep navy (the hero's tone, not a bright
-   royal blue) with a faint white grid, in place of the factory photo. The
-   white company card stands out on it; the white sweep leads into the
-   brand cards below.
+   "Why TRISAK" band as a light blueprint (Corporate Blue & Clean Industrial):
+   white to pale blue with a faint navy grid, in place of the factory photo.
+   Navy / royal blue type; the white company card lifts off it with a hairline
+   and a soft shadow.
    ========================================================= */
 .group-banner {
   background:
-    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px) 0 0 / 40px 40px,
-    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px) 0 0 / 40px 40px,
-    linear-gradient(180deg, rgba(5, 14, 42, 0.5) 0, rgba(5, 14, 42, 0) 140px),
-    linear-gradient(180deg, transparent 55%, rgba(3, 10, 42, 0.3) 80%, rgba(3, 10, 42, 0.45) 100%),
-    radial-gradient(ellipse 45% 60% at 80% 30%, rgba(90, 140, 255, 0.22), transparent 70%),
-    linear-gradient(118deg, #061650 0%, #0a2276 45%, #173fa3 100%);
+    linear-gradient(rgba(13, 41, 151, 0.05) 1px, transparent 1px) 0 0 / 40px 40px,
+    linear-gradient(90deg, rgba(13, 41, 151, 0.05) 1px, transparent 1px) 0 0 / 40px 40px,
+    radial-gradient(ellipse 45% 60% at 80% 30%, rgba(26, 79, 224, 0.12), transparent 70%),
+    linear-gradient(180deg, #ffffff 0%, #eef3ff 100%);
 }
 .group-banner__photo {
   display: none;
