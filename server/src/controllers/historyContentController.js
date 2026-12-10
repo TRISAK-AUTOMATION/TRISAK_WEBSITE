@@ -224,7 +224,17 @@ export const timelineAdmin = makeHandlers({
     { key: "descriptionEn", col: "description_en", label: "the description (English)", max: 5000 },
     { key: "descriptionTh", col: "description_th", label: "the description (Thai)", max: 5000 },
     { key: "imageUrl", col: "image_url", label: "the image URL", max: MAX_URL },
+    { key: "productImageUrl", col: "product_image_url", label: "the product image URL", max: MAX_URL },
+    { key: "photoStyle", col: "photo_style", label: "the photo style", max: 20 },
+    { key: "summaryEn", col: "summary_en", label: "the short line (English)", max: 300 },
+    { key: "summaryTh", col: "summary_th", label: "the short line (Thai)", max: 300 },
+    { key: "productTagsEn", col: "product_tags_en", label: "the products of that time (English)", max: 255 },
+    { key: "productTagsTh", col: "product_tags_th", label: "the products of that time (Thai)", max: 255 },
   ],
+  // only the known photo styles are kept
+  beforeSave: (values) => {
+    if (values.photo_style && values.photo_style !== "archive") values.photo_style = null;
+  },
 });
 
 // ---- Statistics ----
@@ -330,7 +340,8 @@ export async function getHistoryContent(req, res) {
   try {
     const [timeline, stats, org] = await Promise.all([
       pool.query(
-        `SELECT id, year_en, year_th, title_en, title_th, description_en, description_th, image_url
+        `SELECT id, year_en, year_th, title_en, title_th, description_en, description_th, image_url,
+                product_image_url, photo_style, summary_en, summary_th, product_tags_en, product_tags_th
          FROM history_timeline WHERE is_active ORDER BY sort_order, id`
       ),
       pool.query(

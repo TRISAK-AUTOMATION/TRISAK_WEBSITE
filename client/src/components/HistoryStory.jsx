@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { Link } from "react-router-dom";
 
 // The pinned, scroll-driven version runs only on a large screen where motion
 // is welcome; elsewhere the same content is a plain vertical story.
@@ -142,7 +143,11 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
             <li key={m.id} className="story__flow-item">
               <span className="story__flow-year">{m.year}</span>
               <ChapterText m={m} />
-              {m.image && <img className="story__flow-image" src={m.image} alt="" loading="lazy" />}
+              {m.product ? (
+                <img className="story__flow-image story__flow-image--product" src={m.product} alt="" loading="lazy" />
+              ) : (
+                m.image && <img className={`story__flow-image${m.archive ? " is-archive" : ""}`} src={m.image} alt="" loading="lazy" />
+              )}
             </li>
           ))}
         </ol>
@@ -163,8 +168,20 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
             the home hero (scrim + faint grid) */}
         <div className="story__media" aria-hidden="true">
           {entries.map((m, i) => (
-            <figure key={m.id} className={`story__shot${i === chapter ? " is-active" : ""}`}>
-              {m.image ? (
+            <figure
+              key={m.id}
+              className={`story__shot${i === chapter ? " is-active" : ""}${m.product ? " story__shot--product" : ""}${m.archive ? " is-archive" : ""}`}
+            >
+              {m.product ? (
+                // the product of that time, cut out, standing on a navy stage
+                ready && (
+                  <>
+                    {m.image && <img className="story__shot-backdrop" src={m.image} alt="" decoding="async" />}
+                    {m.logo && <img className="story__shot-brand" src={m.logo} alt="" />}
+                    <img className="story__shot-product" src={m.product} alt="" decoding="async" />
+                  </>
+                )
+              ) : m.image ? (
                 ready && <img src={m.image} alt="" decoding="async" />
               ) : (
                 <span className="story__shot-plate">
@@ -190,7 +207,7 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
                   className={`story__chapter${i === chapter ? " is-active" : ""}`}
                   aria-hidden={i === chapter ? undefined : "true"}
                 >
-                  <ChapterText m={m} />
+                  <ChapterText m={m} short />
                 </div>
               ))}
             </div>
@@ -215,12 +232,25 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
   );
 }
 
-function ChapterText({ m }) {
+// `short`: the scroll story shows the entry's short line when it has one
+// (the full description stays in the plain list on small screens).
+function ChapterText({ m, short = false }) {
+  const text = short && m.summary ? m.summary : m.body;
   return (
     <>
-      {m.logo && <img className="story__logo" src={m.logo} alt={m.brand || ""} />}
+      {/* the big brand mark sits in the picture when there is a product photo */}
+      {m.logo && !(short && m.product) && <img className="story__logo" src={m.logo} alt={m.brand || ""} />}
       <h2 className="story__title">{m.title}</h2>
-      {m.body && <p className="story__body">{m.body}</p>}
+      {text && <p className="story__body">{text}</p>}
+      {m.tags?.length > 0 && (
+        <ul className="story__tags">
+          {m.tags.map((tag) => (
+            <li key={tag}>
+              <Link to={`/products?q=${encodeURIComponent(tag)}`}>{tag}</Link>
+            </li>
+          ))}
+        </ul>
+      )}
     </>
   );
 }
