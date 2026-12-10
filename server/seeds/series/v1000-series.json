@@ -1,0 +1,417 @@
+{
+  "name": "V1000 Series",
+  "slug": "v1000-series",
+  "tagline": "Compact current vector AC drive for induction and PM motors, with built-in Safe Torque Off and DriveWorksEZ, up to 18.5 kW.",
+  "tagline_th": "อินเวอร์เตอร์ขนาดกะทัดรัดแบบ current vector ขับได้ทั้งมอเตอร์เหนี่ยวนำและมอเตอร์ PM มี Safe Torque Off และ DriveWorksEZ ในตัว พิกัดสูงสุด 18.5 kW",
+  "description": "V1000 is a compact general-purpose AC drive for single-phase 200 V class (0.1 to 3.7 kW), three-phase 200 V class (0.1 to 18.5 kW) and three-phase 400 V class (0.2 to 18.5 kW) supplies. Each model has a Heavy Duty rating (150% for 60 s) and a Normal Duty rating (120% for 60 s) for fans, pumps and blowers. It offers open loop vector control (current vector), V/f control and PM open loop vector control for SPM and IPM motors, with 200% starting torque at 0.5 Hz. A two-channel Safe Torque Off input (SIL2, PL d) is built in, and DriveWorksEZ adds PLC-like functions inside the drive. MEMOBUS/Modbus (RS-485/RS-422) is standard, and option cards add PROFIBUS-DP, DeviceNet, CC-Link, CANopen, CompoNet, EtherNet/IP, Modbus TCP/IP, PROFINET, EtherCAT and MECHATROLINK-II/III. Yaskawa lists V1000 as a legacy product replaced by the GA500.",
+  "description_th": "V1000 คืออินเวอร์เตอร์อเนกประสงค์ขนาดกะทัดรัด สำหรับไฟ 200 V 1 เฟส (0.1 ถึง 3.7 kW) 200 V 3 เฟส (0.1 ถึง 18.5 kW) และ 400 V 3 เฟส (0.2 ถึง 18.5 kW) ทุกรุ่นมีพิกัด Heavy Duty (150% 60 วินาที) และพิกัด Normal Duty (120% 60 วินาที) สำหรับงานพัดลม ปั๊ม และโบลเวอร์ ควบคุมได้แบบ open loop vector (current vector), V/f และ PM open loop vector สำหรับมอเตอร์ SPM และ IPM ให้แรงบิดเริ่มต้น 200% ที่ 0.5 Hz มีอินพุต Safe Torque Off แบบ 2 ช่อง (SIL2, PL d) ในตัว และใช้ DriveWorksEZ เพิ่มฟังก์ชันแบบ PLC ในอินเวอร์เตอร์ได้ มี MEMOBUS/Modbus (RS-485/RS-422) เป็นมาตรฐาน และเพิ่ม PROFIBUS-DP, DeviceNet, CC-Link, CANopen, CompoNet, EtherNet/IP, Modbus TCP/IP, PROFINET, EtherCAT และ MECHATROLINK-II/III ได้ด้วยการ์ดเสริม ปัจจุบัน Yaskawa จัด V1000 เป็นสินค้ารุ่นเก่า (legacy) และใช้ GA500 แทน",
+  "key_specs": [
+    {
+      "value": "0.1 to 18.5 kW",
+      "label_en": "Rated motor output",
+      "label_th": "พิกัดมอเตอร์"
+    },
+    {
+      "value": "1-phase 200 V / 3-phase 200 V / 3-phase 400 V",
+      "label_en": "Power supply",
+      "label_th": "แหล่งจ่ายไฟ"
+    },
+    {
+      "value": "Open loop vector (current vector), V/f, PM open loop vector",
+      "label_en": "Control method",
+      "label_th": "วิธีควบคุม"
+    },
+    {
+      "value": "MEMOBUS/Modbus RS-485/RS-422 (built in); fieldbus option cards",
+      "label_en": "Communications",
+      "label_th": "การสื่อสาร"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Safe Torque Off built in",
+      "title_th": "มี Safe Torque Off ในตัว",
+      "body_en": "A two-channel Safe Torque Off function (IEC 61800-5-2, SIL2; ISO 13849-1 Cat. 3, PL d) is built in. It reduces downtime for occasional intervention and the number of components in the system.",
+      "body_th": "มีฟังก์ชัน Safe Torque Off แบบ 2 ช่องในตัว (IEC 61800-5-2, SIL2; ISO 13849-1 Cat. 3, PL d) ช่วยลดเวลาหยุดเครื่องเมื่อต้องเข้าไปทำงานกับเครื่องเป็นครั้งคราว และลดจำนวนอุปกรณ์ในระบบ"
+    },
+    {
+      "image": "",
+      "title_en": "Induction and PM motor control",
+      "title_th": "ควบคุมได้ทั้งมอเตอร์เหนี่ยวนำและมอเตอร์ PM",
+      "body_en": "V1000 drives standard induction motors and interior (IPM) and surface-mounted (SPM) permanent magnet motors without feedback. Open loop vector control gives 200% starting torque at 0.5 Hz and a 1:100 speed control range.",
+      "body_th": "V1000 ขับได้ทั้งมอเตอร์เหนี่ยวนำทั่วไป และมอเตอร์แม่เหล็กถาวรแบบ IPM และ SPM โดยไม่ต้องใช้ feedback การควบคุมแบบ open loop vector ให้แรงบิดเริ่มต้น 200% ที่ 0.5 Hz และช่วงควบคุมความเร็ว 1:100"
+    },
+    {
+      "image": "",
+      "title_en": "Fast stop without braking resistor",
+      "title_th": "หยุดเร็วโดยไม่ต้องใช้ตัวต้านทานเบรก",
+      "body_en": "Overexcitation (High Flux) braking cuts stopping time by up to 50% compared with conventional methods, and High Slip Braking also shortens deceleration without a braking option. A braking transistor is built in for use with an optional braking resistor.",
+      "body_th": "การเบรกแบบ overexcitation (High Flux) ลดเวลาหยุดได้สูงสุด 50% เมื่อเทียบกับวิธีทั่วไป และ High Slip Braking ช่วยลดเวลาลดความเร็วได้โดยไม่ต้องใช้อุปกรณ์เบรกเสริม มีทรานซิสเตอร์เบรกในตัวสำหรับใช้กับตัวต้านทานเบรกเสริม"
+    },
+    {
+      "image": "",
+      "title_en": "DriveWorksEZ and application presets",
+      "title_th": "DriveWorksEZ และค่าตั้งสำเร็จตามงาน",
+      "body_en": "DriveWorksEZ icon-based programming lets users drag and drop function blocks to create custom sequences without an external PLC. Application presets for pump, conveyor, fan, compressor and hoist shorten commissioning.",
+      "body_th": "DriveWorksEZ ให้ผู้ใช้เขียนโปรแกรมด้วยการลากวางไอคอนบล็อกฟังก์ชัน สร้างลำดับการทำงานเองได้โดยไม่ต้องใช้ PLC ภายนอก และมีค่าตั้งสำเร็จสำหรับงานปั๊ม สายพานลำเลียง พัดลม คอมเพรสเซอร์ และรอก ช่วยลดเวลาตั้งค่าเครื่อง"
+    },
+    {
+      "image": "",
+      "title_en": "Compact, side-by-side mounting",
+      "title_th": "ขนาดเล็ก ติดตั้งชิดกันได้",
+      "body_en": "One of the smallest AC drives in the world, V1000 saves panel space with side-by-side mounting. It is available as IP20/open chassis, IP20/NEMA Type 1, IP66 and finless (cold plate) versions.",
+      "body_th": "V1000 เป็นหนึ่งในอินเวอร์เตอร์ที่เล็กที่สุดในโลก ประหยัดพื้นที่ตู้ด้วยการติดตั้งชิดกัน มีให้เลือกแบบ IP20/open chassis, IP20/NEMA Type 1, IP66 และแบบไม่มีครีบระบายความร้อน (cold plate)"
+    },
+    {
+      "image": "",
+      "title_en": "Long life and easy maintenance",
+      "title_th": "อายุการใช้งานยาวและบำรุงรักษาง่าย",
+      "body_en": "Designed for 10 years of operation, 24 h per day at 80% load and 40°C ambient. Predictive maintenance shows the lifetime of IGBTs, capacitors, cooling fan and soft charge relay, and the removable terminal board keeps the parameters for quick replacement.",
+      "body_th": "ออกแบบให้ใช้งานได้ 10 ปี ที่ 24 ชั่วโมงต่อวัน โหลด 80% อุณหภูมิแวดล้อม 40°C มีฟังก์ชันบำรุงรักษาเชิงคาดการณ์แสดงอายุของ IGBT, capacitor, พัดลมระบายความร้อน และรีเลย์ soft charge และขั้วต่อแบบถอดได้ที่เก็บค่าพารามิเตอร์ไว้ ช่วยให้เปลี่ยนเครื่องได้รวดเร็ว"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Ratings",
+      "title_th": "พิกัด",
+      "rows": [
+        {
+          "value": "0.1 to 3.7 kW (HD), 0.2 to 3.0 kW (ND)",
+          "label_en": "200 V class single-phase",
+          "label_th": "200 V 1 เฟส"
+        },
+        {
+          "value": "0.1 to 15 kW (HD), 0.2 to 18.5 kW (ND)",
+          "label_en": "200 V class three-phase",
+          "label_th": "200 V 3 เฟส"
+        },
+        {
+          "value": "0.2 to 15 kW (HD), 0.4 to 18.5 kW (ND)",
+          "label_en": "400 V class three-phase",
+          "label_th": "400 V 3 เฟส"
+        },
+        {
+          "value": "Single-phase 200 to 240 V, three-phase 200 to 240 V, three-phase 380 to 480 V, 50/60 Hz (-15% to +10%, frequency ±5%)",
+          "label_en": "Rated input voltage",
+          "label_th": "แรงดันไฟเข้า"
+        },
+        {
+          "value": "HD 150% 60 s; ND 120% 60 s",
+          "label_en": "Overload capability",
+          "label_th": "พิกัดโหลดเกิน"
+        },
+        {
+          "value": "400 Hz (user-adjustable)",
+          "label_en": "Max. output frequency",
+          "label_th": "ความถี่เอาต์พุตสูงสุด"
+        },
+        {
+          "value": "Built-in braking transistor; 125% braking torque with optional braking resistor (10% ED, 10 s)",
+          "label_en": "Braking",
+          "label_th": "การเบรก"
+        },
+        {
+          "value": "DC link choke (option)",
+          "label_en": "Harmonic countermeasures",
+          "label_th": "การลดฮาร์มอนิก"
+        }
+      ]
+    },
+    {
+      "title_en": "Control",
+      "title_th": "การควบคุม",
+      "rows": [
+        {
+          "value": "Open loop vector control (current vector), V/f control, PM open loop vector control (SPM and IPM)",
+          "label_en": "Control method",
+          "label_th": "วิธีควบคุม"
+        },
+        {
+          "value": "0.01 to 400 Hz",
+          "label_en": "Frequency control range",
+          "label_th": "ช่วงควบคุมความถี่"
+        },
+        {
+          "value": "Digital: 0.01 Hz; analog: 1/1000 of max. frequency",
+          "label_en": "Frequency setting resolution",
+          "label_th": "ความละเอียดการตั้งความถี่"
+        },
+        {
+          "value": "200%/0.5 Hz (open loop vector, HD, motor 3.7 kW or smaller); 50%/6 Hz (PM open loop vector)",
+          "label_en": "Starting torque",
+          "label_th": "แรงบิดเริ่มต้น"
+        },
+        {
+          "value": "1:100 (open loop vector), 1:40 (V/f), 1:10 (PM open loop vector)",
+          "label_en": "Speed control range",
+          "label_th": "ช่วงควบคุมความเร็ว"
+        },
+        {
+          "value": "0.00 to 6000.0 s (4 separate settings)",
+          "label_en": "Accel/decel time",
+          "label_th": "เวลาเร่ง/ลดความเร็ว"
+        },
+        {
+          "value": "2 to 15 kHz (user-adjustable)",
+          "label_en": "Carrier frequency",
+          "label_th": "ความถี่ carrier"
+        },
+        {
+          "value": "PID control with sleep function, energy saving, speed search, momentary power loss ride-thru, multi-step speed (17 steps max.), auto-tuning, DriveWorksEZ, parameter copy",
+          "label_en": "Functions",
+          "label_th": "ฟังก์ชัน"
+        }
+      ]
+    },
+    {
+      "title_en": "I/O and communication",
+      "title_th": "I/O และการสื่อสาร",
+      "rows": [
+        {
+          "value": "7 (S1 to S7, sink/source selectable)",
+          "label_en": "Multi-function digital inputs",
+          "label_th": "อินพุตดิจิทัลอเนกประสงค์"
+        },
+        {
+          "value": "1 (H1, Safe Torque Off)",
+          "label_en": "Safe disable input",
+          "label_th": "อินพุต safe disable"
+        },
+        {
+          "value": "A1: 0 to 10 V (20 kΩ); A2: 0 to 10 V (20 kΩ), 4 to 20 mA or 0 to 20 mA (250 Ω)",
+          "label_en": "Analog inputs",
+          "label_th": "อินพุตอนาล็อก"
+        },
+        {
+          "value": "1 (RP, 0.5 to 32 kHz)",
+          "label_en": "Pulse train input",
+          "label_th": "อินพุต pulse train"
+        },
+        {
+          "value": "1 relay (MA/MB/MC, 250 VAC/30 VDC, 10 mA to 1 A), 2 photocoupler outputs (P1/P2, 48 VDC, 2 to 50 mA)",
+          "label_en": "Outputs",
+          "label_th": "เอาต์พุต"
+        },
+        {
+          "value": "Pulse train output (MP, max. 32 kHz), analog output (AM, 0 to 10 V)",
+          "label_en": "Monitor outputs",
+          "label_th": "เอาต์พุตมอนิเตอร์"
+        },
+        {
+          "value": "MEMOBUS/Modbus RS-485/RS-422, max. 115.2 kbps",
+          "label_en": "Communication (built in)",
+          "label_th": "การสื่อสาร (ในตัว)"
+        },
+        {
+          "value": "PROFIBUS-DP (SI-P3/V), CC-Link (SI-C3/V), DeviceNet (SI-N3/V), CompoNet (SI-M3/V), CANopen (SI-S3/V), EtherNet/IP (SI-EN3/V), MECHATROLINK-II (SI-T3/V), MECHATROLINK-III (SI-ET3/V), EtherCAT (SI-ES3/V), PROFINET (SI-EP3/V), Modbus TCP/IP (SI-EM3/V)",
+          "label_en": "Communication option cards",
+          "label_th": "การ์ดสื่อสารเสริม"
+        },
+        {
+          "value": "DriveWizard Plus, DriveWorksEZ",
+          "label_en": "PC tool",
+          "label_th": "ซอฟต์แวร์ตั้งค่า"
+        }
+      ]
+    },
+    {
+      "title_en": "Protection and environment",
+      "title_th": "การป้องกันและสภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "IP20/Open-Chassis, IP00/Open-Chassis, IP20/NEMA Type 1, NEMA Type 4X/IP66, IP20/IP00 finless",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "-10 to 50°C (open chassis, finless); -10 to 40°C (NEMA Type 1, NEMA Type 4X/IP66)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "-20 to 60°C (short-term transport)",
+          "label_en": "Storage temperature",
+          "label_th": "อุณหภูมิเก็บรักษา"
+        },
+        {
+          "value": "95% RH or less (no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "Up to 1000 m without derating; up to 3000 m with derating",
+          "label_en": "Altitude",
+          "label_th": "ความสูงติดตั้ง"
+        },
+        {
+          "value": "10 to 20 Hz: 9.8 m/s²; 20 to 55 Hz: 5.9 m/s²",
+          "label_en": "Vibration",
+          "label_th": "ความสั่นสะเทือน"
+        },
+        {
+          "value": "UL508C, EN 61800-3, IEC/EN 61800-5-1, ISO/EN 13849-1 Cat. 3 PL d, IEC/EN 61508 SIL2; CE, UL, cUL, RoHS",
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Pumps",
+      "title_th": "ปั๊ม"
+    },
+    {
+      "image": "",
+      "title_en": "Fans and blowers",
+      "title_th": "พัดลมและโบลเวอร์"
+    },
+    {
+      "image": "",
+      "title_en": "Compressors",
+      "title_th": "คอมเพรสเซอร์"
+    },
+    {
+      "image": "",
+      "title_en": "Conveyor belts",
+      "title_th": "สายพานลำเลียง"
+    },
+    {
+      "image": "",
+      "title_en": "Transport systems",
+      "title_th": "ระบบขนส่งวัสดุ"
+    }
+  ],
+  "catalog_url": "https://www.yaskawa.eu.com/_downloads/download_d2169",
+  "model_prefixes": "",
+  "sources": [
+    {
+      "label": "V1000 AC Drive Series catalog (YEU_INV_V1000_EN v8, 06/2018), p.1-8, 10, 13, 16-17",
+      "url": "https://www.yaskawa.eu.com/_downloads/download_d2169"
+    },
+    {
+      "label": "YASKAWA AC Drive-V1000 Technical Manual (SIEP C710606 18F), p.24-25, 64, 337, 342-349",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC71060618&cmd=documents&openNewTab=true&documentName=SIEPC71060618.pdf"
+    },
+    {
+      "label": "Yaskawa America V1000 Drive product page (legacy status)",
+      "url": "https://www.yaskawa.com/products/drives/industrial-ac-drives/microdrives/v1000-drive"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": true,
+  "_report": {
+    "status": "success",
+    "family_name": "V1000 Series is correct: catalog title 'V1000 AC Drive Series', technical manual 'YASKAWA AC Drive-V1000 Compact Vector Control Drive'. Yaskawa EU lists it as 'V1000 Series' under Legacy Drives.",
+    "source_files": [
+      {
+        "file": "download_d2169 (V1000 catalog, EN)",
+        "revision": "YEU_INV_V1000_EN_ v8, 06/2018",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d2169",
+        "pages_used": "1-2 (intro, features, STO, cold plate), 3 (easy/reliable/quick: design life, DriveWorksEZ, predictive maintenance), 4 (applications), 5-6 (software functions), 7 (power ratings, model code CIMR-VC), 8 (specifications), 9 (dimensions/enclosures), 10 (connection diagram), 13 (options), 16-17 (operators, communication option cards)"
+      },
+      {
+        "file": "SIEPC71060618.pdf",
+        "revision": "SIEP C710606 18F (Type CIMR-VU), 10,135,941 bytes",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC71060618&cmd=documents&openNewTab=true&documentName=SIEPC71060618.pdf",
+        "pages_used": "cover (kW ranges), 24-25 (model number, kW ND/HD per model), 64 (Table 3.6/3.7 control circuit terminals), 337 (Table 8.2 communication options), 342-349 (Appendix A ratings and drive specifications)"
+      },
+      {
+        "file": "v1000-drive (HTML product page)",
+        "revision": "fetched 2026-12-10",
+        "url": "https://www.yaskawa.com/products/drives/industrial-ac-drives/microdrives/v1000-drive",
+        "pages_used": "page text 'The V1000 Drive is a legacy product no longer promoted in the Americas.' and meta description 'The V1000 compact current Vector drive has been replaced by the GA500.'"
+      }
+    ],
+    "discontinued": "Yaskawa America product page (yaskawa.com, fetched 2026-12-10) states 'The V1000 Drive is a legacy product no longer promoted in the Americas.' and its meta description says 'The V1000 compact current Vector drive has been replaced by the GA500.' Yaskawa Europe lists the V1000 Series under 'Legacy Drives' (https://www.yaskawa.eu.com/products/ac-drives/legacy-drives/seriesdetail/serie/v1000-series_515). is_legacy set to true.",
+    "doc_conflicts": [
+      "Single-phase 200 V max. motor: technical manual (US, CIMR-VU) cover and p.25 say 3.7 kW (BA0018 HD); EU catalog p.7 lists 4.0 kW for CIMR-VCBA0018 (EU motor sizes). Used manual values (0.1 to 3.7 kW); EU catalog motor kW columns are also badly misaligned in text extraction.",
+      "Analog frequency accuracy: manual p.347 says within ±0.5% of max. output frequency; EU catalog p.8 says ±0.1%. Not used on the page.",
+      "Communication option model codes: EU catalog p.17 list is misaligned in text extraction (13 types vs 12 codes) and adds Powerlink (SI-EL3/V) and dual-port EtherNet/IP (SI-EN3D/V); manual Table 8.2 p.337 used for type/code pairs. An earlier option table in the manual (Table 8.1, chapter 8) also shows different pairs (e.g. SI-M3/V DeviceNet) due to misalignment; p.337 pairing used.",
+      "Enclosure naming: EU catalog uses 'Cold plate' (J) and IP66 (H, built-in filter); US manual uses 'IP20/Finless' (J), 'IP00/Finless' (L) and 'NEMA 4X/IP66' (G)."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (no applications paragraph; application list put in application_items)",
+      "highlights[].image / application_items[].image",
+      "model_prefixes (left empty by instruction; see variants)",
+      "Weight/dimensions not put on page (per-model table only)"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "Compact current vector AC drive for induction and PM motors, with built-in Safe Torque Off and DriveWorksEZ, up to 18.5 kW.",
+        "why": "Built from EU catalog p.1-3 feature list and manual cover kW range."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from manual cover, p.342-349 and EU catalog p.1-8, 17; legacy sentence from yaskawa.com product page."
+      },
+      {
+        "field": "highlights",
+        "text": "All 6 titles and bodies",
+        "why": "Condensed from EU catalog p.1-6; titles chosen by editor. Built-in braking transistor from manual p.347 ('with an internal braking transistor')."
+      },
+      {
+        "field": "key_specs 'Rated motor output'",
+        "text": "0.1 to 18.5 kW",
+        "why": "Combined smallest HD and largest ND kW of all voltage classes from manual cover/p.25."
+      },
+      {
+        "field": "spec_groups 'Ratings' kW ranges per voltage class",
+        "text": "HD/ND ranges",
+        "why": "Read from manual p.25 per-model ND/HD Max. Motor Capacity kW table (BA0018 is HD only, so ND single-phase max is BA0012 3.0 kW)."
+      },
+      {
+        "field": "spec_groups 'Ratings' Rated input voltage",
+        "text": "Single-phase 200 to 240 V, three-phase 200 to 240 V, three-phase 380 to 480 V, 50/60 Hz (-15% to +10%, frequency ±5%)",
+        "why": "Combined power supply rows of manual Tables A.2 to A.5."
+      },
+      {
+        "field": "spec_groups 'Control' Functions",
+        "text": "PID control with sleep function, energy saving, speed search, ...",
+        "why": "Selected by editor from the long functions list (manual p.347)."
+      },
+      {
+        "field": "spec_groups 'I/O and communication' PC tool",
+        "text": "DriveWizard Plus, DriveWorksEZ",
+        "why": "From EU catalog p.13 options diagram and p.16 USB copy unit text; no dedicated software table."
+      },
+      {
+        "field": "spec_groups 'Protection and environment' Degree of protection / Ambient temperature",
+        "text": "Enclosure list and temperature split",
+        "why": "Combined manual p.348 enclosure/ambient rows and model code (p.25); wording by editor."
+      },
+      {
+        "field": "spec_groups 'Protection and environment' Standards",
+        "text": "UL508C, EN 61800-3, ... ; CE, UL, cUL, RoHS",
+        "why": "Combined manual p.348 standards and EU catalog p.8 'CE, UL, cUL, RoHS'."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles",
+        "why": "Grouping chosen by editor, mirrors RX Series file."
+      },
+      {
+        "field": "application_items",
+        "text": "Pumps, Fans and blowers, Compressors, Conveyor belts, Transport systems",
+        "why": "Taken from EU catalog p.4 'For a wide range of applications' list; Thai titles by editor."
+      },
+      {
+        "field": "symbols lost in PDF text extraction",
+        "text": "°, ±, Ω, ²",
+        "why": "pdftotext output these as replacement characters; restored by editor."
+      }
+    ],
+    "needs_manual_download": [],
+    "variants": {
+      "model_code_pattern": "CIMR-V{region}{voltage}A{0001-0069}{enclosure}{environment}{revision}. Region: U = USA (manual SIEP C710606 18F), C = Europe (EU catalog). Voltage: B = 1-phase 200 V (BA0001-BA0018), 2 = 3-phase 200 V (2A0001-2A0069), 4 = 3-phase 400 V (4A0001-4A0038). Enclosure (manual): A IP00/Open-Chassis, B IP20/Open-Chassis, F IP20/NEMA Type 1, G NEMA 4X/IP66, J IP20/Finless, L IP00/Finless; EU catalog: B IP20 without top cover, C IP20 with top cover, F IP20 (NEMA 1), H IP66 (built-in filter), J IP20 (cold plate). EU catalog also lists specification B = 1000 Hz output frequency. Examples: CIMR-VU2A0001FAA, CIMR-VCBA0001BAA, CIMR-VC4A0007BAA.",
+      "prefix_note": "model_prefixes left empty: common prefix would be 'CIMR-', which also matches other Yaskawa drives (A1000, J1000, GA500, etc.). 'CIMR-VA' (Asia region code) was not seen in the documents read.",
+      "other_prefixes_used_in_system": "Option cards SI-xx3/V, operators JVOP-180/181/182, filters FS236xx, reactors ALR3/LR3, harmonic filters HFM-FB, dV/dt filters DB-400xx; not part of this series."
+    }
+  }
+}
