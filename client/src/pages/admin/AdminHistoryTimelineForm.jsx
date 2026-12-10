@@ -11,6 +11,12 @@ const emptyForm = {
   descriptionEn: "",
   descriptionTh: "",
   imageUrl: "",
+  productImageUrl: "",
+  photoStyle: "",
+  summaryEn: "",
+  summaryTh: "",
+  productTagsEn: "",
+  productTagsTh: "",
   isActive: true,
 };
 
@@ -22,6 +28,12 @@ const rowToForm = (r) => ({
   descriptionEn: r.description_en || "",
   descriptionTh: r.description_th || "",
   imageUrl: r.image_url || "",
+  productImageUrl: r.product_image_url || "",
+  photoStyle: r.photo_style || "",
+  summaryEn: r.summary_en || "",
+  summaryTh: r.summary_th || "",
+  productTagsEn: r.product_tags_en || "",
+  productTagsTh: r.product_tags_th || "",
   isActive: r.is_active ?? true,
 });
 
@@ -70,6 +82,14 @@ export default function AdminHistoryTimelineForm() {
               <span>Event Description (TH)</span>
               <textarea rows={5} value={form.descriptionTh} onChange={(e) => set("descriptionTh")(e.target.value)} maxLength={5000} />
             </label>
+            <label className="contact-form__field" style={{ marginTop: 16 }}>
+              <span>ประโยคสั้น (TH) — แสดงบนหน้าจอใหญ่แทนคำอธิบายเต็ม ไม่บังคับ</span>
+              <input value={form.summaryTh} onChange={(e) => set("summaryTh")(e.target.value)} maxLength={300} placeholder="1–2 บรรทัด เช่น เริ่มต้นธุรกิจจากความร่วมมือไทย–ญี่ปุ่น" />
+            </label>
+            <label className="contact-form__field" style={{ marginTop: 16 }}>
+              <span>สินค้าในยุคนั้น (TH) — คั่นด้วยจุลภาค ไม่บังคับ</span>
+              <input value={form.productTagsTh} onChange={(e) => set("productTagsTh")(e.target.value)} maxLength={255} placeholder="เช่น Servo, Motion Controller, Robot" />
+            </label>
           </>
         ) : (
           <>
@@ -90,6 +110,14 @@ export default function AdminHistoryTimelineForm() {
               <span>Event Description (EN)</span>
               <textarea rows={5} value={form.descriptionEn} onChange={(e) => set("descriptionEn")(e.target.value)} maxLength={5000} />
             </label>
+            <label className="contact-form__field" style={{ marginTop: 16 }}>
+              <span>Short line (EN) — shown on large screens instead of the full description, optional</span>
+              <input value={form.summaryEn} onChange={(e) => set("summaryEn")(e.target.value)} maxLength={300} />
+            </label>
+            <label className="contact-form__field" style={{ marginTop: 16 }}>
+              <span>Products of that time (EN) — comma-separated, optional</span>
+              <input value={form.productTagsEn} onChange={(e) => set("productTagsEn")(e.target.value)} maxLength={255} placeholder="e.g. Servo, Motion Controller, Robot" />
+            </label>
           </>
         )}
       </div>
@@ -100,6 +128,22 @@ export default function AdminHistoryTimelineForm() {
           <span>Current image preview / Upload / Replace / Remove</span>
           <ImageUploadField value={form.imageUrl} onChange={set("imageUrl")} />
         </label>
+        <label className="contact-form__field" style={{ marginTop: 16 }}>
+          <span>โทนรูป</span>
+          <select value={form.photoStyle} onChange={(e) => set("photoStyle")(e.target.value)}>
+            <option value="">ตามรูปที่อัปโหลด</option>
+            <option value="archive">ภาพเก่า (โทนซีเปีย) — เหมาะกับรูปถ่ายจริงยุคก่อตั้ง</option>
+          </select>
+        </label>
+      </div>
+
+      <div className="admin-form__section panel">
+        <h3>รูปสินค้า (optional)</h3>
+        <p className="contact-admin__hint">
+          รูปสินค้าแบบตัดพื้นหลัง (PNG พื้นใส) กว้างอย่างน้อย 1200px — เมื่อใส่แล้ว ปีนี้จะแสดงพื้นน้ำเงินพร้อมสินค้าทางขวาแทนรูปเต็มจอ
+          ใช้รูปสินค้ารุ่นปัจจุบันจากแบรนด์ได้ แต่อย่าสื่อว่าเป็นรุ่นที่ขายในปีนั้นจริง
+        </p>
+        <ImageUploadField value={form.productImageUrl} onChange={set("productImageUrl")} minWidth={1200} />
       </div>
     </HistoryFormShell>
   );

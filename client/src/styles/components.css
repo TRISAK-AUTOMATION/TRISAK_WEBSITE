@@ -11490,3 +11490,121 @@ button.home-closing__btn {
   bottom: -190px;
   height: 260px;
 }
+
+/* =========================================================
+   History story: a year with a product photo. Navy stage with a glow, the
+   brand's mark top right, the product (cut-out PNG) standing on a floor
+   with its reflection; it slides in when its year arrives. A year marked
+   "archive" shows its photo in an old-photo tone.
+   ========================================================= */
+.story__shot--product {
+  background:
+    radial-gradient(ellipse 45% 55% at 72% 58%, rgba(70, 120, 255, 0.4), transparent 70%),
+    radial-gradient(ellipse 70% 25% at 70% 92%, rgba(120, 160, 255, 0.22), transparent 70%),
+    linear-gradient(135deg, #081a5e 0%, #061247 55%, #040c33 100%);
+}
+.story__shot--product.is-active > img {
+  animation: none;
+}
+/* an entry photo behind the product, faint (optional) */
+.story__shot > .story__shot-backdrop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.16;
+  mix-blend-mode: luminosity;
+}
+.story__shot > .story__shot-product {
+  position: absolute;
+  right: max(4vw, calc((100vw - var(--page-max)) / 2 + var(--gutter)));
+  bottom: 13vh;
+  width: min(44vw, 760px);
+  height: 62vh;
+  object-fit: contain;
+  object-position: right bottom;
+  filter: drop-shadow(0 30px 40px rgba(0, 6, 30, 0.55));
+  -webkit-box-reflect: below 2px linear-gradient(transparent 78%, rgba(255, 255, 255, 0.16));
+  /* a photo that is not cut out still looks placed, as a rounded tile */
+  border-radius: 18px;
+}
+.story__shot > .story__shot-brand {
+  position: absolute;
+  top: calc(var(--header-offset, 72px) + 6vh);
+  right: max(4vw, calc((100vw - var(--page-max)) / 2 + var(--gutter)));
+  height: clamp(40px, 6vw, 76px);
+  width: auto;
+  max-width: 30vw;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+  opacity: 0.92;
+}
+/* the scrim stays light on a product year (the stage is dark already) */
+.story--pinned:has(.story__shot--product.is-active) .story__scrim {
+  opacity: 0.45;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .story__shot--product .story__shot-product,
+  .story__shot--product .story__shot-brand {
+    opacity: 0;
+    translate: 60px 0;
+    transition: opacity 0.7s ease, translate 1s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .story__shot--product .story__shot-brand {
+    translate: 0 -16px;
+  }
+  .story__shot--product.is-active .story__shot-product,
+  .story__shot--product.is-active .story__shot-brand {
+    opacity: 1;
+    translate: 0 0;
+    transition-delay: 0.25s;
+  }
+}
+
+/* old-photo tone */
+.story__shot.is-archive > img,
+.story__shot.is-archive .story__shot-backdrop,
+.story__flow-image.is-archive {
+  filter: sepia(0.75) saturate(0.8) contrast(1.05) brightness(0.92);
+}
+
+/* products of that time: small chips under the text */
+.story__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.story__tags a {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.06);
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+.story__tags a:hover,
+.story__tags a:focus-visible {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: #ffffff;
+}
+/* plain list (phones): chips on a light page, product on a navy tile */
+.story--flow .story__tags a {
+  border-color: rgba(13, 41, 151, 0.25);
+  color: var(--accent-signal);
+  background: transparent;
+}
+.story__flow-image--product {
+  object-fit: contain;
+  padding: 24px;
+  background:
+    radial-gradient(ellipse 60% 60% at 50% 60%, rgba(70, 120, 255, 0.35), transparent 70%),
+    linear-gradient(135deg, #081a5e 0%, #040c33 100%);
+}

@@ -205,6 +205,13 @@ export default function AdminHistoryEditor() {
     title: pick(m, "title"),
     body: pick(m, "description"),
     image: m.image_url,
+    product: m.product_image_url || null,
+    archive: m.photo_style === "archive",
+    summary: pick(m, "summary"),
+    tags: pick(m, "product_tags")
+      .split(",")
+      .map((x) => x.trim())
+      .filter(Boolean),
   }));
   const stats = statRows.map((s) => ({
     id: s.id,
