@@ -1,0 +1,389 @@
+{
+  "name": "RX2 Series",
+  "slug": "rx2-series",
+  "tagline": "High-function general-purpose inverter with triple rating, IM and PM motor control, embedded STO and built-in EMC filter, up to 132 kW.",
+  "tagline_th": "อินเวอร์เตอร์อเนกประสงค์สมรรถนะสูง มีพิกัด 3 ระดับ ควบคุมได้ทั้งมอเตอร์ IM และ PM มี STO และ EMC filter ในตัว พิกัดสูงสุด 132 kW",
+  "description": "RX2 (3G3RX2) is a high-function general-purpose inverter for three-phase 200 V class motors from 0.4 to 55 kW and three-phase 400 V class motors from 0.75 to 132 kW (Normal Duty). Each model has a triple rating: Very Low Duty (110% for 60 s), Low Duty (120% for 60 s) and Normal Duty (150% for 60 s). It controls both induction motors and permanent magnet motors, with V/f, sensorless vector and closed-loop vector control, giving 200% starting torque at 0.3 Hz in open loop. Safe Torque Off (SIL3, PLe, Cat. 4) and an EMC filter (IEC61800-3 Category C3) are built in. The full-color LCD operator copies parameters to other RX2 inverters, and DriveProgramming in CX-Drive runs simple sequence control without a PLC. RS485 Modbus-RTU is standard, and option boards add EtherCAT, PROFIBUS, PROFINET, Modbus TCP and PG encoder feedback. Mounting dimensions are the same as the previous RX series, so it fits existing panels and RX parameters can be converted.",
+  "description_th": "RX2 (3G3RX2) คืออินเวอร์เตอร์อเนกประสงค์สมรรถนะสูง สำหรับมอเตอร์ 200 V 3 เฟส 0.4 ถึง 55 kW และ 400 V 3 เฟส 0.75 ถึง 132 kW (พิกัด Normal Duty) ทุกรุ่นมีพิกัด 3 ระดับ ได้แก่ Very Low Duty (110% 60 วินาที), Low Duty (120% 60 วินาที) และ Normal Duty (150% 60 วินาที) ควบคุมได้ทั้งมอเตอร์เหนี่ยวนำ (IM) และมอเตอร์แม่เหล็กถาวร (PM) ด้วย V/f, sensorless vector และ vector แบบมีเซนเซอร์ ให้แรงบิดเริ่มต้น 200% ที่ 0.3 Hz แบบ open loop มี Safe Torque Off (SIL3, PLe, Cat. 4) และ EMC filter (IEC61800-3 Category C3) ในตัว หน้าจอ LCD สีคัดลอกพารามิเตอร์ไปยัง RX2 ตัวอื่นได้ และใช้ DriveProgramming ใน CX-Drive ทำ sequence control อย่างง่ายได้โดยไม่ต้องใช้ PLC มี RS485 Modbus-RTU เป็นมาตรฐาน และเพิ่ม EtherCAT, PROFIBUS, PROFINET, Modbus TCP และ PG encoder feedback ได้ด้วยบอร์ดเสริม ขนาดติดตั้งเท่ากับรุ่น RX เดิม จึงใส่ในตู้เดิมได้และแปลงพารามิเตอร์จาก RX ได้",
+  "key_specs": [
+    {
+      "value": "0.4 to 132 kW (ND)",
+      "label_en": "Rated motor output",
+      "label_th": "พิกัดมอเตอร์"
+    },
+    {
+      "value": "3-phase 200 V / 3-phase 400 V",
+      "label_en": "Power supply",
+      "label_th": "แหล่งจ่ายไฟ"
+    },
+    {
+      "value": "V/f, sensorless vector, closed-loop vector (IM and PM motors)",
+      "label_en": "Control method",
+      "label_th": "วิธีควบคุม"
+    },
+    {
+      "value": "RS485 Modbus-RTU (built in); EtherCAT, PROFIBUS, PROFINET, Modbus TCP (option)",
+      "label_en": "Communications",
+      "label_th": "การสื่อสาร"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Triple rating",
+      "title_th": "พิกัด 3 ระดับ",
+      "body_en": "Each model can be used at Very Low Duty (110% for 60 s), Low Duty (120% for 60 s) or Normal Duty (150% for 60 s), so the inverter size can match the load.",
+      "body_th": "แต่ละรุ่นใช้งานได้ที่พิกัด Very Low Duty (110% 60 วินาที), Low Duty (120% 60 วินาที) หรือ Normal Duty (150% 60 วินาที) เลือกขนาดอินเวอร์เตอร์ให้เหมาะกับโหลดได้"
+    },
+    {
+      "image": "",
+      "title_en": "IM and PM motor control",
+      "title_th": "ควบคุมมอเตอร์ IM และ PM",
+      "body_en": "RX2 controls permanent magnet motors as well as induction motors. Auto-tuning maximizes PM motor performance and helps save energy. Open-loop control gives 200% starting torque at 0.3 Hz, and closed-loop control gives full torque at 0 Hz.",
+      "body_th": "RX2 ควบคุมได้ทั้งมอเตอร์แม่เหล็กถาวร (PM) และมอเตอร์เหนี่ยวนำ ฟังก์ชัน Auto-tuning ช่วยดึงสมรรถนะของมอเตอร์ PM ได้เต็มที่และช่วยประหยัดพลังงาน แบบ open loop ให้แรงบิดเริ่มต้น 200% ที่ 0.3 Hz และแบบ closed loop ให้แรงบิดเต็มที่ 0 Hz"
+    },
+    {
+      "image": "",
+      "title_en": "Safe Torque Off built in",
+      "title_th": "Safe Torque Off ในตัว",
+      "body_en": "Safe Torque Off (STO) according to IEC 61800-5-2 is standard: PLe and Cat. 4 according to EN ISO 13849-1, SIL3 according to IEC 61508 and EN/IEC 62061.",
+      "body_th": "มี Safe Torque Off (STO) ตาม IEC 61800-5-2 เป็นมาตรฐาน ระดับ PLe และ Cat. 4 ตาม EN ISO 13849-1 และ SIL3 ตาม IEC 61508 และ EN/IEC 62061"
+    },
+    {
+      "image": "",
+      "title_en": "Built-in EMC filter",
+      "title_th": "EMC filter ในตัว",
+      "body_en": "The built-in noise filter meets IEC61800-3 2nd Environment Category C3, saving external hardware and cost. External filters reach Category C1 (up to 25 m motor cable) and C2 (up to 100 m).",
+      "body_th": "ฟิลเตอร์กันสัญญาณรบกวนในตัวได้มาตรฐาน IEC61800-3 2nd Environment Category C3 ช่วยประหยัดอุปกรณ์ภายนอกและค่าใช้จ่าย หากใช้ฟิลเตอร์ภายนอกจะได้ Category C1 (สายมอเตอร์ยาวไม่เกิน 25 m) และ C2 (ไม่เกิน 100 m)"
+    },
+    {
+      "image": "",
+      "title_en": "LCD operator and DriveProgramming",
+      "title_th": "หน้าจอ LCD และ DriveProgramming",
+      "body_en": "The full-color LCD operator makes setup more intuitive and copies parameter settings to other RX2 inverters. Simple sequence control written in CX-Drive runs in the inverter, so crane, tension control and other fast processes can be built without a PLC.",
+      "body_th": "หน้าจอ LCD สีช่วยให้ตั้งค่าได้ง่ายขึ้น และคัดลอกพารามิเตอร์ไปยัง RX2 ตัวอื่นได้ sequence control อย่างง่ายที่เขียนใน CX-Drive ทำงานในอินเวอร์เตอร์ได้เลย งานเครน งานควบคุมแรงตึง และงานที่ต้องการความเร็วสูงอื่น ๆ จึงทำได้โดยไม่ต้องใช้ PLC"
+    },
+    {
+      "image": "",
+      "title_en": "Easy replacement of RX",
+      "title_th": "เปลี่ยนแทนรุ่น RX ได้ง่าย",
+      "body_en": "RX2 has the same mounting dimensions as the previous RX series and fits existing panels (depth of some models may vary). CX-Drive is used for both, and RX parameter settings and programs can be converted and transferred.",
+      "body_th": "RX2 มีขนาดติดตั้งเท่ากับรุ่น RX เดิม ใส่ในตู้ควบคุมเดิมได้ (ความลึกบางรุ่นอาจต่างกัน) ใช้ซอฟต์แวร์ CX-Drive ตัวเดียวกัน และแปลงพารามิเตอร์และโปรแกรมจากรุ่น RX มาใช้ได้"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Ratings",
+      "title_th": "พิกัด",
+      "rows": [
+        {
+          "value": "0.4 to 55 kW (ND), 0.75 to 75 kW (LD/VLD)",
+          "label_en": "200 V class three-phase",
+          "label_th": "200 V 3 เฟส"
+        },
+        {
+          "value": "0.75 to 132 kW (ND), 1.5 to 160 kW (LD/VLD)",
+          "label_en": "400 V class three-phase",
+          "label_th": "400 V 3 เฟส"
+        },
+        {
+          "value": "170 to 264 V (200 V class), 323 to 550 V (400 V class)",
+          "label_en": "Allowable voltage range",
+          "label_th": "ช่วงแรงดันไฟที่ยอมรับได้"
+        },
+        {
+          "value": "VLD 110% 60 s / 120% 3 s; LD 120% 60 s / 150% 3 s; ND 150% 60 s / 200% 3 s",
+          "label_en": "Overload current rating",
+          "label_th": "พิกัดกระแสโหลดเกิน"
+        },
+        {
+          "value": "EMC filter, IEC61800-3 2nd Environment Category C3",
+          "label_en": "Built-in filter",
+          "label_th": "ฟิลเตอร์ในตัว"
+        },
+        {
+          "value": "Built-in braking circuit on A2004 to A2220 and A4007 to A4550; regenerative braking unit separately installed on larger models",
+          "label_en": "Braking",
+          "label_th": "การเบรก"
+        }
+      ]
+    },
+    {
+      "title_en": "Control",
+      "title_th": "การควบคุม",
+      "rows": [
+        {
+          "value": "IM: V/f, automatic boost, sensorless vector, 0 Hz sensorless vector, vector control with sensor; SM/PMM: sensorless vector",
+          "label_en": "Control method",
+          "label_th": "วิธีควบคุม"
+        },
+        {
+          "value": "0.00 to 590.00 Hz",
+          "label_en": "Output frequency range",
+          "label_th": "ช่วงความถี่เอาต์พุต"
+        },
+        {
+          "value": "Digital: 0.01 Hz; analog: maximum frequency/4000",
+          "label_en": "Frequency resolution",
+          "label_th": "ความละเอียดความถี่"
+        },
+        {
+          "value": "200%/0.3 Hz (180%/0.3 Hz for B4750 to B413K)",
+          "label_en": "Starting torque",
+          "label_th": "แรงบิดเริ่มต้น"
+        },
+        {
+          "value": "0.00 to 3600.00 s (linear, S, U, reverse U, EL-S curves)",
+          "label_en": "Accel/decel time",
+          "label_th": "เวลาเร่ง/ลดความเร็ว"
+        },
+        {
+          "value": "0.5 to 16.0 kHz (ND)",
+          "label_en": "Carrier frequency",
+          "label_th": "ความถี่ carrier"
+        },
+        {
+          "value": "PID control, energy-saving operation, brake control, V/f free setting (7 points), auto-tuning",
+          "label_en": "Functions",
+          "label_th": "ฟังก์ชัน"
+        }
+      ]
+    },
+    {
+      "title_en": "I/O and communication",
+      "title_th": "I/O และการสื่อสาร",
+      "rows": [
+        {
+          "value": "11 (pulse train input on terminals A and B, 32 kHz x 2 max.)",
+          "label_en": "Multi-function inputs",
+          "label_th": "อินพุตอเนกประสงค์"
+        },
+        {
+          "value": "Ai1/Ai2: 0 to 10 V or 0 to 20 mA; Ai3: -10 to +10 V",
+          "label_en": "Analog inputs",
+          "label_th": "อินพุตอนาล็อก"
+        },
+        {
+          "value": "5 transistor outputs, 1 relay (1a), 1 relay (1c)",
+          "label_en": "Outputs",
+          "label_th": "เอาต์พุต"
+        },
+        {
+          "value": "2 inputs, with EDM output for STO diagnosis",
+          "label_en": "STO input",
+          "label_th": "อินพุต STO"
+        },
+        {
+          "value": "RS485 Modbus-RTU (max. 115.2 kbps), USB Micro-B",
+          "label_en": "Communication (built in)",
+          "label_th": "การสื่อสาร (ในตัว)"
+        },
+        {
+          "value": "EtherCAT (3G3AX-RX2-ECT), PROFIBUS (P1-PB), PROFINET (P1-PN), Modbus TCP (P1-EN), PG encoder (3G3AX-RX2-PG01); 3 option slots",
+          "label_en": "Option boards",
+          "label_th": "บอร์ดเสริม"
+        },
+        {
+          "value": "CX-Drive, Sysmac Studio",
+          "label_en": "PC tool",
+          "label_th": "ซอฟต์แวร์ตั้งค่า"
+        }
+      ]
+    },
+    {
+      "title_en": "Protection and environment",
+      "title_th": "การป้องกันและสภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "STO (IEC 61800-5-2), SIL3, PLe, Cat. 4",
+          "label_en": "Safety",
+          "label_th": "ความปลอดภัย"
+        },
+        {
+          "value": "IP20 (B4750 to B413K: IP00) / UL open type",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "ND -10 to 50°C, LD -10 to 45°C, VLD -10 to 40°C",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "-20 to 65°C",
+          "label_en": "Storage temperature",
+          "label_th": "อุณหภูมิเก็บรักษา"
+        },
+        {
+          "value": "20 to 90% RH (no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "Max. 1000 m",
+          "label_en": "Altitude",
+          "label_th": "ความสูงติดตั้ง"
+        },
+        {
+          "value": "Smoothing capacitor 10 years, cooling fan 10 years (design life)",
+          "label_en": "Expected life",
+          "label_th": "อายุการใช้งาน"
+        },
+        {
+          "value": "CE, cULus, RoHS",
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Cranes",
+      "title_th": "เครน"
+    },
+    {
+      "image": "",
+      "title_en": "Tension control",
+      "title_th": "งานควบคุมแรงตึง"
+    },
+    {
+      "image": "",
+      "title_en": "Press working",
+      "title_th": "งานเครื่องปั๊มขึ้นรูป"
+    },
+    {
+      "image": "",
+      "title_en": "Filling control",
+      "title_th": "งานควบคุมการบรรจุ"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/brochure/en/i923_rx2_brochure_en.pdf",
+  "model_prefixes": "3G3RX2-",
+  "sources": [
+    {
+      "label": "RX2 Series brochure (Cat. No. I923-E1-05), p.2-5",
+      "url": "https://files.omron.eu/downloads/latest/brochure/en/i923_rx2_brochure_en.pdf"
+    },
+    {
+      "label": "RX2 Variable Speed Drives datasheet (Cat. No. I176E-EN-02E), p.1-5, 8, 25, 27",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/i176e_rx2-series_variable_frequency_drives_datasheet_en.pdf"
+    },
+    {
+      "label": "RX2 Series High-function General-purpose Inverters datasheet (Cat. No. I921-E1-10), p.1, 3-4, 10, 34, 55",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/i921_rx2_series_high-function_general-purpose_inverters_datasheet_en.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "success",
+    "family_name": "RX2 Series is correct: brochure I923 title 'High performance inverter RX2 Series', datasheet I921 'High-function General-purpose Inverters RX2 Series', type designation 3G3RX2-A2/A4/B4 (A: IP20, B: IP00). All 33 inverter models in the documents start with '3G3RX2-'. Option boards (3G3AX-RX2-ECT, 3G3AX-RX2-PG01, P1-PB/PN/EN) use other prefixes and are not caught.",
+    "source_files": [
+      {
+        "file": "i923_rx2_brochure_en.pdf",
+        "revision": "Cat. No. I923-E1-05 (0325)",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/i923_rx2_brochure_en.pdf",
+        "pages_used": "2 (easy replacement, built-in EMC filter, filling control, press working), 3 (LCD operator, DriveProgramming, crane and tension control), 4 (PM motor control, STO), 5 (EtherCAT, Sysmac Studio)"
+      },
+      {
+        "file": "i176e_rx2-series_variable_frequency_drives_datasheet_en.pdf",
+        "revision": "Cat. No. I176E-EN-02E",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/i176e_rx2-series_variable_frequency_drives_datasheet_en.pdf",
+        "pages_used": "1 (features, ratings), 2-3 (type designation, common specifications), 4-5 (200 V and 400 V ratings tables), 8 (option boards), 25, 27 (ordering, option boards)"
+      },
+      {
+        "file": "i921_rx2_series_high-function_general-purpose_inverters_datasheet_en.pdf",
+        "revision": "Cat. No. I921-E1-10 (0425)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/i921_rx2_series_high-function_general-purpose_inverters_datasheet_en.pdf",
+        "pages_used": "1 (features, ratings), 3-4 (common specifications, cross-check), 10 (EtherCAT unit 3G3AX-RX2-ECT), 34 (PG unit 3G3AX-RX2-PG01), 55 (Sysmac Studio support)"
+      }
+    ],
+    "discontinued": "No document states that RX2 is discontinued. It is listed on industrial.omron.eu/en/products/rx2 and the brochure states it replaces the previous RX series.",
+    "doc_conflicts": [
+      "Standards: I176E p.1 says 'CE, CULus, RoHS'; I176E p.3 'Applicable standards' says 'UL/cUL/CE standards, RCM, Functional Safety SIL3/PLe (to be obtained)'. Used p.1 list; RCM and the 'to be obtained' remark not used.",
+      "I176E p.5: 400 V class control power supply printed as 'single phase 380 to 500 V'; only the allowable range (323 to 550 V) used.",
+      "I176E p.5 footnote *2 says power supply equipment capacity is at '220 V rated current' also on the 400 V table (likely copied from the 200 V table). Not used.",
+      "Ambient temperature per duty (I176E p.3): pdftotext layout mixes the ND/LD/VLD labels with the values; mapping ND 50°C, LD 45°C, VLD 40°C taken from order of lines. Check PDF p.3."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (no applications paragraph in documents; brochure application pictures put in application_items)",
+      "highlights[].image / application_items[].image"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "High-function general-purpose inverter with triple rating, IM and PM motor control, embedded STO and built-in EMC filter, up to 132 kW.",
+        "why": "Built from I176E p.1 feature list and I921 p.1 title."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from brochure I923 p.2-5 and datasheet I176E p.1-5."
+      },
+      {
+        "field": "highlights",
+        "text": "All 6 titles and bodies",
+        "why": "Condensed from brochure p.2-4 and I176E p.1, p.3 (external filter C1/C2); titles chosen by editor."
+      },
+      {
+        "field": "key_specs 'Rated motor output'",
+        "text": "0.4 to 132 kW (ND)",
+        "why": "Combined from I176E p.1 ratings (200 V 0.4-55 kW, 400 V 0.75-132 kW), which match ND rows in p.4-5 tables."
+      },
+      {
+        "field": "spec_groups 'Ratings' LD/VLD ranges",
+        "text": "0.75 to 75 kW (LD/VLD), 1.5 to 160 kW (LD/VLD)",
+        "why": "Read from applicable motor capacity rows of I176E p.4-5 tables."
+      },
+      {
+        "field": "spec_groups 'Ratings' Braking",
+        "text": "Built-in braking circuit on A2004 to A2220 and A4007 to A4550; regenerative braking unit separately installed on larger models",
+        "why": "I176E p.4-5 braking rows: minimum resistance values listed for 11 models (200 V) and 14 models (400 V), '---' for the rest; model split counted by editor. Check PDF p.4-5."
+      },
+      {
+        "field": "spec_groups 'Control' Carrier frequency",
+        "text": "0.5 to 16.0 kHz (ND)",
+        "why": "I176E p.4-5; ND range for most models (B4750-B413K: 0.5 to 10.0 kHz). Simplified."
+      },
+      {
+        "field": "spec_groups 'Control' Functions",
+        "text": "PID control, energy-saving operation, brake control, V/f free setting (7 points), auto-tuning",
+        "why": "Selected from the long 'Other functions' list on I176E p.2."
+      },
+      {
+        "field": "spec_groups 'I/O and communication' STO input",
+        "text": "2 inputs, with EDM output for STO diagnosis",
+        "why": "I176E p.2 'STO input terminal / Thermistor input terminal' rows are misaligned in extraction: '2 terminals (simultaneous input)' assumed for STO and '1 terminal' for thermistor. Check PDF p.2."
+      },
+      {
+        "field": "spec_groups 'I/O and communication' PC tool",
+        "text": "CX-Drive, Sysmac Studio",
+        "why": "CX-Drive from brochure p.2-3; Sysmac Studio from brochure p.5 and I921 p.55 (with EtherCAT unit only)."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles",
+        "why": "Grouping chosen by editor."
+      },
+      {
+        "field": "application_items",
+        "text": "Cranes, Tension control, Press working, Filling control",
+        "why": "From brochure p.2-3 picture captions and DriveProgramming text."
+      },
+      {
+        "field": "symbols lost in PDF text extraction",
+        "text": "°, ±, Ω, x",
+        "why": "pdftotext output these as replacement characters; restored by editor."
+      }
+    ],
+    "needs_manual_download": [],
+    "variants": {
+      "included": "3G3RX2-A2□□□ (three-phase 200 V, IP20, 0.4-55 kW ND), 3G3RX2-A4□□□ (three-phase 400 V, IP20, 0.75-55 kW ND), 3G3RX2-B4□□□ (three-phase 400 V, IP00, 75-132 kW ND: B4750, B4900, B411K, B413K).",
+      "other_prefixes_used_in_system": "3G3AX-RX2-ECT (EtherCAT unit), 3G3AX-RX2-PG01 (PG unit), P1-PB / P1-PN / P1-EN (communication boards), AX- filters/reactors/braking units. Not caught by '3G3RX2-'. Prefix not changed."
+    }
+  }
+}
