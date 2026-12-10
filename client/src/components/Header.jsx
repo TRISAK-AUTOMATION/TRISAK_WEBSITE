@@ -248,7 +248,8 @@ function NavDropdown({ label, to, items, mega, viewAll, openLabel }) {
                           </Link>
                         </p>
                         <ul>
-                          {g.series.map((c) => (
+                          {/* 2 columns × 5 rows; the rest are behind the group's "View all" */}
+                          {g.series.slice(0, 10).map((c) => (
                             <li key={c.to}>
                               <Link to={c.to} className="nav-drop__group-link" onClick={pick}>
                                 {c.title}

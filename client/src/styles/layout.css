@@ -873,13 +873,13 @@
 }
 .nav-drop__sub--grid > .nav-drop__groups {
   display: grid;
-  grid-template-columns: repeat(var(--cols, 3), minmax(0, 220px)); /* as many columns as groups (max 3), so the panel fits them */
-  gap: 22px 28px;
+  grid-template-columns: repeat(var(--cols, 3), max-content); /* as many columns as groups (max 3), each only as wide as its content */
+  gap: 16px 40px;
   align-content: start;
   width: max-content; /* beats the 300px single-list submenu width */
   max-width: 100%;
   box-sizing: border-box;
-  padding: 20px 22px 26px;
+  padding: 16px 20px 20px;
 }
 /* head + list share the row tracks of the columns beside them, so headings line up
    and lists start on one line even when a heading wraps */
@@ -887,29 +887,34 @@
   display: grid;
   grid-row: span 2;
   grid-template-rows: subgrid;
-  grid-template-columns: minmax(0, 1fr); /* let a long heading shrink (ellipsis) instead of overflowing the column */
-  row-gap: 8px;
+  grid-template-columns: minmax(0, 1fr); /* a long heading wraps instead of overflowing the column */
+  row-gap: 6px;
 }
 .nav-drop__group ul {
   list-style: none;
   margin: 0;
   padding: 0;
+  /* series fill down 5, then a second column */
+  display: grid;
+  grid-template-rows: repeat(5, auto);
+  grid-template-columns: repeat(2, max-content);
+  grid-auto-flow: column;
+  column-gap: 28px;
+  align-content: start;
 }
 .nav-drop__group-head {
   display: flex;
-  align-items: baseline;
-  flex-wrap: nowrap; /* heading + "View all" on one line */
-  gap: 8px;
+  flex-direction: column; /* heading, then "View all" on its own line */
+  align-items: flex-start;
+  gap: 2px;
   margin: 0;
 }
 .nav-drop__group-title {
   font-size: 14px;
   font-weight: 600;
+  line-height: 1.35;
   color: #0b1640;
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  max-width: 200px; /* a long heading wraps rather than widening its column */
 }
 .nav-drop__group-all {
   flex-shrink: 0;
@@ -923,7 +928,7 @@
 }
 .nav-drop__group-link {
   display: block;
-  padding: 4px 0;
+  padding: 3px 0;
   font-size: 13px;
   line-height: 1.4;
   color: #5a6180;
