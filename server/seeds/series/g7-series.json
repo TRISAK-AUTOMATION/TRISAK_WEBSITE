@@ -1,0 +1,435 @@
+{
+  "name": "G7 Series",
+  "slug": "g7-series",
+  "tagline": "High performance AC drive with 480 V three-level inverter, flux vector control for speed, torque and position, up to 300 kW (500 HP).",
+  "tagline_th": "อินเวอร์เตอร์สมรรถนะสูง ภาค 480 V ใช้อินเวอร์เตอร์แบบ three-level ควบคุมแบบ flux vector ได้ทั้งความเร็ว แรงบิด และตำแหน่ง พิกัดสูงสุด 300 kW (500 HP)",
+  "description": "G7 (Varispeed G7) is a high performance AC drive for industrial applications on three-phase 200 to 240 V (0.4 to 110 kW, 0.5 to 150 HP) and 380 to 480 V (0.4 to 300 kW, up to 500 HP) supplies. The 480 V models use a three-level inverter architecture: smaller voltage steps reduce motor stress, allow long motor leads (NEMA MG1 Part 31), cut common-mode noise by up to 50%, give four times longer motor bearing life and 5 to 10 dB quieter motor operation. Control modes are V/f with or without encoder, open-loop vector 1 and 2, and flux vector (closed loop) with a speed control range up to 1:1000, zero-servo and speed, torque and position control. The drive is Heavy Duty rated (150% for 1 minute, 200% for 5 s). Built-in DC link choke from 18.5 kW, 12-pulse input capability, common DC bus on all models, MEMOBUS/Modbus over RS-422/485 built in, and option cards for DeviceNet, PROFIBUS-DP, Modbus TCP/IP, EtherNet/IP, LonWorks, Modbus Plus and encoder feedback. DriveWizard and DriveWorksEZ are available.",
+  "description_th": "G7 (Varispeed G7) คืออินเวอร์เตอร์สมรรถนะสูงสำหรับงานอุตสาหกรรม รองรับไฟ 3 เฟส 200 ถึง 240 V (0.4 ถึง 110 kW, 0.5 ถึง 150 HP) และ 380 ถึง 480 V (0.4 ถึง 300 kW, สูงสุด 500 HP) รุ่น 480 V ใช้อินเวอร์เตอร์แบบ three-level ซึ่งแบ่งขั้นแรงดันให้เล็กลง ช่วยลดความเครียดต่อมอเตอร์ เดินสายมอเตอร์ได้ยาว (ตาม NEMA MG1 Part 31) ลด common-mode noise ได้ถึง 50% อายุแบริ่งมอเตอร์ยาวขึ้น 4 เท่า และเสียงมอเตอร์เบาลง 5 ถึง 10 dB มีโหมดควบคุม V/f ทั้งแบบมีและไม่มี encoder, open-loop vector 1 และ 2 และ flux vector (closed loop) ช่วงควบคุมความเร็วสูงสุด 1:1000 มี zero-servo และควบคุมได้ทั้งความเร็ว แรงบิด และตำแหน่ง พิกัดแบบ Heavy Duty (150% 1 นาที, 200% 5 วินาที) มี DC link choke ในตัวตั้งแต่ 18.5 kW รองรับ 12-pulse input และ common DC bus ทุกรุ่น สื่อสาร MEMOBUS/Modbus ผ่าน RS-422/485 ในตัว และมีการ์ดเสริมสำหรับ DeviceNet, PROFIBUS-DP, Modbus TCP/IP, EtherNet/IP, LonWorks, Modbus Plus และ encoder feedback ใช้ DriveWizard และ DriveWorksEZ ได้",
+  "key_specs": [
+    {
+      "value": "0.4 to 300 kW (0.5 to 500 HP)",
+      "label_en": "Rated motor output",
+      "label_th": "พิกัดมอเตอร์"
+    },
+    {
+      "value": "3-phase 200 V / 3-phase 400 V",
+      "label_en": "Power supply",
+      "label_th": "แหล่งจ่ายไฟ"
+    },
+    {
+      "value": "V/f, V/f with PG, open-loop vector 1/2, flux vector",
+      "label_en": "Control method",
+      "label_th": "วิธีควบคุม"
+    },
+    {
+      "value": "HD 150% 1 min, 200% 5 s",
+      "label_en": "Overload capability",
+      "label_th": "พิกัดโหลดเกิน"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Three-level 480 V inverter",
+      "title_th": "อินเวอร์เตอร์ 480 V แบบ three-level",
+      "body_en": "The exclusive 480 V three-level inverter architecture uses smaller voltage steps, which reduces motor stress and drive-induced electrical issues. Long motor leads meet NEMA MG1 Part 31, common-mode noise is reduced by up to 50%, motor bearing life is four times longer and audible motor noise is 5 to 10 dB lower.",
+      "body_th": "อินเวอร์เตอร์ 480 V แบบ three-level แบ่งขั้นแรงดันให้เล็กลง จึงลดความเครียดต่อมอเตอร์และปัญหาทางไฟฟ้าที่เกิดจากอินเวอร์เตอร์ เดินสายมอเตอร์ยาวได้ตาม NEMA MG1 Part 31 ลด common-mode noise ได้ถึง 50% อายุแบริ่งมอเตอร์ยาวขึ้น 4 เท่า และเสียงมอเตอร์เบาลง 5 ถึง 10 dB"
+    },
+    {
+      "image": "",
+      "title_en": "Vector performance for speed, torque and position",
+      "title_th": "ควบคุมแบบ vector ทั้งความเร็ว แรงบิด และตำแหน่ง",
+      "body_en": "Flux vector control gives a speed control range of 1:1000 and 150% torque at zero speed; open-loop vector control 2 gives 1:200. Zero-servo mode holds position at zero speed, and static and rotational auto-tuning are provided.",
+      "body_th": "การควบคุมแบบ flux vector ให้ช่วงควบคุมความเร็ว 1:1000 และแรงบิด 150% ที่ความเร็วศูนย์ ส่วน open-loop vector control 2 ให้ช่วง 1:200 มีโหมด zero-servo สำหรับยึดตำแหน่งที่ความเร็วศูนย์ และมี auto-tuning ทั้งแบบ static และแบบหมุน"
+    },
+    {
+      "image": "",
+      "title_en": "Heavy Duty rated",
+      "title_th": "พิกัด Heavy Duty",
+      "body_en": "150% of rated output current for 1 minute and 200% peak for 5 s.",
+      "body_th": "รับกระแสได้ 150% ของกระแสพิกัด 1 นาที และสูงสุด 200% เป็นเวลา 5 วินาที"
+    },
+    {
+      "image": "",
+      "title_en": "Power section for industrial systems",
+      "title_th": "ภาคกำลังสำหรับระบบอุตสาหกรรม",
+      "body_en": "Common DC bus capability on all models, built-in DC link choke and 12-pulse input capability on larger ratings, and dynamic braking and regeneration options.",
+      "body_th": "รองรับ common DC bus ทุกรุ่น รุ่นพิกัดสูงมี DC link choke ในตัวและรองรับ 12-pulse input และมีตัวเลือกเบรกแบบ dynamic braking และ regeneration"
+    },
+    {
+      "image": "",
+      "title_en": "Flexible programming and networks",
+      "title_th": "โปรแกรมได้ยืดหยุ่นและต่อเครือข่ายได้",
+      "body_en": "DriveWorksEZ function-block programming, application-specific software such as motion control and electronic lineshaft, built-in Modbus RTU and network options for popular industrial protocols.",
+      "body_th": "เขียนโปรแกรมแบบ function block ด้วย DriveWorksEZ มีซอฟต์แวร์เฉพาะงาน เช่น motion control และ electronic lineshaft มี Modbus RTU ในตัว และมีการ์ดเสริมสำหรับโปรโตคอลอุตสาหกรรมที่นิยม"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Ratings",
+      "title_th": "พิกัด",
+      "rows": [
+        {
+          "value": "0.4 to 110 kW (CIMR-G7U20P4 to 2110), 0.5 to 150 HP",
+          "label_en": "200 V class three-phase",
+          "label_th": "200 V 3 เฟส"
+        },
+        {
+          "value": "0.4 to 300 kW (CIMR-G7U40P4 to 4300), 0.5 to 500 HP",
+          "label_en": "400 V class three-phase",
+          "label_th": "400 V 3 เฟส"
+        },
+        {
+          "value": "Three-phase 200 to 240 VAC or 380 to 480 VAC, 50/60 Hz (+10%/-15%, frequency ±5%)",
+          "label_en": "Rated input voltage",
+          "label_th": "แรงดันไฟเข้า"
+        },
+        {
+          "value": "HD 150% of rated output current for 1 min, 200% for 5 s",
+          "label_en": "Overload capability",
+          "label_th": "พิกัดโหลดเกิน"
+        },
+        {
+          "value": "400 Hz (400 V class 90 to 110 kW: 250 Hz; 132 to 300 kW: 166 Hz)",
+          "label_en": "Max. output frequency",
+          "label_th": "ความถี่เอาต์พุตสูงสุด"
+        },
+        {
+          "value": "Built-in braking transistor (15 kW or less); approx. 125% braking torque with braking resistor option",
+          "label_en": "Braking",
+          "label_th": "การเบรก"
+        },
+        {
+          "value": "Built-in DC link choke (18.5 kW and above, optional below); 12-pulse rectification possible (18.5 kW and above); common DC bus on all models",
+          "label_en": "Harmonic countermeasures",
+          "label_th": "การลดฮาร์มอนิก"
+        }
+      ]
+    },
+    {
+      "title_en": "Control",
+      "title_th": "การควบคุม",
+      "rows": [
+        {
+          "value": "Sine wave PWM: flux vector control, open-loop vector control 1 or 2, V/f control without PG, V/f control with PG",
+          "label_en": "Control method",
+          "label_th": "วิธีควบคุม"
+        },
+        {
+          "value": "Induction motor",
+          "label_en": "Motor types",
+          "label_th": "ชนิดมอเตอร์"
+        },
+        {
+          "value": "0.01 to 400 Hz",
+          "label_en": "Frequency control range",
+          "label_th": "ช่วงควบคุมความถี่"
+        },
+        {
+          "value": "Digital: 0.01 Hz; analog: 0.03 Hz/60 Hz (11 bit); output frequency resolution 0.001 Hz",
+          "label_en": "Frequency setting resolution",
+          "label_th": "ความละเอียดการตั้งความถี่"
+        },
+        {
+          "value": "150%/0.3 Hz (open-loop vector control 2); 150%/0 r/min (flux vector control)",
+          "label_en": "Starting torque",
+          "label_th": "แรงบิดเริ่มต้น"
+        },
+        {
+          "value": "1:1000 (flux vector), 1:200 (open-loop vector 2), 1:40 (V/f)",
+          "label_en": "Speed control range",
+          "label_th": "ช่วงควบคุมความเร็ว"
+        },
+        {
+          "value": "±0.02% (flux vector), ±0.2% (open-loop vector), 25°C ±10°C",
+          "label_en": "Speed control accuracy",
+          "label_th": "ความแม่นยำความเร็ว"
+        },
+        {
+          "value": "0.01 to 6000.0 s (4 selectable combinations); S-curve 0.00 to 2.50 s",
+          "label_en": "Accel/decel time",
+          "label_th": "เวลาเร่ง/ลดความเร็ว"
+        },
+        {
+          "value": "Momentary power loss ride-thru, bi-directional speed search, overtorque/undertorque detection, torque limit (four quadrant), 17-step speed, auto-tuning (rotational or stationary), slip and torque compensation, DC injection braking, high-slip braking, PID control with sleep function, droop control, zero-servo, speed/torque control switching, 2 motor parameter sets, timer function, MOP (up/down)",
+          "label_en": "Functions",
+          "label_th": "ฟังก์ชัน"
+        }
+      ]
+    },
+    {
+      "title_en": "I/O and communication",
+      "title_th": "I/O และการสื่อสาร",
+      "rows": [
+        {
+          "value": "12 (10 programmable), sinking or sourcing, 24 VDC control logic",
+          "label_en": "Multi-function digital inputs",
+          "label_th": "อินพุตดิจิทัลอเนกประสงค์"
+        },
+        {
+          "value": "3 (2 programmable): -10 to +10 VDC (20 kΩ) or 4 to 20 mA (250 Ω), 11 bit plus sign",
+          "label_en": "Analog inputs",
+          "label_th": "อินพุตอนาล็อก"
+        },
+        {
+          "value": "1 programmable, 32 kHz max.",
+          "label_en": "Pulse train input",
+          "label_th": "อินพุต pulse train"
+        },
+        {
+          "value": "5 programmable (3 form A, 2 open collector); 1 form C fault contact",
+          "label_en": "Outputs",
+          "label_th": "เอาต์พุต"
+        },
+        {
+          "value": "2 analog outputs (-10 to +10 VDC or 4 to 20 mA, 9 bit plus sign); 1 pulse train output (32 kHz max.)",
+          "label_en": "Monitor outputs",
+          "label_th": "เอาต์พุตมอนิเตอร์"
+        },
+        {
+          "value": "MEMOBUS/Modbus RTU, RS-232/422/485 (19.2 kbps max.)",
+          "label_en": "Communication (built in)",
+          "label_th": "การสื่อสาร (ในตัว)"
+        },
+        {
+          "value": "DeviceNet (CM012, CM048), PROFIBUS-DP (CM061), Modbus Plus (CM071), Modbus TCP/IP (CM090), EtherNet/IP (CM092), LonWorks",
+          "label_en": "Communication option cards",
+          "label_th": "การ์ดสื่อสารเสริม"
+        },
+        {
+          "value": "Line driver encoder (PG-X2), open collector encoder (PG-B2), dual encoder line driver (PG-W2)",
+          "label_en": "Encoder option cards",
+          "label_th": "การ์ด encoder เสริม"
+        },
+        {
+          "value": "Analog input (AI-14B, AI-14U, AI-040), digital input (DI-08, DI-16H2), 120 VAC interface (DI-001, DI-003)",
+          "label_en": "I/O option cards",
+          "label_th": "การ์ด I/O เสริม"
+        },
+        {
+          "value": "LCD keypad, 5 lines x 16 characters, backlit, 7 languages, copy function",
+          "label_en": "Operator",
+          "label_th": "ชุดปุ่มควบคุม"
+        },
+        {
+          "value": "DriveWizard, DriveWorksEZ",
+          "label_en": "PC tool",
+          "label_th": "ซอฟต์แวร์ตั้งค่า"
+        }
+      ]
+    },
+    {
+      "title_en": "Protection and environment",
+      "title_th": "การป้องกันและสภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "Electronic motor overload (UL508C), motor thermistor input, instantaneous overcurrent (approx. 200%), fuse blown, overvoltage, undervoltage, cooling fin overheat, stall prevention, ground fault, input/output phase loss, DC bus charge indicator",
+          "label_en": "Protection functions",
+          "label_th": "ฟังก์ชันป้องกัน"
+        },
+        {
+          "value": "NEMA 1 (enclosed wall-mounted, IP20) or protected chassis (open chassis, IP00); NEMA 12 enclosures available",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "-10 to 40°C (NEMA 1); -10 to 45°C (protected chassis)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "-20 to 60°C (short-term transport)",
+          "label_en": "Storage temperature",
+          "label_th": "อุณหภูมิเก็บรักษา"
+        },
+        {
+          "value": "95% RH or less (no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "Up to 1000 m without derating",
+          "label_en": "Altitude",
+          "label_th": "ความสูงติดตั้ง"
+        },
+        {
+          "value": "Less than 20 Hz: 9.8 m/s²; 20 to 50 Hz: 2 m/s²",
+          "label_en": "Vibration",
+          "label_th": "ความสั่นสะเทือน"
+        },
+        {
+          "value": "Indoor (no corrosive gas, dust, etc.), pollution degree 2 or less",
+          "label_en": "Installation site",
+          "label_th": "สถานที่ติดตั้ง"
+        },
+        {
+          "value": "UL, cUL, CE; MTBF exceeds 28 years",
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [],
+  "catalog_url": "https://www.yaskawa.com/delegate/getAttachment?documentId=CA.G7.01&cmd=documents&openNewTab=true&documentName=CA.G7.01.pdf",
+  "model_prefixes": null,
+  "sources": [
+    {
+      "label": "G7 AC Drive data sheet (DT.G7.01, 05/19/2025), p.1-2",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=DT.G7.01&cmd=documents&openNewTab=true&documentName=DT.G7.01.pdf"
+    },
+    {
+      "label": "G7 Three-Level Variable Frequency Drive flyer (FL.G7.01, 09/17/2026)",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=FL.G7.01&cmd=documents&openNewTab=true&documentName=FL.G7.01.pdf"
+    },
+    {
+      "label": "G7 Drives for Industrial Automation catalog (CA.G7.01, 1/26/2011), p.3, 15-16",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=CA.G7.01&cmd=documents&openNewTab=true&documentName=CA.G7.01.pdf"
+    },
+    {
+      "label": "YASKAWA AC Drive G7 Technical Manual (TM.G7.01, CIMR-G7U), sections 1, 9",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=TM.G7.01&cmd=documents&openNewTab=true&documentName=TM.G7.01.pdf"
+    },
+    {
+      "label": "Yaskawa America G7 Drive product page (Overview, Features, Input & Output, Network Communications)",
+      "url": "https://www.yaskawa.com/products/drives/industrial-ac-drives/general-purpose-drives/g7-drive"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "family_name": "Official names: 'G7 Drive' / 'G7 AC Drive' (Yaskawa America web page, DT.G7.01, FL.G7.01, CA.G7.01); 'Varispeed G7' / 'Varispeed-G7 Series' in Technical Manual TM.G7.01 (TOE-S616-60.1) section 1. Name kept as 'G7 Series'.",
+    "source_files": [
+      {
+        "file": "DT.G7.01.pdf",
+        "revision": "DT.G7.01, 05/19/2025",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=DT.G7.01&cmd=documents&openNewTab=true&documentName=DT.G7.01.pdf",
+        "pages_used": "1 (intro, ratings/catalog codes, dimensions), 2 (specifications table)"
+      },
+      {
+        "file": "FL.G7.01.pdf",
+        "revision": "FL.G7.01, 09/17/2026",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=FL.G7.01&cmd=documents&openNewTab=true&documentName=FL.G7.01.pdf",
+        "pages_used": "1-2 (three-level advantages, performance and flexibility list)"
+      },
+      {
+        "file": "CA.G7.01.pdf",
+        "revision": "CA.G7.01, 1/26/2011",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=CA.G7.01&cmd=documents&openNewTab=true&documentName=CA.G7.01.pdf",
+        "pages_used": "3 (description, performance/design/protective features, I/O, service conditions), 15-16 (encoder and communication options)"
+      },
+      {
+        "file": "TM.G7.01.pdf",
+        "revision": "TM.G7.01 (TOE-S616-60.1B <2>, Feb 2021; web rev date 04/17/2024)",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=TM.G7.01&cmd=documents&openNewTab=true&documentName=TM.G7.01.pdf",
+        "pages_used": "1-2 (Table 1.1 models), 9-2 to 9-5 (Tables 9.1-9.3 specifications), revision history"
+      },
+      {
+        "file": "PD.G7.01.pdf",
+        "revision": "PD.G7.01, 2/20/2008",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=PD.G7.01&cmd=documents&openNewTab=true&documentName=PD.G7.01.pdf",
+        "pages_used": "1 (input/output current table, model codes; used only to confirm 200 V model range)"
+      },
+      {
+        "file": "Product web pages (HTML)",
+        "revision": "fetched 2026-12-10",
+        "url": "https://www.yaskawa.com/products/drives/industrial-ac-drives/general-purpose-drives/g7-drive (tabs Overview, Features, Input & Output, Network Communications, Manuals - All)",
+        "pages_used": "Overview text, Features list, I/O and network option lists, document list"
+      }
+    ],
+    "discontinued": "is_legacy false. No Yaskawa document found that says G7 is discontinued or legacy: Yaskawa America still lists 'G7 Drive' under Industrial AC Drives > General Purpose Drives, and issued a new flyer FL.G7.01 dated 09/17/2026 and data sheet DT.G7.01 dated 05/19/2025. Yaskawa also posts 'Product Transition Guide, GPD515/G5 to G7' (G7 as successor, not predecessor). Yaskawa Japan / e-mechatronics status of Varispeed G7 not checked in documents (search found no 生産中止 notice on yaskawa.co.jp / e-mechatronics.com).",
+    "doc_conflicts": [
+      "Starting torque: catalog CA.G7.01 says 150% at 1 Hz (V/f), 0.5 Hz (open loop), 0.3 Hz (closed loop); web Features says 1.0 Hz (V/f), 0.5 Hz (OLV), 0.0 Hz (CLV); manual/DT say 150%/0.3 Hz (OLV2), 150%/0 r/min (flux vector). Used manual/DT.",
+      "Speed regulation: catalog/web say 1% (V/f), 0.2% (OLV), 0.01% (CLV); manual/DT say ±0.2% (OLV), ±0.02% (flux vector). Used manual/DT.",
+      "Speed response: catalog/web say 60 Hz speed, 300 Hz torque response; DT/manual say 10 Hz (OLV2), 30 Hz (flux vector). Not written in spec rows.",
+      "Ambient temperature open chassis: DT and manual text extraction show '10°C to 45°C' (minus sign likely lost); web and catalog say -10 to 45°C. Used -10 to 45°C.",
+      "Vibration: web says 1G (10 to 20 Hz), 0.6G (20 to 55 Hz); manual/DT say 9.8 m/s² below 20 Hz, 2 m/s² 20 to 50 Hz. Used manual/DT.",
+      "HP range: web/flyer say 0.5 to 500 HP; catalog says 3/4 to 500 HP at 480 VAC and 1/2 to 150 HP at 208/240 VAC. kW from manual Table 1.1 (200 V 0.4-110 kW, 400 V 0.4-300 kW).",
+      "Speed reference resolution: catalog says 0.01% digital, 0.1% analog; web says 0.01 Hz digital, 0.03 Hz analog; manual says 0.01 Hz digital, 0.03 Hz/60 Hz analog. Used manual."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th / application_items (no application list in the Yaskawa G7 documents read)",
+      "highlights[].image",
+      "model_prefixes (null on purpose: no G7 products in DB; model code is CIMR-G7U..., common 'CIMR-' overlaps other Yaskawa drives)",
+      "Carrier frequency (not in the readable spec tables)",
+      "Per-model rated currents not written (see DT.G7.01 p.1, manual Tables 9.1/9.2)"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "High performance AC drive with 480 V three-level inverter, flux vector control for speed, torque and position, up to 300 kW (500 HP).",
+        "why": "Built from DT.G7.01 intro, flyer and manual Table 1.1 kW range."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from DT.G7.01, FL.G7.01, CA.G7.01 p.3, manual Tables 1.1/9.1-9.3 and web Features/option pages."
+      },
+      {
+        "field": "highlights",
+        "text": "All 5 titles and bodies",
+        "why": "Condensed from flyer FL.G7.01 and catalog p.3; titles chosen by editor."
+      },
+      {
+        "field": "key_specs 'Rated motor output'",
+        "text": "0.4 to 300 kW (0.5 to 500 HP)",
+        "why": "kW from manual Table 1.1, HP from web/flyer; combined by editor."
+      },
+      {
+        "field": "spec_groups 'Ratings' Braking / Harmonic countermeasures",
+        "text": "Braking transistor 15 kW or less; DC choke and 12-pulse from 18.5 kW",
+        "why": "Manual Table 9.3 braking torque note and Table 9.4 DC reactor note (18.5 kW or higher built in); catalog gives HP thresholds (DB transistor 20 HP and below 240 VAC / 25 HP and below 480 VAC; bus reactor and 12-pulse 25 HP and above 240 VAC / 30 HP and above 480 VAC). kW wording by editor."
+      },
+      {
+        "field": "spec_groups 'Control' Speed control range 1:40 (V/f)",
+        "text": "1:40 (V/f)",
+        "why": "V/f value from catalog/web (40:1); flux vector and OLV2 values from DT/manual."
+      },
+      {
+        "field": "spec_groups 'Control' Functions / 'Protection' Protection functions",
+        "text": "Shortened lists",
+        "why": "Selected and merged from manual Table 9.3 (garbled extraction) and web/catalog Design/Protective Features."
+      },
+      {
+        "field": "spec_groups 'Protection' Degree of protection",
+        "text": "NEMA 1 (IP20) / protected chassis (IP00)",
+        "why": "IP codes from manual Table 1.1 (Open Chassis IEC IP00, Enclosed Wall-mounted IEC IP20, NEMA 1); NEMA 12 from catalog options list; merged by editor."
+      },
+      {
+        "field": "spec_groups 'I/O' option card rows",
+        "text": "Card lists",
+        "why": "Selected from catalog p.15-16 and web Input & Output / Network Communications pages; LonWorks model number not read."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles",
+        "why": "Grouping chosen by editor, mirrors GA700/J1000 seeds."
+      },
+      {
+        "field": "symbols lost in PDF text extraction",
+        "text": "±, °, Ω, ²",
+        "why": "pdftotext replacement characters; restored by editor."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "SG.G7.01 (G7 Specification Guide)",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SG.G7.01&cmd=documents&openNewTab=true&documentName=SG.G7.01.pdf",
+        "why": "Download returned an HTML page instead of a PDF; not needed for core content."
+      }
+    ],
+    "missing": [
+      "Application list (no Yaskawa G7 document read gives one)",
+      "Carrier frequency",
+      "Yaskawa Japan (Varispeed G7, CIMR-G7A) catalog and lifecycle status not read"
+    ],
+    "variants": {
+      "model_code_pattern": "CIMR-G7U{voltage}{capacity}{enclosure}, e.g. CIMR-G7U20P41B, CIMR-G7U40P41B (DT.G7.01, manual Table 1.1). Voltage: 2 = 200-240 V, 4 = 380-480 V. 200 V class 20P4 to 2110, 400 V class 40P4 to 4300 (42 models).",
+      "prefix_note": "model_prefixes null per task: no G7 products in DB.",
+      "other_docs_seen": "TM.G7.02, TM.G7.11, TM.G7SW.064/117 (software manuals), PL.G7.02 (transition guide GPD515/G5 to G7), SG.G7.10 not downloaded."
+    }
+  }
+}
