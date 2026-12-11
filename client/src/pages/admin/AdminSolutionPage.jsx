@@ -5,6 +5,7 @@ import AdminBreadcrumb from "../../components/AdminBreadcrumb.jsx";
 import ImageUploadField from "../../components/ImageUploadField.jsx";
 import SuccessModal from "../../components/SuccessModal.jsx";
 import HeroBgMedia from "../../components/HeroBgMedia.jsx";
+import PhotoPositionField from "../../components/PhotoPositionField.jsx";
 import SectionLabel from "../../components/SectionLabel.jsx";
 import ContactIcon from "../../components/contactIcons.jsx";
 import { Icon } from "../../components/WhyTrisak.jsx";
@@ -190,6 +191,8 @@ export default function AdminSolutionPage() {
 
   // as on the public page: the page photo, else this solution's card photo
   const previewImage = detail.image || rows.find((r) => String(r.id) === id)?.image_url || "";
+  const cardRow = rows.find((r) => String(r.id) === id);
+  const previewCardPos = cardRow?.image_position_x != null ? `${cardRow.image_position_x}% ${cardRow.image_position_y ?? 50}%` : null;
 
   return (
     <div className="sol-admin">
@@ -230,7 +233,7 @@ export default function AdminSolutionPage() {
         <section className={`hero hero--compact hero--brand sol-hero${previewImage ? " hero--has-bg" : ""}`}>
           {previewImage && (
             <>
-              <HeroBgMedia src={previewImage} />
+              <HeroBgMedia src={previewImage} position={detail.image ? detail.image_position : previewCardPos} />
               <div className="hero__bg-scrim" aria-hidden="true" />
             </>
           )}
@@ -262,7 +265,18 @@ export default function AdminSolutionPage() {
         {!th && !form.name.trim() && <p className="contact-admin__hint sol-admin__required">* จำเป็นต้องมีชื่อภาษาอังกฤษ</p>}
         <div className="panel home-admin__hero-bg">
           <span className="admin-edit-sidebar__label">ภาพหรือวิดีโอพื้นหลัง (ไม่บังคับ — ใช้ร่วมกันทั้งสองภาษา ถ้าไม่ใส่จะใช้รูปการ์ดของ Solution นี้)</span>
-          <ImageUploadField accept="image/*,video/mp4" maxSizeMB={10} value={detail.image} onChange={(url) => setD({ image: url })} />
+          <ImageUploadField
+            accept="image/*,video/mp4"
+            maxSizeMB={10}
+            value={detail.image}
+            onChange={(url) => setD({ image: url, image_position: null })}
+          />
+          <PhotoPositionField
+            imageUrl={detail.image}
+            value={detail.image_position}
+            aspectRatio={16 / 5}
+            onChange={(pos) => setD({ image_position: pos })}
+          />
         </div>
 
         {/* TABS — every solution; switches the editor like the public tabs switch the page */}
