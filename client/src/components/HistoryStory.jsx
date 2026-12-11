@@ -34,6 +34,8 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
     typeof window !== "undefined" && window.matchMedia?.(PIN_QUERY).matches ? "pinned" : "flow"
   );
   const [chapter, setChapter] = useState(0);
+  // past the last year's resting point: the story is about to scroll away
+  const [past, setPast] = useState(false);
   const count = entries.length;
   const ready = photo != null; // null while the page data loads
   // opening: once the data is in, the copy rises in and the year rolls up
@@ -111,6 +113,7 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
       const scrolled = Math.max(0, top - outer.getBoundingClientRect().top);
       const into = scrolled / (CHAPTER_LEN * h);
       setChapter(Math.min(count - 1, Math.max(0, Math.floor(into))));
+      setPast(into > count - 0.3);
     };
     const schedule = () => {
       if (!frame) frame = requestAnimationFrame(render);
@@ -260,9 +263,9 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
 
         </div>
 
-        {/* mouse cue: stays through every year (it leaves with the story) */}
+        {/* mouse cue: stays through every year; fades once the story scrolls away */}
         {!preview && (
-          <div className="story__scroll-cue" aria-hidden="true">
+          <div className={`story__scroll-cue${past ? " is-hidden" : ""}`} aria-hidden="true">
             <span className="story__scroll-mouse" />
             <span className="story__scroll-label">{labels.scroll}</span>
           </div>
