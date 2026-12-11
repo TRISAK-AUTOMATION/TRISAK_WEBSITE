@@ -11934,3 +11934,128 @@ button.home-closing__btn {
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 86%, transparent);
   mask-image: linear-gradient(90deg, transparent, #000 8%, #000 86%, transparent);
 }
+
+/* History story on the light wash (PR #140):
+   - the belt clips its own overflow, so the products' blue glow and drop
+     shadow were cut off at its edges and read as a pale box. On white the
+     glow isn't needed: a soft neutral contact shadow, room below for it,
+     and the belt fades out at the top and bottom as well as the sides.
+   - travelled years were still white labels (dark-theme rule): navy-grey now;
+     the current dot's ring matches the light stage. */
+.story__showcase-products {
+  padding-block: 8px 52px;
+  -webkit-mask-image:
+    linear-gradient(90deg, transparent, #000 8%, #000 86%, transparent),
+    linear-gradient(180deg, transparent, #000 6%, #000 88%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(90deg, transparent, #000 8%, #000 86%, transparent),
+    linear-gradient(180deg, transparent, #000 6%, #000 88%, transparent);
+  mask-composite: intersect;
+}
+.story__showcase-products img {
+  filter: drop-shadow(0 16px 18px rgba(11, 27, 63, 0.16)) drop-shadow(0 4px 6px rgba(11, 27, 63, 0.1));
+}
+.story__showcase-products img:is([src$=".jpg" i], [src$=".jpeg" i]) {
+  box-shadow: 0 18px 36px -14px rgba(11, 27, 63, 0.28);
+  filter: none;
+}
+.story--pinned .story__years-item:has(~ .is-active) {
+  color: #5a6690;
+}
+.story--pinned .story__years-item.is-active::before {
+  box-shadow: 0 0 0 3px #f4f7fd, 0 0 0 5px var(--accent-signal), 0 0 16px 3px rgba(13, 41, 151, 0.25);
+}
+
+/* History story opening: until the data is in, the copy waits hidden; then
+   the photo eases in from a slight zoom, the year rolls up from 0000, the
+   title, text and timeline rise in one after another and the timeline line
+   draws across. After that the next year's dot keeps a soft ping. */
+.story--pinned.is-entering .story__copy {
+  visibility: hidden;
+}
+@keyframes story-rise {
+  from { opacity: 0; transform: translateY(26px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes story-media-in {
+  from { opacity: 0; transform: scale(1.08); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes story-line-draw {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes story-dot-in {
+  from { opacity: 0; transform: scale(0.2); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes story-dot-ping {
+  0% { box-shadow: 0 0 0 0 rgba(13, 41, 151, 0.35); }
+  70%, 100% { box-shadow: 0 0 0 12px rgba(13, 41, 151, 0); }
+}
+.story--pinned.is-entered .story__media {
+  animation: story-media-in 1.6s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+.story--pinned.is-entered .story__year {
+  animation: story-rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.15s backwards;
+}
+.story--pinned.is-entered .story__chapters {
+  animation: story-rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.45s backwards;
+}
+.story--pinned.is-entered .story__years {
+  animation: story-rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.7s backwards;
+}
+.story--pinned.is-entered .story__showcase {
+  animation: story-rise 1s cubic-bezier(0.16, 1, 0.3, 1) 0.55s backwards;
+}
+.story--pinned.is-entered .story__years-item::before {
+  animation: story-dot-in 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) backwards;
+}
+.story--pinned.is-entered .story__years-item:not(:last-child)::after {
+  transform-origin: left center;
+  animation: story-line-draw 0.45s ease-out backwards;
+}
+/* one item after another along the line */
+.story--pinned.is-entered .story__years-item:nth-child(1)::before { animation-delay: 0.85s; }
+.story--pinned.is-entered .story__years-item:nth-child(1)::after { animation-delay: 0.95s; }
+.story--pinned.is-entered .story__years-item:nth-child(2)::before { animation-delay: 1.15s; }
+.story--pinned.is-entered .story__years-item:nth-child(2)::after { animation-delay: 1.25s; }
+.story--pinned.is-entered .story__years-item:nth-child(3)::before { animation-delay: 1.45s; }
+.story--pinned.is-entered .story__years-item:nth-child(3)::after { animation-delay: 1.55s; }
+.story--pinned.is-entered .story__years-item:nth-child(4)::before { animation-delay: 1.75s; }
+.story--pinned.is-entered .story__years-item:nth-child(4)::after { animation-delay: 1.85s; }
+.story--pinned.is-entered .story__years-item:nth-child(5)::before { animation-delay: 2.05s; }
+.story--pinned.is-entered .story__years-item:nth-child(5)::after { animation-delay: 2.15s; }
+.story--pinned.is-entered .story__years-item:nth-child(n + 6)::before,
+.story--pinned.is-entered .story__years-item:nth-child(n + 6)::after { animation-delay: 2.3s; }
+/* the next year invites a click / scroll (after the opening has played) */
+.story--pinned.is-entered .story__years-item.is-next::before {
+  animation:
+    story-dot-in 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) backwards,
+    story-dot-ping 1.8s ease-out 2.4s infinite;
+}
+
+/* scroll cue: stays on every year; drawn for the light stage (no dark
+   shadows), it rises in with the opening and bobs gently */
+.story__scroll-cue {
+  color: var(--accent-signal);
+}
+.story__scroll-mouse {
+  filter: none;
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 6px 16px -6px rgba(11, 27, 63, 0.35);
+}
+.story__scroll-label {
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.95), 0 0 12px rgba(255, 255, 255, 0.8);
+}
+@keyframes story-cue-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(6px); }
+}
+.story--pinned.is-entered .story__scroll-cue {
+  animation: story-rise 0.8s ease 2s backwards;
+}
+.story--pinned.is-entered .story__scroll-mouse {
+  animation: story-cue-bob 2.4s ease-in-out 2.8s infinite;
+}

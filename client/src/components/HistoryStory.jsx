@@ -36,6 +36,20 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
   const [chapter, setChapter] = useState(0);
   const count = entries.length;
   const ready = photo != null; // null while the page data loads
+  // opening: once the data is in, the copy rises in and the year rolls up
+  // from 0000 (pinned view only; the admin preview just shows it)
+  const [entered, setEntered] = useState(false);
+  useEffect(() => {
+    if (entered || !ready || !count) return undefined;
+    let f2 = 0;
+    const f1 = requestAnimationFrame(() => {
+      f2 = requestAnimationFrame(() => setEntered(true));
+    });
+    return () => {
+      cancelAnimationFrame(f1);
+      cancelAnimationFrame(f2);
+    };
+  }, [entered, ready, count]);
 
   useEffect(() => {
     if (typeof window.matchMedia !== "function") return undefined;
@@ -165,7 +179,7 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
   }
 
   return (
-    <section className={`story story--pinned${preview ? " story--preview" : ""}`} ref={outerRef}
+    <section className={`story story--pinned${preview ? " story--preview" : entered ? " is-entered" : " is-entering"}`} ref={outerRef}
       aria-label={title}
       aria-busy={!ready}
       data-header-over={preview ? undefined : "dark"}
@@ -201,7 +215,11 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
         <div className="container story__stage">
           <div className="story__copy">
             <div className="story__year" aria-live="polite" aria-label={current?.year}>
-              {numeric ? <Odometer value={String(current.year).trim()} /> : <span>{current?.year}</span>}
+              {numeric ? (
+                <Odometer value={preview || entered ? String(current.year).trim() : "0".repeat(String(current.year).trim().length)} />
+              ) : (
+                <span>{current?.year}</span>
+              )}
             </div>
             <div className="story__chapters">
               {entries.map((m, i) => (
@@ -219,7 +237,7 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
                 <button
                   type="button"
                   key={m.id}
-                  className={`story__years-item${i === chapter ? " is-active" : ""}`}
+                  className={`story__years-item${i === chapter ? " is-active" : ""}${i === chapter + 1 ? " is-next" : ""}`}
                   onClick={() => goTo(i)}
                   aria-current={i === chapter ? "step" : undefined}
                 >
@@ -242,9 +260,9 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
 
         </div>
 
-        {/* mouse cue: tells first-time visitors the page scrolls; fades once they start */}
+        {/* mouse cue: stays through every year (it leaves with the story) */}
         {!preview && (
-          <div className={`story__scroll-cue${chapter === 0 ? "" : " is-hidden"}`} aria-hidden="true">
+          <div className="story__scroll-cue" aria-hidden="true">
             <span className="story__scroll-mouse" />
             <span className="story__scroll-label">{labels.scroll}</span>
           </div>
