@@ -7538,7 +7538,7 @@
   flex-direction: column;
   align-items: center;
   gap: 8px;
-  color: #fff;
+  color: #0b1b3f;
   pointer-events: none;
   transition: opacity 0.4s ease;
 }
@@ -7764,23 +7764,29 @@
   inset: 0;
   z-index: 0;
   overflow: hidden;
-  background: #0a1a52;
+  background: #f4f7fd;
 }
 
-/* light tint so the photo shows through, a little heavier on the left behind the text */
+/* light wash as on the other page heroes (.hero--home .hero__bg-scrim):
+   white behind the copy on the left, clear on the right so the photo shows */
 .story__scrim {
   position: absolute;
   inset: 0;
   z-index: 1;
   background:
-    linear-gradient(90deg, rgba(10, 14, 32, 0.3) 0%, rgba(10, 14, 32, 0.1) 70%, rgba(10, 14, 32, 0) 100%),
-    linear-gradient(180deg, rgba(10, 14, 32, 0.28) 0%, rgba(10, 14, 32, 0.18) 45%, rgba(10, 14, 32, 0.3) 100%);
+    linear-gradient(180deg, rgba(255, 255, 255, 0.85) 0, rgba(255, 255, 255, 0) calc(var(--header-offset, 72px) * 1.7)),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.94) 0%, rgba(240, 245, 255, 0.86) 34%, rgba(232, 240, 255, 0.45) 56%, rgba(232, 240, 255, 0) 74%),
+    linear-gradient(0deg, rgba(240, 245, 255, 0.6) 0%, rgba(240, 245, 255, 0) 28%);
+}
+@media (max-width: 1024px) {
+  .story__scrim {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.82) 0%, rgba(240, 245, 255, 0.78) 100%);
+  }
 }
 
+/* the grid's screen blend vanishes on the light wash (as on Home) */
 .story__grid {
-  z-index: 2;
-  opacity: 0.15;
-  mix-blend-mode: screen;
+  display: none;
 }
 
 .story__shot {
@@ -7815,21 +7821,20 @@
   }
 }
 
-/* entry without a photo: a brand-blue backdrop with its logo (white) on the right */
+/* entry without a photo: a pale backdrop with its logo on the right */
 .story__shot-plate {
   display: grid;
   place-items: center end;
   height: 100%;
   padding-right: 10vw;
   background:
-    radial-gradient(ellipse 60% 70% at 75% 40%, rgba(79, 123, 255, 0.45), transparent 70%),
-    linear-gradient(135deg, #0d2997 0%, #071547 100%);
+    radial-gradient(ellipse 60% 70% at 75% 40%, rgba(79, 123, 255, 0.18), transparent 70%),
+    linear-gradient(135deg, #ffffff 0%, #e8eefb 100%);
 }
 
 .story__shot-plate img {
   max-width: 30vw;
   max-height: 96px;
-  filter: brightness(0) invert(1);
   opacity: 0.85;
 }
 
@@ -7838,7 +7843,7 @@
   font-size: clamp(3rem, 6vw, 5.5rem);
   font-weight: 800;
   letter-spacing: 0.06em;
-  color: rgba(255, 255, 255, 0.85);
+  color: #0b3fa8;
 }
 
 /* Admin preview: the same view, standing still (years switch chapters) */
@@ -7848,47 +7853,8 @@
   height: clamp(560px, 78vh, 760px);
 }
 
-/* pinned: white text over the darkened photo, light brand blue accents */
 .story--pinned {
-  background: #0a1a52;
-}
-.story--pinned .story__year {
-  color: #ffffff;
-  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45);
-}
-.story--pinned .story__title {
-  color: #ffffff;
-  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45);
-}
-.story--pinned .story__body {
-  color: rgba(255, 255, 255, 0.88);
-  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.35);
-}
-.story--pinned .story__logo {
-  filter: brightness(0) invert(1);
-}
-.story--pinned .story__years-item {
-  color: rgba(255, 255, 255, 0.7);
-}
-.story--pinned .story__years-item:hover,
-.story--pinned .story__years-item.is-active {
-  color: #ffffff;
-}
-.story--pinned .story__years-item:not(:last-child)::after {
-  background: rgba(255, 255, 255, 0.25);
-}
-.story--pinned .story__years-item::before {
-  background: rgba(255, 255, 255, 0.45);
-}
-.story--pinned .story__years-item:hover::before {
-  background: rgba(255, 255, 255, 0.75);
-}
-.story--pinned .story__years-item.is-active::before {
-  background: #8fa6ff;
-  box-shadow: 0 0 0 2px #0a1a52, 0 0 0 4px #8fa6ff;
-}
-.story--pinned .story__years-item:focus-visible {
-  outline-color: #8fa6ff;
+  background: #f4f7fd;
 }
 
 /* ---- flow version (mobile, tablet, reduced motion) ---- */
@@ -11559,9 +11525,9 @@ button.home-closing__btn {
    ========================================================= */
 .story__shot--product {
   background:
-    radial-gradient(ellipse 45% 55% at 72% 58%, rgba(70, 120, 255, 0.4), transparent 70%),
-    radial-gradient(ellipse 70% 25% at 70% 92%, rgba(120, 160, 255, 0.22), transparent 70%),
-    linear-gradient(135deg, #081a5e 0%, #061247 55%, #040c33 100%);
+    radial-gradient(ellipse 45% 55% at 72% 58%, rgba(70, 120, 255, 0.14), transparent 70%),
+    radial-gradient(ellipse 70% 25% at 70% 92%, rgba(120, 160, 255, 0.12), transparent 70%),
+    linear-gradient(135deg, #ffffff 0%, #f0f4fc 55%, #e6ecf8 100%);
 }
 .story__shot--product.is-active > img {
   animation: none;
@@ -11608,7 +11574,6 @@ button.home-closing__btn {
   width: auto;
   max-width: 100%;
   object-fit: contain;
-  filter: brightness(0) invert(1);
   opacity: 0.92;
 }
 .story__showcase-products {
@@ -11736,31 +11701,17 @@ button.home-closing__btn {
     linear-gradient(135deg, #081a5e 0%, #040c33 100%);
 }
 
-/* Home hero milestones: a frosted card so the numbers stand out from the
-   busy photo; bolder navy numbers, darker labels, a blue rule on top. */
-.hero--home .hero-stats {
-  position: relative;
-  max-width: 680px;
-  padding: 22px 26px 24px;
-  border: 1px solid rgba(255, 255, 255, 0.9);
-  border-top: 1px solid rgba(255, 255, 255, 0.9);
-  border-radius: 16px;
-  background: rgba(255, 255, 255, 0.8);
-  box-shadow: 0 24px 48px -30px rgba(11, 27, 63, 0.5);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
-  overflow: hidden;
+/* Home hero milestones: bolder navy numbers, darker labels; a white halo
+   keeps them readable over the photo now that there is no card. */
+.hero--home .hero-stats__label,
+.hero--home .hero-stats__num,
+.hero--home .hero-stats__name {
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.95), 0 0 14px rgba(255, 255, 255, 0.8);
 }
-.hero--home .hero-stats::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 3px;
-  background: linear-gradient(90deg, var(--accent-signal), #3d7bff);
-}
+/* centred over the middle stat; padding-left offsets the trailing letter-spacing */
 .hero--home .hero-stats__label {
+  text-align: center;
+  padding-left: 0.32em;
   margin-bottom: 14px;
   font-weight: 700;
   color: var(--accent-signal);
@@ -11779,9 +11730,6 @@ button.home-closing__btn {
   border-left-color: var(--line);
 }
 @media (max-width: 560px) {
-  .hero--home .hero-stats {
-    padding: 18px 12px 20px;
-  }
   .hero--home .hero-stats__name {
     font-size: 11.5px;
   }
