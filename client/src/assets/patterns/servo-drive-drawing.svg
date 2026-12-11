@@ -1,0 +1,37 @@
+<!-- Servo drive outline drawing (datasheet style, front view), faint decoration: Home TRISAK GROUP band, left margin -->
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="420" viewBox="0 0 220 420" fill="none" stroke="#0d2997" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9">
+<g opacity="0.24">
+<!-- body -->
+<rect x="70" y="30" width="80" height="290" rx="3"/>
+<path class="thin" d="M70 46H150M70 304H150"/>
+<!-- heat-sink fins on top -->
+<path class="thin" d="M78 30V18M88 30V18M98 30V18M108 30V18M118 30V18M128 30V18M138 30V18"/>
+<path class="thin" d="M76 18H144"/>
+<!-- display + keys -->
+<rect x="82" y="58" width="56" height="26" rx="2"/>
+<text x="90" y="75">8.8.8.8</text>
+<circle cx="90" cy="98" r="4"/><circle cx="104" cy="98" r="4"/><circle cx="118" cy="98" r="4"/><circle cx="132" cy="98" r="4"/>
+<!-- connectors -->
+<rect x="84" y="120" width="52" height="34" rx="2"/>
+<path class="thin" d="M92 128h36M92 136h36M92 144h36"/>
+<rect x="84" y="166" width="52" height="22" rx="2"/>
+<rect x="84" y="200" width="24" height="18" rx="2"/><rect x="112" y="200" width="24" height="18" rx="2"/>
+<rect x="84" y="232" width="52" height="56" rx="2"/>
+<path class="thin" d="M92 242v38M102 242v38M112 242v38M122 242v38M130 242v38"/>
+<!-- earth screw -->
+<circle cx="110" cy="312" r="3"/>
+<!-- dimensions -->
+<path class="thin" d="M66 30H40M66 320H40"/>
+<path class="thin" d="M46 30V320M43 33l6 -6M43 323l6 -6"/>
+<text transform="translate(41 186) rotate(-90)">160</text>
+<path class="thin" d="M70 334V346M150 334V346"/>
+<path class="thin" d="M70 340H150M67 343l6 -6M147 343l6 -6"/>
+<text x="102" y="356">40</text>
+<!-- callouts -->
+<path class="thin" d="M138 71L170 56H198"/><text x="170" y="52">LED</text>
+<path class="thin" d="M136 137L170 124H198"/><text x="170" y="120">CN1</text>
+<path class="thin" d="M136 260L170 248H198"/><text x="170" y="244">U V W</text>
+<text x="40" y="392">SERVO DRIVE</text><text x="40" y="406">FRONT VIEW  1:2</text>
+</g>
+<style>text{fill:#0d2997;stroke:none;letter-spacing:.05em}.thin{stroke-width:.6}</style>
+</svg>
