@@ -1,14 +1,25 @@
 import { useEffect, useRef } from "react";
+import { cleanPosition } from "../utils/imagePosition.js";
 
 export const isVideoUrl = (url) => /\.mp4$/i.test(url || "");
 
-/** Hero background layer: a muted looping MP4 or a cover image, by file extension. */
-export default function HeroBgMedia({ src }) {
-  if (isVideoUrl(src)) return <HeroVideo src={src} />;
-  return <div className="hero__bg-image" style={{ backgroundImage: `url(${src})` }} aria-hidden="true" />;
+/**
+ * Hero background layer: a muted looping MP4 or a cover image, by file extension.
+ * `position` ("X% Y%") picks which part of the image (or video) stays in view.
+ */
+export default function HeroBgMedia({ src, position }) {
+  const pos = cleanPosition(position);
+  if (isVideoUrl(src)) return <HeroVideo src={src} position={pos} />;
+  return (
+    <div
+      className="hero__bg-image"
+      style={{ backgroundImage: `url(${src})`, ...(pos ? { backgroundPosition: pos } : {}) }}
+      aria-hidden="true"
+    />
+  );
 }
 
-function HeroVideo({ src }) {
+function HeroVideo({ src, position }) {
   const ref = useRef(null);
   // A removed <video> can keep downloading in the background (the hero
   // file is several MB), starving the next page's images. Leaving the page
@@ -28,5 +39,17 @@ function HeroVideo({ src }) {
       video.load();
     };
   }, [src]);
-  return <video ref={ref} className="hero__bg-image hero__bg-video" src={src} autoPlay muted loop playsInline aria-hidden="true" />;
+  return (
+    <video
+      ref={ref}
+      className="hero__bg-image hero__bg-video"
+      src={src}
+      style={position ? { objectPosition: position } : undefined}
+      autoPlay
+      muted
+      loop
+      playsInline
+      aria-hidden="true"
+    />
+  );
 }

@@ -73,7 +73,7 @@ export default function GuideOverview() {
       <section className={`hero hero--compact hero--products hero--brand guide-hero${heroImages.length ? " hero--has-bg" : ""}`}>
         {heroImages.length > 0 && (
           <>
-            <HeroSlideshow images={heroImages} />
+            <HeroSlideshow images={heroImages} positions={pageContent?.hero_bg_positions} />
             <div className="hero__bg-scrim" aria-hidden="true" />
           </>
         )}

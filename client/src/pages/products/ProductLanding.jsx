@@ -36,6 +36,7 @@ export default function ProductLanding({ page }) {
   const p = PRODUCT_LANDINGS[page];
   const L = (v) => lt(v, lang);
   const [heroImages, setHeroImages] = useState([]);
+  const [heroPositions, setHeroPositions] = useState(null);
   const [logos, setLogos] = useState({}); // brand slug → logo_url (admin Brands)
 
   // same hero photos as the other product pages
@@ -47,6 +48,7 @@ export default function ProductLanding({ page }) {
         if (!alive) return;
         const imgs = Array.isArray(c?.hero_bg_images) && c.hero_bg_images.length ? c.hero_bg_images : c?.hero_bg_image ? [c.hero_bg_image] : [];
         setHeroImages(imgs);
+        setHeroPositions(c?.hero_bg_positions || null);
       })
       .catch(() => {});
     if (p.brands)
@@ -70,7 +72,7 @@ export default function ProductLanding({ page }) {
       <section className={`hero hero--compact hero--products hero--brand guide-hero${heroImages.length ? " hero--has-bg" : ""}`}>
         {heroImages.length > 0 && (
           <>
-            <HeroSlideshow images={heroImages} />
+            <HeroSlideshow images={heroImages} positions={heroPositions} />
             <div className="hero__bg-scrim" aria-hidden="true" />
           </>
         )}

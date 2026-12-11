@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { backgroundPositionStyle } from "../utils/imagePosition.js";
 
 const INTERVAL_MS = 3000;
 
@@ -29,7 +30,8 @@ function usePrefersReducedMotion() {
  * Renders only the background layers — the caller keeps its own scrim,
  * grid overlay and content, so layout/text/buttons are untouched.
  */
-export default function HeroSlideshow({ images }) {
+// `positions`: { [imageUrl]: "X% Y%" } — which part of each photo stays in view
+export default function HeroSlideshow({ images, positions }) {
   const reducedMotion = usePrefersReducedMotion();
   const [active, setActive] = useState(0);
   const key = images.join("|");
@@ -54,7 +56,7 @@ export default function HeroSlideshow({ images }) {
         <div
           key={`${src}-${i}`}
           className={`hero__bg-image hero__bg-slide${i === active ? " is-active" : ""}`}
-          style={{ backgroundImage: `url(${src})` }}
+          style={{ backgroundImage: `url(${src})`, ...backgroundPositionStyle(positions?.[src]) }}
         />
       ))}
     </div>

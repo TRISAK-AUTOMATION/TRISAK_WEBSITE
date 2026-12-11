@@ -141,6 +141,7 @@ export default function History() {
       title: pick(m, "title"),
       body: pick(m, "description"),
       image: m.image_url,
+      imagePosition: m.image_position || null,
       product: m.product_image_url || null,
       archive: m.photo_style === "archive",
       summary: pick(m, "summary"),
@@ -217,6 +218,7 @@ export default function History() {
             processTitle={ac("why_process_title", t("history.whyProcessTitle"))}
             steps={localizeIconList(aboutContent?.why_steps, lang, t("history.whySteps"))}
             bgImage={aboutContent?.why_bg_image}
+            bgPosition={aboutContent?.why_bg_position}
             ctaLabel={t("history.whyCta")}
           />
 

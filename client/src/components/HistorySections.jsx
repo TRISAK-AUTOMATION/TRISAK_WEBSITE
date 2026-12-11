@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { objectPositionStyle } from "../utils/imagePosition.js";
 import { Link } from "react-router-dom";
 import Reveal from "./Reveal.jsx";
 import HomeClosing from "./HomeClosing.jsx";
@@ -147,6 +148,7 @@ export function localizeExpSlides(text, lang, fallback) {
     cta: s.cta_to && tr(s, "cta_label") ? { label: tr(s, "cta_label"), to: s.cta_to } : null,
     brands: !!s.brands,
     image: s.image || "",
+    imagePosition: s.image_position || null,
   }));
 }
 
@@ -200,7 +202,14 @@ export function WorkSection({ label, slides, photos, labels, logos }) {
                 inert={i === index ? undefined : ""}
               >
                 {(s.image || photos.length > 0) && (
-                  <img className="xp__photo" src={s.image || photos[i % photos.length]} alt="" loading="lazy" decoding="async" />
+                  <img
+                    className="xp__photo"
+                    src={s.image || photos[i % photos.length]}
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                    style={s.image ? objectPositionStyle(s.imagePosition) : undefined}
+                  />
                 )}
                 <div className="container xp__copy">
                   <span className="xp__eyebrow">{label}</span>

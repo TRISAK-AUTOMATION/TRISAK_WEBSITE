@@ -1,5 +1,6 @@
 import pool from "../config/db.js";
 import { logActivity } from "../utils/activityLog.js";
+import { cleanPosition, cleanPositionList, cleanPositionMap } from "../utils/imagePosition.js";
 
 // Shared helpers — every page-content table follows the same shape
 // as home_content: one row, plain columns, upsert on save.
@@ -70,6 +71,7 @@ const ABOUT_FIELDS = [
   "why_reasons",
   "why_steps",
   "why_bg_image",
+  "why_bg_position", // migration 070
   // "Our Business Fields" section (migration 062)
   "biz_title_en", "biz_title_th",
   "biz_lede_en", "biz_lede_th",
@@ -100,6 +102,7 @@ export async function updateAboutContent(req, res) {
     body.hero_bg_image = cleanHeroBg(body.hero_bg_image);
     body.intro_image = cleanHeroBg(body.intro_image);
     body.why_bg_image = cleanHeroBg(body.why_bg_image);
+    body.why_bg_position = cleanPosition(body.why_bg_position);
     body.exp_images = cleanImageList(body.exp_images, 12);
     // the single-photo column follows the list, for anything still reading it
     if (body.exp_images) body.exp_image = JSON.parse(body.exp_images)[0];
@@ -125,6 +128,7 @@ const PRODUCTS_PAGE_FIELDS = [
   "hero_sub_en", "hero_sub_th",
   "hero_bg_image",
   "hero_bg_images",
+  "hero_bg_positions", // migration 070: { url: "X% Y%" }
   "brands_eyebrow_en", "brands_eyebrow_th",
   "categories_eyebrow_en", "categories_eyebrow_th",
   "cta_title_en", "cta_title_th",
@@ -154,6 +158,7 @@ export async function updateProductsPageContent(req, res) {
       .slice(0, MAX_HERO_SLIDES);
     body.hero_bg_images = JSON.stringify(images);
     body.hero_bg_image = images[0] || null;
+    body.hero_bg_positions = cleanPositionMap(body.hero_bg_positions, images);
     body.hero_product_image = cleanHeroBg(body.hero_product_image);
     const row = await upsertSingleton("products_page_content", PRODUCTS_PAGE_FIELDS, body);
     logActivity("products_page_updated", "อัปเดตเนื้อหาหน้าสินค้า");
@@ -171,6 +176,7 @@ const CONTACTS_PAGE_FIELDS = [
   "hero_title_en", "hero_title_th",
   "hero_sub_en", "hero_sub_th",
   "hero_bg_image",
+  "hero_bg_position", // migration 070
   "info_eyebrow_en", "info_eyebrow_th",
   "info_title_en", "info_title_th",
   "head_office_label_en", "head_office_label_th",
@@ -204,7 +210,9 @@ export async function getContactsPageContent(req, res) {
 
 export async function updateContactsPageContent(req, res) {
   try {
-    const row = await upsertSingleton("contacts_page_content", CONTACTS_PAGE_FIELDS, req.body || {});
+    const body = { ...(req.body || {}) };
+    body.hero_bg_position = cleanPosition(body.hero_bg_position);
+    const row = await upsertSingleton("contacts_page_content", CONTACTS_PAGE_FIELDS, body);
     logActivity("contacts_page_updated", "อัปเดตเนื้อหาหน้าติดต่อเรา");
     res.json(row);
   } catch (err) {
@@ -248,6 +256,7 @@ const AUTOMATION_SOLUTION_FIELDS = [
   "hero_title_en", "hero_title_th",
   "hero_sub_en", "hero_sub_th",
   "hero_bg_image",
+  "hero_bg_position", // migration 070
   "process_title_en", "process_title_th",
   "process_lede_en", "process_lede_th",
   "process_steps",
@@ -293,6 +302,7 @@ function cleanExpSlides(raw) {
       cta_to: cleanHeroBg(s?.cta_to) || "",
       brands: s?.brands === true,
       image: cleanHeroBg(s?.image) || "",
+      image_position: cleanPosition(s?.image_position) || "",
     }))
     .filter((s) => ["title1", "title2", "tagline", "body"].some((k) => s[`${k}_en`] || s[`${k}_th`]));
   return slides.length ? JSON.stringify(slides) : null;
@@ -344,6 +354,7 @@ export async function updateAutomationSolutionContent(req, res) {
   try {
     const body = { ...(req.body || {}) };
     body.process_steps = cleanProcessSteps(body.process_steps);
+    body.hero_bg_position = cleanPosition(body.hero_bg_position);
     const row = await upsertSingleton("automation_solution_page_content", AUTOMATION_SOLUTION_FIELDS, body);
     logActivity("automation_solution_updated", "อัปเดตเนื้อหาหน้าโซลูชันระบบอัตโนมัติ");
     res.json(row);
@@ -360,8 +371,10 @@ const CAREER_PAGE_FIELDS = [
   "hero_title_en", "hero_title_th",
   "hero_sub_en", "hero_sub_th",
   "hero_bg_image",
+  "hero_bg_position",
   "apply_steps",
   "why_images",
+  "why_image_positions", // migration 070
   "hr_name_en", "hr_name_th",
   "hr_phone", "hr_email", "hr_line_id",
 ];
@@ -389,9 +402,11 @@ export async function updateCareerPageContent(req, res) {
       .slice(0, MAX_APPLY_STEPS);
     body.apply_steps = JSON.stringify(steps);
     body.hero_bg_image = cleanHeroBg(body.hero_bg_image);
+    body.hero_bg_position = cleanPosition(body.hero_bg_position);
     // "Why join" card photos: one per card, in order ("" = no photo)
     const why = Array.isArray(body.why_images) ? body.why_images : [];
     body.why_images = JSON.stringify(why.slice(0, MAX_WHY_IMAGES).map((u) => cleanHeroBg(u) || ""));
+    body.why_image_positions = cleanPositionList(body.why_image_positions, MAX_WHY_IMAGES);
     const row = await upsertSingleton("career_page_content", CAREER_PAGE_FIELDS, body);
     logActivity("career_page_updated", "อัปเดตวิธีการสมัครและข้อมูลติดต่อหน้าร่วมงานกับเรา");
     res.json(row);

@@ -11,6 +11,7 @@ import trisakLogo from "../../assets/logos/trisak.png";
 import faccoLogo from "../../assets/logos/facco.png";
 import htcLogo from "../../assets/logos/htc.png";
 import HeroBgMedia from "../../components/HeroBgMedia.jsx";
+import PhotoPositionField from "../../components/PhotoPositionField.jsx";
 
 /**
  * Admin > Home > Content — laid out exactly like the public Home page
@@ -200,7 +201,7 @@ export default function AdminHomeEditor() {
         <section className={`hero hero--home home-admin__hero ${heroBgImage ? "hero--has-bg" : ""}`}>
           {heroBgImage && (
             <>
-              <HeroBgMedia src={heroBgImage} />
+              <HeroBgMedia src={heroBgImage} position={form.hero_bg_position} />
               <div className="hero__bg-scrim" aria-hidden="true" />
             </>
           )}
@@ -234,7 +235,16 @@ export default function AdminHomeEditor() {
             value={heroBgImage}
             onChange={(url) => {
               setSuccess(false);
-              setForm((f) => ({ ...f, hero_bg_image: url }));
+              setForm((f) => ({ ...f, hero_bg_image: url, hero_bg_position: null }));
+            }}
+          />
+          <PhotoPositionField
+            imageUrl={heroBgImage}
+            value={form.hero_bg_position}
+            aspectRatio={16 / 9}
+            onChange={(pos) => {
+              setSuccess(false);
+              setForm((f) => ({ ...f, hero_bg_position: pos }));
             }}
           />
         </div>

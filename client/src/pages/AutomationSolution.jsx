@@ -7,6 +7,7 @@ import ContactIcon from "../components/contactIcons.jsx";
 import { Icon as StepIcon } from "../components/WhyTrisak.jsx";
 import SectionNav from "../components/SectionNav.jsx";
 import HomeClosing from "../components/HomeClosing.jsx";
+import { objectPositionStyle } from "../utils/imagePosition.js";
 
 // One icon per engineering-process step, in order (same set as History's
 // "How we work").
@@ -120,6 +121,8 @@ export default function AutomationSolution() {
   // the hero photo: the admin's own, else the first solution's photo
   const heroBgImage = heroContent?.hero_bg_image || solutions.find((x) => x.image_url)?.image_url || "";
   const heroIsVideo = /\.mp4($|\?)/i.test(heroBgImage);
+  // the admin's own photo keeps the part they picked (Admin > Automation Solution)
+  const heroPos = heroContent?.hero_bg_image ? objectPositionStyle(heroContent.hero_bg_position) : undefined;
   const values = t("automationSolution.heroValues");
   // the closing card's second button: past work, when a solution has some
   const workSolution = solutions.find((x) => projectCount(x) > 0);
@@ -205,9 +208,9 @@ export default function AutomationSolution() {
         {heroBgImage && (
           <div className="as-hero__media" aria-hidden="true">
             {heroIsVideo ? (
-              <video src={heroBgImage} autoPlay muted loop playsInline />
+              <video src={heroBgImage} autoPlay muted loop playsInline style={heroPos} />
             ) : (
-              <img src={heroBgImage} alt="" fetchpriority="high" decoding="async" />
+              <img src={heroBgImage} alt="" fetchpriority="high" decoding="async" style={heroPos} />
             )}
           </div>
         )}

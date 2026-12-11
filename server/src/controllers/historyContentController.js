@@ -1,5 +1,6 @@
 import pool from "../config/db.js";
 import { logActivity } from "../utils/activityLog.js";
+import { cleanPosition } from "../utils/imagePosition.js";
 import { reorderRow, parseDirection } from "./adminController.js";
 
 /**
@@ -224,6 +225,7 @@ export const timelineAdmin = makeHandlers({
     { key: "descriptionEn", col: "description_en", label: "the description (English)", max: 5000 },
     { key: "descriptionTh", col: "description_th", label: "the description (Thai)", max: 5000 },
     { key: "imageUrl", col: "image_url", label: "the image URL", max: MAX_URL },
+    { key: "imagePosition", col: "image_position", label: "the image position", max: 20 },
     { key: "productImageUrl", col: "product_image_url", label: "the product image URL", max: MAX_URL },
     { key: "photoStyle", col: "photo_style", label: "the photo style", max: 20 },
     { key: "summaryEn", col: "summary_en", label: "the short line (English)", max: 300 },
@@ -234,6 +236,7 @@ export const timelineAdmin = makeHandlers({
   // only the known photo styles are kept
   beforeSave: (values) => {
     if (values.photo_style && values.photo_style !== "archive") values.photo_style = null;
+    values.image_position = cleanPosition(values.image_position);
   },
 });
 
@@ -341,7 +344,7 @@ export async function getHistoryContent(req, res) {
     const [timeline, stats, org] = await Promise.all([
       pool.query(
         `SELECT id, year_en, year_th, title_en, title_th, description_en, description_th, image_url,
-                product_image_url, photo_style, summary_en, summary_th, product_tags_en, product_tags_th
+                image_position, product_image_url, photo_style, summary_en, summary_th, product_tags_en, product_tags_th
          FROM history_timeline WHERE is_active ORDER BY sort_order, id`
       ),
       pool.query(

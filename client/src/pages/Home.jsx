@@ -140,7 +140,7 @@ export default function Home() {
       <section className={`hero hero--home hero--parallax ${heroBgImage ? "hero--has-bg" : ""}`}>
         {heroBgImage && (
           <>
-            <HeroBgMedia src={heroBgImage} />
+            <HeroBgMedia src={heroBgImage} position={homeContent?.hero_bg_position} />
             <div className="hero__bg-scrim" aria-hidden="true" />
           </>
         )}
