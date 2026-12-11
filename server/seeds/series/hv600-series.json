@@ -1,0 +1,411 @@
+{
+  "name": "HV600 Series",
+  "slug": "hv600-series",
+  "tagline": "Variable frequency drive for HVAC fan and pump applications in building automation, with built-in BACnet and other HVAC protocols, 3 to 250 HP.",
+  "tagline_th": "อินเวอร์เตอร์สำหรับพัดลมและปั๊มในระบบ HVAC ของอาคาร มี BACnet และโปรโตคอล HVAC อื่นในตัว พิกัด 3 ถึง 250 HP",
+  "description": "HV600 is a variable frequency drive designed for HVAC fan and pump applications in building automation, to minimize energy costs and maximize occupant comfort. It covers three-phase 208 VAC (3 to 100 HP, 2.2 to 75 kW) and 480 VAC (3 to 250 HP, 2.2 to 186 kW) supplies, in IP20/UL Type 1, IP55/UL Type 12 (with and without switch) and IP20/Protected Chassis versions, with an overload capacity of 110% for 60 seconds. It runs induction, permanent magnet and synchronous reluctance motors with output frequency up to 400 Hz. BACnet MS/TP, Siemens APOGEE FLN P1, Johnson Controls Metasys N2 and Modbus RTU are built in, and LonWorks, EtherNet/IP and Modbus TCP/IP are optional. A Hand-Off-Auto LCD keypad with LED status ring, enhanced pump control, Emergency Override, a built-in EMC filter and DC bus choke, and Safe Torque Off are standard. The drive can be programmed by USB from a PC or mobile device even without main power.",
+  "description_th": "HV600 คืออินเวอร์เตอร์ที่ออกแบบมาสำหรับพัดลมและปั๊มในระบบ HVAC ของอาคาร ช่วยลดค่าพลังงานและเพิ่มความสบายของผู้ใช้อาคาร รองรับไฟ 3 เฟส 208 VAC (3 ถึง 100 HP, 2.2 ถึง 75 kW) และ 480 VAC (3 ถึง 250 HP, 2.2 ถึง 186 kW) มีให้เลือกแบบ IP20/UL Type 1, IP55/UL Type 12 (มีและไม่มีสวิตช์) และ IP20/Protected Chassis รับโหลดเกินได้ 110% นาน 60 วินาที ขับได้ทั้งมอเตอร์เหนี่ยวนำ มอเตอร์แม่เหล็กถาวร และมอเตอร์ synchronous reluctance ความถี่เอาต์พุตสูงสุด 400 Hz มี BACnet MS/TP, Siemens APOGEE FLN P1, Johnson Controls Metasys N2 และ Modbus RTU ในตัว และเพิ่ม LonWorks, EtherNet/IP และ Modbus TCP/IP ได้เป็นอุปกรณ์เสริม มาตรฐานมาพร้อมคีย์แพด LCD แบบ Hand-Off-Auto และวงไฟ LED แสดงสถานะ ฟังก์ชันควบคุมปั๊มขั้นสูง Emergency Override ฟิลเตอร์ EMC และโช้ก DC bus ในตัว และ Safe Torque Off ตั้งค่าผ่าน USB จาก PC หรือมือถือได้แม้ไม่มีไฟหลัก",
+  "key_specs": [
+    {
+      "value": "3 to 250 HP (2.2 to 186 kW)",
+      "label_en": "Rated motor output",
+      "label_th": "พิกัดมอเตอร์"
+    },
+    {
+      "value": "3-phase 208 VAC / 3-phase 480 VAC",
+      "label_en": "Power supply",
+      "label_th": "แหล่งจ่ายไฟ"
+    },
+    {
+      "value": "IP20/UL Type 1, IP55/UL Type 12, IP20/Protected Chassis",
+      "label_en": "Enclosure",
+      "label_th": "ประเภทตัวถัง"
+    },
+    {
+      "value": "BACnet MS/TP, APOGEE FLN P1, Metasys N2, Modbus RTU (built in)",
+      "label_en": "Communications",
+      "label_th": "การสื่อสาร"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Designed for building automation",
+      "title_th": "ออกแบบมาสำหรับระบบอัตโนมัติในอาคาร",
+      "body_en": "Popular HVAC protocols are built in: BACnet MS/TP, Siemens APOGEE FLN P1, Johnson Controls Metasys N2 and Modbus RTU, with LonWorks, EtherNet/IP and Modbus TCP/IP as options. Emergency Override keeps occupants safe in fire events, and a real-time clock supports scheduled functions.",
+      "body_th": "มีโปรโตคอล HVAC ยอดนิยมในตัว ได้แก่ BACnet MS/TP, Siemens APOGEE FLN P1, Johnson Controls Metasys N2 และ Modbus RTU และเพิ่ม LonWorks, EtherNet/IP และ Modbus TCP/IP ได้เป็นอุปกรณ์เสริม ฟังก์ชัน Emergency Override ช่วยความปลอดภัยของผู้ใช้อาคารเมื่อเกิดเพลิงไหม้ และมีนาฬิกาเวลาจริงสำหรับการทำงานตามตารางเวลา"
+    },
+    {
+      "image": "",
+      "title_en": "Enhanced pump control",
+      "title_th": "ควบคุมปั๊มขั้นสูง",
+      "body_en": "Intelligent pump control handles single failure-proof booster pump control, with built-in deadhead protection, loss of prime detection and other pump system protection features. Application presets cover fans, cooling tower fans and pumps, with or without PI control.",
+      "body_th": "ระบบควบคุมปั๊มอัจฉริยะรองรับการควบคุมปั๊มเพิ่มแรงดันแบบทนต่อความผิดพลาดจุดเดียว มีการป้องกัน deadhead ตรวจจับการสูญเสียน้ำล่อปั๊ม (loss of prime) และฟังก์ชันป้องกันระบบปั๊มอื่น ๆ ในตัว พร้อมค่าตั้งสำเร็จรูปสำหรับพัดลม พัดลมคูลลิ่งทาวเวอร์ และปั๊ม ทั้งแบบมีและไม่มีการควบคุม PI"
+    },
+    {
+      "image": "",
+      "title_en": "Mount without an extra enclosure",
+      "title_th": "ติดตั้งได้โดยไม่ต้องมีตู้เพิ่ม",
+      "body_en": "IP20/UL Type 1 and IP55/UL Type 12 versions can be mounted without an expensive additional enclosure, for indoor and outdoor use, and are plenum rated (excluding models with switch). Most models mount side by side with bottom entry wiring, and ratings up to 50°C ambient extend to 60°C with current derating.",
+      "body_th": "รุ่น IP20/UL Type 1 และ IP55/UL Type 12 ติดตั้งได้โดยไม่ต้องใช้ตู้เพิ่มที่มีราคาแพง ใช้ได้ทั้งภายในและภายนอกอาคาร และผ่านพิกัด plenum (ยกเว้นรุ่นที่มีสวิตช์) รุ่นส่วนใหญ่ติดตั้งชิดกันได้พร้อมเดินสายเข้าด้านล่าง ใช้งานที่อุณหภูมิแวดล้อมได้ถึง 50°C และถึง 60°C เมื่อลดพิกัดกระแส"
+    },
+    {
+      "image": "",
+      "title_en": "Simple keypad and status ring",
+      "title_th": "คีย์แพดใช้ง่ายพร้อมวงไฟแสดงสถานะ",
+      "body_en": "A Hand-Off-Auto keypad with high-contrast LCD and full-text descriptions, shortcut and function keys, automatic parameter backup and copy, and a micro SD slot for data logging. The LED status ring shows at a glance that the drive is ready and operating.",
+      "body_th": "คีย์แพดแบบ Hand-Off-Auto จอ LCD คอนทราสต์สูงแสดงคำอธิบายเต็มข้อความ มีปุ่มลัดและปุ่มฟังก์ชัน สำรองและคัดลอกพารามิเตอร์อัตโนมัติ และช่อง micro SD สำหรับบันทึกข้อมูล วงไฟ LED แสดงสถานะช่วยให้รู้ได้ทันทีว่าอินเวอร์เตอร์พร้อมและกำลังทำงาน"
+    },
+    {
+      "image": "",
+      "title_en": "Program without main power",
+      "title_th": "ตั้งค่าได้โดยไม่ต้องมีไฟหลัก",
+      "body_en": "Connect a PC with DriveWizard HVAC or a mobile device with the free DriveWizard Mobile app through the built-in USB port to program the drive, even in its packaging without three-phase power. An optional Bluetooth keypad and the Yaskawa Drive Cloud make backup and restore of settings simple.",
+      "body_th": "ต่อ PC ที่ใช้ DriveWizard HVAC หรือมือถือที่ใช้แอป DriveWizard Mobile (ฟรี) ผ่านพอร์ต USB ในตัวเพื่อตั้งค่าอินเวอร์เตอร์ได้ แม้ยังอยู่ในกล่องและไม่ได้ต่อไฟ 3 เฟส คีย์แพด Bluetooth (เสริม) และ Yaskawa Drive Cloud ช่วยให้สำรองและเรียกคืนค่าตั้งได้ง่าย"
+    },
+    {
+      "image": "",
+      "title_en": "Built for reliable operation",
+      "title_th": "ออกแบบเพื่อการทำงานที่เชื่อถือได้",
+      "body_en": "Built-in line impedance (5% split DC bus choke) for harmonic reduction, an on-board EMC/RFI filter and conformal coated circuit boards come standard. A customer-supplied 24 VDC input keeps network communication running during loss of main power, and Safe Torque Off is SIL3 (IEC 62061) and PLe rated.",
+      "body_th": "มาตรฐานมาพร้อมอิมพีแดนซ์ไลน์ในตัว (โช้ก DC bus แบบแยก 5%) เพื่อลดฮาร์มอนิก ฟิลเตอร์ EMC/RFI บนบอร์ด และแผงวงจรเคลือบ conformal coating อินพุตไฟ 24 VDC จากภายนอกช่วยให้การสื่อสารบนเครือข่ายยังทำงานเมื่อไฟหลักดับ และมี Safe Torque Off ระดับ SIL3 (IEC 62061) และ PLe"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Ratings",
+      "title_th": "พิกัด",
+      "rows": [
+        {
+          "value": "3 to 100 HP (2.2 to 75 kW), 10.6 to 273 A",
+          "label_en": "208 VAC class three-phase",
+          "label_th": "208 VAC 3 เฟส"
+        },
+        {
+          "value": "3 to 250 HP (2.2 to 186 kW), 4.8 to 302 A",
+          "label_en": "480 VAC class three-phase",
+          "label_th": "480 VAC 3 เฟส"
+        },
+        {
+          "value": "208 VAC: 3 to 60 HP; 480 VAC: 3 to 125 HP",
+          "label_en": "IP55/UL Type 12 range",
+          "label_th": "ช่วงพิกัดรุ่น IP55/UL Type 12"
+        },
+        {
+          "value": "Three-phase 200 to 240 VAC, 380 to 480 VAC, +10%/-15%, 50/60 Hz ±5%",
+          "label_en": "Input voltage",
+          "label_th": "แรงดันไฟเข้า"
+        },
+        {
+          "value": "110% for 60 s, 140% for 2 s, 175% instantaneous",
+          "label_en": "Overload capacity",
+          "label_th": "พิกัดโหลดเกิน"
+        },
+        {
+          "value": "0 to 400 Hz",
+          "label_en": "Output frequency",
+          "label_th": "ความถี่เอาต์พุต"
+        },
+        {
+          "value": "EMC filter built in (IEC 61800-3 restricted distribution, first environment); 5% split choke in both positive and negative DC bus legs",
+          "label_en": "EMC and harmonics",
+          "label_th": "EMC และฮาร์มอนิก"
+        }
+      ]
+    },
+    {
+      "title_en": "Control",
+      "title_th": "การควบคุม",
+      "rows": [
+        {
+          "value": "Open loop V/f, open loop vector (PM motors only)",
+          "label_en": "Control method",
+          "label_th": "วิธีควบคุม"
+        },
+        {
+          "value": "Induction, permanent magnet, synchronous reluctance",
+          "label_en": "Motor types",
+          "label_th": "ชนิดมอเตอร์"
+        },
+        {
+          "value": "Fan, fan with PI control, return fan with PI control, cooling tower fan (with or without PI control), pump, pump with PI control",
+          "label_en": "Application presets",
+          "label_th": "ค่าตั้งสำเร็จรูปตามงาน"
+        },
+        {
+          "value": "Booster pump control, deadhead protection, loss of prime detection, Emergency Override, timer controls, real-time clock",
+          "label_en": "Functions",
+          "label_th": "ฟังก์ชัน"
+        },
+        {
+          "value": "LCD keypad with Hand-Off-Auto and status ring; Bluetooth keypad optional (JVOP-KPLCD04ABB)",
+          "label_en": "Interface",
+          "label_th": "อินเทอร์เฟซ"
+        },
+        {
+          "value": "DriveWorksEZ (built in)",
+          "label_en": "Function block programming",
+          "label_th": "การเขียนโปรแกรมแบบบล็อกฟังก์ชัน"
+        }
+      ]
+    },
+    {
+      "title_en": "I/O and communication",
+      "title_th": "I/O และการสื่อสาร",
+      "rows": [
+        {
+          "value": "7 programmable digital inputs (24 VDC); 2 programmable analog inputs (0 to +10 VDC, 0-20 mA, 4-20 mA)",
+          "label_en": "Inputs",
+          "label_th": "อินพุต"
+        },
+        {
+          "value": "2 functional safety inputs",
+          "label_en": "Safe disable inputs",
+          "label_th": "อินพุตความปลอดภัย"
+        },
+        {
+          "value": "1 fault relay (Form C); 3 programmable relay outputs (Form A); 2 programmable analog outputs (0 to +10 VDC, 0-20 mA, 4-20 mA)",
+          "label_en": "Outputs",
+          "label_th": "เอาต์พุต"
+        },
+        {
+          "value": "External 24 VDC supply input keeps communication without main power; 150 mA output for customer use",
+          "label_en": "24 VDC power",
+          "label_th": "ไฟ 24 VDC"
+        },
+        {
+          "value": "BACnet MS/TP, Siemens APOGEE FLN P1, Johnson Controls Metasys N2, Modbus RTU",
+          "label_en": "Communication (built in)",
+          "label_th": "การสื่อสาร (ในตัว)"
+        },
+        {
+          "value": "LonWorks, EtherNet/IP, Modbus TCP/IP",
+          "label_en": "Communication options",
+          "label_th": "การสื่อสาร (เสริม)"
+        },
+        {
+          "value": "DriveWizard HVAC, DriveWizard Mobile, Programming Simulator, Energy Savings Predictor, Harmonics Estimator, DriveWorksEZ",
+          "label_en": "Software support tools",
+          "label_th": "ซอฟต์แวร์สนับสนุน"
+        }
+      ]
+    },
+    {
+      "title_en": "Protection and environment",
+      "title_th": "การป้องกันและสภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "IP20/UL Type 1, IP55/UL Type 12, IP55/UL Type 12 with switch, IP20/Protected Chassis",
+          "label_en": "Protective design",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "-10°C to +50°C, up to 60°C with derating",
+          "label_en": "Ambient operating temperature",
+          "label_th": "อุณหภูมิใช้งาน"
+        },
+        {
+          "value": "-20°C to +70°C",
+          "label_en": "Storage temperature",
+          "label_th": "อุณหภูมิเก็บรักษา"
+        },
+        {
+          "value": "95% RH, non-condensing",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "1,000 m, up to 4,000 m with derating",
+          "label_en": "Altitude",
+          "label_th": "ความสูงจากระดับน้ำทะเล"
+        },
+        {
+          "value": "Class 3C2 and 3S2 (IP20/UL Type 1); Class 3C2 and 3S3 (IP55/UL Type 12)",
+          "label_en": "Environmental class",
+          "label_th": "ระดับสภาพแวดล้อม"
+        },
+        {
+          "value": "IP20/UL Type 1 and IP55/UL Type 12 plenum rated (excluding models with switch)",
+          "label_en": "Plenum rating",
+          "label_th": "พิกัด plenum"
+        },
+        {
+          "value": "Safe Torque Off, SIL3 according to IEC 62061, PLe according to ISO 13849-1",
+          "label_en": "Functional safety",
+          "label_th": "ความปลอดภัยเชิงฟังก์ชัน"
+        },
+        {
+          "value": "UL, cUL, CE, RoHS 2, WEEE, TÜV SÜD",
+          "label_en": "Certifications",
+          "label_th": "การรับรอง"
+        },
+        {
+          "value": "CBC, IBC, ASCE 7, ICC-ES 156; HCAI (Special Seismic Certification Pre-approval OSP-0687)",
+          "label_en": "Seismic certification",
+          "label_th": "การรับรองแผ่นดินไหว"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Supply and return fans",
+      "title_th": "พัดลมจ่ายลมและลมกลับ"
+    },
+    {
+      "image": "",
+      "title_en": "Fan arrays",
+      "title_th": "ชุดพัดลมแบบอาร์เรย์"
+    },
+    {
+      "image": "",
+      "title_en": "Cooling tower fans",
+      "title_th": "พัดลมคูลลิ่งทาวเวอร์"
+    },
+    {
+      "image": "",
+      "title_en": "Condensing fans",
+      "title_th": "พัดลมคอนเดนเซอร์"
+    },
+    {
+      "image": "",
+      "title_en": "Chilled water pumps",
+      "title_th": "ปั๊มน้ำเย็น"
+    },
+    {
+      "image": "",
+      "title_en": "Condenser water pumps",
+      "title_th": "ปั๊มน้ำคอนเดนเซอร์"
+    },
+    {
+      "image": "",
+      "title_en": "Booster pumps",
+      "title_th": "ปั๊มเพิ่มแรงดัน"
+    },
+    {
+      "image": "",
+      "title_en": "Chiller compressors",
+      "title_th": "คอมเพรสเซอร์ชิลเลอร์"
+    }
+  ],
+  "catalog_url": "https://www.yaskawa.com/delegate/getAttachment?documentId=BL.HV600.01&cmd=documents&openNewTab=true&documentName=BL.HV600.01.pdf",
+  "model_prefixes": "",
+  "sources": [
+    {
+      "label": "HV600 HVAC Drives for Fan and Pump Applications brochure (BL.HV600.01, 10/29/2025), p.2-13, 16-23",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=BL.HV600.01&cmd=documents&openNewTab=true&documentName=BL.HV600.01.pdf"
+    },
+    {
+      "label": "HV600 datasheet (DT.HV600.01, 10/29/2025), p.1-2",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=DT.HV600.01&cmd=documents&openNewTab=true&documentName=DT.HV600.01.pdf"
+    },
+    {
+      "label": "HV600 flyer (FL.HV600.01, 10/29/2025), p.1-2",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=FL.HV600.01&cmd=documents&openNewTab=true&documentName=FL.HV600.01.pdf"
+    },
+    {
+      "label": "Yaskawa America HV600 Drive product page",
+      "url": "https://www.yaskawa.com/products/drives/hvac-drives/fan-pump-drives/hv600-drive"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "family_name": "HV600 Series is correct: brochure catalog code designation lists Product Series 'HV600 Series' (HV60U...). Brochure title 'HV600 HVAC Drives for Fan and Pump Applications'; Yaskawa America product page 'HV600 Drive'.",
+    "discontinued": "No legacy or discontinued statement found on the Yaskawa America product page or in documents dated 10/29/2025. is_legacy false. is_new false (no 'new' statement in the documents).",
+    "source_files": [
+      {
+        "file": "BL.HV600.01.pdf",
+        "revision": "BL.HV600.01, 10/29/2025, 2,860,734 bytes",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=BL.HV600.01&cmd=documents&openNewTab=true&documentName=BL.HV600.01.pdf",
+        "pages_used": "2-3 (overview, enclosure types), 4-5 (applications, energy savings), 6-7 (design, application presets, HP/kW ranges), 8-9 (motor control, plenum, side-by-side, I/O, pump control, keypad), 10-13 (DriveWizard HVAC/Mobile, software tools, DriveWorksEZ), 16-17 (product portfolio ranges), 18-21 (catalog code, models and ratings), 22-23 (specifications, connection diagram)"
+      },
+      {
+        "file": "DT.HV600.01.pdf",
+        "revision": "DT.HV600.01, 10/29/2025, 414,187 bytes",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=DT.HV600.01&cmd=documents&openNewTab=true&documentName=DT.HV600.01.pdf",
+        "pages_used": "1 (overview, ratings, dimensions), 2 (specifications)"
+      },
+      {
+        "file": "FL.HV600.01.pdf",
+        "revision": "FL.HV600.01, 10/29/2025, 1,652,401 bytes",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=FL.HV600.01&cmd=documents&openNewTab=true&documentName=FL.HV600.01.pdf",
+        "pages_used": "1-2 (keypad features, power range per enclosure, USB programming)"
+      },
+      {
+        "file": "hv600-drive product page (HTML)",
+        "revision": "fetched 2026-12-11",
+        "url": "https://www.yaskawa.com/products/drives/hvac-drives/fan-pump-drives/hv600-drive",
+        "pages_used": "family name, category, document links, legacy status"
+      }
+    ],
+    "doc_conflicts": [
+      "Selection guide SL.HV600.01 does not exist (URL returns an HTML page, not a PDF). The suggested product page URL .../industrial-ac-drives/hvac-drives/hv600-drive returns 404; the live page is .../hvac-drives/fan-pump-drives/hv600-drive.",
+      "Flyer gives IP20/UL Type 1 range as 208 VAC 3 to 100 HP and 480 VAC 3 to 250 HP, but the brochure IP20/UL Type 1 ratings table ends at 60 HP (208 V, model 2169) and 125 HP (480 V, model 4156); the larger ratings (208 V 2211/2273 = 75/100 HP, 480 V 4180/4240/4302) are IP20/Protected Chassis only. The page uses the overall series range per voltage class.",
+      "Specification table text says 'PLe according to ISO 1384' (truncated in both brochure and datasheet); written as ISO 13849-1, the standard PLe is defined in.",
+      "Specification text spells 'ASCe7' and 'Cerification'; written as ASCE 7 and Certification.",
+      "Brochure p.7 lists cooling tower fan presets 'Cooling Tower Fan' and 'Cooling Tower Fan with PI Control'; combined in one phrase on the page.",
+      "Rated output current upper ends (273 A at 208 V, 302 A at 480 V) are taken from the IP20/Protected Chassis model codes 2273 and 4302; the brochure chassis table text extraction is scrambled so the exact amps per chassis model were not read reliably."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (no applications paragraph; application list put in application_items)",
+      "highlights[].image / application_items[].image",
+      "model_prefixes (left empty by instruction; see variants)",
+      "Carrier frequency, frequency accuracy/resolution, accel/decel time, speed control range (in technical manual only, not downloaded)",
+      "Weight/dimensions not put on page (per-frame table only)"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "Variable frequency drive for HVAC fan and pump applications in building automation, with built-in BACnet and other HVAC protocols, 3 to 250 HP.",
+        "why": "Built from datasheet p.1 intro, specifications and brochure HP range."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from datasheet p.1-2, brochure p.6-9, 22-23 and flyer."
+      },
+      {
+        "field": "highlights",
+        "text": "All 6 titles and bodies",
+        "why": "Condensed from brochure p.6-11 and flyer; titles chosen by editor."
+      },
+      {
+        "field": "key_specs 'Rated motor output'",
+        "text": "3 to 250 HP (2.2 to 186 kW)",
+        "why": "Smallest and largest rating of both voltage classes from brochure p.7 (208 VAC 3-100 HP, 480 VAC 3-250 HP)."
+      },
+      {
+        "field": "spec_groups 'Ratings' current ranges",
+        "text": "10.6 to 273 A; 4.8 to 302 A",
+        "why": "Lowest current from brochure ratings tables; highest from model codes 2273 and 4302 (model code number = rated output current)."
+      },
+      {
+        "field": "spec_groups 'Control' Functions",
+        "text": "Booster pump control, deadhead protection, ...",
+        "why": "Collected from brochure p.6-9 feature lists."
+      },
+      {
+        "field": "spec_groups 'Protection and environment' Plenum rating",
+        "text": "excluding models with switch",
+        "why": "From brochure p.8 footnote; specification table itself only says 'plenum rated'."
+      },
+      {
+        "field": "application_items",
+        "text": "8 items",
+        "why": "Selected from brochure p.4 application list (booster pumps, condensing fans, chiller compressors, cooling tower fans, chilled water pumps, fan arrays, condenser water pumps, supply and return fans)."
+      }
+    ],
+    "needs_manual_download": [],
+    "variants": {
+      "model_code_pattern": "HV60{region}{voltage}{current}{enclosure}{EMC filter}{environment}. Region: U = Americas. Voltage: 2 = 208 VAC three-phase (2011-2273), 4 = 480 VAC three-phase (4005-4302). Enclosure: F = IP20/UL Type 1, V = IP55/UL Type 12, T = IP55/UL Type 12 with switch, B = IP20/Protected Chassis. EMC filter: C = built-in EMC filter for C2. Environment: A = standard. Examples: HV60U4005CFA, HV60U2011CVA, HV60U4180CBA.",
+      "prefix_note": "model_prefixes left empty by instruction. Candidate would be 'HV60U' / 'HV60' prefix, to be confirmed against product data.",
+      "other_prefixes_used_in_system": "Bluetooth keypad JVOP-KPLCD04ABB (ordered separately); not part of this series. Narrow/Enclosed electronic bypass and configured packages, and HV600 Redundant Package, are separate products on the product page and not included here.",
+      "category_note": "Yaskawa America lists HV600 under Drives > HVAC Drives > Fan & Pump Drives."
+    }
+  }
+}
