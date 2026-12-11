@@ -11662,3 +11662,165 @@ button.home-closing__btn {
     radial-gradient(ellipse 60% 60% at 50% 60%, rgba(70, 120, 255, 0.35), transparent 70%),
     linear-gradient(135deg, #081a5e 0%, #040c33 100%);
 }
+
+/* Home hero milestones: a frosted card so the numbers stand out from the
+   busy photo; bolder navy numbers, darker labels, a blue rule on top. */
+.hero--home .hero-stats {
+  position: relative;
+  max-width: 680px;
+  padding: 22px 26px 24px;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-top: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 24px 48px -30px rgba(11, 27, 63, 0.5);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  overflow: hidden;
+}
+.hero--home .hero-stats::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent-signal), #3d7bff);
+}
+.hero--home .hero-stats__label {
+  margin-bottom: 14px;
+  font-weight: 700;
+  color: var(--accent-signal);
+}
+.hero--home .hero-stats__num {
+  font-weight: 800;
+  color: var(--accent-signal);
+  font-variant-numeric: tabular-nums;
+}
+.hero--home .hero-stats__name {
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--text);
+}
+.hero--home .hero-stats__cell + .hero-stats__cell {
+  border-left-color: var(--line);
+}
+@media (max-width: 560px) {
+  .hero--home .hero-stats {
+    padding: 18px 12px 20px;
+  }
+  .hero--home .hero-stats__name {
+    font-size: 11.5px;
+  }
+}
+
+/* Home "TRISAK GROUP" band: the same flat off-white as the sections below
+   (brands #f5f8fe, solutions #f6f8fc) instead of graph paper, opening on
+   the pale blue of the hero's bottom edge; one soft glow behind the card. */
+.group-banner {
+  background:
+    radial-gradient(ellipse 45% 55% at 78% 40%, rgba(26, 79, 224, 0.07), transparent 70%),
+    linear-gradient(180deg, #eef3fc 0%, #f5f8fe clamp(200px, 30vh, 320px), #f5f8fe 100%);
+}
+
+/* TRISAK GROUP band, less empty:
+   - tighter gap from the slide dots to the brands heading
+   - the full-width rule becomes a short blue lead fading into a hairline,
+     so the band and the brands read as one story
+   - datasheet-style outline drawings in the side margins (servo drive left,
+     servo motor right), the same language as the brands and solutions
+     sections; hidden where there's no margin. The band and the brands share
+     one colour, so the old white sweep (::after) is no longer needed. */
+.group-banner__next {
+  margin-top: clamp(28px, 3.5vw, 44px);
+}
+.brands-head {
+  padding-top: clamp(22px, 2.6vw, 30px);
+  border-top: 0;
+  background:
+    linear-gradient(var(--accent-signal), var(--accent-signal)) 0 0 / 56px 2px no-repeat,
+    linear-gradient(90deg, rgba(11, 26, 92, 0.16), rgba(11, 26, 92, 0) 70%) 0 0 / 100% 1px no-repeat;
+}
+.group-banner::before,
+.group-banner::after {
+  display: block;
+  content: "";
+  position: absolute;
+  top: clamp(64px, 8vw, 112px);
+  bottom: auto;
+  left: auto;
+  right: auto;
+  z-index: -1;
+  width: 220px;
+  height: 420px;
+  transform: none;
+  filter: none;
+  background: no-repeat 0 0 / 220px 420px;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 78%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 78%, transparent 100%);
+  pointer-events: none;
+}
+.group-banner::before {
+  left: calc(50% - var(--page-max) / 2 + var(--gutter) - 270px);
+  background-image: url("../assets/patterns/servo-drive-drawing.svg");
+}
+.group-banner::after {
+  right: calc(50% - var(--page-max) / 2 + var(--gutter) - 270px);
+  background-image: url("../assets/patterns/servo-motor-drawing.svg");
+}
+@media (max-width: 1279px) {
+  .group-banner::before,
+  .group-banner::after {
+    display: none;
+  }
+}
+
+/* History "Today" -> "Our Business Fields": one continuous background.
+   The fields band used to start with a corner glow and a graph-paper grid,
+   which showed as a hard-edged block under the statistics. Now it carries
+   on from the white end of "Today" into the same flat off-white as the
+   Home page (#f5f8fe), and the gap between the two is about half. */
+.bf {
+  padding-top: clamp(28px, 3.5vw, 52px);
+  background: linear-gradient(180deg, #ffffff 0%, #f5f8fe clamp(240px, 30vh, 360px), #f5f8fe 100%);
+}
+.bf::before {
+  display: none;
+}
+.today {
+  padding-bottom: clamp(36px, 4.5vw, 60px);
+}
+/* the same datasheet-style margin drawings as the Home page: a PLC on the
+   left, an HMI panel on the right, beside the fields' head; hidden where
+   there's no margin */
+.bf::before,
+.bf::after {
+  display: block;
+  content: "";
+  position: absolute;
+  inset: auto;
+  top: clamp(20px, 3vw, 48px);
+  z-index: -1;
+  width: 220px;
+  height: 420px;
+  background: no-repeat 0 0 / 220px 420px;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 78%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 78%, transparent 100%);
+  -webkit-mask-composite: source-over;
+  mask-composite: add;
+  pointer-events: none;
+}
+.bf::before {
+  left: calc(50% - var(--page-max) / 2 + var(--gutter) - 270px);
+  background-image: url("../assets/patterns/plc-rack-drawing.svg");
+}
+.bf::after {
+  right: calc(50% - var(--page-max) / 2 + var(--gutter) - 270px);
+  background-image: url("../assets/patterns/hmi-panel-drawing.svg");
+}
+@media (max-width: 1279px) {
+  .bf::before,
+  .bf::after {
+    display: none;
+  }
+}

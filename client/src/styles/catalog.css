@@ -3408,3 +3408,88 @@ a.products-finder__name:hover {
 .hero-brand__brands {
   min-height: clamp(1.54rem, 2.2vw, 2.04rem); /* the numbers' line box */
 }
+
+/* =========================================================
+   Products hero: brands + figures stay under the copy (left column)
+   so the slideshow's product photo on the right is never covered,
+   whatever photo the admin picks. On a photo, a frosted card keeps
+   the logos and numbers readable over the busy background.
+   ========================================================= */
+.hero--products .hero__meta {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--accent-signal);
+}
+.products-hero__stats {
+  justify-self: start;
+  width: fit-content;
+  max-width: min(100%, 760px);
+  justify-content: flex-start;
+  align-items: center;
+  gap: 16px 0;
+  padding-top: 0;
+  border-top: 0;
+}
+.products-hero__brands,
+.hero-brand__brands.products-hero__brands {
+  min-height: 0;
+}
+.products-hero__figures {
+  gap: 12px 30px;
+}
+.products-hero__figures div {
+  min-width: 0;
+}
+/* logos | figures: a thin rule between the two groups */
+.products-hero__brands + .products-hero__figures {
+  padding-left: 30px;
+  margin-left: 30px;
+  border-left: 1px solid var(--line-strong);
+}
+.hero--has-bg .products-hero__stats {
+  padding: 16px 24px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 14px;
+  box-shadow: 0 18px 40px -28px rgba(11, 27, 63, 0.45);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+.hero--products .products-hero__figures dt {
+  color: var(--text);
+  font-size: 13px;
+}
+@media (max-width: 760px) {
+  .products-hero__stats {
+    width: 100%;
+  }
+  .products-hero__brands + .products-hero__figures {
+    padding: 14px 0 0;
+    margin: 0;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    width: 100%;
+  }
+  .hero--has-bg .products-hero__stats {
+    padding: 14px 16px;
+  }
+}
+@media (min-width: 761px) {
+  .hero--products .products-hero__brands {
+    gap: 14px 26px;
+  }
+  .products-hero__figures {
+    gap: 12px 26px;
+  }
+  .products-hero__brands + .products-hero__figures {
+    padding-left: 26px;
+    margin-left: 26px;
+  }
+  .hero--has-bg .products-hero__stats {
+    padding: 14px 22px;
+  }
+}
+.hero--products .hero__meta {
+  font-size: 14px;
+}

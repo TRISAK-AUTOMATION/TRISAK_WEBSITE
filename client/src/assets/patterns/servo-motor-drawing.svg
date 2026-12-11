@@ -1,0 +1,36 @@
+<!-- Servo motor outline drawing (datasheet style, side view, shaft down), faint decoration: Home TRISAK GROUP band, right margin -->
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="420" viewBox="0 0 220 420" fill="none" stroke="#0d2997" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9">
+<g opacity="0.24">
+<!-- centre line -->
+<path class="cl" d="M110 14V352"/>
+<!-- encoder cover -->
+<rect x="80" y="30" width="60" height="44" rx="6"/>
+<!-- connector -->
+<rect x="140" y="44" width="18" height="20" rx="2"/>
+<path class="thin" d="M158 50h8M158 58h8"/>
+<!-- body -->
+<rect x="72" y="74" width="76" height="170" rx="2"/>
+<path class="thin" d="M72 96H148M72 222H148"/>
+<path class="thin" d="M80 104V214M140 104V214"/>
+<!-- flange -->
+<rect x="60" y="244" width="100" height="14" rx="1"/>
+<circle cx="70" cy="251" r="2.5"/><circle cx="150" cy="251" r="2.5"/>
+<!-- spigot + shaft -->
+<rect x="88" y="258" width="44" height="6"/>
+<rect x="102" y="264" width="16" height="58" rx="1"/>
+<path class="thin" d="M102 300H118M106 278V316"/>
+<!-- dimensions -->
+<path class="thin" d="M68 30H40M56 244H40"/>
+<path class="thin" d="M46 30V244M43 33l6 -6M43 247l6 -6"/>
+<text transform="translate(41 152) rotate(-90)">LL</text>
+<path class="thin" d="M60 262V340M160 262V340"/>
+<path class="thin" d="M60 334H160M57 337l6 -6M157 337l6 -6"/>
+<text x="102" y="348">□80</text>
+<!-- callouts -->
+<path class="thin" d="M140 50L170 34H198"/><text x="170" y="30">ENC</text>
+<path class="thin" d="M148 160L172 146H198"/><text x="172" y="142">AC</text>
+<path class="thin" d="M118 296L170 282H198"/><text x="170" y="278">φ14h6</text>
+<text x="40" y="392">AC SERVO MOTOR</text><text x="40" y="406">SIDE VIEW  1:2</text>
+</g>
+<style>text{fill:#0d2997;stroke:none;letter-spacing:.05em}.thin{stroke-width:.6}.cl{stroke-width:.6;stroke-dasharray:14 3 2 3}</style>
+</svg>
