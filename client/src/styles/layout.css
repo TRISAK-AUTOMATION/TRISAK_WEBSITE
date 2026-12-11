@@ -28,20 +28,6 @@
   backdrop-filter: none;
 }
 
-/* ...and on the dark History story, its text turns white (photo heroes are light). */
-.page-shell:has(> .history-page > .story--pinned:first-of-type) .site-header:not(.is-scrolled) {
-  --text: #ffffff;
-  --text-muted: rgba(255, 255, 255, 0.82);
-  --text-faint: rgba(255, 255, 255, 0.7);
-  --line-strong: rgba(255, 255, 255, 0.45);
-}
-.page-shell:has(> .history-page > .story--pinned:first-of-type) .site-header:not(.is-scrolled) .lang-toggle span.is-active {
-  color: #ffffff;
-}
-.page-shell:has(> .history-page > .story--pinned:first-of-type) .site-header:not(.is-scrolled) .site-header__logo-image {
-  filter: brightness(0) invert(1);
-}
-
 .site-header__inner {
   width: 100%;
   display: flex;
