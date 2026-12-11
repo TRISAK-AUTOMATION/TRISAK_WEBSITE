@@ -144,8 +144,8 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
             <li key={m.id} className="story__flow-item">
               <span className="story__flow-year">{m.year}</span>
               <ChapterText m={m} />
-              {m.product ? (
-                <img className="story__flow-image story__flow-image--product" src={m.product} alt="" loading="lazy" />
+              {m.products?.length ? (
+                <ProductMarquee className="story__flow-image story__flow-image--product" products={m.products} />
               ) : (
                 m.image && (
                   <img
@@ -179,17 +179,11 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
           {entries.map((m, i) => (
             <figure
               key={m.id}
-              className={`story__shot${i === chapter ? " is-active" : ""}${m.product ? " story__shot--product" : ""}${m.archive ? " is-archive" : ""}`}
+              className={`story__shot${i === chapter ? " is-active" : ""}${m.products?.length ? " story__shot--product" : ""}${m.archive ? " is-archive" : ""}`}
             >
-              {m.product ? (
-                // the product of that time, cut out, standing on a navy stage
-                ready && (
-                  <>
-                    {m.image && <img className="story__shot-backdrop" src={m.image} alt="" decoding="async" />}
-                    {m.logo && <img className="story__shot-brand" src={m.logo} alt="" />}
-                    <img className="story__shot-product" src={m.product} alt="" decoding="async" />
-                  </>
-                )
+              {m.products?.length ? (
+                // navy stage; the products themselves sit beside the text (.story__showcase)
+                ready && m.image && <img className="story__shot-backdrop" src={m.image} alt="" decoding="async" />
               ) : m.image ? (
                 ready && <img src={m.image} alt="" decoding="async" style={objectPositionStyle(m.imagePosition)} />
               ) : (
@@ -233,6 +227,17 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
                 </button>
               ))}
             </nav>
+            {/* right column: brand level with the year, products from the title down to the timeline */}
+            <div className="story__showcase" aria-hidden="true">
+              {entries.map((m, i) =>
+                m.products?.length ? (
+                  <div key={m.id} className={`story__showcase-item${i === chapter ? " is-active" : ""}`}>
+                    {m.logo && <img className="story__showcase-brand" src={m.logo} alt="" />}
+                    {ready && <ProductMarquee className="story__showcase-products" products={m.products} />}
+                  </div>
+                ) : null
+              )}
+            </div>
           </div>
 
         </div>
@@ -249,6 +254,29 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
   );
 }
 
+/**
+ * Product photos on an endless right-to-left belt. The list is rendered
+ * twice (each copy at least the box's width) so the loop (track moves
+ * -50%) has no seam; the copy is hidden from screen readers.
+ */
+function ProductMarquee({ products, className }) {
+  const set = (copy) => (
+    <div className="product-marquee__set" aria-hidden={copy ? "true" : undefined}>
+      {products.map((src, i) => (
+        <img key={i} src={src} alt="" decoding="async" />
+      ))}
+    </div>
+  );
+  return (
+    <div className={`product-marquee ${className}`}>
+      <div className="product-marquee__track" style={{ "--marquee-time": `${Math.max(products.length, 2) * 6}s` }}>
+        {set(0)}
+        {set(1)}
+      </div>
+    </div>
+  );
+}
+
 // `short`: the scroll story shows the entry's short line when it has one
 // (the full description stays in the plain list on small screens).
 function ChapterText({ m, short = false }) {
@@ -256,7 +284,7 @@ function ChapterText({ m, short = false }) {
   return (
     <>
       {/* the big brand mark sits in the picture when there is a product photo */}
-      {m.logo && !(short && m.product) && <img className="story__logo" src={m.logo} alt={m.brand || ""} />}
+      {m.logo && !(short && m.products?.length) && <img className="story__logo" src={m.logo} alt={m.brand || ""} />}
       <h2 className="story__title">{m.title}</h2>
       {text && <p className="story__body">{text}</p>}
       {m.tags?.length > 0 && (

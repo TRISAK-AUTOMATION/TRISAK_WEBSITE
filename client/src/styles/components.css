@@ -7587,15 +7587,21 @@
   inset: 0;
   z-index: 4;
   display: grid;
-  grid-template-columns: minmax(0, 720px);
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
 }
 
+/* text on the left (year / chapter / timeline as rows 1–3); a year's
+   products fill the right column on the same rows (.story__showcase) */
 .story__copy {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
+  display: grid;
+  grid-template-columns: minmax(0, 720px) minmax(0, 1fr);
+  column-gap: clamp(24px, 3vw, 56px);
+  justify-items: start;
   min-width: 0;
+}
+.story__copy > :not(.story__showcase) {
+  grid-column: 1;
 }
 
 .story__year {
@@ -11570,46 +11576,113 @@ button.home-closing__btn {
   opacity: 0.16;
   mix-blend-mode: luminosity;
 }
-.story__shot > .story__shot-product {
-  position: absolute;
-  right: max(4vw, calc((100vw - var(--page-max)) / 2 + var(--gutter)));
-  bottom: 13vh;
-  width: min(44vw, 760px);
-  height: 62vh;
-  object-fit: contain;
-  object-position: right bottom;
-  filter: drop-shadow(0 30px 40px rgba(0, 6, 30, 0.55));
-  -webkit-box-reflect: below 2px linear-gradient(transparent 78%, rgba(255, 255, 255, 0.16));
-  /* a photo that is not cut out still looks placed, as a rounded tile */
-  border-radius: 18px;
+/* right column of the text grid: one layer per product year, stacked; the
+   brand sits level with the year, the products run from the title down to
+   the timeline (rows shared with the text through subgrid) */
+.story__showcase {
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  display: grid;
+  grid-template-rows: subgrid;
+  justify-self: stretch;
+  min-width: 0;
 }
-.story__shot > .story__shot-brand {
-  position: absolute;
-  top: calc(var(--header-offset, 72px) + 6vh);
-  right: max(4vw, calc((100vw - var(--page-max)) / 2 + var(--gutter)));
+.story__showcase-item {
+  grid-area: 1 / 1 / -1 / -1;
+  display: grid;
+  grid-template-rows: subgrid;
+  min-width: 0;
+  visibility: hidden;
+  /* stays visible while it fades out */
+  transition: visibility 0s linear 0.7s;
+}
+.story__showcase-item.is-active {
+  visibility: visible;
+  transition-delay: 0s;
+}
+.story__showcase-brand {
+  grid-row: 1;
+  align-self: center;
+  justify-self: center;
   height: clamp(40px, 6vw, 76px);
   width: auto;
-  max-width: 30vw;
+  max-width: 100%;
   object-fit: contain;
   filter: brightness(0) invert(1);
   opacity: 0.92;
+}
+.story__showcase-products {
+  grid-row: 2 / -1;
+  /* sized by the rows only, never by the photos' own height */
+  contain: size;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+}
+.story__showcase-products img {
+  filter: drop-shadow(0 30px 40px rgba(0, 6, 30, 0.55));
+  /* a photo that is not cut out still looks placed, as a rounded tile */
+  border-radius: 18px;
+}
+.story__showcase-item:not(.is-active) .product-marquee__track {
+  animation-play-state: paused;
+}
+
+/* products of a year on an endless right-to-left belt */
+.product-marquee {
+  container-type: inline-size;
+  overflow: hidden;
+}
+.product-marquee__track {
+  display: flex;
+  width: max-content;
+  height: 100%;
+  animation: product-marquee var(--marquee-time, 12s) linear infinite;
+}
+.product-marquee__set {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  min-width: 100cqw;
+  height: 100%;
+}
+.product-marquee__set img {
+  height: 100%;
+  width: auto;
+  max-width: none;
+  object-fit: contain;
+  padding: 0 24px;
+}
+.product-marquee:hover .product-marquee__track {
+  animation-play-state: paused;
+}
+@keyframes product-marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .product-marquee__track {
+    animation: none;
+  }
 }
 /* the scrim stays light on a product year (the stage is dark already) */
 .story--pinned:has(.story__shot--product.is-active) .story__scrim {
   opacity: 0.45;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .story__shot--product .story__shot-product,
-  .story__shot--product .story__shot-brand {
+  .story__showcase-brand,
+  .story__showcase-products {
     opacity: 0;
-    translate: 60px 0;
     transition: opacity 0.7s ease, translate 1s cubic-bezier(0.16, 1, 0.3, 1);
   }
-  .story__shot--product .story__shot-brand {
+  .story__showcase-brand {
     translate: 0 -16px;
   }
-  .story__shot--product.is-active .story__shot-product,
-  .story__shot--product.is-active .story__shot-brand {
+  .story__showcase-products {
+    translate: 60px 0;
+  }
+  .story__showcase-item.is-active .story__showcase-brand,
+  .story__showcase-item.is-active .story__showcase-products {
     opacity: 1;
     translate: 0 0;
     transition-delay: 0.25s;
@@ -11656,8 +11729,8 @@ button.home-closing__btn {
   background: transparent;
 }
 .story__flow-image--product {
-  object-fit: contain;
-  padding: 24px;
+  aspect-ratio: 16 / 9;
+  padding: 24px 0;
   background:
     radial-gradient(ellipse 60% 60% at 50% 60%, rgba(70, 120, 255, 0.35), transparent 70%),
     linear-gradient(135deg, #081a5e 0%, #040c33 100%);
