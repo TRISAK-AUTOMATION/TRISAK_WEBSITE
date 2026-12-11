@@ -11897,3 +11897,92 @@ button.home-closing__btn {
     display: none;
   }
 }
+
+/* =========================================================
+   History story polish
+   1. Cut-out products get a light rim + glow so dark parts stay visible;
+      a JPG (own white background) shows as a white card.
+   2. The faint photo behind a product year steps back (softer, blurred) so
+      its signage stops competing with the brand mark and the products.
+   3. Timeline: bigger dots and labels, the path already travelled is filled.
+   ========================================================= */
+.story__showcase-products {
+  padding-block: 10px 26px;
+}
+/* cut-out PNGs stand free on the stage: a soft blue glow keeps black
+   products from sinking into the navy (no rim: it read as a white outline) */
+.story__showcase-products img {
+  border-radius: 0;
+  filter:
+    drop-shadow(0 0 28px rgba(120, 160, 255, 0.22))
+    drop-shadow(0 28px 36px rgba(0, 6, 30, 0.55));
+}
+/* a JPG has its own (white) background: show it as a card instead */
+.story__showcase-products img:is([src$=".jpg" i], [src$=".jpeg" i]) {
+  box-sizing: border-box;
+  margin: 0 12px;
+  padding: clamp(14px, 1.6vw, 24px);
+  border-radius: 20px;
+  background: #fff;
+  box-shadow:
+    0 22px 44px -12px rgba(0, 6, 30, 0.6),
+    0 0 60px -6px rgba(110, 150, 255, 0.35);
+  filter: none;
+}
+.story__shot > .story__shot-backdrop {
+  opacity: 0.1;
+  filter: blur(3px);
+  transform: scale(1.04);
+}
+.story--pinned:has(.story__shot--product.is-active) .story__scrim {
+  opacity: 0.8;
+}
+
+.story__years {
+  margin-top: clamp(24px, 4.5vh, 44px);
+}
+.story__years-item {
+  flex-basis: 76px;
+  padding-top: 34px;
+  font-size: 16px;
+}
+.story__years-item::before {
+  top: 2px;
+  width: 20px;
+  height: 20px;
+  margin-left: -10px;
+}
+.story__years-item:not(:last-child)::after {
+  top: 11px;
+  height: 2px;
+}
+.story--pinned .story__years-item:not(:last-child)::after {
+  background: rgba(255, 255, 255, 0.22);
+}
+/* travelled: line and dot before the current year in the accent */
+.story--pinned .story__years-item:has(~ .is-active)::after,
+.story--pinned .story__years-item:has(~ .is-active)::before {
+  background: #8fa6ff;
+}
+.story--pinned .story__years-item:has(~ .is-active) {
+  color: rgba(255, 255, 255, 0.85);
+}
+.story--pinned .story__years-item.is-active::before {
+  box-shadow: 0 0 0 3px #0a1a52, 0 0 0 5px #8fa6ff, 0 0 18px 4px rgba(143, 166, 255, 0.55);
+}
+.story--pinned .story__years-item.is-active {
+  font-size: 17px;
+}
+/* a company name like "TRISAK AUTOMATION CO., LTD." stays on one line */
+.story--pinned .story__title {
+  max-width: 30ch;
+}
+/* the product belt runs wider: from just past the text out to the screen
+   edge (its edges still fade), so a slide doesn't feel boxed in */
+.story__showcase-products {
+  /* the text column is 720px but its copy is narrower: start just past it */
+  margin-left: calc(-1 * (clamp(24px, 3vw, 56px) + 150px));
+  margin-right: calc(-1 * max(var(--gutter), (100vw - var(--page-max)) / 2 + var(--gutter)));
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 86%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 86%, transparent);
+}
