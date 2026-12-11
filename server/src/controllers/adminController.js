@@ -1,4 +1,5 @@
 import pool from "../config/db.js";
+import { cleanPosition } from "../utils/imagePosition.js";
 import { deleteAllProductDocumentFiles } from "./productDocumentsController.js";
 import { logActivity } from "../utils/activityLog.js";
 import { generateSlugFromItemNo, normalizeItemNo, validateItemNo } from "../utils/productSlug.js";
@@ -1374,6 +1375,8 @@ function sanitizeSolutionDetail(raw) {
     return {
       detail: {
         image: url(raw.image, "image"),
+        // which part of the page photo stays in view ("X% Y%"), null = centred
+        image_position: cleanPosition(raw.image_position),
         tagline_en: text(raw.tagline_en, 300, "tagline"),
         tagline_th: text(raw.tagline_th, 300, "tagline (Thai)"),
         services: list(raw.services, DETAIL_MAX_ROWS, "services").map((s, i) => ({

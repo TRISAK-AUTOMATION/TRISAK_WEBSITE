@@ -111,7 +111,7 @@ export default function SolutionPage() {
       <section className={`hero hero--compact hero--brand sol-hero${heroImage ? " hero--has-bg" : ""}`}>
         {heroImage && (
           <>
-            <HeroBgMedia src={heroImage} position={detail?.image ? null : solution.imagePos} />
+            <HeroBgMedia src={heroImage} position={detail?.image ? detail.imagePosition : solution.imagePos} />
             <div className="hero__bg-scrim" aria-hidden="true" />
           </>
         )}

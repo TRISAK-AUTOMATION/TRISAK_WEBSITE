@@ -2,7 +2,7 @@ import { translations } from "../i18n/translations.js";
 
 // Content of a solution's own page (/automation-solution/:slug), as stored in
 // solutions.detail (migration 058): both languages side by side, icons shared.
-//   { image, tagline_en, tagline_th,
+//   { image, image_position ("X% Y%" | null), tagline_en, tagline_th,
 //     services: [{ icon, title_en, title_th, items_en, items_th }],
 //     benefits: [{ icon, text_en, text_th, desc_en, desc_th }],
 //     projects: [{ id, image, title_en, title_th, client_en, client_th,
@@ -45,6 +45,7 @@ export function localizeSolutionDetail(detail, lang) {
   };
   return {
     image: detail.image || "",
+    imagePosition: detail.image_position || null,
     tagline: pick(detail, "tagline") || "",
     services: (detail.services || []).map((s) => ({ icon: s.icon, title: pick(s, "title") || "", items: pick(s, "items") || [] })),
     benefits: (detail.benefits || []).map((b) => ({ icon: b.icon, text: pick(b, "text") || "", desc: pick(b, "desc") || "" })),
