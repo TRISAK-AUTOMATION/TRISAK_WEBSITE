@@ -312,7 +312,7 @@ export default function Contacts() {
       <section className={`hero hero--compact hero--brand${heroBgImage ? " hero--has-bg" : ""}`}>
         {heroBgImage && (
           <>
-            <HeroBgMedia src={heroBgImage} />
+            <HeroBgMedia src={heroBgImage} position={pageContent?.hero_bg_position} />
             <div className="hero__bg-scrim" aria-hidden="true" />
           </>
         )}

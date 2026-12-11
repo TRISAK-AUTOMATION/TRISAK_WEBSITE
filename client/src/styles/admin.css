@@ -4206,3 +4206,20 @@ a.admin-edit-tab {
   margin-bottom: 6px;
   font-size: 12px;
 }
+
+/* photo position frame under an upload (components/PhotoPositionField.jsx) */
+.photo-position {
+  margin-top: 16px;
+}
+.photo-position .image-position-field {
+  margin-top: 8px;
+}
+.photo-position__reset {
+  margin-top: 10px;
+}
+/* Products hero slideshow: one frame per slide */
+.photo-position__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 8px 20px;
+}

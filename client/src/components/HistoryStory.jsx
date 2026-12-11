@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
+import { objectPositionStyle } from "../utils/imagePosition.js";
 
 // The pinned, scroll-driven version runs only on a large screen where motion
 // is welcome; elsewhere the same content is a plain vertical story.
@@ -146,7 +147,15 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
               {m.product ? (
                 <img className="story__flow-image story__flow-image--product" src={m.product} alt="" loading="lazy" />
               ) : (
-                m.image && <img className={`story__flow-image${m.archive ? " is-archive" : ""}`} src={m.image} alt="" loading="lazy" />
+                m.image && (
+                  <img
+                    className={`story__flow-image${m.archive ? " is-archive" : ""}`}
+                    src={m.image}
+                    alt=""
+                    loading="lazy"
+                    style={objectPositionStyle(m.imagePosition)}
+                  />
+                )
               )}
             </li>
           ))}
@@ -182,7 +191,7 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
                   </>
                 )
               ) : m.image ? (
-                ready && <img src={m.image} alt="" decoding="async" />
+                ready && <img src={m.image} alt="" decoding="async" style={objectPositionStyle(m.imagePosition)} />
               ) : (
                 <span className="story__shot-plate">
                   {m.logo ? <img src={m.logo} alt="" /> : <b>TRISAK</b>}

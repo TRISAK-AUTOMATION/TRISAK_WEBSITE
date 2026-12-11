@@ -1,4 +1,5 @@
 import ImageUploadField from "../../components/ImageUploadField.jsx";
+import PhotoPositionField from "../../components/PhotoPositionField.jsx";
 import { HISTORY_ADMIN_BASE, HistoryFormShell, useHistoryItemForm } from "../../components/HistoryAdmin.jsx";
 
 const LIST_PATH = `${HISTORY_ADMIN_BASE}/timeline`;
@@ -11,6 +12,7 @@ const emptyForm = {
   descriptionEn: "",
   descriptionTh: "",
   imageUrl: "",
+  imagePosition: "",
   productImageUrl: "",
   photoStyle: "",
   summaryEn: "",
@@ -28,6 +30,7 @@ const rowToForm = (r) => ({
   descriptionEn: r.description_en || "",
   descriptionTh: r.description_th || "",
   imageUrl: r.image_url || "",
+  imagePosition: r.image_position || "",
   productImageUrl: r.product_image_url || "",
   photoStyle: r.photo_style || "",
   summaryEn: r.summary_en || "",
@@ -126,8 +129,21 @@ export default function AdminHistoryTimelineForm() {
         <h3>Image (optional)</h3>
         <label className="contact-form__field">
           <span>Current image preview / Upload / Replace / Remove</span>
-          <ImageUploadField value={form.imageUrl} onChange={set("imageUrl")} />
+          <ImageUploadField
+            value={form.imageUrl}
+            onChange={(url) => {
+              set("imageUrl")(url);
+              set("imagePosition")("");
+            }}
+          />
         </label>
+        <PhotoPositionField
+          imageUrl={form.imageUrl}
+          value={form.imagePosition}
+          aspectRatio={16 / 9}
+          label="จัดตำแหน่งรูป — ส่วนที่จะแสดงเต็มจอในหน้าประวัติบริษัท"
+          onChange={(pos) => set("imagePosition")(pos || "")}
+        />
         <label className="contact-form__field" style={{ marginTop: 16 }}>
           <span>โทนรูป</span>
           <select value={form.photoStyle} onChange={(e) => set("photoStyle")(e.target.value)}>

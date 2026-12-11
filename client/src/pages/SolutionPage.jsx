@@ -74,6 +74,7 @@ export default function SolutionPage() {
         summary: (lang === "th" && r.summary_th) || r.summary,
         detail: r.detail,
         image: r.image_url,
+        imagePos: r.image_position_x != null ? `${r.image_position_x}% ${r.image_position_y ?? 50}%` : null,
       }))
     : t("automationSolution.solutions");
   const solution = solutions.find((s) => s.slug === slug);
@@ -110,7 +111,7 @@ export default function SolutionPage() {
       <section className={`hero hero--compact hero--brand sol-hero${heroImage ? " hero--has-bg" : ""}`}>
         {heroImage && (
           <>
-            <HeroBgMedia src={heroImage} />
+            <HeroBgMedia src={heroImage} position={detail?.image ? null : solution.imagePos} />
             <div className="hero__bg-scrim" aria-hidden="true" />
           </>
         )}

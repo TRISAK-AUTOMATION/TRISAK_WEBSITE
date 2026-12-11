@@ -1,4 +1,5 @@
 import { useState } from "react";
+import PhotoPositionField from "../../components/PhotoPositionField.jsx";
 import ImageUploadField from "../../components/ImageUploadField.jsx";
 import IconPicker from "../../components/IconPicker.jsx";
 import { Icon, WHY_BG_IMAGE, parseIconList } from "../../components/WhyTrisak.jsx";
@@ -221,7 +222,19 @@ export default function HistoryWhyEditor({ form, lang, onChange }) {
         <span className="admin-edit-sidebar__label">
           ภาพพื้นหลังส่วน Why TRISAK (ด้านหลังขั้นตอนการทำงาน — ใช้ร่วมกันทั้งสองภาษา)
         </span>
-        <ImageUploadField value={form.why_bg_image || ""} onChange={(url) => onChange("why_bg_image", url)} />
+        <ImageUploadField
+          value={form.why_bg_image || ""}
+          onChange={(url) => {
+            onChange("why_bg_image", url);
+            onChange("why_bg_position", null);
+          }}
+        />
+        <PhotoPositionField
+          imageUrl={form.why_bg_image}
+          value={form.why_bg_position}
+          aspectRatio={16 / 7}
+          onChange={(pos) => onChange("why_bg_position", pos)}
+        />
         <p className="contact-admin__hint">
           ว่าง = ใช้ภาพโรงงานเริ่มต้น · ภาพจะถูกทำให้จางและไล่สีจากซ้ายไปขวาโดยอัตโนมัติ · คลิกที่ไอคอนเพื่อเปลี่ยนหรืออัปโหลดไอคอนเอง ·
           ข้อความที่ยังไม่แปลจะแสดงอีกภาษาแทน (ตัวจาง)

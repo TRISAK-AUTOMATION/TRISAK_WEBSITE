@@ -242,7 +242,7 @@ export default function ProductsOverview() {
         <div className="products-hero__bg" aria-hidden="true">
           {hasHeroBg && (
             <>
-              <HeroSlideshow images={heroBgImages} />
+              <HeroSlideshow images={heroBgImages} positions={pageContent?.hero_bg_positions} />
               <div className="hero__bg-scrim" />
             </>
           )}
