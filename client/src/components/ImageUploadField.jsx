@@ -28,6 +28,7 @@ export default function ImageUploadField({
   accept = "image/*",
   maxSizeMB = null,
   minWidth = null,
+  emptyLabel = "Click to upload image",
 }) {
   const [uploading, setUploading] = useState(false);
   const [error, setError] = useState("");
@@ -110,7 +111,7 @@ export default function ImageUploadField({
   return (
     <div className="image-upload">
       <label className={`image-upload__dropzone ${uploading ? "is-uploading" : ""}`}>
-        {uploading ? "Uploading…" : "Click to upload image"}
+        {uploading ? "Uploading…" : emptyLabel}
         <input type="file" accept={accept} onChange={handleFile} disabled={uploading} hidden />
       </label>
       {sizeNote}

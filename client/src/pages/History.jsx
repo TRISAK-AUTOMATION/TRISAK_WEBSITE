@@ -142,7 +142,7 @@ export default function History() {
       body: pick(m, "description"),
       image: m.image_url,
       imagePosition: m.image_position || null,
-      product: m.product_image_url || null,
+      products: Array.isArray(m.product_images) ? m.product_images : [],
       archive: m.photo_style === "archive",
       summary: pick(m, "summary"),
       tags: pick(m, "product_tags")

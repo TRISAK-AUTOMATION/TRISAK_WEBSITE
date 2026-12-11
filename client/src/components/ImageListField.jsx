@@ -6,7 +6,7 @@ import ImageUploadField from "./ImageUploadField.jsx";
  * this order. Each item can be moved or removed; the empty uploader at the
  * end appends a new image.
  */
-export default function ImageListField({ value, onChange, max = 10 }) {
+export default function ImageListField({ value, onChange, max = 10, addLabel }) {
   const images = Array.isArray(value) ? value : [];
 
   const move = (from, to) => {
@@ -47,7 +47,7 @@ export default function ImageListField({ value, onChange, max = 10 }) {
         </ul>
       )}
       {images.length < max ? (
-        <ImageUploadField value="" onChange={(url) => url && onChange([...images, url])} />
+        <ImageUploadField value="" emptyLabel={addLabel} onChange={(url) => url && onChange([...images, url])} />
       ) : (
         <p className="image-list__max">Maximum {max} images.</p>
       )}

@@ -1,4 +1,5 @@
 import ImageUploadField from "../../components/ImageUploadField.jsx";
+import ImageListField from "../../components/ImageListField.jsx";
 import PhotoPositionField from "../../components/PhotoPositionField.jsx";
 import { HISTORY_ADMIN_BASE, HistoryFormShell, useHistoryItemForm } from "../../components/HistoryAdmin.jsx";
 
@@ -13,7 +14,7 @@ const emptyForm = {
   descriptionTh: "",
   imageUrl: "",
   imagePosition: "",
-  productImageUrl: "",
+  productImages: [],
   photoStyle: "",
   summaryEn: "",
   summaryTh: "",
@@ -31,7 +32,7 @@ const rowToForm = (r) => ({
   descriptionTh: r.description_th || "",
   imageUrl: r.image_url || "",
   imagePosition: r.image_position || "",
-  productImageUrl: r.product_image_url || "",
+  productImages: Array.isArray(r.product_images) ? r.product_images : [],
   photoStyle: r.photo_style || "",
   summaryEn: r.summary_en || "",
   summaryTh: r.summary_th || "",
@@ -156,10 +157,11 @@ export default function AdminHistoryTimelineForm() {
       <div className="admin-form__section panel">
         <h3>รูปสินค้า (optional)</h3>
         <p className="contact-admin__hint">
-          รูปสินค้าแบบตัดพื้นหลัง (PNG พื้นใส) กว้างอย่างน้อย 1200px — เมื่อใส่แล้ว ปีนี้จะแสดงพื้นน้ำเงินพร้อมสินค้าทางขวาแทนรูปเต็มจอ
+          รูปสินค้าแบบตัดพื้นหลัง (PNG พื้นใส) — เมื่อใส่แล้ว ปีนี้จะแสดงพื้นน้ำเงินพร้อมสินค้าทางขวาแทนรูปเต็มจอ
           ใช้รูปสินค้ารุ่นปัจจุบันจากแบรนด์ได้ แต่อย่าสื่อว่าเป็นรุ่นที่ขายในปีนั้นจริง
         </p>
-        <ImageUploadField value={form.productImageUrl} onChange={set("productImageUrl")} minWidth={1200} />
+        <p className="contact-admin__hint">ใส่ได้หลายสินค้า (สูงสุด 12) — สินค้าจะเลื่อนจากขวาไปซ้ายตามลำดับที่เห็น</p>
+        <ImageListField value={form.productImages} onChange={set("productImages")} max={12} addLabel="+ เพิ่มสินค้า" />
       </div>
     </HistoryFormShell>
   );
