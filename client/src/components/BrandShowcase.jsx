@@ -37,8 +37,7 @@ const LOGO_MAX_H = 76;
  * from the series guide. The card is one big link (its catalog); the chips
  * and series tiles sit above it with their own links.
  *
- * Touches: a glow in the brand's colour follows the pointer over a card, the
- * card lifts and its corner arrow turns on hover, the series tiles rise one
+ * Touches: a border in the brand's colour rings a card on hover, the card lifts and its corner arrow turns on hover, the series tiles rise one
  * after another, and cards rise in one after another as they come into view.
  */
 export default function BrandShowcase({ brands }) {
@@ -113,14 +112,9 @@ export default function BrandShowcase({ brands }) {
             id={`brand-${b.slug}`}
             className={`brand-card${seen ? " is-in" : ""}`}
             style={{ "--brand": BRAND_TINT[b.slug] || "#0d2997", "--i": i }}
-            onPointerMove={(e) => {
-              const r = e.currentTarget.getBoundingClientRect();
-              e.currentTarget.style.setProperty("--mx", `${e.clientX - r.left}px`);
-              e.currentTarget.style.setProperty("--my", `${e.clientY - r.top}px`);
-            }}
           >
             <span className="brand-card__glow" aria-hidden="true" />
-            {/* lit briefly when a company card above links here (GroupBanner) */}
+            {/* brand-colour border: on hover, and lit briefly when a company card above links here (GroupBanner) */}
             <span className="brand-card__ring" aria-hidden="true" />
             {/* says "the card goes somewhere" without a footer link */}
             <span className="brand-card__go" aria-hidden="true">
