@@ -552,11 +552,12 @@ export const api = {
 
   // multipart upload — bypasses request()/authRequest() so fetch can set
   // its own multipart/form-data boundary instead of the JSON content type
-  adminUploadImage: async (file) => {
+  // size "hero": the server keeps up to 3840px instead of 2000px
+  adminUploadImage: async (file, { size } = {}) => {
     const token = localStorage.getItem(ADMIN_TOKEN_KEY);
     const formData = new FormData();
     formData.append("image", file);
-    const res = await fetch(`${API_URL}/admin/upload`, {
+    const res = await fetch(`${API_URL}/admin/upload${size ? `?size=${encodeURIComponent(size)}` : ""}`, {
       method: "POST",
       headers: { Authorization: token ? `Bearer ${token}` : "" },
       body: formData,

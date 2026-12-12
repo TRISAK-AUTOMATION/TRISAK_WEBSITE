@@ -272,6 +272,8 @@ export async function updateCategory(req, res) {
       ["name_th", req.body.nameTh, 100],
       ["summary_en", req.body.summaryEn, 255],
       ["summary_th", req.body.summaryTh, 255],
+      ["hero_bg_image", req.body.heroBgImage, 255], // migration 072
+      ["hero_bg_position", req.body.heroBgPosition === undefined ? undefined : cleanPosition(req.body.heroBgPosition) || "", 20],
     ].filter(([, v]) => v !== undefined);
     if (guide.length) {
       const r = await pool.query(

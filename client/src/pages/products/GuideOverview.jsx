@@ -60,7 +60,10 @@ export default function GuideOverview() {
 
   const focusSeries = focus ? focus.series.filter((s) => !brand || s.brand_slug === brand) : [];
 
-  const heroImages = Array.isArray(pageContent?.hero_bg_images) && pageContent.hero_bg_images.length
+  // a product type's own hero photo (Admin > Categories) beats the shared Products page ones
+  const heroImages = focus?.hero_bg_image
+    ? [focus.hero_bg_image]
+    : Array.isArray(pageContent?.hero_bg_images) && pageContent.hero_bg_images.length
     ? pageContent.hero_bg_images
     : pageContent?.hero_bg_image
       ? [pageContent.hero_bg_image]
@@ -73,7 +76,7 @@ export default function GuideOverview() {
       <section className={`hero hero--compact hero--products hero--brand guide-hero${heroImages.length ? " hero--has-bg" : ""}`}>
         {heroImages.length > 0 && (
           <>
-            <HeroSlideshow images={heroImages} positions={pageContent?.hero_bg_positions} />
+            <HeroSlideshow images={heroImages} positions={focus?.hero_bg_image ? { [focus.hero_bg_image]: focus.hero_bg_position } : pageContent?.hero_bg_positions} />
             <div className="hero__bg-scrim" aria-hidden="true" />
           </>
         )}

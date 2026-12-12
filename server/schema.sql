@@ -52,6 +52,8 @@ CREATE TABLE categories (
   name_th      VARCHAR(100),           -- products guide: Thai name / summary of a product type
   summary_en   VARCHAR(255),
   summary_th   VARCHAR(255),
+  hero_bg_image VARCHAR(255),          -- products guide: hero photo of a product type
+  hero_bg_position VARCHAR(20),        -- its crop point "X% Y%"; NULL = centred
   is_active    BOOLEAN NOT NULL DEFAULT true,
   sort_order   INTEGER NOT NULL DEFAULT 0,
   updated_at   TIMESTAMPTZ NOT NULL DEFAULT now()
