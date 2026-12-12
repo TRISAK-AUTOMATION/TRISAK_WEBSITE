@@ -1,5 +1,4 @@
 import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { Link } from "react-router-dom";
 import Chevron from "./Chevron.jsx";
 import useInView from "../hooks/useInView.js";
 
@@ -47,7 +46,7 @@ function Bullets({ text }) {
 
 // Memoized so navigating only re-renders the slide(s) whose own offset
 // actually changed — not every slide on every activeIndex change.
-const IndustrySlide = memo(function IndustrySlide({ industry, index, offset, onSelect, exploreLabel, lang }) {
+const IndustrySlide = memo(function IndustrySlide({ industry, index, offset, onSelect, lang }) {
   // Thai falls back to the English field whenever the Thai one is blank —
   // never an empty slide just because a translation hasn't been filled in.
   const displayName = (lang === "th" && industry.nameTh?.trim()) || industry.name;
@@ -104,9 +103,6 @@ const IndustrySlide = memo(function IndustrySlide({ industry, index, offset, onS
         {industry.number && <span className="industry-slide__number">{industry.number}</span>}
         <h3 className="industry-slide__name">{displayName}</h3>
         <Bullets text={displayDescription} />
-        <Link to={industry.exploreLink || "/products"} className="industry-slide__explore" tabIndex={isActive ? 0 : -1} draggable={false}>
-          {exploreLabel} <span className="btn-arrow">→</span>
-        </Link>
       </div>
       <div className={`industry-slide__vertical ${isActive ? "is-inactive" : "is-active"}`} aria-hidden={isActive}>
         {industry.number && <span className="industry-slide__vnumber">{industry.number}</span>}
@@ -122,12 +118,11 @@ const IndustrySlide = memo(function IndustrySlide({ industry, index, offset, onS
  * dots, and swiping (mobile/tablet) all move the active slide; navigation
  * loops infinitely in both directions.
  */
-export default function IndustriesSlider({ industries, exploreLabel = "Explore More", lang = "en" }) {
+export default function IndustriesSlider({ industries, lang = "en" }) {
   const n = industries.length;
   const [activeIndex, setActiveIndex] = useState(0);
   // Pointer drag state (mouse, touch and pen alike). `moved` lets the click
-  // that ends a drag be swallowed, so dragging never selects a slide or
-  // follows the Explore link.
+  // that ends a drag be swallowed, so dragging never selects a slide.
   const drag = useRef({ startX: null, dx: 0, moved: false });
   const [dragging, setDragging] = useState(false);
   const lastWheel = useRef(0);
@@ -241,7 +236,6 @@ export default function IndustriesSlider({ industries, exploreLabel = "Explore M
             index={index}
             offset={offset}
             onSelect={goTo}
-            exploreLabel={exploreLabel}
             lang={lang}
           />
         ))}
