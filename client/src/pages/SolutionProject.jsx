@@ -30,7 +30,7 @@ export default function SolutionProject() {
   const projects = detail?.projects || [];
   const project = projects.find((p) => p.id === projectId);
   const solutionUrl = `/automation-solution/${slug}`;
-  if (!project) return <Navigate to={row ? `${solutionUrl}#projects` : "/automation-solution"} replace />;
+  if (!project) return <Navigate to={row ? solutionUrl : "/automation-solution"} replace />;
 
   const solutionName = (lang === "th" && row.name_th) || row.name;
   const others = projects.filter((p) => p.id !== project.id);
@@ -49,7 +49,7 @@ export default function SolutionProject() {
         <div className="hero__grid-overlay" aria-hidden="true" />
         <div className="container hero__content hero-brand">
           <div className="hero-brand__text">
-            <Link to={`${solutionUrl}#projects`} className="hero__meta">
+            <Link to={solutionUrl} className="hero__meta">
               {solutionName}
             </Link>
             <h1>

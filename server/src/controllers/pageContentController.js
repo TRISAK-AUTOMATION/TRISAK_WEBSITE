@@ -364,6 +364,23 @@ export async function updateAutomationSolutionContent(req, res) {
   }
 }
 
+// All-work page (/projects) hero photo, Admin > Our Work. Its own save, so the
+// Automation Solution editor (which writes every field above) never touches it.
+export async function updateWorkPageHero(req, res) {
+  try {
+    const body = {
+      work_hero_image: cleanHeroBg(req.body?.work_hero_image),
+      work_hero_position: cleanPosition(req.body?.work_hero_position),
+    };
+    const row = await upsertSingleton("automation_solution_page_content", Object.keys(body), body);
+    logActivity("work_page_updated", "อัปเดตภาพหน้าผลงานของเรา");
+    res.json(row);
+  } catch (err) {
+    console.error(err);
+    res.status(400).json({ error: err.message });
+  }
+}
+
 // ---------------- Career (How to Apply + HR contact) ----------------
 
 const CAREER_PAGE_FIELDS = [

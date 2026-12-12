@@ -13,6 +13,7 @@ import History from "./pages/History.jsx";
 import AutomationSolution from "./pages/AutomationSolution.jsx";
 import SolutionPage from "./pages/SolutionPage.jsx";
 import SolutionProject from "./pages/SolutionProject.jsx";
+import OurWork from "./pages/OurWork.jsx";
 import Contacts from "./pages/Contacts.jsx";
 import Career from "./pages/Career.jsx";
 
@@ -41,6 +42,7 @@ import AdminCareerApplications from "./pages/admin/AdminCareerApplications.jsx";
 import AdminFooterEditor from "./pages/admin/AdminFooterEditor.jsx";
 import AdminAutomationSolution from "./pages/admin/AdminAutomationSolution.jsx";
 import AdminSolutionPage from "./pages/admin/AdminSolutionPage.jsx";
+import AdminOurWork from "./pages/admin/AdminOurWork.jsx";
 import AdminCustomers from "./pages/admin/AdminCustomers.jsx";
 import AdminIndustries from "./pages/admin/AdminIndustries.jsx";
 import AdminIndustryForm from "./pages/admin/AdminIndustryForm.jsx";
@@ -181,6 +183,7 @@ export default function App() {
         <Route path="/automation-solution" element={<AutomationSolution />} />
         <Route path="/automation-solution/:slug" element={<SolutionPage />} />
         <Route path="/automation-solution/:slug/projects/:projectId" element={<SolutionProject />} />
+        <Route path="/projects" element={<OurWork />} />
         <Route path="/contacts" element={<Contacts />} />
         <Route path="/career" element={<Career />} />
 
@@ -252,6 +255,7 @@ export default function App() {
           <Route path="footer" element={<AdminFooterEditor />} />
           <Route path="automation-solution" element={<AdminAutomationSolution />} />
           <Route path="automation-solution/:id" element={<AdminSolutionPage />} />
+          <Route path="our-work" element={<AdminOurWork />} />
           <Route path="customers" element={<AdminCustomers />} />
           <Route path="industries" element={<AdminIndustries />} />
           <Route path="industries/new" element={<AdminIndustryForm />} />

@@ -1352,6 +1352,8 @@ function sanitizeSolutionDetail(raw) {
         const out = {
           id: text(p?.id, 60, `${label} id`).toLowerCase(),
           image: url(p?.image, `${label} image`),
+          // which part of the photo stays in view on the 16:10 card, null = centred
+          image_position: cleanPosition(p?.image_position),
           title_en: text(p?.title_en, 150, `${label} title`),
           title_th: text(p?.title_th, 150, `${label} title (Thai)`),
           client_en: text(p?.client_en, 120, `${label} client`),
@@ -1407,11 +1409,15 @@ export async function updateSolutionDetail(req, res) {
   if (!/^\d+$/.test(req.params.id)) return res.status(400).json({ error: "Invalid id" });
   const parsed = sanitizeSolutionDetail(req.body?.detail);
   if (parsed.error) return res.status(400).json({ error: parsed.error });
+  // the solution-page editor leaves `projects` out (Admin > Our Work owns them): keep the stored ones
+  const keepProjects = !("projects" in req.body.detail);
   try {
-    const { rows } = await pool.query("UPDATE solutions SET detail = $1 WHERE id = $2 RETURNING *", [
-      JSON.stringify(parsed.detail),
-      req.params.id,
-    ]);
+    const { rows } = await pool.query(
+      keepProjects
+        ? "UPDATE solutions SET detail = $1::jsonb || jsonb_build_object('projects', COALESCE(detail->'projects', '[]'::jsonb)) WHERE id = $2 RETURNING *"
+        : "UPDATE solutions SET detail = $1 WHERE id = $2 RETURNING *",
+      [JSON.stringify(parsed.detail), req.params.id],
+    );
     if (!rows.length) return res.status(404).json({ error: "Solution not found" });
     logActivity("solution_edited", `แก้ไขหน้า Solution "${rows[0].name}"`);
     res.json(rows[0]);
