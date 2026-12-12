@@ -1,0 +1,287 @@
+{
+  "name": "R1000 Series",
+  "slug": "r1000-series",
+  "tagline": "Power regenerative unit that feeds braking energy from the drive DC bus back to the grid, 3.5 to 300 kW.",
+  "tagline_th": "ชุดคืนพลังงาน (regenerative unit) ที่ส่งพลังงานเบรกจากบัส DC ของอินเวอร์เตอร์กลับสู่ระบบไฟ พิกัด 3.5 ถึง 300 kW",
+  "description": "R1000 is a power regenerative unit and an alternative to dynamic braking with braking resistors. It takes the DC voltage from the drive DC bus during regeneration and returns the excess braking energy to the power supply as a three-phase AC waveform, so other loads on the same grid can use it instead of it being wasted as heat. It is available for three-phase 200 V class (200 to 240 VAC, 3.5 to 105 kW) and three-phase 400 V class (380 to 480 VAC, 3.5 to 300 kW) supplies. R1000 is selected by braking power, so it can be smaller than the drive it serves, and it works with any conventional drive with full access to the DC bus, including single drives and systems with an interconnected DC bus. Ratings are 150% braking torque for 30 s, 100% for 30 s at 25% ED and 80% continuous, with an input power factor of 0.9 min. at rated load. Each system uses the R1000 unit with a current suppression reactor, a power coordinating reactor and input fuses.",
+  "description_th": "R1000 คือชุดคืนพลังงาน (power regenerative unit) ใช้แทนการเบรกแบบ dynamic braking ที่ต้องใช้ตัวต้านทานเบรก ขณะมอเตอร์อยู่ในสภาวะคืนพลังงาน R1000 จะรับแรงดัน DC จากบัส DC ของอินเวอร์เตอร์ แล้วแปลงพลังงานเบรกส่วนเกินเป็นไฟ AC 3 เฟสส่งกลับสู่แหล่งจ่ายไฟ ให้โหลดอื่นในระบบไฟเดียวกันนำไปใช้แทนที่จะสูญเสียเป็นความร้อน มีให้เลือกสำหรับไฟ 200 V 3 เฟส (200 ถึง 240 VAC, 3.5 ถึง 105 kW) และ 400 V 3 เฟส (380 ถึง 480 VAC, 3.5 ถึง 300 kW) เลือกขนาดตามกำลังเบรก จึงเล็กกว่าอินเวอร์เตอร์ที่ใช้งานร่วมได้ และใช้ได้กับอินเวอร์เตอร์ทั่วไปที่เข้าถึงบัส DC ได้เต็มที่ ทั้งแบบตัวเดียวและระบบที่ต่อบัส DC ร่วมกัน พิกัดแรงบิดเบรก 150% 30 วินาที, 100% 30 วินาทีที่ 25% ED และ 80% ต่อเนื่อง ค่า power factor ด้านเข้าอย่างน้อย 0.9 ที่โหลดพิกัด ระบบแต่ละชุดประกอบด้วยตัว R1000, current suppression reactor, power coordinating reactor และฟิวส์ด้านเข้า",
+  "key_specs": [
+    {
+      "value": "3.5 to 300 kW (regenerative capacity)",
+      "label_en": "Capacity",
+      "label_th": "พิกัดกำลังคืนพลังงาน"
+    },
+    {
+      "value": "3-phase 200 to 240 VAC / 3-phase 380 to 480 VAC, 50/60 Hz",
+      "label_en": "Power supply",
+      "label_th": "แหล่งจ่ายไฟ"
+    },
+    {
+      "value": "150% for 30 s; 100% for 30 s at 25% ED; 80% continuous",
+      "label_en": "Regenerative torque",
+      "label_th": "แรงบิดเบรกคืนพลังงาน"
+    },
+    {
+      "value": "0.9 min. (at rated load)",
+      "label_en": "Input power factor",
+      "label_th": "Power factor ด้านเข้า"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Energy back to the grid",
+      "title_th": "ส่งพลังงานกลับสู่ระบบไฟ",
+      "body_en": "Instead of wasting braking energy as heat in resistors, R1000 feeds it back to the power source for use by other loads in the same installation, which reduces energy cost. Yaskawa states that return on investment is often less than one year.",
+      "body_th": "แทนที่จะทิ้งพลังงานเบรกเป็นความร้อนที่ตัวต้านทาน R1000 ส่งพลังงานกลับสู่แหล่งจ่ายไฟให้โหลดอื่นในระบบเดียวกันใช้ ช่วยลดค่าพลังงาน Yaskawa ระบุว่ามักคืนทุนได้ภายในไม่ถึง 1 ปี"
+    },
+    {
+      "image": "",
+      "title_en": "Selected by braking power",
+      "title_th": "เลือกขนาดตามกำลังเบรก",
+      "body_en": "R1000 is selected purely by braking power, so it can be smaller than the drive it is connected to. This minimizes panel space, optimizes cost and supports high duty cycle braking that can shorten machine cycles.",
+      "body_th": "R1000 เลือกขนาดตามกำลังเบรกเท่านั้น จึงเล็กกว่าอินเวอร์เตอร์ที่ต่อใช้งานได้ ช่วยประหยัดพื้นที่ตู้และต้นทุน และรองรับการเบรกที่มี duty cycle สูง ซึ่งช่วยลดรอบเวลาการทำงานของเครื่องจักร"
+    },
+    {
+      "image": "",
+      "title_en": "Cool operation, no braking resistors",
+      "title_th": "ทำงานเย็น ไม่ต้องใช้ตัวต้านทานเบรก",
+      "body_en": "Removing braking choppers and resistors saves space, reduces the risk of fire and lowers heat, so ventilation demand drops and resistor maintenance such as cleaning is no longer needed.",
+      "body_th": "เมื่อไม่ต้องใช้ braking chopper และตัวต้านทานเบรก จึงประหยัดพื้นที่ ลดความเสี่ยงไฟไหม้ และลดความร้อน ทำให้ต้องการการระบายอากาศน้อยลง และไม่ต้องบำรุงรักษาตัวต้านทาน เช่น การทำความสะอาด"
+    },
+    {
+      "image": "",
+      "title_en": "Works with conventional drives",
+      "title_th": "ใช้กับอินเวอร์เตอร์ทั่วไปได้",
+      "body_en": "R1000 works with all conventional drives that have full power access to the DC bus, on single drives as well as drive, servo or other systems with an interconnected DC bus, for new installations or upgrades of existing ones.",
+      "body_th": "R1000 ใช้ได้กับอินเวอร์เตอร์ทั่วไปทุกรุ่นที่เข้าถึงกำลังไฟบัส DC ได้เต็มที่ ทั้งกับอินเวอร์เตอร์ตัวเดียว และระบบอินเวอร์เตอร์ เซอร์โว หรือระบบอื่นที่ต่อบัส DC ร่วมกัน ใช้ได้ทั้งกับงานติดตั้งใหม่และงานปรับปรุงระบบเดิม"
+    },
+    {
+      "image": "",
+      "title_en": "Complete kit package",
+      "title_th": "จัดชุดครบในรหัสเดียว",
+      "body_en": "An R1000 kit combines the regenerative unit, the matching current suppression reactor and an optional IP20 reactor cover under one kit number, which simplifies procurement and assures parts compatibility.",
+      "body_th": "ชุด R1000 kit รวมตัว regenerative unit, current suppression reactor ที่จับคู่กันแล้ว และฝาครอบ reactor IP20 (อุปกรณ์เสริม) ไว้ในรหัสชุดเดียว ช่วยให้สั่งซื้อง่ายและมั่นใจว่าอุปกรณ์เข้ากันได้"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Ratings",
+      "title_th": "พิกัด",
+      "rows": [
+        {
+          "value": "3.5 to 105 kW (models 2A03P5 to 2A0105)",
+          "label_en": "200 V class three-phase",
+          "label_th": "200 V 3 เฟส"
+        },
+        {
+          "value": "3.5 to 300 kW (models 4A03P5 to 4A0300)",
+          "label_en": "400 V class three-phase",
+          "label_th": "400 V 3 เฟส"
+        },
+        {
+          "value": "Three-phase 200 to 240 VAC 50/60 Hz; three-phase 380 to 480 VAC 50/60 Hz",
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเข้า"
+        },
+        {
+          "value": "380 to 480 VAC -15 to +10%, 50/60 Hz ±2% (400 V class)",
+          "label_en": "Voltage / frequency tolerance",
+          "label_th": "ค่าคลาดเคลื่อนแรงดัน/ความถี่"
+        },
+        {
+          "value": "120° excitation method",
+          "label_en": "Control method",
+          "label_th": "วิธีควบคุม"
+        },
+        {
+          "value": "0.9 min. (at rated load)",
+          "label_en": "Input power factor",
+          "label_th": "Power factor ด้านเข้า"
+        },
+        {
+          "value": "150% braking torque for 30 s; 100% for 30 s at 25% ED; 80% continuous",
+          "label_en": "Regenerative torque",
+          "label_th": "แรงบิดเบรกคืนพลังงาน"
+        },
+        {
+          "value": "30 s at approx. 150% of rated current",
+          "label_en": "Overload protection",
+          "label_th": "การป้องกันโหลดเกิน"
+        }
+      ]
+    },
+    {
+      "title_en": "I/O and communication",
+      "title_th": "อินพุต/เอาต์พุต และการสื่อสาร",
+      "rows": [
+        {
+          "value": "8 digital inputs (S1 to S8), 3 analog inputs (A1 to A3)",
+          "label_en": "Inputs",
+          "label_th": "อินพุต"
+        },
+        {
+          "value": "4 relay outputs (M1-M2, M3-M4, M5-M6, MA/MB/MC; 250 VAC/30 VDC, max. 1 A), 2 analog outputs (FM, AM; -10 to +10 VDC or 4 to 20 mA)",
+          "label_en": "Outputs",
+          "label_th": "เอาต์พุต"
+        },
+        {
+          "value": "MEMOBUS/Modbus RS-422/RS-485, max. 115.2 kbps",
+          "label_en": "Built-in communication",
+          "label_th": "การสื่อสารในตัว"
+        },
+        {
+          "value": "CC-Link (SI-C3), DeviceNet (SI-N3), EtherCAT (SI-ES3), EtherNet/IP (SI-EN3, SI-EN3/D), MECHATROLINK-II (SI-T3), Modbus TCP/IP (SI-EM3, SI-EM3/D), PROFIBUS-DP (SI-P3), PROFINET",
+          "label_en": "Communication options",
+          "label_th": "การ์ดสื่อสารเสริม"
+        },
+        {
+          "value": "Analog output AO-A3, digital output DO-A3, 24 V power supply PS-A10LB/PS-A10HB, USB copy unit JVOP-181, DriveWizard Plus",
+          "label_en": "Other options",
+          "label_th": "อุปกรณ์เสริมอื่น"
+        }
+      ]
+    },
+    {
+      "title_en": "Environment and standards",
+      "title_th": "สภาพแวดล้อมและมาตรฐาน",
+      "rows": [
+        {
+          "value": "-10 to +50°C (IP00/open type); -10 to +40°C (IP20/UL Type 1)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "-20 to +60°C",
+          "label_en": "Storage temperature",
+          "label_th": "อุณหภูมิเก็บรักษา"
+        },
+        {
+          "value": "95% RH or less (non-condensing)",
+          "label_en": "Humidity",
+          "label_th": "ความชื้น"
+        },
+        {
+          "value": "Up to 1,000 m without derating, up to 3,000 m with derating",
+          "label_en": "Altitude",
+          "label_th": "ความสูงจากระดับน้ำทะเล"
+        },
+        {
+          "value": "IP20/UL Type 1 (smaller models), IP00/open type (larger models); external heatsink kit and IP20/NEMA 1 kit available",
+          "label_en": "Enclosure",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "UL508C, IEC 61800-5-1, IEC 61800-3, RoHS; UL, cUL, CE, CSA B44.1",
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    { "image": "", "title_en": "Elevators, lifts and escalators", "title_th": "ลิฟต์และบันไดเลื่อน" },
+    { "image": "", "title_en": "Cranes and hoists", "title_th": "เครนและรอก" },
+    { "image": "", "title_en": "Centrifuges", "title_th": "เครื่องหมุนเหวี่ยง" },
+    { "image": "", "title_en": "Winders and unwinders", "title_th": "เครื่องม้วนและคลายม้วน" },
+    { "image": "", "title_en": "Downhill conveyors", "title_th": "สายพานลำเลียงขาลง" },
+    { "image": "", "title_en": "Saws, large fans, machine tool spindles", "title_th": "เลื่อย พัดลมขนาดใหญ่ และสปินเดิลเครื่องจักรกล" },
+    { "image": "", "title_en": "Presses, dryers, vibratory equipment", "title_th": "เครื่องเพรส เครื่องอบแห้ง และอุปกรณ์สั่นสะเทือน" },
+    { "image": "", "title_en": "Test dynamometers", "title_th": "ไดนาโมมิเตอร์ทดสอบ" }
+  ],
+  "catalog_url": "https://www.yaskawa.eu.com/_downloads/download_d2151",
+  "model_prefixes": "",
+  "sources": [
+    {
+      "label": "R1000 Regenerative Unit brochure (YEU_INV_R1000_EN_v4, 02/2025), Yaskawa Europe",
+      "url": "https://www.yaskawa.eu.com/_downloads/download_d2151"
+    },
+    {
+      "label": "YASKAWA Power Regenerative Unit R1000 Quick Start Guide (TOEP C710656 09E)",
+      "url": "https://www.yaskawa.eu.com/_downloads/download_d5264"
+    },
+    {
+      "label": "R1000 Regenerative Braking Unit flyer (FL.R1000.01, 10/23/2023), Yaskawa America",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=FL.R1000.01&cmd=documents&openNewTab=true&documentName=FL.R1000.01.pdf"
+    },
+    {
+      "label": "R1000 Regenerative Braking Unit brochure (BL.R1000.01), Yaskawa America",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=BL.R1000.01&cmd=documents&openNewTab=true&documentName=BL.R1000.01.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "family_name": "R1000 Series is correct: Yaskawa Europe product page title 'R1000 Series'; QSG title 'YASKAWA R1000 Series Power Regenerative Unit'.",
+    "source_files": [
+      {
+        "file": "download_d2151 (YEU_INV_R1000_EN.pdf)",
+        "revision": "YEU_INV_R1000_EN_v4, 02/2025, 1,497,784 bytes",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d2151",
+        "pages_used": "features, applications, package selection, model designation (R1KIT), ratings table, specifications and options, connection diagram, dimensions"
+      },
+      {
+        "file": "download_d5264 (R1000 Quick Start Guide)",
+        "revision": "TOEP C710656 09E",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d5264",
+        "pages_used": "cover (kW ranges, type CIMR-RC), p.8 nameplate (CIMR-RA2A0005FAA), Table 1 installation environment, Table 6 model list, power supply voltage, EU/UL standards sections"
+      },
+      {
+        "file": "FL.R1000.01.pdf",
+        "revision": "10/23/2023",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=FL.R1000.01&cmd=documents&openNewTab=true&documentName=FL.R1000.01.pdf",
+        "pages_used": "p.1 I/O counts, communication options, certifications, highlights, applications; p.2 kit numbers R1000-240/480-xxHP"
+      },
+      {
+        "file": "BL.R1000.01.pdf",
+        "revision": "Yaskawa America brochure",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=BL.R1000.01&cmd=documents&openNewTab=true&documentName=BL.R1000.01.pdf",
+        "pages_used": "p.2-3 highlights, ambient by enclosure, certifications (UL, CE, RoHS, CSA B44.1), ROI statement; p.6-9 selection tables (CIMR-RU models); p.10 dimensions"
+      },
+      {
+        "file": "yaskawa.eu.com product page / yaskawa.com product page (HTML)",
+        "revision": "fetched 2026-12-12",
+        "url": "https://www.yaskawa.eu.com/products/ac-drives/regenerative-solutions/productdetail/product/cimr-rc4a0300aaa_1415",
+        "pages_used": "intro text, download list; yaskawa.com page: '5 - 500 HP (3.5 - 300 kW)'"
+      }
+    ],
+    "discontinued": "No discontinued/legacy statement found. Yaskawa Europe lists R1000 under Regenerative Solutions (not Legacy Drives) with a 02/2025 brochure; Yaskawa America flyer dated 10/2023 and product page active. is_legacy = false.",
+    "doc_conflicts": [
+      "Standards/certifications: EU brochure lists UL508C, IEC 61800-5-1, IEC 61800-3, RoHS; US flyer lists UL, cUL, RoHS, CSA B44.1; US brochure lists UL, CE, RoHS, CSA B44.1. Combined on the page.",
+      "Communication options: EU brochure lists CC-Link, DeviceNet, EtherCAT, EtherNet/IP, MECHATROLINK-II, Modbus TCP, PROFIBUS-DP; US flyer/brochure lists PROFINET (no code given) and no CC-Link/PROFIBUS-DP. Union used; PROFINET option code not given.",
+      "EU brochure ratings table text extraction is shifted by one row (kit 0003 row empty); mapped kit 0003 -> CIMR-RC4A03P5FAA 3.5 kW ... kit 0300 -> CIMR-RC4A0300AAA 300 kW by order."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (application list put in application_items)",
+      "highlights[].image / application_items[].image",
+      "model_prefixes (see variants.prefix_note)",
+      "200 V class voltage tolerance (only 400 V tolerance given in EU brochure; 200 V class only sold via QSG/US docs without tolerance in pages read)",
+      "Per-model dimensions/weights not put on page"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "Power regenerative unit that feeds braking energy ... 3.5 to 300 kW.", "why": "Built from EU brochure intro and QSG cover kW ranges." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from EU brochure p.1-3 and specifications, QSG cover, US brochure p.3 (DC to three-phase AC conversion, system components)." },
+      { "field": "highlights", "text": "All 5 titles and bodies", "why": "Condensed from EU brochure feature texts and US flyer/brochure; titles by editor. ROI sentence from US flyer/brochure." },
+      { "field": "spec_groups 'I/O and communication' Inputs/Outputs", "text": "8 DI, 3 AI, 4 relay outputs, 2 AO with terminal names", "why": "Counts from US flyer; terminal names and ratings read from EU brochure connection diagram." },
+      { "field": "spec_groups 'Environment and standards' Enclosure", "text": "IP20/UL Type 1 (smaller models), IP00/open type (larger models)", "why": "Generalized from EU dimensions table and US selection table footnotes (FAA = UL Type 1/IP20, AAA = Open-Type/IP00); exact split not put on page." },
+      { "field": "spec_groups 'Environment and standards' Standards", "text": "Combined list", "why": "Union of EU brochure, US flyer and US brochure certifications." },
+      { "field": "spec_groups grouping and labels", "text": "Group titles", "why": "Grouping chosen by editor, mirrors V1000 file." },
+      { "field": "application_items", "text": "8 items", "why": "Merged from EU brochure 'For a wide range of applications' list and US flyer typical applications; Thai titles by editor." },
+      { "field": "symbols lost in PDF text extraction", "text": "°, ±, ²", "why": "pdftotext output replacement characters; restored by editor." }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "R1000 Technical Manual (SIEP C710656 09D), 11,728,128 bytes (>10 MB)",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d5265"
+      }
+    ],
+    "variants": {
+      "model_code_pattern": "CIMR-R{region}{voltage}A{capacity}{enclosure}AA. Region: A (QSG nameplate example CIMR-RA2A0005FAA), C = Europe (CIMR-RC4A...), U = USA (CIMR-RU2A.../CIMR-RU4A...). Voltage: 2 = three-phase 200 V (2A03P5, 0005, 0007, 0010, 0014, 0017, 0020, 0028, 0035, 0053, 0073, 0105), 4 = three-phase 400 V (4A03P5, 0005, 0007, 0010, 0014, 0017, 0020, 0028, 0035, 0043, 0053, 0073, 0105, 0150, 0210, 0300). Enclosure: F = UL Type 1/IP20, A = Open-Type/IP00. Kits: EU R1KIT4{0003-0300}AA{A|B}AA (B = with IP20 reactor cover); US R1000-240-{5-150}HP and R1000-480-{5-500}HP.",
+      "prefix_note": "model_prefixes left empty. The common prefix of all unit models in the documents is 'CIMR-R' (CIMR-RA/RC/RU), which does not end with '-'. The only '-'-ending prefix that covers them is 'CIMR-', which also matches every other Yaskawa drive (A1000, V1000, GA500, etc.) and would mis-link products. Recommend 'CIMR-R' if the house rule allows it. No R1000 products were found in the DB (read-only check: model LIKE 'CIMR-R%' for brand 2 returned 0 rows).",
+      "other_prefixes_used_in_system": "Kit numbers R1KIT4..., R1000-240-/R1000-480-; reactors B15xxxxx, LR3 40-4/xx, URX/05P00620-xxxx; option cards SI-xx3; not separate series."
+    }
+  }
+}

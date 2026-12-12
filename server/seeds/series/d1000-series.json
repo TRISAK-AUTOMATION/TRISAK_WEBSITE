@@ -1,0 +1,317 @@
+{
+  "name": "D1000 Series",
+  "slug": "d1000-series",
+  "tagline": "Regenerative converter (active front end) that returns braking energy to the grid with less than 5% input current THD, for single drives or common DC bus systems up to 630 kW.",
+  "tagline_th": "ชุดแปลงไฟแบบรีเจนเนอเรทีฟ (active front end) คืนพลังงานเบรกกลับเข้าระบบไฟ ฮาร์มอนิกกระแสอินพุตต่ำกว่า 5% ใช้กับอินเวอร์เตอร์ตัวเดียวหรือระบบ DC bus ร่วม พิกัดสูงสุด 630 kW",
+  "description": "D1000 is a regenerative converter unit, a low-harmonic active front end that supplies a controlled DC bus to inverter drives, servo drives or robots and feeds excess braking energy back to the power grid instead of dissipating it as heat in braking resistors. It is available for three-phase 200 to 240 VAC (rated output capacity 5 to 130 kW, 330 VDC output) and three-phase 380 to 480 VAC (5 to 630 kW, 660 VDC output). The sinusoidal input current has a total harmonic distortion of less than 5% and an input power factor of 0.99 min. at rated operation, and the DC voltage can be boosted so connected drives get the same DC voltage regardless of the supply voltage. Overload capability is 150% of rated output current for 60 s. D1000 can supply one drive (1:1) or several drives on a shared DC bus (1:n). It is sold as a kit with one part number that includes the D1000 unit, input reactor(s), a harmonic filter module or kit and, optionally, an EMC filter.",
+  "description_th": "D1000 คือชุดแปลงไฟแบบรีเจนเนอเรทีฟ (active front end ฮาร์มอนิกต่ำ) จ่ายไฟ DC bus ที่ควบคุมแรงดันได้ให้อินเวอร์เตอร์ เซอร์โวไดรฟ์ หรือหุ่นยนต์ และคืนพลังงานส่วนเกินจากการเบรกกลับเข้าระบบไฟ แทนที่จะทิ้งเป็นความร้อนในตัวต้านทานเบรก มีรุ่นสำหรับไฟ 200 ถึง 240 VAC 3 เฟส (พิกัดกำลังเอาต์พุต 5 ถึง 130 kW, เอาต์พุต 330 VDC) และ 380 ถึง 480 VAC 3 เฟส (5 ถึง 630 kW, เอาต์พุต 660 VDC) กระแสอินพุตเป็นรูปไซน์ มีความเพี้ยนฮาร์มอนิกรวมต่ำกว่า 5% และ power factor อินพุตไม่ต่ำกว่า 0.99 ที่พิกัด แรงดัน DC เพิ่ม (boost) ได้ อินเวอร์เตอร์ที่ต่ออยู่จึงได้แรงดัน DC เท่าเดิมไม่ว่าแรงดันไฟเข้าจะเป็นเท่าใด รับโหลดเกินได้ 150% ของกระแสพิกัด 60 วินาที D1000 จ่ายไฟให้อินเวอร์เตอร์ตัวเดียว (1:1) หรือหลายตัวบน DC bus ร่วม (1:n) ได้ จำหน่ายเป็นชุด kit รหัสเดียว ประกอบด้วยตัว D1000, input reactor, harmonic filter module หรือ filter kit และ EMC filter (เลือกได้)",
+  "key_specs": [
+    {
+      "value": "5 to 130 kW (200 V class), 5 to 630 kW (400 V class)",
+      "label_en": "Rated output capacity",
+      "label_th": "พิกัดกำลังเอาต์พุต"
+    },
+    {
+      "value": "3-phase 200 to 240 VAC / 3-phase 380 to 480 VAC",
+      "label_en": "Power supply",
+      "label_th": "แหล่งจ่ายไฟ"
+    },
+    {
+      "value": "Less than 5% THD, power factor 0.99 min.",
+      "label_en": "Input current harmonics",
+      "label_th": "ฮาร์มอนิกกระแสอินพุต"
+    },
+    {
+      "value": "150% of rated output current for 60 s",
+      "label_en": "Overload capability",
+      "label_th": "พิกัดโหลดเกิน"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Energy back to the grid",
+      "title_th": "คืนพลังงานกลับเข้าระบบไฟ",
+      "body_en": "D1000 makes excess braking energy available to other consumers on the same grid instead of wasting it as heat. Full braking power with a 100% duty cycle allows shorter machine cycles.",
+      "body_th": "D1000 นำพลังงานส่วนเกินจากการเบรกไปให้อุปกรณ์อื่นในระบบไฟเดียวกันใช้ แทนที่จะสูญเสียเป็นความร้อน ให้กำลังเบรกเต็มที่ที่ duty cycle 100% จึงลดรอบเวลาการทำงานของเครื่องได้"
+    },
+    {
+      "image": "",
+      "title_en": "Clean power",
+      "title_th": "ไฟสะอาด ฮาร์มอนิกต่ำ",
+      "body_en": "The sinusoidal input current has a total harmonic distortion of less than 5% and a power factor of about 0.99. This reduces losses in generators and transformers and disturbance to other equipment, and helps meet IEEE 519.",
+      "body_th": "กระแสอินพุตเป็นรูปไซน์ มีความเพี้ยนฮาร์มอนิกรวมต่ำกว่า 5% และ power factor ประมาณ 0.99 ช่วยลดการสูญเสียในเครื่องกำเนิดไฟฟ้าและหม้อแปลง ลดการรบกวนอุปกรณ์อื่น และช่วยให้ผ่านเกณฑ์ IEEE 519"
+    },
+    {
+      "image": "",
+      "title_en": "Regulated, boostable DC bus",
+      "title_th": "DC bus ควบคุมแรงดันและ boost ได้",
+      "body_en": "A controlled, boostable DC voltage gives connected drives the same DC voltage regardless of the supply voltage, so the machine performs the same wherever it is installed.",
+      "body_th": "แรงดัน DC ที่ควบคุมและ boost ได้ ทำให้อินเวอร์เตอร์ที่ต่ออยู่ได้แรงดัน DC เท่าเดิมไม่ว่าแรงดันไฟเข้าจะเป็นเท่าใด เครื่องจักรจึงทำงานได้เหมือนกันไม่ว่าจะติดตั้งที่ไหน"
+    },
+    {
+      "image": "",
+      "title_en": "No braking resistors",
+      "title_th": "ไม่ต้องใช้ตัวต้านทานเบรก",
+      "body_en": "D1000 does away with braking choppers and resistors. This saves space, reduces the risk of fire and the need for ventilation, and removes maintenance such as resistor cleaning.",
+      "body_th": "D1000 ไม่ต้องใช้ braking chopper และตัวต้านทานเบรก ช่วยประหยัดพื้นที่ ลดความเสี่ยงไฟไหม้และความต้องการระบายอากาศ และไม่ต้องบำรุงรักษา เช่น ทำความสะอาดตัวต้านทาน"
+    },
+    {
+      "image": "",
+      "title_en": "Single drive or common DC bus",
+      "title_th": "ใช้กับอินเวอร์เตอร์ตัวเดียวหรือ DC bus ร่วม",
+      "body_en": "D1000 supplies one drive (1:1) or a shared DC bus for several inverter drives, servo systems or robots (1:n). In a 1:n system energy is shared on the DC bus, which reduces the power taken from the grid and gives a single point of supply.",
+      "body_th": "D1000 จ่ายไฟให้อินเวอร์เตอร์ตัวเดียว (1:1) หรือ DC bus ร่วมสำหรับอินเวอร์เตอร์ เซอร์โว หรือหุ่นยนต์หลายตัว (1:n) ในระบบ 1:n พลังงานถูกแบ่งใช้กันบน DC bus ลดการดึงไฟจากระบบ และมีจุดจ่ายไฟจุดเดียว"
+    },
+    {
+      "image": "",
+      "title_en": "One part number kit",
+      "title_th": "ชุด kit รหัสเดียว",
+      "body_en": "D1000 comes as a pre-configured kit with one part number for the converter unit, input reactor(s), harmonic filter and optional EMC filter, which makes ordering simple and ensures parts compatibility. It complies with UL, CE and RoHS.",
+      "body_th": "D1000 มาเป็นชุด kit ที่จัดไว้แล้วด้วยรหัสสินค้าเดียว ประกอบด้วยตัวแปลงไฟ, input reactor, harmonic filter และ EMC filter (เลือกได้) สั่งซื้อง่ายและมั่นใจว่าชิ้นส่วนเข้ากันได้ ผ่านมาตรฐาน UL, CE และ RoHS"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Ratings",
+      "title_th": "พิกัด",
+      "rows": [
+        {
+          "value": "5, 10, 20, 30, 50, 65, 90, 130 kW",
+          "label_en": "200 V class rated output capacity",
+          "label_th": "พิกัดกำลังเอาต์พุต รุ่น 200 V"
+        },
+        {
+          "value": "5, 10, 20, 30, 40, 60, 100, 130, 185, 270, 370, 630 kW",
+          "label_en": "400 V class rated output capacity",
+          "label_th": "พิกัดกำลังเอาต์พุต รุ่น 400 V"
+        },
+        {
+          "value": "3.7 to 110 kW (200 V class), 3.7 to 560 kW (400 V class)",
+          "label_en": "Max. applicable motor capacity",
+          "label_th": "ขนาดมอเตอร์สูงสุดที่ใช้ได้"
+        },
+        {
+          "value": "15 to 394 A (200 V class), 8 to 955 A (400 V class)",
+          "label_en": "Rated output current (DC)",
+          "label_th": "กระแสเอาต์พุตพิกัด (DC)"
+        },
+        {
+          "value": "330 VDC (200 V class), 660 VDC (400 V class)",
+          "label_en": "Rated output voltage",
+          "label_th": "แรงดันเอาต์พุตพิกัด"
+        },
+        {
+          "value": "Three-phase 200 to 240 VAC or 380 to 480 VAC, -15% to +10%; 50/60 Hz ±2%",
+          "label_en": "Rated input voltage and frequency",
+          "label_th": "แรงดันและความถี่ไฟเข้า"
+        },
+        {
+          "value": "0.99 min. (rated operation)",
+          "label_en": "Input power factor",
+          "label_th": "Power factor อินพุต"
+        },
+        {
+          "value": "Less than 5% THD",
+          "label_en": "Input current harmonics",
+          "label_th": "ฮาร์มอนิกกระแสอินพุต"
+        },
+        {
+          "value": "Operation stops after 60 s at 150% of rated output current",
+          "label_en": "Overload capability",
+          "label_th": "พิกัดโหลดเกิน"
+        },
+        {
+          "value": "±5%",
+          "label_en": "Output voltage accuracy",
+          "label_th": "ความแม่นยำแรงดันเอาต์พุต"
+        },
+        {
+          "value": "4 or 6 kHz depending on model",
+          "label_en": "Carrier frequency",
+          "label_th": "ความถี่ carrier"
+        },
+        {
+          "value": "Operation stops for a deviation of ±6 Hz or more from the rated input frequency",
+          "label_en": "Power supply frequency fault",
+          "label_th": "ความผิดปกติของความถี่ไฟเข้า"
+        }
+      ]
+    },
+    {
+      "title_en": "I/O and communication",
+      "title_th": "I/O และการสื่อสาร",
+      "rows": [
+        {
+          "value": "8 digital inputs, 3 analog inputs, 4 relay outputs, 2 analog outputs",
+          "label_en": "Standard I/O",
+          "label_th": "I/O มาตรฐาน"
+        },
+        {
+          "value": "250 VAC / 30 VDC, max. 1 A",
+          "label_en": "Relay output rating",
+          "label_th": "พิกัดเอาต์พุตรีเลย์"
+        },
+        {
+          "value": "MEMOBUS/Modbus RTU, RS-422/RS-485, max. 115.2 kbps",
+          "label_en": "Communication (built in)",
+          "label_th": "การสื่อสาร (ในตัว)"
+        },
+        {
+          "value": "CANopen, CC-Link, DeviceNet, EtherCAT, EtherNet/IP (single/dual port), MECHATROLINK-II, Modbus TCP (single/dual port), PROFINET, PROFIBUS-DP",
+          "label_en": "Communication option cards",
+          "label_th": "การ์ดสื่อสารเสริม"
+        },
+        {
+          "value": "AO-A3 (2-channel analog output), DO-A3 (8-channel digital output)",
+          "label_en": "I/O option cards",
+          "label_th": "การ์ด I/O เสริม"
+        },
+        {
+          "value": "24 V power supply, USB copy unit, LCD operator, mounting frame, heatsink outside mounting kit, DriveWizard Plus",
+          "label_en": "Other options",
+          "label_th": "อุปกรณ์เสริมอื่น"
+        }
+      ]
+    },
+    {
+      "title_en": "Protection and environment",
+      "title_th": "การป้องกันและสภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "IP00/IP20 open type, indoor use",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "-10 to +50°C (IP00)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "-20 to +60°C (short-term, during transportation)",
+          "label_en": "Storage temperature",
+          "label_th": "อุณหภูมิเก็บรักษา"
+        },
+        {
+          "value": "95% RH or less (non-condensing)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "Up to 1000 m (derating above 1000 m, max. 3000 m)",
+          "label_en": "Altitude",
+          "label_th": "ความสูงติดตั้ง"
+        },
+        {
+          "value": "10 to 20 Hz at 9.8 m/s² (5.9 m/s² for 4A0630); 20 to 55 Hz at 5.9 or 2.0 m/s² depending on model",
+          "label_en": "Vibration",
+          "label_th": "ความสั่นสะเทือน"
+        },
+        {
+          "value": "UL508C, IEC 61800-5-1, IEC 61800-3, RoHS, CSA B44.1; LCL filter: EN 61558-2-20 (not UL certified)",
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    { "image": "", "title_en": "Motor test benches", "title_th": "แท่นทดสอบมอเตอร์" },
+    { "image": "", "title_en": "Robots", "title_th": "หุ่นยนต์" },
+    { "image": "", "title_en": "Cranes and hoists", "title_th": "เครน และรอก" },
+    { "image": "", "title_en": "Winders", "title_th": "เครื่องม้วน" },
+    { "image": "", "title_en": "Elevators", "title_th": "ลิฟต์" },
+    { "image": "", "title_en": "Escalators", "title_th": "บันไดเลื่อน" },
+    { "image": "", "title_en": "Centrifugal separators", "title_th": "เครื่องแยกแบบหมุนเหวี่ยง" },
+    { "image": "", "title_en": "Presses", "title_th": "เครื่องเพรส" },
+    { "image": "", "title_en": "Downhill conveyors", "title_th": "สายพานลำเลียงขาลง" }
+  ],
+  "catalog_url": "https://www.yaskawa.eu.com/_downloads/download_d2109",
+  "model_prefixes": "D1000-",
+  "sources": [
+    {
+      "label": "D1000 Regenerative Converter Unit brochure (YEU_INV_D1000_EN_v7), p.1-20",
+      "url": "https://www.yaskawa.eu.com/_downloads/download_d2109"
+    },
+    {
+      "label": "D1000 Regenerative Converter Unit brochure (BL.D1000.01, Yaskawa America)",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=BL.D1000.01&cmd=documents&openNewTab=true&documentName=BL.D1000.01.pdf"
+    },
+    {
+      "label": "D1000 flyer (FL.D1000.01, 10/23/2023, Yaskawa America)",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=FL.D1000.01&cmd=documents&openNewTab=true&documentName=FL.D1000.01.pdf"
+    },
+    {
+      "label": "Yaskawa America D1000 Regenerative Converter product page",
+      "url": "https://www.yaskawa.com/products/drives/industrial-ac-drives/system-components/d1000-regenerative-converter"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "family_name": "D1000 Series is correct: EU brochure title 'D1000 Regenerative Converter Unit', yaskawa.com page 'D1000 Regenerative Converter'.",
+    "source_files": [
+      {
+        "file": "download_d2109 (D1000 brochure, EN)",
+        "revision": "YEU_INV_D1000_EN_v7, 3,339,129 bytes",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d2109",
+        "pages_used": "intro/features, 1:1 and 1:n configurations, applications, package selection, model number key (D1KIT...), package data (CIMR-DC2A/DC4A units), specifications/options table, connection diagram"
+      },
+      {
+        "file": "BL.D1000.01.pdf (US brochure)",
+        "revision": "BL.D1000.01, 1,332,445 bytes",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=BL.D1000.01&cmd=documents&openNewTab=true&documentName=BL.D1000.01.pdf",
+        "pages_used": "2-3 (features), 4-5 (configurations, applications), 8-9 (model designation D1000-240-/480-, kit table), 10-11 (specifications CIMR-DU, options, connection diagram), 12+ (dimensions)"
+      },
+      {
+        "file": "FL.D1000.01.pdf (US flyer)",
+        "revision": "FL.D1000.01, 10/23/2023",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=FL.D1000.01&cmd=documents&openNewTab=true&documentName=FL.D1000.01.pdf",
+        "pages_used": "1 (HP ranges, standard I/O counts, certification, comm options, typical applications), 2 (capacities)"
+      },
+      {
+        "file": "d1000-regenerative-converter (HTML product page)",
+        "revision": "fetched 2026-12-12",
+        "url": "https://www.yaskawa.com/products/drives/industrial-ac-drives/system-components/d1000-regenerative-converter",
+        "pages_used": "overview and Highlights list"
+      }
+    ],
+    "discontinued": "No document marks D1000 as discontinued or legacy. yaskawa.com product page (fetched 2026-12-12) presents it as a current product; US flyer dated 10/23/2023. is_legacy set to false.",
+    "model_prefixes_choice": "Chose 'D1000-' (Yaskawa America kit numbers, e.g. D1000-240-5HP, D1000-480-750HP). Unit model codes are CIMR-DC2A/CIMR-DC4A (EU brochure) and CIMR-DU2A/CIMR-DU4A (US brochure); their common prefix 'CIMR-D' does not end with '-' and 'CIMR-' would catch all Yaskawa drives. EU kit codes are D1KIT2.../D1KIT4... (no dash). No D1000 products found in DB yet (read-only check on model/item_no), so nothing is linked now; user may need to add 'CIMR-D'/'D1KIT' style prefixes manually if products use those codes.",
+    "doc_conflicts": [
+      "Overload: EU brochure spec table and US brochure features say 150% for 60 s (US also 200% for 3 s); US flyer says 150% for 30 s. Used 150% for 60 s (spec table).",
+      "DC output voltage of 200 V class: brochures say 330 VDC; US flyer capacity table says 325 VDC output. Used 330 VDC.",
+      "Model codes differ by region: EU CIMR-DC.... / D1KIT...; US CIMR-DU.... / D1000-240-xxHP, D1000-480-xxHP.",
+      "Rated input current AC (A) of 2A0005: EU text extraction shows 12 A, US brochure 15 A. Per-model input current not put on page.",
+      "Communication option model codes are misaligned in both brochures' text extraction (option names vs SI-xx codes); only option names used. PROFIBUS-DP appears in EU brochure only; CANopen and PROFINET appear in US brochure.",
+      "Standard I/O counts (8 DI, 3 AI, 4 relay, 2 AO) from US flyer; connection diagram shows analog inputs A1-A3 and several digital inputs as '(Reserved)'."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (application list put in application_items)",
+      "highlights[].image / application_items[].image",
+      "Dimensions/weights not put on page (per-model tables only)"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "Whole tagline", "why": "Built from EU brochure intro (low-harmonics active front end, energy back to grid, <5% THD) and kW range from spec table." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from EU brochure intro, package and specification pages, and US brochure features." },
+      { "field": "highlights", "text": "All 6 titles and bodies", "why": "Condensed from EU brochure feature blocks (Energy efficient, Clean power, Location independent, Cool operation, Easy to handle package, Ready for global use) and configuration page; IEEE 519 from US brochure." },
+      { "field": "spec_groups 'Max. applicable motor capacity' and 'Rated output current (DC)'", "text": "3.7 to 110 kW / 3.7 to 560 kW; 15 to 394 A / 8 to 955 A", "why": "Min/max ranges taken from per-model spec table columns." },
+      { "field": "spec_groups 'Carrier frequency' and 'Vibration'", "text": "4 or 6 kHz depending on model; vibration summary", "why": "Per-model values condensed; carrier per-model column alignment unclear in text extraction." },
+      { "field": "spec_groups 'Other options'", "text": "24 V power supply, USB copy unit, LCD operator, mounting frame, heatsink outside mounting kit, DriveWizard Plus", "why": "Option names from EU brochure options table; model codes omitted due to misaligned extraction." },
+      { "field": "application_items", "text": "Thai titles", "why": "Translated; 'Downhill conveyors' from US flyer, others from EU brochure applications page." },
+      { "field": "key_specs 'Input current harmonics'", "text": "Less than 5% THD, power factor 0.99 min.", "why": "Combined from brochure intro (THD) and spec table (power factor)." }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "TOEPC71065607.pdf (D1000 Technical Manual, TOEP C710656 07)",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=TOEPC71065607&cmd=documents&openNewTab=true&documentName=TOEPC71065607.pdf",
+        "reason": "22.7 MB, over 10 MB limit; not read"
+      }
+    ],
+    "variants": "200 V class units CIMR-DC2A0005/0010/0020/0030/0050/0065/0090/0130 (EU) = CIMR-DU2A... (US); 400 V class CIMR-DC4A0005/0010/0020/0030/0040/0060/0100/0130/0185/0270/0370/0630. Kits: EU D1KIT2xxxxABAAA / D1KIT4xxxxA..AB; US D1000-240-5HP to 150HP, D1000-480-5HP to 750HP."
+  }
+}
