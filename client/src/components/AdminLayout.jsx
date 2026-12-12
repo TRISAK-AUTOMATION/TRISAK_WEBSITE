@@ -20,6 +20,7 @@ const NAV_SECTIONS = [
       { label: "History", to: "/admin/history" },
       { label: "Products", to: "/admin/products-page" },
       { label: "Contact Us", to: "/admin/contact" },
+      { label: "Our Work", to: "/admin/our-work" },
       { label: "Our Customers", to: "/admin/customers" },
       { label: "Industries Slider", to: "/admin/industries" },
       { label: "Footer", to: "/admin/footer" },

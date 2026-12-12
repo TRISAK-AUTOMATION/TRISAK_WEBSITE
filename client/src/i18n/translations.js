@@ -445,6 +445,8 @@ export const translations = {
       moreDetail: "See the details",
       moreWithWork: "See details & {n} projects",
       otherProjects: "More of our work",
+      workLede: "Automation projects we have delivered for Thai industry, across every solution.",
+      workEmpty: "Our project write-ups are on their way.",
       // Each solution's own page (/automation-solution/:slug), by slug.
       details: {
         "hmi-plc-solutions": {
@@ -1354,6 +1356,8 @@ export const translations = {
       moreDetail: "ดูรายละเอียด",
       moreWithWork: "ดูรายละเอียดและผลงาน {n} โครงการ",
       otherProjects: "ผลงานอื่นของเรา",
+      workLede: "งานระบบอัตโนมัติที่เราส่งมอบให้ภาคอุตสาหกรรมไทย จากทุกโซลูชัน",
+      workEmpty: "กำลังรวบรวมผลงาน เร็ว ๆ นี้",
       details: {
         "hmi-plc-solutions": {
           image: "/images/solutions/hmi-plc.webp",

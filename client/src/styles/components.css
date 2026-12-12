@@ -9377,6 +9377,9 @@ a.sol-work__link:focus-visible {
 
 .sol-work__media {
   aspect-ratio: 16 / 10;
+  flex-shrink: 0;
+  /* without it a tall photo stretches the box past 16:10 (aspect-ratio yields to content size) */
+  overflow: hidden;
   background: linear-gradient(135deg, #0d2997, #0a1a52);
 }
 
@@ -12120,4 +12123,14 @@ button.home-closing__btn {
 @keyframes story-cue-bob {
   0%, 100% { translate: 0 0; }
   50% { translate: 0 6px; }
+}
+
+.sol-work__empty {
+  text-align: center;
+  color: var(--text-muted, #64748b);
+}
+
+/* all-work page (/projects): hero copy sits in the vertical middle */
+.hero.work-hero {
+  align-items: center;
 }

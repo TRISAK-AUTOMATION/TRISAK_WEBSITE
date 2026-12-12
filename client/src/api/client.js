@@ -523,6 +523,8 @@ export const api = {
     authRequest("/admin/footer-content", { method: "PUT", body: JSON.stringify(payload) }),
 
   adminGetAutomationSolutionContent: () => authRequest("/admin/automation-solution-content"),
+  adminUpdateWorkPageHero: (payload) =>
+    authRequest("/admin/work-page-hero", { method: "PUT", body: JSON.stringify(payload) }),
   adminUpdateAutomationSolutionContent: (payload) =>
     authRequest("/admin/automation-solution-content", { method: "PUT", body: JSON.stringify(payload) }),
 

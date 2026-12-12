@@ -52,6 +52,7 @@ export function localizeSolutionDetail(detail, lang) {
     projects: (detail.projects || []).map((p) => ({
       id: p.id,
       image: p.image || "",
+      imagePosition: p.image_position || null,
       title: pick(p, "title") || "",
       client: pick(p, "client") || "",
       result: pick(p, "result") || "",
