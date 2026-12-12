@@ -11680,7 +11680,12 @@ button.home-closing__btn {
 .hero--home .hero-stats__name {
   font-size: 13.5px;
   line-height: 1.45;
-  color: var(--text);
+  font-weight: 500;
+  color: var(--hero-navy);
+}
+/* the left wash is lighter now (PR #146): the small eyebrow needs weight */
+.hero--home .hero__meta {
+  font-weight: 600;
 }
 .hero--home .hero-stats__cell + .hero-stats__cell {
   border-left-color: var(--line);
