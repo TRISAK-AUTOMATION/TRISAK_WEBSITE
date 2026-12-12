@@ -1208,26 +1208,6 @@
   background: #fff;
 }
 
-.industry-slide__explore {
-  align-self: flex-start;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #fff;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
-  padding-bottom: 4px;
-  transition: border-color 0.2s ease, opacity 0.2s ease;
-}
-
-.industry-slide__explore:hover {
-  border-color: #fff;
-  opacity: 0.85;
-}
-
 /* ---- side slide content (vertical text) ---- */
 .industry-slide__vertical {
   position: absolute;
@@ -1454,30 +1434,6 @@
 }
 .industry-slide__bullets li::before {
   background: #8fa6ff;
-}
-.industry-slide__explore {
-  gap: 10px;
-  padding: 10px 20px;
-  border: 0;
-  border-radius: 999px;
-  background: #ffffff;
-  color: #0b1b3f;
-  font-family: inherit;
-  font-size: 14px;
-  font-weight: 600;
-  letter-spacing: 0;
-  text-transform: none;
-  transition: background 0.2s ease;
-}
-.industry-slide__explore:hover {
-  opacity: 1;
-  background: #e8eeff;
-}
-.industry-slide__explore .btn-arrow {
-  transition: translate 0.2s ease;
-}
-.industry-slide__explore:hover .btn-arrow {
-  translate: 4px 0;
 }
 .industries-slider__arrow {
   width: 44px;

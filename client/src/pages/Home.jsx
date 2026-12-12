@@ -276,7 +276,6 @@ export default function Home() {
           {loaded && (
             <IndustriesSlider
               industries={data.industries || buildFallbackIndustries(translations.en.industries, translations.th.industries)}
-              exploreLabel={t("exploreMore")}
               lang={lang}
             />
           )}
