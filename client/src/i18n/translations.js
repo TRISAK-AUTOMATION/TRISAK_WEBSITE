@@ -158,7 +158,6 @@ export const translations = {
         email: "Email",
       },
     },
-    exploreMore: "Explore More",
     industries: [
       "Manufacturing",
       "Automotive",
@@ -1068,7 +1067,6 @@ export const translations = {
         email: "อีเมล",
       },
     },
-    exploreMore: "ดูเพิ่มเติม",
     industries: [
       "อุตสาหกรรมการผลิต",
       "ยานยนต์",
