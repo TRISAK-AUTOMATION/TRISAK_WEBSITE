@@ -3,6 +3,7 @@ import { useNavigate, useParams } from "react-router-dom";
 import { api } from "../../api/client.js";
 import AdminBreadcrumb from "../../components/AdminBreadcrumb.jsx";
 import ImageUploadField from "../../components/ImageUploadField.jsx";
+import PhotoPositionField from "../../components/PhotoPositionField.jsx";
 import SuccessModal from "../../components/SuccessModal.jsx";
 import CategoryLineIcon, { CATEGORY_ICON_OPTIONS } from "../../components/categoryIcons.jsx";
 import { flattenCategoryTree } from "../../utils/flattenCategoryTree.js";
@@ -54,6 +55,8 @@ export default function AdminCategoryForm() {
   const [nameTh, setNameTh] = useState("");
   const [summaryEn, setSummaryEn] = useState("");
   const [summaryTh, setSummaryTh] = useState("");
+  const [heroBgImage, setHeroBgImage] = useState(""); // migration 072
+  const [heroBgPosition, setHeroBgPosition] = useState(null);
   const [allCategories, setAllCategories] = useState([]);
   const [loading, setLoading] = useState(isEdit);
   const [saving, setSaving] = useState(false);
@@ -81,6 +84,8 @@ export default function AdminCategoryForm() {
         setNameTh(c.name_th || "");
         setSummaryEn(c.summary_en || "");
         setSummaryTh(c.summary_th || "");
+        setHeroBgImage(c.hero_bg_image || "");
+        setHeroBgPosition(c.hero_bg_position || null);
       })
       .catch((err) => setError(err.message))
       .finally(() => setLoading(false));
@@ -110,13 +115,13 @@ export default function AdminCategoryForm() {
         sortOrder: nextSortOrder,
       };
       // guide texts only belong to product types (top level)
-      const guide = newParentId === null ? { nameTh, summaryEn, summaryTh } : {};
+      const guide = newParentId === null ? { nameTh, summaryEn, summaryTh, heroBgImage, heroBgPosition } : {};
       if (isEdit) {
         await api.adminUpdateCategory(id, { ...payload, ...guide });
       } else {
         const created = await api.adminCreateCategory(payload);
         // creating doesn't take the guide texts; write them right after
-        if (created?.id && (nameTh || summaryEn || summaryTh) && newParentId === null) {
+        if (created?.id && (nameTh || summaryEn || summaryTh || heroBgImage) && newParentId === null) {
           await api.adminUpdateCategory(created.id, { ...payload, ...guide });
         }
       }
@@ -282,6 +287,15 @@ export default function AdminCategoryForm() {
                 รูปภาพหมวดหมู่ — หน้าสินค้า (/products) จะแสดงรูปนี้แทนไอคอน แนะนำภาพสินค้าพื้นหลังโปร่งใส (PNG/WebP)
               </div>
               <ImageUploadField value={imageUrl} onChange={setImageUrl} />
+              {!parentId && (
+                <div style={{ marginTop: 32 }}>
+                  <div className="admin-edit-notice">
+                    รูป Hero — พื้นหลังส่วนบนของหน้า /products/series/{slug || "…"} แนะนำภาพแนวนอน 3:1 ขนาด 3840×1280 (ชัดบนจอสเกล 125–200%) เป็น WebP หรือ JPG ข้อความอยู่ซ้าย วางสินค้าไว้ครึ่งขวา เว้นว่าง = ใช้รูป Hero ของหน้า Products
+                  </div>
+                  <ImageUploadField value={heroBgImage} onChange={setHeroBgImage} uploadSize="hero" minWidth={3840} />
+                  <PhotoPositionField imageUrl={heroBgImage} value={heroBgPosition} onChange={setHeroBgPosition} aspectRatio={3} />
+                </div>
+              )}
             </>
           )}
         </div>

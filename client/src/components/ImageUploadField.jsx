@@ -29,6 +29,7 @@ export default function ImageUploadField({
   maxSizeMB = null,
   minWidth = null,
   emptyLabel = "Click to upload image",
+  uploadSize = undefined, // "hero": the server keeps a full-width photo at up to 3840px
 }) {
   const [uploading, setUploading] = useState(false);
   const [error, setError] = useState("");
@@ -75,7 +76,7 @@ export default function ImageUploadField({
     setUploading(true);
     setError("");
     try {
-      const { url } = await api.adminUploadImage(file);
+      const { url } = await api.adminUploadImage(file, { size: uploadSize });
       onChange(url);
     } catch (err) {
       setError(err.message || "Upload failed");

@@ -10947,6 +10947,11 @@ a.brand-card__chip:focus-visible {
   margin-bottom: 20px;
 }
 
+/* product-type heroes: copy sits in the vertical middle (other heroes keep it at the bottom) */
+.hero.guide-hero {
+  align-items: center;
+}
+
 /* Servo / Inverter: the intro follows the sub directly (the sub has no bottom margin here) */
 .guide-hero .landing-hero__intro {
   margin: 12px 0 0;
