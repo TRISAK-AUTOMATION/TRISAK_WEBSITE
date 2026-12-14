@@ -10840,6 +10840,18 @@ a.brand-card__chip:focus-visible {
 /* no photo: light hero */
 .sol-hero .sol-hero__tab {
   color: #3d4566;
+  background: #ffffff;
+}
+/* "Our services": solid white with blue text, readable over the photo */
+.sol-hero .btn-light {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: var(--accent-signal);
+}
+.sol-hero .btn-light:hover {
+  background: var(--accent-signal);
+  border-color: var(--accent-signal);
+  color: var(--on-accent);
 }
 .sol-hero .sol-hero__tab:hover {
   border-color: var(--line-strong);
