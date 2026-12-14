@@ -1,5 +1,7 @@
 import { useState } from "react";
 import ImageUploadField from "../../components/ImageUploadField.jsx";
+import PhotoPositionField from "../../components/PhotoPositionField.jsx";
+import { objectPositionStyle } from "../../utils/imagePosition.js";
 import IconPicker from "../../components/IconPicker.jsx";
 import { Icon, parseIconList } from "../../components/WhyTrisak.jsx";
 import { FIELD_IMAGES } from "../../components/BusinessFields.jsx";
@@ -108,7 +110,7 @@ export default function HistoryBizEditor({ form, lang, onChange }) {
           {f && (
             <div className="bf__stage">
               <div className="bf__slide is-active">
-                <img className="bf__photo" src={f.image || FIELD_IMAGES[cur % FIELD_IMAGES.length]} alt="" />
+                <img className="bf__photo" src={f.image || FIELD_IMAGES[cur % FIELD_IMAGES.length]} alt="" style={f.image ? objectPositionStyle(f.image_position) : undefined} />
                 <div className="bf__stage-copy">
                   <span className="bf__stage-icon">
                     <Icon name={f.icon || "check"} />
@@ -118,7 +120,13 @@ export default function HistoryBizEditor({ form, lang, onChange }) {
                   {cur === 0 && <p className="contact-admin__hint">ลำดับที่ 1 แสดงโลโก้แบรนด์ (จาก Admin &gt; Brands) ใต้รายละเอียด</p>}
                   <div className="biz-admin__upload">
                     <span className="admin-edit-sidebar__label">รูปของธุรกิจนี้ (ว่าง = รูปเริ่มต้น)</span>
-                    <ImageUploadField value={f.image || ""} onChange={(url) => update(cur, { image: url })} hidePreview />
+                    <ImageUploadField value={f.image || ""} onChange={(url) => update(cur, { image: url, image_position: "" })} hidePreview />
+                    <PhotoPositionField
+                      imageUrl={f.image}
+                      value={f.image_position}
+                      aspectRatio={4 / 3}
+                      onChange={(pos) => update(cur, { image_position: pos || "" })}
+                    />
                   </div>
                 </div>
               </div>

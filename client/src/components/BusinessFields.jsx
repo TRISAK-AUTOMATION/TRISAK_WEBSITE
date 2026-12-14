@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Icon } from "./WhyTrisak.jsx";
+import { objectPositionStyle } from "../utils/imagePosition.js";
 
 // Built-in photo per field, used when Admin > History has none for it.
 export const FIELD_IMAGES = [
@@ -129,7 +130,7 @@ export default function BusinessFields({ title, lede, fields, logos }) {
                 </button>
                 {/* small screens: the field opens out right here */}
                 <div className="bf__inline">
-                  {photo(f, i) && <img className="bf__inline-photo" src={photo(f, i)} alt="" loading="lazy" />}
+                  {photo(f, i) && <img className="bf__inline-photo" src={photo(f, i)} alt="" loading="lazy" style={f.image ? objectPositionStyle(f.imagePosition) : undefined} />}
                   <p className="bf__stage-body">{f.body}</p>
                   {i === 0 && logos && <div className="bf__logos">{logos}</div>}
                 </div>
@@ -140,7 +141,7 @@ export default function BusinessFields({ title, lede, fields, logos }) {
           <div className="bf__stage" id="bf-stage" role="tabpanel" aria-labelledby={`bf-tab-${active}`}>
             {fields.map((f, i) => (
               <div key={i} className={`bf__slide${i === active ? " is-active" : ""}`} aria-hidden={i === active ? undefined : "true"} inert={i === active ? undefined : ""}>
-                {photo(f, i) && <img className="bf__photo" src={photo(f, i)} alt="" loading="lazy" decoding="async" />}
+                {photo(f, i) && <img className="bf__photo" src={photo(f, i)} alt="" loading="lazy" decoding="async" style={f.image ? objectPositionStyle(f.imagePosition) : undefined} />}
                 {i === 0 && logos && <div className="bf__logos bf__logos--corner">{logos}</div>}
                 <div className="bf__stage-copy">
                   {detail(f, i)}
