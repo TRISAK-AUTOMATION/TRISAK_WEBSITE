@@ -13,32 +13,64 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "ISO/IEC 18000-3 (15693) compliance",
-      "title_th": "เป็นไปตามมาตรฐาน ISO/IEC 18000-3 (15693)",
-      "body_en": "Communication is also possible with RF Tags other than those of the V680 Series as long as they comply with ISO/IEC 18000-3 (ISO/IEC 15693); communication with such tags must be confirmed by the user before use.",
-      "body_th": "สื่อสารกับ RF Tag ที่ไม่ใช่ของตระกูล V680 ได้ หากเป็นไปตามมาตรฐาน ISO/IEC 18000-3 (ISO/IEC 15693) แต่ผู้ใช้ต้องทดสอบการสื่อสารก่อนใช้งานจริง"
+      "icon": "certificate",
+      "title_en": "Standard compliance",
+      "title_th": "รองรับมาตรฐาน",
+      "body_en": "Communicates with ISO/IEC 18000-3 compliant RF Tags",
+      "body_th": "สื่อสารกับ RF Tag ที่รองรับ ISO/IEC 18000-3",
+      "note_en": "Tags other than V680 must be confirmed by the user",
+      "note_th": "Tag ที่ไม่ใช่ V680 ผู้ใช้ต้องทดสอบก่อนใช้งาน",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "High-speed, highly reliable communications",
-      "title_th": "สื่อสารเร็วและเชื่อถือได้สูง",
-      "body_en": "High-speed and highly reliable communications provided with an electromagnetic induction system and unique technology, with data transmission speeds as high as 27 kbps at 13.56 MHz.",
-      "body_th": "สื่อสารได้รวดเร็วและเชื่อถือได้สูงด้วยระบบเหนี่ยวนำแม่เหล็กไฟฟ้าและเทคโนโลยีเฉพาะ ความเร็วรับส่งข้อมูลสูงสุด 27 kbps ที่ความถี่ 13.56 MHz"
+      "icon": "antenna-bars-5",
+      "title_en": "High-speed communication",
+      "title_th": "สื่อสารความเร็วสูง",
+      "body_en": "Data transfer up to 27 kbps at 13.56 MHz",
+      "body_th": "รับส่งข้อมูลได้ถึง 27 kbps ที่ 13.56 MHz",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Compact, long-life RF Tags",
-      "title_th": "RF Tag ขนาดเล็ก อายุใช้งานยาว",
-      "body_en": "Antennas and RF Tags with excellent environmental resistance, and a wide line-up of ultra-compact, long-life RF Tags with capacities from 1 to 8 kbytes.",
-      "body_th": "เสาอากาศและ RF Tag ทนต่อสภาพแวดล้อมได้ดีเยี่ยม และมี RF Tag ขนาดเล็กพิเศษ อายุใช้งานยาวให้เลือกหลากหลาย ความจุตั้งแต่ 1 ถึง 8 kbytes"
+      "icon": "nfc",
+      "title_en": "Compact RF Tags",
+      "title_th": "RF Tag ขนาดเล็ก",
+      "body_en": "Long-life tags with 1 to 8 kbytes memory",
+      "body_th": "Tag อายุยาว หน่วยความจำ 1 ถึง 8 kbytes",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Communication status visualization and radio approvals",
-      "title_th": "แสดงสถานะการสื่อสารและผ่านการรับรองวิทยุ",
-      "body_en": "Visualizes the communications status for simple analysis of the operating environment. Complies with FCC Rules and R&TTE Directive; certified as type approval of radio in 51 countries including Japan, European countries and the USA (some models cannot be used).",
-      "body_th": "แสดงสถานะการสื่อสารให้เห็นได้ ช่วยวิเคราะห์สภาพแวดล้อมการใช้งานได้ง่าย เป็นไปตาม FCC Rules และ R&TTE Directive และผ่านการรับรองวิทยุใน 51 ประเทศ รวมถึงญี่ปุ่น ประเทศในยุโรป และสหรัฐอเมริกา (บางรุ่นใช้ไม่ได้)"
+      "icon": "shield",
+      "title_en": "Environmental resistance",
+      "title_th": "ทนสภาพแวดล้อม",
+      "body_en": "Antennas and tags withstand harsh conditions",
+      "body_th": "เสาอากาศและ Tag ทนสภาพแวดล้อมได้ดี",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "activity",
+      "title_en": "Status visualization",
+      "title_th": "แสดงสถานะการสื่อสาร",
+      "body_en": "Shows communication status to analyze the environment",
+      "body_th": "แสดงสถานะการสื่อสารเพื่อวิเคราะห์สภาพแวดล้อม",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "world",
+      "title_en": "Radio approvals",
+      "title_th": "รับรองคลื่นวิทยุ",
+      "body_en": "FCC, R&TTE and type approval in 51 countries",
+      "body_th": "FCC, R&TTE และรับรองใน 51 ประเทศ",
+      "note_en": "Some models cannot be used",
+      "note_th": "บางรุ่นใช้งานไม่ได้",
+      "image": ""
     }
   ],
   "spec_groups": [

@@ -29,46 +29,74 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Setup in three steps on the touch screen",
-      "title_th": "ตั้งค่า 3 ขั้นตอนบนจอสัมผัส",
-      "body_en": "Interactive menus on the built-in LCD guide setup: 1. select inspection tools, 2. choose inspection regions, 3. set inspection parameters. No PC is needed for setup, maintenance or operation, and live images and system messages give immediate feedback.",
-      "body_th": "เมนูแบบโต้ตอบบนจอ LCD ในตัวช่วยนำทางการตั้งค่า: 1. เลือกเครื่องมือตรวจสอบ 2. เลือกพื้นที่ตรวจสอบ 3. ตั้งพารามิเตอร์ ไม่ต้องใช้ PC ในการตั้งค่า บำรุงรักษา หรือใช้งาน และแสดงภาพสดพร้อมข้อความของระบบให้เห็นผลทันที"
+      "icon": "hand-click",
+      "title_en": "Three-step setup",
+      "title_th": "ตั้งค่า 3 ขั้นตอน",
+      "body_en": "Touch-screen menus guide tools, regions and parameters",
+      "body_th": "เมนูจอสัมผัสนำทาง เลือกเครื่องมือ พื้นที่ และพารามิเตอร์",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
+      "icon": "device-tablet",
+      "title_en": "No PC needed",
+      "title_th": "ไม่ต้องใช้ PC",
+      "body_en": "Set up, maintain and run from the built-in LCD",
+      "body_th": "ตั้งค่า ดูแล และใช้งานจากจอ LCD ในตัว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "wand",
       "title_en": "AUTO settings",
-      "title_th": "ตั้งค่าอัตโนมัติด้วยปุ่ม AUTO",
-      "body_en": "Pressing AUTO applies optimum measurement conditions, such as selecting the best of seven color filters for contrast and setting the lighting. Automatic settings can be checked and changed in each setup screen.",
-      "body_th": "กดปุ่ม AUTO เพื่อให้ระบบเลือกเงื่อนไขการวัดที่เหมาะสม เช่น เลือกฟิลเตอร์สีที่ดีที่สุดจาก 7 แบบเพื่อเพิ่มคอนทราสต์ และตั้งค่าแสง ค่าที่ตั้งอัตโนมัติตรวจสอบและแก้ไขได้ในแต่ละหน้าจอตั้งค่า"
+      "title_th": "ตั้งค่า AUTO",
+      "body_en": "Picks the best of seven color filters and lighting",
+      "body_th": "เลือกฟิลเตอร์สีที่ดีที่สุดจาก 7 แบบและตั้งค่าแสง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Multiple inspections per image",
-      "title_th": "ตรวจสอบหลายรายการในภาพเดียว",
-      "body_en": "Up to 20 inspection and support tools, including position compensation, pattern matching, area, edge, defect, brightness/hue and calculation tools, with image pre-processing, calibration and data logging.",
-      "body_th": "มีเครื่องมือตรวจสอบและเครื่องมือช่วยสูงสุด 20 แบบ เช่น ชดเชยตำแหน่ง Pattern Matching พื้นที่ ขอบ ตำหนิ ความสว่าง/สี (HUE) และการคำนวณ พร้อมการประมวลผลภาพเบื้องต้น การสอบเทียบ และการบันทึกข้อมูล"
+      "icon": "list-check",
+      "title_en": "Inspection tools",
+      "title_th": "เครื่องมือตรวจสอบ",
+      "body_en": "Up to 20 tools, from pattern matching to defects",
+      "body_th": "สูงสุด 20 แบบ ตั้งแต่ Pattern Matching ถึงตรวจตำหนิ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Code reading combined with inspection",
-      "title_th": "อ่านโค้ดควบคู่กับการตรวจสอบ",
-      "body_en": "-CD models read barcodes and 2D codes such as Data Matrix and QR Code together with the other inspection items, saving space for mechanical integration.",
-      "body_th": "รุ่น -CD อ่านบาร์โค้ดและโค้ด 2 มิติ เช่น Data Matrix และ QR Code ร่วมกับรายการตรวจสอบอื่น ช่วยประหยัดพื้นที่ติดตั้ง"
+      "icon": "qrcode",
+      "title_en": "Code reading",
+      "title_th": "อ่านโค้ด",
+      "body_en": "Reads barcodes, Data Matrix and QR Code during inspection",
+      "body_th": "อ่านบาร์โค้ด Data Matrix และ QR Code ระหว่างตรวจสอบ",
+      "note_en": "-CD models only",
+      "note_th": "เฉพาะรุ่น -CD",
+      "image": ""
     },
     {
-      "image": "",
+      "icon": "network",
       "title_en": "Ethernet and more",
-      "title_th": "Ethernet และอินเทอร์เฟซอื่น",
-      "body_en": "Ethernet, USB, RS-232C/RS-422 and parallel I/O send result data and images over the network, upload and download configurations and change settings. Documented communication commands are available on every port.",
-      "body_th": "Ethernet, USB, RS-232C/RS-422 และ I/O แบบขนาน ใช้ส่งผลการตรวจและภาพผ่านเครือข่าย อัปโหลด/ดาวน์โหลดการตั้งค่า และเปลี่ยนค่าต่าง ๆ มีชุดคำสั่งสื่อสารพร้อมเอกสารใช้ได้ทุกพอร์ต"
+      "title_th": "Ethernet และอื่น ๆ",
+      "body_en": "USB, RS-232C/RS-422 and parallel I/O for line integration",
+      "body_th": "USB, RS-232C/RS-422 และ I/O แบบขนานสำหรับต่อเข้าไลน์",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "One or two cameras, monochrome or color",
-      "title_th": "กล้อง 1 หรือ 2 ตัว ขาวดำหรือสี",
-      "body_en": "Cameras with integrated lighting and adjustable focus, or C-mount cameras for any lens and light combination. Depending on the connected camera, the controller works in monochrome or color mode; ZFX-C20/C25 is a two-camera system.",
-      "body_th": "เลือกได้ทั้งกล้องที่มีไฟส่องสว่างในตัวและปรับโฟกัสได้ หรือกล้อง C-mount สำหรับเลนส์และไฟแบบใดก็ได้ คอนโทรลเลอร์ทำงานแบบขาวดำหรือสีตามกล้องที่ต่อ และ ZFX-C20/C25 เป็นระบบ 2 กล้อง"
+      "icon": "camera",
+      "title_en": "Camera options",
+      "title_th": "เลือกกล้องได้",
+      "body_en": "Monochrome or color, built-in lighting or C-mount lens",
+      "body_th": "ขาวดำหรือสี ไฟในตัวหรือเลนส์ C-mount",
+      "note_en": "Two cameras on ZFX-C20/C25",
+      "note_th": "2 กล้องสำหรับ ZFX-C20/C25",
+      "image": ""
     }
   ],
   "spec_groups": [

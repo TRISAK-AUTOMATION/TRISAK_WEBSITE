@@ -13,32 +13,54 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "High-speed remote I/O over EtherCAT",
-      "title_th": "Remote I/O ความเร็วสูงผ่าน EtherCAT",
-      "body_en": "Up to 63 NX I/O Units on one EtherCAT Coupler Unit, with standard and high-performance units mixed. The coupler supports the EtherCAT Distributed Clock and propagates it to synchronous I/O units, and the fastest communications cycle is 125 µs (NX7 CPU Unit combined with NX-ECC203).",
-      "body_th": "ต่อ NX I/O Unit ได้สูงสุด 63 ยูนิตต่อ EtherCAT Coupler Unit 1 ตัว ผสมยูนิตแบบมาตรฐานและประสิทธิภาพสูงได้ Coupler รองรับ Distributed Clock ของ EtherCAT และส่งต่อให้ I/O แบบ synchronous รอบการสื่อสารเร็วสุด 125 µs (ใช้ CPU NX7 ร่วมกับ NX-ECC203)"
+      "icon": "circuit-motor",
+      "title_en": "Logic and motion",
+      "title_th": "ลอจิกและโมชัน",
+      "body_en": "Sequence control plus four synchronized axes with cams",
+      "body_th": "ควบคุมซีเควนซ์พร้อมแกนซิงโครไนซ์ 4 แกนและแคม",
+      "note_en": "NX1P2 only",
+      "note_th": "เฉพาะ NX1P2",
+      "image": "/images/solutions/drive-motion.webp"
     },
     {
-      "image": "",
-      "title_en": "Full range of I/O units",
-      "title_th": "I/O Unit ครบทุกประเภท",
-      "body_en": "Standard, high-speed and time stamp digital I/O, analog I/O up to 1/30,000 resolution, thermocouple and RTD inputs, heater burnout detection, incremental and SSI encoder inputs, pulse outputs, load cell input, RS-232C/RS-422A/485 interfaces, IO-Link master and safety units.",
-      "body_th": "มีทั้ง digital I/O แบบมาตรฐาน ความเร็วสูง และ time stamp, analog I/O ความละเอียดสูงสุด 1/30,000, input เทอร์โมคัปเปิลและ RTD, heater burnout detection, encoder input แบบ incremental และ SSI, pulse output, load cell input, อินเทอร์เฟซ RS-232C/RS-422A/485, IO-Link master และยูนิต safety"
+      "icon": "network",
+      "title_en": "EtherCAT built in",
+      "title_th": "EtherCAT ในตัว",
+      "body_en": "Drives, inverters and remote I/O on one cable",
+      "body_th": "ต่อไดรฟ์ อินเวอร์เตอร์ และ remote I/O บนสายเดียว",
+      "note_en": "",
+      "note_th": "",
+      "image": "/images/solutions/smart-factory.webp"
     },
     {
-      "image": "",
-      "title_en": "Integrated safety control",
-      "title_th": "รวม safety control ไว้ในระบบเดียว",
-      "body_en": "I/O control and safety control can be integrated by connecting NX safety units to the coupler: NX-SL3500/NX-SL3300 safety controllers (FSoE) and safety input/output units.",
-      "body_th": "รวม I/O control และ safety control ได้โดยต่อยูนิต safety ของ NX เข้ากับ Coupler ได้แก่ safety controller NX-SL3500/NX-SL3300 (FSoE) และ safety input/output unit"
+      "icon": "stack-2",
+      "title_en": "NX Unit expansion",
+      "title_th": "ขยาย NX Unit",
+      "body_en": "Add up to eight units to the CPU",
+      "body_th": "เพิ่มได้สูงสุด 8 ยูนิตบน CPU",
+      "note_en": "NX1P2 only",
+      "note_th": "เฉพาะ NX1P2",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Compact, fast wiring",
-      "title_th": "กะทัดรัด เดินสายรวดเร็ว",
-      "body_en": "Up to 16 digital or 8 analog signals in 12 mm width. Detachable front connectors with screwless push-in terminals for direct field wiring, and digital I/O models with MIL or Fujitsu flat-cable connectors for fast connection to custom wiring looms.",
-      "body_th": "ใส่สัญญาณ digital ได้สูงสุด 16 จุด หรือ analog 8 จุด ในความกว้าง 12 mm ขั้วต่อด้านหน้าแบบ screwless push-in ถอดได้ เดินสายภาคสนามได้โดยตรง และมีรุ่น digital I/O แบบขั้วต่อ MIL หรือ Fujitsu สำหรับต่อสายแพกับชุดสายไฟสำเร็จรูปได้รวดเร็ว"
+      "icon": "puzzle",
+      "title_en": "Option boards",
+      "title_th": "บอร์ดเสริม",
+      "body_en": "Up to two boards for serial or analog I/O",
+      "body_th": "เพิ่มบอร์ดได้ 2 ชุดสำหรับ serial หรือ analog I/O",
+      "note_en": "NX1P2 only",
+      "note_th": "เฉพาะ NX1P2",
+      "image": ""
+    },
+    {
+      "icon": "code",
+      "title_en": "Sysmac Studio",
+      "title_th": "Sysmac Studio",
+      "body_en": "Programs logic, motion and networks in one tool",
+      "body_th": "เขียนโปรแกรมลอจิก โมชัน และเครือข่ายในเครื่องมือเดียว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

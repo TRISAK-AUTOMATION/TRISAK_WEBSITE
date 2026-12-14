@@ -13,25 +13,74 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Integrated motion control over EtherCAT",
-      "title_th": "Motion control ในตัวผ่าน EtherCAT",
-      "body_en": "Up to eight axes via EtherCAT, including up to four motion control axes with electronic gear/cam and linear/circular interpolation, without a dedicated motion controller or special unit.",
-      "body_th": "ควบคุมได้สูงสุด 8 แกนผ่าน EtherCAT โดยเป็นแกน motion control ได้สูงสุด 4 แกน รองรับ electronic gear/cam และ linear/circular interpolation โดยไม่ต้องใช้ motion controller แยกหรือยูนิตพิเศษ"
+      "icon": "settings-automation",
+      "title_en": "Integrated motion control",
+      "title_th": "Motion control ในตัว",
+      "body_en": "Up to 8 EtherCAT axes, no separate motion controller",
+      "body_th": "สูงสุด 8 แกนผ่าน EtherCAT ไม่ต้องใช้ motion controller แยก",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Built-in EtherCAT and EtherNet/IP ports",
-      "title_th": "พอร์ต EtherCAT และ EtherNet/IP ในตัว",
-      "body_en": "EtherCAT connects I/O, motion, safety and vision devices with a single cable (up to 16 slaves), while EtherNet/IP links HMIs, host PCs and other NJ/NX Controllers and CJ PLCs. Option Boards add RS-232C or RS-422A/485 serial communications (Host link, Modbus-RTU master, no-protocol) or analog I/O.",
-      "body_th": "EtherCAT ต่ออุปกรณ์ I/O, motion, safety และ vision ด้วยสายเส้นเดียว (สูงสุด 16 slave) ส่วน EtherNet/IP ใช้เชื่อมจอ HMI คอมพิวเตอร์ และคอนโทรลเลอร์ NJ/NX หรือ PLC รุ่น CJ ใส่ Option Board เพิ่มพอร์ตอนุกรม RS-232C หรือ RS-422A/485 (Host link, Modbus-RTU master, no-protocol) หรืออนาล็อก I/O ได้"
+      "icon": "arrow-merge",
+      "title_en": "Synchronized axes",
+      "title_th": "แกนแบบ synchronized",
+      "body_en": "4 axes with electronic gear, cam and interpolation",
+      "body_th": "4 แกน พร้อม electronic gear, cam และ interpolation",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Battery-free operation",
-      "title_th": "ทำงานได้โดยไม่ต้องใช้แบตเตอรี่",
-      "body_en": "The user program, set values and variables are retained in built-in memory during power interruptions without a battery. An optional CJ1W-BAT01 Battery is needed only to retain clock data.",
-      "body_th": "เก็บโปรแกรม ค่าที่ตั้งไว้ และตัวแปรไว้ในหน่วยความจำในตัวขณะไฟดับโดยไม่ต้องใช้แบตเตอรี่ ใช้แบตเตอรี่ CJ1W-BAT01 (ซื้อแยก) เฉพาะเมื่อต้องการเก็บข้อมูลนาฬิกา"
+      "icon": "topology-star-3",
+      "title_en": "Single-cable EtherCAT",
+      "title_th": "EtherCAT สายเดียว",
+      "body_en": "Connects I/O, motion, safety and vision devices",
+      "body_th": "ต่ออุปกรณ์ I/O, motion, safety และ vision",
+      "note_en": "Up to 16 slaves",
+      "note_th": "สูงสุด 16 slave",
+      "image": ""
+    },
+    {
+      "icon": "network",
+      "title_en": "EtherNet/IP port",
+      "title_th": "พอร์ต EtherNet/IP",
+      "body_en": "Links HMIs, host PCs, NJ/NX Controllers and CJ PLCs",
+      "body_th": "เชื่อมจอแสดงผล คอมพิวเตอร์ และคอนโทรลเลอร์ NJ/NX, CJ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "puzzle",
+      "title_en": "Option Boards",
+      "title_th": "Option Board",
+      "body_en": "Add RS-232C, RS-422A/485 serial or analog I/O",
+      "body_th": "เพิ่มพอร์ตอนุกรม RS-232C, RS-422A/485 หรืออนาล็อก I/O",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "device-floppy",
+      "title_en": "Battery-free memory",
+      "title_th": "หน่วยความจำไม่ใช้แบตเตอรี่",
+      "body_en": "Keeps program and variables through power interruptions",
+      "body_th": "เก็บโปรแกรมและตัวแปรไว้ขณะไฟดับ",
+      "note_en": "CJ1W-BAT01 Battery needed only for clock data",
+      "note_th": "ใช้แบตเตอรี่ CJ1W-BAT01 เฉพาะเก็บข้อมูลนาฬิกา",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "Built-in I/O",
+      "title_th": "I/O ในตัว",
+      "body_en": "24 or 40 points, plus up to 8 NX Units",
+      "body_th": "24 หรือ 40 จุด และต่อ NX Unit ได้ถึง 8 ตัว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

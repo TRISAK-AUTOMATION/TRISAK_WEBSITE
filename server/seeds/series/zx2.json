@@ -29,46 +29,74 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Stable on any color or material",
-      "title_th": "วัดได้เสถียรทุกสีและทุกวัสดุ",
-      "body_en": "The HSDR-CMOS image sensor with a dynamic range of two million times and a step-less laser power adjustment algorithm keep the received light constant, so metals, substrates, rubber and transparent objects can be measured stably.",
-      "body_th": "อิมเมจเซนเซอร์ HSDR-CMOS ที่มีไดนามิกเรนจ์สองล้านเท่า ร่วมกับอัลกอริทึมปรับกำลังเลเซอร์แบบต่อเนื่อง รักษาปริมาณแสงที่รับได้ให้คงที่ จึงวัดโลหะ แผ่นวงจร ยาง และวัตถุโปร่งใสได้อย่างเสถียร"
+      "icon": "contrast",
+      "title_en": "HSDR-CMOS sensor",
+      "title_th": "เซนเซอร์ HSDR-CMOS",
+      "body_en": "Measures metal, rubber and transparent objects stably",
+      "body_th": "วัดโลหะ ยาง และวัตถุใสได้เสถียร",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Stable measurement of moving objects",
-      "title_th": "วัดชิ้นงานที่กำลังเคลื่อนที่ได้เสถียร",
-      "body_en": "A line beam averages the reflected light on rough surfaces, and a high-speed measurement period of 30 μs reduces variation in received light, so moving workpieces can be measured stably.",
-      "body_th": "ลำแสงเส้นช่วยเฉลี่ยแสงสะท้อนบนผิวหยาบ และรอบการวัดความเร็วสูง 30 μs ช่วยลดความแปรปรวนของแสงที่รับได้ จึงวัดชิ้นงานที่กำลังเคลื่อนที่ได้อย่างเสถียร"
+      "icon": "activity",
+      "title_en": "Moving workpieces",
+      "title_th": "ชิ้นงานเคลื่อนที่",
+      "body_en": "30 μs period and line beam reduce variation",
+      "body_th": "รอบวัด 30 μs และ line beam ลดความแปรปรวน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "One-button smart tuning",
-      "title_th": "Smart Tuning ด้วยปุ่มเดียว",
-      "body_en": "Optimum settings are made with the SMART button and do not depend on the skill of the user. Three tuning methods are selectable: single smart tuning (1 s), multi-smart tuning (3 s) and active smart tuning (5 s).",
-      "body_th": "ตั้งค่าที่เหมาะสมได้ด้วยปุ่ม SMART โดยไม่ต้องอาศัยความชำนาญของผู้ใช้ เลือกได้ 3 แบบ คือ Single smart tuning (กด 1 วินาที) Multi-smart tuning (กด 3 วินาที) และ Active smart tuning (กด 5 วินาที)"
+      "icon": "click",
+      "title_en": "Smart tuning",
+      "title_th": "Smart tuning",
+      "body_en": "Optimum settings with one button, no skill needed",
+      "body_th": "ตั้งค่าที่เหมาะสมด้วยปุ่มเดียว ไม่ต้องใช้ความชำนาญ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Regular-reflective head for wafer measurement",
-      "title_th": "หัววัดแบบ Regular-reflective สำหรับวัดเวเฟอร์",
-      "body_en": "The ZX2-LD50V regular-reflective spot-beam sensor head is designed for stable wafer measurement, with a 48 ±5 mm measurement range and 1.5 μm resolution.",
-      "body_th": "หัววัด ZX2-LD50V แบบ Regular-reflective ลำแสงจุด ออกแบบมาเพื่อวัดเวเฟอร์ได้อย่างเสถียร ช่วงการวัด 48 ±5 mm ความละเอียด 1.5 μm"
+      "icon": "target",
+      "title_en": "Wafer measurement",
+      "title_th": "วัดเวเฟอร์",
+      "body_en": "48 ±5 mm range with 1.5 μm resolution",
+      "body_th": "ระยะวัด 48 ±5 mm ความละเอียด 1.5 μm",
+      "note_en": "ZX2-LD50V regular-reflective head",
+      "note_th": "หัว regular-reflective ZX2-LD50V",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "IP67 head with robot cable",
-      "title_th": "หัววัด IP67 พร้อมสาย Robot cable",
-      "body_en": "Sensor heads are IP67 for harsh environments, and a robot cable is used as standard between head and amplifier for use on moving parts. Optical parts fixed with 3D UV bond give a temperature characteristic of 0.02% F.S./°C.",
-      "body_th": "หัววัดระดับ IP67 ใช้งานในสภาพแวดล้อมที่รุนแรงได้ และใช้สาย Robot cable ระหว่างหัววัดกับแอมพลิฟายเออร์เป็นมาตรฐาน ติดตั้งบนชิ้นส่วนที่เคลื่อนที่ได้ ชิ้นส่วนออปติกยึดด้วยกาว 3D UV ทำให้ค่าคุณลักษณะทางอุณหภูมิอยู่ที่ 0.02% F.S./°C"
+      "icon": "shield",
+      "title_en": "Rugged sensor head",
+      "title_th": "หัวเซนเซอร์ทนทาน",
+      "body_en": "IP67 with standard robot cable for moving parts",
+      "body_th": "IP67 พร้อมสาย robot cable สำหรับชิ้นส่วนเคลื่อนที่",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "11-segment display and calculating unit",
-      "title_th": "จอแสดงผล 11 ส่วนและหน่วยคำนวณ",
-      "body_en": "The 11-segment LED display shows alphanumeric characters clearly in the compact amplifier, and four banks make changeovers easy. Adding the ZX2-CAL calculating unit gives thickness or subtraction calculation between two sensor heads and mutual interference prevention for up to five amplifiers.",
-      "body_th": "จอ LED แบบ 11 ส่วนแสดงตัวอักษรและตัวเลขได้ชัดเจนในแอมพลิฟายเออร์ขนาดเล็ก และมี 4 แบงก์ช่วยให้เปลี่ยนงานได้ง่าย เมื่อเพิ่มหน่วยคำนวณ ZX2-CAL จะคำนวณความหนาหรือผลต่างระหว่างหัววัด 2 ตัวได้ และป้องกันการรบกวนกันระหว่างแอมพลิฟายเออร์ได้สูงสุด 5 ตัว"
+      "icon": "typography",
+      "title_en": "11-segment display",
+      "title_th": "จอ 11-segment",
+      "body_en": "Clear alphanumeric display and four banks for changeovers",
+      "body_th": "แสดงตัวอักษรชัด มี 4 แบงก์ช่วยเปลี่ยนงาน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "calculator",
+      "title_en": "Calculating unit",
+      "title_th": "Calculating unit",
+      "body_en": "ZX2-CAL adds thickness and subtraction between two heads",
+      "body_th": "ZX2-CAL คำนวณความหนาและผลต่างระหว่างสองหัว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

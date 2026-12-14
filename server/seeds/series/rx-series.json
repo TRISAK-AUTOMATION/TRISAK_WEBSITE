@@ -29,46 +29,84 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Double rating CT/VT",
-      "title_th": "พิกัด 2 ระดับ CT/VT",
-      "body_en": "Each model can be used at Constant Torque (150% for 1 min) or Variable Torque (120% for 1 min). Moving to Variable Torque raises the output current by around 20%, so the RX can drive a motor one frame size bigger, with higher energy saving in pump and fan applications.",
-      "body_th": "แต่ละรุ่นใช้งานได้ที่พิกัด Constant Torque (150% 1 นาที) หรือ Variable Torque (120% 1 นาที) เมื่อใช้แบบ Variable Torque กระแสเอาต์พุตเพิ่มขึ้นประมาณ 20% จึงขับมอเตอร์ที่ใหญ่ขึ้น 1 ขนาดได้ และประหยัดพลังงานได้มากขึ้นในงานปั๊มและพัดลม"
+      "icon": "gauge",
+      "title_en": "Double rating",
+      "title_th": "พิกัดคู่",
+      "body_en": "Constant torque 150% or variable torque 120% for 1 min",
+      "body_th": "CT 150% หรือ VT 120% นาน 1 นาที",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "High torque at low speed",
-      "title_th": "แรงบิดสูงที่ความเร็วต่ำ",
-      "body_en": "The improved sensorless vector control gives more than 200% starting torque at 0.3 Hz. The patented 0 Hz domain open-loop mode develops 150% torque at 0 Hz for zero-speed load holding, and closed-loop vector control gives full torque at 0 Hz.",
-      "body_th": "sensorless vector control ที่ปรับปรุงใหม่ให้แรงบิดเริ่มต้นมากกว่า 200% ที่ 0.3 Hz โหมด open loop ช่วง 0 Hz ที่จดสิทธิบัตรให้แรงบิด 150% ที่ 0 Hz จึงยึดโหลดที่ความเร็วศูนย์ได้ และ vector control แบบ closed loop ให้แรงบิดเต็มที่ 0 Hz"
+      "icon": "wind",
+      "title_en": "Pumps and fans",
+      "title_th": "งานปั๊มและพัดลม",
+      "body_en": "Drives a motor one frame size bigger",
+      "body_th": "ขับมอเตอร์ใหญ่ขึ้นได้ 1 เฟรมไซซ์",
+      "note_en": "Variable torque rating",
+      "note_th": "เมื่อใช้พิกัด VT",
+      "image": ""
     },
     {
-      "image": "",
+      "icon": "engine",
+      "title_en": "Low-speed torque",
+      "title_th": "แรงบิดสูงที่รอบต่ำ",
+      "body_en": "Over 200% starting torque at 0.3 Hz",
+      "body_th": "แรงบิดเริ่มต้นเกิน 200% ที่ 0.3 Hz",
+      "note_en": "Sensorless vector control",
+      "note_th": "โหมด sensorless vector",
+      "image": ""
+    },
+    {
+      "icon": "hand-stop",
+      "title_en": "Zero-speed holding",
+      "title_th": "ยึดโหลดที่ความเร็วศูนย์",
+      "body_en": "150% torque at 0 Hz open loop, full closed loop",
+      "body_th": "แรงบิด 150% ที่ 0 Hz แบบ open loop เต็มที่แบบ closed loop",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "code",
       "title_en": "Drive Programming",
       "title_th": "Drive Programming",
-      "body_en": "Users write their own programs for the machine, for example an unwinding application: up to 1000 lines of code and 5 tasks in parallel, in flow chart or text editor programming.",
-      "body_th": "ผู้ใช้เขียนโปรแกรมให้เหมาะกับเครื่องจักรได้เอง เช่น งานคลายม้วน รองรับโค้ดสูงสุด 1000 บรรทัด และ 5 task ทำงานพร้อมกัน เขียนได้ทั้งแบบ flow chart และแบบ text editor"
+      "body_en": "Runs 1000-line user programs with five parallel tasks",
+      "body_th": "รันโปรแกรมผู้ใช้ 1000 บรรทัด 5 งานพร้อมกัน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Positioning functionality",
-      "title_th": "ฟังก์ชัน positioning",
-      "body_en": "Simple positioning is handled by the inverter itself without an external motion controller, including pulse train position control mode, homing and position teaching.",
-      "body_th": "อินเวอร์เตอร์ทำ positioning อย่างง่ายได้เองโดยไม่ต้องใช้ motion controller ภายนอก มีโหมดควบคุมตำแหน่งด้วย pulse train, homing และ position teaching"
+      "icon": "target",
+      "title_en": "Built-in positioning",
+      "title_th": "กำหนดตำแหน่งในตัว",
+      "body_en": "Pulse train control, homing and teaching without motion controller",
+      "body_th": "Pulse train, homing และ teaching โดยไม่ต้องมี motion controller",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
+      "icon": "filter",
       "title_en": "Built-in EMC filter",
       "title_th": "EMC filter ในตัว",
-      "body_en": "All 3G3RX-□-E1F models have a built-in EMC filter, and the RX also has micro-surge voltage suppression.",
-      "body_th": "ทุกรุ่น 3G3RX-□-E1F มี EMC filter ในตัว และมีฟังก์ชันลดแรงดันกระชาก (micro-surge voltage suppression)"
+      "body_en": "Fitted on all models, plus micro-surge voltage suppression",
+      "body_th": "มีในทุกรุ่น พร้อมลดแรงดัน micro-surge",
+      "note_en": "3G3RX-□-E1F models",
+      "note_th": "รุ่น 3G3RX-□-E1F",
+      "image": ""
     },
     {
-      "image": "",
+      "icon": "hourglass",
       "title_en": "Long life design",
-      "title_th": "ออกแบบให้อายุการใช้งานยาว",
-      "body_en": "High-quality components give a long operating life. A maintenance function warns the user when the DC bus capacitor temperature rises or the cooling fan speed drops.",
-      "body_th": "ใช้ชิ้นส่วนคุณภาพสูงเพื่ออายุการใช้งานที่ยาวนาน มีฟังก์ชันบำรุงรักษาที่เตือนผู้ใช้เมื่ออุณหภูมิ capacitor ของ DC bus สูงขึ้นหรือความเร็วพัดลมระบายความร้อนลดลง"
+      "title_th": "ออกแบบให้อายุยาว",
+      "body_en": "Warns when capacitor temperature rises or fan slows",
+      "body_th": "แจ้งเตือนเมื่ออุณหภูมิคาปาซิเตอร์สูงหรือพัดลมช้าลง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

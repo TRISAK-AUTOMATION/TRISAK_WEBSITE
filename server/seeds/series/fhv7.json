@@ -29,32 +29,84 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Robust all-in-one body, easy to install",
-      "title_th": "ตัวเครื่อง All-in-one แข็งแรง ติดตั้งง่าย",
-      "body_en": "Camera, lens module and lighting module combine in one aluminum die-cast unit (110 × 68.5 × 55.5 mm). With a lighting module or waterproof hood it is rated IP67.",
-      "body_th": "รวมกล้อง โมดูลเลนส์ และโมดูลไฟไว้ในตัวเครื่องอะลูมิเนียมหล่อขึ้นรูปชิ้นเดียว (110 × 68.5 × 55.5 mm) เมื่อติดโมดูลไฟหรือฮูดกันน้ำจะได้ระดับการป้องกัน IP67"
+      "icon": "box",
+      "title_en": "All-in-one body",
+      "title_th": "ตัวเครื่อง All-in-one",
+      "body_en": "Camera, lens and lighting in one die-cast unit",
+      "body_th": "กล้อง เลนส์ และไฟ รวมในตัวเครื่องอะลูมิเนียมเดียว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Flexibly accommodates object changes",
-      "title_th": "รองรับการเปลี่ยนชิ้นงานได้ยืดหยุ่น",
-      "body_en": "Autofocus lens modules (liquid-lens high-speed type or mechanical standard type) and multi-color lighting modules let one camera cover different objects. Up to 128 scenes can be stored (up to 1,024 with the Conversion scene group data tool).",
-      "body_th": "โมดูลเลนส์ออโต้โฟกัส (แบบความเร็วสูงใช้ Liquid lens หรือแบบมาตรฐานเป็นกลไก) และโมดูลไฟหลายสี ทำให้กล้องตัวเดียวรองรับชิ้นงานได้หลายแบบ เก็บ Scene ได้ 128 Scene (ขยายได้ถึง 1,024 ด้วย Conversion scene group data tool)"
+      "icon": "umbrella",
+      "title_en": "Waterproof",
+      "title_th": "กันน้ำ",
+      "body_en": "IP67 rating for harsh production sites",
+      "body_th": "ระดับ IP67 สำหรับพื้นที่ผลิตที่สมบุกสมบัน",
+      "note_en": "With lighting module or waterproof hood",
+      "note_th": "เมื่อใช้ lighting module หรือ waterproof hood",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Excellent productivity performance",
-      "title_th": "ประสิทธิภาพสูงเพื่อเพิ่มผลผลิต",
-      "body_en": "Up to 430 fps image acquisition, with double-speed multi-input, non-stop adjustment mode and parallel processing.",
-      "body_th": "จับภาพได้สูงสุด 430 fps พร้อมโหมด Double-speed multi-input, Non-stop adjustment และการประมวลผลแบบขนาน"
+      "icon": "focus-2",
+      "title_en": "Autofocus lens",
+      "title_th": "เลนส์ Autofocus",
+      "body_en": "Adjusts focus when objects change",
+      "body_th": "ปรับโฟกัสเมื่อชิ้นงานเปลี่ยน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Networks and Smart Camera Data Units",
-      "title_th": "การเชื่อมต่อเครือข่ายและ Smart Camera Data Unit",
-      "body_en": "EtherNet/IP, PROFINET, Ethernet TCP/UDP and RS-232C are built in. The FHV-SDU10 data unit increases parallel I/O to 12 inputs and 24 outputs; the FHV-SDU30 adds an EtherCAT slave interface.",
-      "body_th": "มี EtherNet/IP, PROFINET, Ethernet TCP/UDP และ RS-232C ในตัว Data Unit รุ่น FHV-SDU10 เพิ่ม Parallel I/O เป็นอินพุต 12 จุด เอาต์พุต 24 จุด และรุ่น FHV-SDU30 เพิ่มอินเทอร์เฟซ EtherCAT slave"
+      "icon": "palette",
+      "title_en": "Multi-color lighting",
+      "title_th": "ไฟหลายสี",
+      "body_en": "One camera covers many different objects",
+      "body_th": "กล้องตัวเดียวรองรับชิ้นงานได้หลากหลาย",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "stack-2",
+      "title_en": "Scene storage",
+      "title_th": "จัดเก็บ Scene",
+      "body_en": "Stores up to 128 inspection scenes",
+      "body_th": "เก็บ Scene การตรวจได้ถึง 128 Scene",
+      "note_en": "Up to 1,024 with the Conversion scene group data tool",
+      "note_th": "ได้ถึง 1,024 ด้วย Conversion scene group data tool",
+      "image": ""
+    },
+    {
+      "icon": "rocket",
+      "title_en": "High-speed acquisition",
+      "title_th": "จับภาพความเร็วสูง",
+      "body_en": "Up to 430 fps with parallel processing",
+      "body_th": "สูงสุด 430 fps พร้อมการประมวลผลแบบขนาน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "network",
+      "title_en": "Built-in networks",
+      "title_th": "เครือข่ายในตัว",
+      "body_en": "EtherNet/IP, PROFINET, Ethernet and RS-232C built in",
+      "body_th": "มี EtherNet/IP, PROFINET, Ethernet และ RS-232C ในตัว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "components",
+      "title_en": "Data unit expansion",
+      "title_th": "ขยายด้วย Data Unit",
+      "body_en": "Adds parallel I/O or an EtherCAT slave interface",
+      "body_th": "เพิ่ม parallel I/O หรืออินเทอร์เฟซ EtherCAT slave",
+      "note_en": "FHV-SDU10 for I/O, FHV-SDU30 for EtherCAT",
+      "note_th": "FHV-SDU10 สำหรับ I/O, FHV-SDU30 สำหรับ EtherCAT",
+      "image": ""
     }
   ],
   "spec_groups": [

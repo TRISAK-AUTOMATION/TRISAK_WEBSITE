@@ -13,25 +13,74 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Flexible remote access",
-      "title_th": "เข้าถึงระยะไกลได้หลากหลาย",
-      "body_en": "Monitor and operate screens from PC web browsers, or use the free VNC client \"HMI Remote Viewer\" on tablets and PCs. FTP Server and CSV data-copying let you change machine parameters, collect production data and update graphics from a host PC without stopping the HMI.",
-      "body_th": "ดูและสั่งงานหน้าจอผ่าน web browser บน PC หรือใช้ VNC client \"HMI Remote Viewer\" ที่ดาวน์โหลดฟรีบนแท็บเล็ตและ PC ฟังก์ชัน FTP Server และการคัดลอกข้อมูล CSV ช่วยให้เปลี่ยนพารามิเตอร์เครื่อง เก็บข้อมูลการผลิต และอัปเดตกราฟิกจาก PC ได้โดยไม่ต้องหยุด HMI"
+      "icon": "browser",
+      "title_en": "Remote access",
+      "title_th": "เข้าถึงระยะไกล",
+      "body_en": "Monitor and operate screens from PC web browsers",
+      "body_th": "ดูและควบคุมหน้าจอผ่านเว็บเบราว์เซอร์บน PC",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Easy screen creation with NB-Designer",
-      "title_th": "สร้างหน้าจอง่ายด้วย NB-Designer",
-      "body_en": "The free NB-Designer software offers window-in-window and transparent pop-up windows, easy animation, 32 languages with a Text Library, powerful macros, flexible alarms, trending and x/y plotting, and up to 16 security levels with 32 operator permission controls.",
-      "body_th": "ซอฟต์แวร์ NB-Designer ที่ใช้ได้ฟรี รองรับ window-in-window และ pop-up window แบบโปร่งใส ทำ animation ได้ง่าย รองรับ 32 ภาษาพร้อม Text Library มี macro ทรงพลัง ระบบ alarm ที่ยืดหยุ่น กราฟ trend และ x/y และกำหนดระดับความปลอดภัยได้สูงสุด 16 ระดับ พร้อมสิทธิ์ผู้ใช้งาน 32 รายการ"
+      "icon": "device-tablet",
+      "title_en": "HMI Remote Viewer",
+      "title_th": "HMI Remote Viewer",
+      "body_en": "Free VNC client for tablets and PCs",
+      "body_th": "VNC client ฟรีสำหรับแท็บเล็ตและ PC",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Connects to Omron and third-party devices",
-      "title_th": "เชื่อมต่อกับอุปกรณ์ Omron และผู้ผลิตอื่น",
-      "body_en": "Serial or Ethernet connection to Omron CP, CJ/CJ2/CS, NJ, NX1, NX1P and NX102 controllers, G9SP safety controllers, E5CC/E5EC temperature controllers and MX2 inverters, plus PLCs from Mitsubishi, Siemens, Allen-Bradley, KEYENCE, Panasonic, Schneider, GE Fanuc, Delta, LS and Modbus devices.",
-      "body_th": "เชื่อมต่อแบบ serial หรือ Ethernet กับคอนโทรลเลอร์ Omron ตระกูล CP, CJ/CJ2/CS, NJ, NX1, NX1P และ NX102, safety controller G9SP, temperature controller E5CC/E5EC และ inverter MX2 รวมถึง PLC ของ Mitsubishi, Siemens, Allen-Bradley, KEYENCE, Panasonic, Schneider, GE Fanuc, Delta, LS และอุปกรณ์ Modbus"
+      "icon": "file-import",
+      "title_en": "FTP and CSV",
+      "title_th": "FTP และ CSV",
+      "body_en": "Update parameters and collect data without stopping",
+      "body_th": "เปลี่ยนพารามิเตอร์และเก็บข้อมูลโดยไม่ต้องหยุดเครื่อง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "palette",
+      "title_en": "NB-Designer",
+      "title_th": "NB-Designer",
+      "body_en": "Free software for screens, animation and alarms",
+      "body_th": "ซอฟต์แวร์ฟรีสร้างหน้าจอ แอนิเมชัน และ alarm",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "lock",
+      "title_en": "Security levels",
+      "title_th": "ระดับความปลอดภัย",
+      "body_en": "Up to 16 levels with 32 operator permissions",
+      "body_th": "สูงสุด 16 ระดับ พร้อมสิทธิ์ผู้ใช้ 32 แบบ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "world",
+      "title_en": "32 languages",
+      "title_th": "32 ภาษา",
+      "body_en": "Multilingual screens built from a Text Library",
+      "body_th": "สร้างหน้าจอหลายภาษาด้วย Text Library",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "Wide connectivity",
+      "title_th": "เชื่อมต่อได้หลากหลาย",
+      "body_en": "Links to Omron and third-party PLCs and devices",
+      "body_th": "เชื่อมต่อ PLC และอุปกรณ์ของ Omron และแบรนด์อื่น",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

@@ -29,46 +29,64 @@
   ],
   "highlights": [
     {
-      "image": "",
+      "icon": "filter",
       "title_en": "Built-in EMC filter",
       "title_th": "EMC filter ในตัว",
-      "body_en": "The built-in EMC filter saves cost and space compared with an external filter: EN61800-3 cat. C1 on single-phase and cat. C2 on three-phase models.",
-      "body_th": "EMC filter ในตัวช่วยประหยัดค่าใช้จ่ายและพื้นที่เมื่อเทียบกับการใช้ฟิลเตอร์ภายนอก ได้มาตรฐาน EN61800-3 cat. C1 สำหรับรุ่น 1 เฟส และ cat. C2 สำหรับรุ่น 3 เฟส"
+      "body_en": "Saves space and cost, meets EN61800-3 C1 or C2",
+      "body_th": "ประหยัดพื้นที่และต้นทุน ตาม EN61800-3 C1 หรือ C2",
+      "note_en": "Cat. C1 on single-phase, cat. C2 on three-phase models",
+      "note_th": "C1 สำหรับรุ่น 1 เฟส, C2 สำหรับรุ่น 3 เฟส",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "RS485 Modbus on board",
-      "title_th": "RS485 Modbus ในตัว",
-      "body_en": "RS485 Modbus is built into the RJ45 port on the front of the inverter, so inverters can be added to a network without extra option boards. Even CP1 PLCs can drive them with the Modbus-RTU Easy Master function.",
-      "body_th": "มี RS485 Modbus ในตัวผ่านพอร์ต RJ45 ด้านหน้าอินเวอร์เตอร์ เพิ่มอินเวอร์เตอร์เข้าเครือข่ายได้โดยไม่ต้องใช้บอร์ดเสริม แม้แต่ PLC รุ่น CP1 ก็สั่งงานได้ด้วยฟังก์ชัน Modbus-RTU Easy Master"
+      "icon": "network",
+      "title_en": "RS485 Modbus",
+      "title_th": "RS485 Modbus",
+      "body_en": "Front RJ45 port networks inverters without option boards",
+      "body_th": "พอร์ต RJ45 ด้านหน้าต่อเครือข่ายได้โดยไม่ต้องใช้บอร์ดเสริม",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "PID control as standard",
-      "title_th": "PID control เป็นมาตรฐาน",
-      "body_en": "PID control is standard, so pumps and fans that control pressure, flow and other processes need no additional devices.",
-      "body_th": "มี PID control เป็นมาตรฐาน งานปั๊มและพัดลมที่ต้องควบคุมแรงดัน อัตราการไหล และกระบวนการอื่น ๆ จึงไม่ต้องใช้อุปกรณ์เพิ่ม"
+      "icon": "adjustments",
+      "title_en": "PID control",
+      "title_th": "PID control",
+      "body_en": "Regulates pressure and flow on pumps and fans, no extras",
+      "body_th": "ควบคุมแรงดันและอัตราการไหลของปั๊มและพัดลมโดยไม่ต้องเพิ่มอุปกรณ์",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Hardware emergency shut-off",
-      "title_th": "Emergency shut-off ระดับฮาร์ดแวร์",
-      "body_en": "The IGBT output is switched off directly from an external input, so no energy is supplied to the motor. This hardware-based solution is more reliable than CPU-dependent solutions.",
-      "body_th": "สั่งตัดเอาต์พุต IGBT ได้โดยตรงจากอินพุตภายนอก จึงไม่มีพลังงานจ่ายไปที่มอเตอร์ เป็นโซลูชันระดับฮาร์ดแวร์ที่เชื่อถือได้มากกว่าแบบที่พึ่ง CPU"
+      "icon": "hand-stop",
+      "title_en": "Emergency shut-off",
+      "title_th": "หยุดฉุกเฉิน",
+      "body_en": "External input cuts IGBT output directly, independent of the CPU",
+      "body_th": "อินพุตภายนอกตัดเอาต์พุต IGBT โดยตรง ไม่พึ่ง CPU",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Automatic energy saving",
-      "title_th": "ประหยัดพลังงานอัตโนมัติ",
-      "body_en": "The inverter always adopts the optimum energy-saving setting for fans and pumps, and can reduce energy consumption by 61% compared with standard mechanical systems.",
-      "body_th": "อินเวอร์เตอร์เลือกค่าประหยัดพลังงานที่เหมาะสมที่สุดให้เสมอสำหรับงานพัดลมและปั๊ม ลดการใช้พลังงานได้ 61% เมื่อเทียบกับระบบเชิงกลแบบมาตรฐาน"
+      "icon": "leaf",
+      "title_en": "Energy saving",
+      "title_th": "ประหยัดพลังงาน",
+      "body_en": "Optimum setting for fans and pumps, cuts energy by 61%",
+      "body_th": "ปรับค่าเหมาะสมสำหรับพัดลมและปั๊ม ลดพลังงานได้ 61%",
+      "note_en": "Compared with standard mechanical systems",
+      "note_th": "เทียบกับระบบกลไกทั่วไป",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Longer motor and inverter life",
-      "title_th": "ยืดอายุมอเตอร์และอินเวอร์เตอร์",
-      "body_en": "Advanced PWM control suppresses micro-surge voltages on 400 V motors, even with long motor wiring. The cooling fan switches off depending on inverter temperature for quiet operation and longer product life.",
-      "body_th": "การควบคุม PWM ขั้นสูงช่วยลด micro-surge voltage ในมอเตอร์ 400 V แม้สายไฟไปมอเตอร์จะยาว และพัดลมระบายความร้อนจะปิดเองตามอุณหภูมิของอินเวอร์เตอร์ ทำให้เงียบและยืดอายุการใช้งาน"
+      "icon": "heartbeat",
+      "title_en": "Longer life",
+      "title_th": "อายุใช้งานยาวขึ้น",
+      "body_en": "Micro-surge suppression and temperature-controlled cooling fan",
+      "body_th": "ลด micro-surge และพัดลมระบายความร้อนทำงานตามอุณหภูมิ",
+      "note_en": "Micro-surge suppression for 400 V motors",
+      "note_th": "ลด micro-surge สำหรับมอเตอร์ 400 V",
+      "image": ""
     }
   ],
   "spec_groups": [

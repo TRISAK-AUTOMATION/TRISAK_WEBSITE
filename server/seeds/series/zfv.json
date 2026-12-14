@@ -29,32 +29,74 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "body_en": "Parameters are set with a few buttons and the integrated colour LCD. Menus and icons guide set-up, and live images and results are shown during operation, with no external PC needed.",
-      "body_th": "ตั้งค่าพารามิเตอร์ด้วยปุ่มเพียงไม่กี่ปุ่มและจอ LCD สีในตัว มีเมนูและไอคอนนำทางการตั้งค่า และแสดงภาพสดพร้อมผลการตรวจสอบระหว่างทำงาน โดยไม่ต้องต่อ PC ภายนอก",
-      "title_en": "Teach & Go set-up",
-      "title_th": "ตั้งค่าแบบ Teach & Go"
+      "icon": "click",
+      "title_en": "Teach & Go",
+      "title_th": "Teach & Go",
+      "body_en": "Set up with buttons and colour LCD, no PC needed",
+      "body_th": "ตั้งค่าด้วยปุ่มและจอ LCD สี ไม่ต้องใช้ PC",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "body_en": "Depending on the amplifier, up to 8 tools are available: pattern, brightness, area, width, position, count, character and, on the colour version, hue. One tool is selected at a time.",
-      "body_th": "มีเครื่องมือสูงสุด 8 แบบขึ้นอยู่กับรุ่นแอมพลิฟายเออร์ ได้แก่ Pattern ความสว่าง พื้นที่ ความกว้าง ตำแหน่ง การนับ ตัวอักษร และ Hue (เฉพาะรุ่นสี) เลือกใช้ได้ครั้งละหนึ่งเครื่องมือ",
-      "title_en": "One sensor, many tools",
-      "title_th": "เซนเซอร์ตัวเดียว ใช้ได้หลายงาน"
+      "icon": "eye",
+      "title_en": "Live image display",
+      "title_th": "แสดงภาพสด",
+      "body_en": "Shows live images and results during setup and operation",
+      "body_th": "แสดงภาพสดและผลตรวจระหว่างตั้งค่าและใช้งาน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "body_en": "The colour version acquires a colour image and automatically selects the best of seven colour filters for contrast, so multi-coloured objects can be inspected without setting colour parameters.",
-      "body_th": "รุ่นสีรับภาพสีและเลือกฟิลเตอร์สีที่ให้คอนทราสต์ดีที่สุดจาก 7 แบบโดยอัตโนมัติ จึงตรวจสอบชิ้นงานหลายสีได้โดยไม่ต้องตั้งค่าพารามิเตอร์สีเอง",
+      "icon": "tools",
+      "title_en": "Multiple inspection tools",
+      "title_th": "เครื่องมือตรวจหลายแบบ",
+      "body_en": "Pattern, brightness, area, width, position, count, character and hue",
+      "body_th": "Pattern, brightness, area, width, position, count, character และ hue",
+      "note_en": "Up to 8 tools depending on amplifier; hue on colour version; one tool at a time",
+      "note_th": "สูงสุด 8 tool ตามรุ่น amplifier; hue เฉพาะรุ่นสี; ใช้ได้ครั้งละ 1 tool",
+      "image": ""
+    },
+    {
+      "icon": "palette",
       "title_en": "Automatic colour filter",
-      "title_th": "ฟิลเตอร์สีอัตโนมัติ"
+      "title_th": "เลือกฟิลเตอร์สีอัตโนมัติ",
+      "body_en": "Picks the best of seven filters for contrast",
+      "body_th": "เลือกฟิลเตอร์ที่ดีที่สุดจาก 7 แบบเพื่อคอนทราสต์",
+      "note_en": "Colour version",
+      "note_th": "เฉพาะรุ่นสี",
+      "image": ""
     },
     {
-      "image": "",
-      "body_en": "Up to five amplifier units snap together on a common bus for multiple inspections, and a ZS-DSU data storage unit can be added for logging images and data.",
-      "body_th": "ต่อแอมพลิฟายเออร์ยูนิตแบบสแนปบนบัสร่วมได้สูงสุด 5 ตัวเพื่อตรวจสอบหลายจุด และเพิ่มยูนิตเก็บข้อมูล ZS-DSU สำหรับบันทึกภาพและข้อมูลได้",
+      "icon": "focus-2",
+      "title_en": "Six sensor heads",
+      "title_th": "หัวเซนเซอร์ 6 แบบ",
+      "body_en": "5 to 150 mm field of view, focus adjustable",
+      "body_th": "มุมมองภาพ 5 ถึง 150 mm ปรับโฟกัสได้",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "stack-2",
       "title_en": "Scalable system",
-      "title_th": "ขยายระบบได้"
+      "title_th": "ขยายระบบได้",
+      "body_en": "Up to five amplifiers snap together on a common bus",
+      "body_th": "ต่อ amplifier ได้สูงสุด 5 ตัวบนบัสร่วม",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "device-floppy",
+      "title_en": "Data logging",
+      "title_th": "บันทึกข้อมูล",
+      "body_en": "ZS-DSU unit logs images and data",
+      "body_th": "ยูนิต ZS-DSU บันทึกภาพและข้อมูล",
+      "note_en": "Optional unit",
+      "note_th": "ยูนิตเสริม",
+      "image": ""
     }
   ],
   "spec_groups": [

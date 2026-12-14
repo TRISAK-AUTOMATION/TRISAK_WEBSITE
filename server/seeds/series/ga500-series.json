@@ -29,46 +29,84 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Safe Torque Off built in",
-      "title_th": "มี Safe Torque Off ในตัว",
-      "body_en": "A dual-channel Safe Torque Off function (IEC/EN 61800-5-2 STO, IEC/EN 61508 SIL3, EN ISO 13849-1 PL e) is built in for easy machine integration of emergency stop functions.",
-      "body_th": "มีฟังก์ชัน Safe Torque Off แบบ 2 ช่องในตัว (IEC/EN 61800-5-2 STO, IEC/EN 61508 SIL3, EN ISO 13849-1 PL e) ช่วยให้รวมฟังก์ชันหยุดฉุกเฉินเข้ากับเครื่องจักรได้ง่าย"
+      "icon": "hand-stop",
+      "title_en": "Safe Torque Off",
+      "title_th": "Safe Torque Off",
+      "body_en": "Dual-channel stop function rated SIL3, PL e",
+      "body_th": "ฟังก์ชันหยุดแบบสองช่อง ระดับ SIL3, PL e",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "One drive for many motor types",
-      "title_th": "อินเวอร์เตอร์ตัวเดียวขับมอเตอร์ได้หลายแบบ",
-      "body_en": "GA500 controls induction, interior and surface permanent magnet, and synchronous reluctance motors. It gives 590 Hz output frequency and open loop zero speed and torque control of permanent magnet motors.",
-      "body_th": "GA500 ควบคุมได้ทั้งมอเตอร์เหนี่ยวนำ มอเตอร์แม่เหล็กถาวรแบบ IPM และ SPM และมอเตอร์ synchronous reluctance ความถี่เอาต์พุตสูงสุด 590 Hz และควบคุมแรงบิดที่ความเร็วศูนย์ของมอเตอร์แม่เหล็กถาวรได้โดยไม่ต้องใช้ feedback"
+      "icon": "engine",
+      "title_en": "Many motor types",
+      "title_th": "รองรับมอเตอร์หลายแบบ",
+      "body_en": "Runs induction, permanent magnet and synchronous reluctance motors",
+      "body_th": "ขับมอเตอร์ induction, permanent magnet และ synchronous reluctance",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Easy network integration",
-      "title_th": "เชื่อมต่อเครือข่ายได้ง่าย",
-      "body_en": "Modbus RTU over RS-485 is built in, and GA500 supports all major industrial networks with option cards. Up to 5 drives can share one network option card through the RS-485 terminals, cutting the number of option cards by up to 80%.",
-      "body_th": "มี Modbus RTU ผ่าน RS-485 ในตัว และรองรับเครือข่ายอุตสาหกรรมหลักทั้งหมดด้วยการ์ดเสริม อินเวอร์เตอร์สูงสุด 5 ตัวใช้การ์ดเครือข่ายร่วมกัน 1 ใบผ่านขั้ว RS-485 ได้ ลดจำนวนการ์ดเสริมได้สูงสุด 80%"
+      "icon": "network",
+      "title_en": "Network integration",
+      "title_th": "เชื่อมต่อเครือข่าย",
+      "body_en": "Built-in Modbus RTU, fieldbus via option cards",
+      "body_th": "Modbus RTU ในตัว และ fieldbus ผ่านการ์ดเสริม",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Programming without main power",
-      "title_th": "ตั้งค่าได้โดยไม่ต้องจ่ายไฟหลัก",
-      "body_en": "The drive can be programmed through its USB port from a PC or mobile device without main power, even while still in the box. A 24 VDC input keeps the controller and network communication running during loss of main power.",
-      "body_th": "ตั้งค่าอินเวอร์เตอร์ผ่านพอร์ต USB จาก PC หรืออุปกรณ์มือถือได้โดยไม่ต้องจ่ายไฟหลัก แม้ยังอยู่ในกล่อง และอินพุต 24 VDC ช่วยให้วงจรควบคุมและการสื่อสารเครือข่ายยังทำงานได้เมื่อไฟหลักดับ"
+      "icon": "usb",
+      "title_en": "Program without power",
+      "title_th": "โปรแกรมโดยไม่ต่อไฟ",
+      "body_en": "Set up over USB from PC or mobile",
+      "body_th": "ตั้งค่าผ่าน USB จาก PC หรือมือถือ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "DriveWorksEZ and software tools",
-      "title_th": "DriveWorksEZ และซอฟต์แวร์",
-      "body_en": "DriveWorksEZ creates custom logic with a drag-and-drop interface and 400+ function blocks, removing the need for an external controller. DriveWizard Industrial and the DriveWizard Mobile app handle parameter setup, backup and monitoring.",
-      "body_th": "DriveWorksEZ สร้างลอจิกเองได้ด้วยการลากวาง มีบล็อกฟังก์ชันมากกว่า 400 แบบ จึงไม่ต้องใช้ตัวควบคุมภายนอก และใช้ DriveWizard Industrial กับแอป DriveWizard Mobile ตั้งค่า สำรองพารามิเตอร์ และมอนิเตอร์อินเวอร์เตอร์ได้"
+      "icon": "battery-charging",
+      "title_en": "24 VDC backup",
+      "title_th": "ไฟสำรอง 24 VDC",
+      "body_en": "Keeps control and network running during power loss",
+      "body_th": "คงการควบคุมและสื่อสารไว้เมื่อไฟหลักดับ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Flexible installation, rugged design",
-      "title_th": "ติดตั้งได้หลายแบบ ทนทาน",
-      "body_en": "GA500 supports side-by-side mounting, DIN rail mounting (up to 7.5 HP) and external heatsink mounting, with a UL Type 1 kit and a built-in EMC filter version available. Coated PCBs are standard, and the drive works in ambient temperatures from -10 to 50°C without derating (up to 60°C with derating).",
-      "body_th": "GA500 ติดตั้งชิดกันได้ ติดราง DIN ได้ (ถึง 7.5 HP) และติดตั้งฮีตซิงก์ไว้นอกตู้ได้ มีชุด UL Type 1 และรุ่นที่มี EMC filter ในตัวให้เลือก แผงวงจรเคลือบเป็นมาตรฐาน ใช้งานได้ที่อุณหภูมิแวดล้อม -10 ถึง 50°C โดยไม่ต้องลดพิกัด (ถึง 60°C เมื่อลดพิกัด)"
+      "icon": "puzzle",
+      "title_en": "DriveWorksEZ",
+      "title_th": "DriveWorksEZ",
+      "body_en": "Drag-and-drop custom logic with 400+ function blocks",
+      "body_th": "สร้างลอจิกแบบลากวางด้วย function block กว่า 400 แบบ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "layout-grid",
+      "title_en": "Flexible installation",
+      "title_th": "ติดตั้งยืดหยุ่น",
+      "body_en": "Side-by-side, DIN rail or external heatsink mounting",
+      "body_th": "ติดตั้งชิดกัน บนราง DIN หรือ heatsink ภายนอก",
+      "note_en": "DIN rail up to 7.5 HP",
+      "note_th": "ราง DIN สูงสุด 7.5 HP",
+      "image": ""
+    },
+    {
+      "icon": "temperature",
+      "title_en": "Rugged design",
+      "title_th": "ทนทาน",
+      "body_en": "Coated PCBs, runs -10 to 50°C without derating",
+      "body_th": "PCB เคลือบ ใช้งาน -10 ถึง 50°C โดยไม่ลดพิกัด",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

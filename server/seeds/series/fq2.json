@@ -29,46 +29,84 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "All in one: processor, lighting and lens",
-      "title_th": "All in one: หน่วยประมวลผล ไฟส่องสว่าง และเลนส์",
-      "body_en": "The image processor is built into the camera unit, together with high-power lighting and an adjustable lens. No separate controller, lighting or lens has to be selected, and only one mounting bracket is needed.",
-      "body_th": "หน่วยประมวลผลภาพอยู่ในตัวกล้อง พร้อมไฟส่องสว่างกำลังสูงและเลนส์ปรับโฟกัสได้ ไม่ต้องเลือกคอนโทรลเลอร์ ไฟ หรือเลนส์แยก และใช้ขายึดเพียงชุดเดียว"
+      "icon": "camera",
+      "title_en": "All-in-one camera",
+      "title_th": "กล้องครบในตัว",
+      "body_en": "Processor, lighting and lens built into the camera unit",
+      "body_th": "รวมโปรเซสเซอร์ ไฟส่อง และเลนส์ไว้ในตัวกล้อง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Inspection and positioning with Shape Search III",
-      "title_th": "ตรวจสอบและหาตำแหน่งด้วย Shape Search III",
-      "body_en": "Shape Search III searches and matches registered models at high speed with stable 360° searching, even with background, light changes or partly hidden objects. Area, color data, edge, labeling items and 11 image filters are also provided.",
-      "body_th": "Shape Search III ค้นหาและจับคู่กับโมเดลที่ลงทะเบียนไว้ได้อย่างรวดเร็ว ค้นหาได้รอบ 360° อย่างเสถียร แม้มีพื้นหลัง แสงเปลี่ยน หรือชิ้นงานถูกบังบางส่วน และยังมีรายการตรวจสอบพื้นที่ ข้อมูลสี ขอบ Labeling พร้อมฟิลเตอร์ภาพ 11 แบบ"
+      "icon": "target",
+      "title_en": "Shape Search III",
+      "title_th": "Shape Search III",
+      "body_en": "Stable 360° matching despite background or lighting changes",
+      "body_th": "จับคู่ 360° ได้เสถียรแม้พื้นหลังหรือแสงเปลี่ยน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "OCR with built-in dictionary",
-      "title_th": "OCR พร้อมพจนานุกรมในตัว",
-      "body_en": "The built-in dictionary covers approx. 80 fonts used on FA sites, so characters can be read without registering them first, including worn, inclined, touching and curved characters.",
-      "body_th": "พจนานุกรมในตัวครอบคลุมฟอนต์ที่ใช้ในโรงงานประมาณ 80 แบบ อ่านตัวอักษรได้โดยไม่ต้องลงทะเบียนก่อน รวมถึงตัวอักษรที่สึก เอียง ติดกัน หรือเรียงเป็นแนวโค้ง"
+      "icon": "adjustments",
+      "title_en": "Inspection tools",
+      "title_th": "เครื่องมือตรวจสอบ",
+      "body_en": "Area, color, edge, labeling items and 11 image filters",
+      "body_th": "มี Area, color, edge, labeling และฟิลเตอร์ภาพ 11 แบบ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Reads 15 types of codes, including DPM",
-      "title_th": "อ่านโค้ดได้ 15 ชนิด รวมถึง DPM",
-      "body_en": "Bar codes and 2D codes from paper labels to direct part marking can be read and verified against OCR results in the same sensor. Retry functions and a print quality grading function (FQ2-S4, sensor version 2.20 or later) help keep reading stable.",
-      "body_th": "อ่านบาร์โค้ดและโค้ด 2 มิติได้ ตั้งแต่ฉลากกระดาษจนถึงโค้ดที่มาร์กบนชิ้นงานโดยตรง (DPM) และเทียบกับผลอ่าน OCR ได้ในเซนเซอร์ตัวเดียว มีฟังก์ชัน Retry และฟังก์ชันประเมินคุณภาพการพิมพ์โค้ด (FQ2-S4 เวอร์ชันเซนเซอร์ 2.20 ขึ้นไป) ช่วยให้อ่านได้เสถียร"
+      "icon": "text-recognition",
+      "title_en": "OCR dictionary",
+      "title_th": "OCR พร้อมดิกชันนารี",
+      "body_en": "Reads about 80 FA fonts without registering characters",
+      "body_th": "อ่านฟอนต์งาน FA ราว 80 แบบโดยไม่ต้องลงทะเบียน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Up to 32 sensors from one Touch Finder",
-      "title_th": "ตั้งค่าเซนเซอร์ได้สูงสุด 32 ตัวจาก Touch Finder เครื่องเดียว",
-      "body_en": "Up to 32 sensors can be set up and monitored from a single Touch Finder or Touch Finder for PC, with up to 8 sensors displayed at the same time. Sensors can be added where needed without extra controllers.",
-      "body_th": "ตั้งค่าและเฝ้าดูเซนเซอร์ได้สูงสุด 32 ตัวจาก Touch Finder หรือ Touch Finder for PC เครื่องเดียว และแสดงผลพร้อมกันได้สูงสุด 8 ตัว เพิ่มเซนเซอร์ได้ตามจุดที่ต้องการโดยไม่ต้องเพิ่มคอนโทรลเลอร์"
+      "icon": "barcode",
+      "title_en": "Code reading",
+      "title_th": "อ่านโค้ด",
+      "body_en": "Reads 15 code types, labels to DPM, with print grading",
+      "body_th": "อ่านโค้ด 15 แบบ ตั้งแต่ฉลากถึง DPM พร้อมให้เกรด",
+      "note_en": "Print grading on FQ2-S4, sensor version 2.20 or later",
+      "note_th": "ให้เกรดได้ใน FQ2-S4 เวอร์ชัน 2.20 ขึ้นไป",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "High-speed processor and high-power lighting",
-      "title_th": "หน่วยประมวลผลความเร็วสูงและไฟส่องสว่างกำลังสูง",
-      "body_en": "Processing time of 50 ms or less for all primary inspection items (may be longer depending on settings). ODR lighting gives four times the brightness of conventional LEDs, so images stay clear even through the polarizing filter.",
-      "body_th": "เวลาประมวลผล 50 ms หรือน้อยกว่าสำหรับรายการตรวจสอบหลักทั้งหมด (อาจนานขึ้นตามการตั้งค่า) ไฟ ODR สว่างกว่า LED ทั่วไป 4 เท่า ภาพจึงยังชัดแม้ใช้ฟิลเตอร์โพลาไรซ์"
+      "icon": "device-tablet",
+      "title_en": "Multi-sensor setup",
+      "title_th": "ตั้งค่าหลายเซนเซอร์",
+      "body_en": "Set up and monitor 32 sensors from one Touch Finder",
+      "body_th": "ตั้งค่าและดูเซนเซอร์ได้ 32 ตัวจาก Touch Finder เดียว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "clock-bolt",
+      "title_en": "Fast processing",
+      "title_th": "ประมวลผลเร็ว",
+      "body_en": "50 ms or less for primary inspection items",
+      "body_th": "ไม่เกิน 50 ms สำหรับรายการตรวจหลัก",
+      "note_en": "May be longer depending on settings",
+      "note_th": "อาจนานขึ้นตามการตั้งค่า",
+      "image": ""
+    },
+    {
+      "icon": "bulb",
+      "title_en": "ODR lighting",
+      "title_th": "ไฟส่อง ODR",
+      "body_en": "Four times brighter than conventional LEDs",
+      "body_th": "สว่างกว่า LED ทั่วไป 4 เท่า",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [
