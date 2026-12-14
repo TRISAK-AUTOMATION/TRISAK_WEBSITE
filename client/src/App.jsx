@@ -12,8 +12,8 @@ import Home from "./pages/Home.jsx";
 import History from "./pages/History.jsx";
 import AutomationSolution from "./pages/AutomationSolution.jsx";
 import SolutionPage from "./pages/SolutionPage.jsx";
-import SolutionProject from "./pages/SolutionProject.jsx";
 import OurWork from "./pages/OurWork.jsx";
+import { WORK_URL } from "./components/SolutionProjects.jsx";
 import Contacts from "./pages/Contacts.jsx";
 import Career from "./pages/Career.jsx";
 
@@ -182,7 +182,8 @@ export default function App() {
         <Route path="/history" element={<History />} />
         <Route path="/automation-solution" element={<AutomationSolution />} />
         <Route path="/automation-solution/:slug" element={<SolutionPage />} />
-        <Route path="/automation-solution/:slug/projects/:projectId" element={<SolutionProject />} />
+        {/* project pages were retired: old links land on the all-work page */}
+        <Route path="/automation-solution/:slug/projects/:projectId" element={<Navigate to={WORK_URL} replace />} />
         <Route path="/projects" element={<OurWork />} />
         <Route path="/contacts" element={<Contacts />} />
         <Route path="/career" element={<Career />} />

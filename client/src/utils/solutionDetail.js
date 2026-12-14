@@ -5,8 +5,8 @@ import { translations } from "../i18n/translations.js";
 //   { image, image_position ("X% Y%" | null), tagline_en, tagline_th,
 //     services: [{ icon, title_en, title_th, items_en, items_th }],
 //     benefits: [{ icon, text_en, text_th, desc_en, desc_th }],
-//     projects: [{ id, image, title_en, title_th, client_en, client_th,
-//                  result_en, result_th, body_en, body_th }] }  (past work; body = its own page)
+//     projects: [{ id, image, image_position, title_en, title_th, client_en, client_th,
+//                  result_en, result_th, body_en, body_th }] }  (past work, shown on /projects)
 
 /** The built-in page text (translations.js) in the stored shape, or null if the slug has none. */
 export function builtInSolutionDetail(slug) {

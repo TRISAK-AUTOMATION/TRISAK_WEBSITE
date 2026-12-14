@@ -1343,7 +1343,7 @@ function sanitizeSolutionDetail(raw) {
     return v;
   };
   const strings = (v, label) => list(v, DETAIL_MAX_ITEMS, label).map((s, i) => text(s, 300, `${label} #${i + 1}`)).filter(Boolean);
-  // past work: each needs a title; `id` is its URL segment (/automation-solution/:slug/projects/:id)
+  // past work: each needs a title; `id` keeps each card's identity (the per-project pages are retired)
   const projects = (v) => {
     const seen = new Set();
     return list(v, DETAIL_MAX_PROJECTS, "projects")

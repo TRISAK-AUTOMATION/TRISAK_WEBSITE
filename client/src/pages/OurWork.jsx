@@ -63,7 +63,7 @@ export default function OurWork() {
         <section className="section sol-work">
           <div className="container">
             {projects.length > 0 ? (
-              <ProjectCards projects={projects} readLabel={t("automationSolution.readProject")} />
+              <ProjectCards projects={projects} />
             ) : (
               <p className="sol-work__empty">{t("automationSolution.workEmpty")}</p>
             )}

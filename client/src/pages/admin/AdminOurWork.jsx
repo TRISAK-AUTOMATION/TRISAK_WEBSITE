@@ -7,15 +7,15 @@ import PhotoPositionField from "../../components/PhotoPositionField.jsx";
 import SectionLabel from "../../components/SectionLabel.jsx";
 import { WORK_URL } from "../../components/SolutionProjects.jsx";
 import { builtInSolutionDetail } from "../../utils/solutionDetail.js";
-import { objectPositionStyle } from "../../utils/imagePosition.js";
+import ImagePositionField from "../../components/ImagePositionField.jsx";
+import { formatPosition, parsePosition } from "../../utils/imagePosition.js";
 import { InlineInput, notifySolutionsChanged } from "./AdminAutomationSolution.jsx";
 import { RowTools } from "./AdminSolutionPage.jsx";
 
 /**
  * Admin > Our Work — every solution's past projects (solutions.detail.projects),
  * shown on the public /projects page in this order (solution by solution).
- * Each project belongs to one solution: its page is
- * /automation-solution/:slug/projects/:id.
+ * Each project belongs to one solution (stored in its detail).
  */
 
 const MAX_PROJECTS = 12; // per solution, as the server allows
@@ -174,11 +174,21 @@ export default function AdminOurWork() {
                 <ul className="sol-work__grid">
                   {projects.map((p, i) => {
                     const patch = (x) => edit(i, x);
+                    const pos = parsePosition(p.image_position);
                     return (
                       <li key={p.id || `new-${i}`} className="sol-work__card">
                         <div className="sol-work__link sol-admin__project">
+                          {/* the card photo itself is the position frame: drag it to pick what stays in view */}
                           <div className="sol-work__media">
-                            {p.image && <img src={p.image} alt="" style={objectPositionStyle(p.image_position)} />}
+                            {p.image && (
+                              <ImagePositionField
+                                imageUrl={p.image}
+                                positionX={pos.x}
+                                positionY={pos.y}
+                                aspectRatio={16 / 10}
+                                onChange={(pos) => patch({ image_position: formatPosition(pos) })}
+                              />
+                            )}
                           </div>
                           <div className="sol-work__copy">
                             <div className="sol-admin__project-bar">
@@ -192,12 +202,19 @@ export default function AdminOurWork() {
                               />
                             </div>
                             <ImageUploadField value={p.image || ""} onChange={(url) => patch({ image: url, image_position: null })} hidePreview />
-                            <PhotoPositionField
-                              imageUrl={p.image}
-                              value={p.image_position}
-                              aspectRatio={16 / 10}
-                              onChange={(pos) => patch({ image_position: pos })}
-                            />
+                            {p.image && (
+                              <p className="contact-admin__hint">
+                                ลากรูปด้านบนเพื่อเลือกส่วนที่จะแสดง
+                                {p.image_position && p.image_position !== "50% 50%" && (
+                                  <>
+                                    {" · "}
+                                    <button type="button" className="sol-admin__link-btn" onClick={() => patch({ image_position: null })}>
+                                      กลับไปกึ่งกลาง
+                                    </button>
+                                  </>
+                                )}
+                              </p>
+                            )}
                             <span className="sol-work__client">
                               <InlineInput {...bind(p, "client", "ลูกค้า / อุตสาหกรรม (ไม่บังคับ)", patch)} />
                             </span>
@@ -208,18 +225,12 @@ export default function AdminOurWork() {
                             <h3 className="sol-work__title">
                               <InlineInput multiline rows={2} {...bind(p, "title", "ชื่องาน (จำเป็น)", patch)} />
                             </h3>
+                            <div className="sol-work__body">
+                              <InlineInput multiline rows={4} {...bind(p, "body", "รายละเอียดงาน (ไม่บังคับ) — เล่าโจทย์และสิ่งที่ทำ", patch)} />
+                            </div>
                             <div className="sol-work__result">
                               <InlineInput multiline rows={2} {...bind(p, "result", "ผลลัพธ์ 1 บรรทัด เช่น ลดเวลาหยุดเครื่อง 30%", patch)} />
                             </div>
-                            <label className="sol-admin__project-body">
-                              <span className="admin-edit-sidebar__label">รายละเอียดงาน (ว่าง = การ์ดไม่มีหน้าของตัวเอง · เว้นบรรทัดเพื่อขึ้นย่อหน้าใหม่)</span>
-                              <InlineInput multiline rows={5} {...bind(p, "body", "เล่าโจทย์ สิ่งที่ทำ และผลลัพธ์", patch)} />
-                            </label>
-                            {p.id && (p.body_en || p.body_th) && (
-                              <a className="sol-admin__project-url" href={`/automation-solution/${r.slug}/projects/${p.id}`} target="_blank" rel="noreferrer">
-                                /automation-solution/{r.slug}/projects/{p.id} ↗
-                              </a>
-                            )}
                           </div>
                         </div>
                       </li>
