@@ -1,0 +1,37 @@
+<!-- AC inverter outline drawing (front view), datasheet style, faint decoration: Products "search" section, right margin -->
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="420" viewBox="0 0 220 420" fill="none" stroke="#0d2997" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9">
+<g opacity="0.24">
+<!-- body -->
+<rect x="56" y="40" width="108" height="250" rx="4"/>
+<path class="thin" d="M56 60H164M56 272H164"/>
+<!-- side vents -->
+<path class="thin" d="M62 70v40M68 70v40M152 70v40M158 70v40"/>
+<!-- operator panel: display + keys -->
+<rect x="78" y="72" width="64" height="88" rx="3"/>
+<rect x="86" y="80" width="48" height="20" rx="1"/>
+<text x="91" y="94">F60.00</text>
+<circle cx="94" cy="114" r="4"/><circle cx="110" cy="114" r="4"/><circle cx="126" cy="114" r="4"/>
+<circle cx="94" cy="132" r="4"/><circle cx="110" cy="132" r="4"/><circle cx="126" cy="132" r="4"/>
+<circle cx="110" cy="148" r="5"/>
+<!-- terminal cover -->
+<rect x="72" y="190" width="76" height="70" rx="3"/>
+<path class="thin" d="M80 204h60M80 214h60"/>
+<path class="thin" d="M84 226v24M96 226v24M108 226v24M120 226v24M132 226v24"/>
+<!-- warning label -->
+<path class="thin" d="M84 172l6 -10l6 10z"/>
+<path class="thin" d="M102 166h36M102 172h28"/>
+<!-- dimensions -->
+<path class="thin" d="M52 40H30M52 290H30"/>
+<path class="thin" d="M36 40V290M33 43l6 -6M33 293l6 -6"/>
+<text transform="translate(31 176) rotate(-90)">260</text>
+<path class="thin" d="M56 302V316M164 302V316"/>
+<path class="thin" d="M56 310H164M53 313l6 -6M161 313l6 -6"/>
+<text x="102" y="326">140</text>
+<!-- callouts -->
+<path class="thin" d="M134 90L176 70H204"/><text x="176" y="66">LED</text>
+<path class="thin" d="M134 132L176 120H204"/><text x="176" y="116">KEYPAD</text>
+<path class="thin" d="M148 238L178 226H204"/><text x="176" y="222">R S T</text>
+<text x="40" y="392">AC INVERTER</text><text x="40" y="406">FRONT VIEW  1:3</text>
+</g>
+<style>text{fill:#0d2997;stroke:none;letter-spacing:.05em}.thin{stroke-width:.6}.cl{stroke-width:.6;stroke-dasharray:14 3 2 3}</style>
+</svg>
