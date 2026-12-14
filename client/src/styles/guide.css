@@ -678,53 +678,6 @@
   color: var(--text-muted);
 }
 
-/* suitable applications (below the specifications) */
-.guide-apps {
-  padding: clamp(40px, 6vw, 72px) 0;
-}
-
-.guide-apps__list {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
-  gap: clamp(20px, 2.4vw, 28px) clamp(16px, 2vw, 24px);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.guide-apps__media {
-  aspect-ratio: 5 / 4;
-  overflow: hidden;
-  border-radius: calc(var(--radius) * 2);
-  background: var(--bg-panel);
-}
-
-.guide-apps__media img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.5s ease;
-}
-
-.guide-apps__item:hover .guide-apps__media img {
-  transform: scale(1.04);
-}
-
-.guide-apps__item h3 {
-  margin: 12px 0 0;
-  font-size: 15px;
-  font-weight: 600;
-  line-height: 1.4;
-  color: #0b1b3f;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .guide-apps__media img {
-    transition: none;
-  }
-}
-
 /* where the series content comes from (maker pages / datasheets) */
 .guide-sources {
   padding: clamp(28px, 4vw, 40px) 0;
