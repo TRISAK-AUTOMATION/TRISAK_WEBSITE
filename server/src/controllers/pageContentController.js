@@ -333,7 +333,7 @@ function cleanIconList(raw, name, [headKey, bodyKey], max = 8, withImage = false
       [`${headKey}_th`]: str(item?.[`${headKey}_th`], 120),
       [`${bodyKey}_en`]: str(item?.[`${bodyKey}_en`], 400),
       [`${bodyKey}_th`]: str(item?.[`${bodyKey}_th`], 400),
-      ...(withImage ? { image: cleanHeroBg(item?.image) || "" } : {}),
+      ...(withImage ? { image: cleanHeroBg(item?.image) || "", image_position: cleanPosition(item?.image_position) || "" } : {}),
     }))
     .filter((item) => Object.entries(item).some(([k, v]) => k !== "icon" && v));
   return items.length ? JSON.stringify(items) : null;
