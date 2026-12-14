@@ -13,25 +13,64 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Rack system up to 256 axes",
-      "title_th": "ระบบแร็ค สูงสุด 256 แกน",
-      "body_en": "The MP2200 expands the MP2300 to a rack system with up to nine modules per rack and up to four racks. Up to 16 SVB-01 Modules can be installed for a total of 256 axes.",
-      "body_th": "MP2200 ขยาย MP2300 เป็นระบบแร็ค ติดตั้งได้สูงสุด 9 โมดูลต่อแร็ค และสูงสุด 4 แร็ค ติดตั้ง SVB-01 Module ได้สูงสุด 16 ตัว รวม 256 แกน"
+      "icon": "stack",
+      "title_en": "Rack expansion",
+      "title_th": "ขยายแร็คได้",
+      "body_en": "Nine modules per rack, up to four racks",
+      "body_th": "9 โมดูลต่อแร็ค สูงสุด 4 แร็ค",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
+      "icon": "circuit-motor",
+      "title_en": "256-axis control",
+      "title_th": "ควบคุมได้ 256 แกน",
+      "body_en": "Up to 16 SVB-01 MECHATROLINK-II Motion Modules",
+      "body_th": "ติดตั้ง SVB-01 MECHATROLINK-II Motion Module ได้ถึง 16 ตัว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "settings-automation",
       "title_en": "Full motion control",
-      "title_th": "Motion control ครบถ้วน",
-      "body_en": "Position, speed, torque and phase control with electronic camming, plus homing, jogging, point-to-point, registration, gearing and linear, circular and helical interpolation.",
-      "body_th": "ควบคุมตำแหน่ง ความเร็ว แรงบิด และเฟส พร้อม electronic cam รวมถึง homing, jogging, point-to-point, registration, gearing และ linear, circular, helical interpolation"
+      "title_th": "Motion control ครบ",
+      "body_en": "Position, speed, torque and phase control with camming",
+      "body_th": "ควบคุมตำแหน่ง ความเร็ว แรงบิด และเฟส พร้อม camming",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
+      "icon": "arrows-diagonal",
+      "title_en": "Interpolation",
+      "title_th": "Interpolation",
+      "body_en": "Linear, circular and helical, plus registration and gearing",
+      "body_th": "แบบเส้นตรง วงกลม และเกลียว พร้อม registration และ gearing",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "refresh",
       "title_en": "Self-configuration",
-      "title_th": "ตั้งค่าอัตโนมัติ",
-      "body_en": "The controller rack and devices connected to the MECHATROLINK-II network are configured automatically.",
-      "body_th": "ตั้งค่าแร็คของคอนโทรลเลอร์และอุปกรณ์ที่ต่อกับเครือข่าย MECHATROLINK-II ให้อัตโนมัติ"
+      "title_th": "ตั้งค่าตัวเองอัตโนมัติ",
+      "body_en": "Sets up rack and MECHATROLINK-II devices automatically",
+      "body_th": "ตั้งค่าแร็คและอุปกรณ์ MECHATROLINK-II ให้เอง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "alert-triangle",
+      "title_en": "Legacy product",
+      "title_th": "สินค้า legacy",
+      "body_en": "Not intended for new applications",
+      "body_th": "ไม่แนะนำสำหรับงานใหม่",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

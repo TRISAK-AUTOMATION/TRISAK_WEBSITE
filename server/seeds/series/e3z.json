@@ -29,39 +29,74 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Long sensing distance",
+      "icon": "eye",
+      "title_en": "Three sensing methods",
+      "title_th": "ตรวจจับได้ 3 แบบ",
+      "body_en": "Through-beam, retro-reflective and diffuse-reflective in one body",
+      "body_th": "Through-beam, retro-reflective และ diffuse-reflective ในตัวเดียว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "arrows-left-right",
+      "title_en": "Long sensing range",
       "title_th": "ระยะตรวจจับไกล",
-      "body_en": "30 m for Through-beam Models, 4 m for Retro-reflective Models and 1 m for Diffuse-reflective Models.",
-      "body_th": "30 m สำหรับรุ่น Through-beam, 4 m สำหรับรุ่น Retro-reflective และ 1 m สำหรับรุ่น Diffuse-reflective"
+      "body_en": "Through-beam 30 m, retro-reflective 4 m, diffuse 1 m",
+      "body_th": "Through-beam 30 m, retro-reflective 4 m, diffuse 1 m",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Optical axis matched to mechanical axis",
-      "title_th": "แกนแสงตรงกับแกนกลไก",
-      "body_en": "The offset between the optical axis and the mechanical axis is kept within ±2.5°, so the optical axis can be set simply by mounting the Sensor according to the mechanical axis.",
-      "body_th": "แกนแสงและแกนกลไกเหลื่อมกันไม่เกิน ±2.5° จึงตั้งแนวแกนแสงได้ง่ายเพียงติดตั้งเซนเซอร์ตามแกนกลไก"
+      "icon": "stopwatch",
+      "title_en": "Fast response",
+      "title_th": "ตอบสนองเร็ว",
+      "body_en": "Responds in 1 ms",
+      "body_th": "ตอบสนองภายใน 1 ms",
+      "note_en": "Standard models",
+      "note_th": "รุ่นมาตรฐาน",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Low-temperature operation",
-      "title_th": "ทำงานได้ในอุณหภูมิต่ำ",
-      "body_en": "Ambient operating range from -40 to 55 °C (main models with connectors), with Sensor I/O Connectors with PUR cables for cold environments.",
-      "body_th": "ช่วงอุณหภูมิใช้งาน -40 ถึง 55 °C (รุ่นหลักแบบคอนเนกเตอร์) พร้อมคอนเนกเตอร์ Sensor I/O สาย PUR สำหรับสภาพแวดล้อมเย็นจัด"
+      "icon": "target",
+      "title_en": "Laser models",
+      "title_th": "รุ่นเลเซอร์",
+      "body_en": "0.5 ms response for fast or small objects",
+      "body_th": "ตอบสนอง 0.5 ms สำหรับชิ้นงานเร็วหรือเล็ก",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Protection against incorrect wiring",
-      "title_th": "ป้องกันการต่อสายผิด",
-      "body_en": "Output reverse polarity protection: a diode against reverse polarity is added to the output line.",
-      "body_th": "มีวงจรป้องกันขั้วกลับที่เอาต์พุต โดยเพิ่มไดโอดป้องกันขั้วกลับที่สายเอาต์พุต"
+      "icon": "radar",
+      "title_en": "Laser retro-reflective",
+      "title_th": "Laser retro-reflective",
+      "body_en": "Reaches 15 m with an E39-R1S reflector",
+      "body_th": "ระยะ 15 m เมื่อใช้แผ่นสะท้อน E39-R1S",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Mutual interference prevention",
-      "title_th": "ป้องกันการรบกวนกันเอง",
-      "body_en": "Reflective Models include mutual interference prevention (up to 2 sensors). A separately sold filter is available for red-light Through-beam Models with a 10 m sensing distance.",
-      "body_th": "รุ่น Reflective มีฟังก์ชันป้องกันการรบกวนกันเอง (สูงสุด 2 ตัว) และมีฟิลเตอร์จำหน่ายแยกสำหรับรุ่น Through-beam แสงสีแดงระยะ 10 m"
+      "icon": "plug-connected",
+      "title_en": "IO-Link models",
+      "title_th": "รุ่น IO-Link",
+      "body_en": "Report status for setup and condition monitoring",
+      "body_th": "ส่งสถานะเพื่อตั้งค่าและเฝ้าดูสภาพเครื่อง",
+      "note_en": "E3Z-IL models",
+      "note_th": "รุ่น E3Z-IL",
+      "image": ""
+    },
+    {
+      "icon": "droplet",
+      "title_en": "Sealed housing",
+      "title_th": "ตัวเรือนกันน้ำ",
+      "body_en": "IP67 protection to IEC 60529",
+      "body_th": "ป้องกันระดับ IP67 ตาม IEC 60529",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

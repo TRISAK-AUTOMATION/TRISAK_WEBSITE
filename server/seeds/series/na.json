@@ -13,32 +13,84 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "One integrated environment with Sysmac Studio",
-      "title_th": "สภาพแวดล้อมเดียวด้วย Sysmac Studio",
-      "body_en": "Design NA screens in the same Sysmac Studio project as NJ/NX/NY controllers, share controller variables, and debug the controller program and the HMI application together in the Integrated Simulator. Cross references, search and replace, and the built-in Troubleshooter speed up development and maintenance.",
-      "body_th": "ออกแบบหน้าจอ NA ใน project เดียวกับคอนโทรลเลอร์ NJ/NX/NY ใน Sysmac Studio ใช้ตัวแปรของคอนโทรลเลอร์ร่วมกัน และ debug โปรแกรมคอนโทรลเลอร์พร้อมแอปพลิเคชัน HMI ได้ใน Integrated Simulator ฟังก์ชัน cross reference, search and replace และ Troubleshooter ในตัว ช่วยให้พัฒนาและบำรุงรักษาได้เร็วขึ้น"
+      "icon": "device-desktop",
+      "title_en": "Sysmac Studio",
+      "title_th": "Sysmac Studio",
+      "body_en": "One project for screens and NJ/NX/NY controllers with shared variables",
+      "body_th": "ออกแบบจอและคอนโทรลเลอร์ NJ/NX/NY ในโปรเจกต์เดียว ใช้ตัวแปรร่วมกัน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Visual Basic, IAGs and custom keypads",
-      "title_th": "Visual Basic, IAG และ keypad ที่ปรับแต่งเองได้",
-      "body_en": "Program advanced functions with Visual Basic, including subroutines that run in multiple threads without slowing screen updates. Reuse designs with Intelligent Application Gadgets (IAGs), page libraries and custom Toolbox objects, and create keypads with only the keys and size you need.",
-      "body_th": "เขียนฟังก์ชันขั้นสูงด้วย Visual Basic รวมถึง subroutine ที่ทำงานแบบ multi-thread โดยไม่ทำให้การอัปเดตหน้าจอช้าลง นำงานออกแบบกลับมาใช้ซ้ำด้วย Intelligent Application Gadgets (IAG), page library และ object ใน Toolbox และสร้าง keypad ที่มีเฉพาะปุ่มและขนาดที่ต้องการ"
+      "icon": "player-play",
+      "title_en": "Integrated Simulator",
+      "title_th": "Integrated Simulator",
+      "body_en": "Debugs controller program and HMI application together",
+      "body_th": "ดีบักโปรแกรมคอนโทรลเลอร์และ HMI พร้อมกัน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Secure remote access and multilingual operation",
-      "title_th": "เข้าถึงระยะไกลอย่างปลอดภัย และรองรับหลายภาษา",
-      "body_en": "View and operate the HMI from a tablet over Ethernet or WiFi with IP/MAC white-list filtering, user accounts with multiple password-protected access levels, FTP server/client for logs and alarms, and an operation log saved as CSV. The keypad supports nine system languages including Japanese, simplified and traditional Chinese, and Korean.",
-      "body_th": "ดูและสั่งงาน HMI จากแท็บเล็ตผ่าน Ethernet หรือ WiFi พร้อมกรองอุปกรณ์ด้วย white list (IP/MAC address) กำหนด user account ได้หลายระดับพร้อมรหัสผ่าน มี FTP server/client สำหรับ log และ alarm และบันทึก operation log เป็นไฟล์ CSV ส่วน keypad รองรับ system language 9 ภาษา รวมถึงญี่ปุ่น จีนตัวย่อ จีนตัวเต็ม และเกาหลี"
+      "icon": "code",
+      "title_en": "Visual Basic",
+      "title_th": "Visual Basic",
+      "body_en": "Multi-thread subroutines without slowing screen updates",
+      "body_th": "รัน subroutine หลายเธรดโดยหน้าจอไม่ช้าลง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "No battery replacement needed (NA5-V2)",
-      "title_th": "ไม่ต้องเปลี่ยนแบตเตอรี่ (NA5-V2)",
-      "body_en": "Without a battery, the NA5-V2 backs up its RTC for a maximum of 10 days after power-off (under certain conditions), saving battery replacement work and easing export formalities. An optional CJ1W-BAT01 battery gives 5 years of life at 25°C.",
-      "body_th": "NA5-V2 สำรองนาฬิกา RTC ได้สูงสุด 10 วันหลังปิดเครื่องโดยไม่ต้องใส่แบตเตอรี่ (ภายใต้เงื่อนไขที่กำหนด) ลดงานเปลี่ยนแบตเตอรี่และช่วยให้ขั้นตอนส่งออกง่ายขึ้น หากต้องการสามารถใส่แบตเตอรี่ CJ1W-BAT01 (อายุ 5 ปีที่ 25°C) เพิ่มได้"
+      "icon": "components",
+      "title_en": "Reusable designs",
+      "title_th": "นำงานออกแบบกลับมาใช้",
+      "body_en": "IAGs, page libraries, Toolbox objects and custom keypads",
+      "body_th": "IAG, page library, Toolbox object และคีย์แพดกำหนดเอง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "device-tablet",
+      "title_en": "Remote access",
+      "title_th": "เข้าถึงระยะไกล",
+      "body_en": "View and operate from a tablet over Ethernet or WiFi",
+      "body_th": "ดูและสั่งงานจากแท็บเล็ตผ่าน Ethernet หรือ WiFi",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "shield-lock",
+      "title_en": "Secure access",
+      "title_th": "ควบคุมสิทธิ์เข้าใช้",
+      "body_en": "IP/MAC white-list and password-protected access levels",
+      "body_th": "IP/MAC white-list และระดับสิทธิ์ที่มีรหัสผ่าน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "world",
+      "title_en": "Multilingual operation",
+      "title_th": "รองรับหลายภาษา",
+      "body_en": "Keypad supports nine system languages",
+      "body_th": "คีย์แพดรองรับภาษาระบบ 9 ภาษา",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "clock",
+      "title_en": "No battery replacement",
+      "title_th": "ไม่ต้องเปลี่ยนแบตเตอรี่",
+      "body_en": "Clock keeps running up to 10 days after power-off",
+      "body_th": "นาฬิกาเดินต่อได้สูงสุด 10 วันหลังปิดเครื่อง",
+      "note_en": "NA5-V2, under certain conditions",
+      "note_th": "รุ่น NA5-V2 ภายใต้เงื่อนไขบางอย่าง",
+      "image": ""
     }
   ],
   "spec_groups": [

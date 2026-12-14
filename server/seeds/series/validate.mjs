@@ -2,10 +2,11 @@
 // Run from server/: node seeds/series/validate.mjs e3zr [e3zm ...]
 import fs from "node:fs";
 import pool from "../../src/config/db.js";
+import { checkHighlights } from "./highlight-rules.mjs";
 
 const OFFICIAL = /^https:\/\/([a-z0-9-]+\.)*(omron\.com|omron\.eu|omron\.co\.jp|yaskawa\.com|yaskawa\.co\.jp|yaskawa\.eu\.com|yaskawa-global\.com|e-mechatronics\.com)\//i;
 const STR = ["name", "slug", "tagline", "tagline_th", "description", "description_th", "applications_en", "applications_th", "catalog_url", "model_prefixes"];
-const ARR = { key_specs: ["value", "label_en", "label_th"], highlights: ["image", "title_en", "title_th", "body_en", "body_th"],
+const ARR = { key_specs: ["value", "label_en", "label_th"], highlights: ["image", "icon", "title_en", "title_th", "body_en", "body_th", "note_en", "note_th"],
   spec_groups: ["title_en", "title_th", "rows"], application_items: ["image", "title_en", "title_th"], sources: ["label", "url"] };
 const BAD_UNIT = /\b\d+\s?(us|u s|deg ?C|V DC|Vdc|msec)\b|\d(mm|ms|VDC)\b/; // unit spellings that differ from the house style
 
@@ -19,6 +20,7 @@ for (const slug of process.argv.slice(2)) {
     j[k].forEach((it, i) => keys.forEach((kk) => { if (!(kk in it)) err.push(`${k}[${i}].${kk} missing`); }));
   }
   for (const g of j.spec_groups || []) for (const r of g.rows || []) for (const kk of ["value", "label_en", "label_th"]) if (!(kk in r)) err.push(`spec row in "${g.title_en}" missing ${kk}`);
+  if (j.highlights?.length) err.push(...checkHighlights(j.highlights)); // HIGHLIGHTS.md
   if (j.slug !== slug) err.push(`slug "${j.slug}" != file name`);
   for (const s of j.sources || []) if (!OFFICIAL.test(s.url)) err.push(`non-official source: ${s.url}`);
   const text = JSON.stringify({ ...j, _report: undefined });

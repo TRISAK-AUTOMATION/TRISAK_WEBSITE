@@ -1,0 +1,490 @@
+{
+  "name": "VHV5-F",
+  "slug": "vhv5",
+  "tagline": "AI-powered autofocus multi-code reader and in-line verifier for high-speed labels and difficult direct part marks.",
+  "tagline_th": "เครื่องอ่านโค้ดอัจฉริยะแบบ Autofocus ขับเคลื่อนด้วย AI พร้อมรุ่น In-line Verifier สำหรับฉลากบนไลน์ความเร็วสูงและ Direct Part Mark ที่อ่านยาก",
+  "description": "The VHV5-F is an autofocus multi-code reader and in-line verifier with a liquid lens and built-in high-power lighting in red or white. It combines a 2.3 MP (80 FPS) or 5 MP (40 FPS) global shutter sensor with Wide, Medium, Narrow or Long autofocus lenses for reading distances from 55 mm up to 2,000 mm. A quad-core processor with a built-in NPU runs the X-Mode 6.0 decode algorithm and AI functions such as Smart 2D and Smart OCR, reading up to 4,000 parts per minute. Setup is done in the browser with WebLink, using Smart Assist, Optimize and Learn All Codes. In-line verifier models grade code quality to ISO 15415, 15416 and 29158. The reader supports Ethernet TCP/IP, EtherNet/IP, PROFINET, RS-232C and digital I/O, runs on PoE+ or 24 VDC, has an IP65/IP67/IP69K housing and is pin-compatible with the MicroHAWK V430-F and V440-F.",
+  "description_th": "VHV5-F คือเครื่องอ่านโค้ดหลายชนิด (Multi-code Reader) แบบ Autofocus ด้วย Liquid Lens และมีรุ่น In-line Verifier ในตัวมีไฟส่องสว่างกำลังสูงสีแดงหรือสีขาว ใช้เซนเซอร์ Global Shutter ความละเอียด 2.3 MP (80 FPS) หรือ 5 MP (40 FPS) คู่กับเลนส์ Autofocus แบบ Wide, Medium, Narrow หรือ Long อ่านได้ตั้งแต่ระยะ 55 mm ถึง 2,000 mm โปรเซสเซอร์ Quad-core ที่มี NPU ในตัวรันอัลกอริทึม X-Mode 6.0 และฟังก์ชัน AI เช่น Smart 2D และ Smart OCR อ่านได้สูงสุด 4,000 ชิ้นต่อนาที ตั้งค่าผ่านเว็บเบราว์เซอร์ด้วย WebLink พร้อมฟังก์ชัน Smart Assist, Optimize และ Learn All Codes รุ่น In-line Verifier ตรวจเกรดคุณภาพโค้ดตาม ISO 15415, 15416 และ 29158 รองรับการสื่อสาร Ethernet TCP/IP, EtherNet/IP, PROFINET, RS-232C และ Digital I/O ใช้ไฟ PoE+ หรือ 24 VDC ตัวเครื่องมาตรฐาน IP65/IP67/IP69K และใช้ขาสายเข้ากันได้กับ MicroHAWK V430-F และ V440-F",
+  "key_specs": [
+    {
+      "value": "2.3 MP (80 FPS) or 5 MP (40 FPS), global shutter",
+      "label_en": "Image sensor",
+      "label_th": "เซนเซอร์ภาพ"
+    },
+    {
+      "value": "Liquid lens autofocus: Wide, Medium, Narrow, Long",
+      "label_en": "Lens",
+      "label_th": "เลนส์"
+    },
+    {
+      "value": "55 to 2,000 mm (depending on lens)",
+      "label_en": "Focus range",
+      "label_th": "ระยะโฟกัส"
+    },
+    {
+      "value": "Up to 4,000 parts per minute",
+      "label_en": "Reading speed",
+      "label_th": "ความเร็วในการอ่าน"
+    },
+    {
+      "value": "Ethernet TCP/IP, EtherNet/IP, PROFINET, RS-232C, DIO",
+      "label_en": "Communication",
+      "label_th": "การสื่อสาร"
+    },
+    {
+      "value": "PoE+ (IEEE 802.3at) or 24 VDC ±10%",
+      "label_en": "Power supply",
+      "label_th": "แหล่งจ่ายไฟ"
+    },
+    {
+      "value": "IP65, IP67, IP69K",
+      "label_en": "Degree of protection",
+      "label_th": "ระดับการป้องกัน"
+    },
+    {
+      "value": "57.5 × 50.5 × 75 mm (W × D × H), 372 g",
+      "label_en": "Dimensions / weight",
+      "label_th": "ขนาด / น้ำหนัก"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "ai",
+      "title_en": "Built-in NPU",
+      "title_th": "NPU ในตัว",
+      "body_en": "Runs AI models for Smart 2D and Smart OCR",
+      "body_th": "รันโมเดล AI สำหรับ Smart 2D และ Smart OCR",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "wand",
+      "title_en": "Smart Assist",
+      "title_th": "Smart Assist",
+      "body_en": "Applies filters and settings automatically for damaged codes",
+      "body_th": "เลือกฟิลเตอร์และค่าตั้งให้อัตโนมัติสำหรับโค้ดที่เสียหาย",
+      "note_en": "WebLink 4.0 or later",
+      "note_th": "WebLink 4.0 ขึ้นไป",
+      "image": ""
+    },
+    {
+      "icon": "text-recognition",
+      "title_en": "Smart OCR",
+      "title_th": "Smart OCR",
+      "body_en": "Reads Latin date and lot codes without font training",
+      "body_th": "อ่านวันที่และ lot code ตัวอักษรละตินโดยไม่ต้องสอนฟอนต์",
+      "note_en": "Smart OCR enabled variants",
+      "note_th": "เฉพาะรุ่นที่รองรับ Smart OCR",
+      "image": ""
+    },
+    {
+      "icon": "certificate",
+      "title_en": "In-line verification",
+      "title_th": "ตรวจเกรดโค้ดบนไลน์",
+      "body_en": "ISO 15415, 15416 and 29158 code quality grading",
+      "body_th": "ตรวจเกรดคุณภาพโค้ดตาม ISO 15415, 15416 และ 29158",
+      "note_en": "Verifier models or verification license",
+      "note_th": "รุ่น Verifier หรือมี verification license",
+      "image": ""
+    },
+    {
+      "icon": "focus-2",
+      "title_en": "Liquid lens autofocus",
+      "title_th": "Liquid lens autofocus",
+      "body_en": "Four lens choices cover 55 to 2,000 mm",
+      "body_th": "เลือกเลนส์ได้ 4 แบบ ครอบคลุมระยะ 55 ถึง 2,000 mm",
+      "note_en": "Focus range depends on lens",
+      "note_th": "ระยะโฟกัสขึ้นกับเลนส์",
+      "image": ""
+    },
+    {
+      "icon": "rocket",
+      "title_en": "High-speed reading",
+      "title_th": "อ่านความเร็วสูง",
+      "body_en": "Pipelined multi-core processing reads up to 4,000 parts/min",
+      "body_th": "ประมวลผลแบบ multi-core ขนาน อ่านได้ถึง 4,000 ชิ้นต่อนาที",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "Washdown-ready housing",
+      "title_th": "ตัวเครื่องทนการล้าง",
+      "body_en": "IP65, IP67 and IP69K rated aluminum case",
+      "body_th": "ตัวเครื่องอะลูมิเนียม มาตรฐาน IP65, IP67 และ IP69K",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "browser",
+      "title_en": "WebLink setup",
+      "title_th": "ตั้งค่าด้วย WebLink",
+      "body_en": "Set up in any browser with no software install",
+      "body_th": "ตั้งค่าผ่านเว็บเบราว์เซอร์ ไม่ต้องติดตั้งซอฟต์แวร์",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Lineup",
+      "title_th": "รุ่นในซีรีส์",
+      "rows": [
+        {
+          "value": "VHV5-F000□023M-S□X (2.3 MP) and VHV5-F000□050M-S□X (5 MP); lens □ = W (Wide), M (Medium), N (Narrow), L (Long); light S□ = SR (red) or SW (white); X = X-Mode reader",
+          "label_en": "Readers",
+          "label_th": "เครื่องอ่านโค้ด"
+        },
+        {
+          "value": "VHV5-F000□023M-SRV (2.3 MP) and VHV5-F000□050M-SRV (5 MP); lens □ = M (Medium), N (Narrow), L (Long); red light (wide lens not recommended for verification)",
+          "label_en": "In-line verifiers",
+          "label_th": "In-line Verifier"
+        },
+        {
+          "value": "Sold without cables or mounting; uses the same parallel I/O cables and accessories as MicroHAWK V430-F/V440-F",
+          "label_en": "Notes",
+          "label_th": "หมายเหตุ"
+        }
+      ]
+    },
+    {
+      "title_en": "Image sensor and optics",
+      "title_th": "เซนเซอร์ภาพและออปติก",
+      "rows": [
+        {
+          "value": "2.3 MP: 1920 (H) × 1200 (V), 3 µm pixel; 5.0 MP: 2472 (H) × 2048 (V), 2.74 µm pixel",
+          "label_en": "Resolution / pixel size",
+          "label_th": "ความละเอียด / ขนาดพิกเซล"
+        },
+        {
+          "value": "Monochrome CMOS, global shutter",
+          "label_en": "Sensor type",
+          "label_th": "ชนิดเซนเซอร์"
+        },
+        {
+          "value": "2.3 MP: 80 FPS; 5.0 MP: 40 FPS",
+          "label_en": "Frame rate",
+          "label_th": "อัตราเฟรม"
+        },
+        {
+          "value": "2.3 MP: 16 µs to 300,000 µs; 5.0 MP: 50 µs to 300,000 µs (16 µs to 300,000 µs with strobe duration)",
+          "label_en": "Exposure",
+          "label_th": "เวลารับแสง"
+        },
+        {
+          "value": "Wide 6.42 mm, Medium 8.5 mm, Narrow 12.5 mm, Long 20 mm",
+          "label_en": "Lens focal length",
+          "label_th": "ทางยาวโฟกัสของเลนส์"
+        },
+        {
+          "value": "Wide: 55 to 500 mm; Medium: 55 to 500 mm; Narrow: 100 to 1,000 mm; Long: 100 to 2,000 mm",
+          "label_en": "Focus range",
+          "label_th": "ระยะโฟกัส"
+        },
+        {
+          "value": "Liquid lens autofocus",
+          "label_en": "Focus",
+          "label_th": "การโฟกัส"
+        },
+        {
+          "value": "8 high-power LEDs: white (6,500 K) or red (625 nm)",
+          "label_en": "Illumination",
+          "label_th": "ไฟส่องสว่าง"
+        },
+        {
+          "value": "Two green parallel LED spots",
+          "label_en": "Targeting optics",
+          "label_th": "ไฟชี้เป้า"
+        },
+        {
+          "value": "Clear, light-diffusing, polarizing or half-polarizing front window",
+          "label_en": "Front window options",
+          "label_th": "ตัวเลือกกระจกหน้า"
+        }
+      ]
+    },
+    {
+      "title_en": "Reading",
+      "title_th": "การอ่านโค้ด",
+      "rows": [
+        {
+          "value": "Code 39, Code 128, BC412, Interleaved 2 of 5, UPC/EAN, Codabar, Code 93, Pharmacode, PLANET, POSTNET, Japanese Post, Australian Post, Royal Mail, Intelligent Mail, KIX",
+          "label_en": "1D symbologies",
+          "label_th": "โค้ด 1D"
+        },
+        {
+          "value": "Data Matrix (ECC 0-200), QR Code, Micro QR Code, Aztec Code, DotCode",
+          "label_en": "2D symbologies",
+          "label_th": "โค้ด 2D"
+        },
+        {
+          "value": "PDF417, MicroPDF417, GS1 DataBar (Composite and Stacked)",
+          "label_en": "Stacked symbologies",
+          "label_th": "โค้ดแบบ Stacked"
+        },
+        {
+          "value": "Without verification license: code quality validation to ISO 15416, ISO 15415 and ISO 29158; with verification license: fully calibrated ISO code quality verification",
+          "label_en": "ISO code quality checking",
+          "label_th": "การตรวจคุณภาพโค้ดตาม ISO"
+        },
+        {
+          "value": "No upper limit (depends on bar width and reading distance)",
+          "label_en": "Number of reading digits",
+          "label_th": "จำนวนตัวอักษรที่อ่านได้"
+        },
+        {
+          "value": "Pitch ±30°, skew ±30°, tilt ±180°",
+          "label_en": "Reading angle",
+          "label_th": "มุมการอ่าน"
+        },
+        {
+          "value": "External trigger (edge or level), serial trigger (Ethernet, RS-232C), PLC",
+          "label_en": "Trigger",
+          "label_th": "ทริกเกอร์"
+        }
+      ]
+    },
+    {
+      "title_en": "I/O and communication",
+      "title_th": "I/O และการสื่อสาร",
+      "rows": [
+        {
+          "value": "3 inputs (IN1 trigger), bi-directional, optoisolated, 4.5 to 28 V rated (10 mA at 28 VDC)",
+          "label_en": "Input signals",
+          "label_th": "สัญญาณอินพุต"
+        },
+        {
+          "value": "3 fully configurable outputs (OUT1 to OUT3), bi-directional, optoisolated, 3 to 28 V rated (ICE < 100 mA at 24 VDC, current limited by user)",
+          "label_en": "Output signals",
+          "label_th": "สัญญาณเอาต์พุต"
+        },
+        {
+          "value": "24 V, GND, Strobe+, Strobe-, analog intensity control (0 to 10 V); strobe trigger NPN or PNP",
+          "label_en": "External strobe (light port)",
+          "label_th": "พอร์ตไฟภายนอก (Strobe)"
+        },
+        {
+          "value": "RS-232C, Ethernet TCP/IP, EtherNet/IP, PROFINET",
+          "label_en": "Connectivity",
+          "label_th": "การเชื่อมต่อ"
+        },
+        {
+          "value": "1000BASE-T",
+          "label_en": "Ethernet",
+          "label_th": "Ethernet"
+        },
+        {
+          "value": "To RAM",
+          "label_en": "Image logging",
+          "label_th": "การบันทึกภาพ"
+        },
+        {
+          "value": "PWR, LINK, MODE/STATUS, TRIGGER, PASS, FAIL; 360° PASS/FAIL indicators",
+          "label_en": "Indicator LEDs",
+          "label_th": "ไฟแสดงสถานะ"
+        },
+        {
+          "value": "WebLink (web-based, hosted on the reader)",
+          "label_en": "Software",
+          "label_th": "ซอฟต์แวร์"
+        }
+      ]
+    },
+    {
+      "title_en": "Power and environment",
+      "title_th": "ไฟเลี้ยงและสภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "Power over Ethernet (IEEE 802.3at) or 24 VDC ±10%",
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "PoE+: 50 to 57 VDC at 0.6 A max.; direct: 24 VDC at 2.1 A max.; external light port: 24 VDC at 1.5 A max. (internally current-limited)",
+          "label_en": "Current consumption",
+          "label_th": "กระแสไฟที่ใช้"
+        },
+        {
+          "value": "Operating: 0 to 45 °C; storage: -25 to 65 °C (with no icing or condensation)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "Operating and storage: 25% to 85% (with no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "10 to 150 Hz, half amplitude 0.35 mm, X/Y/Z, 10 sweeps of 8 min",
+          "label_en": "Vibration resistance",
+          "label_th": "ทนการสั่นสะเทือน"
+        },
+        {
+          "value": "150 m/s², 3 times each in 6 directions",
+          "label_en": "Shock resistance",
+          "label_th": "ทนแรงกระแทก"
+        },
+        {
+          "value": "IEC 60529 IP65, IEC 60529 IP67, ISO 20653 IP69K",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        }
+      ]
+    },
+    {
+      "title_en": "Mechanical and standards",
+      "title_th": "ตัวเครื่องและมาตรฐาน",
+      "rows": [
+        {
+          "value": "57.5 mm (W) × 50.5 mm (D) × 75 mm (H) (89 mm high with connectors)",
+          "label_en": "Dimensions",
+          "label_th": "ขนาด"
+        },
+        {
+          "value": "Main body: 372 g; packaged: 505 g",
+          "label_en": "Weight",
+          "label_th": "น้ำหนัก"
+        },
+        {
+          "value": "Case: aluminum, black anodized; reading window: acrylic",
+          "label_en": "Materials",
+          "label_th": "วัสดุ"
+        },
+        {
+          "value": "IEC/EN 62368-1, EN 62471 (LED safety), UL 60950-1, CAN/CSA C22.2 No. 60950-1-07; FCC, UL, CE, UKCA, RCM, KC",
+          "label_en": "Safety standards / approvals",
+          "label_th": "มาตรฐานความปลอดภัย / การรับรอง"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Food, beverage and commodities packaging, automotive/EV, logistics automation, electronics, white goods/appliances, and high-speed printing and document handling.",
+  "applications_th": "บรรจุภัณฑ์อาหาร เครื่องดื่มและสินค้าอุปโภคบริโภค ยานยนต์/EV ระบบโลจิสติกส์อัตโนมัติ อิเล็กทรอนิกส์ เครื่องใช้ไฟฟ้า (White goods) และงานพิมพ์ความเร็วสูงและจัดการเอกสาร",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Reading direct part marks on automotive parts",
+      "title_th": "อ่าน Direct Part Mark บนชิ้นส่วนยานยนต์"
+    },
+    {
+      "image": "",
+      "title_en": "Date and lot code validation on packages",
+      "title_th": "ตรวจวันที่และ lot code บนบรรจุภัณฑ์"
+    },
+    {
+      "image": "",
+      "title_en": "Reading shiny labels on curved or wrinkled packages",
+      "title_th": "อ่านฉลากมันวาวบนบรรจุภัณฑ์โค้งหรือยับ"
+    },
+    {
+      "image": "",
+      "title_en": "Long-distance reading in logistics",
+      "title_th": "อ่านโค้ดระยะไกลในงานโลจิสติกส์"
+    },
+    {
+      "image": "",
+      "title_en": "Reading laser-marked codes on ICs and PCBs",
+      "title_th": "อ่านโค้ดที่ยิงเลเซอร์บน IC และ PCB"
+    },
+    {
+      "image": "",
+      "title_en": "Reading codes on appliances at a station",
+      "title_th": "อ่านโค้ดบนเครื่องใช้ไฟฟ้าที่สถานีงาน"
+    },
+    {
+      "image": "",
+      "title_en": "Reading and verifying multiple codes across a print web",
+      "title_th": "อ่านและตรวจโค้ดหลายตัวบนแผ่นงานพิมพ์"
+    }
+  ],
+  "catalog_url": "https://assets.omron.com/asset/b7f4851a-5398-41fa-b5f9-d59a1857ad72/VHV5-Datasheet-202504.pdf",
+  "model_prefixes": "VHV5-",
+  "sources": [
+    {
+      "label": "VHV5-F Autofocus Multicode Reader and In-Line Verifier datasheet (202504)",
+      "url": "https://assets.omron.com/asset/b7f4851a-5398-41fa-b5f9-d59a1857ad72/VHV5-Datasheet-202504.pdf"
+    },
+    {
+      "label": "VHV5-F Auto-Focus Multi-Code Reader brochure (Omron Europe)",
+      "url": "https://files.omron.eu/downloads/latest/brochure/en/vhv5-f_auto-focus_multi_code_reader_brochure_en.pdf"
+    },
+    {
+      "label": "VHV5-F product brief (202508 r1)",
+      "url": "https://assets.omron.com/asset/5dc4540a-49e1-4713-86ad-68bd0af57dfd/VHV5-Product-Brief-202508-r1.pdf"
+    },
+    {
+      "label": "VHV5-F product page (Omron Europe)",
+      "url": "https://industrial.omron.eu/en/products/vhv5-f"
+    }
+  ],
+  "is_new": true,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      {
+        "file": "VHV5-Datasheet-202504.pdf",
+        "revision": "VHV5 Datasheet 202504 (footer © 2026)",
+        "url": "https://assets.omron.com/asset/b7f4851a-5398-41fa-b5f9-d59a1857ad72/VHV5-Datasheet-202504.pdf",
+        "pages_used": "1 (features), 2-3 (model structure, ordering), 4-6 (accessories), 12 (sensor/lens table), 16-17 (ratings and specifications)"
+      },
+      {
+        "file": "vhv5-f_auto-focus_multi_code_reader_brochure_en.pdf",
+        "revision": "vhv5-f_auto-focus_multi-code_reader_br_en_02",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/vhv5-f_auto-focus_multi_code_reader_brochure_en.pdf",
+        "pages_used": "2 (intro, industries), 4-9 (X-Mode 6.0, Smart Assist, Optimize, Smart 2D, verification, Smart OCR), 10-16 (versatility, applications, IP69K, communication, 4,000 ppm), 18-24 (WebLink), 30 (specifications)"
+      },
+      {
+        "file": "VHV5-Product-Brief-202508-r1.pdf",
+        "revision": "202508 r1",
+        "url": "https://assets.omron.com/asset/5dc4540a-49e1-4713-86ad-68bd0af57dfd/VHV5-Product-Brief-202508-r1.pdf",
+        "pages_used": "1-2 (applications, key features, product selection)"
+      },
+      {
+        "file": "industrial.omron.eu/en/products/vhv5-f (HTML)",
+        "revision": "",
+        "url": "https://industrial.omron.eu/en/products/vhv5-f",
+        "pages_used": "checked reachable (HTTP 200) only"
+      }
+    ],
+    "discontinued": "No discontinuation notice found. Brochure calls it the 'next generation VHV5-F'.",
+    "doc_conflicts": [
+      "Series name: Omron uses 'VHV5-F' (Autofocus Multicode Reader) in all documents; the product brief also says 'VHV5 High Performance Barcode Reader'. Name set to 'VHV5-F' instead of 'VHV5 Series'.",
+      "Wide lens: datasheet p.2-3, 12, 16 list Wide (6.42 mm) models VHV5-F000W...; brochure p.12/p.30 and product brief list only Medium/Narrow/Long (brochure p.12 text says both '6 standard models' and '8 combinations'). Wide kept per datasheet.",
+      "Medium lens focus range: datasheet p.12 '55-500 mm'; product brief '50 to 500 mm'; brochure p.15 'from 50 mm to over 2000 mm'. Datasheet value used.",
+      "ISO standard editions: datasheet p.16 'ISO 15416:2016, ISO 15415:2011, ISO 29158:2020'; brochure p.30 'ISO 15416:2025, ISO 15415:2024, ISO 29158:2025'. Years left out of spec value.",
+      "Inputs: datasheet 'IN1 (Trigger), IN2 (Unused), IN3 (Unused)'; brochure '3 Fully Configurable Inputs: IN1 (Trigger by Default), IN2, IN3'. Written neutrally as '3 inputs (IN1 trigger)'.",
+      "Focus: datasheet 'Liquid Lens Autofocus'; brochure p.30 'Liquid Lens Autofocus or Fixed Focus'. Datasheet used.",
+      "Lighting brightness: datasheet says 10x MicroHAWK; brochure says 15x previous generation. Not used in fields.",
+      "pdftotext dropped the µ sign in exposure values ('16 s to 300,000 s'); restored as µs from context. Check datasheet p.16."
+    ],
+    "empty_fields": [
+      "highlights[].image / application_items[].image",
+      "model_prefixes (left for main agent)"
+    ],
+    "inferred": [
+      { "field": "tagline / tagline_th", "text": "AI-powered autofocus multi-code reader and in-line verifier...", "why": "Built from brochure p.1-2 and datasheet p.1." },
+      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from datasheet p.1-3, 12, 16 and brochure p.2-16." },
+      { "field": "highlights", "text": "All 8 titles, bodies and notes", "why": "Condensed from brochure p.5, 8-10, 14, 16, 18 and datasheet p.16; titles chosen by editor. 'Washdown-ready housing' title is editor wording for IP69K." },
+      { "field": "key_specs", "text": "'55 to 2,000 mm (depending on lens)', 'Up to 4,000 parts per minute', grouping and labels", "why": "Min/max picked from datasheet p.12 lens table; speed from brochure p.10/16 and brief." },
+      { "field": "spec_groups", "text": "Lineup rows with □ placeholders, grouping, 'Front window options', 'Notes' row", "why": "Condensed from ordering tables p.2-3 and model structure p.2; grouping chosen by editor." },
+      { "field": "spec_groups humidity", "text": "'(with no condensation)'", "why": "From brochure p.30; datasheet p.16 omits it." },
+      { "field": "units", "text": "µs, µm, °C, ×, m/s²", "why": "pdftotext output these as missing or '?' characters; restored from context and the brochure text." },
+      { "field": "applications_en / applications_th / application_items", "text": "Industries and 7 application titles", "why": "Taken from brochure p.2, p.11 and product brief p.1; Thai by editor." },
+      { "field": "is_new", "text": "true", "why": "Brochure calls it 'next generation'; no explicit new-product flag." }
+    ],
+    "needs_manual_download": [
+      { "file": "vhv5-f_q357-e-03.pdf (VHV5-F catalog, ia.omron.com; 403 for scripts)", "url": "https://www.ia.omron.com/data_pdf/cat/vhv5-f_q357-e-03.pdf" },
+      { "file": "vhv5-f_sdnc-048_1_3.pdf (Japanese catalog, fa.omron.co.jp; 403 for scripts)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/vhv5-f_sdnc-048_1_3.pdf?id=3946" },
+      { "file": "ia.omron.com product family pages (403 for scripts)", "url": "https://www.ia.omron.com/products/family/3946/specification.html" }
+    ],
+    "variants": {
+      "included": "Readers VHV5-F000{W,M,N,L}{023M,050M}-S{R,W}X (16 models); in-line verifiers VHV5-F000{M,N,L}{023M,050M}-SRV (6 models).",
+      "prefix_check": "All models start with 'VHV5-F'. Accessories use VHV5-AM*, VHV5-AF*, V430-W*, FHV-VNB2/VNLB2, 61-000184-01, LIC-0801-009, 98-000265-0x, 97-000012-01, 98-9000311-01."
+    }
+  }
+}

@@ -13,32 +13,84 @@
   ],
   "highlights": [
     {
-      "image": "",
+      "icon": "shield-check",
       "title_en": "Built for uptime",
-      "title_th": "ออกแบบให้เครื่องหยุดน้อยที่สุด",
-      "body_en": "No internal cables and a simplified thermal design cut faults and downtime. The HDD/SSD, fan, battery and PCIe card are all reached from the outside, without opening the electronics compartment, in a full metal housing.",
-      "body_th": "ภายในไม่มีสายเคเบิล และใช้การระบายความร้อนแบบเรียบง่าย ช่วยลดจุดเสียและเวลาที่เครื่องหยุด เปลี่ยน HDD/SSD พัดลม แบตเตอรี่ และการ์ด PCIe ได้จากภายนอกโดยไม่ต้องเปิดส่วนวงจร ตัวเครื่องเป็นโลหะทั้งหมด"
+      "title_th": "ออกแบบเพื่อ uptime",
+      "body_en": "No internal cables and simplified thermal design",
+      "body_th": "ไม่มีสายภายในและระบบระบายความร้อนที่เรียบง่าย",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Industrial CPUs, fanless or fan-cooled",
-      "title_th": "CPU เกรดอุตสาหกรรม เลือกได้ทั้งแบบไม่มีพัดลมและมีพัดลม",
-      "body_en": "Choose from Intel Atom, Celeron, Core i3/i5/i7 and Xeon processors with long availability, rated for 100% operation for a minimum of 10 years. Fanless models need no fan; fan-cooled models use a replaceable Fan Unit (NY000-AF00).",
-      "body_th": "เลือก CPU Intel ได้ตั้งแต่ Atom, Celeron, Core i3/i5/i7 ถึง Xeon ที่มีจำหน่ายยาวนาน รองรับการทำงาน 100% อย่างน้อย 10 ปี รุ่นไม่มีพัดลมไม่ต้องดูแลพัดลม ส่วนรุ่นที่มีพัดลมใช้ Fan Unit แบบเปลี่ยนได้ (NY000-AF00)"
+      "icon": "tools",
+      "title_en": "Easy maintenance",
+      "title_th": "บำรุงรักษาง่าย",
+      "body_en": "Storage, fan, battery and PCIe card reached from outside",
+      "body_th": "เข้าถึง HDD/SSD พัดลม แบตเตอรี่ และการ์ด PCIe จากภายนอก",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Connectivity and NY Monitor Link",
-      "title_th": "เชื่อมต่อได้หลากหลาย และ NY Monitor Link",
-      "body_en": "Three Ethernet ports and USB 3.0 come standard. Add one optional interface per system: RS-232C, DVI-D, DisplayPort++, GigE LAN or NY Monitor Link, which carries video and USB data to an Industrial Monitor up to 100 m away over an S/FTP Cat.6A cable.",
-      "body_th": "มีพอร์ต Ethernet 3 พอร์ตและ USB 3.0 มาให้ เพิ่มพอร์ตเสริมได้ 1 แบบต่อระบบ ได้แก่ RS-232C, DVI-D, DisplayPort++, GigE LAN หรือ NY Monitor Link ที่ส่งภาพและข้อมูล USB ไปยัง Industrial Monitor ได้ไกลถึง 100 m ผ่านสาย S/FTP Cat.6A"
+      "icon": "cpu",
+      "title_en": "Industrial Intel CPUs",
+      "title_th": "Intel CPU เกรดอุตสาหกรรม",
+      "body_en": "Atom to Xeon, 100% operation for at least 10 years",
+      "body_th": "ตั้งแต่ Atom ถึง Xeon ทำงาน 100% อย่างน้อย 10 ปี",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Pre-installed support software",
-      "title_th": "มีซอฟต์แวร์สนับสนุนติดตั้งมาให้",
-      "body_en": "The Industrial PC Support Utility, Tray Utility and System API help diagnose problems and read the PC's status, Industrial Monitor utilities control connected monitors, and the Rescue Disk Creator backs up and restores the operating system to a USB disk.",
-      "body_th": "มี Industrial PC Support Utility, Tray Utility และ System API ช่วยวิเคราะห์ปัญหาและอ่านสถานะของ PC มียูทิลิตีควบคุม Industrial Monitor ที่ต่ออยู่ และ Rescue Disk Creator สำหรับสำรองและกู้คืนระบบปฏิบัติการผ่าน USB"
+      "icon": "wind",
+      "title_en": "Fanless or fan-cooled",
+      "title_th": "Fanless หรือมีพัดลม",
+      "body_en": "Fan-cooled models use a replaceable Fan Unit",
+      "body_th": "รุ่นมีพัดลมใช้ Fan Unit ที่เปลี่ยนได้",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "network",
+      "title_en": "Connectivity",
+      "title_th": "การเชื่อมต่อ",
+      "body_en": "Three Ethernet ports and USB 3.0 as standard",
+      "body_th": "Ethernet 3 พอร์ตและ USB 3.0 เป็นมาตรฐาน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "device-desktop",
+      "title_en": "NY Monitor Link",
+      "title_th": "NY Monitor Link",
+      "body_en": "Video and USB to a monitor up to 100 m",
+      "body_th": "ส่งภาพและ USB ไปยังจอได้ไกลถึง 100 m",
+      "note_en": "Optional interface, one per system",
+      "note_th": "อินเทอร์เฟซเสริม หนึ่งตัวต่อระบบ",
+      "image": ""
+    },
+    {
+      "icon": "heartbeat",
+      "title_en": "Support utilities",
+      "title_th": "ยูทิลิตีช่วยดูแล",
+      "body_en": "Pre-installed tools diagnose problems and read PC status",
+      "body_th": "เครื่องมือติดตั้งมาให้ ช่วยวินิจฉัยและอ่านสถานะ PC",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "history",
+      "title_en": "Rescue Disk Creator",
+      "title_th": "Rescue Disk Creator",
+      "body_en": "Backs up and restores the operating system to USB",
+      "body_th": "สำรองและกู้คืนระบบปฏิบัติการผ่าน USB",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

@@ -13,32 +13,64 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "MECHATROLINK-II as standard",
-      "title_th": "MECHATROLINK-II เป็นมาตรฐาน",
-      "body_en": "The built-in motion network controls up to 16 servo axes that support MECHATROLINK-II and connects up to 21 stations including I/O.",
-      "body_th": "เครือข่าย motion ในตัวควบคุมเซอร์โวที่รองรับ MECHATROLINK-II ได้สูงสุด 16 แกน และต่ออุปกรณ์รวม I/O ได้สูงสุด 21 สถานี"
+      "icon": "topology-ring",
+      "title_en": "MECHATROLINK-II built in",
+      "title_th": "MECHATROLINK-II ในตัว",
+      "body_en": "Controls up to 16 servo axes and 21 stations",
+      "body_th": "ควบคุมเซอร์โวได้สูงสุด 16 แกนและ 21 สถานี",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Ethernet (100 Mbps) as standard",
-      "title_th": "Ethernet (100 Mbps) เป็นมาตรฐาน",
-      "body_en": "High-speed communication with the MPE720 engineering tool, and communication with a touch panel or an upper PLC without a ladder program (automatic receive and I/O message communication functions).",
-      "body_th": "สื่อสารความเร็วสูงกับซอฟต์แวร์ MPE720 และสื่อสารกับจอสัมผัสหรือ PLC ตัวบนได้โดยไม่ต้องเขียน ladder program (ฟังก์ชัน automatic receive และ I/O message communication)"
+      "icon": "network",
+      "title_en": "100 Mbps Ethernet",
+      "title_th": "Ethernet 100 Mbps",
+      "body_en": "Links MPE720, touch panels and upper PLCs",
+      "body_th": "เชื่อม MPE720, ทัชแพเนล และ PLC ระดับบน",
+      "note_en": "No ladder program needed for touch panel and PLC links",
+      "note_th": "ไม่ต้องเขียน ladder สำหรับทัชแพเนลและ PLC",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Scalable with three option slots",
-      "title_th": "ขยายได้ด้วยช่องเสียบเสริม 3 ช่อง",
-      "body_en": "Existing MP2000 series Optional Modules can be used. Open networks such as CC-Link, DeviceNet and PROFIBUS can be added, and three SVB-01 Modules allow synchronized control of up to 64 servo axes.",
-      "body_th": "ใช้ Optional Module ของ MP2000 series ที่มีอยู่ได้ เพิ่มเครือข่ายเปิด เช่น CC-Link, DeviceNet และ PROFIBUS ได้ และติดตั้ง SVB-01 Module 3 ตัวเพื่อควบคุมเซอร์โวแบบซิงโครไนซ์ได้สูงสุด 64 แกน"
+      "icon": "stack-3",
+      "title_en": "Three option slots",
+      "title_th": "สล็อตเสริม 3 ช่อง",
+      "body_en": "Accepts existing MP2000 series Optional Modules",
+      "body_th": "ใช้ Optional Module ของ MP2000 series เดิมได้",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
+      "icon": "world",
+      "title_en": "Open networks",
+      "title_th": "เครือข่ายแบบเปิด",
+      "body_en": "Add CC-Link, DeviceNet and PROFIBUS through option modules",
+      "body_th": "เพิ่ม CC-Link, DeviceNet และ PROFIBUS ผ่านโมดูลเสริม",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "arrows-maximize",
+      "title_en": "Axis expansion",
+      "title_th": "ขยายจำนวนแกน",
+      "body_en": "Three SVB-01 Modules synchronize up to 64 servo axes",
+      "body_th": "SVB-01 3 โมดูลซิงค์เซอร์โวได้สูงสุด 64 แกน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "player-play",
       "title_en": "Simple programming",
       "title_th": "เขียนโปรแกรมง่าย",
-      "body_en": "The steps needed before a motion operation are significantly reduced, and a motion program can be started from an upper PLC simply by creating it and registering execution orders.",
-      "body_th": "ลดขั้นตอนก่อนเริ่มการเคลื่อนที่ลงอย่างมาก และสั่งเริ่ม motion program จาก PLC ตัวบนได้เพียงสร้างโปรแกรมและลงทะเบียนลำดับการทำงาน"
+      "body_en": "Upper PLC starts motion programs by registering execution orders",
+      "body_th": "PLC ระดับบนสั่งรันโปรแกรม motion ด้วยการลงทะเบียนคำสั่ง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

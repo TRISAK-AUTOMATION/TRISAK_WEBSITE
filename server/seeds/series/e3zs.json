@@ -29,32 +29,84 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Type 2 safety sensor with G9SP",
-      "title_th": "เซนเซอร์นิรภัย Type 2 เมื่อใช้กับ G9SP",
-      "body_en": "Connect to a G9SP Safety Controller to create a Type 2 safety sensor. Used by itself, the E3ZS conforms to PLc/Safety Category 1 (EN ISO 13849-1).",
-      "body_th": "ต่อกับ Safety Controller G9SP เพื่อเป็นเซนเซอร์นิรภัย Type 2 หากใช้ตัวเดียวโดยลำพัง E3ZS เป็นไปตาม PLc/Safety Category 1 (EN ISO 13849-1)"
+      "icon": "shield-check",
+      "title_en": "G9SP combination",
+      "title_th": "ใช้ร่วมกับ G9SP",
+      "body_en": "Forms a Type 2 safety sensor to IEC 61496-1/-2",
+      "body_th": "เป็นเซนเซอร์นิรภัย Type 2 ตาม IEC 61496-1/-2",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
+      "icon": "award",
+      "title_en": "Performance level",
+      "title_th": "ระดับความปลอดภัย",
+      "body_en": "Reaches PLc Safety Category 2 to EN ISO 13849-1",
+      "body_th": "ได้ PLc Safety Category 2 ตาม EN ISO 13849-1",
+      "note_en": "With G9SP Safety Controller",
+      "note_th": "เมื่อใช้ร่วมกับ G9SP Safety Controller",
+      "image": ""
+    },
+    {
+      "icon": "shield",
+      "title_en": "Standalone use",
+      "title_th": "ใช้งานเดี่ยว",
+      "body_en": "Conforms to PLc Safety Category 1 per EN ISO 13849-1",
+      "body_th": "เป็นไปตาม PLc Safety Category 1 ตาม EN ISO 13849-1",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "toggle-left",
       "title_en": "External test input",
-      "title_th": "อินพุตทดสอบจากภายนอก",
-      "body_en": "The test input turns the emitter ON/OFF from outside. Monitoring the test input and the output signal detects a number of E3ZS errors.",
-      "body_th": "อินพุตทดสอบใช้สั่งเปิด/ปิดตัวส่งแสงจากภายนอก การตรวจสอบสถานะอินพุตทดสอบร่วมกับสัญญาณเอาต์พุตช่วยตรวจพบความผิดปกติของ E3ZS ได้หลายแบบ"
+      "title_th": "อินพุตทดสอบภายนอก",
+      "body_en": "Switches the emitter on or off from outside",
+      "body_th": "สั่งเปิดปิดตัวส่งแสงจากภายนอก",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Simple connection with accessories",
-      "title_th": "ต่อใช้งานง่ายด้วยอุปกรณ์เสริม",
-      "body_en": "Connects simply and easily using a wide range of accessories, such as the F39-CN3 Branch Connector and XS2 cables with connectors.",
-      "body_th": "ต่อใช้งานได้ง่ายด้วยอุปกรณ์เสริมหลากหลาย เช่น Branch Connector F39-CN3 และสาย XS2 พร้อมคอนเนกเตอร์"
+      "icon": "alert-triangle",
+      "title_en": "Error detection",
+      "title_th": "ตรวจจับความผิดปกติ",
+      "body_en": "Monitoring test input and output finds sensor errors",
+      "body_th": "ตรวจสอบอินพุตทดสอบและเอาต์พุตเพื่อหาความผิดปกติ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Mutual interference prevention filter",
-      "title_th": "ฟิลเตอร์ป้องกันการรบกวนกันเอง",
-      "body_en": "The E39-E11 filter prevents mutual interference between 2 adjacent Emitter/Receivers; with the filter attached the maximum sensing distance is reduced to 1.5 m.",
-      "body_th": "ฟิลเตอร์ E39-E11 ป้องกันการรบกวนกันเองระหว่างชุดตัวส่ง/ตัวรับ 2 ชุดที่อยู่ติดกัน เมื่อติดฟิลเตอร์ ระยะตรวจจับสูงสุดลดลงเหลือ 1.5 m"
+      "icon": "plug-connected",
+      "title_en": "Easy connection",
+      "title_th": "ต่อสายง่าย",
+      "body_en": "Wires up with F39-CN3 Branch Connector and XS2 cables",
+      "body_th": "ต่อด้วย F39-CN3 Branch Connector และสาย XS2",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "filter",
+      "title_en": "Interference filter",
+      "title_th": "ฟิลเตอร์กันรบกวน",
+      "body_en": "E39-E11 stops interference between two adjacent sensor pairs",
+      "body_th": "E39-E11 ป้องกันการรบกวนระหว่างเซนเซอร์สองคู่ที่อยู่ติดกัน",
+      "note_en": "Maximum sensing distance drops to 1.5 m with the filter",
+      "note_th": "ระยะตรวจจับสูงสุดลดเหลือ 1.5 m เมื่อใส่ฟิลเตอร์",
+      "image": ""
+    },
+    {
+      "icon": "ruler-measure",
+      "title_en": "Sensing range",
+      "title_th": "ระยะตรวจจับ",
+      "body_en": "Detects opaque objects of 18 mm or more, 0.2–3 m",
+      "body_th": "ตรวจจับวัตถุทึบแสง 18 mm ขึ้นไป ระยะ 0.2–3 m",
+      "note_en": "E3ZS-T81A through-beam model",
+      "note_th": "รุ่น through-beam E3ZS-T81A",
+      "image": ""
     }
   ],
   "spec_groups": [

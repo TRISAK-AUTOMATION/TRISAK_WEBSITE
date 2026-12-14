@@ -29,53 +29,84 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Setup completed in just a few minutes",
-      "title_th": "ตั้งค่าเสร็จได้ในไม่กี่นาที",
-      "body_en": "The intuitive UI lets even first-time users set up the camera. Select the inspection content (Presence Detection, Product Type or Defect Check), record images for learning and sort them into OK/NG folders, then click \"Start Learning\".",
-      "body_th": "UI ใช้งานง่าย แม้ผู้ใช้ครั้งแรกก็ตั้งค่ากล้องได้ เลือกรูปแบบการตรวจ (Presence Detection, Product Type หรือ Defect Check) บันทึกภาพสำหรับการเรียนรู้และจัดลงโฟลเดอร์ OK/NG แล้วกด \"Start Learning\""
+      "icon": "checklist",
+      "title_en": "Guided setup",
+      "title_th": "ตั้งค่าตามขั้นตอน",
+      "body_en": "Done in minutes, even by first-time users",
+      "body_th": "เสร็จในไม่กี่นาที แม้ผู้ใช้ครั้งแรก",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "AI itself selects the right images to learn",
-      "title_th": "AI เลือกภาพที่เหมาะสมมาเรียนรู้เอง",
-      "body_en": "With the new self-learning AI, you only provide a few images and the right ones are selected automatically. Learning that took one whole day to a few days with conventional AI takes a mere few minutes.",
-      "body_th": "ด้วย AI แบบเรียนรู้ด้วยตัวเองรุ่นใหม่ เพียงให้ภาพไม่กี่ภาพ ระบบจะเลือกภาพที่เหมาะสมให้อัตโนมัติ การเรียนรู้ที่ AI แบบเดิมใช้เวลาหนึ่งวันถึงหลายวันจะเหลือเพียงไม่กี่นาที"
+      "icon": "brain",
+      "title_en": "Self-learning AI",
+      "title_th": "AI เรียนรู้เอง",
+      "body_en": "Picks the right learning images from a few samples",
+      "body_th": "เลือกภาพเรียนรู้ที่เหมาะสมเองจากภาพไม่กี่ภาพ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "AI itself sets threshold values",
-      "title_th": "AI ตั้งค่า Threshold เอง",
-      "body_en": "AI automatically sets threshold values based on the distribution of learning results, without repeated testing and fine-tuning.",
-      "body_th": "AI ตั้งค่า Threshold อัตโนมัติจากการกระจายของผลการเรียนรู้ ไม่ต้องทดสอบและปรับจูนซ้ำหลายรอบ"
+      "icon": "adjustments-horizontal",
+      "title_en": "Automatic thresholds",
+      "title_th": "ตั้ง threshold อัตโนมัติ",
+      "body_en": "Set from learning results without repeated fine-tuning",
+      "body_th": "กำหนดจากผลการเรียนรู้ ไม่ต้องปรับจูนซ้ำ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "All-in-One lighting and lenses",
-      "title_th": "ไฟส่องสว่างและเลนส์ในตัว",
-      "body_en": "Camera, white lighting and lens are integrated in one unit for effortless selection.",
-      "body_th": "รวมกล้อง ไฟส่องสว่างสีขาว และเลนส์ไว้ในตัวเดียว เลือกรุ่นได้ง่าย"
+      "icon": "camera",
+      "title_en": "All-in-one unit",
+      "title_th": "รวมทุกอย่างในตัวเดียว",
+      "body_en": "Camera, white lighting and lens in one housing",
+      "body_th": "กล้อง ไฟสีขาว และเลนส์ในตัวเดียว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "IP67 waterproof structure",
-      "title_th": "โครงสร้างกันน้ำ IP67",
-      "body_en": "IP67 compatible to allow use in wet conditions, such as regular wash-downs at the sites where the cameras are installed.",
-      "body_th": "รองรับ IP67 ใช้งานในสภาพเปียกได้ เช่น พื้นที่ที่มีการฉีดล้างทำความสะอาดเป็นประจำ"
+      "icon": "droplet",
+      "title_en": "Waterproof housing",
+      "title_th": "ตัวเครื่องกันน้ำ",
+      "body_en": "IP67 for wet areas and regular wash-downs",
+      "body_th": "IP67 ใช้ในพื้นที่เปียกและล้างทำความสะอาดได้",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Easy switching with autofocus",
-      "title_th": "เปลี่ยนงานง่ายด้วยออโต้โฟกัส",
-      "body_en": "The autofocus lens lets you perform changeover just by switching your condition settings, even in high-mix production of items of varying sizes.",
-      "body_th": "เลนส์ออโต้โฟกัสช่วยให้เปลี่ยนงานได้เพียงสลับการตั้งค่าเงื่อนไข แม้ในการผลิตแบบหลากหลายรุ่นที่ชิ้นงานมีขนาดต่างกัน"
+      "icon": "focus-2",
+      "title_en": "Autofocus lens",
+      "title_th": "เลนส์ autofocus",
+      "body_en": "Change over by switching condition settings only",
+      "body_th": "เปลี่ยนรุ่นงานแค่สลับการตั้งค่า",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Operation from PC or touch screen PC",
-      "title_th": "ใช้งานผ่าน PC หรือ Touch Screen PC",
-      "body_en": "The software for the AI Detection Camera can be downloaded for free after purchasing the product and signing up online.",
-      "body_th": "ดาวน์โหลดซอฟต์แวร์สำหรับ AI Detection Camera ได้ฟรีหลังซื้อสินค้าและลงทะเบียนออนไลน์"
+      "icon": "network",
+      "title_en": "Ethernet and I/O",
+      "title_th": "Ethernet และ I/O",
+      "body_en": "EtherNet/IP, PROFINET, non-procedure TCP and parallel I/O",
+      "body_th": "EtherNet/IP, PROFINET, non-procedure TCP และ parallel I/O",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "device-tablet",
+      "title_en": "Remote Operation Tool",
+      "title_th": "Remote Operation Tool",
+      "body_en": "Run the camera from a PC or touch screen PC",
+      "body_th": "สั่งงานกล้องจาก PC หรือ PC จอสัมผัส",
+      "note_en": "Free download after purchase and member registration",
+      "note_th": "ดาวน์โหลดฟรีหลังซื้อสินค้าและลงทะเบียนสมาชิก",
+      "image": ""
     }
   ],
   "spec_groups": [

@@ -13,32 +13,54 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Controller on a half-size PCI board",
-      "title_th": "คอนโทรลเลอร์บนบอร์ด PCI ขนาด half-size",
-      "body_en": "Sequence control and motion control on one half-size PCI board that fits almost any personal computer, powered from the PCI bus. The size is one fourth of the MP910.",
-      "body_th": "sequence control และ motion control อยู่บนบอร์ด PCI ขนาด half-size แผ่นเดียว ใส่ได้กับคอมพิวเตอร์เกือบทุกเครื่อง รับไฟจาก PCI bus ขนาดเหลือหนึ่งในสี่ของ MP910"
+      "icon": "cpu",
+      "title_en": "Half-size PCI board",
+      "title_th": "บอร์ด PCI ขนาดครึ่ง",
+      "body_en": "Sequence and motion control inside a PC",
+      "body_th": "ควบคุม sequence และ motion ภายใน PC",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Motion API for host computer applications",
-      "title_th": "Motion API สำหรับโปรแกรมบนคอมพิวเตอร์",
-      "body_en": "A library of 50 motion API functions is provided for programming languages such as C, so host computer applications can command the motion system directly.",
-      "body_th": "มีไลบรารี motion API 50 ฟังก์ชันสำหรับภาษาโปรแกรมอย่าง C ให้โปรแกรมบนคอมพิวเตอร์สั่งงานระบบ motion ได้โดยตรง"
+      "icon": "code",
+      "title_en": "Motion API",
+      "title_th": "Motion API",
+      "body_en": "50 functions let C applications command motion directly",
+      "body_th": "50 ฟังก์ชันให้แอป C สั่ง motion ได้โดยตรง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "MECHATROLINK-II position, speed and torque control",
-      "title_th": "ควบคุมตำแหน่ง ความเร็ว และแรงบิดผ่าน MECHATROLINK-II",
-      "body_en": "MECHATROLINK-II enables position, speed and torque control and precise synchronous control, and the control mode can be changed online. Self-configuration detects connected devices and sets the required parameters automatically.",
-      "body_th": "MECHATROLINK-II รองรับการควบคุมตำแหน่ง ความเร็ว และแรงบิด รวมถึงการควบคุมแบบ synchronous ที่แม่นยำ และเปลี่ยนโหมดควบคุมขณะออนไลน์ได้ ฟังก์ชัน self-configuration ตรวจหาอุปกรณ์ที่ต่ออยู่และตั้งค่าพารามิเตอร์ให้อัตโนมัติ"
+      "icon": "adjustments",
+      "title_en": "MECHATROLINK-II control",
+      "title_th": "ควบคุมผ่าน MECHATROLINK-II",
+      "body_en": "Position, speed and torque control, switchable online",
+      "body_th": "คุมตำแหน่ง ความเร็ว และแรงบิด สลับโหมดออนไลน์ได้",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Expandable to 64 servo axes",
-      "title_th": "ขยายได้ถึง 64 แกนเซอร์โว",
-      "body_en": "Each board controls up to 21 stations including 16 servo axes. With four boards in one host computer, up to 84 stations including 64 servo axes can be controlled.",
-      "body_th": "แต่ละบอร์ดควบคุมได้สูงสุด 21 สถานี รวมแกนเซอร์โว 16 แกน เมื่อใส่ 4 บอร์ดในคอมพิวเตอร์เครื่องเดียว ควบคุมได้สูงสุด 84 สถานี รวมแกนเซอร์โว 64 แกน"
+      "icon": "settings-automation",
+      "title_en": "Self-configuration",
+      "title_th": "Self-configuration",
+      "body_en": "Detects devices and sets parameters automatically",
+      "body_th": "ตรวจหาอุปกรณ์และตั้งพารามิเตอร์อัตโนมัติ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "stack-3",
+      "title_en": "64-axis expansion",
+      "title_th": "ขยายได้ 64 แกน",
+      "body_en": "Four boards control 84 stations in one PC",
+      "body_th": "4 บอร์ดคุมได้ 84 สถานีในคอมพิวเตอร์เครื่องเดียว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

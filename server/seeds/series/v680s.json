@@ -29,39 +29,74 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "3 in 1: antenna, amplifier and controller",
-      "title_th": "3 in 1: เสาอากาศ ชุดขยายสัญญาณ และคอนโทรลเลอร์",
-      "body_en": "Reader/writer with integrated antenna, amplifier and controller in one unit.",
-      "body_th": "เครื่องอ่าน/เขียนที่รวมเสาอากาศ ชุดขยายสัญญาณ และคอนโทรลเลอร์ไว้ในตัวเดียว"
+      "icon": "components",
+      "title_en": "3-in-1 design",
+      "title_th": "ดีไซน์ 3-in-1",
+      "body_en": "Antenna, amplifier and controller in one unit",
+      "body_th": "เสาอากาศ แอมป์ และคอนโทรลเลอร์ในตัวเดียว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Standard-feature Ethernet",
-      "title_th": "Ethernet มาให้เป็นมาตรฐาน",
-      "body_en": "EtherNet/IP, PROFINET or Modbus TCP is provided as a standard feature for easy connection with one cable. Multiple reader/writers can be connected by using a switching hub.",
-      "body_th": "มี EtherNet/IP, PROFINET หรือ Modbus TCP มาให้เป็นมาตรฐาน ต่อใช้งานได้ง่ายด้วยสายเส้นเดียว และต่อเครื่องอ่าน/เขียนหลายตัวได้ผ่านสวิตชิงฮับ"
+      "icon": "network",
+      "title_en": "Built-in Ethernet",
+      "title_th": "Ethernet ในตัว",
+      "body_en": "EtherNet/IP, PROFINET or Modbus TCP over one cable",
+      "body_th": "EtherNet/IP, PROFINET หรือ Modbus TCP ด้วยสายเส้นเดียว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Visualized communications status",
-      "title_th": "แสดงสถานะการสื่อสารให้เห็นชัด",
-      "body_en": "High-brightness LED indicators can be checked from four directions. The reader/writer measures communications signal and ambient noise levels to diagnose stability and indicates a warning in yellow.",
-      "body_th": "ไฟ LED ความสว่างสูงมองเห็นได้จากสี่ทิศทาง เครื่องอ่าน/เขียนวัดระดับสัญญาณสื่อสารและสัญญาณรบกวนรอบข้างเพื่อวินิจฉัยความเสถียร และแสดงสถานะเตือนเป็นสีเหลือง"
+      "icon": "bulb",
+      "title_en": "Status indicators",
+      "title_th": "ไฟแสดงสถานะ",
+      "body_en": "High-brightness LEDs visible from four directions",
+      "body_th": "LED สว่างสูง มองเห็นได้จาก 4 ทิศทาง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
+      "icon": "activity",
+      "title_en": "Stability diagnosis",
+      "title_th": "วินิจฉัยความเสถียร",
+      "body_en": "Measures signal and noise levels, warns in yellow",
+      "body_th": "วัดระดับสัญญาณและสัญญาณรบกวน เตือนด้วยสีเหลือง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "browser",
       "title_en": "Web browser interface",
-      "title_th": "ใช้งานผ่านเว็บเบราว์เซอร์",
-      "body_en": "Parameter settings, RF Tag communications and operation log checks from a web browser without special software. The latest 2,048 communication results are logged. English, Chinese, Korean and Japanese are supported.",
-      "body_th": "ตั้งค่าพารามิเตอร์ สื่อสารกับ RF Tag และดูบันทึกการทำงานผ่านเว็บเบราว์เซอร์ได้โดยไม่ต้องใช้ซอฟต์แวร์เฉพาะ เก็บผลการสื่อสารล่าสุดได้ 2,048 รายการ รองรับภาษาอังกฤษ จีน เกาหลี และญี่ปุ่น"
+      "title_th": "ตั้งค่าผ่าน web browser",
+      "body_en": "Settings, tag communication and logs without special software",
+      "body_th": "ตั้งค่า สื่อสารกับ tag และดู log โดยไม่ต้องใช้ซอฟต์แวร์เฉพาะ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Rugged V680S RF Tags",
-      "title_th": "RF Tag ซีรีส์ V680S ทนทาน",
-      "body_en": "PPS resin RF Tags with IP68 and IPX9K support withstand high-temperature washdowns. Communication range is up to 30% longer than prior models when used with V680S reader/writers (some combinations).",
-      "body_th": "RF Tag ตัวเรือนเรซิน PPS รองรับ IP68 และ IPX9K ทนการล้างด้วยน้ำร้อนแรงดันสูงได้ และระยะสื่อสารไกลกว่ารุ่นก่อนสูงสุด 30% เมื่อใช้กับเครื่องอ่าน/เขียน V680S (บางคู่การใช้งาน)"
+      "icon": "nfc",
+      "title_en": "Rugged RF Tags",
+      "title_th": "RF Tag ทนทาน",
+      "body_en": "IP68 and IPX9K, withstand high-temperature washdowns",
+      "body_th": "IP68 และ IPX9K ทนการล้างด้วยน้ำอุณหภูมิสูง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "antenna-bars-5",
+      "title_en": "Longer range",
+      "title_th": "ระยะสื่อสารไกลขึ้น",
+      "body_en": "Up to 30% longer than prior models",
+      "body_th": "ไกลกว่ารุ่นก่อนสูงสุด 30%",
+      "note_en": "With V680S reader/writers, some combinations",
+      "note_th": "ใช้กับเครื่องอ่าน/เขียน V680S บางชุด",
+      "image": ""
     }
   ],
   "spec_groups": [

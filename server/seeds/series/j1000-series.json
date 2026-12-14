@@ -29,39 +29,84 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Small size, side-by-side mounting",
-      "title_th": "ขนาดเล็ก ติดตั้งชิดกันได้",
-      "body_en": "An outstanding power to size ratio and gapless side-by-side installation reduce the mounting space to a minimum.",
-      "body_th": "อัตรากำลังต่อขนาดสูง และติดตั้งชิดกันได้โดยไม่เว้นช่องว่าง ช่วยลดพื้นที่ติดตั้งในตู้ให้น้อยที่สุด"
+      "icon": "arrows-minimize",
+      "title_en": "Side-by-side mounting",
+      "title_th": "ติดตั้งชิดกันได้",
+      "body_en": "Compact size and no gaps reduce panel space",
+      "body_th": "ขนาดเล็ก ไม่เว้นช่อง ลดพื้นที่ในตู้",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Heavy Duty and Normal Duty ratings",
-      "title_th": "พิกัด Heavy Duty และ Normal Duty",
-      "body_en": "150% overload in Heavy Duty mode and 120% overload in Normal Duty mode, which allows a smaller drive to do the job of a bigger one. Normal Duty is the default and is meant for fans, pumps and blowers.",
-      "body_th": "รับโหลดเกินได้ 150% ในโหมด Heavy Duty และ 120% ในโหมด Normal Duty จึงใช้อินเวอร์เตอร์ขนาดเล็กลงแทนรุ่นใหญ่ได้ ค่าเริ่มต้นเป็น Normal Duty ซึ่งเหมาะกับพัดลม ปั๊ม และโบลเวอร์"
+      "icon": "gauge",
+      "title_en": "Dual duty rating",
+      "title_th": "พิกัด 2 แบบ",
+      "body_en": "150% Heavy Duty or 120% Normal Duty overload",
+      "body_th": "โหลดเกิน 150% Heavy Duty หรือ 120% Normal Duty",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Reliable motor control",
-      "title_th": "ควบคุมมอเตอร์ได้เสถียร",
-      "body_en": "High starting torque (150% at 3 Hz), accurate speed regardless of load conditions, speed search for a smooth start of coasting motors, and stall prevention for reliable handling of overload conditions.",
-      "body_th": "แรงบิดเริ่มต้นสูง (150% ที่ 3 Hz) ความเร็วแม่นยำไม่ว่าโหลดจะเป็นอย่างไร มี speed search ให้สตาร์ทมอเตอร์ที่ยังหมุนฟรีอยู่ได้นุ่มนวล และ stall prevention รับมือกับภาวะโหลดเกินได้อย่างเชื่อถือได้"
+      "icon": "wind",
+      "title_en": "Fans and pumps",
+      "title_th": "พัดลมและปั๊ม",
+      "body_en": "Normal Duty lets a smaller drive do the job",
+      "body_th": "Normal Duty ให้ใช้อินเวอร์เตอร์ขนาดเล็กลงได้",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
+      "icon": "engine",
+      "title_en": "High starting torque",
+      "title_th": "แรงบิดเริ่มต้นสูง",
+      "body_en": "150% torque at 3 Hz with accurate speed",
+      "body_th": "แรงบิด 150% ที่ 3 Hz ความเร็วแม่นยำ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "rotate-clockwise",
+      "title_en": "Speed search",
+      "title_th": "Speed search",
+      "body_en": "Smooth restart of coasting motors, plus stall prevention",
+      "body_th": "สตาร์ทมอเตอร์ที่หมุนฟรีได้นุ่มนวล พร้อม stall prevention",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "settings",
       "title_en": "Easy setup",
       "title_th": "ตั้งค่าง่าย",
-      "body_en": "J1000 automatically sets the parameters needed for major applications and uses the same parameter structure as other Yaskawa 1000 series drives. Parameter Verify lists changed settings, and the built-in digital operator has a 5-digit display.",
-      "body_th": "J1000 ตั้งค่าพารามิเตอร์ที่จำเป็นสำหรับงานหลักให้อัตโนมัติ และใช้โครงสร้างพารามิเตอร์เดียวกับอินเวอร์เตอร์ Yaskawa ตระกูล 1000 รุ่นอื่น ฟังก์ชัน Parameter Verify แสดงรายการค่าที่ถูกเปลี่ยน และมีชุดปุ่มควบคุมจอ 5 หลักในตัว"
+      "body_en": "Auto parameter setup and Parameter Verify for changed settings",
+      "body_th": "ตั้งพารามิเตอร์อัตโนมัติ และ Parameter Verify ดูค่าที่เปลี่ยน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Options and PC tool",
-      "title_th": "อุปกรณ์เสริมและซอฟต์แวร์",
-      "body_en": "Options include a parameter copy unit, remote LED operator, RS-422/485 interface for MEMOBUS/Modbus communication, speed potentiometer, EMC filter and braking resistors. DriveWizard Plus is a freely available parameter setup and maintenance tool.",
-      "body_th": "มีอุปกรณ์เสริม เช่น ชุดคัดลอกพารามิเตอร์ ชุดปุ่มควบคุมระยะไกลแบบ LED อินเทอร์เฟซ RS-422/485 สำหรับสื่อสาร MEMOBUS/Modbus โพเทนชิโอมิเตอร์ปรับความเร็ว EMC filter และตัวต้านทานเบรก และมี DriveWizard Plus เป็นซอฟต์แวร์ตั้งค่าและบำรุงรักษาที่ใช้ได้ฟรี"
+      "icon": "device-desktop",
+      "title_en": "DriveWizard Plus",
+      "title_th": "DriveWizard Plus",
+      "body_en": "Free PC tool for parameter setup and maintenance",
+      "body_th": "ซอฟต์แวร์ฟรีสำหรับตั้งค่าและบำรุงรักษา",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "puzzle",
+      "title_en": "Options",
+      "title_th": "อุปกรณ์เสริม",
+      "body_en": "Copy unit, LED operator, Modbus interface and EMC filter",
+      "body_th": "ชุดคัดลอกพารามิเตอร์ LED operator อินเทอร์เฟซ Modbus และ EMC filter",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

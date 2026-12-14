@@ -29,32 +29,74 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "530 kHz electromagnetic induction",
-      "title_th": "เหนี่ยวนำแม่เหล็กไฟฟ้าที่ 530 kHz",
-      "body_en": "Read/Write Heads, ID Controllers and ID Sensor Units communicate with V600-series Data Carriers at 530 kHz.",
-      "body_th": "หัวอ่าน/เขียน ID Controller และ ID Sensor Unit สื่อสารกับ Data Carrier ตระกูล V600 ที่ความถี่ 530 kHz"
+      "icon": "antenna",
+      "title_en": "530 kHz RFID",
+      "title_th": "RFID 530 kHz",
+      "body_en": "Electromagnetic induction link between heads and Data Carriers",
+      "body_th": "สื่อสารแบบเหนี่ยวนำระหว่างหัวอ่านกับ Data Carrier",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Battery-less and 8K-byte Data Carriers",
-      "title_th": "Data Carrier แบบไม่ใช้แบตเตอรี่และแบบ 8K bytes",
-      "body_en": "V600-D23P Data Carriers have 254 bytes of EEPROM with 10-year data retention. V600-D8K Data Carriers have 8K bytes (V600-D8KF04: FeRAM; V600-D8KR: SRAM).",
-      "body_th": "Data Carrier V600-D23P มีหน่วยความจำ EEPROM 254 bytes เก็บข้อมูลได้ 10 ปี ส่วน V600-D8K มีหน่วยความจำ 8K bytes (V600-D8KF04 แบบ FeRAM, V600-D8KR แบบ SRAM)"
+      "icon": "nfc",
+      "title_en": "Battery-less Data Carriers",
+      "title_th": "Data Carrier ไม่ใช้แบตเตอรี่",
+      "body_en": "254-byte EEPROM with 10-year data retention",
+      "body_th": "EEPROM 254 bytes เก็บข้อมูลได้ 10 ปี",
+      "note_en": "V600-D23P models",
+      "note_th": "รุ่น V600-D23P",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Heat-resistant Data Carriers",
+      "icon": "database",
+      "title_en": "8K-byte Data Carriers",
+      "title_th": "Data Carrier 8K bytes",
+      "body_en": "Available with FeRAM or SRAM memory",
+      "body_th": "มีแบบหน่วยความจำ FeRAM หรือ SRAM",
+      "note_en": "Memory type depends on model",
+      "note_th": "ชนิดหน่วยความจำขึ้นกับรุ่น",
+      "image": ""
+    },
+    {
+      "icon": "flame",
+      "title_en": "Heat-resistant carrier",
       "title_th": "Data Carrier ทนความร้อน",
-      "body_en": "V600-D23P66N can be stored at -40 to 150 °C, with data retention of 10 years at -40 to 110 °C.",
-      "body_th": "V600-D23P66N เก็บรักษาได้ที่ -40 ถึง 150 °C และเก็บข้อมูลได้ 10 ปีที่ -40 ถึง 110 °C"
+      "body_en": "Can be stored at -40 to 150 °C",
+      "body_th": "เก็บรักษาได้ที่ -40 ถึง 150 °C",
+      "note_en": "V600-D23P66N; 10-year retention at -40 to 110 °C",
+      "note_th": "V600-D23P66N; เก็บข้อมูล 10 ปีที่ -40 ถึง 110 °C",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Connects to controllers and CJ/CS PLCs",
-      "title_th": "ต่อกับ ID Controller และ PLC ตระกูล CJ/CS ได้",
-      "body_en": "ID Controllers V600-CA5D01 (1 channel) and V600-CA5D02 (2 channels), and ID Sensor Units CJ1W-V600C11/C12 and CS1W-V600C11/C12 for direct connection to CJ/CS PLCs.",
-      "body_th": "มี ID Controller V600-CA5D01 (1 ช่อง) และ V600-CA5D02 (2 ช่อง) และ ID Sensor Unit CJ1W-V600C11/C12 และ CS1W-V600C11/C12 สำหรับต่อกับ PLC ตระกูล CJ/CS โดยตรง"
+      "icon": "server",
+      "title_en": "ID Controllers",
+      "title_th": "ID Controller",
+      "body_en": "Available in 1-channel and 2-channel models",
+      "body_th": "มีรุ่น 1 ช่องและ 2 ช่อง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "ID Sensor Units",
+      "title_th": "ID Sensor Unit",
+      "body_en": "Connect directly to CJ and CS PLCs",
+      "body_th": "ต่อกับ PLC ตระกูล CJ และ CS โดยตรง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "Sealed Data Carriers",
+      "title_th": "Data Carrier กันน้ำ",
+      "body_en": "IP67 to IEC 60529",
+      "body_th": "IP67 ตาม IEC 60529",
+      "note_en": "V600-D23P53/54/55 and V600-D23P61",
+      "note_th": "V600-D23P53/54/55 และ V600-D23P61",
+      "image": ""
     }
   ],
   "spec_groups": [

@@ -4,6 +4,7 @@ import { api } from "../../api/client.js";
 import { flattenCategoryTree } from "../../utils/flattenCategoryTree.js";
 import AdminBreadcrumb from "../../components/AdminBreadcrumb.jsx";
 import ImageUploadField from "../../components/ImageUploadField.jsx";
+import HighlightsEditor, { RowTools, move, toHighlightRows } from "../../components/HighlightsEditor.jsx";
 
 function slugify(text) {
   return text
@@ -15,7 +16,6 @@ function slugify(text) {
 
 // limits match the server (GUIDE_FIELDS in server/src/controllers/adminController.js)
 const MAX_KEY_SPECS = 8;
-const MAX_HIGHLIGHTS = 12;
 const MAX_GROUPS = 12;
 const MAX_ROWS = 60;
 
@@ -23,35 +23,8 @@ const asList = (v) => (Array.isArray(v) ? v : []);
 const emptyKeySpec = () => ({ value: "", label_en: "", label_th: "" });
 const emptyApp = () => ({ image: "", title_en: "", title_th: "" });
 const MAX_APPS = 24;
-const emptyHighlight = () => ({ image: "", title_en: "", title_th: "", body_en: "", body_th: "" });
 const emptyRow = () => ({ label_en: "", label_th: "", value: "" });
 const emptyGroup = () => ({ title_en: "", title_th: "", rows: [emptyRow()] });
-
-/** Move item i by `step` (-1 up, +1 down) in a copy of the list. */
-function move(list, i, step) {
-  const j = i + step;
-  if (j < 0 || j >= list.length) return list;
-  const next = [...list];
-  [next[i], next[j]] = [next[j], next[i]];
-  return next;
-}
-
-/** ↑ ↓ ✕ buttons for one item of a repeatable list. */
-function RowTools({ index, count, onMove, onRemove, label }) {
-  return (
-    <div className="guide-edit__tools">
-      <button type="button" className="btn" onClick={() => onMove(index, -1)} disabled={index === 0} aria-label={`เลื่อน${label}ขึ้น`}>
-        ↑
-      </button>
-      <button type="button" className="btn" onClick={() => onMove(index, 1)} disabled={index === count - 1} aria-label={`เลื่อน${label}ลง`}>
-        ↓
-      </button>
-      <button type="button" className="btn guide-edit__remove" onClick={() => onRemove(index)} aria-label={`ลบ${label}`}>
-        ลบ
-      </button>
-    </div>
-  );
-}
 
 /** Catalog link: upload a PDF (stored like any upload) or paste a URL. */
 function CatalogField({ value, onChange }) {
@@ -185,7 +158,7 @@ export default function AdminSeriesForm() {
         setModelPrefixes(s.model_prefixes || "");
         setSources(asList(s.sources).map((x) => ({ label: x.label || "", url: x.url || "" })));
         setKeySpecs(asList(s.key_specs).map((k) => ({ ...emptyKeySpec(), ...k })));
-        setHighlights(asList(s.highlights).map((h) => ({ ...emptyHighlight(), ...h })));
+        setHighlights(toHighlightRows(s.highlights));
         setSpecGroups(
           asList(s.spec_groups).map((g) => ({
             ...emptyGroup(),
@@ -204,8 +177,6 @@ export default function AdminSeriesForm() {
   // ---- list editing helpers ----
   const setSource = (i, key, value) => setSources((list) => list.map((x, j) => (j === i ? { ...x, [key]: value } : x)));
   const setKeySpec = (i, key, value) => setKeySpecs((list) => list.map((k, j) => (j === i ? { ...k, [key]: value } : k)));
-  const setHighlight = (i, key, value) =>
-    setHighlights((list) => list.map((h, j) => (j === i ? { ...h, [key]: value } : h)));
   const setApp = (i, key, value) => setApps((list) => list.map((a, j) => (j === i ? { ...a, [key]: value } : a)));
   const setGroup = (i, key, value) => setSpecGroups((list) => list.map((g, j) => (j === i ? { ...g, [key]: value } : g)));
   const setGroupRows = (i, update) =>
@@ -426,64 +397,7 @@ export default function AdminSeriesForm() {
             </>
           )}
 
-          {tab === "highlights" && (
-            <>
-              <div className="admin-edit-notice">
-                จุดเด่นพร้อมภาพประกอบ แสดงเป็นบล็อกรูปสลับข้อความ (สูงสุด {MAX_HIGHLIGHTS} บล็อก) — ไม่ใส่รูปก็ได้
-              </div>
-              {highlights.length === 0 && <p className="guide-edit__empty">ยังไม่มีจุดเด่น</p>}
-              {highlights.map((h, i) => (
-                <div className="guide-edit__item" key={i}>
-                  <div className="guide-edit__item-head">
-                    <strong>จุดเด่น #{i + 1}</strong>
-                    <RowTools
-                      index={i}
-                      count={highlights.length}
-                      label="จุดเด่น"
-                      onMove={(a, step) => setHighlights((l) => move(l, a, step))}
-                      onRemove={(a) => setHighlights((l) => l.filter((_, j) => j !== a))}
-                    />
-                  </div>
-                  <div className="guide-edit__highlight">
-                    <div className="guide-edit__highlight-image">
-                      <span className="admin-edit-sidebar__label">รูปประกอบ</span>
-                      <ImageUploadField value={h.image} minWidth={1000} onChange={(url) => setHighlight(i, "image", url || "")} />
-                    </div>
-                    <div>
-                      <div className="guide-edit__pair guide-edit__pair--tight">
-                        <label className="contact-form__field">
-                          <span>หัวข้อ — EN</span>
-                          <input value={h.title_en} onChange={(e) => setHighlight(i, "title_en", e.target.value)} />
-                        </label>
-                        <label className="contact-form__field">
-                          <span>หัวข้อ — TH</span>
-                          <input value={h.title_th} onChange={(e) => setHighlight(i, "title_th", e.target.value)} />
-                        </label>
-                      </div>
-                      <div className="guide-edit__pair guide-edit__pair--tight">
-                        <label className="contact-form__field">
-                          <span>ข้อความ — EN</span>
-                          <textarea rows={4} value={h.body_en} onChange={(e) => setHighlight(i, "body_en", e.target.value)} />
-                        </label>
-                        <label className="contact-form__field">
-                          <span>ข้อความ — TH</span>
-                          <textarea rows={4} value={h.body_th} onChange={(e) => setHighlight(i, "body_th", e.target.value)} />
-                        </label>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              ))}
-              <button
-                type="button"
-                className="btn guide-edit__add"
-                disabled={highlights.length >= MAX_HIGHLIGHTS}
-                onClick={() => setHighlights((l) => [...l, emptyHighlight()])}
-              >
-                + เพิ่มจุดเด่น
-              </button>
-            </>
-          )}
+          {tab === "highlights" && <HighlightsEditor highlights={highlights} onChange={setHighlights} />}
 
           {tab === "apps" && (
             <>

@@ -29,25 +29,44 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "body_en": "Up to 40 units over three expansion racks, chosen from digital, analog, motion and communication units.",
-      "body_th": "ต่อได้สูงสุด 40 ยูนิต บนแร็คขยาย 3 ชุด เลือกได้ทั้งยูนิตดิจิทัล อนาล็อก โมชัน และสื่อสาร",
-      "title_en": "Modular and expandable",
-      "title_th": "โมดูลาร์ ขยายได้"
+      "icon": "stack-2",
+      "title_en": "Modular expansion",
+      "title_th": "ขยายแบบโมดูลาร์",
+      "body_en": "Up to 40 units on three expansion racks",
+      "body_th": "ต่อได้สูงสุด 40 ยูนิตบนแร็คขยาย 3 ชุด",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "body_en": "CJ2M-CPU3□ models have EtherNet/IP built in, for links to HMIs, other PLCs and plant systems without an extra unit.",
-      "body_th": "รุ่น CJ2M-CPU3□ มี EtherNet/IP ในตัว เชื่อมกับ HMI, PLC ตัวอื่น และระบบโรงงานได้โดยไม่ต้องเพิ่มยูนิต",
-      "title_en": "EtherNet/IP on the CPU",
-      "title_th": "EtherNet/IP บนตัว CPU"
+      "icon": "puzzle",
+      "title_en": "Wide unit choice",
+      "title_th": "ยูนิตให้เลือกหลากหลาย",
+      "body_en": "Add digital, analog, motion and communication units as needed",
+      "body_th": "เพิ่มยูนิตดิจิทัล อนาล็อก โมชัน และสื่อสารตามต้องการ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "body_en": "Up to two Pulse I/O Modules can be fitted on CPU Units of unit version 2.0 or later.",
-      "body_th": "ติดตั้ง Pulse I/O Module ได้สูงสุด 2 ตัว บน CPU ยูนิตเวอร์ชัน 2.0 ขึ้นไป",
-      "title_en": "Pulse I/O for positioning",
-      "title_th": "Pulse I/O สำหรับงานกำหนดตำแหน่ง"
+      "icon": "network",
+      "title_en": "EtherNet/IP built in",
+      "title_th": "EtherNet/IP ในตัว",
+      "body_en": "Links to HMIs, PLCs and plant systems without extra units",
+      "body_th": "เชื่อม HMI, PLC และระบบโรงงานโดยไม่ต้องเพิ่มยูนิต",
+      "note_en": "CJ2M-CPU3□ models",
+      "note_th": "รุ่น CJ2M-CPU3□",
+      "image": ""
+    },
+    {
+      "icon": "target",
+      "title_en": "Pulse I/O Modules",
+      "title_th": "Pulse I/O Module",
+      "body_en": "Fit up to two modules for positioning",
+      "body_th": "ติดตั้งได้สูงสุด 2 โมดูลสำหรับงานกำหนดตำแหน่ง",
+      "note_en": "CPU Units of unit version 2.0 or later",
+      "note_th": "CPU Unit เวอร์ชัน 2.0 ขึ้นไป",
+      "image": ""
     }
   ],
   "spec_groups": [

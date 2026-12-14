@@ -4,13 +4,20 @@ import { api } from "../../api/client.js";
 import Breadcrumb from "../../components/Breadcrumb.jsx";
 import ProductImage from "../../components/ProductImage.jsx";
 import AvailabilityBadge from "../../components/AvailabilityBadge.jsx";
+import Reveal from "../../components/Reveal.jsx";
+import { SeriesVisual } from "../../components/SeriesCard.jsx";
+import GuideHighlights from "../../components/GuideHighlights.jsx";
+import { GuideApps, GuideFigures, GuideSources, GuideSpecs } from "../../components/GuideSections.jsx";
 import { productHref } from "../../utils/productAvailability.js";
 import { useLanguage } from "../../i18n/LanguageContext.jsx";
 import { categoryBreadcrumbItems } from "../../utils/categoryBreadcrumb.js";
 import { tx } from "../../utils/guide.js";
 
-const ALL_TABS = ["overview", "specifications", "documents", "related"];
-
+/**
+ * One product page. Uses the same section layout as the series page
+ * (SeriesGuide.jsx): hero with picture, about, highlights, specifications,
+ * documents, related products and the CTA band.
+ */
 export default function ProductDetail() {
   const { brandSlug, categorySlug, seriesSlug, productSlug } = useParams();
   const { t, lang } = useLanguage();
@@ -18,7 +25,6 @@ export default function ProductDetail() {
   const [product, setProduct] = useState(null);
   const [categoryCrumb, setCategoryCrumb] = useState([]);
   const [activeImage, setActiveImage] = useState(0);
-  const [activeTab, setActiveTab] = useState("overview");
   const [loading, setLoading] = useState(true);
   const [notFound, setNotFound] = useState(false);
   const [movedTo, setMovedTo] = useState(null); // product URL changed (ITEM NO edited): follow the redirect
@@ -33,7 +39,6 @@ export default function ProductDetail() {
     setNotFound(false);
     setMovedTo(null);
     setTableHref(null);
-    setActiveTab("overview");
     setActiveImage(0);
     api
       .getProductBySlug(slug)
@@ -59,7 +64,7 @@ export default function ProductDetail() {
   if (notFound) return <Navigate to={`/products/${brandSlug}/${categorySlug}`} replace />;
   if (loading || !product) {
     return (
-      <section className="section" style={{ paddingTop: 160 }}>
+      <section className="section guide-series guide-series--empty">
         <div className="container">
           <p className="empty-state">{t("products.loadingProducts")}</p>
         </div>
@@ -69,139 +74,161 @@ export default function ProductDetail() {
 
   const images = product.images?.length ? product.images : [{ image_url: null }];
   const features = (lang === "th" && product.features_th?.length ? product.features_th : product.features) || [];
-  // Hide the Documents tab entirely when the product has no PDF documents.
-  const TABS = ALL_TABS.filter((tab) => tab !== "documents" || (product.documents || []).length > 0);
+  const description = tx(product, "description", lang);
+  const tagline = tx(product, "short_description", lang);
+  const specs = product.specs || [];
+  const documents = product.documents || [];
+  const related = product.relatedProducts || [];
+  // content of the product's series (Products guide), shown like on the series page
+  const guide = product.seriesGuide || {};
+  const highlights = product.highlights?.length ? product.highlights : guide.highlights || [];
+  const catalogUrl = documents[0]?.fileUrl || guide.catalogUrl;
+  // this product's own specs first, then the series tables
+  const specGroups = [
+    ...(specs.length
+      ? [{ title_en: product.model || product.name, rows: specs.map((s) => ({ label_en: s.label, value: s.value })) }]
+      : []),
+    ...(guide.specGroups || []),
+  ];
+  // the contact form pre-selects "Products" and starts the message with the product
+  const quoteHref = `/contacts?interest=products&topic=${encodeURIComponent(
+    `${product.brand} ${product.model || product.name}`
+  )}`;
 
   return (
-    <section className="product-detail">
-      <div className="container">
-        <Breadcrumb
-          items={[
-            { label: t("nav.home"), to: "/" },
-            { label: t("nav.products"), to: "/products" },
-            { label: product.brand, to: `/products/${product.brand_slug}` },
-            ...categoryBreadcrumbItems(product.brand_slug, categoryCrumb),
-            ...(product.series
-              ? [
-                  {
-                    label: product.series,
-                    to: `/products/${product.brand_slug}/${product.category_slug}/${product.series_slug}`,
-                  },
-                ]
-              : []),
-            { label: product.name },
-          ]}
-        />
+    <>
+      <section className="guide-series">
+        <div className="container">
+          <Breadcrumb
+            items={[
+              { label: t("nav.home"), to: "/" },
+              { label: t("nav.products"), to: "/products" },
+              { label: product.brand, to: `/products/${product.brand_slug}` },
+              ...categoryBreadcrumbItems(product.brand_slug, categoryCrumb),
+              ...(product.series
+                ? [
+                    {
+                      label: product.series,
+                      to: `/products/${product.brand_slug}/${product.category_slug}/${product.series_slug}`,
+                    },
+                  ]
+                : []),
+              { label: product.name },
+            ]}
+          />
 
-        <div className="product-detail__layout">
-          <div className="product-detail__gallery">
-            <div className="product-detail__main-image">
-              <ProductImage src={images[activeImage]?.image_url} alt={product.name} loading="eager" />
-            </div>
-            {images.length > 1 && (
-              <div className="product-detail__thumbs">
-                {images.map((img, i) => (
-                  <button
-                    key={img.id || i}
-                    className={`product-detail__thumb ${i === activeImage ? "is-active" : ""}`}
-                    onClick={() => setActiveImage(i)}
-                  >
-                    <ProductImage src={img.image_url} />
-                  </button>
-                ))}
+          <div className="guide-series__hero">
+            <div className="guide-series__intro">
+              <div className="guide-series__brand">
+                <span>{product.brand}</span>
+                {product.is_new && <span className="series-badge series-badge--new">{t("guide.newBadge")}</span>}
               </div>
-            )}
-          </div>
-
-          <div className="product-detail__info">
-            <span className="hero__meta">{product.brand}</span>
-            <h1>{product.name}</h1>
-            {product.series && <p className="product-detail__series">{product.series}</p>}
-            {product.model && (
-              <p className="product-detail__model">
-                {t("products.modelNumber")}: <strong>{product.model}</strong>
-              </p>
-            )}
-            {tx(product, "short_description", lang) && <p className="lede">{tx(product, "short_description", lang)}</p>}
-
-            <div className="product-detail__status">
-              <AvailabilityBadge status={product.availability_status} />
-              {product.status_note && <p className="product-detail__status-note">{product.status_note}</p>}
-              {product.replacementProduct && (
-                <p className="product-detail__replacement">
-                  {t("products.replacementModel")}:{" "}
-                  <Link to={productHref(product.replacementProduct)}>
-                    {product.replacementProduct.model || product.replacementProduct.name}
-                  </Link>
+              <h1>{product.name}</h1>
+              {tagline && <p className="guide-series__tagline">{tagline}</p>}
+              {product.model && (
+                <p className="product-detail__model">
+                  {t("products.modelNumber")}: <strong>{product.model}</strong>
                 </p>
               )}
+
+              <div className="product-detail__status">
+                <AvailabilityBadge status={product.availability_status} />
+                {product.status_note && <p className="product-detail__status-note">{product.status_note}</p>}
+                {product.replacementProduct && (
+                  <p className="product-detail__replacement">
+                    {t("products.replacementModel")}:{" "}
+                    <Link to={productHref(product.replacementProduct)}>
+                      {product.replacementProduct.model || product.replacementProduct.name}
+                    </Link>
+                  </p>
+                )}
+              </div>
+
+              <div className="guide-series__actions">
+                <Link to={quoteHref} className="btn btn-primary">
+                  {t("guide.requestQuote")} <span className="btn-arrow">→</span>
+                </Link>
+                {catalogUrl && (
+                  <a href={catalogUrl} className="btn" target="_blank" rel="noopener noreferrer">
+                    {t("guide.downloadCatalog")}
+                  </a>
+                )}
+              </div>
             </div>
 
-            <div className="product-detail__actions">
-              <Link to="/contacts" className="btn btn-primary">
-                {t("products.requestQuotation")}
-              </Link>
-              <Link to="/contacts" className="btn">
-                {t("common.contactUs")}
-              </Link>
-              {product.documents?.[0] && (
-                <a href={product.documents[0].fileUrl} className="btn" target="_blank" rel="noopener noreferrer">
-                  {t("products.downloadCatalog")}
-                </a>
-              )}
-            </div>
-          </div>
-        </div>
-
-        <div className="product-detail__tabs">
-          {TABS.map((tab) => (
-            <button
-              key={tab}
-              className={`product-detail__tab ${activeTab === tab ? "is-active" : ""}`}
-              onClick={() => setActiveTab(tab)}
-            >
-              {t(`products.tabs.${tab}`)}
-            </button>
-          ))}
-        </div>
-
-        <div className="product-detail__tab-panel">
-          {activeTab === "overview" && (
-            <div className="product-detail__overview">
-              {tx(product, "description", lang) && <p>{tx(product, "description", lang)}</p>}
-              {features.length > 0 && (
-                <div className="feature-grid">
-                  {features.map((f) => (
-                    <div className="feature-chip" key={f}>
-                      {f}
-                    </div>
+            <div className="guide-series__gallery">
+              <SeriesVisual
+                series={{
+                  brand: product.brand,
+                  name: product.model || product.name,
+                  image_url: images[activeImage]?.image_url,
+                }}
+                className="guide-series__visual"
+              />
+              {images.length > 1 && (
+                <div className="product-detail__thumbs">
+                  {images.map((img, i) => (
+                    <button
+                      key={img.id || i}
+                      className={`product-detail__thumb ${i === activeImage ? "is-active" : ""}`}
+                      onClick={() => setActiveImage(i)}
+                      aria-label={`${product.name} ${i + 1}`}
+                    >
+                      <ProductImage src={img.image_url} />
+                    </button>
                   ))}
                 </div>
               )}
             </div>
-          )}
+          </div>
+        </div>
+      </section>
 
-          {activeTab === "specifications" && (
-            <table className="spec-table">
-              <tbody>
-                {(product.specs || []).length === 0 && (
-                  <tr>
-                    <td>{t("products.noSpecs")}</td>
-                  </tr>
-                )}
-                {(product.specs || []).map((s) => (
-                  <tr key={s.id}>
-                    <th>{s.label}</th>
-                    <td>{s.value}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          )}
+      <GuideFigures keySpecs={guide.keySpecs} />
 
-          {activeTab === "documents" && (
+      {description && (
+        <section className="guide-about">
+          <div className="container">
+            <Reveal className="guide-about__text">
+              {description.split(/\n{2,}/).map((para, i) => (
+                <p key={i}>{para}</p>
+              ))}
+            </Reveal>
+          </div>
+        </section>
+      )}
+
+      <GuideHighlights highlights={highlights} />
+
+      {/* older products: plain features list until highlights are written */}
+      {!highlights.length && features.length > 0 && (
+        <section className="guide-highlights" aria-labelledby="guide-highlights-title">
+          <div className="container">
+            <h2 className="guide-section-title" id="guide-highlights-title">
+              {t("guide.highlights")}
+            </h2>
+            <div className="guide-points">
+              {features.map((f, i) => (
+                <Reveal className="guide-point" key={f} style={{ transitionDelay: `${i * 60}ms` }}>
+                  <span className="guide-feature__index">{String(i + 1).padStart(2, "0")}</span>
+                  <h3>{f}</h3>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <GuideSpecs groups={specGroups} />
+
+      {documents.length > 0 && (
+        <section className="guide-specs" aria-labelledby="guide-docs-title">
+          <div className="container">
+            <h2 className="guide-section-title" id="guide-docs-title">
+              {t("products.tabs.documents")}
+            </h2>
             <div className="document-list">
-              {(product.documents || []).map((d) => (
+              {documents.map((d) => (
                 <div className="document-row" key={d.id}>
                   <span className="document-row__title">{d.title}</span>
                   <span className="document-row__actions">
@@ -215,14 +242,22 @@ export default function ProductDetail() {
                 </div>
               ))}
             </div>
-          )}
+          </div>
+        </section>
+      )}
 
-          {activeTab === "related" && (
+      <GuideApps items={guide.applicationItems} />
+
+      <GuideSources sources={guide.sources} />
+
+      {related.length > 0 && (
+        <section className="guide-related" aria-labelledby="guide-related-title">
+          <div className="container">
+            <h2 className="guide-section-title" id="guide-related-title">
+              {t("products.tabs.related")}
+            </h2>
             <div className="product-grid">
-              {(product.relatedProducts || []).length === 0 && (
-                <p className="empty-state">{t("products.noRelated")}</p>
-              )}
-              {(product.relatedProducts || []).map((rp) => (
+              {related.map((rp) => (
                 <Link
                   key={rp.id}
                   to={`/products/${rp.brand_slug}/${rp.category_slug}${
@@ -238,9 +273,22 @@ export default function ProductDetail() {
                 </Link>
               ))}
             </div>
-          )}
-        </div>
-      </div>
-    </section>
+          </div>
+        </section>
+      )}
+
+      <section className="cta-band products-cta">
+        <div className="products-cta__light" aria-hidden="true" />
+        <Reveal className="container cta-band__wrap guide-cta">
+          <div>
+            <h2>{t("guide.ctaTitle")}</h2>
+            <p>{t("guide.ctaSub")}</p>
+          </div>
+          <Link to={quoteHref} className="btn btn-primary">
+            {t("guide.askEngineer")} <span className="btn-arrow">→</span>
+          </Link>
+        </Reveal>
+      </section>
+    </>
   );
 }

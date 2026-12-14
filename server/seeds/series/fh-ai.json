@@ -1,0 +1,467 @@
+{
+  "name": "FH Series AI Defect Inspection",
+  "slug": "fh-ai",
+  "tagline": "New AI feature makes the toughest defect inspection effortless for everyone",
+  "tagline_th": "ฟีเจอร์ AI ใหม่ ทำให้งานตรวจตำหนิที่ยากที่สุดเป็นเรื่องง่ายสำหรับทุกคน",
+  "description": "AI Defect Inspection adds a new AI defect detection algorithm and self-learning AI to the FH Series vision system. The algorithm ignores non-defective variations in shape, color and gloss and complex backgrounds such as weld marks and shadows, and detects only real defects, which greatly reduces overdetection. The self-learning AI automatically selects the best images for learning and builds the AI model, so configuration takes three steps: prepare images, mark the defects (annotation) and click [Start learning]. The same sample images always give the same learning result. AI processing can be combined with rule-based processing in the same flow chart inspection flow, for example to measure the area of an extracted defect for a quantitative OK/NG judgment. The feature is used by adding the AI Defect Inspection license (FH-UMLIC-08, perpetual license) to an FH controller such as the FH-5552, which connects 2, 4 or 8 cameras depending on the model.",
+  "description_th": "AI Defect Inspection เพิ่มอัลกอริทึมตรวจจับตำหนิด้วย AI แบบใหม่และ AI แบบเรียนรู้ด้วยตัวเอง (self-learning AI) ให้กับระบบ Vision รุ่น FH Series อัลกอริทึมจะไม่สนใจความแตกต่างของรูปร่าง สี ความเงา และพื้นหลังที่ซับซ้อน เช่น รอยเชื่อมและเงา ซึ่งไม่ใช่ตำหนิ แล้วตรวจจับเฉพาะตำหนิจริง จึงลดการตรวจจับเกิน (overdetection) ได้มาก self-learning AI จะเลือกภาพที่เหมาะสมที่สุดมาเรียนรู้และสร้าง AI model ให้เองอัตโนมัติ การตั้งค่าจึงมีเพียง 3 ขั้นตอน: เตรียมภาพ ทำเครื่องหมายตำหนิ (annotation) และกดปุ่ม [Start learning] ภาพตัวอย่างชุดเดิมจะให้ผลการเรียนรู้เหมือนเดิมทุกครั้ง การประมวลผลด้วย AI ใช้ร่วมกับการประมวลผลแบบ rule-based ใน inspection flow แบบ flow chart เดียวกันได้ เช่น วัดพื้นที่ของตำหนิที่ AI แยกออกมาเพื่อตัดสิน OK/NG เป็นตัวเลข การใช้งานทำได้โดยเพิ่ม license ของ AI Defect Inspection (FH-UMLIC-08 แบบ perpetual license) ลงใน FH controller เช่น FH-5552 ซึ่งต่อกล้องได้ 2, 4 หรือ 8 ตัวตามรุ่น",
+  "key_specs": [
+    {
+      "value": "AI Defect Inspection (self-learning AI)",
+      "label_en": "AI function",
+      "label_th": "ฟังก์ชัน AI"
+    },
+    {
+      "value": "FH-UMLIC-08, perpetual license",
+      "label_en": "License",
+      "label_th": "License"
+    },
+    {
+      "value": "FH-5552 Series (Intel Core i7, 8 cores)",
+      "label_en": "Controller",
+      "label_th": "Controller"
+    },
+    {
+      "value": "2, 4 or 8 (FH-5552 / FH-5552-10 / FH-5552-20)",
+      "label_en": "Connectable cameras",
+      "label_th": "จำนวนกล้องที่ต่อได้"
+    },
+    {
+      "value": "32 GB RAM, 128 GB ROM",
+      "label_en": "Memory, storage",
+      "label_th": "หน่วยความจำ"
+    },
+    {
+      "value": "EtherNet/IP, PROFINET, EtherCAT, Non-procedure (TCP/UDP)",
+      "label_en": "Communication",
+      "label_th": "การสื่อสาร"
+    },
+    {
+      "value": "20.4 to 26.4 VDC",
+      "label_en": "Power-supply voltage",
+      "label_th": "แรงดันไฟเลี้ยง"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "brain",
+      "title_en": "Self-learning AI",
+      "title_th": "AI เรียนรู้เอง",
+      "body_en": "Selects learning images and builds the model automatically",
+      "body_th": "เลือกภาพเรียนรู้และสร้าง model ให้เองอัตโนมัติ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "filter",
+      "title_en": "Less overdetection",
+      "title_th": "ลด overdetection",
+      "body_en": "Ignores shape, color, gloss and background variations",
+      "body_th": "ไม่สนใจความต่างของรูปร่าง สี ความเงา และพื้นหลัง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "checklist",
+      "title_en": "Three-step setup",
+      "title_th": "ตั้งค่า 3 ขั้นตอน",
+      "body_en": "Prepare images, mark defects, then start learning",
+      "body_th": "เตรียมภาพ ทำเครื่องหมายตำหนิ แล้วเริ่มเรียนรู้",
+      "note_en": "Setting time varies with learning conditions",
+      "note_th": "เวลาตั้งค่าขึ้นกับเงื่อนไขการเรียนรู้",
+      "image": ""
+    },
+    {
+      "icon": "repeat",
+      "title_en": "Reproducible learning",
+      "title_th": "ผลเรียนรู้ซ้ำได้",
+      "body_en": "Same sample images always give the same result",
+      "body_th": "ภาพตัวอย่างชุดเดิมให้ผลเหมือนเดิมทุกครั้ง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "git-merge",
+      "title_en": "AI plus rules",
+      "title_th": "AI ร่วมกับ rule-based",
+      "body_en": "Mix AI and rule-based tools in one inspection flow",
+      "body_th": "ใช้ AI และเครื่องมือ rule-based ใน flow เดียวกัน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "chart-bar",
+      "title_en": "Quantitative judgment",
+      "title_th": "ตัดสินเป็นตัวเลข",
+      "body_en": "Measures extracted defect area for explainable OK/NG",
+      "body_th": "วัดพื้นที่ตำหนิที่แยกได้ เพื่ออธิบายผล OK/NG",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "certificate",
+      "title_en": "Perpetual license",
+      "title_th": "Perpetual license",
+      "body_en": "Add FH-UMLIC-08 to an FH controller, no renewals",
+      "body_th": "เพิ่ม FH-UMLIC-08 ลงใน FH controller ไม่ต้องต่ออายุ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "camera",
+      "title_en": "Multi-camera input",
+      "title_th": "ต่อกล้องได้หลายตัว",
+      "body_en": "Connect 2, 4 or 8 cameras per controller",
+      "body_th": "ต่อกล้องได้ 2, 4 หรือ 8 ตัวต่อ controller",
+      "note_en": "Depends on controller model: FH-5552, FH-5552-10, FH-5552-20",
+      "note_th": "ขึ้นกับรุ่น controller: FH-5552, FH-5552-10, FH-5552-20",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "AI Defect Inspection",
+      "title_th": "AI Defect Inspection",
+      "rows": [
+        {
+          "value": "New AI defect detection algorithm and self-learning AI",
+          "label_en": "AI function",
+          "label_th": "ฟังก์ชัน AI"
+        },
+        {
+          "value": "FH-UMLIC-08 (Licence for AI Defect Inspection)",
+          "label_en": "License model",
+          "label_th": "รุ่น license"
+        },
+        {
+          "value": "Perpetual license (no annual budgeting or contract renewals)",
+          "label_en": "License type",
+          "label_th": "ประเภท license"
+        },
+        {
+          "value": "Added to an FH controller (FH Vision Sensor Controller FH-5552)",
+          "label_en": "Platform",
+          "label_th": "แพลตฟอร์ม"
+        },
+        {
+          "value": "STEP 1: Prepare images (non-defective / defective); STEP 2: Annotation; STEP 3: Learning ([Start learning])",
+          "label_en": "Configuration",
+          "label_th": "การตั้งค่า"
+        },
+        {
+          "value": "100% (always the same results for the same dataset)",
+          "label_en": "Learning reproducibility",
+          "label_th": "ความสามารถในการทำซ้ำของผลเรียนรู้"
+        },
+        {
+          "value": "AI and rule-based processing in the same flow chart inspection flow",
+          "label_en": "Inspection flow",
+          "label_th": "Inspection flow"
+        }
+      ]
+    },
+    {
+      "title_en": "Controller (FH-5552 Series)",
+      "title_th": "Controller (FH-5552 Series)",
+      "rows": [
+        {
+          "value": "FH-5552 (2 cameras), FH-5552-10 (4 cameras), FH-5552-20 (8 cameras); NPN/PNP",
+          "label_en": "Models",
+          "label_th": "รุ่น"
+        },
+        {
+          "value": "Intel Core i7 processor, 8 cores (new generation)",
+          "label_en": "CPU",
+          "label_th": "CPU"
+        },
+        {
+          "value": "32 GB RAM, 128 GB ROM",
+          "label_en": "Memory, storage",
+          "label_th": "หน่วยความจำ"
+        },
+        {
+          "value": "All FH-S series and FZ-S series cameras; OMRON I/F",
+          "label_en": "Supported cameras",
+          "label_th": "กล้องที่รองรับ"
+        },
+        {
+          "value": "Standard, Double Speed Multi-input, Non-stop adjustment mode, Multi-line random-trigger mode (max. 8 lines); parallel processing",
+          "label_en": "Operation modes",
+          "label_th": "โหมดการทำงาน"
+        },
+        {
+          "value": "128",
+          "label_en": "Number of scenes",
+          "label_th": "จำนวน scene"
+        },
+        {
+          "value": "AI Scratch Detect Filter (requires FH-UMAI1), AI FineMatching",
+          "label_en": "Other AI functions",
+          "label_th": "ฟังก์ชัน AI อื่น"
+        },
+        {
+          "value": "Flow editing; USB mouse, touch panel (FH-MT12)",
+          "label_en": "Setup and operation",
+          "label_th": "การตั้งค่าและการใช้งาน"
+        },
+        {
+          "value": "Japanese, English, Simplified Chinese, Traditional Chinese, Korean, German, French, Spanish, Italian, Vietnamese, Polish",
+          "label_en": "Language",
+          "label_th": "ภาษา"
+        }
+      ]
+    },
+    {
+      "title_en": "Interface",
+      "title_th": "อินเทอร์เฟซ",
+      "rows": [
+        {
+          "value": "1000BASE-T × 2; Non-procedure (TCP/UDP)",
+          "label_en": "Ethernet",
+          "label_th": "Ethernet"
+        },
+        {
+          "value": "Yes (Target/Ethernet port)",
+          "label_en": "EtherNet/IP",
+          "label_th": "EtherNet/IP"
+        },
+        {
+          "value": "Yes (Slave/Ethernet port), Conformance class A",
+          "label_en": "PROFINET",
+          "label_th": "PROFINET"
+        },
+        {
+          "value": "Yes (slave)",
+          "label_en": "EtherCAT",
+          "label_th": "EtherCAT"
+        },
+        {
+          "value": "RS-232C × 1",
+          "label_en": "Serial communication",
+          "label_th": "การสื่อสารแบบ Serial"
+        },
+        {
+          "value": "NPN/PNP (common); 12 inputs/31 outputs to 19 inputs/34 outputs depending on operation mode",
+          "label_en": "Parallel I/O",
+          "label_th": "Parallel I/O"
+        },
+        {
+          "value": "RS-422A line driver level, phase A/B/Z 1 MHz, input voltage 5 V ±5%",
+          "label_en": "Encoder interface",
+          "label_th": "อินเทอร์เฟซ Encoder"
+        },
+        {
+          "value": "DVI-I output (Analog RGB & DVI-D single link) × 1",
+          "label_en": "Monitor interface",
+          "label_th": "อินเทอร์เฟซจอภาพ"
+        },
+        {
+          "value": "USB3.0 host × 2, USB2.0 host × 4 (bus power 5 V/0.5 A per port)",
+          "label_en": "USB I/F",
+          "label_th": "USB I/F"
+        },
+        {
+          "value": "SDHC × 1",
+          "label_en": "SD card I/F",
+          "label_th": "ช่องการ์ด SD"
+        }
+      ]
+    },
+    {
+      "title_en": "Electrical and mechanical",
+      "title_th": "ไฟฟ้าและโครงสร้าง",
+      "rows": [
+        {
+          "value": "20.4 to 26.4 VDC",
+          "label_en": "Power-supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "FH-5552: 4.5 A max.; FH-5552-10: 5.5 A max.; FH-5552-20: 7.3 A max. (5.6 / 7.7 / 12.2 A max. with specified cameras or lighting controllers)",
+          "label_en": "Current consumption",
+          "label_th": "กระแสไฟสิ้นเปลือง"
+        },
+        {
+          "value": "Yes",
+          "label_en": "Built-in fan",
+          "label_th": "พัดลมในตัว"
+        },
+        {
+          "value": "Type D grounding (100 Ω or less grounding resistance)",
+          "label_en": "Grounding",
+          "label_th": "การต่อสายดิน"
+        },
+        {
+          "value": "190 × 115 × 182.5 mm (height includes the feet)",
+          "label_en": "Dimensions",
+          "label_th": "ขนาด"
+        },
+        {
+          "value": "FH-5552: Approx. 3.4 kg; FH-5552-10/-20: Approx. 3.6 kg",
+          "label_en": "Weight",
+          "label_th": "น้ำหนัก"
+        },
+        {
+          "value": "IEC60529 IP20",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "Cover: zinc-plated steel plate; Side plate: aluminum (A6063)",
+          "label_en": "Case material",
+          "label_th": "วัสดุตัวเครื่อง"
+        }
+      ]
+    },
+    {
+      "title_en": "Environment",
+      "title_th": "สภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "Operating: 0 to +45 °C; Storage: -20 to +65 °C (with no icing or condensation)",
+          "label_en": "Ambient temperature range",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "Operating and storage: 35 to 85 %RH (with no condensation)",
+          "label_en": "Ambient humidity range",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "No corrosive gases",
+          "label_en": "Ambient atmosphere",
+          "label_th": "บรรยากาศแวดล้อม"
+        },
+        {
+          "value": "10 to 150 Hz, half amplitude 0.1 mm, 15 m/s², sweep time 8 min/count, 10 sweeps, 3 directions",
+          "label_en": "Vibration tolerance",
+          "label_th": "ทนการสั่นสะเทือน"
+        },
+        {
+          "value": "150 m/s², up/down, front/behind, left/right",
+          "label_en": "Shock resistance",
+          "label_th": "ทนแรงกระแทก"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Automotive parts, electronic components, foods and pharmaceuticals",
+  "applications_th": "ชิ้นส่วนยานยนต์ ชิ้นส่วนอิเล็กทรอนิกส์ อาหารและยา",
+  "application_items": [
+    { "image": "", "title_en": "Inspection for coil winding defects", "title_th": "ตรวจตำหนิการพันขดลวด" },
+    { "image": "", "title_en": "Inspection for welding spatter on stators", "title_th": "ตรวจสะเก็ดงานเชื่อมบน stator" },
+    { "image": "", "title_en": "Inspection of stator powder coating", "title_th": "ตรวจการเคลือบผงบน stator" },
+    { "image": "", "title_en": "Inspection for scratches on motor cores", "title_th": "ตรวจรอยขีดข่วนบนแกนมอเตอร์" },
+    { "image": "", "title_en": "Inspection for scratches/dents on cylindrical batteries", "title_th": "ตรวจรอยขีดข่วน/รอยบุบบนแบตเตอรี่ทรงกระบอก" },
+    { "image": "", "title_en": "Inspection of laminated battery tab welding", "title_th": "ตรวจการเชื่อม tab ของแบตเตอรี่แบบ laminated" },
+    { "image": "", "title_en": "Inspection for scratches/dents on condensers", "title_th": "ตรวจรอยขีดข่วน/รอยบุบบน condenser" },
+    { "image": "", "title_en": "Inspection for solder splatter on PCBs", "title_th": "ตรวจสะเก็ดตะกั่วบน PCB" },
+    { "image": "", "title_en": "Inspection for soldering defects", "title_th": "ตรวจตำหนิการบัดกรี" },
+    { "image": "", "title_en": "Inspection for contaminants after wire bonding", "title_th": "ตรวจสิ่งปนเปื้อนหลัง wire bonding" },
+    { "image": "", "title_en": "Inspection for package sealing defects", "title_th": "ตรวจตำหนิการซีลบรรจุภัณฑ์" },
+    { "image": "", "title_en": "Inspection for chips on glass bottle finishes", "title_th": "ตรวจรอยบิ่นที่ปากขวดแก้ว" },
+    { "image": "", "title_en": "Inspection for burns/chips on biscuits", "title_th": "ตรวจรอยไหม้/รอยบิ่นบนบิสกิต" },
+    { "image": "", "title_en": "Inspection for scratches on vial caps", "title_th": "ตรวจรอยขีดข่วนบนฝา vial" }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/brochure/en/q363_vision_system_fh_series_ai_defect_inspection_brochure_en.pdf",
+  "model_prefixes": "",
+  "sources": [
+    {
+      "label": "Vision System FH Series AI Defect Inspection Brochure (Q363-E1-01)",
+      "url": "https://files.omron.eu/downloads/latest/brochure/en/q363_vision_system_fh_series_ai_defect_inspection_brochure_en.pdf"
+    },
+    {
+      "label": "FH Series Product Brochure (FH-5552 ratings and specifications)",
+      "url": "https://assets.omron.com/asset/2b1ff9c7-ba7a-4507-a78c-fe2b5dfc8ec9/FH-Series-Product-Brochure.pdf"
+    }
+  ],
+  "is_new": true,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      {
+        "file": "q363_vision_system_fh_series_ai_defect_inspection_brochure_en.pdf",
+        "revision": "Cat. No. Q363-E1-01 0325 (0325), (c) OMRON Corporation 2025",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/q363_vision_system_fh_series_ai_defect_inspection_brochure_en.pdf",
+        "pages_used": "1-11"
+      },
+      {
+        "file": "FH-Series-Product-Brochure.pdf",
+        "revision": "(c) 2024 OMRON, no Cat. No. printed",
+        "url": "https://assets.omron.com/asset/2b1ff9c7-ba7a-4507-a78c-fe2b5dfc8ec9/FH-Series-Product-Brochure.pdf",
+        "pages_used": "20 (ordering), 31-32 (controller ratings)"
+      },
+      {
+        "file": "FH-Series-Datasheet.pdf (checked, not used: older lineup FH-5550, FH-UMAI1, no AI Defect Inspection)",
+        "revision": "",
+        "url": "https://assets.omron.com/m/7f976b753dc58298/original/FH-Series-Datasheet.pdf",
+        "pages_used": ""
+      }
+    ],
+    "name_note": "Omron names the feature 'Vision System FH Series AI Defect Inspection' (Q363); name set to 'FH Series AI Defect Inspection', slug fh-ai.",
+    "discontinued": "No discontinuation stated for FH-5552 or FH-UMLIC-08 in the documents used. Search result snippets (ia.omron.com, not downloaded) mention older FH-5x52/-5x51/-2052/-2051/-L551 models being discontinued with FH-5x53 replacements; main agent should check whether FH-5552 is affected.",
+    "doc_conflicts": [
+      "Q363 shows only the FH-5552 controller with the AI license and refers to catalog Q197 for controller specs; Q197 (latest) could not be downloaded, so controller specs come from the 2024 FH Series Product Brochure, which predates AI Defect Inspection and does not mention FH-UMLIC-08.",
+      "Product brochure ordering table text extraction is jumbled; cameras per model (2/4/8) taken from the ratings table on p.31, which is clear."
+    ],
+    "empty_fields": [
+      "model_prefixes (main agent decides; FH-5552 controllers are shared with the standard FH series, license model is FH-UMLIC-08)",
+      "highlights[].image / application_items[].image",
+      "Q363 gives no list of compatible controller models or minimum software version for FH-UMLIC-08"
+    ],
+    "inferred": [
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from Q363 p.2-9 and FH brochure p.31."
+      },
+      {
+        "field": "highlights",
+        "text": "All bodies and titles",
+        "why": "Condensed from Q363 marketing text (p.4-9) and FH brochure ratings (p.31)."
+      },
+      {
+        "field": "key_specs / spec_groups controller rows",
+        "text": "Controller = FH-5552 Series, 2/4/8 cameras, 32 GB RAM, interfaces, electrical and environment rows",
+        "why": "Q363 p.8 only pictures 'FH Vision Sensor Controller FH-5552'; specs of that controller taken from the separate FH Series Product Brochure. Whether FH-UMLIC-08 also runs on other FH controllers is not stated."
+      },
+      {
+        "field": "spec_groups 'Parallel I/O'",
+        "text": "12 inputs/31 outputs to 19 inputs/34 outputs depending on operation mode",
+        "why": "Condensed from four I/O configurations listed by line count/operation mode."
+      },
+      {
+        "field": "applications_en / applications_th",
+        "text": "Automotive parts, electronic components, foods and pharmaceuticals",
+        "why": "Built from the category headings on Q363 p.10-11."
+      },
+      {
+        "field": "symbols lost in PDF text extraction",
+        "text": "×, °C, Ω, ±, ²",
+        "why": "pdftotext dropped these characters; restored by editor."
+      },
+      {
+        "field": "is_new",
+        "text": "true",
+        "why": "Set per task; Q363 (2025) calls it a 'New AI feature'."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "fh_q197-e1_31_2.pdf (FH Series catalog Q197, latest; 403 for scripts)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/fh_q197-e1_31_2.pdf"
+      },
+      {
+        "file": "ia.omron.com FH family pages (lineup/specification; 403 for scripts)",
+        "url": "https://www.ia.omron.com/products/family/3210/lineup.html"
+      }
+    ]
+  }
+}

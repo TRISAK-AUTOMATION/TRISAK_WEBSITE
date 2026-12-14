@@ -29,46 +29,84 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "One drive for all motor types",
-      "title_th": "อินเวอร์เตอร์ตัวเดียวสำหรับมอเตอร์ทุกแบบ",
-      "body_en": "GA700 controls induction motors, interior and surface permanent magnet motors and synchronous reluctance motors. EZ Vector control runs these motors without comprehensive tuning, and closed loop control reaches a speed control range of 1:1500. Zero speed control is possible without an encoder.",
-      "body_th": "GA700 ควบคุมได้ทั้งมอเตอร์เหนี่ยวนำ มอเตอร์แม่เหล็กถาวรแบบ IPM และ SPM และมอเตอร์ synchronous reluctance การควบคุมแบบ EZ Vector ขับมอเตอร์เหล่านี้ได้โดยไม่ต้อง tuning อย่างละเอียด การควบคุมแบบ closed loop ให้ช่วงควบคุมความเร็ว 1:1500 และควบคุมที่ความเร็วศูนย์ได้โดยไม่ต้องใช้ encoder"
+      "icon": "circuit-motor",
+      "title_en": "All motor types",
+      "title_th": "รองรับมอเตอร์ทุกประเภท",
+      "body_en": "Induction, PM and synchronous reluctance motors on one drive",
+      "body_th": "มอเตอร์ induction, PM และ synchronous reluctance ในไดรฟ์เดียว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Integrated functional safety",
-      "title_th": "มีความปลอดภัยเชิงฟังก์ชันในตัว",
-      "body_en": "A built-in dual-channel Safe Torque Off circuit with EDM output meets SIL3 and PL e (IEC 61800-5-2, IEC 61508, ISO 13849-1) and is TÜV Süd certified. It replaces mechanical emergency relays and reduces the number of parts.",
-      "body_th": "มีวงจร Safe Torque Off แบบ 2 ช่องพร้อมเอาต์พุต EDM ในตัว ผ่านมาตรฐาน SIL3 และ PL e (IEC 61800-5-2, IEC 61508, ISO 13849-1) และได้รับการรับรองจาก TÜV Süd ใช้แทนรีเลย์หยุดฉุกเฉินแบบกลไก และลดจำนวนอุปกรณ์ในระบบ"
+      "icon": "wand",
+      "title_en": "EZ Vector control",
+      "title_th": "EZ Vector control",
+      "body_en": "Runs these motors without comprehensive tuning",
+      "body_th": "ขับมอเตอร์เหล่านี้ได้โดยไม่ต้องจูนละเอียด",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Effortless network integration",
-      "title_th": "เชื่อมต่อเครือข่ายได้ง่าย",
-      "body_en": "MEMOBUS/Modbus RS-485 up to 115.2 kbit/s is built in, and option cards support all major fieldbus and Ethernet networks. Up to five drives can be connected through one fieldbus option card, and the embedded 24 VDC control power input keeps communication running during main power loss.",
-      "body_th": "มี MEMOBUS/Modbus RS-485 ความเร็วสูงสุด 115.2 kbit/s ในตัว และรองรับ fieldbus และเครือข่าย Ethernet หลักทุกแบบด้วยการ์ดเสริม เชื่อมอินเวอร์เตอร์ได้สูงสุด 5 ตัวผ่านการ์ด fieldbus ใบเดียว และอินพุตไฟเลี้ยงควบคุม 24 VDC ในตัวช่วยให้สื่อสารได้ต่อเนื่องแม้ไฟหลักดับ"
+      "icon": "gauge",
+      "title_en": "Speed control",
+      "title_th": "ควบคุมความเร็ว",
+      "body_en": "1:1500 in closed loop, zero speed without encoder",
+      "body_th": "1:1500 ใน closed loop และ zero speed โดยไม่ใช้ encoder",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Quick and easy setup",
-      "title_th": "ตั้งค่าได้รวดเร็วและง่าย",
-      "body_en": "The LCD keypad has start-up wizards, a copy function for up to 4 parameter sets, a real-time clock and data logging to a micro SD card. The drive can be programmed through USB without main power, and DriveWizard Mobile lets users set up and monitor the drive from a smartphone or tablet.",
-      "body_th": "คีย์แพด LCD มี start-up wizard ฟังก์ชันคัดลอกค่าพารามิเตอร์ได้สูงสุด 4 ชุด นาฬิกาเวลาจริง และบันทึกข้อมูลลงการ์ด micro SD ตั้งโปรแกรมผ่าน USB ได้โดยไม่ต้องจ่ายไฟหลัก และใช้ DriveWizard Mobile ตั้งค่าและมอนิเตอร์อินเวอร์เตอร์จากสมาร์ทโฟนหรือแท็บเล็ตได้"
+      "icon": "shield-check",
+      "title_en": "Safe Torque Off",
+      "title_th": "Safe Torque Off",
+      "body_en": "Meets SIL3 and PL e, TÜV Süd certified",
+      "body_th": "ผ่าน SIL3 และ PL e รับรองโดย TÜV Süd",
+      "note_en": "Dual-channel with EDM output",
+      "note_th": "แบบ 2 ช่องพร้อมเอาต์พุต EDM",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "DriveWizard and DriveWorksEZ",
-      "title_th": "DriveWizard และ DriveWorksEZ",
-      "body_en": "DriveWizard manages parameters, monitors in real time and has a 6-channel scope function. DriveWorksEZ offers drag-and-drop programming with more than 300 function blocks, so custom functions can be added without an external PLC.",
-      "body_th": "DriveWizard ใช้จัดการพารามิเตอร์ มอนิเตอร์แบบเวลาจริง และมีฟังก์ชัน scope 6 ช่อง ส่วน DriveWorksEZ ให้เขียนโปรแกรมแบบลากวางด้วยบล็อกฟังก์ชันมากกว่า 300 แบบ เพิ่มฟังก์ชันเฉพาะงานได้โดยไม่ต้องใช้ PLC ภายนอก"
+      "icon": "network",
+      "title_en": "Network integration",
+      "title_th": "เชื่อมต่อเครือข่าย",
+      "body_en": "MEMOBUS/Modbus RS-485 built in, plus fieldbus option cards",
+      "body_th": "มี MEMOBUS/Modbus RS-485 ในตัว และการ์ด fieldbus เสริม",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Flexible and reliable package",
-      "title_th": "ติดตั้งยืดหยุ่นและเชื่อถือได้",
-      "body_en": "Coated boards are standard, an EMC filter and a DC reactor (22 kW HD and above) are built in, and a braking transistor is built in on smaller models. The drive supports side-by-side and horizontal mounting, an optional NEMA Type 1 kit and an IP55/NEMA Type 12 external heatsink, with up to 50% smaller footprint than previous drives.",
-      "body_th": "มีแผงวงจรเคลือบป้องกันเป็นมาตรฐาน มี EMC filter และ DC reactor (ตั้งแต่ 22 kW HD ขึ้นไป) ในตัว และมีทรานซิสเตอร์เบรกในตัวสำหรับรุ่นเล็ก ติดตั้งชิดกันและติดตั้งแนวนอนได้ มีชุด NEMA Type 1 เสริม และแบบฮีตซิงก์ภายนอก IP55/NEMA Type 12 ขนาดพื้นที่ติดตั้งเล็กลงสูงสุด 50% เมื่อเทียบกับรุ่นก่อน"
+      "icon": "settings",
+      "title_en": "Quick setup",
+      "title_th": "ตั้งค่ารวดเร็ว",
+      "body_en": "Start-up wizards, USB programming and DriveWizard Mobile",
+      "body_th": "Start-up wizard, โปรแกรมผ่าน USB และ DriveWizard Mobile",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "puzzle",
+      "title_en": "DriveWorksEZ",
+      "title_th": "DriveWorksEZ",
+      "body_en": "Drag-and-drop custom functions without an external PLC",
+      "body_th": "สร้างฟังก์ชันเองแบบลากวาง ไม่ต้องใช้ PLC ภายนอก",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "box",
+      "title_en": "Compact package",
+      "title_th": "แพ็กเกจกะทัดรัด",
+      "body_en": "Built-in EMC filter, coated boards, up to 50% smaller",
+      "body_th": "มี EMC filter ในตัว บอร์ดเคลือบ เล็กลงสูงสุด 50%",
+      "note_en": "Footprint compared with previous drives",
+      "note_th": "พื้นที่ติดตั้งเทียบกับไดรฟ์รุ่นก่อน",
+      "image": ""
     }
   ],
   "spec_groups": [

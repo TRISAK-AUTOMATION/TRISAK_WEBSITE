@@ -13,25 +13,84 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Logic and motion integrated in one CPU",
-      "title_th": "รวม logic และ motion ไว้ใน CPU เดียว",
-      "body_en": "The PLC and Motion Engines synchronize all EtherCAT devices for fast and accurate control. Up to 64 axes (NJ501), with linear and circular interpolation, electronic gear and cam synchronization, and PLCopen Function Blocks for Motion Control.",
-      "body_th": "PLC Engine และ Motion Engine ทำงานประสานอุปกรณ์ EtherCAT ทั้งหมด ให้การควบคุมที่รวดเร็วและแม่นยำ ควบคุมได้สูงสุด 64 แกน (NJ501) รองรับ linear/circular interpolation, electronic gear และ cam synchronization และ PLCopen Function Block สำหรับ motion control"
+      "icon": "cpu",
+      "title_en": "Logic and motion",
+      "title_th": "Logic และ motion",
+      "body_en": "One CPU synchronizes all EtherCAT devices",
+      "body_th": "CPU เดียวซิงค์อุปกรณ์ EtherCAT ทั้งหมด",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Built-in EtherCAT, EtherNet/IP and OPC UA",
-      "title_th": "EtherCAT, EtherNet/IP และ OPC UA ในตัว",
-      "body_en": "The built-in EtherCAT port connects up to 192 slaves (NJ501/NJ301). The built-in EtherNet/IP port provides tag data links, CIP message service and socket services, and the NJ501-1□00 has an OPC UA server as a standard feature.",
-      "body_th": "พอร์ต EtherCAT ในตัวต่อ slave ได้สูงสุด 192 ตัว (NJ501/NJ301) พอร์ต EtherNet/IP ในตัวรองรับ tag data link, CIP message และ socket service และรุ่น NJ501-1□00 มี OPC UA server เป็นฟังก์ชันมาตรฐาน"
+      "icon": "circuit-motor",
+      "title_en": "Multi-axis motion",
+      "title_th": "Motion หลายแกน",
+      "body_en": "Interpolation, gear and cam with PLCopen Function Blocks",
+      "body_th": "Interpolation, gear และ cam ด้วย PLCopen Function Block",
+      "note_en": "Up to 64 axes on NJ501",
+      "note_th": "สูงสุด 64 แกนบน NJ501",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Special CPU Units for database, SECS/GEM, robotics and CNC",
-      "title_th": "CPU รุ่นพิเศษสำหรับฐานข้อมูล, SECS/GEM, หุ่นยนต์ และ CNC",
-      "body_en": "Database Connection CPU Units connect directly to SQL databases with no special unit, software or middleware. The NJ501-1340 has built-in SECS/GEM communications for the semiconductor industry. NJ501-4□□0 controls parallel link, cartesian and serial link robots, NJ501-R□□0 integrates OMRON robots with V+, and NJ501-5300 combines motion control and numerical control with G-code.",
-      "body_th": "Database Connection CPU Unit เชื่อมต่อฐานข้อมูล SQL ได้โดยตรงโดยไม่ต้องใช้ยูนิตพิเศษ ซอฟต์แวร์ หรือ middleware รุ่น NJ501-1340 มีฟังก์ชันสื่อสาร SECS/GEM ในตัวสำหรับอุตสาหกรรมเซมิคอนดักเตอร์ รุ่น NJ501-4□□0 ควบคุมหุ่นยนต์ parallel link, cartesian และ serial link รุ่น NJ501-R□□0 รวมการควบคุมหุ่นยนต์ OMRON ด้วย V+ และรุ่น NJ501-5300 รวม motion control กับ numerical control ที่รองรับ G-code"
+      "icon": "topology-star-3",
+      "title_en": "EtherCAT port",
+      "title_th": "พอร์ต EtherCAT",
+      "body_en": "Connects up to 192 slaves",
+      "body_th": "ต่อ slave ได้สูงสุด 192 ตัว",
+      "note_en": "NJ501 and NJ301",
+      "note_th": "NJ501 และ NJ301",
+      "image": ""
+    },
+    {
+      "icon": "network",
+      "title_en": "EtherNet/IP port",
+      "title_th": "พอร์ต EtherNet/IP",
+      "body_en": "Tag data links, CIP messages and socket services",
+      "body_th": "Tag data link, CIP message และ socket service",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "server",
+      "title_en": "OPC UA server",
+      "title_th": "OPC UA server",
+      "body_en": "Included as a standard feature",
+      "body_th": "มาเป็นฟีเจอร์มาตรฐาน",
+      "note_en": "NJ501-1□00 only",
+      "note_th": "เฉพาะ NJ501-1□00",
+      "image": ""
+    },
+    {
+      "icon": "database",
+      "title_en": "Database connection",
+      "title_th": "เชื่อมต่อฐานข้อมูล",
+      "body_en": "Direct SQL access without extra units or middleware",
+      "body_th": "เข้าถึง SQL โดยตรง ไม่ต้องใช้ยูนิตหรือ middleware เพิ่ม",
+      "note_en": "Database Connection CPU Units",
+      "note_th": "Database Connection CPU Unit",
+      "image": ""
+    },
+    {
+      "icon": "building-factory",
+      "title_en": "SECS/GEM",
+      "title_th": "SECS/GEM",
+      "body_en": "Built-in communications for the semiconductor industry",
+      "body_th": "การสื่อสารในตัวสำหรับอุตสาหกรรมเซมิคอนดักเตอร์",
+      "note_en": "NJ501-1340 only",
+      "note_th": "เฉพาะ NJ501-1340",
+      "image": ""
+    },
+    {
+      "icon": "robot",
+      "title_en": "Robotics and CNC",
+      "title_th": "Robotics และ CNC",
+      "body_en": "Robot control, OMRON robot integration and G-code",
+      "body_th": "ควบคุมหุ่นยนต์ รวมหุ่นยนต์ OMRON และ G-code",
+      "note_en": "Robotics, Robot Integrated and NC Integrated CPU Units",
+      "note_th": "Robotics, Robot Integrated และ NC Integrated CPU Unit",
+      "image": ""
     }
   ],
   "spec_groups": [

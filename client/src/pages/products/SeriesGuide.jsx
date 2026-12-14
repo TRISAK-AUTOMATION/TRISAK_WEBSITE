@@ -4,9 +4,11 @@ import { api } from "../../api/client.js";
 import Breadcrumb from "../../components/Breadcrumb.jsx";
 import Reveal from "../../components/Reveal.jsx";
 import { SeriesVisual } from "../../components/SeriesCard.jsx";
+import GuideHighlights from "../../components/GuideHighlights.jsx";
+import { GuideApps, GuideFigures, GuideSources, GuideSpecs } from "../../components/GuideSections.jsx";
 import SeriesRow from "../../components/SeriesRow.jsx";
 import { useLanguage } from "../../i18n/LanguageContext.jsx";
-import { fill, seriesHref, tk, tx, typeHref } from "../../utils/guide.js";
+import { fill, seriesHref, tx, typeHref } from "../../utils/guide.js";
 
 /**
  * One series in the products guide: overview, key figures, highlights with
@@ -57,9 +59,6 @@ export default function SeriesGuide() {
   const type = lang === "th" ? s.type_name_th || s.type_name : s.type_name;
   const description = tx(s, "description", lang);
   const applications = s.application_items || [];
-  const highlights = s.highlights || [];
-  const pictured = highlights.filter((h) => h.image);
-  const textOnly = highlights.filter((h) => !h.image);
   const groups = s.spec_groups || [];
   const keySpecs = s.key_specs || [];
   // the contact form pre-selects "Products" and starts the message with the series
@@ -111,21 +110,7 @@ export default function SeriesGuide() {
         </div>
       </section>
 
-      {keySpecs.length > 0 && (
-        <section className="guide-figures" aria-label={t("guide.keySpecs")}>
-          <div className="container">
-            <dl className="guide-figures__list" style={{ "--n": Math.min(keySpecs.length, 4) }}>
-              {keySpecs.map((k, i) => (
-                <Reveal key={i} className="guide-figures__item" style={{ transitionDelay: `${i * 60}ms` }}>
-                  {/* label first for valid <dl>; CSS shows the figure on top */}
-                  <dt>{tk(k, "label", lang)}</dt>
-                  <dd>{k.value}</dd>
-                </Reveal>
-              ))}
-            </dl>
-          </div>
-        </section>
-      )}
+      <GuideFigures keySpecs={keySpecs} />
 
       {description && (
         <section className="guide-about">
@@ -139,107 +124,13 @@ export default function SeriesGuide() {
         </section>
       )}
 
-      {highlights.length > 0 && (
-        <section className="guide-highlights" aria-labelledby="guide-highlights-title">
-          <div className="container">
-            <h2 className="guide-section-title" id="guide-highlights-title">
-              {t("guide.highlights")}
-            </h2>
-            {pictured.map((h, i) => (
-              <Reveal className={`guide-feature${i % 2 ? " is-flipped" : ""}`} key={`p${i}`}>
-                <div className="guide-feature__media">
-                  <img src={h.image} alt="" loading="lazy" decoding="async" />
-                </div>
-                <div className="guide-feature__text">
-                  <span className="guide-feature__index">{String(i + 1).padStart(2, "0")}</span>
-                  <h3>{tk(h, "title", lang)}</h3>
-                  {tk(h, "body", lang) && <p>{tk(h, "body", lang)}</p>}
-                </div>
-              </Reveal>
-            ))}
-            {textOnly.length > 0 && (
-              <div className="guide-points">
-                {textOnly.map((h, i) => (
-                  <Reveal className="guide-point" key={`t${i}`} style={{ transitionDelay: `${i * 60}ms` }}>
-                    <span className="guide-feature__index">{String(pictured.length + i + 1).padStart(2, "0")}</span>
-                    <h3>{tk(h, "title", lang)}</h3>
-                    {tk(h, "body", lang) && <p>{tk(h, "body", lang)}</p>}
-                  </Reveal>
-                ))}
-              </div>
-            )}
-          </div>
-        </section>
-      )}
+      <GuideHighlights highlights={s.highlights} />
 
-      {groups.length > 0 && (
-        <section className="guide-specs" aria-labelledby="guide-specs-title">
-          <div className="container">
-            <h2 className="guide-section-title" id="guide-specs-title">
-              {t("guide.specs")}
-            </h2>
-            <div className="guide-specs__groups">
-              {groups.map((g, i) => (
-                <div className="guide-specs__group" key={i}>
-                  {tk(g, "title", lang) && <h3>{tk(g, "title", lang)}</h3>}
-                  <table className="guide-specs__table">
-                    <tbody>
-                      {(g.rows || []).map((r, j) => (
-                        <tr key={j}>
-                          <th scope="row">{tk(r, "label", lang)}</th>
-                          <td>{r.value}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              ))}
-            </div>
-            <p className="guide-specs__note">{t("guide.modelsNote")}</p>
-          </div>
-        </section>
-      )}
+      <GuideSpecs groups={groups} note={t("guide.modelsNote")} />
 
-      {applications.length > 0 && (
-        <section className="guide-apps" aria-labelledby="guide-apps-title">
-          <div className="container">
-            <h2 className="guide-section-title" id="guide-apps-title">
-              {t("guide.applications")}
-            </h2>
-            <ul className="guide-apps__list">
-              {applications.map((a, i) => (
-                <Reveal as="li" className="guide-apps__item" key={i} style={{ transitionDelay: `${i * 60}ms` }}>
-                  <div className="guide-apps__media">
-                    {a.image && <img src={a.image} alt="" loading="lazy" decoding="async" />}
-                  </div>
-                  <h3>{tk(a, "title", lang)}</h3>
-                </Reveal>
-              ))}
-            </ul>
-          </div>
-        </section>
-      )}
+      <GuideApps items={applications} />
 
-      {s.sources?.length > 0 && (
-        <section className="guide-sources" aria-labelledby="guide-sources-title">
-          <div className="container">
-            <h2 className="guide-sources__title" id="guide-sources-title">
-              {t("guide.sources")}
-            </h2>
-            <ul className="guide-sources__list">
-              {s.sources.map((src, i) => (
-                <li key={i}>
-                  <a href={src.url} target="_blank" rel="noopener noreferrer">
-                    {src.label || src.url}
-                    <span aria-hidden="true"> ↗</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-            <p className="guide-sources__note">{t("guide.sourcesNote")}</p>
-          </div>
-        </section>
-      )}
+      <GuideSources sources={s.sources} />
 
       {s.related?.length > 0 && (
         <section className="guide-related" aria-labelledby="guide-related-title">
@@ -267,3 +158,4 @@ export default function SeriesGuide() {
     </>
   );
 }
+

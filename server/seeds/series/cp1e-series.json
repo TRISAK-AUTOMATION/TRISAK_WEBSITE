@@ -13,32 +13,74 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Basic and application models",
-      "title_th": "มีทั้งรุ่นพื้นฐานและรุ่นแอปพลิเคชัน",
-      "body_en": "E(S)-type CPU Units (2K steps, 2K words DM) for standard control; N/NA(S)-type CPU Units (8K steps, 8K words DM) for connections to Programmable Terminals, Inverters and Servo Drives.",
-      "body_th": "CPU แบบ E(S) (2K steps, DM 2K words) สำหรับงานควบคุมทั่วไป และแบบ N/NA(S) (8K steps, DM 8K words) สำหรับงานที่ต้องต่อกับจอ HMI อินเวอร์เตอร์ และเซอร์โวไดรฟ์"
+      "icon": "cpu",
+      "title_en": "Two CPU types",
+      "title_th": "CPU สองแบบ",
+      "body_en": "Basic or application models with 2K or 8K steps",
+      "body_th": "รุ่นพื้นฐานหรือรุ่นแอปพลิเคชัน 2K หรือ 8K steps",
+      "note_en": "E(S)-type 2K, N/NA(S)-type 8K",
+      "note_th": "แบบ E(S) 2K, แบบ N/NA(S) 8K",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Positioning and high-speed counting",
-      "title_th": "กำหนดตำแหน่งและนับความเร็วสูง",
-      "body_en": "N/NA(S)-type CPU Units with transistor outputs have two 100 kHz pulse outputs, plus incremental high-speed counters of 100 kHz × 2 and 10 kHz × 4.",
-      "body_th": "CPU แบบ N/NA(S) รุ่นเอาต์พุตทรานซิสเตอร์มีพัลส์เอาต์พุต 100 kHz 2 ช่อง และไฮสปีดเคาน์เตอร์แบบ incremental 100 kHz 2 ช่อง กับ 10 kHz 4 ช่อง"
+      "icon": "device-desktop",
+      "title_en": "Device connections",
+      "title_th": "เชื่อมต่ออุปกรณ์",
+      "body_en": "Links to Programmable Terminals, Inverters and Servo Drives",
+      "body_th": "เชื่อมต่อ Programmable Terminal, Inverter และ Servo Drive",
+      "note_en": "N/NA(S)-type CPU Units",
+      "note_th": "CPU แบบ N/NA(S)",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Serial PLC Links and Modbus-RTU Easy Master",
-      "title_th": "Serial PLC Link และ Modbus-RTU Easy Master",
-      "body_en": "Link up to 10 words per CPU Unit among up to 9 Units (1 Polling Unit and 8 Polled Units), and control inverters over RS-485 with the Modbus-RTU Easy Master function.",
-      "body_th": "เชื่อมข้อมูลได้สูงสุด 10 words ต่อ CPU ระหว่าง PLC สูงสุด 9 ตัว (Polling Unit 1 ตัว และ Polled Unit 8 ตัว) และสั่งงานอินเวอร์เตอร์ผ่าน RS-485 ด้วยฟังก์ชัน Modbus-RTU Easy Master"
+      "icon": "target",
+      "title_en": "Positioning",
+      "title_th": "งานกำหนดตำแหน่ง",
+      "body_en": "Two 100 kHz pulse outputs for position control",
+      "body_th": "พัลส์เอาต์พุต 100 kHz สองช่องสำหรับคุมตำแหน่ง",
+      "note_en": "N/NA(S)-type with transistor outputs",
+      "note_th": "แบบ N/NA(S) เอาต์พุตทรานซิสเตอร์",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Standard USB programming port",
-      "title_th": "พอร์ต USB มาตรฐานสำหรับเขียนโปรแกรม",
-      "body_en": "CP1E CPU Units use USB for the peripheral port, so computers connect with commercially available USB cables without conversion or special cables.",
-      "body_th": "CPU ของ CP1E ใช้พอร์ต USB เป็นพอร์ตต่อพ่วง ต่อคอมพิวเตอร์ด้วยสาย USB ทั่วไปได้เลย ไม่ต้องใช้สายแปลงหรือสายพิเศษ"
+      "icon": "stopwatch",
+      "title_en": "High-speed counters",
+      "title_th": "ตัวนับความเร็วสูง",
+      "body_en": "100 kHz × 2 and 10 kHz × 4 counters",
+      "body_th": "ตัวนับ 100 kHz × 2 และ 10 kHz × 4",
+      "note_en": "N/NA(S)-type CPU Units",
+      "note_th": "CPU แบบ N/NA(S)",
+      "image": ""
+    },
+    {
+      "icon": "link",
+      "title_en": "Serial PLC Links",
+      "title_th": "Serial PLC Links",
+      "body_en": "Shares up to 10 words among 9 Units",
+      "body_th": "แชร์ข้อมูลได้ถึง 10 words ระหว่าง 9 ยูนิต",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "settings-automation",
+      "title_en": "Modbus-RTU Easy Master",
+      "title_th": "Modbus-RTU Easy Master",
+      "body_en": "Controls inverters over RS-485",
+      "body_th": "ควบคุมอินเวอร์เตอร์ผ่าน RS-485",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "usb",
+      "title_en": "USB programming port",
+      "title_th": "พอร์ต USB สำหรับโปรแกรม",
+      "body_en": "Connects to a PC with a standard USB cable",
+      "body_th": "ต่อคอมพิวเตอร์ด้วยสาย USB ทั่วไป",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

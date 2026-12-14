@@ -13,39 +13,74 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Faster CPU and larger program capacity",
-      "title_th": "CPU เร็วขึ้น และความจุโปรแกรมมากขึ้น",
-      "body_en": "Compared with the MP2310 and MP2200/CPU-02, ladder processing is 1.5 times faster with the CPU-301, 4 times with the CPU-302 and CPU-201, and 6 times with the CPU-202. User memory is expanded to 15 MB or 31 MB, with up to 1000 high-speed, 2000 low-speed and 2000 user function drawings.",
-      "body_th": "เมื่อเทียบกับ MP2310 และ MP2200/CPU-02 ประมวลผล ladder เร็วขึ้น 1.5 เท่าเมื่อใช้ CPU-301, 4 เท่าเมื่อใช้ CPU-302 และ CPU-201 และ 6 เท่าเมื่อใช้ CPU-202 หน่วยความจำผู้ใช้เพิ่มเป็น 15 MB หรือ 31 MB รองรับ drawing แบบ high-speed สูงสุด 1000, low-speed 2000 และ user function 2000"
+      "icon": "cpu",
+      "title_en": "Faster ladder processing",
+      "title_th": "ประมวลผล ladder เร็วขึ้น",
+      "body_en": "Up to 6 times faster than MP2310 and MP2200",
+      "body_th": "เร็วขึ้นสูงสุด 6 เท่าเทียบกับ MP2310 และ MP2200",
+      "note_en": "Depends on CPU; 6 times with CPU-202",
+      "note_th": "ขึ้นอยู่กับ CPU; 6 เท่าเมื่อใช้ CPU-202",
+      "image": ""
     },
     {
-      "image": "",
+      "icon": "database",
+      "title_en": "Larger program memory",
+      "title_th": "หน่วยความจำมากขึ้น",
+      "body_en": "15 MB or 31 MB user memory",
+      "body_th": "หน่วยความจำผู้ใช้ 15 MB หรือ 31 MB",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "network",
       "title_en": "MECHATROLINK-III built in",
       "title_th": "MECHATROLINK-III ในตัว",
-      "body_en": "The 100 Mbps MECHATROLINK-III motion network has a transmission cycle down to 125 µs (4 stations). The MP3300 controls up to 32 servo axes with up to 42 stations per circuit, so a system can be expanded without adding optional modules.",
-      "body_th": "เครือข่าย motion MECHATROLINK-III ความเร็ว 100 Mbps รอบการส่งข้อมูลต่ำสุด 125 µs (4 สถานี) MP3300 ควบคุมเซอร์โวได้สูงสุด 32 แกน และต่อได้สูงสุด 42 สถานีต่อวงจร จึงขยายระบบได้โดยไม่ต้องเพิ่มโมดูลเสริม"
+      "body_en": "100 Mbps motion network with cycles down to 125 µs",
+      "body_th": "เครือข่าย motion 100 Mbps รอบต่ำสุด 125 µs",
+      "note_en": "125 µs with 4 stations",
+      "note_th": "125 µs เมื่อใช้ 4 สถานี",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Four control modes in one CPU",
-      "title_th": "4 โหมดควบคุมใน CPU เดียว",
-      "body_en": "Position, speed, torque and synchronous phase control are all available in one CPU without adding optional modules, and the mode can be switched online, for example from position to torque control without deceleration.",
-      "body_th": "ควบคุมตำแหน่ง ความเร็ว แรงบิด และ synchronous phase ได้ครบใน CPU เดียวโดยไม่ต้องเพิ่มโมดูลเสริม และสลับโหมดได้ขณะออนไลน์ เช่น สลับจากควบคุมตำแหน่งเป็นควบคุมแรงบิดโดยไม่ต้องลดความเร็ว"
+      "icon": "arrows-maximize",
+      "title_en": "256-axis expansion",
+      "title_th": "ขยายได้ 256 แกน",
+      "body_en": "Add SVB-01 or SVC-01 Modules or Expansion Racks",
+      "body_th": "เพิ่ม SVB-01 หรือ SVC-01 Module หรือแร็กขยาย",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Compatible with the MP2000 series",
-      "title_th": "ใช้ร่วมกับ MP2000 series ได้",
-      "body_en": "All MP2000 series Optional Modules can be used, and MP2000 series program applications can be used as they are, so replacing an MP2000 series controller is straightforward.",
-      "body_th": "ใช้ Optional Module ของ MP2000 series ได้ทั้งหมด และนำโปรแกรมของ MP2000 series มาใช้ได้ทันที จึงเปลี่ยนจาก MP2000 series มาใช้ได้ง่าย"
+      "icon": "switch-horizontal",
+      "title_en": "Four control modes",
+      "title_th": "4 โหมดควบคุม",
+      "body_en": "Position, speed, torque and phase, switchable online",
+      "body_th": "ตำแหน่ง ความเร็ว แรงบิด และ phase สลับได้ขณะออนไลน์",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "USB memory and data logging",
-      "title_th": "USB memory และ data logging",
-      "body_en": "A USB port for storage devices supports backup/restore of project files, data logging (built-in RAM disk up to 8 MB or USB memory up to 4 GB) and import/export of register data.",
-      "body_th": "พอร์ต USB สำหรับอุปกรณ์จัดเก็บข้อมูล ใช้สำรอง/กู้คืนไฟล์โปรเจกต์ เก็บ data logging (RAM disk ในตัวสูงสุด 8 MB หรือ USB memory สูงสุด 4 GB) และนำเข้า/ส่งออกข้อมูลรีจิสเตอร์ได้"
+      "icon": "replace",
+      "title_en": "MP2000 compatible",
+      "title_th": "ใช้ร่วมกับ MP2000 ได้",
+      "body_en": "Reuse MP2000 Optional Modules and programs as they are",
+      "body_th": "ใช้ Optional Module และโปรแกรม MP2000 เดิมได้ทันที",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "usb",
+      "title_en": "USB memory",
+      "title_th": "USB memory",
+      "body_en": "Project backup, data logging and register import/export",
+      "body_th": "สำรองโปรเจกต์ data logging และนำเข้า/ส่งออกรีจิสเตอร์",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

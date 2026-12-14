@@ -29,46 +29,84 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Stable detection with the same settings",
-      "title_th": "ตรวจจับได้เสถียรด้วยการตั้งค่าเดียวกัน",
-      "body_en": "A dynamic range of up to x10 million detects workpieces from black polished surfaces (such as painted car bodies) to metal with the same configuration. Measurement is possible at angles up to approx. 85°, so the head can be mounted diagonally.",
-      "body_th": "Dynamic Range สูงสุด 10 ล้านเท่า ตรวจจับชิ้นงานได้ตั้งแต่ผิวดำมันวาว (เช่น ผิวสีตัวถังรถยนต์) จนถึงโลหะด้วยการตั้งค่าเดียวกัน และวัดได้ที่มุมเอียงถึงประมาณ 85° จึงติดตั้งหัวเซนเซอร์แบบเฉียงได้"
+      "icon": "contrast",
+      "title_en": "Wide dynamic range",
+      "title_th": "Dynamic range กว้าง",
+      "body_en": "Detects black to metal surfaces with one setting",
+      "body_th": "ตรวจจับได้ตั้งแต่ผิวดำถึงโลหะด้วยค่าเดียว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "High accuracy, low unit-to-unit variation",
-      "title_th": "แม่นยำสูง ค่าต่างระหว่างตัวน้อย",
-      "body_en": "Representative values: static resolution 0.5 µm, linearity 0.025% F.S. and temperature characteristic 0.01% F.S./°C. A custom CMOS image sensor and automatic lens adjustment in production reduce variation in moving measurements and between individual units.",
-      "body_th": "ค่าตัวอย่าง: ความละเอียดขณะหยุดนิ่ง 0.5 µm ความเป็นเชิงเส้น 0.025% F.S. และคุณลักษณะอุณหภูมิ 0.01% F.S./°C ใช้ CMOS Image Sensor ที่ออกแบบเฉพาะและปรับเลนส์อัตโนมัติในการผลิต ช่วยลดความแปรปรวนขณะวัดชิ้นงานเคลื่อนที่และระหว่างแต่ละตัว"
+      "icon": "rotate-clockwise",
+      "title_en": "Angled mounting",
+      "title_th": "ติดตั้งแบบเอียง",
+      "body_en": "Measures at angles up to approx. 85°",
+      "body_th": "วัดได้ที่มุมเอียงถึงประมาณ 85°",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "OLED display in four languages",
-      "title_th": "จอ OLED แสดงผล 4 ภาษา",
-      "body_en": "The amplifier unit shows clear menus on an OLED display, so settings can be made without the manual. Error details and the required action are shown in English, Chinese, Korean or Japanese.",
-      "body_th": "แอมพลิฟายเออร์แสดงเมนูที่เข้าใจง่ายบนจอ OLED ตั้งค่าได้โดยไม่ต้องเปิดคู่มือ และแสดงรายละเอียดข้อผิดพลาดพร้อมวิธีแก้เป็นภาษาอังกฤษ จีน เกาหลี หรือญี่ปุ่น"
+      "icon": "target",
+      "title_en": "High accuracy",
+      "title_th": "ความแม่นยำสูง",
+      "body_en": "0.5 µm static resolution, low unit variation",
+      "body_th": "ความละเอียด 0.5 µm ความแปรปรวนระหว่างตัวต่ำ",
+      "note_en": "Representative values",
+      "note_th": "ค่าตัวแทน",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Quick testing with Wave Inspire ZP",
-      "title_th": "ทดสอบได้รวดเร็วด้วย Wave Inspire ZP",
-      "body_en": "With the free support software and the ZP-EIP communication unit, measurement waveforms and I/O status can be viewed without data loggers or PLC programs, with 1 ms data retrieval and sensor synchronization within 3 µs. Settings can be compared with the saved setup, restored with one click and copied to other amplifier units.",
-      "body_th": "ใช้ซอฟต์แวร์ฟรีร่วมกับยูนิตสื่อสาร ZP-EIP ดูกราฟค่าที่วัดได้และสถานะ I/O ได้โดยไม่ต้องใช้ Data Logger หรือเขียนโปรแกรม PLC ดึงข้อมูลได้ทุก 1 ms และซิงโครไนซ์เซนเซอร์ได้ภายใน 3 µs เปรียบเทียบการตั้งค่ากับที่บันทึกไว้ คืนค่าได้ในคลิกเดียว และคัดลอกไปยังแอมพลิฟายเออร์ตัวอื่นได้"
+      "icon": "device-desktop",
+      "title_en": "OLED display",
+      "title_th": "จอ OLED",
+      "body_en": "Clear menus and error guidance in four languages",
+      "body_th": "เมนูชัดเจนและแจ้งข้อผิดพลาด 4 ภาษา",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Compact, lightweight sensor head",
-      "title_th": "หัวเซนเซอร์เล็กและเบา",
-      "body_en": "The ZP-LS025/-LS050/-LS100 heads are 28 mm high including cable bend radius and weigh approx. 37 g. Indicators on the top and back are visible from all directions, and the Find Me function blinks the head paired with an amplifier in blue.",
-      "body_th": "หัว ZP-LS025/-LS050/-LS100 สูง 28 mm รวมรัศมีโค้งสาย น้ำหนักประมาณ 37 g ไฟแสดงสถานะด้านบนและด้านหลังมองเห็นได้ทุกทิศทาง และฟังก์ชัน Find Me ทำให้ไฟที่หัวเซนเซอร์ที่จับคู่กับแอมพลิฟายเออร์กะพริบสีฟ้า"
+      "icon": "chart-line",
+      "title_en": "Wave Inspire ZP",
+      "title_th": "Wave Inspire ZP",
+      "body_en": "Views waveforms and I/O without loggers or PLCs",
+      "body_th": "ดูกราฟคลื่นและ I/O โดยไม่ต้องใช้ logger หรือ PLC",
+      "note_en": "Requires the ZP-EIP communication unit",
+      "note_th": "ต้องใช้ ZP-EIP communication unit",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Slave units, IO-Link and Class 1 lasers",
-      "title_th": "Slave Unit, IO-Link และเลเซอร์ Class 1",
-      "body_en": "Slave amplifier units take power from the master unit to reduce wiring, with up to 16 units connected. IO-Link compatible amplifier units, robot extension cables, three-direction mounting brackets and Class 1 laser versions of every head are also available.",
-      "body_th": "แอมพลิฟายเออร์แบบ Slave รับไฟจาก Master Unit ช่วยลดการเดินสาย ต่อพ่วงได้สูงสุด 16 ตัว และยังมีแอมพลิฟายเออร์รองรับ IO-Link สายต่อแบบ Robot Cable ขายึดปรับได้ 3 ทิศทาง และหัวเซนเซอร์เลเซอร์ Class 1 ครบทุกรุ่น"
+      "icon": "minimize",
+      "title_en": "Compact sensor head",
+      "title_th": "หัววัดขนาดเล็ก",
+      "body_en": "28 mm high and about 37 g",
+      "body_th": "สูง 28 mm หนักประมาณ 37 g",
+      "note_en": "ZP-LS025/-LS050/-LS100 heads",
+      "note_th": "หัววัด ZP-LS025/-LS050/-LS100",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "Slave units",
+      "title_th": "Slave units",
+      "body_en": "Up to 16 units share power from the master",
+      "body_th": "ต่อได้ถึง 16 ยูนิต รับไฟจาก master",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "apps",
+      "title_en": "More options",
+      "title_th": "ตัวเลือกเพิ่มเติม",
+      "body_en": "IO-Link amplifiers and Class 1 laser heads available",
+      "body_th": "มี amplifier IO-Link และหัววัดเลเซอร์ Class 1",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

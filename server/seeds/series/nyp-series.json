@@ -13,32 +13,84 @@
   ],
   "highlights": [
     {
-      "image": "",
+      "icon": "shield-check",
       "title_en": "Built for uptime",
-      "title_th": "ออกแบบให้เครื่องหยุดน้อยที่สุด",
-      "body_en": "No internal cables in the PC part and a unique simplified thermal design cut faults and downtime. Fanless models have no moving parts, and storage devices and the PCIe card are added or changed quickly and simply.",
-      "body_th": "ส่วน PC ไม่มีสายเคเบิลภายใน และใช้การระบายความร้อนแบบเรียบง่าย ช่วยลดจุดเสียและเวลาที่เครื่องหยุด รุ่นไม่มีพัดลมไม่มีชิ้นส่วนเคลื่อนไหว และเพิ่มหรือเปลี่ยนอุปกรณ์เก็บข้อมูลและการ์ด PCIe ได้รวดเร็วและง่าย"
+      "title_th": "ลดเวลาหยุดเครื่อง",
+      "body_en": "No internal cables, simplified cooling, quick part changes",
+      "body_th": "ไม่มีสายภายใน ระบายความร้อนเรียบง่าย เปลี่ยนชิ้นส่วนเร็ว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Industrial multi-touch display",
-      "title_th": "จอสัมผัส multi-touch เกรดอุตสาหกรรม",
-      "body_en": "12.1, 15.4 and 18.5 inch anti-glare TFT LCDs with a projected capacitive touchscreen for up to 5 simultaneous touches. False touch detection ignores water and palms, the operator can wear gloves, and the front is rated IP65.",
-      "body_th": "จอ TFT LCD ขนาด 12.1, 15.4 และ 18.5 นิ้ว ผิวป้องกันแสงสะท้อน พร้อมจอสัมผัสแบบ projected capacitive สัมผัสพร้อมกันได้สูงสุด 5 จุด ตรวจจับการสัมผัสผิดพลาดจากน้ำและฝ่ามือได้ ผู้ใช้สวมถุงมือใช้งานได้ และด้านหน้ากันน้ำกันฝุ่นระดับ IP65"
+      "icon": "device-tablet",
+      "title_en": "Multi-touch display",
+      "title_th": "จอ multi-touch",
+      "body_en": "Projected capacitive, up to 5 simultaneous touches",
+      "body_th": "Projected capacitive สัมผัสพร้อมกันได้ 5 จุด",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Industrial CPUs, fanless or fan-cooled",
-      "title_th": "CPU เกรดอุตสาหกรรม เลือกได้ทั้งแบบไม่มีพัดลมและมีพัดลม",
-      "body_en": "Choose from Intel Atom, Celeron and Core i3/i5/i7 processors with long availability, rated for 100% operation for a minimum of 10 years. Fan-cooled models use a replaceable Fan Unit (NY000-AF00).",
-      "body_th": "เลือก CPU Intel ได้ตั้งแต่ Atom, Celeron ถึง Core i3/i5/i7 ที่มีจำหน่ายยาวนาน รองรับการทำงาน 100% อย่างน้อย 10 ปี รุ่นที่มีพัดลมใช้ Fan Unit แบบเปลี่ยนได้ (NY000-AF00)"
+      "icon": "hand-stop",
+      "title_en": "False touch detection",
+      "title_th": "ป้องกันการสัมผัสผิด",
+      "body_en": "Ignores water and palms, works with gloves",
+      "body_th": "ไม่ตอบสนองน้ำและฝ่ามือ ใช้กับถุงมือได้",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Connectivity and NY Monitor Link",
-      "title_th": "เชื่อมต่อได้หลากหลาย และ NY Monitor Link",
-      "body_en": "Three Ethernet ports and four USB ports come standard. Add one optional interface per system: RS-232C, DVI-D, DisplayPort++, GigE LAN or NY Monitor Link, which connects an Industrial Monitor up to 100 m away over an S/FTP Cat.6A cable.",
-      "body_th": "มีพอร์ต Ethernet 3 พอร์ตและ USB 4 พอร์ตมาให้ เพิ่มพอร์ตเสริมได้ 1 แบบต่อระบบ ได้แก่ RS-232C, DVI-D, DisplayPort++, GigE LAN หรือ NY Monitor Link ที่ต่อ Industrial Monitor ได้ไกลถึง 100 m ผ่านสาย S/FTP Cat.6A"
+      "icon": "droplet",
+      "title_en": "Sealed front",
+      "title_th": "หน้าเครื่องกันน้ำ",
+      "body_en": "IP65 front for panel mounting",
+      "body_th": "หน้าเครื่อง IP65 สำหรับติดตั้งบนแผง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "cpu",
+      "title_en": "Industrial Intel CPUs",
+      "title_th": "CPU Intel เกรดอุตสาหกรรม",
+      "body_en": "Atom to Core i7 with at least 10-year availability",
+      "body_th": "ตั้งแต่ Atom ถึง Core i7 มีจำหน่ายอย่างน้อย 10 ปี",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "wind",
+      "title_en": "Fanless or fan-cooled",
+      "title_th": "แบบไม่มีพัดลมหรือมีพัดลม",
+      "body_en": "Fanless models have no moving parts",
+      "body_th": "รุ่น fanless ไม่มีชิ้นส่วนเคลื่อนไหว",
+      "note_en": "Fan-cooled models use replaceable Fan Unit NY000-AF00",
+      "note_th": "รุ่นมีพัดลมใช้ Fan Unit NY000-AF00 ที่เปลี่ยนได้",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "Connectivity",
+      "title_th": "การเชื่อมต่อ",
+      "body_en": "Three Ethernet, four USB, plus one optional interface",
+      "body_th": "Ethernet 3 พอร์ต USB 4 พอร์ต และอินเทอร์เฟซเสริม 1 ช่อง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "device-desktop",
+      "title_en": "NY Monitor Link",
+      "title_th": "NY Monitor Link",
+      "body_en": "Industrial Monitor up to 100 m over Cat.6A",
+      "body_th": "ต่อ Industrial Monitor ได้ไกลถึง 100 m ผ่าน Cat.6A",
+      "note_en": "Optional interface",
+      "note_th": "อินเทอร์เฟซเสริม",
+      "image": ""
     }
   ],
   "spec_groups": [
