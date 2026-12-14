@@ -247,6 +247,7 @@ export function localizeIconList(text, lang, fallback) {
     title: item[`title_${lang}`] || item[`title_${other}`] || "",
     body: item[`body_${lang}`] || item[`body_${other}`] || "",
     image: item.image || "",
+    imagePosition: item.image_position || null,
   }));
 }
 
