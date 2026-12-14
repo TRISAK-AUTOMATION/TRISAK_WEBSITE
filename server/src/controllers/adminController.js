@@ -354,6 +354,22 @@ export async function deleteCategory(req, res) {
 // never wipes them.
 const str = (v, max) => (typeof v === "string" ? v.trim().slice(0, max) : "");
 const list = (v, max = 40) => (Array.isArray(v) ? v.slice(0, max) : []);
+// series.highlights and products.highlights (server/seeds/series/HIGHLIGHTS.md), as a JSON string
+const cleanHighlights = (v) =>
+  JSON.stringify(
+    list(v, 12)
+      .map((h) => ({
+        image: str(h?.image, 255),
+        icon: str(h?.icon, 60), // Tabler icon name, see client/src/components/highlightIcons.jsx
+        title_en: str(h?.title_en, 160),
+        title_th: str(h?.title_th, 160),
+        body_en: str(h?.body_en, 2000),
+        body_th: str(h?.body_th, 2000),
+        note_en: str(h?.note_en, 200),
+        note_th: str(h?.note_th, 200),
+      }))
+      .filter((h) => h.title_en || h.title_th)
+  );
 const GUIDE_FIELDS = {
   taglineTh: ["tagline_th", (v) => str(v, 255) || null],
   descriptionTh: ["description_th", (v) => str(v, 20000) || null],
@@ -366,21 +382,7 @@ const GUIDE_FIELDS = {
           .filter((k) => k.value)
       ),
   ],
-  highlights: [
-    "highlights",
-    (v) =>
-      JSON.stringify(
-        list(v, 12)
-          .map((h) => ({
-            image: str(h?.image, 255),
-            title_en: str(h?.title_en, 160),
-            title_th: str(h?.title_th, 160),
-            body_en: str(h?.body_en, 2000),
-            body_th: str(h?.body_th, 2000),
-          }))
-          .filter((h) => h.title_en || h.title_th)
-      ),
-  ],
+  highlights: ["highlights", cleanHighlights],
   specGroups: [
     "spec_groups",
     (v) =>
@@ -893,8 +895,8 @@ export async function createProduct(req, res) {
       `INSERT INTO products
         (name, slug, brand_id, category_id, series_id, model, short_description, description, features, image_url, is_new, sort_order,
          item_status, status_note, replacement_product_id, status_updated_at, item_no, has_page,
-         short_description_th, description_th, features_th, replacement_pending)
-       VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,now(),$16,$17,$18,$19,$20,$21)
+         short_description_th, description_th, features_th, replacement_pending, highlights)
+       VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,now(),$16,$17,$18,$19,$20,$21,$22::jsonb)
        RETURNING id`,
       [
         body.name,
@@ -918,6 +920,7 @@ export async function createProduct(req, res) {
         body.descriptionTh || null,
         body.featuresTh || [],
         avail.provided ? avail.pending : false,
+        cleanHighlights(body.highlights),
       ]
     );
     const productId = rows[0].id;
@@ -981,7 +984,8 @@ export async function updateProduct(req, res) {
         item_no = $18,
         has_page = COALESCE($19, has_page),
         short_description_th = $20, description_th = $21, features_th = $22,
-        replacement_pending = $23
+        replacement_pending = $23,
+        highlights = COALESCE($24::jsonb, highlights)
        WHERE id = $13`,
       [
         body.name,
@@ -1007,6 +1011,7 @@ export async function updateProduct(req, res) {
         body.descriptionTh || null,
         body.featuresTh || [],
         nextPending,
+        Array.isArray(body.highlights) ? cleanHighlights(body.highlights) : null, // not sent → keep
       ]
     );
     if (result.rowCount === 0) {

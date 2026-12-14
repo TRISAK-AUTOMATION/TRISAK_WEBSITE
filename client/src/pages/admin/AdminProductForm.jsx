@@ -6,6 +6,7 @@ import ImageUploadField from "../../components/ImageUploadField.jsx";
 import AdminBreadcrumb from "../../components/AdminBreadcrumb.jsx";
 import AdminModal, { ModalButton } from "../../components/AdminModal.jsx";
 import ProductDocumentsPanel from "../../components/ProductDocumentsPanel.jsx";
+import HighlightsEditor, { toHighlightRows } from "../../components/HighlightsEditor.jsx";
 import { ITEM_STATUS_OPTIONS } from "../../utils/productAvailability.js";
 import { generateSlugFromItemNo } from "../../utils/productSlug.js";
 
@@ -25,6 +26,7 @@ const emptyForm = {
   isNew: false,
   hasPage: false, // own product page; false = /products finder-table row only
   features: [],
+  highlights: [],
   images: [],
   specs: [],
   relatedProductIds: [],
@@ -104,6 +106,7 @@ export default function AdminProductForm({ productId, onClose, onSaved } = {}) {
           isNew: p.is_new || false,
           hasPage: Boolean(p.has_page),
           features: p.features || [],
+          highlights: toHighlightRows(p.highlights),
           images: p.images?.map((i) => ({ imageUrl: i.image_url, sortOrder: i.sort_order })) || [],
           specs: p.specs?.map((s) => ({ label: s.label, value: s.value, sortOrder: s.sort_order })) || [],
           relatedProductIds: p.relatedProductIds || [],
@@ -488,45 +491,10 @@ export default function AdminProductForm({ productId, onClose, onSaved } = {}) {
           )}
         </div>
 
+        {/* replaces the old plain Features list; stored features are kept and still sent back */}
         <div className="admin-form__section panel">
-          <h3>Features</h3>
-          {form.features.map((feat, i) => (
-            <div className="admin-form__list-row" key={i}>
-              <input
-                value={feat}
-                onChange={(e) =>
-                  setForm((f) => ({
-                    ...f,
-                    features: f.features.map((x, idx) => (idx === i ? e.target.value : x)),
-                  }))
-                }
-              />
-              <button
-                type="button"
-                className="btn"
-                onClick={() =>
-                  setForm((f) => ({ ...f, features: f.features.filter((_, idx) => idx !== i) }))
-                }
-              >
-                Remove
-              </button>
-            </div>
-          ))}
-          <button
-            type="button"
-            className="btn"
-            onClick={() => setForm((f) => ({ ...f, features: [...f.features, ""] }))}
-          >
-            + Add feature
-          </button>
-          <label className="contact-form__field">
-            <span>Features (TH) — one per line</span>
-            <textarea
-              rows={4}
-              value={form.featuresTh.join("\n")}
-              onChange={(e) => updateField("featuresTh", e.target.value.split("\n"))}
-            />
-          </label>
+          <h3>Highlights</h3>
+          <HighlightsEditor highlights={form.highlights} onChange={(highlights) => updateField("highlights", highlights)} />
         </div>
 
         <div className="admin-form__section panel">

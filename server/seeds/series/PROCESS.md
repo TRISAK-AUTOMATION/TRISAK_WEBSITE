@@ -32,6 +32,7 @@
 - agent ย่อยอ่าน PDF เอง (`pdftotext -layout`) แล้วเขียนผลเป็น `server/seeds/series/<slug>.json`
   ตามรูปแบบช่องของ CJ Series (id 10) ดูตัวอย่างที่ `_format-example-cj-series.json`
   แล้วตอบกลับ agent หลัก **บรรทัดเดียว**: สำเร็จ / บางส่วน / ล้มเหลว (ห้ามส่งเนื้อหา PDF กลับ)
+- `highlights` เขียนตาม [HIGHLIGHTS.md](HIGHLIGHTS.md) (4–8 ข้อ, ไอคอน Tabler, หัวข้อ ≤ 3 คำ, ข้อความ ≤ 10 คำ, เงื่อนไขไว้ใน note)
 - ค่าที่ไม่มีในเอกสารให้เว้นว่าง **ห้ามเดา**
 - ข้อความที่สรุปหรืออนุมานเอง ให้ทำเครื่องหมายในคีย์ `_report.inferred` ของไฟล์ JSON
   (`_report` จะถูกตัดออกก่อนเขียนลง DB)

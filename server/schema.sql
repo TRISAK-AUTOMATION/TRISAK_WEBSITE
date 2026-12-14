@@ -104,6 +104,7 @@ CREATE TABLE products (
   features           TEXT[],
   description_th     TEXT,
   features_th        TEXT[],
+  highlights         JSONB NOT NULL DEFAULT '[]'::jsonb, -- same shape as series.highlights (migration 074)
   image_url          VARCHAR(255),
   is_new             BOOLEAN NOT NULL DEFAULT false,
   has_page           BOOLEAN NOT NULL DEFAULT false, -- own product page (false = finder table only)
