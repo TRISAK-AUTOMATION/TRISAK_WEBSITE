@@ -59,31 +59,6 @@ export function GuideSpecs({ groups, note }) {
   );
 }
 
-/** Applications: [{ image, title_en, title_th }]. */
-export function GuideApps({ items }) {
-  const { t, lang } = useLanguage();
-  if (!items?.length) return null;
-  return (
-    <section className="guide-apps" aria-labelledby="guide-apps-title">
-      <div className="container">
-        <h2 className="guide-section-title" id="guide-apps-title">
-          {t("guide.applications")}
-        </h2>
-        <ul className="guide-apps__list">
-          {items.map((a, i) => (
-            <Reveal as="li" className="guide-apps__item" key={i} style={{ transitionDelay: `${i * 60}ms` }}>
-              <div className="guide-apps__media">
-                {a.image && <img src={a.image} alt="" loading="lazy" decoding="async" />}
-              </div>
-              <h3>{tk(a, "title", lang)}</h3>
-            </Reveal>
-          ))}
-        </ul>
-      </div>
-    </section>
-  );
-}
-
 /** Source documents: [{ label, url }]. */
 export function GuideSources({ sources }) {
   const { t } = useLanguage();
