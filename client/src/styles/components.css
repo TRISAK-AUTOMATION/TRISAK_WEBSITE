@@ -2727,6 +2727,14 @@
   font-weight: 700;
   line-height: 1.3;
   text-wrap: balance;
+  color: #454957;
+  transition: color 0.3s ease;
+}
+
+@media (hover: hover) {
+  .bf__tab:hover .bf__tab-title {
+    color: var(--bf-glow);
+  }
 }
 
 .bf__tab-icon {
@@ -2935,7 +2943,7 @@
   font-weight: 800;
   line-height: 1.15;
   letter-spacing: -0.01em;
-  color: var(--bf-ink);
+  color: #454957;
   text-wrap: balance;
 }
 
@@ -8018,6 +8026,10 @@
   color: #0b1b3f;
 }
 
+.why__title-accent {
+  color: var(--accent-signal);
+}
+
 /* the rule under the heading draws itself as the section scrolls in */
 .why__intro h2::after {
   width: 96px;
@@ -9364,19 +9376,11 @@
   transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
 }
 
-a.sol-work__link:hover {
-  border-color: rgba(13, 41, 151, 0.3);
-  box-shadow: 0 18px 40px -24px rgba(11, 27, 63, 0.45);
-  transform: translateY(-2px);
-}
-
-a.sol-work__link:focus-visible {
-  outline: 2px solid var(--accent-signal);
-  outline-offset: 2px;
-}
-
 .sol-work__media {
   aspect-ratio: 16 / 10;
+  flex-shrink: 0;
+  /* without it a tall photo stretches the box past 16:10 (aspect-ratio yields to content size) */
+  overflow: hidden;
   background: linear-gradient(135deg, #0d2997, #0a1a52);
 }
 
@@ -9407,7 +9411,17 @@ a.sol-work__link:focus-visible {
   margin: 0;
   font-size: 18px;
   line-height: 1.35;
+  text-transform: none; /* long project names: show as typed, not the global h3 caps */
+  letter-spacing: 0;
   color: #0b1b3f;
+}
+
+.sol-work__body {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text);
+  white-space: pre-line; /* the admin's line breaks */
 }
 
 .sol-work__result {
@@ -9415,46 +9429,6 @@ a.sol-work__link:focus-visible {
   font-size: 15px;
   line-height: 1.55;
   color: var(--text-muted);
-}
-
-.sol-work__more {
-  margin-top: auto;
-  padding-top: 8px;
-  font-size: 14px;
-  font-weight: 600;
-  color: #0d2997;
-}
-
-/* one project's page */
-.sol-case__inner {
-  max-width: 760px;
-}
-
-.sol-case__result {
-  margin: 0 0 28px;
-  padding-left: 18px;
-  border-left: 3px solid #0d2997;
-  font-size: clamp(18px, 2vw, 21px);
-  font-weight: 600;
-  line-height: 1.5;
-  color: #0b1b3f;
-}
-
-.sol-case__body p {
-  margin: 0 0 1.1em;
-  font-size: 16.5px;
-  line-height: 1.75;
-  color: var(--text);
-  white-space: pre-line;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .sol-work__link {
-    transition: none;
-  }
-  a.sol-work__link:hover {
-    transform: none;
-  }
 }
 
 /* scope of work */
@@ -10866,6 +10840,18 @@ a.brand-card__chip:focus-visible {
 /* no photo: light hero */
 .sol-hero .sol-hero__tab {
   color: #3d4566;
+  background: #ffffff;
+}
+/* "Our services": solid white with blue text, readable over the photo */
+.sol-hero .btn-light {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: var(--accent-signal);
+}
+.sol-hero .btn-light:hover {
+  background: var(--accent-signal);
+  border-color: var(--accent-signal);
+  color: var(--on-accent);
 }
 .sol-hero .sol-hero__tab:hover {
   border-color: var(--line-strong);
@@ -12120,4 +12106,14 @@ button.home-closing__btn {
 @keyframes story-cue-bob {
   0%, 100% { translate: 0 0; }
   50% { translate: 0 6px; }
+}
+
+.sol-work__empty {
+  text-align: center;
+  color: var(--text-muted, #64748b);
+}
+
+/* all-work page (/projects): hero copy sits in the vertical middle */
+.hero.work-hero {
+  align-items: center;
 }

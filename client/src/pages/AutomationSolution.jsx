@@ -8,6 +8,7 @@ import { Icon as StepIcon } from "../components/WhyTrisak.jsx";
 import SectionNav from "../components/SectionNav.jsx";
 import HomeClosing from "../components/HomeClosing.jsx";
 import { objectPositionStyle } from "../utils/imagePosition.js";
+import { WORK_URL } from "../components/SolutionProjects.jsx";
 
 // One icon per engineering-process step, in order (same set as History's
 // "How we work").
@@ -56,8 +57,8 @@ function BrandMark({ src, alt }) {
   );
 }
 
-// How many past projects a solution's own page lists (solutions.detail).
-function projectCount(solution) {
+// A solution's past projects (solutions.detail.projects); detail may come as a JSON string.
+function solutionProjects(solution) {
   let detail = solution.detail;
   if (typeof detail === "string") {
     try {
@@ -66,7 +67,7 @@ function projectCount(solution) {
       detail = null;
     }
   }
-  return Array.isArray(detail?.projects) ? detail.projects.length : 0;
+  return Array.isArray(detail?.projects) ? detail.projects : [];
 }
 
 export default function AutomationSolution() {
@@ -125,7 +126,7 @@ export default function AutomationSolution() {
   const heroPos = heroContent?.hero_bg_image ? objectPositionStyle(heroContent.hero_bg_position) : undefined;
   const values = t("automationSolution.heroValues");
   // the closing card's second button: past work, when a solution has some
-  const workSolution = solutions.find((x) => projectCount(x) > 0);
+  const hasWork = solutions.some((x) => solutionProjects(x).length > 0);
   // An empty Thai list ([]) also falls back to the English one.
   const solutionText = (solution, field) => {
     if (lang !== "th") return solution[field];
@@ -293,7 +294,6 @@ export default function AutomationSolution() {
           const name = solutionText(s, "name");
           const relatedLabel = (lang === "th" && s.related_label_th) || s.related_label || t("automationSolution.relatedProducts");
           const no = String(i + 1).padStart(2, "0");
-          const work = projectCount(s);
           return (
             <Reveal as="article" className={`sol-band${i % 2 ? " sol-band--flip" : ""}`} key={s.slug} id={s.slug}>
               <div className="sol-band__media" aria-hidden="true">
@@ -353,9 +353,7 @@ export default function AutomationSolution() {
                     {t("automationSolution.discuss")} <span className="btn-arrow">→</span>
                   </Link>
                   <Link to={`/automation-solution/${s.slug}`} className="sol-band__more">
-                    {work > 0
-                      ? t("automationSolution.moreWithWork").replace("{n}", work)
-                      : t("automationSolution.moreDetail")}
+                    {t("automationSolution.moreDetail")}
                     <span className="btn-arrow" aria-hidden="true">→</span>
                   </Link>
                   {s.related_url &&
@@ -389,8 +387,8 @@ export default function AutomationSolution() {
         labels={{ sub: t("automationSolution.ctaSub") }}
         actions={[
           { to: discussHref(t("automationSolution.heroTitle")), label: t("automationSolution.ctaEngineer"), primary: true },
-          workSolution
-            ? { to: `/automation-solution/${workSolution.slug}#projects`, label: t("automationSolution.ctaWork") }
+          hasWork
+            ? { to: WORK_URL, label: t("automationSolution.ctaWork") }
             : { to: "/products", label: t("common.viewProducts") },
         ]}
       />

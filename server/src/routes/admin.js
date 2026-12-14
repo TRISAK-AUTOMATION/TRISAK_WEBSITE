@@ -129,6 +129,7 @@ import {
   updateFooterContent,
   getAutomationSolutionContent,
   updateAutomationSolutionContent,
+  updateWorkPageHero,
   getCareerPageContent,
   updateCareerPageContent,
 } from "../controllers/pageContentController.js";
@@ -224,6 +225,7 @@ router.put("/admin/footer-content", updateFooterContent);
 
 router.get("/admin/automation-solution-content", getAutomationSolutionContent);
 router.put("/admin/automation-solution-content", updateAutomationSolutionContent);
+router.put("/admin/work-page-hero", updateWorkPageHero);
 
 router.get("/admin/brands", listBrandsAdmin);
 router.get("/admin/brands/:id", getBrandAdmin);

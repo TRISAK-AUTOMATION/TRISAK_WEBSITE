@@ -357,7 +357,12 @@ export default function WhyTrisak({ title, lede, reasons, processTitle, steps, b
       <div className="why__bg" aria-hidden="true" style={near ? { backgroundImage: `url("${bg}")`, ...backgroundPositionStyle(bgImage ? bgPosition : null) } : undefined} />
       <div className="container why__grid">
         <div className="why__intro">
-          <h2>{title}</h2>
+          <h2>
+            {/* "Group" in brand blue; the title is admin-edited, so match the word wherever it is */}
+            {String(title ?? "").split(/\b(Group)\b/).map((part, i) =>
+              part === "Group" ? <span key={i} className="why__title-accent">{part}</span> : part
+            )}
+          </h2>
           <p className="why__lede">{lede}</p>
           <ul className="why__reasons">
             {reasons.map((r, i) => (

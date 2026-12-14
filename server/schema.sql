@@ -651,6 +651,9 @@ CREATE TABLE automation_solution_page_content (
   process_lede_en  TEXT,
   process_lede_th  TEXT,
   process_steps    TEXT,
+  -- all-work page (/projects) hero photo (migration 073)
+  work_hero_image    VARCHAR(255),
+  work_hero_position VARCHAR(20),
   updated_at     TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 

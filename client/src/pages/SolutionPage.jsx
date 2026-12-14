@@ -9,7 +9,7 @@ import { Icon } from "../components/WhyTrisak.jsx";
 import { discussHref, parseProcessSteps, STEP_ICONS } from "./AutomationSolution.jsx";
 import { api } from "../api/client.js";
 import { builtInSolutionDetail, localizeSolutionDetail } from "../utils/solutionDetail.js";
-import ProjectCards from "../components/SolutionProjects.jsx";
+import { WORK_URL } from "../components/SolutionProjects.jsx";
 
 const SOLUTIONS_URL = "/automation-solution";
 
@@ -177,7 +177,7 @@ export default function SolutionPage() {
                 </ol>
                 {projects.length > 0 ? (
                   <>
-                    <Link to="#projects" className="btn btn-primary sol-panel__cta">
+                    <Link to={WORK_URL} className="btn btn-primary sol-panel__cta">
                       {t("automationSolution.seeWork")}
                     </Link>
                     <Link to={discussHref(solution.name)} className="sol-panel__link">
@@ -251,15 +251,6 @@ export default function SolutionPage() {
             </section>
           )}
 
-          {projects.length > 0 && (
-            <section className="section sol-work" id="projects">
-              <div className="container">
-                <SectionLabel title={t("automationSolution.detailProjects")} />
-                <ProjectCards projects={projects} slug={slug} readLabel={t("automationSolution.readProject")} />
-              </div>
-            </section>
-          )}
-
           <section className="section sol-gains">
             <div className="container sol-gains__grid">
               <SectionLabel title={t("automationSolution.detailBenefits")} lede={t("automationSolution.detailBenefitsLede")} />
@@ -287,7 +278,7 @@ export default function SolutionPage() {
         labels={{ sub: t("automationSolution.ctaSub") }}
         actions={[
           { to: discussHref(solution.name), label: t("automationSolution.discuss"), primary: true },
-          { to: projects.length ? "#projects" : SOLUTIONS_URL, label: projects.length ? t("automationSolution.ctaWork") : t("automationSolution.heroTitle") },
+          { to: projects.length ? WORK_URL : SOLUTIONS_URL, label: projects.length ? t("automationSolution.ctaWork") : t("automationSolution.heroTitle") },
         ]}
       />
     </>
