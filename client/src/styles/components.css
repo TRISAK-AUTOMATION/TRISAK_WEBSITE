@@ -362,22 +362,6 @@
   50% { opacity: 0.7; }
 }
 
-/* Lighter scrim for the Home hero. This re-tunes the existing .hero__bg-scrim
-   element (no second overlay): the old gradient was 55% → 88% black-navy,
-   weighted to the bottom because the text used to sit there. The text now sits
-   on the left-middle, so the tint is strongest on the left (behind the text)
-   and fades toward the right, with a faint vertical wash. Other pages keep the
-   shared .hero__bg-scrim values. */
-.hero--home .hero__bg-scrim {
-  /* directional tint (as on Automation Solution): deep behind the copy on the
-     left, clear by ~72% so the products on the right show at full strength;
-     a short band at the top for the menu and a soft fade at the bottom */
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.85) 0, rgba(255, 255, 255, 0) calc(var(--header-offset, 72px) * 1.7)),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.94) 0%, rgba(240, 245, 255, 0.86) 34%, rgba(232, 240, 255, 0.45) 56%, rgba(232, 240, 255, 0) 74%),
-    linear-gradient(0deg, rgba(240, 245, 255, 0.6) 0%, rgba(240, 245, 255, 0) 28%);
-}
-
 /* the grid's screen blend lifts the shadows and makes the photo look hazy */
 .hero--home.hero--has-bg .hero__grid-overlay {
   display: none;
@@ -385,13 +369,6 @@
 
 .hero--home.hero--has-bg .hero__bg-image {
   filter: saturate(1.1) contrast(1.05);
-}
-
-/* Tablet / phone: the text spans most of the width, so use an even tint. */
-@media (max-width: 1024px) {
-  .hero--home .hero__bg-scrim {
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.82) 0%, rgba(240, 245, 255, 0.78) 100%);
-  }
 }
 
 .hero--home .hero__content > h1 {
@@ -7731,7 +7708,7 @@
   background: #f4f7fd;
 }
 
-/* light wash as on the other page heroes (.hero--home .hero__bg-scrim):
+/* light wash as on the other page heroes (.hero__bg-scrim):
    white behind the copy on the left, clear on the right so the photo shows */
 .story__scrim {
   position: absolute;
@@ -12022,7 +11999,6 @@ button.home-closing__btn {
    ========================================================= */
 @media (min-width: 1025px) {
   .hero__bg-scrim,
-  .hero--home .hero__bg-scrim,
   .as-hero__media::after {
     background:
       linear-gradient(180deg, rgba(255, 255, 255, 0.6) 0, rgba(255, 255, 255, 0) calc(var(--header-offset, 72px) * 1.25)),
@@ -12066,7 +12042,6 @@ button.home-closing__btn {
    band a bit firmer again */
 @media (min-width: 1025px) {
   .hero__bg-scrim,
-  .hero--home .hero__bg-scrim,
   .as-hero__media::after {
     background:
       linear-gradient(180deg, rgba(255, 255, 255, 0.72) 0, rgba(255, 255, 255, 0) calc(var(--header-offset, 72px) * 1.4)),
