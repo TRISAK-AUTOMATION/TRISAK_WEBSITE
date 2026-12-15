@@ -7,6 +7,7 @@ import SuccessModal from "../../components/SuccessModal.jsx";
 import ImageUploadField from "../../components/ImageUploadField.jsx";
 import { translations } from "../../i18n/translations.js";
 import HeroBgMedia from "../../components/HeroBgMedia.jsx";
+import PhotoPositionField from "../../components/PhotoPositionField.jsx";
 
 /**
  * Admin > ตำแหน่งงาน (Career) — /admin/career
@@ -378,7 +379,7 @@ export default function AdminCareerJobs() {
           <section className={`hero hero--compact hero--centered career-hero career-admin__hero${shared.hero_bg_image ? " hero--has-bg" : ""}`}>
             {shared.hero_bg_image && (
               <>
-                <HeroBgMedia src={shared.hero_bg_image} />
+                <HeroBgMedia src={shared.hero_bg_image} position={shared.hero_bg_position} />
                 <div className="hero__bg-scrim" aria-hidden="true" />
               </>
             )}
@@ -417,7 +418,18 @@ export default function AdminCareerJobs() {
 
           <div className="panel career-admin__hero-bg">
             <span className="admin-edit-sidebar__label">ภาพพื้นหลัง Hero (ไม่บังคับ — ใช้ร่วมกันทั้งสองภาษา)</span>
-            <ImageUploadField accept="image/*,video/mp4" maxSizeMB={10} value={shared.hero_bg_image || ""} onChange={(url) => updateShared({ hero_bg_image: url })} />
+            <ImageUploadField
+              accept="image/*,video/mp4"
+              maxSizeMB={10}
+              value={shared.hero_bg_image || ""}
+              onChange={(url) => updateShared({ hero_bg_image: url, hero_bg_position: null })}
+            />
+            <PhotoPositionField
+              imageUrl={shared.hero_bg_image}
+              value={shared.hero_bg_position}
+              onChange={(pos) => updateShared({ hero_bg_position: pos })}
+              label="จัดตำแหน่งรูป — ลากรูปในกรอบเพื่อเลือกส่วนที่จะแสดง (กรอบเท่ากับสัดส่วน Hero บนจอคอม)"
+            />
           </div>
 
           {/* photos on the "Why join" cards, one per card */}
@@ -440,7 +452,23 @@ export default function AdminCareerJobs() {
                       const next = [...(shared.why_images || [])];
                       while (next.length <= i) next.push("");
                       next[i] = url || "";
-                      updateShared({ why_images: next });
+                      // a new photo starts centred
+                      const pos = [...(shared.why_image_positions || [])];
+                      while (pos.length <= i) pos.push("");
+                      pos[i] = "";
+                      updateShared({ why_images: next, why_image_positions: pos });
+                    }}
+                  />
+                  <PhotoPositionField
+                    imageUrl={(shared.why_images || [])[i] || ""}
+                    value={(shared.why_image_positions || [])[i] || null}
+                    aspectRatio={16 / 10}
+                    label="จัดตำแหน่งรูป"
+                    onChange={(p) => {
+                      const pos = [...(shared.why_image_positions || [])];
+                      while (pos.length <= i) pos.push("");
+                      pos[i] = p || "";
+                      updateShared({ why_image_positions: pos });
                     }}
                   />
                 </div>

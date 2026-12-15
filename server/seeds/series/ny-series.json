@@ -13,25 +13,74 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Machine control and Windows on one PC, independent of each other",
-      "title_th": "Machine control และ Windows ในเครื่องเดียว ทำงานแยกอิสระกัน",
-      "body_en": "A hypervisor splits the Intel processor cores between the real-time machine automation control software and Windows. The controller continues to control if the Windows OS crashes, so PC technology such as Big Data, NUI and IoT can be used with traditional PLC reliability.",
-      "body_th": "Hypervisor แบ่งคอร์ของซีพียู Intel ให้ซอฟต์แวร์ machine automation control แบบ real-time และ Windows แยกกัน คอนโทรลเลอร์ยังควบคุมเครื่องต่อได้แม้ Windows จะล่ม จึงใช้เทคโนโลยี PC อย่าง Big Data, NUI และ IoT ได้โดยยังคงความเสถียรแบบ PLC"
+      "icon": "brand-windows",
+      "title_en": "Control beside Windows",
+      "title_th": "คอนโทรลคู่ Windows",
+      "body_en": "Hypervisor splits CPU cores between real-time control and Windows",
+      "body_th": "Hypervisor แบ่งคอร์ CPU ให้งานควบคุม real-time และ Windows",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Up to 64 axes over EtherCAT",
-      "title_th": "ควบคุมได้สูงสุด 64 แกนผ่าน EtherCAT",
-      "body_en": "NY5□□-13□□, -14□□ and -15□□ models control 16, 32 or 64 motion control axes with linear interpolation (4 axes per axes group), circular interpolation (2 axes per axes group), up to 32 axes groups and 640 cam tables. The built-in EtherCAT port connects up to 192 slaves with a 500 µs to 8 ms communications cycle.",
-      "body_th": "รุ่น NY5□□-13□□, -14□□ และ -15□□ ควบคุมแกน motion control ได้ 16, 32 หรือ 64 แกน รองรับ linear interpolation (4 แกนต่อ axes group) และ circular interpolation (2 แกนต่อ axes group) สูงสุด 32 axes group และ cam table 640 ตาราง พอร์ต EtherCAT ในตัวต่อ slave ได้สูงสุด 192 ตัว รอบการสื่อสาร 500 µs ถึง 8 ms"
+      "icon": "shield-check",
+      "title_en": "Independent control",
+      "title_th": "ควบคุมได้อิสระ",
+      "body_en": "Control continues even if Windows crashes",
+      "body_th": "ยังควบคุมต่อได้แม้ Windows ล่ม",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Robust industrial PC design",
-      "title_th": "ออกแบบเป็น Industrial PC ที่ทนทาน",
-      "body_en": "No internal cables in the PC part and a simplified thermal design reduce faults and downtime. Maintenance parts such as drives, fan, battery and PCIe card are reached from outside the unit. Secure boot and recovery methods are provided.",
-      "body_th": "ไม่มีสายเคเบิลภายในส่วน PC และออกแบบระบายความร้อนให้เรียบง่าย ลดจุดเสียและเวลาหยุดเครื่อง ชิ้นส่วนที่ต้องบำรุงรักษา เช่น ไดรฟ์ พัดลม แบตเตอรี่ และการ์ด PCIe เข้าถึงได้จากภายนอกเครื่อง พร้อมฟังก์ชัน secure boot และการกู้คืนระบบ"
+      "icon": "rotate-clockwise",
+      "title_en": "Motion control",
+      "title_th": "ควบคุมการเคลื่อนที่",
+      "body_en": "16, 32 or 64 axes with linear and circular interpolation",
+      "body_th": "16, 32 หรือ 64 แกน พร้อม linear และ circular interpolation",
+      "note_en": "Axis count depends on model",
+      "note_th": "จำนวนแกนขึ้นอยู่กับรุ่น",
+      "image": ""
+    },
+    {
+      "icon": "topology-star-3",
+      "title_en": "EtherCAT",
+      "title_th": "EtherCAT",
+      "body_en": "Up to 192 slaves with 500 µs–8 ms cycle",
+      "body_th": "ต่อ slave ได้สูงสุด 192 ตัว รอบ 500 µs–8 ms",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "tools",
+      "title_en": "Robust design",
+      "title_th": "ออกแบบทนทาน",
+      "body_en": "No internal cables and simplified thermal design reduce faults",
+      "body_th": "ไม่มีสายภายในและระบายความร้อนแบบง่าย ลดการเสีย",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "settings",
+      "title_en": "Easy maintenance",
+      "title_th": "บำรุงรักษาง่าย",
+      "body_en": "Drives, fan, battery and PCIe card reached from outside",
+      "body_th": "เข้าถึงไดรฟ์ พัดลม แบตเตอรี่ และการ์ด PCIe จากภายนอก",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "lock",
+      "title_en": "System protection",
+      "title_th": "ปกป้องระบบ",
+      "body_en": "Secure boot and recovery methods provided",
+      "body_th": "มี secure boot และวิธีกู้คืนระบบ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

@@ -29,39 +29,64 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Two built-in Ethernet ports",
-      "title_th": "Ethernet ในตัว 2 พอร์ต",
-      "body_en": "CP2E-N has two built-in Ethernet ports with an Ethernet switching function, ready for Machine to Machine communication without a separate switching hub. One port connects to the host, the other to an HMI, PLC or PC running support software. The two ports share the same IP address.",
-      "body_th": "CP2E-N มี Ethernet ในตัว 2 พอร์ต พร้อมฟังก์ชันสวิตชิง พร้อมสื่อสารระหว่างเครื่องจักรโดยไม่ต้องใช้สวิตชิงฮับแยก พอร์ตหนึ่งต่อกับระบบโฮสต์ อีกพอร์ตต่อกับ HMI, PLC หรือ PC ที่รันซอฟต์แวร์ ทั้งสองพอร์ตใช้ IP address เดียวกัน"
+      "icon": "network",
+      "title_en": "Two Ethernet ports",
+      "title_th": "Ethernet 2 พอร์ต",
+      "body_en": "Built-in switching for M2M without a separate hub",
+      "body_th": "มีสวิตช์ในตัว ต่อ M2M ได้โดยไม่ต้องใช้ฮับ",
+      "note_en": "CP2E-N30/40/60 models",
+      "note_th": "รุ่น CP2E-N30/40/60",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Up to three serial ports",
-      "title_th": "พอร์ตอนุกรมสูงสุด 3 พอร์ต",
-      "body_en": "CP2E-N can use up to three serial ports by mounting Option Boards, for open connectivity to serial devices such as bar code readers, measurement devices and inverters, with Modbus-RTU Easy Master and Slave support.",
-      "body_th": "CP2E-N ใช้พอร์ตอนุกรมได้สูงสุด 3 พอร์ตด้วยการติดตั้ง Option Board เชื่อมต่ออุปกรณ์อนุกรม เช่น เครื่องอ่านบาร์โค้ด เครื่องวัด และอินเวอร์เตอร์ได้ง่าย รองรับ Modbus-RTU Easy Master และ Slave"
+      "icon": "plug-connected",
+      "title_en": "Serial connectivity",
+      "title_th": "เชื่อมต่อ serial",
+      "body_en": "Up to three ports with Modbus-RTU master and slave",
+      "body_th": "ได้ถึง 3 พอร์ต รองรับ Modbus-RTU master และ slave",
+      "note_en": "CP2E-N with Option Boards",
+      "note_th": "CP2E-N เมื่อติดตั้ง Option Board",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "4-axis positioning with linear interpolation",
-      "title_th": "ควบคุมตำแหน่ง 4 แกนแบบ linear interpolation",
-      "body_en": "CP2E-N30/40/60 transistor-output models provide four pulse outputs up to 100 kHz and linear interpolation for up to four axes; CP2E-N14/20 support two axes. Fixed positioning on an interrupt input (IFEED instruction) suits packaging machines.",
-      "body_th": "CP2E-N30/40/60 รุ่นเอาต์พุตทรานซิสเตอร์ มีพัลส์เอาต์พุต 4 ช่อง สูงสุด 100 kHz และทำ linear interpolation ได้สูงสุด 4 แกน ส่วน CP2E-N14/20 รองรับ 2 แกน คำสั่ง IFEED สั่งเคลื่อนที่ระยะคงที่เมื่อมีสัญญาณอินเทอร์รัปต์ เหมาะกับเครื่องบรรจุภัณฑ์"
+      "icon": "target",
+      "title_en": "4-axis positioning",
+      "title_th": "Positioning 4 แกน",
+      "body_en": "Linear interpolation with 100 kHz pulse outputs",
+      "body_th": "Linear interpolation พร้อมพัลส์เอาต์พุต 100 kHz",
+      "note_en": "CP2E-N30/40/60 transistor-output models; CP2E-N14/20 support two axes",
+      "note_th": "รุ่น CP2E-N30/40/60 เอาต์พุตทรานซิสเตอร์ ส่วน CP2E-N14/20 รองรับ 2 แกน",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Battery-free operation and wide temperature range",
-      "title_th": "ไม่ต้องใช้แบตเตอรี่ ใช้งานได้ในช่วงอุณหภูมิกว้าง",
-      "body_en": "Programs are saved to built-in Flash Memory and the DM, Holding, Counter and Auxiliary areas to built-in non-volatile memory, so no battery is needed except for the clock function. The operating temperature range is -20 to 60 °C, and input/output LED indicators help quick troubleshooting.",
-      "body_th": "โปรแกรมบันทึกลง Flash Memory ในตัว และพื้นที่ DM, Holding, Counter และ Auxiliary บันทึกลงหน่วยความจำแบบ non-volatile ในตัว จึงไม่ต้องใช้แบตเตอรี่ ยกเว้นเมื่อใช้ฟังก์ชันนาฬิกา ใช้งานได้ที่อุณหภูมิ -20 ถึง 60 °C และมีไฟ LED แสดงสถานะอินพุต/เอาต์พุต ช่วยหาจุดผิดพลาดได้เร็ว"
+      "icon": "battery",
+      "title_en": "Battery-free backup",
+      "title_th": "สำรองข้อมูลไม่ใช้แบตเตอรี่",
+      "body_en": "Keeps programs and data in built-in non-volatile memory",
+      "body_th": "เก็บโปรแกรมและข้อมูลในหน่วยความจำ non-volatile ในตัว",
+      "note_en": "Battery needed only for the clock function",
+      "note_th": "ใช้แบตเตอรี่เฉพาะฟังก์ชันนาฬิกา",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Function blocks and structured text",
-      "title_th": "รองรับ Function Block และ Structured Text",
-      "body_en": "Function blocks written in ladder or structured text (ST) improve programming efficiency, with up to 64 function block definitions and 128 instances. Omron function blocks for positioning, Ethernet send/receive, Modbus-RTU master and PID with autotuning are available.",
-      "body_th": "เขียน Function Block ได้ทั้งแบบแลดเดอร์และ Structured Text (ST) ช่วยให้เขียนโปรแกรมได้เร็วขึ้น รองรับได้สูงสุด 64 definition และ 128 instance และมี Function Block ของ Omron สำหรับควบคุมตำแหน่ง รับส่งข้อมูลผ่าน Ethernet, Modbus-RTU master และ PID พร้อม autotuning"
+      "icon": "temperature",
+      "title_en": "Wide temperature range",
+      "title_th": "ช่วงอุณหภูมิกว้าง",
+      "body_en": "Operates from -20 to 60 °C",
+      "body_th": "ใช้งานได้ตั้งแต่ -20 ถึง 60 °C",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "code",
+      "title_en": "Function blocks",
+      "title_th": "Function block",
+      "body_en": "Ladder or structured text, up to 128 instances",
+      "body_th": "เขียนด้วย ladder หรือ structured text ได้ถึง 128 instance",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

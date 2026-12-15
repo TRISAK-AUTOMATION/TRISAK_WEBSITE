@@ -222,10 +222,6 @@ export default function AdminIndustryForm() {
                     </div>
                   </label>
                 </div>
-                <label className="contact-form__field" style={{ marginTop: 16 }}>
-                  <span>Explore More Link</span>
-                  <input value={form.exploreLink} onChange={(e) => set("exploreLink")(e.target.value)} placeholder="/products?category=..." />
-                </label>
 
                 <div className="industry-slide-panel__settings-row">
                   <div className="industry-slide-panel__order">

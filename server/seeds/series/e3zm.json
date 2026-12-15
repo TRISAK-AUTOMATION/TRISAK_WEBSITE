@@ -29,39 +29,74 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "SUS316L housing, IP69K",
-      "title_th": "ตัวเรือน SUS316L ระดับ IP69K",
-      "body_en": "Compact SUS316L housing with watertight construction rated IEC IP67 and DIN 40050-9 IP69K for high-pressure, high-temperature washdown.",
-      "body_th": "ตัวเรือน SUS316L ขนาดกะทัดรัด โครงสร้างกันน้ำระดับ IEC IP67 และ DIN 40050-9 IP69K ทนการล้างด้วยน้ำแรงดันสูงอุณหภูมิสูง"
+      "icon": "shield",
+      "title_en": "Stainless housing",
+      "title_th": "ตัวเรือนสแตนเลส",
+      "body_en": "Compact SUS316L body rated IP67/IP69K for washdown",
+      "body_th": "ตัวเรือน SUS316L ขนาดเล็ก ระดับ IP67/IP69K ทนการล้าง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Detergent resistance tested",
-      "title_th": "ผ่านการทดสอบความทนสารทำความสะอาด",
-      "body_en": "Detergent and chemical resistance certified by Henkel-Ecolab, tested for 240 h with agents such as sodium hydroxide, phosphoric acid and hydrogen peroxide.",
-      "body_th": "ความทนสารทำความสะอาดและสารเคมีผ่านการรับรองจาก Henkel-Ecolab ทดสอบนาน 240 ชม. กับสาร เช่น โซเดียมไฮดรอกไซด์ กรดฟอสฟอริก และไฮโดรเจนเปอร์ออกไซด์"
+      "icon": "spray",
+      "title_en": "Detergent resistant",
+      "title_th": "ทนสารทำความสะอาด",
+      "body_en": "Henkel-Ecolab certified, tested 240 h with detergents and chemicals",
+      "body_th": "รับรองโดย Henkel-Ecolab ทดสอบ 240 h กับสารเคมีทำความสะอาด",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Oil-resistant E3ZM-C",
-      "title_th": "E3ZM-C ทนน้ำมัน",
-      "body_en": "The E3ZM-C has IP67 protection with oil resistance to OMRON in-house standard, and the E3ZM-CT□2B uses a bright orange spot visible 1 m away with a 20 m sensing distance.",
-      "body_th": "E3ZM-C ป้องกันระดับ IP67 พร้อมความทนน้ำมันตามมาตรฐานภายในของ OMRON และรุ่น E3ZM-CT□2B ใช้แสงสีส้มสว่างที่มองเห็นจุดได้ไกล 1 m ระยะตรวจจับ 20 m"
+      "icon": "droplet",
+      "title_en": "Oil resistant",
+      "title_th": "ทนน้ำมัน",
+      "body_en": "IP67 with oil resistance to OMRON in-house standard",
+      "body_th": "IP67 ทนน้ำมันตามมาตรฐานภายในของ OMRON",
+      "note_en": "E3ZM-C only",
+      "note_th": "เฉพาะ E3ZM-C",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "PET bottle detection (E3ZM-B)",
-      "title_th": "ตรวจจับขวด PET (E3ZM-B)",
-      "body_en": "P-opaquing and a coaxial optical system detect transparent PET bottles regardless of shape, position and contents, and the AC3 function compensates for contamination and temperature (except E3ZM-B□T).",
-      "body_th": "เทคโนโลยี P-opaquing และระบบออปติกแบบโคแอกเซียลตรวจจับขวด PET ใสได้ไม่ขึ้นกับรูปทรง ตำแหน่ง และของที่บรรจุ ฟังก์ชัน AC3 ชดเชยผลจากความสกปรกและอุณหภูมิอัตโนมัติ (ยกเว้น E3ZM-B□T)"
+      "icon": "target",
+      "title_en": "Visible orange spot",
+      "title_th": "จุดแสงสีส้มเห็นชัด",
+      "body_en": "Bright spot visible 1 m away, 20 m sensing distance",
+      "body_th": "เห็นจุดแสงได้จากระยะ 1 m ระยะตรวจจับ 20 m",
+      "note_en": "E3ZM-CT□2B through-beam",
+      "note_th": "E3ZM-CT□2B แบบ through-beam",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Color mark detection (E3ZM-V)",
-      "title_th": "ตรวจจับมาร์คสี (E3ZM-V)",
-      "body_en": "White LED and RGB signal processing with a 50 µs response time, and 2-point or automatic teaching, in an 11 × 21 × 32 mm housing.",
-      "body_th": "ใช้ LED สีขาวและการประมวลผลสัญญาณ RGB เวลาตอบสนอง 50 µs ตั้งค่าด้วย Teaching แบบ 2 จุดหรืออัตโนมัติ ในตัวเรือนขนาด 11 × 21 × 32 mm"
+      "icon": "eye",
+      "title_en": "PET bottle detection",
+      "title_th": "ตรวจจับขวด PET",
+      "body_en": "Detects transparent bottles regardless of shape, position and contents",
+      "body_th": "ตรวจจับขวดใสได้ไม่ว่ารูปทรง ตำแหน่ง หรือสิ่งที่บรรจุ",
+      "note_en": "E3ZM-B only",
+      "note_th": "เฉพาะ E3ZM-B",
+      "image": ""
+    },
+    {
+      "icon": "temperature",
+      "title_en": "AC3 function",
+      "title_th": "ฟังก์ชัน AC3",
+      "body_en": "Compensates for contamination and temperature changes",
+      "body_th": "ชดเชยผลจากความสกปรกและอุณหภูมิ",
+      "note_en": "E3ZM-B, except E3ZM-B□T",
+      "note_th": "E3ZM-B ยกเว้น E3ZM-B□T",
+      "image": ""
+    },
+    {
+      "icon": "palette",
+      "title_en": "Color mark detection",
+      "title_th": "ตรวจจับมาร์คสี",
+      "body_en": "White LED and RGB processing with 50 µs response",
+      "body_th": "LED สีขาวและประมวลผล RGB ตอบสนอง 50 µs",
+      "note_en": "E3ZM-V only",
+      "note_th": "เฉพาะ E3ZM-V",
+      "image": ""
     }
   ],
   "spec_groups": [

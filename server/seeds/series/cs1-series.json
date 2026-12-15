@@ -13,32 +13,74 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "High capacity for large systems",
-      "title_th": "ความจุสูงสำหรับระบบขนาดใหญ่",
-      "body_en": "Up to 250,000 program steps, up to 448,000 words of data memory and up to 5,120 I/O points, with basic instructions in 0.02 μs min. and special instructions in 0.06 μs min. (CS1-H CPU Units).",
-      "body_th": "ความจุโปรแกรมสูงสุด 250,000 steps หน่วยความจำข้อมูลสูงสุด 448,000 words และ I/O สูงสุด 5,120 จุด ประมวลผลคำสั่งพื้นฐานเร็วสุด 0.02 μs และคำสั่งพิเศษเร็วสุด 0.06 μs (CPU ตระกูล CS1-H)"
+      "icon": "database",
+      "title_en": "High capacity",
+      "title_th": "ความจุสูง",
+      "body_en": "Up to 5,120 I/O points and 250K program steps",
+      "body_th": "I/O สูงสุด 5,120 จุด และโปรแกรม 250K steps",
+      "note_en": "CS1-H CPU Units",
+      "note_th": "CS1-H CPU Unit",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Duplex CPU with hot standby (CS1D)",
-      "title_th": "CPU คู่แบบ Hot Standby (CS1D)",
-      "body_en": "Two CPU Units run the same program. If an error occurs in the active CPU Unit, the standby CPU Unit takes over control without special programming, and the system returns to Duplex Mode automatically once the error is cleared.",
-      "body_th": "CPU 2 ตัวรันโปรแกรมเดียวกัน หาก CPU ที่ทำงานอยู่เกิดข้อผิดพลาด CPU สำรองจะรับช่วงควบคุมต่อโดยไม่ต้องเขียนโปรแกรมพิเศษ และระบบจะกลับเข้าโหมด Duplex เองเมื่อแก้ไขข้อผิดพลาดแล้ว"
+      "icon": "clock-bolt",
+      "title_en": "Fast execution",
+      "title_th": "ประมวลผลเร็ว",
+      "body_en": "Basic instructions in 0.02 μs, special in 0.06 μs",
+      "body_th": "คำสั่งพื้นฐาน 0.02 μs คำสั่งพิเศษ 0.06 μs",
+      "note_en": "CS1-H CPU Units, minimum times",
+      "note_th": "CS1-H CPU Unit ค่าต่ำสุด",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Duplex power supplies and online replacement",
-      "title_th": "แหล่งจ่ายไฟคู่และเปลี่ยนยูนิตขณะระบบทำงาน",
-      "body_en": "CS1D Power Supply Units supply power in parallel, so one keeps the system running if the other fails. Faulty Units can be replaced online without stopping operation.",
-      "body_th": "แหล่งจ่ายไฟ CS1D จ่ายไฟแบบขนาน หากตัวหนึ่งเสีย อีกตัวยังจ่ายไฟให้ระบบทำงานต่อได้ และเปลี่ยนยูนิตที่เสียได้โดยไม่ต้องหยุดระบบ"
+      "icon": "arrows-exchange",
+      "title_en": "Hot standby CPU",
+      "title_th": "CPU สำรองแบบ Hot standby",
+      "body_en": "Standby CPU takes over if the active CPU fails",
+      "body_th": "CPU สำรองรับงานต่อทันทีเมื่อ CPU หลักขัดข้อง",
+      "note_en": "CS1D only",
+      "note_th": "เฉพาะ CS1D",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Long-distance Expansion Racks and C200H compatibility",
-      "title_th": "แร็คขยายระยะไกลและใช้ร่วมกับ C200H ได้",
-      "body_en": "Up to two series of Long-distance Expansion Racks, each up to 50 m, for a total of 100 m. CS-series Units can be used together with about 90 models of C200H Units, and programs from C200H, C200HS, C200HX/HG/HE and CV Series PLCs can be imported.",
-      "body_th": "ต่อแร็คขยายระยะไกลได้ 2 สาย สายละไม่เกิน 50 m รวมระยะ 100 m ใช้ยูนิตตระกูล CS ร่วมกับยูนิต C200H ได้ราว 90 รุ่น และนำโปรแกรมจาก PLC รุ่น C200H, C200HS, C200HX/HG/HE และ CV Series มาใช้ได้"
+      "icon": "battery-charging",
+      "title_en": "Duplex power supply",
+      "title_th": "แหล่งจ่ายไฟคู่",
+      "body_en": "Parallel supplies keep running if one fails",
+      "body_th": "จ่ายไฟขนานกัน ระบบยังทำงานได้แม้ตัวหนึ่งเสีย",
+      "note_en": "CS1D only",
+      "note_th": "เฉพาะ CS1D",
+      "image": ""
+    },
+    {
+      "icon": "replace",
+      "title_en": "Online replacement",
+      "title_th": "เปลี่ยนยูนิตออนไลน์",
+      "body_en": "Swap faulty units without stopping operation",
+      "body_th": "เปลี่ยนยูนิตที่เสียได้โดยไม่ต้องหยุดระบบ",
+      "note_en": "CS1D only",
+      "note_th": "เฉพาะ CS1D",
+      "image": ""
+    },
+    {
+      "icon": "arrows-left-right",
+      "title_en": "Long-distance racks",
+      "title_th": "แร็คขยายระยะไกล",
+      "body_en": "Two rack series, 50 m each, 100 m total",
+      "body_th": "แร็คขยาย 2 ชุด ชุดละ 50 m รวม 100 m",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "history",
+      "title_en": "C200H compatibility",
+      "title_th": "ใช้ร่วมกับ C200H ได้",
+      "body_en": "Uses about 90 C200H unit models and imports older programs",
+      "body_th": "ใช้ยูนิต C200H ได้ราว 90 รุ่น และนำเข้าโปรแกรมเดิมได้",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

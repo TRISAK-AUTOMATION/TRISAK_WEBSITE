@@ -13,46 +13,84 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "200% starting torque at 0.5 Hz",
-      "title_th": "แรงบิดเริ่มต้น 200% ที่ 0.5 Hz",
-      "body_en": "Current vector control delivers 200% starting torque near stand-still (0.5 Hz) and torque control in open loop, so the MX2 can be used where closed loop vector drives were previously used.",
-      "body_th": "การควบคุมแบบ current vector ให้แรงบิดเริ่มต้น 200% ที่ความเร็วใกล้หยุดนิ่ง (0.5 Hz) และควบคุมแรงบิดแบบ open loop ได้ จึงใช้แทนไดรฟ์ vector แบบ closed loop ในงานที่เคยต้องใช้ได้"
+      "icon": "engine",
+      "title_en": "High starting torque",
+      "title_th": "แรงบิดเริ่มต้นสูง",
+      "body_en": "200% torque at 0.5 Hz with open-loop torque control",
+      "body_th": "แรงบิด 200% ที่ 0.5 Hz พร้อมควบคุมแรงบิดแบบ open loop",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
+      "icon": "shield-lock",
       "title_en": "Safety embedded",
-      "title_th": "ฟังก์ชันความปลอดภัยในตัว",
-      "body_en": "Safe torque off with two safety inputs and an External Device Monitoring (EDM) output, compliant with ISO 13849-1. Dual contactors at the inverter output are no longer required, and safety inputs can be linked from one inverter to another without additional safety relays.",
-      "body_th": "มี Safe torque off พร้อมอินพุตความปลอดภัย 2 ช่องและเอาต์พุต External Device Monitoring (EDM) ตามมาตรฐาน ISO 13849-1 ไม่ต้องใช้คอนแทคเตอร์คู่ที่เอาต์พุตอินเวอร์เตอร์ และต่ออินพุตความปลอดภัยจากอินเวอร์เตอร์หนึ่งไปอีกตัวได้โดยไม่ต้องใช้รีเลย์ความปลอดภัยเพิ่ม"
+      "title_th": "ความปลอดภัยในตัว",
+      "body_en": "Safe torque off with EDM output to ISO 13849-1",
+      "body_th": "Safe torque off พร้อมเอาต์พุต EDM ตาม ISO 13849-1",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Positioning and speed synchronisation",
-      "title_th": "กำหนดตำแหน่งและซิงโครไนซ์ความเร็ว",
-      "body_en": "Simple positioning without an external controller: up to 8 preset positions plus homing, with switching between speed and position mode. The MX2 can also follow an external pulse generator or encoder signal up to 32 kHz for speed synchronisation.",
-      "body_th": "กำหนดตำแหน่งแบบง่ายได้โดยไม่ต้องใช้คอนโทรลเลอร์ภายนอก ตั้งได้สูงสุด 8 ตำแหน่งพร้อม homing และสลับโหมดความเร็วกับตำแหน่งได้ อีกทั้งซิงโครไนซ์ความเร็วตามสัญญาณ pulse generator หรือ encoder ภายนอกได้สูงสุด 32 kHz"
+      "icon": "target",
+      "title_en": "Simple positioning",
+      "title_th": "กำหนดตำแหน่งแบบง่าย",
+      "body_en": "8 preset positions plus homing, no external controller",
+      "body_th": "8 ตำแหน่งพร้อม homing ไม่ต้องใช้คอนโทรลเลอร์ภายนอก",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Built-in logic programming",
-      "title_th": "เขียนโปรแกรมลอจิกในตัว",
-      "body_en": "PLC functionality as standard: flow chart or text programming in CX-Drive, up to 1000 lines of code with 5 tasks running in parallel.",
-      "body_th": "มีความสามารถแบบ PLC เป็นมาตรฐาน เขียนโปรแกรมแบบ flow chart หรือข้อความใน CX-Drive ได้สูงสุด 1000 บรรทัด และรัน 5 task พร้อมกัน"
+      "icon": "repeat",
+      "title_en": "Speed synchronisation",
+      "title_th": "ซิงโครไนซ์ความเร็ว",
+      "body_en": "Follows pulse or encoder signals up to 32 kHz",
+      "body_th": "ตามสัญญาณพัลส์หรือ encoder ได้ถึง 32 kHz",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "IM and PM motor control",
-      "title_th": "ควบคุมมอเตอร์ IM และ PM",
-      "body_en": "Drives both induction motors and permanent magnet motors, with one-parameter auto-tuning.",
-      "body_th": "ขับได้ทั้งมอเตอร์เหนี่ยวนำและมอเตอร์แม่เหล็กถาวร พร้อม auto-tuning ด้วยการตั้งค่าเพียงพารามิเตอร์เดียว"
+      "icon": "code",
+      "title_en": "Built-in logic",
+      "title_th": "ลอจิกในตัว",
+      "body_en": "Up to 1000 lines and 5 parallel tasks in CX-Drive",
+      "body_th": "สูงสุด 1000 บรรทัด รัน 5 task พร้อมกันใน CX-Drive",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Network integration and 24 VDC backup",
-      "title_th": "ต่อเครือข่ายและไฟสำรอง 24 VDC",
-      "body_en": "RS485 Modbus is built in and EtherCAT is available as an option board. A USB port allows PC programming, and an external 24 VDC supply keeps the control board and network communication running even if the main input is removed.",
-      "body_th": "มี RS485 Modbus ในตัวและต่อ EtherCAT ได้ด้วยบอร์ดเสริม มีพอร์ต USB สำหรับตั้งค่าผ่าน PC และไฟเลี้ยง 24 VDC ภายนอกช่วยให้บอร์ดควบคุมและการสื่อสารทำงานต่อได้แม้ไฟหลักถูกตัด"
+      "icon": "circuit-motor",
+      "title_en": "Two motor types",
+      "title_th": "มอเตอร์ 2 แบบ",
+      "body_en": "Drives induction and PM motors with one-parameter auto-tuning",
+      "body_th": "ขับมอเตอร์เหนี่ยวนำและ PM พร้อม auto-tuning พารามิเตอร์เดียว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "network",
+      "title_en": "Network ready",
+      "title_th": "พร้อมต่อเครือข่าย",
+      "body_en": "Built-in RS485 Modbus, EtherCAT via option board",
+      "body_th": "RS485 Modbus ในตัว, EtherCAT ผ่านบอร์ดเสริม",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "battery-charging",
+      "title_en": "24 VDC backup",
+      "title_th": "ไฟสำรอง 24 VDC",
+      "body_en": "Keeps control board and network running without main power",
+      "body_th": "บอร์ดควบคุมและเครือข่ายทำงานต่อแม้ไฟหลักดับ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

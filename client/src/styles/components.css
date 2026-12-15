@@ -1208,26 +1208,6 @@
   background: #fff;
 }
 
-.industry-slide__explore {
-  align-self: flex-start;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #fff;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
-  padding-bottom: 4px;
-  transition: border-color 0.2s ease, opacity 0.2s ease;
-}
-
-.industry-slide__explore:hover {
-  border-color: #fff;
-  opacity: 0.85;
-}
-
 /* ---- side slide content (vertical text) ---- */
 .industry-slide__vertical {
   position: absolute;
@@ -1454,30 +1434,6 @@
 }
 .industry-slide__bullets li::before {
   background: #8fa6ff;
-}
-.industry-slide__explore {
-  gap: 10px;
-  padding: 10px 20px;
-  border: 0;
-  border-radius: 999px;
-  background: #ffffff;
-  color: #0b1b3f;
-  font-family: inherit;
-  font-size: 14px;
-  font-weight: 600;
-  letter-spacing: 0;
-  text-transform: none;
-  transition: background 0.2s ease;
-}
-.industry-slide__explore:hover {
-  opacity: 1;
-  background: #e8eeff;
-}
-.industry-slide__explore .btn-arrow {
-  transition: translate 0.2s ease;
-}
-.industry-slide__explore:hover .btn-arrow {
-  translate: 4px 0;
 }
 .industries-slider__arrow {
   width: 44px;
@@ -2771,6 +2727,14 @@
   font-weight: 700;
   line-height: 1.3;
   text-wrap: balance;
+  color: #454957;
+  transition: color 0.3s ease;
+}
+
+@media (hover: hover) {
+  .bf__tab:hover .bf__tab-title {
+    color: var(--bf-glow);
+  }
 }
 
 .bf__tab-icon {
@@ -2979,7 +2943,7 @@
   font-weight: 800;
   line-height: 1.15;
   letter-spacing: -0.01em;
-  color: var(--bf-ink);
+  color: #454957;
   text-wrap: balance;
 }
 
@@ -7527,21 +7491,81 @@
   background: currentColor;
 }
 
+/* scroll cue: a mouse with a moving wheel, bottom centre of the story */
+.story__scroll-cue {
+  position: absolute;
+  left: 50%;
+  bottom: 28px;
+  z-index: 5;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: #0b1b3f;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+.story__scroll-cue.is-hidden {
+  opacity: 0;
+}
+.story__scroll-mouse {
+  position: relative;
+  width: 26px;
+  height: 40px;
+  border: 2px solid currentColor;
+  border-radius: 14px;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.5));
+}
+.story__scroll-mouse::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 7px;
+  width: 4px;
+  height: 8px;
+  margin-left: -2px;
+  border-radius: 2px;
+  background: currentColor;
+  animation: story-scroll-wheel 1.6s ease-in-out infinite;
+}
+.story__scroll-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+@keyframes story-scroll-wheel {
+  0% { transform: translateY(0); opacity: 1; }
+  70% { transform: translateY(12px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .story__scroll-mouse::before { animation: none; }
+}
+
 /* chapters: copy on the left, over the photo */
 .story__stage {
   position: absolute;
   inset: 0;
   z-index: 4;
   display: grid;
-  grid-template-columns: minmax(0, 720px);
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
 }
 
+/* text on the left (year / chapter / timeline as rows 1–3); a year's
+   products fill the right column on the same rows (.story__showcase) */
 .story__copy {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
+  display: grid;
+  grid-template-columns: minmax(0, 720px) minmax(0, 1fr);
+  column-gap: clamp(24px, 3vw, 56px);
+  justify-items: start;
   min-width: 0;
+}
+.story__copy > :not(.story__showcase) {
+  grid-column: 1;
 }
 
 .story__year {
@@ -7704,23 +7728,29 @@
   inset: 0;
   z-index: 0;
   overflow: hidden;
-  background: #0a1a52;
+  background: #f4f7fd;
 }
 
-/* light tint so the photo shows through, a little heavier on the left behind the text */
+/* light wash as on the other page heroes (.hero--home .hero__bg-scrim):
+   white behind the copy on the left, clear on the right so the photo shows */
 .story__scrim {
   position: absolute;
   inset: 0;
   z-index: 1;
   background:
-    linear-gradient(90deg, rgba(10, 14, 32, 0.3) 0%, rgba(10, 14, 32, 0.1) 70%, rgba(10, 14, 32, 0) 100%),
-    linear-gradient(180deg, rgba(10, 14, 32, 0.28) 0%, rgba(10, 14, 32, 0.18) 45%, rgba(10, 14, 32, 0.3) 100%);
+    linear-gradient(180deg, rgba(255, 255, 255, 0.85) 0, rgba(255, 255, 255, 0) calc(var(--header-offset, 72px) * 1.7)),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.94) 0%, rgba(240, 245, 255, 0.86) 34%, rgba(232, 240, 255, 0.45) 56%, rgba(232, 240, 255, 0) 74%),
+    linear-gradient(0deg, rgba(240, 245, 255, 0.6) 0%, rgba(240, 245, 255, 0) 28%);
+}
+@media (max-width: 1024px) {
+  .story__scrim {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.82) 0%, rgba(240, 245, 255, 0.78) 100%);
+  }
 }
 
+/* the grid's screen blend vanishes on the light wash (as on Home) */
 .story__grid {
-  z-index: 2;
-  opacity: 0.15;
-  mix-blend-mode: screen;
+  display: none;
 }
 
 .story__shot {
@@ -7755,21 +7785,20 @@
   }
 }
 
-/* entry without a photo: a brand-blue backdrop with its logo (white) on the right */
+/* entry without a photo: a pale backdrop with its logo on the right */
 .story__shot-plate {
   display: grid;
   place-items: center end;
   height: 100%;
   padding-right: 10vw;
   background:
-    radial-gradient(ellipse 60% 70% at 75% 40%, rgba(79, 123, 255, 0.45), transparent 70%),
-    linear-gradient(135deg, #0d2997 0%, #071547 100%);
+    radial-gradient(ellipse 60% 70% at 75% 40%, rgba(79, 123, 255, 0.18), transparent 70%),
+    linear-gradient(135deg, #ffffff 0%, #e8eefb 100%);
 }
 
 .story__shot-plate img {
   max-width: 30vw;
   max-height: 96px;
-  filter: brightness(0) invert(1);
   opacity: 0.85;
 }
 
@@ -7778,7 +7807,7 @@
   font-size: clamp(3rem, 6vw, 5.5rem);
   font-weight: 800;
   letter-spacing: 0.06em;
-  color: rgba(255, 255, 255, 0.85);
+  color: #0b3fa8;
 }
 
 /* Admin preview: the same view, standing still (years switch chapters) */
@@ -7788,47 +7817,8 @@
   height: clamp(560px, 78vh, 760px);
 }
 
-/* pinned: white text over the darkened photo, light brand blue accents */
 .story--pinned {
-  background: #0a1a52;
-}
-.story--pinned .story__year {
-  color: #ffffff;
-  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45);
-}
-.story--pinned .story__title {
-  color: #ffffff;
-  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45);
-}
-.story--pinned .story__body {
-  color: rgba(255, 255, 255, 0.88);
-  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.35);
-}
-.story--pinned .story__logo {
-  filter: brightness(0) invert(1);
-}
-.story--pinned .story__years-item {
-  color: rgba(255, 255, 255, 0.7);
-}
-.story--pinned .story__years-item:hover,
-.story--pinned .story__years-item.is-active {
-  color: #ffffff;
-}
-.story--pinned .story__years-item:not(:last-child)::after {
-  background: rgba(255, 255, 255, 0.25);
-}
-.story--pinned .story__years-item::before {
-  background: rgba(255, 255, 255, 0.45);
-}
-.story--pinned .story__years-item:hover::before {
-  background: rgba(255, 255, 255, 0.75);
-}
-.story--pinned .story__years-item.is-active::before {
-  background: #8fa6ff;
-  box-shadow: 0 0 0 2px #0a1a52, 0 0 0 4px #8fa6ff;
-}
-.story--pinned .story__years-item:focus-visible {
-  outline-color: #8fa6ff;
+  background: #f4f7fd;
 }
 
 /* ---- flow version (mobile, tablet, reduced motion) ---- */
@@ -8034,6 +8024,10 @@
   font-size: clamp(2rem, 4vw, 3.4rem);
   letter-spacing: -0.02em;
   color: #0b1b3f;
+}
+
+.why__title-accent {
+  color: var(--accent-signal);
 }
 
 /* the rule under the heading draws itself as the section scrolls in */
@@ -9382,19 +9376,11 @@
   transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
 }
 
-a.sol-work__link:hover {
-  border-color: rgba(13, 41, 151, 0.3);
-  box-shadow: 0 18px 40px -24px rgba(11, 27, 63, 0.45);
-  transform: translateY(-2px);
-}
-
-a.sol-work__link:focus-visible {
-  outline: 2px solid var(--accent-signal);
-  outline-offset: 2px;
-}
-
 .sol-work__media {
   aspect-ratio: 16 / 10;
+  flex-shrink: 0;
+  /* without it a tall photo stretches the box past 16:10 (aspect-ratio yields to content size) */
+  overflow: hidden;
   background: linear-gradient(135deg, #0d2997, #0a1a52);
 }
 
@@ -9425,7 +9411,17 @@ a.sol-work__link:focus-visible {
   margin: 0;
   font-size: 18px;
   line-height: 1.35;
+  text-transform: none; /* long project names: show as typed, not the global h3 caps */
+  letter-spacing: 0;
   color: #0b1b3f;
+}
+
+.sol-work__body {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text);
+  white-space: pre-line; /* the admin's line breaks */
 }
 
 .sol-work__result {
@@ -9433,46 +9429,6 @@ a.sol-work__link:focus-visible {
   font-size: 15px;
   line-height: 1.55;
   color: var(--text-muted);
-}
-
-.sol-work__more {
-  margin-top: auto;
-  padding-top: 8px;
-  font-size: 14px;
-  font-weight: 600;
-  color: #0d2997;
-}
-
-/* one project's page */
-.sol-case__inner {
-  max-width: 760px;
-}
-
-.sol-case__result {
-  margin: 0 0 28px;
-  padding-left: 18px;
-  border-left: 3px solid #0d2997;
-  font-size: clamp(18px, 2vw, 21px);
-  font-weight: 600;
-  line-height: 1.5;
-  color: #0b1b3f;
-}
-
-.sol-case__body p {
-  margin: 0 0 1.1em;
-  font-size: 16.5px;
-  line-height: 1.75;
-  color: var(--text);
-  white-space: pre-line;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .sol-work__link {
-    transition: none;
-  }
-  a.sol-work__link:hover {
-    transform: none;
-  }
 }
 
 /* scope of work */
@@ -9849,7 +9805,11 @@ a.sol-work__link:focus-visible {
   border-radius: inherit;
   box-shadow: inset 0 0 0 2px var(--brand);
   opacity: 0;
+  transition: opacity 0.3s ease;
   pointer-events: none;
+}
+.brand-card:hover .brand-card__ring {
+  opacity: 1;
 }
 .brand-card__ring.is-flash {
   animation: brand-flash 2s ease;
@@ -9922,7 +9882,7 @@ a.sol-work__link:focus-visible {
   outline-offset: 3px;
 }
 
-/* the glow that follows the pointer */
+/* a soft brand glow, lit only by the GroupBanner flash */
 .brand-card__glow {
   position: absolute;
   inset: 0;
@@ -9935,9 +9895,6 @@ a.sol-work__link:focus-visible {
   opacity: 0;
   transition: opacity 0.3s ease;
   pointer-events: none;
-}
-.brand-card:hover .brand-card__glow {
-  opacity: 1;
 }
 
 .brand-card__logo {
@@ -10142,7 +10099,6 @@ a.brand-card__chip:focus-visible {
   transform: translateY(-4px);
   transition-delay: calc(var(--k, 0) * 60ms);
 }
-.brand-shot:hover .brand-shot__media,
 .brand-shot:focus-visible .brand-shot__media {
   box-shadow: 0 0 0 1.5px var(--brand);
 }
@@ -10884,6 +10840,18 @@ a.brand-card__chip:focus-visible {
 /* no photo: light hero */
 .sol-hero .sol-hero__tab {
   color: #3d4566;
+  background: #ffffff;
+}
+/* "Our services": solid white with blue text, readable over the photo */
+.sol-hero .btn-light {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: var(--accent-signal);
+}
+.sol-hero .btn-light:hover {
+  background: var(--accent-signal);
+  border-color: var(--accent-signal);
+  color: var(--on-accent);
 }
 .sol-hero .sol-hero__tab:hover {
   border-color: var(--line-strong);
@@ -10963,6 +10931,11 @@ a.brand-card__chip:focus-visible {
 .product-listing-section > .container > .breadcrumb,
 .product-listing-section > .container > nav:first-child {
   margin-bottom: 20px;
+}
+
+/* product-type heroes: copy sits in the vertical middle (other heroes keep it at the bottom) */
+.hero.guide-hero {
+  align-items: center;
 }
 
 /* Servo / Inverter: the intro follows the sub directly (the sub has no bottom margin here) */
@@ -11489,4 +11462,658 @@ button.home-closing__btn {
 .group-banner::after {
   bottom: -190px;
   height: 260px;
+}
+
+/* =========================================================
+   History story: a year with a product photo. Navy stage with a glow, the
+   brand's mark top right, the product (cut-out PNG) standing on a floor
+   with its reflection; it slides in when its year arrives. A year marked
+   "archive" shows its photo in an old-photo tone.
+   ========================================================= */
+.story__shot--product {
+  background:
+    radial-gradient(ellipse 45% 55% at 72% 58%, rgba(70, 120, 255, 0.14), transparent 70%),
+    radial-gradient(ellipse 70% 25% at 70% 92%, rgba(120, 160, 255, 0.12), transparent 70%),
+    linear-gradient(135deg, #ffffff 0%, #f0f4fc 55%, #e6ecf8 100%);
+}
+.story__shot--product.is-active > img {
+  animation: none;
+}
+/* an entry photo behind the product, faint (optional) */
+.story__shot > .story__shot-backdrop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.16;
+  mix-blend-mode: luminosity;
+}
+/* right column of the text grid: one layer per product year, stacked; the
+   brand sits level with the year, the products run from the title down to
+   the timeline (rows shared with the text through subgrid) */
+.story__showcase {
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  display: grid;
+  grid-template-rows: subgrid;
+  justify-self: stretch;
+  min-width: 0;
+}
+.story__showcase-item {
+  grid-area: 1 / 1 / -1 / -1;
+  display: grid;
+  grid-template-rows: subgrid;
+  min-width: 0;
+  visibility: hidden;
+  /* stays visible while it fades out */
+  transition: visibility 0s linear 0.7s;
+}
+.story__showcase-item.is-active {
+  visibility: visible;
+  transition-delay: 0s;
+}
+.story__showcase-brand {
+  grid-row: 1;
+  align-self: center;
+  justify-self: center;
+  height: clamp(40px, 6vw, 76px);
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  opacity: 0.92;
+}
+.story__showcase-products {
+  grid-row: 2 / -1;
+  /* sized by the rows only, never by the photos' own height */
+  contain: size;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+}
+.story__showcase-products img {
+  filter: drop-shadow(0 30px 40px rgba(0, 6, 30, 0.55));
+  /* a photo that is not cut out still looks placed, as a rounded tile */
+  border-radius: 18px;
+}
+.story__showcase-item:not(.is-active) .product-marquee__track {
+  animation-play-state: paused;
+}
+
+/* products of a year on an endless right-to-left belt */
+.product-marquee {
+  container-type: inline-size;
+  overflow: hidden;
+}
+.product-marquee__track {
+  display: flex;
+  width: max-content;
+  height: 100%;
+  animation: product-marquee var(--marquee-time, 12s) linear infinite;
+}
+.product-marquee__set {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  min-width: 100cqw;
+  height: 100%;
+}
+.product-marquee__set img {
+  height: 100%;
+  width: auto;
+  max-width: none;
+  object-fit: contain;
+  padding: 0 24px;
+}
+.product-marquee:hover .product-marquee__track {
+  animation-play-state: paused;
+}
+@keyframes product-marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .product-marquee__track {
+    animation: none;
+  }
+}
+/* the scrim stays light on a product year (the stage is dark already) */
+.story--pinned:has(.story__shot--product.is-active) .story__scrim {
+  opacity: 0.45;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .story__showcase-brand,
+  .story__showcase-products {
+    opacity: 0;
+    transition: opacity 0.7s ease, translate 1s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .story__showcase-brand {
+    translate: 0 -16px;
+  }
+  .story__showcase-products {
+    translate: 60px 0;
+  }
+  .story__showcase-item.is-active .story__showcase-brand,
+  .story__showcase-item.is-active .story__showcase-products {
+    opacity: 1;
+    translate: 0 0;
+    transition-delay: 0.25s;
+  }
+}
+
+/* old-photo tone */
+.story__shot.is-archive > img,
+.story__shot.is-archive .story__shot-backdrop,
+.story__flow-image.is-archive {
+  filter: sepia(0.75) saturate(0.8) contrast(1.05) brightness(0.92);
+}
+
+/* products of that time: small chips under the text */
+.story__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.story__tags a {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.06);
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+.story__tags a:hover,
+.story__tags a:focus-visible {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: #ffffff;
+}
+/* plain list (phones): chips on a light page, product on a navy tile */
+.story--flow .story__tags a {
+  border-color: rgba(13, 41, 151, 0.25);
+  color: var(--accent-signal);
+  background: transparent;
+}
+.story__flow-image--product {
+  aspect-ratio: 16 / 9;
+  padding: 24px 0;
+  background:
+    radial-gradient(ellipse 60% 60% at 50% 60%, rgba(70, 120, 255, 0.35), transparent 70%),
+    linear-gradient(135deg, #081a5e 0%, #040c33 100%);
+}
+
+/* Home hero milestones: bolder navy numbers, darker labels; a white halo
+   keeps them readable over the photo now that there is no card. */
+.hero--home .hero-stats__label,
+.hero--home .hero-stats__num,
+.hero--home .hero-stats__name {
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.95), 0 0 14px rgba(255, 255, 255, 0.8);
+}
+/* centred over the middle stat; padding-left offsets the trailing letter-spacing */
+.hero--home .hero-stats__label {
+  text-align: center;
+  padding-left: 0.32em;
+  margin-bottom: 14px;
+  font-weight: 700;
+  color: var(--accent-signal);
+}
+.hero--home .hero-stats__num {
+  font-weight: 800;
+  color: var(--accent-signal);
+  font-variant-numeric: tabular-nums;
+}
+.hero--home .hero-stats__name {
+  font-size: 13.5px;
+  line-height: 1.45;
+  font-weight: 500;
+  color: var(--hero-navy);
+}
+/* the left wash is lighter now (PR #146): the small eyebrow needs weight */
+.hero--home .hero__meta {
+  font-weight: 600;
+}
+.hero--home .hero-stats__cell + .hero-stats__cell {
+  border-left-color: var(--line);
+}
+@media (max-width: 560px) {
+  .hero--home .hero-stats__name {
+    font-size: 11.5px;
+  }
+}
+
+/* Home "TRISAK GROUP" band: the same flat off-white as the sections below
+   (brands #f5f8fe, solutions #f6f8fc) instead of graph paper, opening on
+   the pale blue of the hero's bottom edge; one soft glow behind the card. */
+.group-banner {
+  background:
+    radial-gradient(ellipse 45% 55% at 78% 40%, rgba(26, 79, 224, 0.07), transparent 70%),
+    linear-gradient(180deg, #eef3fc 0%, #f5f8fe clamp(200px, 30vh, 320px), #f5f8fe 100%);
+}
+
+/* TRISAK GROUP band, less empty:
+   - tighter gap from the slide dots to the brands heading
+   - the full-width rule becomes a short blue lead fading into a hairline,
+     so the band and the brands read as one story
+   - datasheet-style outline drawings in the side margins (servo drive left,
+     servo motor right), the same language as the brands and solutions
+     sections; hidden where there's no margin. The band and the brands share
+     one colour, so the old white sweep (::after) is no longer needed. */
+.group-banner__next {
+  margin-top: clamp(28px, 3.5vw, 44px);
+}
+.brands-head {
+  padding-top: clamp(22px, 2.6vw, 30px);
+  border-top: 0;
+  background:
+    linear-gradient(var(--accent-signal), var(--accent-signal)) 0 0 / 56px 2px no-repeat,
+    linear-gradient(90deg, rgba(11, 26, 92, 0.16), rgba(11, 26, 92, 0) 70%) 0 0 / 100% 1px no-repeat;
+}
+.group-banner::before,
+.group-banner::after {
+  display: block;
+  content: "";
+  position: absolute;
+  top: clamp(64px, 8vw, 112px);
+  bottom: auto;
+  left: auto;
+  right: auto;
+  z-index: -1;
+  width: 220px;
+  height: 420px;
+  transform: none;
+  filter: none;
+  background: no-repeat 0 0 / 220px 420px;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 78%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 78%, transparent 100%);
+  pointer-events: none;
+}
+.group-banner::before {
+  left: calc(50% - var(--page-max) / 2 + var(--gutter) - 270px);
+  background-image: url("../assets/patterns/servo-drive-drawing.svg");
+}
+.group-banner::after {
+  right: calc(50% - var(--page-max) / 2 + var(--gutter) - 270px);
+  background-image: url("../assets/patterns/servo-motor-drawing.svg");
+}
+@media (max-width: 1279px) {
+  .group-banner::before,
+  .group-banner::after {
+    display: none;
+  }
+}
+
+/* History "Today" -> "Our Business Fields": one continuous background.
+   The fields band used to start with a corner glow and a graph-paper grid,
+   which showed as a hard-edged block under the statistics. Now it carries
+   on from the white end of "Today" into the same flat off-white as the
+   Home page (#f5f8fe), and the gap between the two is about half. */
+.bf {
+  padding-top: clamp(28px, 3.5vw, 52px);
+  background: linear-gradient(180deg, #ffffff 0%, #f5f8fe clamp(240px, 30vh, 360px), #f5f8fe 100%);
+}
+.bf::before {
+  display: none;
+}
+.today {
+  padding-bottom: clamp(36px, 4.5vw, 60px);
+}
+/* the same datasheet-style margin drawings as the Home page: a PLC on the
+   left, an HMI panel on the right, beside the fields' head; hidden where
+   there's no margin */
+.bf::before,
+.bf::after {
+  display: block;
+  content: "";
+  position: absolute;
+  inset: auto;
+  top: clamp(20px, 3vw, 48px);
+  z-index: -1;
+  width: 220px;
+  height: 420px;
+  background: no-repeat 0 0 / 220px 420px;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 78%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 78%, transparent 100%);
+  -webkit-mask-composite: source-over;
+  mask-composite: add;
+  pointer-events: none;
+}
+.bf::before {
+  left: calc(50% - var(--page-max) / 2 + var(--gutter) - 270px);
+  background-image: url("../assets/patterns/plc-rack-drawing.svg");
+}
+.bf::after {
+  right: calc(50% - var(--page-max) / 2 + var(--gutter) - 270px);
+  background-image: url("../assets/patterns/hmi-panel-drawing.svg");
+}
+@media (max-width: 1279px) {
+  .bf::before,
+  .bf::after {
+    display: none;
+  }
+}
+
+/* =========================================================
+   History story polish
+   1. Cut-out products get a light rim + glow so dark parts stay visible;
+      a JPG (own white background) shows as a white card.
+   2. The faint photo behind a product year steps back (softer, blurred) so
+      its signage stops competing with the brand mark and the products.
+   3. Timeline: bigger dots and labels, the path already travelled is filled.
+   ========================================================= */
+.story__showcase-products {
+  padding-block: 10px 26px;
+}
+/* cut-out PNGs stand free on the stage: a soft blue glow keeps black
+   products from sinking into the navy (no rim: it read as a white outline) */
+.story__showcase-products img {
+  border-radius: 0;
+  filter:
+    drop-shadow(0 0 28px rgba(120, 160, 255, 0.22))
+    drop-shadow(0 28px 36px rgba(0, 6, 30, 0.55));
+}
+/* a JPG has its own (white) background: show it as a card instead */
+.story__showcase-products img:is([src$=".jpg" i], [src$=".jpeg" i]) {
+  box-sizing: border-box;
+  margin: 0 12px;
+  padding: clamp(14px, 1.6vw, 24px);
+  border-radius: 20px;
+  background: #fff;
+  box-shadow:
+    0 22px 44px -12px rgba(0, 6, 30, 0.6),
+    0 0 60px -6px rgba(110, 150, 255, 0.35);
+  filter: none;
+}
+.story__shot > .story__shot-backdrop {
+  opacity: 0.1;
+  filter: blur(3px);
+  transform: scale(1.04);
+}
+.story--pinned:has(.story__shot--product.is-active) .story__scrim {
+  opacity: 0.8;
+}
+
+.story__years {
+  margin-top: clamp(24px, 4.5vh, 44px);
+}
+.story__years-item {
+  flex-basis: 76px;
+  padding-top: 34px;
+  font-size: 16px;
+}
+.story__years-item::before {
+  top: 2px;
+  width: 20px;
+  height: 20px;
+  margin-left: -10px;
+}
+.story__years-item:not(:last-child)::after {
+  top: 11px;
+  height: 2px;
+}
+.story--pinned .story__years-item:not(:last-child)::after {
+  background: rgba(255, 255, 255, 0.22);
+}
+/* travelled: line and dot before the current year in the accent */
+.story--pinned .story__years-item:has(~ .is-active)::after,
+.story--pinned .story__years-item:has(~ .is-active)::before {
+  background: #8fa6ff;
+}
+.story--pinned .story__years-item:has(~ .is-active) {
+  color: rgba(255, 255, 255, 0.85);
+}
+.story--pinned .story__years-item.is-active::before {
+  box-shadow: 0 0 0 3px #0a1a52, 0 0 0 5px #8fa6ff, 0 0 18px 4px rgba(143, 166, 255, 0.55);
+}
+.story--pinned .story__years-item.is-active {
+  font-size: 17px;
+}
+/* a company name like "TRISAK AUTOMATION CO., LTD." stays on one line */
+.story--pinned .story__title {
+  max-width: 30ch;
+}
+/* the product belt runs wider: from just past the text out to the screen
+   edge (its edges still fade), so a slide doesn't feel boxed in */
+.story__showcase-products {
+  /* the text column is 720px but its copy is narrower: start just past it */
+  margin-left: calc(-1 * (clamp(24px, 3vw, 56px) + 150px));
+  margin-right: calc(-1 * max(var(--gutter), (100vw - var(--page-max)) / 2 + var(--gutter)));
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 86%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 86%, transparent);
+}
+
+/* History story on the light wash (PR #140):
+   - the belt clips its own overflow, so the products' blue glow and drop
+     shadow were cut off at its edges and read as a pale box. On white the
+     glow isn't needed: a soft neutral contact shadow, room below for it,
+     and the belt fades out at the top and bottom as well as the sides.
+   - travelled years were still white labels (dark-theme rule): navy-grey now;
+     the current dot's ring matches the light stage. */
+.story__showcase-products {
+  padding-block: 8px 52px;
+  -webkit-mask-image:
+    linear-gradient(90deg, transparent, #000 8%, #000 86%, transparent),
+    linear-gradient(180deg, transparent, #000 6%, #000 88%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(90deg, transparent, #000 8%, #000 86%, transparent),
+    linear-gradient(180deg, transparent, #000 6%, #000 88%, transparent);
+  mask-composite: intersect;
+}
+.story__showcase-products img {
+  filter: drop-shadow(0 16px 18px rgba(11, 27, 63, 0.16)) drop-shadow(0 4px 6px rgba(11, 27, 63, 0.1));
+}
+.story__showcase-products img:is([src$=".jpg" i], [src$=".jpeg" i]) {
+  box-shadow: 0 18px 36px -14px rgba(11, 27, 63, 0.28);
+  filter: none;
+}
+.story--pinned .story__years-item:has(~ .is-active) {
+  color: #5a6690;
+}
+.story--pinned .story__years-item.is-active::before {
+  box-shadow: 0 0 0 3px #f4f7fd, 0 0 0 5px var(--accent-signal), 0 0 16px 3px rgba(13, 41, 151, 0.25);
+}
+
+/* History story opening: until the data is in, the copy waits hidden; then
+   the photo eases in from a slight zoom, the year rolls up from 0000, the
+   title, text and timeline rise in one after another and the timeline line
+   draws across. After that the next year's dot keeps a soft ping. */
+.story--pinned.is-entering .story__copy {
+  visibility: hidden;
+}
+@keyframes story-rise {
+  from { opacity: 0; transform: translateY(26px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes story-media-in {
+  from { opacity: 0; transform: scale(1.08); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes story-line-draw {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes story-dot-in {
+  from { opacity: 0; transform: scale(0.2); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes story-dot-ping {
+  0% { box-shadow: 0 0 0 0 rgba(13, 41, 151, 0.35); }
+  70%, 100% { box-shadow: 0 0 0 12px rgba(13, 41, 151, 0); }
+}
+.story--pinned.is-entered .story__media {
+  animation: story-media-in 1.6s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+.story--pinned.is-entered .story__year {
+  animation: story-rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.15s backwards;
+}
+.story--pinned.is-entered .story__chapters {
+  animation: story-rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.45s backwards;
+}
+.story--pinned.is-entered .story__years {
+  animation: story-rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.7s backwards;
+}
+.story--pinned.is-entered .story__showcase {
+  animation: story-rise 1s cubic-bezier(0.16, 1, 0.3, 1) 0.55s backwards;
+}
+.story--pinned.is-entered .story__years-item::before {
+  animation: story-dot-in 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) backwards;
+}
+.story--pinned.is-entered .story__years-item:not(:last-child)::after {
+  transform-origin: left center;
+  animation: story-line-draw 0.45s ease-out backwards;
+}
+/* one item after another along the line */
+.story--pinned.is-entered .story__years-item:nth-child(1)::before { animation-delay: 0.85s; }
+.story--pinned.is-entered .story__years-item:nth-child(1)::after { animation-delay: 0.95s; }
+.story--pinned.is-entered .story__years-item:nth-child(2)::before { animation-delay: 1.15s; }
+.story--pinned.is-entered .story__years-item:nth-child(2)::after { animation-delay: 1.25s; }
+.story--pinned.is-entered .story__years-item:nth-child(3)::before { animation-delay: 1.45s; }
+.story--pinned.is-entered .story__years-item:nth-child(3)::after { animation-delay: 1.55s; }
+.story--pinned.is-entered .story__years-item:nth-child(4)::before { animation-delay: 1.75s; }
+.story--pinned.is-entered .story__years-item:nth-child(4)::after { animation-delay: 1.85s; }
+.story--pinned.is-entered .story__years-item:nth-child(5)::before { animation-delay: 2.05s; }
+.story--pinned.is-entered .story__years-item:nth-child(5)::after { animation-delay: 2.15s; }
+.story--pinned.is-entered .story__years-item:nth-child(n + 6)::before,
+.story--pinned.is-entered .story__years-item:nth-child(n + 6)::after { animation-delay: 2.3s; }
+/* the next year invites a click / scroll (after the opening has played) */
+.story--pinned.is-entered .story__years-item.is-next::before {
+  animation:
+    story-dot-in 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) backwards,
+    story-dot-ping 1.8s ease-out 2.4s infinite;
+}
+
+/* scroll cue: stays on every year; drawn for the light stage (no dark
+   shadows), it rises in with the opening and bobs gently */
+.story__scroll-cue {
+  color: var(--accent-signal);
+}
+.story__scroll-mouse {
+  filter: none;
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 6px 16px -6px rgba(11, 27, 63, 0.35);
+}
+.story__scroll-label {
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.95), 0 0 12px rgba(255, 255, 255, 0.8);
+}
+@keyframes story-cue-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(6px); }
+}
+.story--pinned.is-entered .story__scroll-cue {
+  animation: story-rise 0.8s ease 2s backwards;
+}
+.story--pinned.is-entered .story__scroll-mouse {
+  animation: story-cue-bob 2.4s ease-in-out 2.8s infinite;
+}
+
+/* =========================================================
+   Hero light wash, one standard for every photo hero (desktop).
+   The wash was wider and thicker than the copy needs: it ran to ~74% of the
+   width, a milky band sat under the menu and a third layer rose from the
+   bottom, so the photos looked foggy. Now: white only behind the copy (clear
+   by ~58%), a thin band for the menu, a short bottom fade, and the photo a
+   touch crisper. Tablet / phone keep their even tint (text spans the width).
+   ========================================================= */
+@media (min-width: 1025px) {
+  .hero__bg-scrim,
+  .hero--home .hero__bg-scrim,
+  .as-hero__media::after {
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.6) 0, rgba(255, 255, 255, 0) calc(var(--header-offset, 72px) * 1.25)),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.92) 0%, rgba(242, 246, 255, 0.8) 30%, rgba(236, 242, 255, 0.38) 46%, rgba(236, 242, 255, 0) 58%),
+      linear-gradient(0deg, rgba(240, 245, 255, 0.4) 0%, rgba(240, 245, 255, 0) 16%);
+  }
+  .hero--has-bg .hero__bg-image,
+  .hero--has-bg .hero__bg-video,
+  .as-hero__media img,
+  .as-hero__media video {
+    filter: saturate(1.08) contrast(1.05);
+  }
+
+  /* History: the photo (a white building) is bright already, so less white
+     on top and a little more contrast to give the facade some depth */
+  .story__scrim {
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.5) 0, rgba(255, 255, 255, 0) calc(var(--header-offset, 72px) * 1.2)),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.88) 0%, rgba(242, 246, 255, 0.72) 28%, rgba(236, 242, 255, 0.3) 44%, rgba(236, 242, 255, 0) 56%),
+      linear-gradient(0deg, rgba(240, 245, 255, 0.35) 0%, rgba(240, 245, 255, 0) 14%);
+  }
+  .story__shot:not(.story__shot--product) > img {
+    filter: contrast(1.1) saturate(1.12) brightness(0.97);
+  }
+  .story__shot.is-archive > img {
+    filter: sepia(0.75) saturate(0.8) contrast(1.05) brightness(0.92);
+  }
+
+  /* Career: the team stands across the photo, so the wash ends sooner to
+     keep faces clear (admin can also drag the photo to the right) */
+  .career-hero .hero__bg-scrim,
+  .hero--career .hero__bg-scrim {
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.55) 0, rgba(255, 255, 255, 0) calc(var(--header-offset, 72px) * 1.2)),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.92) 0%, rgba(242, 246, 255, 0.78) 26%, rgba(236, 242, 255, 0.3) 40%, rgba(236, 242, 255, 0) 50%),
+      linear-gradient(0deg, rgba(240, 245, 255, 0.35) 0%, rgba(240, 245, 255, 0) 14%);
+  }
+}
+/* balance pass: keep the wash firm right up to where the copy ends (long
+   Thai titles reach ~60% of the width) and only then clear quickly; the menu
+   band a bit firmer again */
+@media (min-width: 1025px) {
+  .hero__bg-scrim,
+  .hero--home .hero__bg-scrim,
+  .as-hero__media::after {
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.72) 0, rgba(255, 255, 255, 0) calc(var(--header-offset, 72px) * 1.4)),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.72) 0%, rgba(242, 246, 255, 0.62) 34%, rgba(238, 243, 255, 0.42) 48%, rgba(236, 242, 255, 0.12) 60%, rgba(236, 242, 255, 0) 68%),
+      linear-gradient(0deg, rgba(240, 245, 255, 0.4) 0%, rgba(240, 245, 255, 0) 16%);
+  }
+  .story__scrim {
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.62) 0, rgba(255, 255, 255, 0) calc(var(--header-offset, 72px) * 1.3)),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.9) 0%, rgba(242, 246, 255, 0.8) 32%, rgba(238, 243, 255, 0.5) 46%, rgba(236, 242, 255, 0.12) 56%, rgba(236, 242, 255, 0) 62%),
+      linear-gradient(0deg, rgba(240, 245, 255, 0.35) 0%, rgba(240, 245, 255, 0) 14%);
+  }
+  .career-hero .hero__bg-scrim {
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.7) 0, rgba(255, 255, 255, 0) calc(var(--header-offset, 72px) * 1.4)),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.93) 0%, rgba(242, 246, 255, 0.84) 32%, rgba(238, 243, 255, 0.55) 46%, rgba(236, 242, 255, 0.12) 56%, rgba(236, 242, 255, 0) 62%),
+      linear-gradient(0deg, rgba(240, 245, 255, 0.35) 0%, rgba(240, 245, 255, 0) 14%);
+  }
+}
+
+/* scroll cue fixes: black, as asked; its entrance used `transform`, which
+   replaced the cue's translateX(-50%) centring while it played (it slid in
+   off-centre, then jumped left), so the entrance now moves `translate` only */
+.story__scroll-cue {
+  color: #111111;
+}
+.story__scroll-mouse {
+  background: rgba(255, 255, 255, 0.75);
+}
+@keyframes story-cue-in {
+  from { opacity: 0; translate: 0 18px; }
+  to { opacity: 1; translate: 0 0; }
+}
+.story--pinned.is-entered .story__scroll-cue {
+  animation: story-cue-in 0.8s ease 2s backwards;
+}
+@keyframes story-cue-bob {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 6px; }
+}
+
+.sol-work__empty {
+  text-align: center;
+  color: var(--text-muted, #64748b);
+}
+
+/* all-work page (/projects): hero copy sits in the vertical middle */
+.hero.work-hero {
+  align-items: center;
 }

@@ -1,0 +1,32 @@
+<!-- HMI touch panel outline drawing (front + side view), datasheet style, faint decoration: History "Our Business Fields", right margin -->
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="420" viewBox="0 0 220 420" fill="none" stroke="#0d2997" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="9">
+<g opacity="0.24">
+<!-- front view -->
+<rect x="40" y="40" width="140" height="106" rx="4"/>
+<rect x="50" y="50" width="120" height="80" rx="1"/>
+<!-- a trend line and two buttons on screen -->
+<path class="thin" d="M58 112l16 -12l14 6l16 -20l16 10l16 -16l14 8"/>
+<rect x="58" y="58" width="26" height="10" rx="1"/><rect x="90" y="58" width="26" height="10" rx="1"/>
+<circle cx="110" cy="138" r="2"/>
+<!-- width dimension -->
+<path class="thin" d="M40 36V20M180 36V20"/>
+<path class="thin" d="M40 26H180M37 29l6 -6M177 29l6 -6"/>
+<text x="100" y="18">190</text>
+<!-- side view: panel cut-out depth -->
+<path class="cl" d="M110 168V348"/>
+<rect x="96" y="190" width="10" height="140" rx="1"/>
+<rect x="106" y="200" width="34" height="120" rx="2"/>
+<path class="thin" d="M140 230h10v14h-10M140 276h10v14h-10"/>
+<path class="thin" d="M84 200h12M84 320h12"/>
+<!-- depth dimension -->
+<path class="thin" d="M96 336V352M140 336V352"/>
+<path class="thin" d="M96 346H140M93 349l6 -6M137 349l6 -6"/>
+<text x="110" y="362">48</text>
+<!-- callouts -->
+<path class="thin" d="M150 94L186 160H198"/><text x="170" y="172">TFT</text>
+<path class="thin" d="M150 237L176 224H198"/><text x="176" y="220">LAN</text>
+<path class="thin" d="M101 210L60 228H30"/><text x="26" y="222">PANEL</text>
+<text x="40" y="392">HMI TOUCH PANEL</text><text x="40" y="406">FRONT / SIDE  1:3</text>
+</g>
+<style>text{fill:#0d2997;stroke:none;letter-spacing:.05em}.thin{stroke-width:.6}.cl{stroke-width:.6;stroke-dasharray:14 3 2 3}</style>
+</svg>

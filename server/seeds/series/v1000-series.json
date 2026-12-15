@@ -29,46 +29,84 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Safe Torque Off built in",
-      "title_th": "มี Safe Torque Off ในตัว",
-      "body_en": "A two-channel Safe Torque Off function (IEC 61800-5-2, SIL2; ISO 13849-1 Cat. 3, PL d) is built in. It reduces downtime for occasional intervention and the number of components in the system.",
-      "body_th": "มีฟังก์ชัน Safe Torque Off แบบ 2 ช่องในตัว (IEC 61800-5-2, SIL2; ISO 13849-1 Cat. 3, PL d) ช่วยลดเวลาหยุดเครื่องเมื่อต้องเข้าไปทำงานกับเครื่องเป็นครั้งคราว และลดจำนวนอุปกรณ์ในระบบ"
+      "icon": "shield-check",
+      "title_en": "Safe Torque Off",
+      "title_th": "Safe Torque Off",
+      "body_en": "Two-channel input, SIL2 to IEC 61800-5-2",
+      "body_th": "อินพุต 2 ช่อง, SIL2 ตาม IEC 61800-5-2",
+      "note_en": "Also PL d to ISO 13849-1 Cat. 3",
+      "note_th": "และ PL d ตาม ISO 13849-1 Cat. 3",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Induction and PM motor control",
-      "title_th": "ควบคุมได้ทั้งมอเตอร์เหนี่ยวนำและมอเตอร์ PM",
-      "body_en": "V1000 drives standard induction motors and interior (IPM) and surface-mounted (SPM) permanent magnet motors without feedback. Open loop vector control gives 200% starting torque at 0.5 Hz and a 1:100 speed control range.",
-      "body_th": "V1000 ขับได้ทั้งมอเตอร์เหนี่ยวนำทั่วไป และมอเตอร์แม่เหล็กถาวรแบบ IPM และ SPM โดยไม่ต้องใช้ feedback การควบคุมแบบ open loop vector ให้แรงบิดเริ่มต้น 200% ที่ 0.5 Hz และช่วงควบคุมความเร็ว 1:100"
+      "icon": "circuit-motor",
+      "title_en": "Motor flexibility",
+      "title_th": "รองรับมอเตอร์หลายแบบ",
+      "body_en": "Induction, IPM and SPM motors without feedback",
+      "body_th": "มอเตอร์ induction, IPM และ SPM โดยไม่ใช้ feedback",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Fast stop without braking resistor",
-      "title_th": "หยุดเร็วโดยไม่ต้องใช้ตัวต้านทานเบรก",
-      "body_en": "Overexcitation (High Flux) braking cuts stopping time by up to 50% compared with conventional methods, and High Slip Braking also shortens deceleration without a braking option. A braking transistor is built in for use with an optional braking resistor.",
-      "body_th": "การเบรกแบบ overexcitation (High Flux) ลดเวลาหยุดได้สูงสุด 50% เมื่อเทียบกับวิธีทั่วไป และ High Slip Braking ช่วยลดเวลาลดความเร็วได้โดยไม่ต้องใช้อุปกรณ์เบรกเสริม มีทรานซิสเตอร์เบรกในตัวสำหรับใช้กับตัวต้านทานเบรกเสริม"
+      "icon": "trending-up",
+      "title_en": "High starting torque",
+      "title_th": "แรงบิดเริ่มต้นสูง",
+      "body_en": "200% at 0.5 Hz with 1:100 speed range",
+      "body_th": "200% ที่ 0.5 Hz ช่วงควบคุมความเร็ว 1:100",
+      "note_en": "Open loop vector control",
+      "note_th": "เมื่อใช้ open loop vector control",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "DriveWorksEZ and application presets",
-      "title_th": "DriveWorksEZ และค่าตั้งสำเร็จตามงาน",
-      "body_en": "DriveWorksEZ icon-based programming lets users drag and drop function blocks to create custom sequences without an external PLC. Application presets for pump, conveyor, fan, compressor and hoist shorten commissioning.",
-      "body_th": "DriveWorksEZ ให้ผู้ใช้เขียนโปรแกรมด้วยการลากวางไอคอนบล็อกฟังก์ชัน สร้างลำดับการทำงานเองได้โดยไม่ต้องใช้ PLC ภายนอก และมีค่าตั้งสำเร็จสำหรับงานปั๊ม สายพานลำเลียง พัดลม คอมเพรสเซอร์ และรอก ช่วยลดเวลาตั้งค่าเครื่อง"
+      "icon": "hand-stop",
+      "title_en": "Fast stopping",
+      "title_th": "หยุดได้เร็ว",
+      "body_en": "High Flux braking cuts stop time by up to 50%",
+      "body_th": "High Flux braking ลดเวลาหยุดได้สูงสุด 50%",
+      "note_en": "Compared with conventional methods",
+      "note_th": "เทียบกับวิธีทั่วไป",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Compact, side-by-side mounting",
-      "title_th": "ขนาดเล็ก ติดตั้งชิดกันได้",
-      "body_en": "One of the smallest AC drives in the world, V1000 saves panel space with side-by-side mounting. It is available as IP20/open chassis, IP20/NEMA Type 1, IP66 and finless (cold plate) versions.",
-      "body_th": "V1000 เป็นหนึ่งในอินเวอร์เตอร์ที่เล็กที่สุดในโลก ประหยัดพื้นที่ตู้ด้วยการติดตั้งชิดกัน มีให้เลือกแบบ IP20/open chassis, IP20/NEMA Type 1, IP66 และแบบไม่มีครีบระบายความร้อน (cold plate)"
+      "icon": "puzzle",
+      "title_en": "DriveWorksEZ",
+      "title_th": "DriveWorksEZ",
+      "body_en": "Drag-and-drop sequences without an external PLC",
+      "body_th": "สร้างลำดับงานแบบลากวาง ไม่ต้องใช้ PLC ภายนอก",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Long life and easy maintenance",
-      "title_th": "อายุการใช้งานยาวและบำรุงรักษาง่าย",
-      "body_en": "Designed for 10 years of operation, 24 h per day at 80% load and 40°C ambient. Predictive maintenance shows the lifetime of IGBTs, capacitors, cooling fan and soft charge relay, and the removable terminal board keeps the parameters for quick replacement.",
-      "body_th": "ออกแบบให้ใช้งานได้ 10 ปี ที่ 24 ชั่วโมงต่อวัน โหลด 80% อุณหภูมิแวดล้อม 40°C มีฟังก์ชันบำรุงรักษาเชิงคาดการณ์แสดงอายุของ IGBT, capacitor, พัดลมระบายความร้อน และรีเลย์ soft charge และขั้วต่อแบบถอดได้ที่เก็บค่าพารามิเตอร์ไว้ ช่วยให้เปลี่ยนเครื่องได้รวดเร็ว"
+      "icon": "list-check",
+      "title_en": "Application presets",
+      "title_th": "พรีเซ็ตตามงาน",
+      "body_en": "Ready setups for pump, conveyor, fan, compressor, hoist",
+      "body_th": "ค่าพร้อมใช้สำหรับปั๊ม สายพาน พัดลม คอมเพรสเซอร์ รอก",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "arrows-minimize",
+      "title_en": "Compact size",
+      "title_th": "ขนาดกะทัดรัด",
+      "body_en": "Side-by-side mounting saves panel space",
+      "body_th": "ติดตั้งชิดกันได้ ประหยัดพื้นที่ตู้",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "heartbeat",
+      "title_en": "Long life",
+      "title_th": "อายุใช้งานยาวนาน",
+      "body_en": "10-year design life with predictive maintenance monitoring",
+      "body_th": "ออกแบบใช้งาน 10 ปี พร้อมแจ้งเตือนบำรุงรักษาล่วงหน้า",
+      "note_en": "24 h per day at 80% load and 40 °C",
+      "note_th": "24 ชม./วัน ที่โหลด 80% และ 40 °C",
+      "image": ""
     }
   ],
   "spec_groups": [

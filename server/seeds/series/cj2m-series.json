@@ -13,39 +13,64 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Simple and Standard CPU Units",
-      "title_th": "มีทั้ง Simple CPU และ Standard CPU",
-      "body_en": "CJ2M-CPU1□ Simple CPU Units have a built-in RS-232C port. CJ2M-CPU3□ Standard CPU Units have a built-in EtherNet/IP port and accept one Serial Option Board (CP1W-CIF01 RS-232C, CP1W-CIF11/CIF12 RS-422A/485).",
-      "body_th": "Simple CPU รุ่น CJ2M-CPU1□ มีพอร์ต RS-232C ในตัว ส่วน Standard CPU รุ่น CJ2M-CPU3□ มีพอร์ต EtherNet/IP ในตัว และใส่ Serial Option Board ได้ 1 ตัว (CP1W-CIF01 RS-232C, CP1W-CIF11/CIF12 RS-422A/485)"
+      "icon": "cpu",
+      "title_en": "Two CPU types",
+      "title_th": "CPU 2 แบบ",
+      "body_en": "Simple type with RS-232C, Standard type with EtherNet/IP",
+      "body_th": "แบบ Simple มี RS-232C, แบบ Standard มี EtherNet/IP",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "EtherNet/IP tag data links",
-      "title_th": "แลกเปลี่ยนข้อมูลแบบ Tag Data Link ผ่าน EtherNet/IP",
-      "body_en": "The built-in 10Base-T/100Base-TX port on CJ2M-CPU3□ supports tag data links (32 connections, up to 640 words per node), CIP message communications, FINS and connection from CX-One.",
-      "body_th": "พอร์ต 10Base-T/100Base-TX ในตัวของ CJ2M-CPU3□ รองรับ Tag Data Link (32 connection, สูงสุด 640 words ต่อโหนด) การสื่อสารแบบ CIP message, FINS และการเชื่อมต่อจาก CX-One"
+      "icon": "network",
+      "title_en": "Tag data links",
+      "title_th": "Tag data link",
+      "body_en": "Shares data over EtherNet/IP with 32 connections",
+      "body_th": "แลกข้อมูลผ่าน EtherNet/IP ได้ 32 connection",
+      "note_en": "CJ2M-CPU3□ only",
+      "note_th": "เฉพาะ CJ2M-CPU3□",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Pulse I/O for up to 4 axes",
-      "title_th": "Pulse I/O ควบคุมได้สูงสุด 4 แกน",
-      "body_en": "Up to two CJ2M-MD21□ Pulse I/O Modules (CPU unit version 2.0 or later) provide 20 inputs and 12 outputs: interrupt and quick-response inputs, 4 high-speed counters (100 kHz single phase, 50 kHz differential phases), 4 pulse outputs up to 100 kpps and 4 PWM outputs.",
-      "body_th": "ติดตั้ง Pulse I/O Module รุ่น CJ2M-MD21□ ได้สูงสุด 2 ตัว (CPU ยูนิตเวอร์ชัน 2.0 ขึ้นไป) ได้อินพุต 20 จุดและเอาต์พุต 12 จุด ประกอบด้วยอินพุตอินเตอร์รัปต์และอินพุตตอบสนองเร็ว ไฮสปีดเคาน์เตอร์ 4 ช่อง (100 kHz แบบเฟสเดียว, 50 kHz แบบ differential phase) พัลส์เอาต์พุต 4 ช่องสูงสุด 100 kpps และเอาต์พุต PWM 4 ช่อง"
+      "icon": "wave-sine",
+      "title_en": "Pulse I/O Modules",
+      "title_th": "Pulse I/O Module",
+      "body_en": "Adds counters, pulse and PWM outputs for 4 axes",
+      "body_th": "เพิ่มเคาน์เตอร์ พัลส์และ PWM เอาต์พุตสำหรับ 4 แกน",
+      "note_en": "Up to two modules, CPU unit version 2.0 or later",
+      "note_th": "สูงสุด 2 โมดูล, CPU ยูนิตเวอร์ชัน 2.0 ขึ้นไป",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "USB on every model",
-      "title_th": "พอร์ต USB ในทุกรุ่น",
-      "body_en": "All CJ2M CPU Units have a USB 2.0 B-type peripheral port, so CX-One connects with a commercially available USB cable and no settings; a CPU on an EtherNet/IP network can also be reached through USB without routing tables.",
-      "body_th": "CPU CJ2M ทุกรุ่นมีพอร์ต USB 2.0 แบบ B ต่อ CX-One ด้วยสาย USB ทั่วไปได้ทันทีโดยไม่ต้องตั้งค่า และเข้าถึง CPU ตัวอื่นในเครือข่าย EtherNet/IP ผ่าน USB ได้โดยไม่ต้องตั้ง routing table"
+      "icon": "usb",
+      "title_en": "Built-in USB",
+      "title_th": "USB ในตัวทุกรุ่น",
+      "body_en": "Connects CX-One with a standard USB cable, no settings",
+      "body_th": "ต่อ CX-One ด้วยสาย USB ทั่วไป ไม่ต้องตั้งค่า",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
+      "icon": "code",
       "title_en": "Structured programming",
       "title_th": "เขียนโปรแกรมแบบมีโครงสร้าง",
-      "body_en": "Ladder, ST, SFC and IL, with a dedicated 20K-step function block program area, symbols, arrays and user-defined data structures (CX-One V4).",
-      "body_th": "เขียนได้ทั้ง Ladder, ST, SFC และ IL มีพื้นที่โปรแกรม Function Block แยก 20K steps รองรับ symbol, array และโครงสร้างข้อมูลที่ผู้ใช้กำหนดเอง (ใช้ CX-One V4)"
+      "body_en": "Ladder, structured text, SFC and IL with function blocks",
+      "body_th": "Ladder, structured text, SFC และ IL พร้อม function block",
+      "note_en": "With CX-One V4",
+      "note_th": "ใช้กับ CX-One V4",
+      "image": ""
+    },
+    {
+      "icon": "stack-2",
+      "title_en": "Large I/O capacity",
+      "title_th": "รองรับ I/O จำนวนมาก",
+      "body_en": "Up to 2,560 I/O points with 3 Expansion Racks",
+      "body_th": "I/O สูงสุด 2,560 จุด ด้วยแร็คขยาย 3 ชุด",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

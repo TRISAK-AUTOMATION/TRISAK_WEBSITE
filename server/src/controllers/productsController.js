@@ -334,7 +334,10 @@ export async function getProductBySlug(req, res) {
     const productRes = await pool.query(
       `SELECT p.*, b.name AS brand, b.slug AS brand_slug,
               c.name AS category, c.slug AS category_slug,
-              s.name AS series, s.slug AS series_slug
+              s.name AS series, s.slug AS series_slug,
+              s.key_specs AS series_key_specs, s.highlights AS series_highlights,
+              s.spec_groups AS series_spec_groups, s.application_items AS series_application_items,
+              s.sources AS series_sources, s.catalog_url AS series_catalog_url
        FROM products p
        JOIN brands b ON b.id = p.brand_id
        LEFT JOIN categories c ON c.id = p.category_id
@@ -408,9 +411,30 @@ export async function getProductBySlug(req, res) {
 
     // internal: Item Status is the Excel source value (the public status is
     // availability_status); stock_quantity is a legacy column no longer used
-    const { stock_quantity, item_status, ...publicProduct } = product;
+    const {
+      stock_quantity,
+      item_status,
+      series_key_specs,
+      series_highlights,
+      series_spec_groups,
+      series_application_items,
+      series_sources,
+      series_catalog_url,
+      ...publicProduct
+    } = product;
     res.json({
       ...publicProduct,
+      // the product's series content (Products guide), shown on the product page like a series page
+      seriesGuide: product.series_id
+        ? {
+            keySpecs: series_key_specs || [],
+            highlights: series_highlights || [],
+            specGroups: series_spec_groups || [],
+            applicationItems: series_application_items || [],
+            sources: series_sources || [],
+            catalogUrl: series_catalog_url || null,
+          }
+        : null,
       images: images.rows,
       specs: specs.rows,
       documents: documents.rows,

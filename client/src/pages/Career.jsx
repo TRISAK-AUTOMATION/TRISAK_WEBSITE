@@ -4,6 +4,7 @@ import { useLanguage } from "../i18n/LanguageContext.jsx";
 import { api } from "../api/client.js";
 import ApplyJobModal from "../components/ApplyJobModal.jsx";
 import HeroBgMedia from "../components/HeroBgMedia.jsx";
+import { objectPositionStyle } from "../utils/imagePosition.js";
 import Reveal from "../components/Reveal.jsx";
 import { useRiseIn } from "../hooks/useInView.js";
 import ContactIcon from "../components/contactIcons.jsx";
@@ -246,7 +247,7 @@ export default function Career() {
       <section className={`hero hero--compact hero--brand career-hero${heroBgImage ? " hero--has-bg" : ""}`}>
         {heroBgImage && (
           <>
-            <HeroBgMedia src={heroBgImage} />
+            <HeroBgMedia src={heroBgImage} position={pageContent?.hero_bg_position} />
             <div className="hero__bg-scrim" aria-hidden="true" />
           </>
         )}
@@ -488,7 +489,13 @@ export default function Career() {
               <li className={`career-why__item${whyImages[i] ? " has-photo" : ""}`} key={r.title} style={{ "--i": i }}>
                 {whyImages[i] && (
                   <span className="career-why__photo">
-                    <img src={whyImages[i]} alt="" loading="lazy" decoding="async" />
+                    <img
+                      src={whyImages[i]}
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                      style={objectPositionStyle(pageContent?.why_image_positions?.[i])}
+                    />
                   </span>
                 )}
                 <span className="career-why__num" aria-hidden="true">

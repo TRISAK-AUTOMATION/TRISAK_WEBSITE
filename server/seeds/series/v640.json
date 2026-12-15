@@ -29,32 +29,74 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "ISO/IEC 18000-2 at 134 kHz",
-      "title_th": "มาตรฐาน ISO/IEC 18000-2 ที่ 134 kHz",
-      "body_en": "Conforms to ISO/IEC 18000-2 RFID wireless interface standards operating at 134 kHz (SEMI E99).",
-      "body_th": "เป็นไปตามมาตรฐานอินเทอร์เฟซไร้สาย RFID ISO/IEC 18000-2 ทำงานที่ความถี่ 134 kHz (SEMI E99)"
+      "icon": "antenna",
+      "title_en": "134 kHz RFID",
+      "title_th": "RFID 134 kHz",
+      "body_en": "Conforms to ISO/IEC 18000-2 and SEMI E99",
+      "body_th": "เป็นไปตาม ISO/IEC 18000-2 และ SEMI E99",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "SEMI standard support",
-      "title_th": "รองรับมาตรฐาน SEMI",
-      "body_en": "Supports SEMI standards E4, E5, E99, E15.1 and E144-0312, and SECS commands when using the V700-L22-V2.",
-      "body_th": "รองรับมาตรฐาน SEMI E4, E5, E99, E15.1 และ E144-0312 และรองรับคำสั่ง SECS เมื่อใช้ร่วมกับ V700-L22-V2"
+      "icon": "certificate",
+      "title_en": "SEMI standards",
+      "title_th": "มาตรฐาน SEMI",
+      "body_en": "Supports E4, E5, E99, E15.1 and E144-0312",
+      "body_th": "รองรับ E4, E5, E99, E15.1 และ E144-0312",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Radio certification in many countries",
-      "title_th": "ผ่านการรับรองวิทยุในหลายประเทศ",
-      "body_en": "Certified as radio by many countries: the USA's FCC, EU's R&TTE directive, Canada's IC, China, South Korea, Taiwan, Singapore and Israel.",
-      "body_th": "ผ่านการรับรองเป็นอุปกรณ์วิทยุในหลายประเทศ ได้แก่ FCC ของสหรัฐอเมริกา, R&TTE directive ของสหภาพยุโรป, IC ของแคนาดา, จีน, เกาหลีใต้, ไต้หวัน, สิงคโปร์ และอิสราเอล"
+      "icon": "messages",
+      "title_en": "SECS commands",
+      "title_th": "คำสั่ง SECS",
+      "body_en": "Host communication through the CIDRW controller",
+      "body_th": "สื่อสารกับโฮสต์ผ่าน CIDRW controller",
+      "note_en": "When using the V700-L22-V2",
+      "note_th": "เมื่อใช้ V700-L22-V2",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Web browser setup and head status detection",
-      "title_th": "ตั้งค่าผ่านเว็บเบราว์เซอร์และตรวจสถานะหัวอ่าน",
-      "body_en": "Embedded Web browser function provides easy configuration and read/write testing (Ethernet type only). Enhanced functions include TEST Mode and detecting CIDRW head status.",
-      "body_th": "มีฟังก์ชันเว็บเบราว์เซอร์ในตัว ตั้งค่าและทดสอบอ่าน/เขียนได้ง่าย (เฉพาะรุ่น Ethernet) และมีฟังก์ชันเสริม TEST Mode และตรวจจับสถานะหัวอ่าน CIDRW"
+      "icon": "world",
+      "title_en": "Radio certification",
+      "title_th": "ใบรับรองวิทยุ",
+      "body_en": "USA, EU, Canada, China, South Korea, Taiwan, Singapore, Israel",
+      "body_th": "รับรองใน USA, EU, แคนาดา, จีน, เกาหลีใต้, ไต้หวัน, สิงคโปร์, อิสราเอล",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "browser",
+      "title_en": "Web setup",
+      "title_th": "ตั้งค่าผ่านเว็บ",
+      "body_en": "Configure and test read/write from a web browser",
+      "body_th": "ตั้งค่าและทดสอบอ่านเขียนผ่านเว็บเบราว์เซอร์",
+      "note_en": "Ethernet type only",
+      "note_th": "เฉพาะรุ่น Ethernet",
+      "image": ""
+    },
+    {
+      "icon": "eye-check",
+      "title_en": "Head status detection",
+      "title_th": "ตรวจสถานะหัวอ่าน",
+      "body_en": "Detects CIDRW head status, with TEST Mode",
+      "body_th": "ตรวจสถานะหัว CIDRW พร้อม TEST Mode",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "plug",
+      "title_en": "Host interface",
+      "title_th": "อินเทอร์เฟซโฮสต์",
+      "body_en": "RS-232C or RS-485 to host or V700-L22 controller",
+      "body_th": "RS-232C หรือ RS-485 ต่อโฮสต์หรือ V700-L22",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

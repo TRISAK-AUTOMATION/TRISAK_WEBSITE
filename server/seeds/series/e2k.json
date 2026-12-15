@@ -29,32 +29,54 @@
   ],
   "highlights": [
     {
-      "image": "",
+      "icon": "adjustments",
       "title_en": "Adjustable sensitivity",
       "title_th": "ปรับความไวได้",
-      "body_en": "Sensing distance is adjustable from 3 to 25 mm on Standard Models and 3 to 20 mm on Noise-resistant Models. A sensitivity adjustment driver (Y92E-KC25) is provided with Standard Models.",
-      "body_th": "ปรับระยะตรวจจับได้ 3 ถึง 25 mm ในรุ่นมาตรฐาน และ 3 ถึง 20 mm ในรุ่นทนสัญญาณรบกวน รุ่นมาตรฐานมีไขควงปรับความไว (Y92E-KC25) ให้มาพร้อมสินค้า"
+      "body_en": "Sensing distance set from 3 to 25 mm",
+      "body_th": "ตั้งระยะตรวจจับได้ 3 ถึง 25 mm",
+      "note_en": "3 to 20 mm on Noise-resistant Models",
+      "note_th": "รุ่นทนสัญญาณรบกวนปรับได้ 3 ถึง 20 mm",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Detects conductors and dielectrics",
-      "title_th": "ตรวจจับได้ทั้งตัวนำและไดอิเล็กทริก",
-      "body_en": "Detectable objects are conductors and dielectrics. Objects in metal containers can be detected indirectly through a nonmetallic window.",
-      "body_th": "ตรวจจับวัตถุได้ทั้งที่เป็นตัวนำและไดอิเล็กทริก และตรวจจับวัตถุในภาชนะโลหะทางอ้อมได้ผ่านช่องหน้าต่างที่ไม่ใช่โลหะ"
+      "icon": "eye",
+      "title_en": "Conductors and dielectrics",
+      "title_th": "ตัวนำและไดอิเล็กทริก",
+      "body_en": "Senses objects in metal containers through a nonmetallic window",
+      "body_th": "ตรวจวัตถุในภาชนะโลหะผ่านช่องอโลหะได้",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
+      "icon": "waves-electricity",
       "title_en": "Noise-resistant models",
       "title_th": "รุ่นทนสัญญาณรบกวน",
-      "body_en": "Noise-resistant Models (E2K-C20M) are available for environments with strong noise.",
-      "body_th": "มีรุ่นทนสัญญาณรบกวน (E2K-C20M) สำหรับพื้นที่ที่มีสัญญาณรบกวนสูง"
+      "body_en": "E2K-C20M for sites with strong noise",
+      "body_th": "E2K-C20M สำหรับพื้นที่ที่มีสัญญาณรบกวนสูง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "DC, AC and AC/DC power options",
-      "title_th": "เลือกไฟเลี้ยง DC, AC หรือ AC/DC ได้",
-      "body_en": "DC 3-wire NPN or PNP, AC 2-wire (100 to 220 VAC) and AC/DC 2-wire (24 to 240 VAC/VDC) models, each in NO or NC operation.",
-      "body_th": "มีรุ่น DC 3 สาย NPN หรือ PNP, AC 2 สาย (100 ถึง 220 VAC) และ AC/DC 2 สาย (24 ถึง 240 VAC/VDC) เลือกแบบ NO หรือ NC ได้ทุกแบบ"
+      "icon": "plug",
+      "title_en": "Power options",
+      "title_th": "ทางเลือกแหล่งจ่ายไฟ",
+      "body_en": "DC 3-wire and AC/DC 2-wire models",
+      "body_th": "รุ่น DC 3 สาย และ AC/DC 2 สาย",
+      "note_en": "Also AC 2-wire models, normally open or closed",
+      "note_th": "มีรุ่น AC 2 สายด้วย เลือกแบบ normally open หรือ closed",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "Protection rating",
+      "title_th": "ระดับการป้องกัน",
+      "body_en": "IP66 to IEC 60529",
+      "body_th": "IP66 ตาม IEC 60529",
+      "note_en": "Standard Models",
+      "note_th": "รุ่นมาตรฐาน",
+      "image": ""
     }
   ],
   "spec_groups": [

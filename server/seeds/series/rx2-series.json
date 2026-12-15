@@ -29,46 +29,84 @@
   ],
   "highlights": [
     {
-      "image": "",
+      "icon": "gauge",
       "title_en": "Triple rating",
-      "title_th": "พิกัด 3 ระดับ",
-      "body_en": "Each model can be used at Very Low Duty (110% for 60 s), Low Duty (120% for 60 s) or Normal Duty (150% for 60 s), so the inverter size can match the load.",
-      "body_th": "แต่ละรุ่นใช้งานได้ที่พิกัด Very Low Duty (110% 60 วินาที), Low Duty (120% 60 วินาที) หรือ Normal Duty (150% 60 วินาที) เลือกขนาดอินเวอร์เตอร์ให้เหมาะกับโหลดได้"
+      "title_th": "พิกัด 3 แบบ",
+      "body_en": "Very Low, Low or Normal Duty to match the load",
+      "body_th": "เลือก Very Low, Low หรือ Normal Duty ให้ตรงกับโหลด",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "IM and PM motor control",
-      "title_th": "ควบคุมมอเตอร์ IM และ PM",
-      "body_en": "RX2 controls permanent magnet motors as well as induction motors. Auto-tuning maximizes PM motor performance and helps save energy. Open-loop control gives 200% starting torque at 0.3 Hz, and closed-loop control gives full torque at 0 Hz.",
-      "body_th": "RX2 ควบคุมได้ทั้งมอเตอร์แม่เหล็กถาวร (PM) และมอเตอร์เหนี่ยวนำ ฟังก์ชัน Auto-tuning ช่วยดึงสมรรถนะของมอเตอร์ PM ได้เต็มที่และช่วยประหยัดพลังงาน แบบ open loop ให้แรงบิดเริ่มต้น 200% ที่ 0.3 Hz และแบบ closed loop ให้แรงบิดเต็มที่ 0 Hz"
+      "icon": "engine",
+      "title_en": "IM/PM motor control",
+      "title_th": "ควบคุมมอเตอร์ IM/PM",
+      "body_en": "Runs induction and permanent magnet motors with auto-tuning",
+      "body_th": "ขับมอเตอร์ induction และ permanent magnet พร้อม auto-tuning",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Safe Torque Off built in",
-      "title_th": "Safe Torque Off ในตัว",
-      "body_en": "Safe Torque Off (STO) according to IEC 61800-5-2 is standard: PLe and Cat. 4 according to EN ISO 13849-1, SIL3 according to IEC 61508 and EN/IEC 62061.",
-      "body_th": "มี Safe Torque Off (STO) ตาม IEC 61800-5-2 เป็นมาตรฐาน ระดับ PLe และ Cat. 4 ตาม EN ISO 13849-1 และ SIL3 ตาม IEC 61508 และ EN/IEC 62061"
+      "icon": "trending-up",
+      "title_en": "High starting torque",
+      "title_th": "แรงบิดเริ่มต้นสูง",
+      "body_en": "200% torque at 0.3 Hz, full torque at 0 Hz",
+      "body_th": "แรงบิด 200% ที่ 0.3 Hz และแรงบิดเต็มที่ 0 Hz",
+      "note_en": "0.3 Hz in open loop, 0 Hz in closed loop",
+      "note_th": "0.3 Hz แบบ open loop, 0 Hz แบบ closed loop",
+      "image": ""
     },
     {
-      "image": "",
+      "icon": "shield-check",
+      "title_en": "Safe Torque Off",
+      "title_th": "Safe Torque Off",
+      "body_en": "Built in to IEC 61800-5-2, SIL3, PLe and Cat. 4",
+      "body_th": "มีในตัวตาม IEC 61800-5-2, SIL3, PLe และ Cat. 4",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "filter",
       "title_en": "Built-in EMC filter",
       "title_th": "EMC filter ในตัว",
-      "body_en": "The built-in noise filter meets IEC61800-3 2nd Environment Category C3, saving external hardware and cost. External filters reach Category C1 (up to 25 m motor cable) and C2 (up to 100 m).",
-      "body_th": "ฟิลเตอร์กันสัญญาณรบกวนในตัวได้มาตรฐาน IEC61800-3 2nd Environment Category C3 ช่วยประหยัดอุปกรณ์ภายนอกและค่าใช้จ่าย หากใช้ฟิลเตอร์ภายนอกจะได้ Category C1 (สายมอเตอร์ยาวไม่เกิน 25 m) และ C2 (ไม่เกิน 100 m)"
+      "body_en": "IEC61800-3 Category C3 without external hardware",
+      "body_th": "ได้ IEC61800-3 Category C3 โดยไม่ต้องเพิ่มอุปกรณ์ภายนอก",
+      "note_en": "External filters reach C1 up to 25 m and C2 up to 100 m cable",
+      "note_th": "ฟิลเตอร์ภายนอกได้ C1 สายถึง 25 m และ C2 สายถึง 100 m",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "LCD operator and DriveProgramming",
-      "title_th": "หน้าจอ LCD และ DriveProgramming",
-      "body_en": "The full-color LCD operator makes setup more intuitive and copies parameter settings to other RX2 inverters. Simple sequence control written in CX-Drive runs in the inverter, so crane, tension control and other fast processes can be built without a PLC.",
-      "body_th": "หน้าจอ LCD สีช่วยให้ตั้งค่าได้ง่ายขึ้น และคัดลอกพารามิเตอร์ไปยัง RX2 ตัวอื่นได้ sequence control อย่างง่ายที่เขียนใน CX-Drive ทำงานในอินเวอร์เตอร์ได้เลย งานเครน งานควบคุมแรงตึง และงานที่ต้องการความเร็วสูงอื่น ๆ จึงทำได้โดยไม่ต้องใช้ PLC"
+      "icon": "device-tablet",
+      "title_en": "LCD operator",
+      "title_th": "LCD operator",
+      "body_en": "Full-color display guides setup and copies parameters to other RX2",
+      "body_th": "จอสีช่วยตั้งค่าและคัดลอกพารามิเตอร์ไปยัง RX2 ตัวอื่น",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Easy replacement of RX",
-      "title_th": "เปลี่ยนแทนรุ่น RX ได้ง่าย",
-      "body_en": "RX2 has the same mounting dimensions as the previous RX series and fits existing panels (depth of some models may vary). CX-Drive is used for both, and RX parameter settings and programs can be converted and transferred.",
-      "body_th": "RX2 มีขนาดติดตั้งเท่ากับรุ่น RX เดิม ใส่ในตู้ควบคุมเดิมได้ (ความลึกบางรุ่นอาจต่างกัน) ใช้ซอฟต์แวร์ CX-Drive ตัวเดียวกัน และแปลงพารามิเตอร์และโปรแกรมจากรุ่น RX มาใช้ได้"
+      "icon": "code",
+      "title_en": "DriveProgramming",
+      "title_th": "DriveProgramming",
+      "body_en": "Runs simple sequence control in the inverter without a PLC",
+      "body_th": "รัน sequence control อย่างง่ายในอินเวอร์เตอร์โดยไม่ต้องใช้ PLC",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "replace",
+      "title_en": "Easy RX replacement",
+      "title_th": "เปลี่ยนจาก RX ได้ง่าย",
+      "body_en": "Same mounting dimensions; RX parameters and programs convert",
+      "body_th": "ขนาดติดตั้งเท่าเดิม แปลงพารามิเตอร์และโปรแกรม RX ได้",
+      "note_en": "Depth of some models may vary",
+      "note_th": "ความลึกของบางรุ่นอาจต่างกัน",
+      "image": ""
     }
   ],
   "spec_groups": [

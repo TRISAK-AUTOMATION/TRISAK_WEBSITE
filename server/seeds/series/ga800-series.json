@@ -29,46 +29,84 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "One drive for all motor types",
-      "title_th": "อินเวอร์เตอร์ตัวเดียวสำหรับมอเตอร์ทุกแบบ",
-      "body_en": "GA800 controls induction, interior and surface permanent magnet, and synchronous reluctance motors. Easy and accurate auto-tuning optimizes performance for each connected motor, with open loop vector control and precise, high response closed loop vector control.",
-      "body_th": "GA800 ควบคุมได้ทั้งมอเตอร์เหนี่ยวนำ มอเตอร์แม่เหล็กถาวรแบบ IPM และ SPM และมอเตอร์ synchronous reluctance ฟังก์ชัน auto-tuning ที่ง่ายและแม่นยำช่วยปรับสมรรถนะให้เหมาะกับมอเตอร์แต่ละตัว มีทั้งการควบคุมแบบ open loop vector และ closed loop vector ที่แม่นยำและตอบสนองเร็ว"
+      "icon": "engine",
+      "title_en": "All motor types",
+      "title_th": "รองรับมอเตอร์ทุกแบบ",
+      "body_en": "Runs induction, PM and synchronous reluctance motors",
+      "body_th": "ขับมอเตอร์เหนี่ยวนำ PM และ synchronous reluctance",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Safe Torque Off built in",
-      "title_th": "มี Safe Torque Off ในตัว",
-      "body_en": "Safe Torque Off is a standard feature, certified by TÜV to SIL3 (IEC 62061) and PLe (ISO 13849-1), with a programmable EDM monitor output. It prevents torque to the motor while main input power stays on, so normal operation resumes faster after people enter the safety zone.",
-      "body_th": "Safe Torque Off เป็นฟังก์ชันมาตรฐาน ผ่านการรับรองจาก TÜV ระดับ SIL3 (IEC 62061) และ PLe (ISO 13849-1) มีเอาต์พุตมอนิเตอร์ EDM ที่ตั้งโปรแกรมได้ ตัดแรงบิดไปยังมอเตอร์ได้โดยไม่ต้องตัดไฟหลัก จึงกลับมาทำงานปกติได้เร็วขึ้นหลังมีคนเข้าไปในพื้นที่อันตราย"
+      "icon": "adjustments",
+      "title_en": "Auto-tuning",
+      "title_th": "Auto-tuning",
+      "body_en": "Optimizes performance for each connected motor",
+      "body_th": "ปรับประสิทธิภาพให้เหมาะกับมอเตอร์แต่ละตัว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Easy setup on keypad, PC or mobile",
-      "title_th": "ตั้งค่าง่ายผ่านคีย์แพด PC หรือมือถือ",
-      "body_en": "A high-resolution multi-language keypad with a setup wizard, real-time clock, data logging to micro SD and automatic parameter backup shortens commissioning. An optional Bluetooth keypad connects to DriveWizard Mobile, DriveWizard Desktop connects via USB even without main power, and drive settings can be stored in the Yaskawa Drive Cloud.",
-      "body_th": "คีย์แพดจอความละเอียดสูงหลายภาษา มี setup wizard นาฬิกาเวลาจริง บันทึกข้อมูลลง micro SD และสำรองพารามิเตอร์อัตโนมัติ ช่วยลดเวลาตั้งค่าเครื่อง คีย์แพด Bluetooth (เสริม) เชื่อมต่อกับ DriveWizard Mobile ได้ ส่วน DriveWizard Desktop ต่อผ่าน USB ได้แม้ไม่มีไฟหลัก และเก็บค่าตั้งของอินเวอร์เตอร์ไว้ใน Yaskawa Drive Cloud ได้"
+      "icon": "shield-check",
+      "title_en": "Safe Torque Off",
+      "title_th": "Safe Torque Off",
+      "body_en": "TÜV certified to SIL3 and PLe safety levels",
+      "body_th": "ผ่านการรับรอง TÜV ระดับ SIL3 และ PLe",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "DriveWorksEZ function blocks",
-      "title_th": "บล็อกฟังก์ชัน DriveWorksEZ",
-      "body_en": "DriveWorksEZ drag-and-drop programming offers 280+ function blocks, including logic/math functions and timers/counters, with up to 200 connections and 400 blocks and a constant scan cycle.",
-      "body_th": "DriveWorksEZ เขียนโปรแกรมด้วยการลากวาง มีบล็อกฟังก์ชันมากกว่า 280 แบบ รวมถึงฟังก์ชันลอจิก/คณิตศาสตร์ และไทเมอร์/เคานต์เตอร์ ใช้ได้สูงสุด 200 การเชื่อมต่อและ 400 บล็อก พร้อมรอบสแกนคงที่"
+      "icon": "device-mobile",
+      "title_en": "Easy commissioning",
+      "title_th": "ตั้งค่าใช้งานง่าย",
+      "body_en": "Setup wizard keypad, mobile app and USB PC tool",
+      "body_th": "คีย์แพดมีวิซาร์ด แอปมือถือ และโปรแกรม PC ผ่าน USB",
+      "note_en": "Bluetooth keypad is optional",
+      "note_th": "คีย์แพด Bluetooth เป็นอุปกรณ์เสริม",
+      "image": ""
     },
     {
-      "image": "",
+      "icon": "puzzle",
+      "title_en": "DriveWorksEZ",
+      "title_th": "DriveWorksEZ",
+      "body_en": "280+ drag-and-drop function blocks for custom functions",
+      "body_th": "function block แบบลากวางกว่า 280 แบบ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "layout-grid",
       "title_en": "Flexible installation",
-      "title_th": "ติดตั้งได้หลายแบบ",
-      "body_en": "Standard IP20 drives mount side by side in cabinets (small ratings with zero side clearance), a NEMA 1 kit allows cabinet-less installation, and flange drives with the heatsink outside suit NEMA 12 (dusty) environments.",
-      "body_th": "อินเวอร์เตอร์ IP20 มาตรฐานติดตั้งชิดกันในตู้ได้ (รุ่นเล็กไม่ต้องเว้นระยะด้านข้าง) ใช้ชุด NEMA 1 เพื่อติดตั้งนอกตู้ได้ และรุ่น flange ที่ให้ฮีตซิงก์อยู่นอกตู้เหมาะกับสภาพแวดล้อมที่มีฝุ่นแบบ NEMA 12"
+      "title_th": "ติดตั้งยืดหยุ่น",
+      "body_en": "IP20 side-by-side mounting, NEMA 1 or 12 options",
+      "body_th": "IP20 ติดตั้งชิดกัน มีแบบ NEMA 1 หรือ 12",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Rugged and power-friendly",
-      "title_th": "ทนทานและเป็นมิตรกับระบบไฟ",
-      "body_en": "Conformal coating on all circuit boards meets IEC 60721-3-3 3C2 and 3S3. Integrated DC reactors on 40 HP and larger models and a 12-pulse version improve power factor and reduce harmonic distortion, and a brake transistor is integrated up to 125 HP (ND).",
-      "body_th": "แผงวงจรทุกแผ่นเคลือบ conformal coating ตามมาตรฐาน IEC 60721-3-3 3C2 และ 3S3 รุ่น 40 HP ขึ้นไปมี DC reactor ในตัว และมีรุ่น 12-pulse ช่วยเพิ่ม power factor และลดฮาร์มอนิก มีทรานซิสเตอร์เบรกในตัวถึงรุ่น 125 HP (ND)"
+      "icon": "shield",
+      "title_en": "Coated circuit boards",
+      "title_th": "แผงวงจรเคลือบ",
+      "body_en": "Conformal coating to IEC 60721-3-3 3C2 and 3S3",
+      "body_th": "เคลือบผิวตาม IEC 60721-3-3 3C2 และ 3S3",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "wave-sine",
+      "title_en": "Low harmonics",
+      "title_th": "ฮาร์มอนิกต่ำ",
+      "body_en": "DC reactors and 12-pulse version improve power factor",
+      "body_th": "DC reactor และรุ่น 12-pulse ช่วยเพิ่มเพาเวอร์แฟกเตอร์",
+      "note_en": "DC reactors on 40 HP and larger models",
+      "note_th": "DC reactor ในรุ่น 40 HP ขึ้นไป",
+      "image": ""
     }
   ],
   "spec_groups": [

@@ -4,6 +4,7 @@ import AdminBreadcrumb from "../../components/AdminBreadcrumb.jsx";
 import ImageUploadField from "../../components/ImageUploadField.jsx";
 import SuccessModal from "../../components/SuccessModal.jsx";
 import HeroBgMedia from "../../components/HeroBgMedia.jsx";
+import PhotoPositionField from "../../components/PhotoPositionField.jsx";
 import ContactForm from "../../components/ContactForm.jsx";
 import ContactIcon from "../../components/contactIcons.jsx";
 import { translations } from "../../i18n/translations.js";
@@ -276,7 +277,7 @@ export default function AdminContactsPageEditor() {
         <section className={`hero hero--compact hero--centered${form.hero_bg_image ? " hero--has-bg" : ""}`}>
           {form.hero_bg_image && (
             <>
-              <HeroBgMedia src={form.hero_bg_image} />
+              <HeroBgMedia src={form.hero_bg_image} position={form.hero_bg_position} />
               <div className="hero__bg-scrim" aria-hidden="true" />
             </>
           )}
@@ -299,7 +300,15 @@ export default function AdminContactsPageEditor() {
             accept="image/*,video/mp4"
             maxSizeMB={10}
             value={form.hero_bg_image || ""}
-            onChange={(url) => updatePlain("hero_bg_image", url)}
+            onChange={(url) => {
+              updatePlain("hero_bg_image", url);
+              updatePlain("hero_bg_position", null);
+            }}
+          />
+          <PhotoPositionField
+            imageUrl={form.hero_bg_image}
+            value={form.hero_bg_position}
+            onChange={(pos) => updatePlain("hero_bg_position", pos)}
           />
         </div>
 

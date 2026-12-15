@@ -41,6 +41,7 @@ export default function ProductListingPage() {
   const [selection, setSelection] = useState(null); // live filter state reported by the listing
   // the Products page's hero photos, so every products page opens the same way
   const [heroImages, setHeroImages] = useState([]);
+  const [heroPositions, setHeroPositions] = useState(null);
   useEffect(() => {
     let alive = true;
     api
@@ -49,6 +50,7 @@ export default function ProductListingPage() {
         if (!alive) return;
         const list = Array.isArray(c?.hero_bg_images) && c.hero_bg_images.length ? c.hero_bg_images : c?.hero_bg_image ? [c.hero_bg_image] : [];
         setHeroImages(list);
+        setHeroPositions(c?.hero_bg_positions || null);
       })
       .catch(() => {});
     return () => {
@@ -100,7 +102,7 @@ export default function ProductListingPage() {
       <section className={`hero hero--compact hero--brand listing-hero${heroImages.length ? " hero--has-bg" : ""}`}>
         {heroImages.length > 0 && (
           <>
-            <HeroSlideshow images={heroImages} />
+            <HeroSlideshow images={heroImages} positions={heroPositions} />
             <div className="hero__bg-scrim" aria-hidden="true" />
           </>
         )}

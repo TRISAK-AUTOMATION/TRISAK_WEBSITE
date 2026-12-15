@@ -44,6 +44,8 @@ export const upload = multer({
 // downstream needs to know this happened. Vector/animated formats
 // (SVG, GIF) pass through untouched since resizing would break them.
 const OPTIMIZE_MAX_DIMENSION = 2000;
+// full-width hero photos (?size=hero): 2× a 1920px hero, sharp on 125–200% screens
+const HERO_MAX_DIMENSION = 3840;
 const OPTIMIZABLE_TYPES = new Set(["image/jpeg", "image/png", "image/webp"]);
 // a lossy file under this size that needs no resizing is kept exactly as
 // uploaded: compressing it again only adds blur for a few KB saved
@@ -56,13 +58,14 @@ export async function optimizeUploadedImage(req, res, next) {
     const original = fs.readFileSync(filePath);
     let pipeline = sharp(original).rotate(); // rotate() auto-applies EXIF orientation
     const meta = await pipeline.metadata();
-    const needsResize = (meta.width || 0) > OPTIMIZE_MAX_DIMENSION || (meta.height || 0) > OPTIMIZE_MAX_DIMENSION;
+    const maxDim = req.query.size === "hero" ? HERO_MAX_DIMENSION : OPTIMIZE_MAX_DIMENSION;
+    const needsResize = (meta.width || 0) > maxDim || (meta.height || 0) > maxDim;
     const lossy = req.file.mimetype !== "image/png";
     if (!needsResize && lossy && original.length < KEEP_LOSSY_UNDER_BYTES && (meta.orientation || 1) === 1) return next();
     if (needsResize) {
       pipeline = pipeline.resize({
-        width: OPTIMIZE_MAX_DIMENSION,
-        height: OPTIMIZE_MAX_DIMENSION,
+        width: maxDim,
+        height: maxDim,
         fit: "inside",
         withoutEnlargement: true,
       });

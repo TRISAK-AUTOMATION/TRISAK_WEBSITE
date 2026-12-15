@@ -29,25 +29,74 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Fluororesin outer cable sheath",
-      "title_th": "ปลอกสายเคเบิลด้านนอกฟลูออโรเรซิน",
-      "body_en": "Fluororesin, which provides superior resistance to corrosion, is used for the outer cable sheath to suppress cable swelling and deterioration and prevent the ingress of cutting oil into the PCB inside the Sensor.",
-      "body_th": "ใช้ฟลูออโรเรซินซึ่งทนการกัดกร่อนได้ดีเยี่ยมเป็นปลอกสายเคเบิลด้านนอก ลดการบวมและเสื่อมสภาพของสาย และป้องกันน้ำมันตัดกลึงซึมเข้าสู่แผงวงจรภายในเซนเซอร์"
+      "icon": "shield",
+      "title_en": "Fluororesin cable",
+      "title_th": "สายเคเบิลฟลูออโรเรซิน",
+      "body_en": "Resists swelling and stops oil reaching the PCB",
+      "body_th": "ไม่บวม และกันน้ำมันซึมเข้าแผงวงจร",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "New rubber material combining HNBR and fluororubber",
-      "title_th": "วัสดุยางใหม่ผสม HNBR และฟลูออโรรับเบอร์",
-      "body_en": "This new rubber material has been used in all vital seals to prevent the ingress of cutting oils.",
-      "body_th": "ใช้วัสดุยางใหม่นี้กับซีลสำคัญทุกจุด เพื่อป้องกันน้ำมันตัดกลึงซึมเข้า"
+      "icon": "bucket-droplet",
+      "title_en": "Oil-resistant seals",
+      "title_th": "ซีลทนน้ำมัน",
+      "body_en": "HNBR and fluororubber blend on all vital seals",
+      "body_th": "ยางผสม HNBR และฟลูออโรรับเบอร์ในซีลสำคัญทุกจุด",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Complete sealing without adhesive (laser welding)",
-      "title_th": "ซีลสมบูรณ์โดยไม่ใช้กาว (เชื่อมด้วยเลเซอร์)",
-      "body_en": "Gaps between metal parts are sealed by fusing the metal case and cover with a laser beam. Securing the metal case and lens cover with laser welding makes the compressed O-ring seal the gap.",
-      "body_th": "ช่องว่างระหว่างชิ้นส่วนโลหะถูกซีลด้วยการหลอมตัวเรือนโลหะกับฝาครอบด้วยลำแสงเลเซอร์ และการยึดตัวเรือนโลหะกับฝาครอบเลนส์ด้วยการเชื่อมเลเซอร์ทำให้โอริงที่ถูกกดอัดซีลช่องว่างไว้"
+      "icon": "flame",
+      "title_en": "Laser-welded case",
+      "title_th": "ตัวเรือนเชื่อมเลเซอร์",
+      "body_en": "Seals gaps without adhesive using a compressed O-ring",
+      "body_th": "ซีลช่องว่างโดยไม่ใช้กาว ด้วยโอริงที่ถูกกดอัด",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "umbrella",
+      "title_en": "Waterproof rating",
+      "title_th": "กันน้ำ",
+      "body_en": "IP67 degree of protection to IEC 60529",
+      "body_th": "ระดับการป้องกัน IP67 ตาม IEC 60529",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "Oil-proof rating",
+      "title_th": "กันน้ำมัน",
+      "body_en": "IP67G oil resistance to JIS C 0920 Annex 1",
+      "body_th": "ทนน้ำมันระดับ IP67G ตาม JIS C 0920 Annex 1",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "layout-grid",
+      "title_en": "Three sensing methods",
+      "title_th": "3 รูปแบบการตรวจจับ",
+      "body_en": "Through-beam to 30 m, retro-reflective with MSR, diffuse",
+      "body_th": "Through-beam ถึง 30 m, retro-reflective พร้อม MSR, diffuse",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "Cable or connector",
+      "title_th": "สายหรือคอนเนคเตอร์",
+      "body_en": "2 m pre-wired or M12 Smartclick pre-wired connector",
+      "body_th": "สาย 2 m หรือคอนเนคเตอร์ M12 Smartclick",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

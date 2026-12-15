@@ -1,5 +1,6 @@
 import pool from "../config/db.js";
 import { logActivity } from "../utils/activityLog.js";
+import { cleanPosition } from "../utils/imagePosition.js";
 import { reorderRow, parseDirection } from "./adminController.js";
 
 /**
@@ -18,6 +19,7 @@ import { reorderRow, parseDirection } from "./adminController.js";
  */
 
 const MAX_URL = 255;
+const MAX_PRODUCT_IMAGES = 12;
 
 // ---- helpers ----
 
@@ -224,7 +226,27 @@ export const timelineAdmin = makeHandlers({
     { key: "descriptionEn", col: "description_en", label: "the description (English)", max: 5000 },
     { key: "descriptionTh", col: "description_th", label: "the description (Thai)", max: 5000 },
     { key: "imageUrl", col: "image_url", label: "the image URL", max: MAX_URL },
+    { key: "imagePosition", col: "image_position", label: "the image position", max: 20 },
+    { key: "photoStyle", col: "photo_style", label: "the photo style", max: 20 },
+    { key: "summaryEn", col: "summary_en", label: "the short line (English)", max: 300 },
+    { key: "summaryTh", col: "summary_th", label: "the short line (Thai)", max: 300 },
+    { key: "productTagsEn", col: "product_tags_en", label: "the products of that time (English)", max: 255 },
+    { key: "productTagsTh", col: "product_tags_th", label: "the products of that time (Thai)", max: 255 },
   ],
+  // only the known photo styles are kept
+  beforeSave: (values, body) => {
+    if (values.photo_style && values.photo_style !== "archive") values.photo_style = null;
+    values.image_position = cleanPosition(values.image_position);
+    // product photos: an ordered list of image URLs
+    const images = body?.productImages ?? [];
+    if (!Array.isArray(images) || images.length > MAX_PRODUCT_IMAGES) {
+      return { error: `Up to ${MAX_PRODUCT_IMAGES} product images.` };
+    }
+    if (images.some((u) => typeof u !== "string" || !u.trim() || u.length > MAX_URL)) {
+      return { error: "Each product image must be an image URL." };
+    }
+    values.product_images = JSON.stringify(images.map((u) => u.trim()));
+  },
 });
 
 // ---- Statistics ----
@@ -330,7 +352,8 @@ export async function getHistoryContent(req, res) {
   try {
     const [timeline, stats, org] = await Promise.all([
       pool.query(
-        `SELECT id, year_en, year_th, title_en, title_th, description_en, description_th, image_url
+        `SELECT id, year_en, year_th, title_en, title_th, description_en, description_th, image_url,
+                image_position, product_images, photo_style, summary_en, summary_th, product_tags_en, product_tags_th
          FROM history_timeline WHERE is_active ORDER BY sort_order, id`
       ),
       pool.query(

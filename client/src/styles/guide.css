@@ -579,6 +579,40 @@
   font-size: 1.15rem;
 }
 
+/* highlight icon (Tabler) and its optional condition note */
+.guide-point__icon {
+  display: inline-grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: calc(var(--radius) * 1.5);
+  color: var(--accent-signal);
+  background: var(--accent-signal-dim);
+}
+
+.guide-point__icon + h3 {
+  margin-top: 16px;
+}
+
+.guide-point__note {
+  display: block;
+  margin-top: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-faint);
+}
+
+.guide-edit__icon-pick {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.guide-edit__icon-pick svg {
+  flex: none;
+  color: var(--accent-signal);
+}
+
 /* specifications */
 .guide-specs {
   padding: clamp(40px, 6vw, 72px) 0;
@@ -897,6 +931,19 @@
 }
 @media (max-width: 860px) {
   .guide-series__visual {
+    justify-self: center;
+  }
+}
+/* product page: picture + thumbnails share the series-page frame column */
+.guide-series__gallery {
+  display: grid;
+  gap: 12px;
+  width: 100%;
+  max-width: 520px;
+  justify-self: end;
+}
+@media (max-width: 860px) {
+  .guide-series__gallery {
     justify-self: center;
   }
 }

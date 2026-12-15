@@ -41,7 +41,7 @@ export async function getGuide(req, res) {
          ORDER BY s.is_legacy, s.sort_order, s.name`
       ),
       pool.query(
-        `SELECT id, name, name_th, slug, summary_en, summary_th, icon_key, image_url, sort_order
+        `SELECT id, name, name_th, slug, summary_en, summary_th, icon_key, image_url, hero_bg_image, hero_bg_position, sort_order
          FROM categories WHERE parent_id IS NULL AND is_active ORDER BY sort_order, name`
       ),
       pool.query("SELECT name, slug, logo_url FROM brands WHERE is_active ORDER BY sort_order"),

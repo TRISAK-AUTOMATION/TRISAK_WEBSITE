@@ -1,4 +1,6 @@
 import { useState } from "react";
+import PhotoPositionField from "../../components/PhotoPositionField.jsx";
+import { objectPositionStyle } from "../../utils/imagePosition.js";
 import ImageUploadField from "../../components/ImageUploadField.jsx";
 import IconPicker from "../../components/IconPicker.jsx";
 import { Icon } from "../../components/WhyTrisak.jsx";
@@ -105,7 +107,12 @@ export default function HistoryExpEditor({ form, lang, onChange }) {
         {s && (
           <div className="xp__viewport">
             <article className="xp__slide is-active">
-              <img className="xp__photo" src={s.image || EXP_PHOTOS_DEFAULT[i % EXP_PHOTOS_DEFAULT.length]} alt="" />
+              <img
+                className="xp__photo"
+                src={s.image || EXP_PHOTOS_DEFAULT[i % EXP_PHOTOS_DEFAULT.length]}
+                alt=""
+                style={s.image ? objectPositionStyle(s.image_position) : undefined}
+              />
               <div className="container xp__copy">
                 <span className="xp__eyebrow exp-admin__label">
                   <InlineInput
@@ -197,7 +204,14 @@ export default function HistoryExpEditor({ form, lang, onChange }) {
                   </label>
                   <div className="exp-admin__field exp-admin__photo-field">
                     <span>รูปของสไลด์นี้ (ว่าง = รูปเริ่มต้น · ใช้ร่วมกันทั้งสองภาษา)</span>
-                    <ImageUploadField value={s.image || ""} onChange={(url) => update({ image: url })} hidePreview />
+                    <ImageUploadField value={s.image || ""} onChange={(url) => update({ image: url, image_position: "" })} hidePreview />
+                    <PhotoPositionField
+                      imageUrl={s.image}
+                      value={s.image_position}
+                      aspectRatio={16 / 9}
+                      label="จัดตำแหน่งรูป"
+                      onChange={(pos) => update({ image_position: pos || "" })}
+                    />
                   </div>
                 </div>
               </div>

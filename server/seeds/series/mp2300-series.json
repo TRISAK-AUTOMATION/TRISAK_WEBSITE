@@ -13,25 +13,64 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "All-in-one and flexible",
-      "title_th": "All-in-one และยืดหยุ่น",
-      "body_en": "Power supply, CPU, SVB motion control and I/O are combined in one Basic Module. Optional Modules can be inserted into any of the three slots, so the optimum system can be built for the machine.",
-      "body_th": "รวมแหล่งจ่ายไฟ CPU motion control (SVB) และ I/O ไว้ใน Basic Module เดียว เสียบ Optional Module ได้ทุกช่องจาก 3 ช่อง จัดระบบให้เหมาะกับเครื่องจักรได้"
+      "icon": "cpu",
+      "title_en": "All-in-one module",
+      "title_th": "โมดูลครบในตัว",
+      "body_en": "Power supply, CPU, motion and I/O in one module",
+      "body_th": "รวมแหล่งจ่ายไฟ CPU โมชัน และ I/O ในโมดูลเดียว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Precise motion over MECHATROLINK-II",
-      "title_th": "Motion control แม่นยำผ่าน MECHATROLINK-II",
-      "body_en": "MECHATROLINK-II enables position, speed and torque control and precise synchronous control, and the control mode can be changed while online. Linear, circular and helical interpolation are supported.",
-      "body_th": "MECHATROLINK-II รองรับการควบคุมตำแหน่ง ความเร็ว และแรงบิด รวมถึง synchronous control ที่แม่นยำ และเปลี่ยนโหมดควบคุมขณะออนไลน์ได้ รองรับ linear, circular และ helical interpolation"
+      "icon": "apps",
+      "title_en": "Three option slots",
+      "title_th": "สล็อตเสริม 3 ช่อง",
+      "body_en": "Optional Modules fit any slot for the machine",
+      "body_th": "ใส่ Optional Module ช่องใดก็ได้ตามเครื่องจักร",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Open networks and self-configuration",
-      "title_th": "เครือข่ายเปิดและตั้งค่าอัตโนมัติ",
-      "body_en": "Communication Modules add Ethernet, DeviceNet, PROFIBUS, MPLINK, CP-215, FL-net, EtherNet/IP, EtherCAT, CompoNet, PROFINET and CC-Link. The self-configuration function detects devices connected to MECHATROLINK and sets the required parameters automatically.",
-      "body_th": "Communication Module เพิ่มเครือข่าย Ethernet, DeviceNet, PROFIBUS, MPLINK, CP-215, FL-net, EtherNet/IP, EtherCAT, CompoNet, PROFINET และ CC-Link ฟังก์ชัน self-configuration ตรวจหาอุปกรณ์ที่ต่อกับ MECHATROLINK และตั้งค่าพารามิเตอร์ที่จำเป็นให้อัตโนมัติ"
+      "icon": "circuit-motor",
+      "title_en": "MECHATROLINK-II motion",
+      "title_th": "โมชันผ่าน MECHATROLINK-II",
+      "body_en": "Position, speed and torque control, switchable online",
+      "body_th": "ควบคุมตำแหน่ง ความเร็ว แรงบิด สลับได้ขณะออนไลน์",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "vector-triangle",
+      "title_en": "Interpolation",
+      "title_th": "Interpolation",
+      "body_en": "Linear, circular and helical interpolation supported",
+      "body_th": "รองรับ interpolation แบบเส้นตรง วงกลม และเกลียว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "network",
+      "title_en": "Open networks",
+      "title_th": "เครือข่ายเปิด",
+      "body_en": "EtherNet/IP, EtherCAT, PROFINET, CC-Link and more",
+      "body_th": "EtherNet/IP, EtherCAT, PROFINET, CC-Link และอื่นๆ",
+      "note_en": "Via Communication Modules",
+      "note_th": "ผ่าน Communication Module",
+      "image": ""
+    },
+    {
+      "icon": "settings-automation",
+      "title_en": "Self-configuration",
+      "title_th": "Self-configuration",
+      "body_en": "Detects MECHATROLINK devices and sets parameters automatically",
+      "body_th": "ตรวจหาอุปกรณ์ MECHATROLINK และตั้งพารามิเตอร์อัตโนมัติ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

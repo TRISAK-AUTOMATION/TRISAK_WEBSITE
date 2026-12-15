@@ -1,4 +1,5 @@
 import pool from "../config/db.js";
+import { cleanPosition } from "../utils/imagePosition.js";
 import { deleteAllProductDocumentFiles } from "./productDocumentsController.js";
 import { logActivity } from "../utils/activityLog.js";
 import { generateSlugFromItemNo, normalizeItemNo, validateItemNo } from "../utils/productSlug.js";
@@ -271,6 +272,8 @@ export async function updateCategory(req, res) {
       ["name_th", req.body.nameTh, 100],
       ["summary_en", req.body.summaryEn, 255],
       ["summary_th", req.body.summaryTh, 255],
+      ["hero_bg_image", req.body.heroBgImage, 255], // migration 072
+      ["hero_bg_position", req.body.heroBgPosition === undefined ? undefined : cleanPosition(req.body.heroBgPosition) || "", 20],
     ].filter(([, v]) => v !== undefined);
     if (guide.length) {
       const r = await pool.query(
@@ -351,6 +354,22 @@ export async function deleteCategory(req, res) {
 // never wipes them.
 const str = (v, max) => (typeof v === "string" ? v.trim().slice(0, max) : "");
 const list = (v, max = 40) => (Array.isArray(v) ? v.slice(0, max) : []);
+// series.highlights and products.highlights (server/seeds/series/HIGHLIGHTS.md), as a JSON string
+const cleanHighlights = (v) =>
+  JSON.stringify(
+    list(v, 12)
+      .map((h) => ({
+        image: str(h?.image, 255),
+        icon: str(h?.icon, 60), // Tabler icon name, see client/src/components/highlightIcons.jsx
+        title_en: str(h?.title_en, 160),
+        title_th: str(h?.title_th, 160),
+        body_en: str(h?.body_en, 2000),
+        body_th: str(h?.body_th, 2000),
+        note_en: str(h?.note_en, 200),
+        note_th: str(h?.note_th, 200),
+      }))
+      .filter((h) => h.title_en || h.title_th)
+  );
 const GUIDE_FIELDS = {
   taglineTh: ["tagline_th", (v) => str(v, 255) || null],
   descriptionTh: ["description_th", (v) => str(v, 20000) || null],
@@ -363,21 +382,7 @@ const GUIDE_FIELDS = {
           .filter((k) => k.value)
       ),
   ],
-  highlights: [
-    "highlights",
-    (v) =>
-      JSON.stringify(
-        list(v, 12)
-          .map((h) => ({
-            image: str(h?.image, 255),
-            title_en: str(h?.title_en, 160),
-            title_th: str(h?.title_th, 160),
-            body_en: str(h?.body_en, 2000),
-            body_th: str(h?.body_th, 2000),
-          }))
-          .filter((h) => h.title_en || h.title_th)
-      ),
-  ],
+  highlights: ["highlights", cleanHighlights],
   specGroups: [
     "spec_groups",
     (v) =>
@@ -890,8 +895,8 @@ export async function createProduct(req, res) {
       `INSERT INTO products
         (name, slug, brand_id, category_id, series_id, model, short_description, description, features, image_url, is_new, sort_order,
          item_status, status_note, replacement_product_id, status_updated_at, item_no, has_page,
-         short_description_th, description_th, features_th, replacement_pending)
-       VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,now(),$16,$17,$18,$19,$20,$21)
+         short_description_th, description_th, features_th, replacement_pending, highlights)
+       VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,now(),$16,$17,$18,$19,$20,$21,$22::jsonb)
        RETURNING id`,
       [
         body.name,
@@ -915,6 +920,7 @@ export async function createProduct(req, res) {
         body.descriptionTh || null,
         body.featuresTh || [],
         avail.provided ? avail.pending : false,
+        cleanHighlights(body.highlights),
       ]
     );
     const productId = rows[0].id;
@@ -978,7 +984,8 @@ export async function updateProduct(req, res) {
         item_no = $18,
         has_page = COALESCE($19, has_page),
         short_description_th = $20, description_th = $21, features_th = $22,
-        replacement_pending = $23
+        replacement_pending = $23,
+        highlights = COALESCE($24::jsonb, highlights)
        WHERE id = $13`,
       [
         body.name,
@@ -1004,6 +1011,7 @@ export async function updateProduct(req, res) {
         body.descriptionTh || null,
         body.featuresTh || [],
         nextPending,
+        Array.isArray(body.highlights) ? cleanHighlights(body.highlights) : null, // not sent → keep
       ]
     );
     if (result.rowCount === 0) {
@@ -1340,7 +1348,7 @@ function sanitizeSolutionDetail(raw) {
     return v;
   };
   const strings = (v, label) => list(v, DETAIL_MAX_ITEMS, label).map((s, i) => text(s, 300, `${label} #${i + 1}`)).filter(Boolean);
-  // past work: each needs a title; `id` is its URL segment (/automation-solution/:slug/projects/:id)
+  // past work: each needs a title; `id` keeps each card's identity (the per-project pages are retired)
   const projects = (v) => {
     const seen = new Set();
     return list(v, DETAIL_MAX_PROJECTS, "projects")
@@ -1349,6 +1357,8 @@ function sanitizeSolutionDetail(raw) {
         const out = {
           id: text(p?.id, 60, `${label} id`).toLowerCase(),
           image: url(p?.image, `${label} image`),
+          // which part of the photo stays in view on the 16:10 card, null = centred
+          image_position: cleanPosition(p?.image_position),
           title_en: text(p?.title_en, 150, `${label} title`),
           title_th: text(p?.title_th, 150, `${label} title (Thai)`),
           client_en: text(p?.client_en, 120, `${label} client`),
@@ -1374,6 +1384,8 @@ function sanitizeSolutionDetail(raw) {
     return {
       detail: {
         image: url(raw.image, "image"),
+        // which part of the page photo stays in view ("X% Y%"), null = centred
+        image_position: cleanPosition(raw.image_position),
         tagline_en: text(raw.tagline_en, 300, "tagline"),
         tagline_th: text(raw.tagline_th, 300, "tagline (Thai)"),
         services: list(raw.services, DETAIL_MAX_ROWS, "services").map((s, i) => ({
@@ -1402,11 +1414,15 @@ export async function updateSolutionDetail(req, res) {
   if (!/^\d+$/.test(req.params.id)) return res.status(400).json({ error: "Invalid id" });
   const parsed = sanitizeSolutionDetail(req.body?.detail);
   if (parsed.error) return res.status(400).json({ error: parsed.error });
+  // the solution-page editor leaves `projects` out (Admin > Our Work owns them): keep the stored ones
+  const keepProjects = !("projects" in req.body.detail);
   try {
-    const { rows } = await pool.query("UPDATE solutions SET detail = $1 WHERE id = $2 RETURNING *", [
-      JSON.stringify(parsed.detail),
-      req.params.id,
-    ]);
+    const { rows } = await pool.query(
+      keepProjects
+        ? "UPDATE solutions SET detail = $1::jsonb || jsonb_build_object('projects', COALESCE(detail->'projects', '[]'::jsonb)) WHERE id = $2 RETURNING *"
+        : "UPDATE solutions SET detail = $1 WHERE id = $2 RETURNING *",
+      [JSON.stringify(parsed.detail), req.params.id],
+    );
     if (!rows.length) return res.status(404).json({ error: "Solution not found" });
     logActivity("solution_edited", `แก้ไขหน้า Solution "${rows[0].name}"`);
     res.json(rows[0]);

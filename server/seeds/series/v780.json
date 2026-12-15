@@ -29,39 +29,64 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "3 in 1: antenna, amplifier and controller",
-      "title_th": "3 in 1: เสาอากาศ ชุดขยายสัญญาณ และคอนโทรลเลอร์",
-      "body_en": "Reader/writer with integrated antenna, amplifier and controller in one unit.",
-      "body_th": "เครื่องอ่าน/เขียนที่รวมเสาอากาศ ชุดขยายสัญญาณ และคอนโทรลเลอร์ไว้ในตัวเดียว"
+      "icon": "box",
+      "title_en": "3-in-1 design",
+      "title_th": "3-in-1 ในตัวเดียว",
+      "body_en": "Antenna, amplifier and controller in one unit",
+      "body_th": "รวมเสาอากาศ แอมป์ และคอนโทรลเลอร์ในตัวเดียว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Long range and stable communications",
-      "title_th": "สื่อสารระยะไกลและเสถียร",
-      "body_en": "UHF communications conforming to ISO/IEC 18000-63: 2013. Up to 64 RF Tags can be read in multi-access communications.",
-      "body_th": "สื่อสารย่าน UHF ตามมาตรฐาน ISO/IEC 18000-63: 2013 และอ่าน RF Tag ได้สูงสุด 64 ตัวในการสื่อสารแบบหลายแท็ก"
+      "icon": "antenna-bars-5",
+      "title_en": "Long-range UHF",
+      "title_th": "UHF ระยะไกล",
+      "body_en": "Communicates to ISO/IEC 18000-63: 2013",
+      "body_th": "สื่อสารตาม ISO/IEC 18000-63: 2013",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Standard-feature Ethernet",
-      "title_th": "Ethernet มาให้เป็นมาตรฐาน",
-      "body_en": "Modbus TCP (V780-HMD68-ETN-) or EtherNet/IP (V780-HMD68-EIP-) is provided as a standard feature over Ethernet 10BASE-T/100BASE-TX.",
-      "body_th": "มี Modbus TCP (V780-HMD68-ETN-) หรือ EtherNet/IP (V780-HMD68-EIP-) มาให้เป็นมาตรฐานผ่าน Ethernet 10BASE-T/100BASE-TX"
+      "icon": "tag",
+      "title_en": "Multi-tag reading",
+      "title_th": "อ่านหลายแท็ก",
+      "body_en": "Reads up to 64 RF Tags at once",
+      "body_th": "อ่าน RF Tag ได้สูงสุด 64 ตัวพร้อมกัน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Communications status visualized by LED indicators",
-      "title_th": "แสดงสถานะการสื่อสารด้วยไฟ LED",
-      "body_en": "LED indicators show the communications status of the reader/writer.",
-      "body_th": "ไฟ LED แสดงสถานะการสื่อสารของเครื่องอ่าน/เขียน"
+      "icon": "network",
+      "title_en": "Ethernet built in",
+      "title_th": "Ethernet ในตัว",
+      "body_en": "Modbus TCP or EtherNet/IP over 10/100 Ethernet",
+      "body_th": "Modbus TCP หรือ EtherNet/IP ผ่าน Ethernet 10/100",
+      "note_en": "Protocol depends on model",
+      "note_th": "โปรโตคอลขึ้นกับรุ่น",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Multi-Reader/Writer function",
-      "title_th": "ฟังก์ชัน Multi-Reader/Writer",
-      "body_en": "One reader/writer is set as a master and up to 7 others as slaves. When the host device sends commands to the master, the reader/writers work like one reader/writer with a wide communication range. Slave reader/writers (V780-HMD68-ETN-□-S) are a cost-effective way to build this system (version 3 or later).",
-      "body_th": "ตั้งเครื่องอ่าน/เขียนหนึ่งตัวเป็น Master และอีกสูงสุด 7 ตัวเป็น Slave เมื่อโฮสต์ส่งคำสั่งไปที่ Master เครื่องทั้งหมดจะทำงานเหมือนเครื่องเดียวที่มีพื้นที่สื่อสารกว้าง เครื่องอ่าน/เขียนแบบ Slave (V780-HMD68-ETN-□-S) ช่วยลดต้นทุนในการสร้างระบบนี้ (เวอร์ชัน 3 ขึ้นไป)"
+      "icon": "bulb",
+      "title_en": "LED status",
+      "title_th": "ไฟ LED แสดงสถานะ",
+      "body_en": "Shows communication status at a glance",
+      "body_th": "แสดงสถานะการสื่อสารให้เห็นได้ทันที",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "topology-star-3",
+      "title_en": "Multi-Reader/Writer",
+      "title_th": "Multi-Reader/Writer",
+      "body_en": "Up to 8 units work as one wider reader",
+      "body_th": "ใช้ได้ถึง 8 ตัวทำงานเหมือนเครื่องเดียวระยะกว้าง",
+      "note_en": "Slave -S models, version 3 or later",
+      "note_th": "รุ่น slave -S เวอร์ชัน 3 ขึ้นไป",
+      "image": ""
     }
   ],
   "spec_groups": [

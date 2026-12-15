@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from "react";
+import { objectPositionStyle } from "../utils/imagePosition.js";
 import { Link } from "react-router-dom";
 import Reveal from "./Reveal.jsx";
 import HomeClosing from "./HomeClosing.jsx";
 import { Icon } from "./WhyTrisak.jsx";
 
 /** Counts up to `to` the first time it scrolls into view (instant with reduced motion). */
-function CountUp({ to, duration = 1400, delay = 0 }) {
+function CountUp({ to, duration = 1400, delay = 0, group = false }) {
   const ref = useRef(null);
   const [value, setValue] = useState(to);
 
@@ -36,7 +37,8 @@ function CountUp({ to, duration = 1400, delay = 0 }) {
     };
   }, [to, duration, delay]);
 
-  return <span ref={ref}>{value}</span>;
+  // `group`: thousands separated ("1000+" reads "1,000+")
+  return <span ref={ref}>{group ? value.toLocaleString("en-US") : value}</span>;
 }
 
 /**
@@ -57,7 +59,7 @@ function StatValue({ num, unit, unitSep, delay }) {
   if (!m || !Number.isSafeInteger(value)) return <>{text}{parts}</>;
   return (
     <>
-      <CountUp to={value} duration={1300} delay={delay} />
+      <CountUp to={value} duration={1300} delay={delay} group={m[1].includes(",") || tail.trim().startsWith("+")} />
       {parts}
     </>
   );
@@ -147,6 +149,7 @@ export function localizeExpSlides(text, lang, fallback) {
     cta: s.cta_to && tr(s, "cta_label") ? { label: tr(s, "cta_label"), to: s.cta_to } : null,
     brands: !!s.brands,
     image: s.image || "",
+    imagePosition: s.image_position || null,
   }));
 }
 
@@ -200,7 +203,14 @@ export function WorkSection({ label, slides, photos, labels, logos }) {
                 inert={i === index ? undefined : ""}
               >
                 {(s.image || photos.length > 0) && (
-                  <img className="xp__photo" src={s.image || photos[i % photos.length]} alt="" loading="lazy" decoding="async" />
+                  <img
+                    className="xp__photo"
+                    src={s.image || photos[i % photos.length]}
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                    style={s.image ? objectPositionStyle(s.imagePosition) : undefined}
+                  />
                 )}
                 <div className="container xp__copy">
                   <span className="xp__eyebrow">{label}</span>

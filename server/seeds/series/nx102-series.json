@@ -13,25 +13,74 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Synchronized sequence and motion control over EtherCAT",
-      "title_th": "Sequence control และ motion control ทำงานประสานกันผ่าน EtherCAT",
-      "body_en": "The PLC and Motion Engines synchronize all machine devices. Up to 12 axes via EtherCAT (up to 8 motion control axes plus 4 single-axis position control axes), with linear and circular interpolation, electronic cams and PLCopen Function Blocks for Motion Control.",
-      "body_th": "PLC Engine และ Motion Engine ทำงานประสานอุปกรณ์ทั้งเครื่อง ควบคุมได้สูงสุด 12 แกนผ่าน EtherCAT (แกน motion control สูงสุด 8 แกน และแกน single-axis position control 4 แกน) รองรับ linear/circular interpolation, electronic cam และ PLCopen Function Block สำหรับ motion control"
+      "icon": "engine",
+      "title_en": "EtherCAT motion",
+      "title_th": "Motion ผ่าน EtherCAT",
+      "body_en": "PLC and Motion Engines sync up to 12 axes",
+      "body_th": "PLC และ Motion Engine ซิงค์ได้สูงสุด 12 แกน",
+      "note_en": "Up to 8 motion control axes",
+      "note_th": "Motion control สูงสุด 8 แกน",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Three built-in industrial Ethernet ports with OPC UA",
-      "title_th": "พอร์ต Industrial Ethernet ในตัว 3 พอร์ต พร้อม OPC UA",
-      "body_en": "One EtherCAT port connects up to 64 slaves with a 1 to 32 ms communications cycle. Two EtherNet/IP ports provide tag data links, CIP message service, CIP Safety routing, Secure Socket (TLS 1.2) and an OPC UA server for connection to HMIs, host computers and other controllers.",
-      "body_th": "พอร์ต EtherCAT 1 พอร์ตต่อ slave ได้สูงสุด 64 ตัว รอบการสื่อสาร 1 ถึง 32 ms พอร์ต EtherNet/IP 2 พอร์ตรองรับ tag data link, CIP message, CIP Safety routing, Secure Socket (TLS 1.2) และ OPC UA server สำหรับเชื่อมต่อจอ HMI คอมพิวเตอร์ และคอนโทรลเลอร์อื่น"
+      "icon": "math-function",
+      "title_en": "Interpolation and cams",
+      "title_th": "Interpolation และ cam",
+      "body_en": "Linear and circular interpolation, electronic cams, PLCopen motion FBs",
+      "body_th": "Interpolation แบบเส้นตรงและวงกลม, electronic cam, PLCopen motion FB",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Direct database connection (NX102-□□20)",
-      "title_th": "เชื่อมต่อฐานข้อมูลโดยตรง (NX102-□□20)",
-      "body_en": "Database Connection CPU Units connect directly to SQL Server, Oracle, DB2, MySQL, Firebird and PostgreSQL databases through the built-in EtherNet/IP port, with no special unit, software or middleware required.",
-      "body_th": "Database Connection CPU Unit เชื่อมต่อฐานข้อมูล SQL Server, Oracle, DB2, MySQL, Firebird และ PostgreSQL ได้โดยตรงผ่านพอร์ต EtherNet/IP ในตัว โดยไม่ต้องใช้ยูนิตพิเศษ ซอฟต์แวร์ หรือ middleware"
+      "icon": "topology-star-3",
+      "title_en": "EtherCAT port",
+      "title_th": "พอร์ต EtherCAT",
+      "body_en": "Up to 64 slaves, 1 to 32 ms cycle",
+      "body_th": "สูงสุด 64 slave รอบสื่อสาร 1 ถึง 32 ms",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "network",
+      "title_en": "Two EtherNet/IP ports",
+      "title_th": "EtherNet/IP 2 พอร์ต",
+      "body_en": "Tag data links, CIP messaging, CIP Safety routing, Secure Socket",
+      "body_th": "Tag data link, CIP message, CIP Safety routing, Secure Socket",
+      "note_en": "Secure Socket with TLS 1.2",
+      "note_th": "Secure Socket ใช้ TLS 1.2",
+      "image": ""
+    },
+    {
+      "icon": "server",
+      "title_en": "OPC UA server",
+      "title_th": "OPC UA server",
+      "body_en": "Connects to HMIs, host computers and other controllers",
+      "body_th": "เชื่อมต่อ HMI, คอมพิวเตอร์ host และคอนโทรลเลอร์อื่น",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "database",
+      "title_en": "Direct SQL connection",
+      "title_th": "เชื่อมต่อ SQL โดยตรง",
+      "body_en": "SQL Server, Oracle, DB2, MySQL, Firebird and PostgreSQL without middleware",
+      "body_th": "SQL Server, Oracle, DB2, MySQL, Firebird และ PostgreSQL ไม่ต้องใช้มิดเดิลแวร์",
+      "note_en": "NX102-□□20 Database Connection CPU Units",
+      "note_th": "เฉพาะ NX102-□□20 Database Connection CPU Unit",
+      "image": ""
+    },
+    {
+      "icon": "layout-grid",
+      "title_en": "Local NX I/O",
+      "title_th": "NX I/O ติดตั้งข้าง CPU",
+      "body_en": "Up to 32 NX Units mount directly to the CPU",
+      "body_th": "ติดตั้ง NX Unit ได้สูงสุด 32 ตัวที่ CPU โดยตรง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

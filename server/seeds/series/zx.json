@@ -29,46 +29,84 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Interchangeable sensor heads",
-      "title_th": "เปลี่ยนหัวเซนเซอร์ได้",
-      "body_en": "Reflective and through-beam sensor heads connect to the same Amplifier Unit, so the amplifier does not need to be changed when a sensor head is replaced for maintenance or a different head is chosen.",
-      "body_th": "หัวเซนเซอร์แบบสะท้อนและแบบลำแสงผ่านต่อกับแอมพลิฟายเออร์ตัวเดียวกันได้ เมื่อเปลี่ยนหัวเพื่อซ่อมบำรุงหรือเปลี่ยนรุ่นหัว ก็ไม่ต้องเปลี่ยนแอมพลิฟายเออร์"
+      "icon": "replace",
+      "title_en": "Interchangeable heads",
+      "title_th": "หัวเซนเซอร์เปลี่ยนได้",
+      "body_en": "Reflective and through-beam heads share one amplifier",
+      "body_th": "หัวแบบสะท้อนและแบบ through-beam ใช้แอมป์ตัวเดียวกัน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Compact body, ready at power ON",
-      "title_th": "ตัวเล็ก เปิดไฟก็พร้อมวัด",
-      "body_en": "The units are as small as photoelectric sensors, making good use of limited installation space. Just install, wire and turn on the power; measurement results are shown on the Amplifier Unit.",
-      "body_th": "ตัวเครื่องเล็กเท่าเซนเซอร์โฟโตอิเล็กทริก ใช้พื้นที่ติดตั้งที่จำกัดได้คุ้มค่า เพียงติดตั้ง เดินสาย และเปิดไฟก็ใช้งานได้ ผลการวัดแสดงบนแอมพลิฟายเออร์"
+      "icon": "minimize",
+      "title_en": "Compact body",
+      "title_th": "ตัวเล็กกะทัดรัด",
+      "body_en": "Photoelectric-sensor size, measures as soon as powered on",
+      "body_th": "ขนาดเท่าเซนเซอร์โฟโตอิเล็กทริก วัดได้ทันทีที่เปิดไฟ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Thickness and A+B / A-B calculation",
-      "title_th": "คำนวณความหนาและค่า A+B / A-B",
-      "body_en": "A ZX-CAL2 Calculating Unit between two Amplifier Units measures thickness and calculates the sum or difference of two measurements without a separate digital panel meter. Up to 8 Amplifier Units can be joined for calculation.",
-      "body_th": "ใส่ Calculating Unit ZX-CAL2 ระหว่างแอมพลิฟายเออร์สองตัว เพื่อวัดความหนาและคำนวณผลรวมหรือผลต่างของการวัดสองจุด โดยไม่ต้องใช้มิเตอร์แสดงผลแยก ต่อแอมพลิฟายเออร์เพื่อคำนวณได้สูงสุด 8 ตัว"
+      "icon": "calculator",
+      "title_en": "Thickness calculation",
+      "title_th": "คำนวณความหนา",
+      "body_en": "A+B and A-B across up to 8 amplifiers",
+      "body_th": "คำนวณ A+B และ A-B ได้สูงสุด 8 แอมป์",
+      "note_en": "With ZX-CAL2 Calculating Unit",
+      "note_th": "เมื่อใช้ ZX-CAL2 Calculating Unit",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Mutual interference prevention",
-      "title_th": "ป้องกันการรบกวนกันของหัวเซนเซอร์",
-      "body_en": "Two sensor heads can be mounted close to each other using ZX-CAL2 Calculating Units, with the mutual interference prevention function.",
-      "body_th": "ติดตั้งหัวเซนเซอร์สองตัวใกล้กันได้ ด้วยฟังก์ชันป้องกันการรบกวนกันผ่าน Calculating Unit ZX-CAL2"
+      "icon": "layers-intersect",
+      "title_en": "Interference prevention",
+      "title_th": "ป้องกันการรบกวนกัน",
+      "body_en": "Mount two sensor heads close together",
+      "body_th": "ติดตั้งหัวเซนเซอร์ 2 ตัวใกล้กันได้",
+      "note_en": "With ZX-CAL2 Calculating Unit",
+      "note_th": "เมื่อใช้ ZX-CAL2 Calculating Unit",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Resolution display and three teaching methods",
-      "title_th": "แสดงค่าความละเอียดและสอนค่าได้ 3 แบบ",
-      "body_en": "The resolution for the actual sensing object can be displayed, so detection margins can be judged while setting thresholds. Position teaching, two-point teaching and automatic teaching are provided.",
-      "body_th": "แสดงค่าความละเอียดของชิ้นงานจริงได้ ช่วยประเมินช่วงเผื่อขณะตั้งค่าเกณฑ์ และมีการสอนค่า 3 แบบ ได้แก่ Position teaching, Two-point teaching และ Automatic teaching"
+      "icon": "eye",
+      "title_en": "Resolution display",
+      "title_th": "แสดงความละเอียด",
+      "body_en": "Helps judge detection margins when setting thresholds",
+      "body_th": "ช่วยประเมินระยะเผื่อขณะตั้ง threshold",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Laser life monitor and PC monitoring",
-      "title_th": "เตือนอายุเลเซอร์และเฝ้าดูผ่านคอมพิวเตอร์",
-      "body_en": "When the laser deteriorates, [LDDWN] appears on the display at power ON as a sign to replace the sensor head. With the ZX-SF11 Interface Unit and Smart Monitor software, measurement waveforms can be viewed and data logged on a personal computer.",
-      "body_th": "เมื่อเลเซอร์เสื่อม จอจะแสดง [LDDWN] ตอนเปิดเครื่อง เพื่อเตือนให้เปลี่ยนหัวเซนเซอร์ และเมื่อใช้ Interface Unit ZX-SF11 กับซอฟต์แวร์ Smart Monitor จะดูรูปคลื่นการวัดและบันทึกข้อมูลบนคอมพิวเตอร์ได้"
+      "icon": "target",
+      "title_en": "Three teaching methods",
+      "title_th": "การสอน 3 แบบ",
+      "body_en": "Position, two-point and automatic teaching",
+      "body_th": "สอนแบบ position, two-point และอัตโนมัติ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "alert-triangle",
+      "title_en": "Laser life monitor",
+      "title_th": "ตรวจอายุเลเซอร์",
+      "body_en": "Shows LDDWN at power on when head needs replacing",
+      "body_th": "แสดง LDDWN ตอนเปิดเครื่องเมื่อต้องเปลี่ยนหัว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "device-desktop",
+      "title_en": "PC monitoring",
+      "title_th": "ดูผลบน PC",
+      "body_en": "View waveforms and log data with Smart Monitor",
+      "body_th": "ดูรูปคลื่นและบันทึกข้อมูลด้วย Smart Monitor",
+      "note_en": "With ZX-SF11 Interface Unit",
+      "note_th": "เมื่อใช้ ZX-SF11 Interface Unit",
+      "image": ""
     }
   ],
   "spec_groups": [

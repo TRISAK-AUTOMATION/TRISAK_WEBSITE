@@ -1,5 +1,6 @@
 import pool from "../config/db.js";
 import { logActivity } from "../utils/activityLog.js";
+import { cleanPosition } from "../utils/imagePosition.js";
 
 const FIELDS = [
   "hero_meta_en", "hero_meta_th",
@@ -7,6 +8,7 @@ const FIELDS = [
   "hero_title_line2_en", "hero_title_line2_th",
   "hero_sub_en", "hero_sub_th",
   "hero_bg_image",
+  "hero_bg_position", // migration 070
   "strength_eyebrow_en", "strength_eyebrow_th",
   "strength_title_en", "strength_title_th",
   "strength1_title_en", "strength1_title_th", "strength1_body_en", "strength1_body_th",
@@ -29,7 +31,8 @@ export async function getHomeContent(req, res) {
 }
 
 export async function updateHomeContent(req, res) {
-  const body = req.body || {};
+  const body = { ...(req.body || {}) };
+  body.hero_bg_position = cleanPosition(body.hero_bg_position);
   const values = FIELDS.map((f) => body[f] ?? null);
 
   try {

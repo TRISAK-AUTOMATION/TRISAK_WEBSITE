@@ -52,6 +52,8 @@ CREATE TABLE categories (
   name_th      VARCHAR(100),           -- products guide: Thai name / summary of a product type
   summary_en   VARCHAR(255),
   summary_th   VARCHAR(255),
+  hero_bg_image VARCHAR(255),          -- products guide: hero photo of a product type
+  hero_bg_position VARCHAR(20),        -- its crop point "X% Y%"; NULL = centred
   is_active    BOOLEAN NOT NULL DEFAULT true,
   sort_order   INTEGER NOT NULL DEFAULT 0,
   updated_at   TIMESTAMPTZ NOT NULL DEFAULT now()
@@ -102,6 +104,7 @@ CREATE TABLE products (
   features           TEXT[],
   description_th     TEXT,
   features_th        TEXT[],
+  highlights         JSONB NOT NULL DEFAULT '[]'::jsonb, -- same shape as series.highlights (migration 074)
   image_url          VARCHAR(255),
   is_new             BOOLEAN NOT NULL DEFAULT false,
   has_page           BOOLEAN NOT NULL DEFAULT false, -- own product page (false = finder table only)
@@ -649,6 +652,9 @@ CREATE TABLE automation_solution_page_content (
   process_lede_en  TEXT,
   process_lede_th  TEXT,
   process_steps    TEXT,
+  -- all-work page (/projects) hero photo (migration 073)
+  work_hero_image    VARCHAR(255),
+  work_hero_position VARCHAR(20),
   updated_at     TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 

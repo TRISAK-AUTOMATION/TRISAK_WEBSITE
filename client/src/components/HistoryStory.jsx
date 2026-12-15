@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState } from "react";
+import { Link } from "react-router-dom";
+import { objectPositionStyle } from "../utils/imagePosition.js";
 
 // The pinned, scroll-driven version runs only on a large screen where motion
 // is welcome; elsewhere the same content is a plain vertical story.
@@ -32,8 +34,24 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
     typeof window !== "undefined" && window.matchMedia?.(PIN_QUERY).matches ? "pinned" : "flow"
   );
   const [chapter, setChapter] = useState(0);
+  // past the last year's resting point: the story is about to scroll away
+  const [past, setPast] = useState(false);
   const count = entries.length;
   const ready = photo != null; // null while the page data loads
+  // opening: once the data is in, the copy rises in and the year rolls up
+  // from 0000 (pinned view only; the admin preview just shows it)
+  const [entered, setEntered] = useState(false);
+  useEffect(() => {
+    if (entered || !ready || !count) return undefined;
+    let f2 = 0;
+    const f1 = requestAnimationFrame(() => {
+      f2 = requestAnimationFrame(() => setEntered(true));
+    });
+    return () => {
+      cancelAnimationFrame(f1);
+      cancelAnimationFrame(f2);
+    };
+  }, [entered, ready, count]);
 
   useEffect(() => {
     if (typeof window.matchMedia !== "function") return undefined;
@@ -95,6 +113,7 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
       const scrolled = Math.max(0, top - outer.getBoundingClientRect().top);
       const into = scrolled / (CHAPTER_LEN * h);
       setChapter(Math.min(count - 1, Math.max(0, Math.floor(into))));
+      setPast(into > count - 0.3);
     };
     const schedule = () => {
       if (!frame) frame = requestAnimationFrame(render);
@@ -142,7 +161,19 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
             <li key={m.id} className="story__flow-item">
               <span className="story__flow-year">{m.year}</span>
               <ChapterText m={m} />
-              {m.image && <img className="story__flow-image" src={m.image} alt="" loading="lazy" />}
+              {m.products?.length ? (
+                <ProductMarquee className="story__flow-image story__flow-image--product" products={m.products} />
+              ) : (
+                m.image && (
+                  <img
+                    className={`story__flow-image${m.archive ? " is-archive" : ""}`}
+                    src={m.image}
+                    alt=""
+                    loading="lazy"
+                    style={objectPositionStyle(m.imagePosition)}
+                  />
+                )
+              )}
             </li>
           ))}
         </ol>
@@ -151,7 +182,7 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
   }
 
   return (
-    <section className={`story story--pinned${preview ? " story--preview" : ""}`} ref={outerRef}
+    <section className={`story story--pinned${preview ? " story--preview" : entered ? " is-entered" : " is-entering"}`} ref={outerRef}
       aria-label={title}
       aria-busy={!ready}
       data-header-over={preview ? undefined : "dark"}
@@ -163,9 +194,15 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
             the home hero (scrim + faint grid) */}
         <div className="story__media" aria-hidden="true">
           {entries.map((m, i) => (
-            <figure key={m.id} className={`story__shot${i === chapter ? " is-active" : ""}`}>
-              {m.image ? (
-                ready && <img src={m.image} alt="" decoding="async" />
+            <figure
+              key={m.id}
+              className={`story__shot${i === chapter ? " is-active" : ""}${m.products?.length ? " story__shot--product" : ""}${m.archive ? " is-archive" : ""}`}
+            >
+              {m.products?.length ? (
+                // navy stage; the products themselves sit beside the text (.story__showcase)
+                ready && m.image && <img className="story__shot-backdrop" src={m.image} alt="" decoding="async" />
+              ) : m.image ? (
+                ready && <img src={m.image} alt="" decoding="async" style={objectPositionStyle(m.imagePosition)} />
               ) : (
                 <span className="story__shot-plate">
                   {m.logo ? <img src={m.logo} alt="" /> : <b>TRISAK</b>}
@@ -181,7 +218,11 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
         <div className="container story__stage">
           <div className="story__copy">
             <div className="story__year" aria-live="polite" aria-label={current?.year}>
-              {numeric ? <Odometer value={String(current.year).trim()} /> : <span>{current?.year}</span>}
+              {numeric ? (
+                <Odometer value={preview || entered ? String(current.year).trim() : "0".repeat(String(current.year).trim().length)} />
+              ) : (
+                <span>{current?.year}</span>
+              )}
             </div>
             <div className="story__chapters">
               {entries.map((m, i) => (
@@ -190,7 +231,7 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
                   className={`story__chapter${i === chapter ? " is-active" : ""}`}
                   aria-hidden={i === chapter ? undefined : "true"}
                 >
-                  <ChapterText m={m} />
+                  <ChapterText m={m} short />
                 </div>
               ))}
             </div>
@@ -199,7 +240,7 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
                 <button
                   type="button"
                   key={m.id}
-                  className={`story__years-item${i === chapter ? " is-active" : ""}`}
+                  className={`story__years-item${i === chapter ? " is-active" : ""}${i === chapter + 1 ? " is-next" : ""}`}
                   onClick={() => goTo(i)}
                   aria-current={i === chapter ? "step" : undefined}
                 >
@@ -207,20 +248,75 @@ export default function HistoryStory({ photo, title, entries, labels, preview = 
                 </button>
               ))}
             </nav>
+            {/* right column: brand level with the year, products from the title down to the timeline */}
+            <div className="story__showcase" aria-hidden="true">
+              {entries.map((m, i) =>
+                m.products?.length ? (
+                  <div key={m.id} className={`story__showcase-item${i === chapter ? " is-active" : ""}`}>
+                    {m.logo && <img className="story__showcase-brand" src={m.logo} alt="" />}
+                    {ready && <ProductMarquee className="story__showcase-products" products={m.products} />}
+                  </div>
+                ) : null
+              )}
+            </div>
           </div>
 
         </div>
+
+        {/* mouse cue: stays through every year; fades once the story scrolls away */}
+        {!preview && (
+          <div className={`story__scroll-cue${past ? " is-hidden" : ""}`} aria-hidden="true">
+            <span className="story__scroll-mouse" />
+            <span className="story__scroll-label">{labels.scroll}</span>
+          </div>
+        )}
       </div>
     </section>
   );
 }
 
-function ChapterText({ m }) {
+/**
+ * Product photos on an endless right-to-left belt. The list is rendered
+ * twice (each copy at least the box's width) so the loop (track moves
+ * -50%) has no seam; the copy is hidden from screen readers.
+ */
+function ProductMarquee({ products, className }) {
+  const set = (copy) => (
+    <div className="product-marquee__set" aria-hidden={copy ? "true" : undefined}>
+      {products.map((src, i) => (
+        <img key={i} src={src} alt="" decoding="async" />
+      ))}
+    </div>
+  );
+  return (
+    <div className={`product-marquee ${className}`}>
+      <div className="product-marquee__track" style={{ "--marquee-time": `${Math.max(products.length, 2) * 6}s` }}>
+        {set(0)}
+        {set(1)}
+      </div>
+    </div>
+  );
+}
+
+// `short`: the scroll story shows the entry's short line when it has one
+// (the full description stays in the plain list on small screens).
+function ChapterText({ m, short = false }) {
+  const text = short && m.summary ? m.summary : m.body;
   return (
     <>
-      {m.logo && <img className="story__logo" src={m.logo} alt={m.brand || ""} />}
+      {/* the big brand mark sits in the picture when there is a product photo */}
+      {m.logo && !(short && m.products?.length) && <img className="story__logo" src={m.logo} alt={m.brand || ""} />}
       <h2 className="story__title">{m.title}</h2>
-      {m.body && <p className="story__body">{m.body}</p>}
+      {text && <p className="story__body">{text}</p>}
+      {m.tags?.length > 0 && (
+        <ul className="story__tags">
+          {m.tags.map((tag) => (
+            <li key={tag}>
+              <Link to={`/products?q=${encodeURIComponent(tag)}`}>{tag}</Link>
+            </li>
+          ))}
+        </ul>
+      )}
     </>
   );
 }

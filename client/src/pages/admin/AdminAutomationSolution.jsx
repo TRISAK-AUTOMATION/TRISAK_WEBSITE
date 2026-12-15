@@ -5,6 +5,7 @@ import AdminBreadcrumb from "../../components/AdminBreadcrumb.jsx";
 import { ConfirmModal } from "../../components/AdminModal.jsx";
 import ImageUploadField from "../../components/ImageUploadField.jsx";
 import ImagePositionField from "../../components/ImagePositionField.jsx";
+import PhotoPositionField from "../../components/PhotoPositionField.jsx";
 import SuccessModal from "../../components/SuccessModal.jsx";
 import HeroBgMedia from "../../components/HeroBgMedia.jsx";
 import ContactIcon from "../../components/contactIcons.jsx";
@@ -407,7 +408,7 @@ export default function AdminAutomationSolution() {
         <section className={`hero hero--compact hero--centered${hero.hero_bg_image ? " hero--has-bg" : ""}`}>
           {hero.hero_bg_image && (
             <>
-              <HeroBgMedia src={hero.hero_bg_image} />
+              <HeroBgMedia src={hero.hero_bg_image} position={hero.hero_bg_position} />
               <div className="hero__bg-scrim" aria-hidden="true" />
             </>
           )}
@@ -432,7 +433,16 @@ export default function AdminAutomationSolution() {
             value={hero.hero_bg_image || ""}
             onChange={(url) => {
               setSuccess(false);
-              setHero((h) => ({ ...h, hero_bg_image: url }));
+              setHero((h) => ({ ...h, hero_bg_image: url, hero_bg_position: null }));
+            }}
+          />
+          <PhotoPositionField
+            imageUrl={hero.hero_bg_image}
+            value={hero.hero_bg_position}
+            aspectRatio={16 / 9}
+            onChange={(pos) => {
+              setSuccess(false);
+              setHero((h) => ({ ...h, hero_bg_position: pos }));
             }}
           />
         </div>

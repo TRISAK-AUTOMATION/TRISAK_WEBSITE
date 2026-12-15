@@ -3326,15 +3326,25 @@ a.admin-edit-tab {
   text-transform: none;
   letter-spacing: 0;
 }
-.sol-admin__project-body {
-  display: grid;
-  gap: 6px;
-  margin-top: 4px;
+/* Our Work: the card photo is the position frame, drawn as the card's own photo */
+.sol-admin__project .sol-work__media .image-position-field {
+  max-width: none;
 }
-.sol-admin__project-url {
-  font-size: 12.5px;
-  word-break: break-all;
+.sol-admin__project .sol-work__media .image-position-field__frame {
+  border: 0;
+  border-radius: 0;
+}
+.sol-admin__project .sol-work__media .image-position-field__caption {
+  display: none;
+}
+.sol-admin__link-btn {
+  padding: 0;
+  border: 0;
+  background: none;
   color: var(--accent-signal);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
 }
 @media (max-width: 860px) {
   .sol-admin .solution-block--flip .sol-admin__media {
@@ -4205,4 +4215,21 @@ a.admin-edit-tab {
   display: block;
   margin-bottom: 6px;
   font-size: 12px;
+}
+
+/* photo position frame under an upload (components/PhotoPositionField.jsx) */
+.photo-position {
+  margin-top: 16px;
+}
+.photo-position .image-position-field {
+  margin-top: 8px;
+}
+.photo-position__reset {
+  margin-top: 10px;
+}
+/* Products hero slideshow: one frame per slide */
+.photo-position__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 8px 20px;
 }

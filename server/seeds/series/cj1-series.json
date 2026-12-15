@@ -13,32 +13,64 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Backplane-free modular design",
-      "title_th": "ออกแบบแบบโมดูลาร์ ไม่ต้องใช้แบ็คเพลน",
-      "body_en": "Units connect directly to each other and mount on DIN track. Up to 10 Units per rack, with up to 3 Expansion Racks on CJ1-H and CJ1 CPU Units (40 Units total) and 1 Expansion Rack on CJ1M-CPU13/23 (20 Units total).",
-      "body_th": "ยูนิตต่อเข้าหากันโดยตรงและติดตั้งบนราง DIN ได้สูงสุด 10 ยูนิตต่อแร็ค CPU แบบ CJ1-H และ CJ1 ต่อแร็คขยายได้สูงสุด 3 ชุด (รวม 40 ยูนิต) ส่วน CJ1M-CPU13/23 ต่อแร็คขยายได้ 1 ชุด (รวม 20 ยูนิต)"
+      "icon": "layout-grid",
+      "title_en": "Backplane-free design",
+      "title_th": "ไม่ต้องใช้ backplane",
+      "body_en": "Units connect directly and mount on DIN track",
+      "body_th": "ยูนิตต่อกันโดยตรงและติดตั้งบนราง DIN",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Wide range of CPU capacities",
-      "title_th": "มี CPU ให้เลือกหลายขนาด",
-      "body_en": "From CJ1M CPU Units with 160 I/O points and 5K steps up to CJ1H-CPU67H-R with 2,560 I/O points, 250K steps and 448 Kwords of data memory.",
-      "body_th": "ตั้งแต่ CJ1M ที่มี I/O 160 จุด โปรแกรม 5K steps ไปจนถึง CJ1H-CPU67H-R ที่มี I/O 2,560 จุด โปรแกรม 250K steps และหน่วยความจำข้อมูล 448 Kwords"
+      "icon": "stack-3",
+      "title_en": "Expansion racks",
+      "title_th": "แร็คขยาย",
+      "body_en": "Up to 3 Expansion Racks of 10 Units each",
+      "body_th": "ขยายได้สูงสุด 3 แร็ค แร็คละ 10 ยูนิต",
+      "note_en": "40 Units total; CJ1M-CPU13/23 allows 1 rack, 20 Units",
+      "note_th": "รวม 40 ยูนิต; CJ1M-CPU13/23 ได้ 1 แร็ค 20 ยูนิต",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Built-in pulse I/O on CJ1M-CPU2@",
-      "title_th": "พัลส์ I/O ในตัวสำหรับ CJ1M-CPU2@",
-      "body_en": "10 built-in inputs and 6 built-in outputs, with 4 quick-response interrupt inputs, 2 high-speed counters (50 kHz differential phase or 100 kHz single phase) and 2 pulse outputs at 100 kHz.",
-      "body_th": "มีอินพุตในตัว 10 จุด และเอาต์พุตในตัว 6 จุด รองรับอินพุตอินเตอร์รัปต์ตอบสนองเร็ว 4 จุด ไฮสปีดเคาน์เตอร์ 2 ช่อง (differential phase 50 kHz หรือ single phase 100 kHz) และพัลส์เอาต์พุต 100 kHz 2 ช่อง"
+      "icon": "cpu",
+      "title_en": "Wide CPU range",
+      "title_th": "CPU หลายขนาด",
+      "body_en": "160 to 2,560 I/O points, 5K to 250K steps",
+      "body_th": "160 ถึง 2,560 จุด I/O, 5K ถึง 250K steps",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Function blocks and structured text",
-      "title_th": "รองรับ Function Block และ Structured Text",
-      "body_en": "Ladder, SFC, ST and mnemonic programming, with user-defined function blocks written in ladder or structured text on CPU Units of unit version 3.0 or later.",
-      "body_th": "เขียนโปรแกรมได้ทั้ง Ladder, SFC, ST และ Mnemonic และสร้าง Function Block เองด้วย Ladder หรือ Structured Text ได้ใน CPU ยูนิตเวอร์ชัน 3.0 ขึ้นไป"
+      "icon": "wave-sine",
+      "title_en": "Built-in pulse I/O",
+      "title_th": "Pulse I/O ในตัว",
+      "body_en": "Interrupt inputs, 2 high-speed counters and 2 pulse outputs",
+      "body_th": "อินพุตอินเทอร์รัปต์, ตัวนับความเร็วสูง 2 ช่อง และพัลส์เอาต์พุต 2 ช่อง",
+      "note_en": "CJ1M-CPU2@ models only",
+      "note_th": "เฉพาะรุ่น CJ1M-CPU2@",
+      "image": ""
+    },
+    {
+      "icon": "code",
+      "title_en": "Programming languages",
+      "title_th": "ภาษาโปรแกรม",
+      "body_en": "Ladder, SFC, ST and mnemonics, plus user-defined function blocks",
+      "body_th": "Ladder, SFC, ST และ mnemonic พร้อม function block ที่สร้างเอง",
+      "note_en": "Function blocks on unit version 3.0 or later",
+      "note_th": "Function block ใช้ได้กับ unit version 3.0 ขึ้นไป",
+      "image": ""
+    },
+    {
+      "icon": "replace",
+      "title_en": "CJ2M migration",
+      "title_th": "ย้ายไป CJ2M",
+      "body_en": "Omron replacement guide for moving CJ1M/CJ1G systems to CJ2M",
+      "body_th": "Omron มีคู่มือย้ายระบบ CJ1M/CJ1G ไปยัง CJ2M",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     }
   ],
   "spec_groups": [

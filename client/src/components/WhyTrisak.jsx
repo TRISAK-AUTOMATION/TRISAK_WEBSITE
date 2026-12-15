@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { backgroundPositionStyle } from "../utils/imagePosition.js";
 import { Link } from "react-router-dom";
 
 /**
@@ -246,6 +247,7 @@ export function localizeIconList(text, lang, fallback) {
     title: item[`title_${lang}`] || item[`title_${other}`] || "",
     body: item[`body_${lang}`] || item[`body_${other}`] || "",
     image: item.image || "",
+    imagePosition: item.image_position || null,
   }));
 }
 
@@ -342,7 +344,7 @@ function useStepsAutoplay(listRef, count) {
 // page scrolls under a resting cursor, and those must not stop the autoplay.
 const moved = (e) => e.pointerType === "mouse" && (e.movementX !== 0 || e.movementY !== 0);
 
-export default function WhyTrisak({ title, lede, reasons, processTitle, steps, bgImage, ctaLabel, ctaHref = "/contacts" }) {
+export default function WhyTrisak({ title, lede, reasons, processTitle, steps, bgImage, bgPosition, ctaLabel, ctaHref = "/contacts" }) {
   const bg = (bgImage || WHY_BG_IMAGE).replace(/["\\]/g, "");
   const sectionRef = useRef(null);
   const near = useNearViewport(sectionRef);
@@ -352,10 +354,15 @@ export default function WhyTrisak({ title, lede, reasons, processTitle, steps, b
   const whole = tracking && current === steps.length;
   return (
     <section className="section why" ref={sectionRef}>
-      <div className="why__bg" aria-hidden="true" style={near ? { backgroundImage: `url("${bg}")` } : undefined} />
+      <div className="why__bg" aria-hidden="true" style={near ? { backgroundImage: `url("${bg}")`, ...backgroundPositionStyle(bgImage ? bgPosition : null) } : undefined} />
       <div className="container why__grid">
         <div className="why__intro">
-          <h2>{title}</h2>
+          <h2>
+            {/* "Group" in brand blue; the title is admin-edited, so match the word wherever it is */}
+            {String(title ?? "").split(/\b(Group)\b/).map((part, i) =>
+              part === "Group" ? <span key={i} className="why__title-accent">{part}</span> : part
+            )}
+          </h2>
           <p className="why__lede">{lede}</p>
           <ul className="why__reasons">
             {reasons.map((r, i) => (

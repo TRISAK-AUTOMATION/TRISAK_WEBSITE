@@ -29,46 +29,84 @@
   ],
   "highlights": [
     {
-      "image": "",
-      "title_en": "Stable on black and matt objects",
-      "title_th": "วัดชิ้นงานสีดำและผิวด้านได้เสถียร",
-      "body_en": "12 times the sensitivity of conventional sensors and the ONPS optical system resist ambient light up to 7,000 lx. The APS (Auto Profile Search) function tunes sensitivity and background suppression automatically at the push of a button.",
-      "body_th": "ความไวสูงกว่ารุ่นเดิม 12 เท่า และระบบออปติก ONPS ทนแสงรบกวนได้ถึง 7,000 lx ฟังก์ชัน APS (Auto Profile Search) ปรับความไวและการตัดแสงพื้นหลังให้อัตโนมัติด้วยการกดปุ่มเดียว"
+      "icon": "contrast",
+      "title_en": "Black object sensing",
+      "title_th": "วัดวัตถุสีดำได้",
+      "body_en": "12x sensitivity, resists ambient light up to 7,000 lx",
+      "body_th": "ไวขึ้น 12 เท่า ทนแสงรบกวนถึง 7,000 lx",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Transparent and glossy objects",
-      "title_th": "วัดชิ้นงานใสและผิวมันวาว",
-      "body_en": "ZG2-WDS3VT has a high-performance gauss lens (TAGG) that receives reflection at inclinations up to ±5°, 2.5 times the conventional tolerance, for lenses, glass and glossy parts.",
-      "body_th": "ZG2-WDS3VT ใช้เลนส์ gauss ประสิทธิภาพสูง (TAGG) รับแสงสะท้อนได้แม้ชิ้นงานเอียงถึง ±5° ทนการเอียงได้มากกว่ารุ่นเดิม 2.5 เท่า เหมาะกับเลนส์ กระจก และชิ้นงานผิวมันวาว"
+      "icon": "wand",
+      "title_en": "Auto Profile Search",
+      "title_th": "Auto Profile Search",
+      "body_en": "One button tunes sensitivity and background suppression",
+      "body_th": "กดปุ่มเดียวปรับความไวและตัดพื้นหลังอัตโนมัติ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "High-speed multi sensitivity",
-      "title_th": "Multi Sensitivity ความเร็วสูง",
-      "body_en": "Images taken at several sensitivity levels are combined into one profile for objects with mixed materials or complex shapes, now up to 10 times faster than before for high-speed takt-time lines.",
-      "body_th": "รวมภาพที่ถ่ายด้วยความไวหลายระดับเป็นโปรไฟล์เดียว สำหรับชิ้นงานหลายวัสดุหรือรูปทรงซับซ้อน เร็วขึ้นสูงสุด 10 เท่าจากรุ่นเดิม ใช้กับสายการผลิตรอบเร็วได้"
+      "icon": "sparkles",
+      "title_en": "Transparent and glossy",
+      "title_th": "วัตถุใสและมันวาว",
+      "body_en": "TAGG lens accepts inclination up to ±5°",
+      "body_th": "เลนส์ TAGG รับแสงสะท้อนที่เอียงได้ถึง ±5°",
+      "note_en": "ZG2-WDS3VT only",
+      "note_th": "เฉพาะรุ่น ZG2-WDS3VT",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Setup in three steps",
-      "title_th": "ตั้งค่าเพียง 3 ขั้นตอน",
-      "body_en": "Display the profile, select the measurement item icon, then enclose the range to be measured. Installation correction and position/inclination correction help keep in-line measurement stable.",
-      "body_th": "แสดงโปรไฟล์ เลือกไอคอนรายการวัด แล้วตีกรอบช่วงที่ต้องการวัด มีฟังก์ชันชดเชยการติดตั้งและชดเชยตำแหน่ง/ความเอียง ช่วยให้วัดในไลน์ได้เสถียร"
+      "icon": "layers-intersect",
+      "title_en": "Multi sensitivity",
+      "title_th": "Multi sensitivity",
+      "body_en": "Merges multi-level images into one profile, up to 10x faster",
+      "body_th": "รวมภาพหลายระดับความไวเป็นโปรไฟล์เดียว เร็วขึ้นถึง 10 เท่า",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "Link two heads for 140 mm",
-      "title_th": "ลิงก์ 2 หัววัดได้ 140 mm",
-      "body_en": "Two sensor controllers linked through the controller link unit run two sensor heads in sync to extend the measurement range to 140 mm. Extension cables allow up to 27 m between sensor head and controller.",
-      "body_th": "ลิงก์คอนโทรลเลอร์ 2 ตัวผ่าน Controller Link Unit ให้หัวเซนเซอร์ 2 ตัววัดพร้อมกัน ขยายช่วงวัดได้ถึง 140 mm และใช้สายต่อขยายให้หัวเซนเซอร์ห่างจากคอนโทรลเลอร์ได้ถึง 27 m"
+      "icon": "click",
+      "title_en": "Three-step setup",
+      "title_th": "ตั้งค่า 3 ขั้นตอน",
+      "body_en": "Show profile, pick item icon, enclose the range",
+      "body_th": "แสดงโปรไฟล์ เลือกไอคอน แล้วครอบพื้นที่วัด",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
     },
     {
-      "image": "",
-      "title_en": "PC software included",
-      "title_th": "มีซอฟต์แวร์สำหรับ PC",
-      "body_en": "Smart Monitor ZG2, supplied with ZG2-WDC□1A controllers, gives full parameter setting, enlarged profile display, and logging of measurement values and profiles over USB.",
-      "body_th": "Smart Monitor ZG2 ที่มากับคอนโทรลเลอร์ ZG2-WDC□1A ใช้ตั้งค่าได้ครบ ขยายดูโปรไฟล์บนจอ PC และบันทึกค่าวัดและโปรไฟล์ผ่าน USB"
+      "icon": "adjustments",
+      "title_en": "In-line stability",
+      "title_th": "วัดในไลน์ได้เสถียร",
+      "body_en": "Installation, position and inclination correction",
+      "body_th": "ชดเชยการติดตั้ง ตำแหน่ง และความเอียง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "arrows-left-right",
+      "title_en": "140 mm width",
+      "title_th": "ความกว้าง 140 mm",
+      "body_en": "Two linked controllers run two heads in sync",
+      "body_th": "เชื่อมคอนโทรลเลอร์สองตัวให้หัววัดสองหัวทำงานพร้อมกัน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "device-desktop",
+      "title_en": "Smart Monitor ZG2",
+      "title_th": "Smart Monitor ZG2",
+      "body_en": "Parameter setting, profile display and logging over USB",
+      "body_th": "ตั้งค่า แสดงโปรไฟล์ และบันทึกค่าผ่าน USB",
+      "note_en": "Supplied with ZG2-WDC□1A controllers",
+      "note_th": "มาพร้อมคอนโทรลเลอร์ ZG2-WDC□1A",
+      "image": ""
     }
   ],
   "spec_groups": [

@@ -4,6 +4,7 @@ import AdminBreadcrumb from "../../components/AdminBreadcrumb.jsx";
 import { AdminEditLayout, AdminLanguageSelect } from "../../components/AdminEditSidebar.jsx";
 import ImageListField from "../../components/ImageListField.jsx";
 import ImageUploadField from "../../components/ImageUploadField.jsx";
+import PhotoPositionField from "../../components/PhotoPositionField.jsx";
 import SuccessModal from "../../components/SuccessModal.jsx";
 
 const FIELD_SUFFIXES = [
@@ -131,6 +132,29 @@ export default function AdminProductsPageEditor() {
                   setForm((f) => ({ ...f, hero_bg_images: urls }));
                 }}
               />
+              {/* one position frame per slide (kept by image URL, so reordering keeps them) */}
+              {form.hero_bg_images.length > 0 && (
+                <div className="photo-position__list">
+                  {form.hero_bg_images.map((url, i) => (
+                    <PhotoPositionField
+                      key={url}
+                      imageUrl={url}
+                      value={form.hero_bg_positions?.[url] || null}
+                      aspectRatio={3}
+                      label={`จัดตำแหน่งรูปที่ ${i + 1}`}
+                      onChange={(pos) => {
+                        setSuccess(false);
+                        setForm((f) => {
+                          const next = { ...(f.hero_bg_positions || {}) };
+                          if (pos) next[url] = pos;
+                          else delete next[url];
+                          return { ...f, hero_bg_positions: next };
+                        });
+                      }}
+                    />
+                  ))}
+                </div>
+              )}
             </div>
             <div className="contact-form__field" style={{ marginTop: 20 }}>
               <span>ภาพสินค้าด้านขวาของ Hero (optional)</span>
