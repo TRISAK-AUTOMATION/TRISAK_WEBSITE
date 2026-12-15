@@ -2,7 +2,7 @@
 // Run from server/: node seeds/series/validate.mjs e3zr [e3zm ...]
 import fs from "node:fs";
 import pool from "../../src/config/db.js";
-import { checkHighlights } from "./highlight-rules.mjs";
+import { checkHighlights, checkKeySpecs } from "./highlight-rules.mjs";
 
 const OFFICIAL = /^https:\/\/([a-z0-9-]+\.)*(omron\.com|omron\.eu|omron\.co\.jp|yaskawa\.com|yaskawa\.co\.jp|yaskawa\.eu\.com|yaskawa-global\.com|e-mechatronics\.com)\//i;
 const STR = ["name", "slug", "tagline", "tagline_th", "description", "description_th", "applications_en", "applications_th", "catalog_url", "model_prefixes"];
@@ -21,6 +21,7 @@ for (const slug of process.argv.slice(2)) {
   }
   for (const g of j.spec_groups || []) for (const r of g.rows || []) for (const kk of ["value", "label_en", "label_th"]) if (!(kk in r)) err.push(`spec row in "${g.title_en}" missing ${kk}`);
   if (j.highlights?.length) err.push(...checkHighlights(j.highlights)); // HIGHLIGHTS.md
+  if (j.key_specs?.length) err.push(...checkKeySpecs(j.key_specs)); // PROCESS.md key figures
   if (j.slug !== slug) err.push(`slug "${j.slug}" != file name`);
   for (const s of j.sources || []) if (!OFFICIAL.test(s.url)) err.push(`non-official source: ${s.url}`);
   const text = JSON.stringify({ ...j, _report: undefined });

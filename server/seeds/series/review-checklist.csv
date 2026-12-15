@@ -1104,3 +1104,148 @@ Machine control",เอกสารไม่มีรายการ application
 2026-12-14,FH Series AI Defect Inspection,fh-ai,ไม่แน่ใจ,,,เอกสารไม่ได้ระบุว่าเลิกผลิต แต่ผลค้นหา ia.omron.com พูดถึง FH-5x52 รุ่นเก่าเลิกผลิตแทนด้วย FH-5x53 — ตรวจว่า FH-5552 ยังผลิตอยู่หรือไม่,"No discontinuation stated for FH-5552 or FH-UMLIC-08 in the documents used. Search result snippets (ia.omron.com, not downloaded) mention older FH-5x52/-5x51/-2052/-2051/-L551 models being discontinued with FH-5x53 replacements; main agent should check whether FH-5552 is affected.",ยังไม่ตรวจ
 2026-12-14,FH Series AI Defect Inspection,fh-ai,ไม่แน่ใจ,model_prefixes,,ไม่ตั้ง prefix (FH- จะจับ FH controller ทั่วไป) ผูกสินค้า FH-AI เองด้วยมือ,,ยังไม่ตรวจ
 2026-12-14,ZP-L,zp-l,ไม่แน่ใจ,products.series_id,,ผูกสินค้า ZP-L (item_no ไม่มีขีด จึงไม่ match prefix ZP-L-) เข้า series ด้วยมือ,,ยังไม่ตรวจ
+2026-12-15,NA,na,แยกเองไม่ได้,key_specs[2],"1,280 × 800 dots (12/15 inch) | Max. resolution","value ""1,280 × 800 dots"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,NA,na,แยกเองไม่ได้,key_specs[3],2 × 10/100/1000BASE-T | Ethernet ports,"value ""2 × 10/100/1000BASE-T"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,NX Series,nx-series,แยกเองไม่ได้,key_specs[3],EtherCAT + EtherNet/IP | Built-in ports,"value ""EtherCAT + EtherNet/IP"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,CJ Series,cj-series,แยกเองไม่ได้,key_specs[3],EtherNet/IP | Built in on CJ2M-CPU3□,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,E2E NEXT,e2e-next,แยกเองไม่ได้,key_specs[3],IP69K | Also IP67 and IP67G (oil),label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,NB,nb,แยกเองไม่ได้,key_specs[0],3.5 to 10.1 inch | Screen size (TFT LCD),"value ""3.5–10.1 inch"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,E3AS,e3as,แยกเองไม่ได้,key_specs[1],3 models | TOF laser / CMOS laser / LED,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,E3AS,e3as,แยกเองไม่ได้,key_specs[2],"IP69K | Also IP67, IP67G and Ecolab",label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,SGM,sgm,แยกเองไม่ได้,key_specs[0],"50 W to 7 kW | Rated output, Σ-X SGMXA (low inertia)",label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,SGM,sgm,แยกเองไม่ได้,key_specs[1],"50 W to 750 W | Rated output, Σ-X SGMXJ (medium inertia)","value ""50 W to 750 W"" over 12 characters; label_en over 3 words",,ยังไม่ตรวจ
+2026-12-15,SGM,sgm,แยกเองไม่ได้,key_specs[2],"300 W to 15 kW | Rated output, Σ-X SGMXG (1500 min-1)","value ""300 W to 15 kW"" over 12 characters; label_en over 3 words",,ยังไม่ตรวจ
+2026-12-15,SGM,sgm,แยกเองไม่ได้,key_specs[3],"26-bit / 24-bit | Encoder resolution, Σ-X / Σ-7","value ""26-bit / 24-bit"" over 12 characters; label_en over 3 words",,ยังไม่ตรวจ
+2026-12-15,SGM,sgm,แยกเองไม่ได้,key_specs[4],"1.3 to 240 Nm | Rated torque, SGM7D direct drive",label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,SGM,sgm,แยกเองไม่ได้,key_specs,,"5 boxes, page shows the first 4: choose 4",,ยังไม่ตรวจ
+2026-12-15,E3FA,e3fa,แยกเองไม่ได้,key_specs[3],M18 | Cylindrical ABS plastic housing,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,CJ3M Series,cj3m-series,แยกเองไม่ได้,key_specs[3],0.04 µs | LD instruction execution time,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,E3X,e3x,แยกเองไม่ได้,key_specs[1],16 units | Amplifiers connected side by side,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,E3NX,e3nx,แยกเองไม่ได้,key_specs[0],1.5× | Sensing distance vs. E3X-HD,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,E32,e32,แยกเองไม่ได้,key_specs[1],6 m | E32-LT11 through-beam with E3NX-FA,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,E32,e32,แยกเองไม่ได้,key_specs[2],Through-beam / Reflective | Sensing methods,"value ""Through-beam / Reflective"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,E3ZS,e3zs,แยกเองไม่ได้,key_specs[2],PLc / Cat. 2 | EN ISO 13849-1 with G9SP,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,E2K-C,e2k,แยกเองไม่ได้,key_specs[1],"20 mm | Sensing distance (Noise-resistant Models, adjustable 3 to 20 mm)",note_en over 40 characters,,ยังไม่ตรวจ
+2026-12-15,E2K-C,e2k,แยกเองไม่ได้,key_specs[3],"IP66 | Degree of protection, Standard Models (IEC 60529)",label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,V600,v600,แยกเองไม่ได้,key_specs[3],"IP67 | Degree of protection, V600-D23P53/54/55 and V600-D23P61 (IEC 60529)",label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,V640,v640,แยกเองไม่ได้,key_specs[1],ISO/IEC 18000-2 | RFID wireless interface standard,"value ""ISO/IEC 18000-2"" over 12 characters; label_en over 3 words",,ยังไม่ตรวจ
+2026-12-15,V640,v640,แยกเองไม่ได้,key_specs[2],RS-232C / RS-485 | Host interface (amplifier unit),"value ""RS-232C / RS-485"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,V680,v680,แยกเองไม่ได้,key_specs[1],ISO/IEC 18000-3 (ISO/IEC 15693) | RFID standard,"value ""ISO/IEC 18000-3"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,V680,v680,แยกเองไม่ได้,key_specs[2],Up to 27 kbps | Data transmission speed,"value ""Up to 27 kbps"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,V680,v680,แยกเองไม่ได้,key_specs[3],1 to 8 kbytes | RF Tag memory capacity,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,V680S,v680s,แยกเองไม่ได้,key_specs[1],ISO/IEC 18000-3 (15693) | RFID standard,"value ""ISO/IEC 18000-3"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,V680S,v680s,แยกเองไม่ได้,key_specs[2],"EtherNet/IP, PROFINET, Modbus TCP | Host communications protocol","value ""EtherNet/IP, PROFINET, Modbus TCP"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,V780,v780,แยกเองไม่ได้,key_specs[1],ISO/IEC 18000-63: 2013 (EPCglobal Class-1 Generation-2) | RFID standard,"value ""ISO/IEC 18000-63: 2013"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,V780,v780,แยกเองไม่ได้,key_specs[2],"Modbus TCP, EtherNet/IP | Host communications protocol","value ""Modbus TCP, EtherNet/IP"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,V780,v780,แยกเองไม่ได้,key_specs[3],24 VDC (-15% to +10%) Class2 | Power supply voltage (reader/writer),"value ""24 VDC (-15% to +10%) Class2"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,FHV7 Series,fhv7,แยกเองไม่ได้,key_specs[0],0.4 to 12 million pixels | Resolution,"value ""0.4–12 million pixels"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,FHV7 Series,fhv7,แยกเองไม่ได้,key_specs[1],430 fps (2.3 ms) at 0.4 million pixels | Max. frame rate (image acquisition time),"value ""430 fps (2.3 ms) at 0.4 million pixels"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,FHV7 Series,fhv7,แยกเองไม่ได้,key_specs[2],"EtherNet/IP, PROFINET, Ethernet (TCP/UDP), RS-232C, parallel I/O | Built-in interfaces","value ""EtherNet/IP, PROFINET, Ethernet (TCP/UDP), RS-232C, parallel I/O"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,FHV7-AI Series,fhv7-ai,แยกเองไม่ได้,key_specs[0],"1.6 million pixels, color (1440 × 1080) | Resolution","value ""1.6 million pixels, color"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,FHV7-AI Series,fhv7-ai,แยกเองไม่ได้,key_specs[1],"6, 9, 12, 16, 25 mm (autofocus) | Lens focal length","value ""6, 9, 12, 16, 25 mm"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,FHV7-AI Series,fhv7-ai,แยกเองไม่ได้,key_specs[2],"EtherNet/IP, PROFINET, Non-procedure (TCP), Parallel I/O | External interface","value ""EtherNet/IP, PROFINET, Non-procedure (TCP), Parallel I/O"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,FHV7-AI Series,fhv7-ai,แยกเองไม่ได้,key_specs[3],IEC60529 - IP67 | Ingress protection rating,"value ""IEC60529 - IP67"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,FQ2,fq2,แยกเองไม่ได้,key_specs[0],"350,000 / 760,000 / 1.3 million pixels | Camera resolution","value ""350,000 / 760,000 / 1.3 million pixels"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,FQ2,fq2,แยกเองไม่ได้,key_specs[2],"Ethernet TCP/UDP no-protocol, FINS/TCP, EtherNet/IP, PLC Link, PROFINET | Communications","value ""Ethernet TCP/UDP no-protocol, FINS/TCP, EtherNet/IP, PLC Link, PROFINET"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,ZFV,zfv,แยกเองไม่ได้,key_specs[0],5 to 150 mm | Field of view range (6 sensor heads),label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,ZFV,zfv,แยกเองไม่ได้,key_specs[1],468 x 432 | Resolution (H x V) max.,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,ZFV,zfv,แยกเองไม่ได้,key_specs[3],1.8-inch TFT LCD | Built-in colour monitor,"value ""1.8-inch TFT LCD"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,ZFX,zfx,แยกเองไม่ได้,key_specs[0],"3.5"" TFT color LCD (320 × 240 pixels), touch panel | Built-in monitor","value ""3.5"" TFT color LCD (320 × 240 pixels), touch panel"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,ZFX,zfx,แยกเองไม่ได้,key_specs[1],1 (ZFX-C10/C15) / 2 (ZFX-C20/C25) | Connected cameras,"value ""1 (ZFX-C10/C15) / 2"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,ZFX,zfx,แยกเองไม่ได้,key_specs[2],32 (ZFX-C10/C15) / 128 (ZFX-C20/C25) items per bank | Inspection items,"value ""32 (ZFX-C10/C15) / 128 (ZFX-C20/C25) items per bank"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,ZFX,zfx,แยกเองไม่ได้,key_specs[3],Barcode and 2D code (-CD models) | Code reading,"value ""Barcode and 2D code"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,ZX,zx,แยกเองไม่ได้,key_specs[0],"30 ±2 mm, 40 ±10 mm, 100 ±40 mm, 300 ±200 mm (reflective) | Measuring range","value ""30 ±2 mm, 40 ±10 mm, 100 ±40 mm, 300 ±200 mm"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,ZX,zx,แยกเองไม่ได้,key_specs[3],12 to 24 VDC ±10% | Power supply voltage,"value ""12–24 VDC ±10%"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,ZX2,zx2,แยกเองไม่ได้,key_specs[0],"1.5 μm (ZX2-LD50/LD50L/LD50V), 5 μm (ZX2-LD100/LD100L) | Resolution","value ""1.5 μm (ZX2-LD50/LD50L/LD50V), 5 μm"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,ZX2,zx2,แยกเองไม่ได้,key_specs[1],"50 ±10 mm, 100 ±35 mm, 48 ±5 mm (regular-reflective) | Measurement range","value ""50 ±10 mm, 100 ±35 mm, 48 ±5 mm"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,ZP-L,zp-l,แยกเองไม่ได้,key_specs[0],"20 to 30 mm up to 200 to 1,000 mm (reference distance 25 / 50 / 100 / 300 / 600 mm) | Measurement distance","value ""20–30 mm up to 200 to 1,000 mm"" over 12 characters; note_en over 40 characters; note_th over 40 characters",,ยังไม่ตรวจ
+2026-12-15,ZP-L,zp-l,แยกเองไม่ได้,key_specs[1],0.5 µm (ZP-LS025L) to 14 µm (ZP-LS600) | Resolution (repeatability),"value ""0.5 µm (ZP-LS025L) to 14 µm"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,ZP-L,zp-l,แยกเองไม่ได้,key_specs[2],125 µs to 100 ms (switchable) | Measurement cycle,"value ""125 µs to 100 ms"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,ZG Series,zg,แยกเองไม่ได้,key_specs[0],3 / 8 / 22 / 70 mm (typical) | Measurement width (by sensor head),"value ""3 / 8 / 22 / 70 mm"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,ZG Series,zg,แยกเองไม่ได้,key_specs[3],Up to 8 items | Simultaneous measurements,"value ""Up to 8 items"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,CP1E Series,cp1e-series,แยกเองไม่ได้,key_specs[0],2K / 8K steps | Program capacity (E(S)-type / N/NA(S)-type),"value ""2K / 8K steps"" over 12 characters; label_en over 3 words",,ยังไม่ตรวจ
+2026-12-15,CP1E Series,cp1e-series,แยกเองไม่ได้,key_specs[1],10 to 60 points | Built-in I/O points per CPU Unit,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,CP1E Series,cp1e-series,แยกเองไม่ได้,key_specs[2],"100 kHz × 2 | Pulse outputs (N/NA(S)-type, transistor outputs)",label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,CP1E Series,cp1e-series,แยกเองไม่ได้,key_specs[3],3 units | Max. Expansion (I/O) Units,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,CJ1 Series,cj1-series,แยกเองไม่ได้,key_specs[0],"160 to 2,560 points | Max. I/O points (by CPU Unit)","value ""160–2,560 points"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,CJ1 Series,cj1-series,แยกเองไม่ได้,key_specs[1],5K to 250K steps | Program capacity,"value ""5K to 250K steps"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,CJ1 Series,cj1-series,แยกเองไม่ได้,key_specs[2],"0.016 μs | Basic instruction execution time (CJ1-H-R, min.)",label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,CJ2M Series,cj2m-series,แยกเองไม่ได้,key_specs[0],5K to 60K steps | Program capacity,"value ""5K to 60K steps"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,CJ2M Series,cj2m-series,แยกเองไม่ได้,key_specs[2],0.04 μs | Basic instruction execution time (min.),label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,CS1 Series,cs1-series,แยกเองไม่ได้,key_specs[2],"0.02 μs | Basic instruction execution time (CS1H, min.)",label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,CS1 Series,cs1-series,แยกเองไม่ได้,key_specs[3],"Duplex | CPU, power supply and communications redundancy (CS1D)",label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,NX1P2 Series,nx1p2-series,แยกเองไม่ได้,key_specs[1],8 axes | Max. used real axes via EtherCAT (up to 4 synchronized),label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,NX1P2 Series,nx1p2-series,แยกเองไม่ได้,key_specs[2],24 / 40 points | Built-in I/O points,"value ""24 / 40 points"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,NX1P2 Series,nx1p2-series,แยกเองไม่ได้,key_specs[3],8 units | Max. NX Units on the CPU Unit,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,NX102 Series,nx102-series,แยกเองไม่ได้,key_specs[1],12 axes | Max. used real axes via EtherCAT (up to 8 motion control axes),label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,NX102 Series,nx102-series,แยกเองไม่ได้,key_specs[3],32 units | Max. NX Units on the CPU Unit,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,NJ Series,nj-series,แยกเองไม่ได้,key_specs[3],1.1 ns | LD instruction execution time (NJ501),label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,NY Series,ny-series,แยกเองไม่ได้,key_specs[0],64 axes | Max. motion control axes (NY5□□-15□□),label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,MP2100 Series,mp2100-series,แยกเองไม่ได้,key_specs[0],16 axes | Max. servo axes per board,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,MP2100 Series,mp2100-series,แยกเองไม่ได้,key_specs[1],21 stations | Max. MECHATROLINK stations per board,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,MP2100 Series,mp2100-series,แยกเองไม่ได้,key_specs[2],4 boards | Max. boards per host computer,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,MP2100 Series,mp2100-series,แยกเองไม่ได้,key_specs[3],PCI half-size | Board format,"value ""PCI half-size"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,MP2300 Series,mp2300-series,แยกเองไม่ได้,key_specs[1],3 slots | Option slots for Optional Modules,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,MP2200 Series,mp2200-series,แยกเองไม่ได้,key_specs[1],9 modules × 4 racks | Modules per rack × max. racks,"value ""9 modules × 4 racks"" over 12 characters; label_en over 3 words",,ยังไม่ตรวจ
+2026-12-15,MP2200 Series,mp2200-series,แยกเองไม่ได้,key_specs[2],16 modules | Max. SVB-01 Motion Modules,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,MP2310 Series,mp2310-series,แยกเองไม่ได้,key_specs[1],3 slots | Option slots for Optional Modules,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,MP2310 Series,mp2310-series,แยกเองไม่ได้,key_specs[2],0.5 ms | Min. MECHATROLINK-II communication cycle,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,MP3000 Series,mp3000-series,แยกเองไม่ได้,key_specs[0],256 axes | Max. controlled axes (with SVB-01/SVC-01 Modules or Expansion Racks),note_en over 40 characters; note_th over 40 characters,,ยังไม่ตรวจ
+2026-12-15,MP3000 Series,mp3000-series,แยกเองไม่ได้,key_specs[1],32 axes | Built-in MECHATROLINK-III axes per CPU (32-axis models),label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,MP3000 Series,mp3000-series,แยกเองไม่ได้,key_specs[2],"125 µs | Min. MECHATROLINK-III communication cycle (CPU-302, CPU-202, MP3100)",label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,MP3000 Series,mp3000-series,แยกเองไม่ได้,key_specs[3],31 MB | Max. user program memory,label_en over 3 words,,ยังไม่ตรวจ
+2026-12-15,NYB Series,nyb-series,แยกเองไม่ได้,key_specs[0],"Atom x5-E3940 to Xeon W-11865MRE | CPU range (Intel, industrial grade)","value ""Atom x5-E3940 to Xeon W-11865MRE"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,NYP Series,nyp-series,แยกเองไม่ได้,key_specs[0],"12.1, 15.4, 18.5 inch | Display size","value ""12.1, 15.4, 18.5 inch"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,NYP Series,nyp-series,แยกเองไม่ได้,key_specs[1],"Projected capacitive, up to 5 touches | Touchscreen","value ""Projected capacitive, up to 5 touches"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,NYP Series,nyp-series,แยกเองไม่ได้,key_specs[2],"Atom x5-E3940 to Core i7-1185GRE | CPU range (Intel, industrial grade)","value ""Atom x5-E3940 to Core i7-1185GRE"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,JX Series,jx-series,แยกเองไม่ได้,key_specs[1],1-phase 200 V / 3-phase 200 V / 3-phase 400 V | Power supply,"value ""1-phase 200 V / 3-phase 200 V / 3-phase 400 V"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,MX2 Series,mx2-series,แยกเองไม่ได้,key_specs[1],1-phase 200 V / 3-phase 200 V / 3-phase 400 V | Power supply,"value ""1-phase 200 V / 3-phase 200 V / 3-phase 400 V"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,MX2 Series,mx2-series,แยกเองไม่ได้,key_specs[2],"Sensorless vector, V/f | Control method","value ""Sensorless vector, V/f"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,MX2 Series,mx2-series,แยกเองไม่ได้,key_specs[3],"RS485 Modbus (built in), EtherCAT (option) | Communications","value ""RS485 Modbus (built in), EtherCAT"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,RX2 Series,rx2-series,แยกเองไม่ได้,key_specs[1],3-phase 200 V / 3-phase 400 V | Power supply,"value ""3-phase 200 V / 3-phase 400 V"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,RX2 Series,rx2-series,แยกเองไม่ได้,key_specs[2],"V/f, sensorless vector, closed-loop vector (IM and PM motors) | Control method","value ""V/f, sensorless vector, closed-loop vector"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,RX2 Series,rx2-series,แยกเองไม่ได้,key_specs[3],"RS485 Modbus-RTU (built in); EtherCAT, PROFIBUS, PROFINET, Modbus TCP (option) | Communications","value ""RS485 Modbus-RTU (built in); EtherCAT, PROFIBUS, PROFINET, Modbus TCP"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,RX Series,rx-series,แยกเองไม่ได้,key_specs[1],3-phase 200 V / 3-phase 400 V | Power supply,"value ""3-phase 200 V / 3-phase 400 V"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,RX Series,rx-series,แยกเองไม่ได้,key_specs[2],"V/f, sensorless vector, 0 Hz sensorless vector, closed-loop vector | Control method","value ""V/f, sensorless vector, 0 Hz sensorless vector, closed-loop vector"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,RX Series,rx-series,แยกเองไม่ได้,key_specs[3],"RS485 Modbus (built in); DeviceNet, PROFIBUS, EtherCAT, CompoNet, MECHATROLINK-II (option) | Communications","value ""RS485 Modbus (built in); DeviceNet, PROFIBUS, EtherCAT, CompoNet, MECHATROLINK-II"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,J1000 Series,j1000-series,แยกเองไม่ได้,key_specs[1],1-phase 200 V / 3-phase 200 V / 3-phase 400 V | Power supply,"value ""1-phase 200 V / 3-phase 200 V / 3-phase 400 V"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,J1000 Series,j1000-series,แยกเองไม่ได้,key_specs[3],HD 150% 60 s / ND 120% 60 s | Overload capability,"value ""HD 150% 60 s / ND 120% 60 s"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,V1000 Series,v1000-series,แยกเองไม่ได้,key_specs[1],1-phase 200 V / 3-phase 200 V / 3-phase 400 V | Power supply,"value ""1-phase 200 V / 3-phase 200 V / 3-phase 400 V"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,V1000 Series,v1000-series,แยกเองไม่ได้,key_specs[2],"Open loop vector (current vector), V/f, PM open loop vector | Control method","value ""Open loop vector (current vector), V/f, PM open loop vector"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,V1000 Series,v1000-series,แยกเองไม่ได้,key_specs[3],MEMOBUS/Modbus RS-485/RS-422 (built in); fieldbus option cards | Communications,"value ""MEMOBUS/Modbus RS-485/RS-422 (built in); fieldbus option cards"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,GA500 Series,ga500-series,แยกเองไม่ได้,key_specs[1],1-phase 240 V / 3-phase 240 V / 3-phase 480 V | Power supply,"value ""1-phase 240 V / 3-phase 240 V / 3-phase 480 V"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,GA500 Series,ga500-series,แยกเองไม่ได้,key_specs[2],"V/f, open loop vector (IM/PM), advanced open loop vector (PM), EZ open loop vector | Control method","value ""V/f, open loop vector (IM/PM), advanced open loop vector (PM), EZ open loop vector"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,GA500 Series,ga500-series,แยกเองไม่ได้,key_specs[3],RS-485 Modbus RTU (built in); fieldbus option cards | Communications,"value ""RS-485 Modbus RTU (built in); fieldbus option cards"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,GA700 Series,ga700-series,แยกเองไม่ได้,key_specs[1],3-phase 200 V / 3-phase 400 V | Power supply,"value ""3-phase 200 V / 3-phase 400 V"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,GA700 Series,ga700-series,แยกเองไม่ได้,key_specs[2],"V/f, open/closed loop vector, PM vector, EZ Vector | Control method","value ""V/f, open/closed loop vector, PM vector, EZ Vector"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,GA700 Series,ga700-series,แยกเองไม่ได้,key_specs[3],MEMOBUS/Modbus RS-485 (built in); fieldbus option cards | Communications,"value ""MEMOBUS/Modbus RS-485 (built in); fieldbus option cards"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,GA800 Series,ga800-series,แยกเองไม่ได้,key_specs[1],3-phase 240 V / 3-phase 480 V / 3-phase 600 V | Power supply,"value ""3-phase 240 V / 3-phase 480 V / 3-phase 600 V"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,GA800 Series,ga800-series,แยกเองไม่ได้,key_specs[2],"Open and closed loop current vector, open and closed loop V/f | Control method","value ""Open and closed loop current vector, open and closed loop V/f"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,GA800 Series,ga800-series,แยกเองไม่ได้,key_specs[3],Modbus RTU RS-485 (built in); fieldbus option cards | Communications,"value ""Modbus RTU RS-485 (built in); fieldbus option cards"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,A1000 Series,a1000-series,แยกเองไม่ได้,key_specs[1],3-phase 200 V / 3-phase 400 V / 3-phase 600 V | Power supply,"value ""3-phase 200 V / 3-phase 400 V / 3-phase 600 V"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,A1000 Series,a1000-series,แยกเองไม่ได้,key_specs[2],"V/f, V/f with PG, open/closed loop vector, PM vector | Control method","value ""V/f, V/f with PG, open/closed loop vector, PM vector"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,A1000 Series,a1000-series,แยกเองไม่ได้,key_specs[3],MEMOBUS/Modbus RS-422/RS-485 (built in); fieldbus option cards | Communications,"value ""MEMOBUS/Modbus RS-422/RS-485 (built in); fieldbus option cards"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,G7 Series,g7-series,แยกเองไม่ได้,key_specs[1],3-phase 200 V / 3-phase 400 V | Power supply,"value ""3-phase 200 V / 3-phase 400 V"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,G7 Series,g7-series,แยกเองไม่ได้,key_specs[2],"V/f, V/f with PG, open-loop vector 1/2, flux vector | Control method","value ""V/f, V/f with PG, open-loop vector 1/2, flux vector"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,G7 Series,g7-series,แยกเองไม่ได้,key_specs[3],"HD 150% 1 min, 200% 5 s | Overload capability","value ""HD 150% 1 min, 200% 5 s"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,HV600 Series,hv600-series,แยกเองไม่ได้,key_specs[1],3-phase 208 VAC / 3-phase 480 VAC | Power supply,"value ""3-phase 208 VAC / 3-phase 480 VAC"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,HV600 Series,hv600-series,แยกเองไม่ได้,key_specs[2],"IP20/UL Type 1, IP55/UL Type 12, IP20/Protected Chassis | Enclosure","value ""IP20/UL Type 1, IP55/UL Type 12, IP20/Protected Chassis"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,HV600 Series,hv600-series,แยกเองไม่ได้,key_specs[3],"BACnet MS/TP, APOGEE FLN P1, Metasys N2, Modbus RTU (built in) | Communications","value ""BACnet MS/TP, APOGEE FLN P1, Metasys N2, Modbus RTU"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,L1000 Series,l1000-series,แยกเองไม่ได้,key_specs[1],3-phase 200 to 240 VAC / 380 to 480 VAC / 500 to 600 VAC | Power supply,"value ""3-phase 200 to 240 VAC / 380 to 480 VAC / 500 to 600 VAC"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,L1000 Series,l1000-series,แยกเองไม่ได้,key_specs[2],"Induction and PM motors, geared and gearless | Motor types","value ""Induction and PM motors, geared and gearless"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,L1000 Series,l1000-series,แยกเองไม่ได้,key_specs[3],150% for 60 s | Overload capacity,"value ""150% for 60 s"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,U1000 Series,u1000-series,แยกเองไม่ได้,key_specs[1],3-phase 200 to 240 VAC / 380 to 480 VAC | Power supply,"value ""3-phase 200 to 240 VAC / 380 to 480 VAC"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,U1000 Series,u1000-series,แยกเองไม่ได้,key_specs[3],"Full power regeneration, no braking resistor | Regeneration","value ""Full power regeneration, no braking resistor"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,D1000 Series,d1000-series,แยกเองไม่ได้,key_specs[0],"5 to 130 kW (200 V class), 5 to 630 kW (400 V class) | Rated output capacity","value ""5–130 kW (200 V class), 5 to 630 kW"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,D1000 Series,d1000-series,แยกเองไม่ได้,key_specs[1],3-phase 200 to 240 VAC / 3-phase 380 to 480 VAC | Power supply,"value ""3-phase 200 to 240 VAC / 3-phase 380 to 480 VAC"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,D1000 Series,d1000-series,แยกเองไม่ได้,key_specs[2],"Less than 5% THD, power factor 0.99 min. | Input current harmonics","value ""Less than 5% THD, power factor 0.99 min."" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,D1000 Series,d1000-series,แยกเองไม่ได้,key_specs[3],150% of rated output current for 60 s | Overload capability,"value ""150% of rated output current for 60 s"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,R1000 Series,r1000-series,แยกเองไม่ได้,key_specs[1],"3-phase 200 to 240 VAC / 3-phase 380 to 480 VAC, 50/60 Hz | Power supply","value ""3-phase 200 to 240 VAC / 3-phase 380 to 480 VAC, 50/60 Hz"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,R1000 Series,r1000-series,แยกเองไม่ได้,key_specs[2],150% for 30 s; 100% for 30 s at 25% ED; 80% continuous | Regenerative torque,"value ""150% for 30 s; 100% for 30 s at 25% ED; 80% continuous"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,FH Series AI Defect Inspection,fh-ai,แยกเองไม่ได้,key_specs[0],AI Defect Inspection (self-learning AI) | AI function,"value ""AI Defect Inspection"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,FH Series AI Defect Inspection,fh-ai,แยกเองไม่ได้,key_specs[1],"FH-UMLIC-08, perpetual license | License","value ""FH-UMLIC-08, perpetual license"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,FH Series AI Defect Inspection,fh-ai,แยกเองไม่ได้,key_specs[2],"FH-5552 Series (Intel Core i7, 8 cores) | Controller","value ""FH-5552 Series"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,FH Series AI Defect Inspection,fh-ai,แยกเองไม่ได้,key_specs[4],"32 GB RAM, 128 GB ROM | Memory, storage","value ""32 GB RAM, 128 GB ROM"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,FH Series AI Defect Inspection,fh-ai,แยกเองไม่ได้,key_specs[5],"EtherNet/IP, PROFINET, EtherCAT, Non-procedure (TCP/UDP) | Communication","value ""EtherNet/IP, PROFINET, EtherCAT, Non-procedure"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,FH Series AI Defect Inspection,fh-ai,แยกเองไม่ได้,key_specs[6],20.4 to 26.4 VDC | Power-supply voltage,"value ""20.4–26.4 VDC"" over 12 characters",,ยังไม่ตรวจ
+2026-12-15,FH Series AI Defect Inspection,fh-ai,แยกเองไม่ได้,key_specs,,"7 boxes, page shows the first 4: choose 4",,ยังไม่ตรวจ

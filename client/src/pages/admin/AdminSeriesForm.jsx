@@ -15,12 +15,12 @@ function slugify(text) {
 }
 
 // limits match the server (GUIDE_FIELDS in server/src/controllers/adminController.js)
-const MAX_KEY_SPECS = 8;
+const MAX_KEY_SPECS = 4; // the page shows 4 boxes
 const MAX_GROUPS = 12;
 const MAX_ROWS = 60;
 
 const asList = (v) => (Array.isArray(v) ? v : []);
-const emptyKeySpec = () => ({ value: "", label_en: "", label_th: "" });
+const emptyKeySpec = () => ({ value: "", label_en: "", label_th: "", note_en: "", note_th: "" });
 const emptyApp = () => ({ image: "", title_en: "", title_th: "" });
 const MAX_APPS = 24;
 const emptyRow = () => ({ label_en: "", label_th: "", value: "" });
@@ -373,7 +373,7 @@ export default function AdminSeriesForm() {
                   <div className="guide-edit__triple">
                     <label className="contact-form__field">
                       <span>ค่า / ตัวเลข</span>
-                      <input value={k.value} onChange={(e) => setKeySpec(i, "value", e.target.value)} placeholder="เช่น 2,560 หรือ EtherCAT" />
+                      <input value={k.value} onChange={(e) => setKeySpec(i, "value", e.target.value)} placeholder="เช่น 55–2,000 mm (ไม่เกิน 12 ตัวอักษร)" maxLength={12} />
                     </label>
                     <label className="contact-form__field">
                       <span>คำอธิบาย — EN</span>
@@ -382,6 +382,16 @@ export default function AdminSeriesForm() {
                     <label className="contact-form__field">
                       <span>คำอธิบาย — TH</span>
                       <input value={k.label_th} onChange={(e) => setKeySpec(i, "label_th", e.target.value)} />
+                    </label>
+                  </div>
+                  <div className="guide-edit__pair guide-edit__pair--tight">
+                    <label className="contact-form__field">
+                      <span>หมายเหตุ — EN (ไม่บังคับ)</span>
+                      <input value={k.note_en} onChange={(e) => setKeySpec(i, "note_en", e.target.value)} maxLength={40} placeholder="เช่น Depending on lens" />
+                    </label>
+                    <label className="contact-form__field">
+                      <span>หมายเหตุ — TH (ไม่บังคับ)</span>
+                      <input value={k.note_th} onChange={(e) => setKeySpec(i, "note_th", e.target.value)} maxLength={40} />
                     </label>
                   </div>
                 </div>

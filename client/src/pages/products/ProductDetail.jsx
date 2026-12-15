@@ -76,6 +76,13 @@ export default function ProductDetail() {
   const features = (lang === "th" && product.features_th?.length ? product.features_th : product.features) || [];
   const description = tx(product, "description", lang);
   const tagline = tx(product, "short_description", lang);
+  // H1 = model code; the rest of the name ("VHV5-F AI-Powered Smart Code Reader") becomes the subtitle
+  const heading = product.model || product.name;
+  const subtitle = !product.model || product.name === product.model
+    ? ""
+    : product.name.startsWith(product.model)
+      ? product.name.slice(product.model.length).trim()
+      : product.name;
   const specs = product.specs || [];
   const documents = product.documents || [];
   const related = product.relatedProducts || [];
@@ -123,26 +130,34 @@ export default function ProductDetail() {
                 <span>{product.brand}</span>
                 {product.is_new && <span className="series-badge series-badge--new">{t("guide.newBadge")}</span>}
               </div>
-              <h1>{product.name}</h1>
-              {tagline && <p className="guide-series__tagline">{tagline}</p>}
-              {product.model && (
-                <p className="product-detail__model">
-                  {t("products.modelNumber")}: <strong>{product.model}</strong>
+              <h1>{heading}</h1>
+              {subtitle && (
+                <p className="product-detail__subtitle">
+                  {/* keep hyphenated words such as "AI-Powered" on one line */}
+                  {subtitle.split(" ").map((w, i) => (
+                    <span key={i} className={w.includes("-") ? "nowrap" : undefined}>
+                      {i > 0 ? ` ${w}` : w}
+                    </span>
+                  ))}
                 </p>
               )}
+              {tagline && <p className="guide-series__tagline">{tagline}</p>}
 
-              <div className="product-detail__status">
-                <AvailabilityBadge status={product.availability_status} />
-                {product.status_note && <p className="product-detail__status-note">{product.status_note}</p>}
-                {product.replacementProduct && (
-                  <p className="product-detail__replacement">
-                    {t("products.replacementModel")}:{" "}
-                    <Link to={productHref(product.replacementProduct)}>
-                      {product.replacementProduct.model || product.replacementProduct.name}
-                    </Link>
-                  </p>
-                )}
-              </div>
+              {/* Active is the normal case: show the status only when it is a warning */}
+              {product.availability_status !== "available" && (
+                <div className="product-detail__status">
+                  <AvailabilityBadge status={product.availability_status} />
+                  {product.status_note && <p className="product-detail__status-note">{product.status_note}</p>}
+                  {product.replacementProduct && (
+                    <p className="product-detail__replacement">
+                      {t("products.replacementModel")}:{" "}
+                      <Link to={productHref(product.replacementProduct)}>
+                        {product.replacementProduct.model || product.replacementProduct.name}
+                      </Link>
+                    </p>
+                  )}
+                </div>
+              )}
 
               <div className="guide-series__actions">
                 <Link to={quoteHref} className="btn btn-primary">

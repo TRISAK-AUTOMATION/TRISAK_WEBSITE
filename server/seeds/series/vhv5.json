@@ -7,44 +7,32 @@
   "description_th": "VHV5-F คือเครื่องอ่านโค้ดหลายชนิด (Multi-code Reader) แบบ Autofocus ด้วย Liquid Lens และมีรุ่น In-line Verifier ในตัวมีไฟส่องสว่างกำลังสูงสีแดงหรือสีขาว ใช้เซนเซอร์ Global Shutter ความละเอียด 2.3 MP (80 FPS) หรือ 5 MP (40 FPS) คู่กับเลนส์ Autofocus แบบ Wide, Medium, Narrow หรือ Long อ่านได้ตั้งแต่ระยะ 55 mm ถึง 2,000 mm โปรเซสเซอร์ Quad-core ที่มี NPU ในตัวรันอัลกอริทึม X-Mode 6.0 และฟังก์ชัน AI เช่น Smart 2D และ Smart OCR อ่านได้สูงสุด 4,000 ชิ้นต่อนาที ตั้งค่าผ่านเว็บเบราว์เซอร์ด้วย WebLink พร้อมฟังก์ชัน Smart Assist, Optimize และ Learn All Codes รุ่น In-line Verifier ตรวจเกรดคุณภาพโค้ดตาม ISO 15415, 15416 และ 29158 รองรับการสื่อสาร Ethernet TCP/IP, EtherNet/IP, PROFINET, RS-232C และ Digital I/O ใช้ไฟ PoE+ หรือ 24 VDC ตัวเครื่องมาตรฐาน IP65/IP67/IP69K และใช้ขาสายเข้ากันได้กับ MicroHAWK V430-F และ V440-F",
   "key_specs": [
     {
-      "value": "2.3 MP (80 FPS) or 5 MP (40 FPS), global shutter",
-      "label_en": "Image sensor",
-      "label_th": "เซนเซอร์ภาพ"
+      "value": "2.3 / 5 MP",
+      "label_en": "Resolution",
+      "label_th": "ความละเอียด",
+      "note_en": "80 / 40 FPS, global shutter",
+      "note_th": "80 / 40 FPS, global shutter"
     },
     {
-      "value": "Liquid lens autofocus: Wide, Medium, Narrow, Long",
-      "label_en": "Lens",
-      "label_th": "เลนส์"
+      "value": "Liquid lens",
+      "label_en": "Autofocus",
+      "label_th": "โฟกัสอัตโนมัติ",
+      "note_en": "Wide · Medium · Narrow · Long",
+      "note_th": "Wide · Medium · Narrow · Long"
     },
     {
-      "value": "55 to 2,000 mm (depending on lens)",
+      "value": "55–2,000 mm",
       "label_en": "Focus range",
-      "label_th": "ระยะโฟกัส"
+      "label_th": "ระยะโฟกัส",
+      "note_en": "Depending on lens",
+      "note_th": "ขึ้นอยู่กับเลนส์"
     },
     {
-      "value": "Up to 4,000 parts per minute",
+      "value": "4,000 /min",
       "label_en": "Reading speed",
-      "label_th": "ความเร็วในการอ่าน"
-    },
-    {
-      "value": "Ethernet TCP/IP, EtherNet/IP, PROFINET, RS-232C, DIO",
-      "label_en": "Communication",
-      "label_th": "การสื่อสาร"
-    },
-    {
-      "value": "PoE+ (IEEE 802.3at) or 24 VDC ±10%",
-      "label_en": "Power supply",
-      "label_th": "แหล่งจ่ายไฟ"
-    },
-    {
-      "value": "IP65, IP67, IP69K",
-      "label_en": "Degree of protection",
-      "label_th": "ระดับการป้องกัน"
-    },
-    {
-      "value": "57.5 × 50.5 × 75 mm (W × D × H), 372 g",
-      "label_en": "Dimensions / weight",
-      "label_th": "ขนาด / น้ำหนัก"
+      "label_th": "ความเร็วในการอ่าน",
+      "note_en": "Parts per minute",
+      "note_th": "ชิ้นงานต่อนาที"
     }
   ],
   "highlights": [

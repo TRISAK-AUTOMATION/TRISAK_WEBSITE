@@ -36,3 +36,21 @@ export function checkHighlights(list) {
   });
   return err;
 }
+
+// Key figure boxes (PROCESS.md, "Key Highlights"): 3-4 boxes, value <= 12 chars, label 1-3 words, note <= 40 chars.
+export function checkKeySpecs(list) {
+  const err = [];
+  if (!Array.isArray(list)) return ["key_specs: not an array"];
+  if (list.length < 3 || list.length > 4) err.push(`key_specs: ${list.length} items (rule: 3-4)`);
+  list.forEach((k, i) => {
+    const at = `key_spec #${i + 1}`;
+    const value = (k.value || "").trim();
+    if (!value) err.push(`${at}: value empty`);
+    if (value.length > 12) err.push(`${at}: value "${value}" over 12 characters`);
+    if (!k.label_en?.trim() || !k.label_th?.trim()) err.push(`${at}: label_en / label_th empty`);
+    if (words(k.label_en) > 3) err.push(`${at}: label_en over 3 words`);
+    for (const n of ["note_en", "note_th"]) if ((k[n] || "").length > 40) err.push(`${at}: ${n} over 40 characters`);
+    if (!!k.note_en?.trim() !== !!k.note_th?.trim()) err.push(`${at}: note_en / note_th must both be set or both empty`);
+  });
+  return err;
+}
