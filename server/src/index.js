@@ -8,6 +8,7 @@ import productsRoutes from "./routes/products.js";
 import contactRoutes from "./routes/contact.js";
 import adminRoutes from "./routes/admin.js";
 import { uploadsDir } from "./middleware/upload.js";
+import { serveUploadsAsWebp } from "./middleware/webpUploads.js";
 import { autoLinkProducts, autoLinkAfterAdminWrites } from "./utils/seriesAutoLink.js";
 
 dotenv.config();
@@ -73,13 +74,15 @@ app.use("/api", (req, res, next) => {
 const UNIQUE_UPLOAD = /^\d{13}-\d+\.[a-z0-9]+$/i;
 app.use(
   "/uploads",
-  express.static(uploadsDir, {
-    setHeaders: (res, filePath) => {
-      if (UNIQUE_UPLOAD.test(path.basename(filePath))) {
-        res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
-      }
-    },
-  })
+  (req, res, next) => {
+    // set up front so the WebP copy and the original get the same caching
+    if (UNIQUE_UPLOAD.test(path.basename(req.path))) {
+      res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
+    }
+    next();
+  },
+  serveUploadsAsWebp,
+  express.static(uploadsDir)
 );
 
 app.get("/api/health", (req, res) => res.json({ status: "ok" }));
