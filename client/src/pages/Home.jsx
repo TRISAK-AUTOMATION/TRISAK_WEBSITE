@@ -139,6 +139,8 @@ export default function Home() {
       {/* 01 — HERO */}
       <section className={`hero hero--home hero--parallax ${heroBgImage ? "hero--has-bg" : ""}`}>
         {heroBgImage && <HeroBgMedia src={heroBgImage} position={homeContent?.hero_bg_position} />}
+        {/* dark navy shade behind the copy (the photo is a dark factory scene) */}
+        {heroBgImage && <div className="hero__bg-scrim hero__bg-scrim--dark" aria-hidden="true" />}
         <div className="hero__grid-overlay" aria-hidden="true" />
         {/* hidden until the admin's text is in, so the defaults never flash */}
         <div className={`container hero__content${loaded ? "" : " hero__content--pending"}`}>

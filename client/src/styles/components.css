@@ -12092,3 +12092,332 @@ button.home-closing__btn {
 .hero.work-hero {
   align-items: center;
 }
+
+/* =========================================================
+   Home hero on a dark photo (the factory scene): white copy on a navy shade
+   instead of navy copy on a white wash. The shade is deep behind the copy on
+   the left and clears by the middle, so the products on the right stay
+   sharp; a band at the top carries the (white) menu, a soft one at the
+   bottom the scroll cue. Brand logos white, a light outline button, and the
+   milestones on a dark frosted strip.
+   ========================================================= */
+.hero--home .hero__bg-scrim--dark,
+.hero--home .hero__bg-scrim.hero__bg-scrim--dark {
+  background:
+    linear-gradient(180deg, rgba(5, 12, 40, 0.7) 0, rgba(5, 12, 40, 0) calc(var(--header-offset, 72px) * 2)),
+    linear-gradient(90deg, rgba(6, 14, 46, 0.88) 0%, rgba(8, 20, 66, 0.74) 34%, rgba(8, 20, 66, 0.4) 52%, rgba(8, 20, 66, 0) 70%),
+    linear-gradient(0deg, rgba(5, 12, 40, 0.55) 0%, rgba(5, 12, 40, 0) 26%);
+}
+@media (max-width: 1024px) {
+  .hero--home .hero__bg-scrim.hero__bg-scrim--dark {
+    background:
+      linear-gradient(180deg, rgba(5, 12, 40, 0.72) 0%, rgba(6, 14, 46, 0.62) 50%, rgba(5, 12, 40, 0.78) 100%);
+  }
+}
+.hero--home.hero--has-bg {
+  --hero-navy: #ffffff;
+}
+.hero--home.hero--has-bg .hero__meta {
+  color: #9db8ff;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.hero--home.hero--has-bg h1,
+.hero--home.hero--has-bg .hero__line {
+  color: #ffffff;
+}
+.hero--home.hero--has-bg .hero__title-accent {
+  color: #7fa6ff;
+}
+.hero--home.hero--has-bg .hero-brands__item img {
+  filter: brightness(0) invert(1);
+}
+.hero--home.hero--has-bg .hero-brands__item span {
+  color: #ffffff;
+}
+.hero--home.hero--has-bg .hero-brands {
+  --line: rgba(255, 255, 255, 0.28);
+  --line-strong: rgba(255, 255, 255, 0.28);
+}
+.hero--home.hero--has-bg .btn-primary {
+  background: #1f4fe0;
+  border-color: #1f4fe0;
+}
+.hero--home.hero--has-bg .btn-primary:hover {
+  background: #3a66ff;
+  border-color: #3a66ff;
+}
+.hero--home.hero--has-bg .btn-light {
+  border-color: rgba(255, 255, 255, 0.75);
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+.hero--home.hero--has-bg .btn-light:hover {
+  border-color: #ffffff;
+  background: #ffffff;
+  color: var(--accent-signal);
+}
+
+/* milestones: a dark frosted strip so the products behind don't show through */
+.hero--home.hero--has-bg .hero-stats {
+  max-width: 640px;
+  padding: 18px 24px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 16px;
+  background: rgba(6, 14, 46, 0.55);
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+  backdrop-filter: blur(12px) saturate(140%);
+}
+.hero--home.hero--has-bg .hero-stats__label,
+.hero--home.hero--has-bg .hero-stats__num,
+.hero--home.hero--has-bg .hero-stats__name {
+  text-shadow: none;
+}
+.hero--home.hero--has-bg .hero-stats__label {
+  color: #9db8ff;
+}
+.hero--home.hero--has-bg .hero-stats__num {
+  color: #ffffff;
+}
+.hero--home.hero--has-bg .hero-stats__name {
+  color: rgba(255, 255, 255, 0.78);
+}
+.hero--home.hero--has-bg .hero-stats__cell + .hero-stats__cell {
+  border-left-color: rgba(255, 255, 255, 0.18);
+}
+.hero--home.hero--has-bg .hero__scroll {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Home dark hero, balance pass:
+   - the shade was near-black on the left and felt heavy next to the light
+     pages; now a brand-navy tint, lighter, clearing a little sooner
+   - the photo is small for the screen (1344px wide, shown up to 1920+), so
+     the contrast / saturation boost and the scroll zoom made its JPEG
+     blocks show; the photo is shown as is, with no zoom past cover */
+.hero--home .hero__bg-scrim.hero__bg-scrim--dark {
+  background:
+    linear-gradient(180deg, rgba(10, 26, 90, 0.5) 0, rgba(10, 26, 90, 0) calc(var(--header-offset, 72px) * 1.8)),
+    linear-gradient(90deg, rgba(11, 30, 104, 0.74) 0%, rgba(13, 38, 128, 0.56) 32%, rgba(13, 41, 151, 0.26) 50%, rgba(13, 41, 151, 0) 64%),
+    linear-gradient(0deg, rgba(10, 26, 90, 0.4) 0%, rgba(10, 26, 90, 0) 22%);
+}
+@media (max-width: 1024px) {
+  .hero--home .hero__bg-scrim.hero__bg-scrim--dark {
+    background: linear-gradient(180deg, rgba(10, 26, 90, 0.66) 0%, rgba(11, 30, 104, 0.56) 50%, rgba(10, 26, 90, 0.7) 100%);
+  }
+}
+.hero--home.hero--has-bg .hero__bg-image {
+  filter: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero--home.hero--has-bg .hero__bg-image,
+  .hero--home.hero--has-bg.hero--parallax .hero__bg-image {
+    animation: none;
+  }
+}
+.hero--home.hero--has-bg .hero-stats {
+  background: rgba(10, 26, 90, 0.42);
+}
+/* the lighter blue shade needs a lighter accent line to keep its contrast */
+.hero--home.hero--has-bg .hero__title-accent {
+  color: #a8c2ff;
+}
+
+/* =========================================================
+   Home hero entrance, made visible: the copy waits hidden until the admin
+   text is in (.hero__content--pending), but its rise-in animations started
+   on mount, so they had played out unseen by the time it appeared and the
+   page opened still. Holding them until the content shows makes them run
+   when it does. On the photo hero: the photo fades up from slightly dark,
+   the blue shade sweeps in from the left, and one soft light passes across
+   the scene; then the copy rises line by line as before.
+   ========================================================= */
+.hero--home .hero__content--pending *,
+.hero--home .hero__content--pending *::before {
+  animation: none !important;
+}
+@keyframes home-photo-in {
+  from { opacity: 0; filter: brightness(0.6); }
+  to { opacity: 1; filter: none; }
+}
+@keyframes home-shade-in {
+  from { opacity: 0; transform: translateX(-12%); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes home-light-pass {
+  from { transform: translateX(-60%) skewX(-18deg); opacity: 0; }
+  20% { opacity: 1; }
+  80% { opacity: 1; }
+  to { transform: translateX(260%) skewX(-18deg); opacity: 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero--home.hero--has-bg .hero__bg-image,
+  .hero--home.hero--has-bg.hero--parallax .hero__bg-image {
+    animation: home-photo-in 1.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .hero--home .hero__bg-scrim--dark {
+    animation: home-shade-in 1.2s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+  }
+  /* one soft light band across the photo, after it has settled */
+  .hero--home.hero--has-bg::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+    width: 40%;
+    pointer-events: none;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(190, 210, 255, 0.16) 50%, rgba(255, 255, 255, 0));
+    animation: home-light-pass 2.2s cubic-bezier(0.45, 0, 0.25, 1) 0.9s both;
+  }
+  /* the copy: a little more travel so the rise reads */
+  .hero--home .hero__content:not(.hero__content--pending) .hero__line {
+    animation-duration: 0.9s;
+  }
+}
+/* the milestones strip rises in with its numbers (not an empty box first) */
+@media (prefers-reduced-motion: no-preference) {
+  .hero--home.hero--has-bg .hero-stats {
+    animation: hero-in 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.7s backwards;
+  }
+}
+/* the photo settles in from a slight zoom, as the other page heroes do
+   (as-settle); it ends at its normal size, so the small photo isn't
+   enlarged once it has settled */
+@keyframes home-photo-settle {
+  from { opacity: 0; filter: brightness(0.6); transform: scale(1.08); }
+  to { opacity: 1; filter: none; transform: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero--home.hero--has-bg .hero__bg-image,
+  .hero--home.hero--has-bg.hero--parallax .hero__bg-image {
+    animation: home-photo-settle 1.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+}
+
+/* =========================================================
+   Automation Solution overview hero on a navy shade (as the Home hero):
+   its photo is a dark, busy control panel, so a white wash only turned it
+   milky and dark copy sank into the wiring. Now a brand-navy shade behind
+   the copy (clear by ~60%), white copy, white brand marks, light icons,
+   and a white menu while it sits on the photo. The steps card stays white.
+   ========================================================= */
+.as-hero {
+  --as-navy: #ffffff;
+}
+.as-hero__media::after {
+  background:
+    linear-gradient(180deg, rgba(10, 26, 90, 0.5) 0, rgba(10, 26, 90, 0) calc(var(--header-offset, 72px) * 1.8)),
+    linear-gradient(90deg, rgba(11, 30, 104, 0.8) 0%, rgba(13, 38, 128, 0.66) 34%, rgba(13, 41, 151, 0.3) 52%, rgba(13, 41, 151, 0) 64%);
+}
+@media (max-width: 1024px) {
+  .as-hero__media::after {
+    background: linear-gradient(180deg, rgba(10, 26, 90, 0.7) 0%, rgba(11, 30, 104, 0.62) 55%, rgba(10, 26, 90, 0.35) 100%);
+  }
+}
+.as-hero__meta {
+  color: #b9ccff;
+}
+.as-hero__title {
+  color: #ffffff;
+}
+.as-hero__accent {
+  color: #a8c2ff;
+}
+.as-hero__sub {
+  color: rgba(255, 255, 255, 0.9);
+}
+.as-hero__brand img {
+  filter: brightness(0) invert(1);
+}
+.as-hero__brand span {
+  color: #ffffff;
+}
+.as-hero__brands li + li {
+  border-left-color: rgba(255, 255, 255, 0.3);
+}
+.as-hero__values li {
+  color: #ffffff;
+}
+.as-hero__values li + li {
+  border-left-color: rgba(255, 255, 255, 0.24);
+}
+.as-hero__values .why__icon {
+  color: #a8c2ff;
+}
+/* the steps card keeps its own dark-on-white text */
+.as-hero__steps {
+  --as-navy: #0b1b3f;
+}
+
+/* the menu on the photo: white text and logo; usual white bar once scrolled */
+.page-shell:has(> .as-hero:first-of-type) .site-header:not(.is-scrolled) {
+  --text: #ffffff;
+  --text-muted: rgba(255, 255, 255, 0.88);
+  --text-faint: rgba(255, 255, 255, 0.72);
+  --line-strong: rgba(255, 255, 255, 0.45);
+}
+.page-shell:has(> .as-hero:first-of-type) .site-header:not(.is-scrolled) .lang-toggle span.is-active {
+  color: #ffffff;
+}
+.page-shell:has(> .as-hero:first-of-type) .site-header:not(.is-scrolled) .site-header__logo-image {
+  filter: brightness(0) invert(1);
+}
+/* phone / small tablet: the photo is a banner fading out above the copy, so
+   the ground under the copy is the hero's own background: make it navy too */
+@media (max-width: 860px) {
+  .as-hero {
+    background: linear-gradient(180deg, #0b1e68 0%, #0a1a52 100%);
+  }
+  .as-hero__media::after {
+    background: linear-gradient(180deg, rgba(10, 26, 90, 0.55) 0, rgba(10, 26, 90, 0.2) 40%, rgba(11, 30, 104, 0.6) 100%);
+  }
+}
+
+/* =========================================================
+   Light photo heroes (Products, Contacts, Career, …): these photos are
+   bright, so they keep the light treatment, with a few readability fixes:
+   - the small eyebrow above each title (12px mono, thin) faded into the
+     photo: a little larger, bold, brand blue
+   - the language switch on a photo: the inactive "EN" was white-on-white;
+     it now sits on a small white pill
+   - Career: the wash ends sooner so the team stays clear
+   - Products: its photo is already pale on the left, so the wash on top
+     is lighter there (less milky)
+   ========================================================= */
+.hero--has-bg:not(.hero--home) .hero__meta {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent-signal);
+}
+.page-shell:has(> .hero--has-bg:not(.hero--home):first-of-type) .site-header:not(.is-scrolled) .lang-toggle {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: rgba(13, 41, 151, 0.18);
+}
+.page-shell:has(> .hero--has-bg:not(.hero--home):first-of-type) .site-header:not(.is-scrolled) .lang-toggle span:not(.is-active) {
+  color: #5a6690;
+}
+@media (min-width: 1025px) {
+  .career-hero .hero__bg-scrim {
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.6) 0, rgba(255, 255, 255, 0) calc(var(--header-offset, 72px) * 1.3)),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.9) 0%, rgba(244, 247, 255, 0.8) 30%, rgba(240, 245, 255, 0.4) 40%, rgba(240, 245, 255, 0) 48%);
+  }
+  .hero--products .hero__bg-scrim {
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.5) 0, rgba(255, 255, 255, 0) calc(var(--header-offset, 72px) * 1.2)),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.5) 0%, rgba(244, 247, 255, 0.4) 32%, rgba(240, 245, 255, 0.15) 48%, rgba(240, 245, 255, 0) 60%);
+  }
+}
+/* the menu over a light photo hero: deep navy and heavier, so it holds up
+   against signage and glass in the photo without more wash (once scrolled
+   the header is the usual white bar) */
+.page-shell:has(> .hero--has-bg:not(.hero--home):first-of-type) .site-header:not(.is-scrolled) {
+  --text: #0b1b3f;
+  --text-muted: #0b1b3f;
+}
+.page-shell:has(> .hero--has-bg:not(.hero--home):first-of-type) .site-header:not(.is-scrolled) .site-header__nav a,
+.page-shell:has(> .hero--has-bg:not(.hero--home):first-of-type) .site-header:not(.is-scrolled) .site-header__nav button {
+  font-weight: 700;
+}
