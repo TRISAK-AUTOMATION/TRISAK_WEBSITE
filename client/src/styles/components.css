@@ -11816,7 +11816,9 @@ button.home-closing__btn {
 }
 
 .story__years {
-  margin-top: clamp(24px, 4.5vh, 44px);
+  /* overflow-x: auto clips y too: room for the active ring, glow and ping */
+  margin-top: clamp(8px, calc(4.5vh - 16px), 28px);
+  padding-top: 16px;
 }
 .story__years-item {
   flex-basis: 76px;
