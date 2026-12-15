@@ -12465,3 +12465,64 @@ button.home-closing__btn {
   background-clip: text;
   filter: none;
 }
+
+/* =========================================================
+   Career hero, split: the copy ran across the team's faces, and a shade
+   strong enough to carry it dulled the people. Now (desktop) the copy sits
+   on a calm light ground on the left and the team photo fills the right
+   ~58%, from below the menu to the bottom edge, fading in towards the
+   copy, with no wash over it. Tablet / phone keep the even tint.
+   ========================================================= */
+@media (min-width: 1025px) {
+  .career-hero.hero--has-bg {
+    background:
+      radial-gradient(ellipse 40% 60% at 75% 40%, rgba(26, 79, 224, 0.08), transparent 70%),
+      linear-gradient(180deg, #ffffff 0%, #f3f7fe 100%);
+  }
+  .career-hero.hero--has-bg .hero__bg-image {
+    top: var(--header-offset, 72px);
+    left: auto;
+    right: 0;
+    bottom: 0;
+    width: 58%;
+    height: auto;
+    -webkit-mask-image:
+      linear-gradient(90deg, transparent 0%, #000 40%),
+      linear-gradient(180deg, transparent 0%, #000 10%, #000 100%);
+    -webkit-mask-composite: source-in;
+    mask-image:
+      linear-gradient(90deg, transparent 0%, #000 40%),
+      linear-gradient(180deg, transparent 0%, #000 10%, #000 100%);
+    mask-composite: intersect;
+  }
+  .career-hero.hero--has-bg .hero__bg-scrim,
+  .career-hero.hero--has-bg .hero__grid-overlay {
+    display: none;
+  }
+  .career-hero .hero-brand__text {
+    max-width: 46%;
+  }
+}
+
+/* Automation Solution overview title, as on Home: the navy shade reaches
+   past the end of the title (clear by ~74%), the accent line is the same
+   pale-to-bright blue gradient, and the white line gets a soft navy shadow
+   (kept off the gradient line, where it would show through) */
+@media (min-width: 861px) {
+  .as-hero__media::after {
+    background:
+      linear-gradient(180deg, rgba(10, 26, 90, 0.5) 0, rgba(10, 26, 90, 0) calc(var(--header-offset, 72px) * 1.8)),
+      linear-gradient(90deg, rgba(11, 30, 104, 0.8) 0%, rgba(13, 38, 128, 0.64) 36%, rgba(13, 41, 151, 0.44) 54%, rgba(13, 41, 151, 0.16) 66%, rgba(13, 41, 151, 0) 74%);
+  }
+}
+.as-hero__title .as-hero__line:not(.as-hero__accent) {
+  text-shadow: 0 2px 18px rgba(5, 14, 52, 0.45), 0 1px 3px rgba(5, 14, 52, 0.35);
+}
+.as-hero__accent {
+  background: linear-gradient(90deg, #e6edff 0%, #a9c4ff 40%, #6ab8ff 75%, #4fd1ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #a9c4ff;
+  text-shadow: none;
+}
