@@ -4,6 +4,7 @@ dist/
 *.log
 server/uploads/*
 !server/uploads/.gitkeep
+server/.image-cache/
 server/.sessions.json
 server/private/
 .claude/skills/
