@@ -7,7 +7,7 @@ import AvailabilityBadge from "../../components/AvailabilityBadge.jsx";
 import Reveal from "../../components/Reveal.jsx";
 import { SeriesVisual } from "../../components/SeriesCard.jsx";
 import GuideHighlights from "../../components/GuideHighlights.jsx";
-import { GuideApps, GuideFigures, GuideSources, GuideSpecs } from "../../components/GuideSections.jsx";
+import { GuideFigures, GuideSources, GuideSpecs } from "../../components/GuideSections.jsx";
 import { productHref } from "../../utils/productAvailability.js";
 import { useLanguage } from "../../i18n/LanguageContext.jsx";
 import { categoryBreadcrumbItems } from "../../utils/categoryBreadcrumb.js";
@@ -245,8 +245,6 @@ export default function ProductDetail() {
           </div>
         </section>
       )}
-
-      <GuideApps items={guide.applicationItems} />
 
       <GuideSources sources={guide.sources} />
 

@@ -5,14 +5,14 @@ import Breadcrumb from "../../components/Breadcrumb.jsx";
 import Reveal from "../../components/Reveal.jsx";
 import { SeriesVisual } from "../../components/SeriesCard.jsx";
 import GuideHighlights from "../../components/GuideHighlights.jsx";
-import { GuideApps, GuideFigures, GuideSources, GuideSpecs } from "../../components/GuideSections.jsx";
+import { GuideFigures, GuideSources, GuideSpecs } from "../../components/GuideSections.jsx";
 import SeriesRow from "../../components/SeriesRow.jsx";
 import { useLanguage } from "../../i18n/LanguageContext.jsx";
 import { fill, seriesHref, tx, typeHref } from "../../utils/guide.js";
 
 /**
  * One series in the products guide: overview, key figures, highlights with
- * pictures, specifications, applications, catalog and related series.
+ * pictures, specifications, catalog and related series.
  *   /products/series/:typeSlug/:seriesSlug
  */
 export default function SeriesGuide() {
@@ -58,7 +58,6 @@ export default function SeriesGuide() {
   const s = series;
   const type = lang === "th" ? s.type_name_th || s.type_name : s.type_name;
   const description = tx(s, "description", lang);
-  const applications = s.application_items || [];
   const groups = s.spec_groups || [];
   const keySpecs = s.key_specs || [];
   // the contact form pre-selects "Products" and starts the message with the series
@@ -127,8 +126,6 @@ export default function SeriesGuide() {
       <GuideHighlights highlights={s.highlights} />
 
       <GuideSpecs groups={groups} note={t("guide.modelsNote")} />
-
-      <GuideApps items={applications} />
 
       <GuideSources sources={s.sources} />
 
