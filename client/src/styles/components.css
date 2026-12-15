@@ -12421,3 +12421,47 @@ button.home-closing__btn {
 .page-shell:has(> .hero--has-bg:not(.hero--home):first-of-type) .site-header:not(.is-scrolled) .site-header__nav button {
   font-weight: 700;
 }
+
+/* =========================================================
+   Home hero title held clear of the bright middle of the photo:
+   - the navy shade now reaches past the end of the long Thai title
+     (firm to ~60%, clear by ~74%) instead of fading out under it
+   - the accent line runs from pale to bright blue (a gradient), so its end
+     is darker than the bright ceiling behind it
+   - a soft navy shadow (not a white halo) lifts the white title off the
+     photo
+   ========================================================= */
+.hero--home .hero__bg-scrim.hero__bg-scrim--dark {
+  background:
+    linear-gradient(180deg, rgba(10, 26, 90, 0.5) 0, rgba(10, 26, 90, 0) calc(var(--header-offset, 72px) * 1.8)),
+    linear-gradient(90deg, rgba(11, 30, 104, 0.76) 0%, rgba(13, 38, 128, 0.6) 36%, rgba(13, 41, 151, 0.42) 54%, rgba(13, 41, 151, 0.16) 66%, rgba(13, 41, 151, 0) 74%),
+    linear-gradient(0deg, rgba(10, 26, 90, 0.4) 0%, rgba(10, 26, 90, 0) 22%);
+}
+@media (max-width: 1024px) {
+  .hero--home .hero__bg-scrim.hero__bg-scrim--dark {
+    background: linear-gradient(180deg, rgba(10, 26, 90, 0.66) 0%, rgba(11, 30, 104, 0.56) 50%, rgba(10, 26, 90, 0.7) 100%);
+  }
+}
+.hero--home.hero--has-bg h1 .hero__line:not(.hero__title-accent) {
+  text-shadow: 0 2px 18px rgba(5, 14, 52, 0.45), 0 1px 3px rgba(5, 14, 52, 0.35);
+}
+.hero--home.hero--has-bg .hero__title-accent {
+  background: linear-gradient(90deg, #d4e0ff 0%, #8fb0ff 45%, #4f80ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #8fb0ff;
+  /* a text-shadow would paint through the transparent fill: use a drop
+     shadow on the glyph shapes instead */
+  text-shadow: none;
+  filter: drop-shadow(0 2px 10px rgba(5, 14, 52, 0.45));
+}
+/* accent gradient, brighter: pale blue into a clear sky/cyan blue that
+   stands out on both the navy shade and the bright ceiling; no drop
+   shadow (it muddied the glyphs) */
+.hero--home.hero--has-bg .hero__title-accent {
+  background: linear-gradient(90deg, #e6edff 0%, #a9c4ff 40%, #6ab8ff 75%, #4fd1ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: none;
+}
