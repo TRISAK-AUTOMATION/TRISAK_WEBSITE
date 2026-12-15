@@ -1655,3 +1655,19 @@ a.gsearch__pname::after {
 .gsearch__prow.is-static {
   cursor: default;
 }
+
+/* Home with a photo hero (a dark factory scene): at the top of the page the
+   menu sits on the hero's dark shade, so its text and the logo turn white.
+   Once scrolled, the header is the usual white bar again. */
+.page-shell:has(> .hero--home.hero--has-bg) .site-header:not(.is-scrolled) {
+  --text: #ffffff;
+  --text-muted: rgba(255, 255, 255, 0.86);
+  --text-faint: rgba(255, 255, 255, 0.72);
+  --line-strong: rgba(255, 255, 255, 0.45);
+}
+.page-shell:has(> .hero--home.hero--has-bg) .site-header:not(.is-scrolled) .lang-toggle span.is-active {
+  color: #ffffff;
+}
+.page-shell:has(> .hero--home.hero--has-bg) .site-header:not(.is-scrolled) .site-header__logo-image {
+  filter: brightness(0) invert(1);
+}
