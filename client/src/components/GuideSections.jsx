@@ -5,19 +5,24 @@ import { tk } from "../utils/guide.js";
 // Sections shared by the series page (SeriesGuide.jsx) and the product page
 // (ProductDetail.jsx). Each renders nothing when it has no data.
 
-/** Key figures band: [{ value, label_en, label_th }]. */
+/**
+ * Key figures band: [{ value, label_en, label_th, note_en?, note_th? }].
+ * At most 4 boxes, and only boxes that have both a value and a label.
+ */
 export function GuideFigures({ keySpecs }) {
   const { t, lang } = useLanguage();
-  if (!keySpecs?.length) return null;
+  const items = (keySpecs || []).filter((k) => k.value?.trim() && tk(k, "label", lang)).slice(0, 4);
+  if (!items.length) return null;
   return (
     <section className="guide-figures" aria-label={t("guide.keySpecs")}>
       <div className="container">
-        <dl className="guide-figures__list" style={{ "--n": Math.min(keySpecs.length, 4) }}>
-          {keySpecs.map((k, i) => (
+        <dl className="guide-figures__list" style={{ "--n": items.length }}>
+          {items.map((k, i) => (
             <Reveal key={i} className="guide-figures__item" style={{ transitionDelay: `${i * 60}ms` }}>
               {/* label first for valid <dl>; CSS shows the figure on top */}
               <dt>{tk(k, "label", lang)}</dt>
-              <dd>{k.value}</dd>
+              <dd className="guide-figures__value">{k.value}</dd>
+              {tk(k, "note", lang) && <dd className="guide-figures__note">{tk(k, "note", lang)}</dd>}
             </Reveal>
           ))}
         </dl>

@@ -378,7 +378,13 @@ const GUIDE_FIELDS = {
     (v) =>
       JSON.stringify(
         list(v, 8)
-          .map((k) => ({ value: str(k?.value, 60), label_en: str(k?.label_en, 120), label_th: str(k?.label_th, 120) }))
+          .map((k) => ({
+            value: str(k?.value, 60),
+            label_en: str(k?.label_en, 120),
+            label_th: str(k?.label_th, 120),
+            note_en: str(k?.note_en, 120),
+            note_th: str(k?.note_th, 120),
+          }))
           .filter((k) => k.value)
       ),
   ],

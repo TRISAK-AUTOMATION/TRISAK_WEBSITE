@@ -2101,9 +2101,23 @@
   color: #1f4fa3;
 }
 
-.product-detail__model {
-  margin: 4px 0 12px;
-  color: var(--text-muted);
+.product-detail__subtitle {
+  margin: 10px 0 0;
+  font-size: clamp(20px, 2vw, 28px);
+  font-weight: 600;
+  line-height: 1.25;
+  color: #0b1b3f;
+}
+
+.product-detail__subtitle .nowrap {
+  white-space: nowrap;
+}
+
+/* product/series page on phones: only the last two breadcrumb levels */
+@media (max-width: 640px) {
+  .guide-series .breadcrumb__item:nth-last-child(n + 3) {
+    display: none;
+  }
 }
 
 .product-detail__status {
@@ -2111,7 +2125,7 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 8px;
-  margin: 0 0 28px;
+  margin: 18px 0 0;
 }
 
 .product-detail__status .availability-badge {
