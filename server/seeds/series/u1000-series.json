@@ -1,0 +1,449 @@
+{
+  "name": "U1000 Series",
+  "slug": "u1000-series",
+  "tagline": "Low harmonics regenerative matrix converter: direct AC-to-AC drive with full power regeneration, THDi of 5% or less and a power factor of about 0.98.",
+  "tagline_th": "อินเวอร์เตอร์แบบ matrix converter ฮาร์มอนิกต่ำและจ่ายพลังงานคืนกลับระบบได้ แปลงไฟ AC เป็น AC โดยตรง คืนพลังงานได้เต็มที่ THDi ไม่เกิน 5% และเพาเวอร์แฟกเตอร์ประมาณ 0.98",
+  "description": "U1000 (model CIMR-U...) is a highly efficient AC drive based on matrix converter technology. It converts AC to AC directly with no DC bus inside, so it can run fully regenerative (4-quadrant) and return braking energy to the power supply without braking units or braking resistors. Sinusoidal input current keeps the harmonic current distortion at 5% or less (IEEE 519 compliant) with an input power factor of about 0.98, without external harmonic filters, 12-pulse transformers or active front end units: 3 wires in, 3 wires out. The drive runs induction and PM motors with V/f, open loop vector and closed loop vector control, and has a built-in bypass function (Eco mode) that synchronizes the motor to the grid when running at grid frequency. It covers three-phase 200 to 240 VAC (28 to 248 A) and 380 to 480 VAC (11 to 930 A) supplies, with HD rating 150% and ND rating 120% overload for 60 seconds and output frequency up to 400 Hz. Dual-channel Safe Torque Off meets ISO/EN 13849-1 Cat.3 PLe and IEC/EN 61508 SIL3, and the drive is approved for marine installation (BV, NK, Lloyd's, DNV-GL, KR, ABS). It is designed for 10 years of maintenance-free use.",
+  "description_th": "U1000 (รุ่น CIMR-U...) คืออินเวอร์เตอร์ประสิทธิภาพสูงที่ใช้เทคโนโลยี matrix converter แปลงไฟ AC เป็น AC โดยตรงโดยไม่มีวงจร DC bus ภายใน จึงทำงานแบบจ่ายพลังงานคืนได้เต็มที่ (4 ควอดแรนต์) และส่งพลังงานจากการเบรกกลับเข้าสู่แหล่งจ่ายไฟได้โดยไม่ต้องใช้ braking unit หรือตัวต้านทานเบรก กระแสอินพุตเป็นรูปไซน์ ทำให้ความเพี้ยนฮาร์มอนิกของกระแสไม่เกิน 5% (ตามแนวทาง IEEE 519) และเพาเวอร์แฟกเตอร์ด้านอินพุตประมาณ 0.98 โดยไม่ต้องใช้ฟิลเตอร์ฮาร์มอนิก หม้อแปลง 12 พัลส์ หรือชุด active front end ภายนอก ต่อสายเพียง 3 เส้นเข้า 3 เส้นออก ขับได้ทั้งมอเตอร์เหนี่ยวนำและมอเตอร์ PM ด้วยการควบคุมแบบ V/f, open loop vector และ closed loop vector มีฟังก์ชันบายพาสในตัว (Eco mode) ที่ซิงโครไนซ์มอเตอร์เข้ากับไฟกริดเมื่อทำงานที่ความถี่เท่ากับไฟกริด รองรับไฟ 3 เฟส 200 ถึง 240 VAC (28 ถึง 248 A) และ 380 ถึง 480 VAC (11 ถึง 930 A) รับโหลดเกินได้ 150% (HD) และ 120% (ND) นาน 60 วินาที ความถี่เอาต์พุตสูงสุด 400 Hz ฟังก์ชัน Safe Torque Off แบบ 2 ช่องสัญญาณได้ระดับ ISO/EN 13849-1 Cat.3 PLe และ IEC/EN 61508 SIL3 และได้รับการรับรองสำหรับติดตั้งในเรือ (BV, NK, Lloyd's, DNV-GL, KR, ABS) ออกแบบให้ใช้งานได้ 10 ปีโดยไม่ต้องบำรุงรักษา",
+  "key_specs": [
+    {
+      "value": "11 to 930 A",
+      "label_en": "Rated output current (ND)",
+      "label_th": "พิกัดกระแสเอาต์พุต (ND)"
+    },
+    {
+      "value": "3-phase 200 to 240 VAC / 380 to 480 VAC",
+      "label_en": "Power supply",
+      "label_th": "แหล่งจ่ายไฟ"
+    },
+    {
+      "value": "5% or less (IEEE 519 compliant)",
+      "label_en": "Harmonic current distortion",
+      "label_th": "ความเพี้ยนฮาร์มอนิกของกระแส"
+    },
+    {
+      "value": "Full power regeneration, no braking resistor",
+      "label_en": "Regeneration",
+      "label_th": "การจ่ายพลังงานคืน"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Matrix converter technology",
+      "title_th": "เทคโนโลยี matrix converter",
+      "body_en": "Direct AC-to-AC power conversion with no DC bus inside. One drive serves standard and regenerative applications with induction (IM) and permanent magnet (PM) motors, with a very small footprint compared to conventional regenerative solutions.",
+      "body_th": "แปลงพลังงานจาก AC เป็น AC โดยตรงโดยไม่มี DC bus ภายใน อินเวอร์เตอร์ตัวเดียวใช้ได้ทั้งงานทั่วไปและงานที่ต้องจ่ายพลังงานคืน กับมอเตอร์เหนี่ยวนำ (IM) และมอเตอร์แม่เหล็กถาวร (PM) และใช้พื้นที่น้อยมากเมื่อเทียบกับโซลูชันจ่ายพลังงานคืนแบบเดิม"
+    },
+    {
+      "image": "",
+      "title_en": "Built-in power regeneration",
+      "title_th": "จ่ายพลังงานคืนได้ในตัว",
+      "body_en": "Regenerative and braking energy goes straight back to the power supply, so no braking units, braking resistors or additional fusing are needed. This saves energy, reduces heat and panel cooling, removes the fire risk of overheated braking resistors and saves about 50% on wiring and weight.",
+      "body_th": "พลังงานจากการเบรกและพลังงานย้อนกลับถูกส่งคืนแหล่งจ่ายไฟโดยตรง จึงไม่ต้องใช้ braking unit ตัวต้านทานเบรก หรือฟิวส์เพิ่มเติม ช่วยประหยัดพลังงาน ลดความร้อนและภาระระบบระบายความร้อนในตู้ ตัดความเสี่ยงไฟไหม้จากตัวต้านทานเบรกร้อนเกิน และลดสายไฟและน้ำหนักได้ราว 50%"
+    },
+    {
+      "image": "",
+      "title_en": "Clean power, low harmonics",
+      "title_th": "ไฟสะอาด ฮาร์มอนิกต่ำ",
+      "body_en": "Sinusoidal input current keeps THDi at 5% or less within IEEE 519 limits, with a power factor of about 0.98, without external transformers, harmonic filters or AFE units. Transformers, generators and cables need no oversizing, and more drives can be added to existing power lines.",
+      "body_th": "กระแสอินพุตรูปไซน์ทำให้ THDi ไม่เกิน 5% ตามขีดจำกัดของ IEEE 519 และเพาเวอร์แฟกเตอร์ประมาณ 0.98 โดยไม่ต้องใช้หม้อแปลง ฟิลเตอร์ฮาร์มอนิก หรือชุด AFE ภายนอก จึงไม่ต้องเผื่อขนาดหม้อแปลง เครื่องกำเนิดไฟฟ้า และสายไฟ และเพิ่มอินเวอร์เตอร์เข้าสายไฟเดิมได้"
+    },
+    {
+      "image": "",
+      "title_en": "Eco mode with built-in bypass",
+      "title_th": "Eco mode พร้อมบายพาสในตัว",
+      "body_en": "When the application runs at grid frequency, the U1000 synchronizes the motor to the grid. This removes switching losses, nearly eliminates current distortion and lowers motor noise, without external bypass contactors or phase detectors.",
+      "body_th": "เมื่องานทำงานที่ความถี่เท่ากับไฟกริด U1000 จะซิงโครไนซ์มอเตอร์เข้ากับไฟกริด ช่วยตัดการสูญเสียจากการสวิตช์ ลดความเพี้ยนของกระแสเกือบหมด และลดเสียงมอเตอร์ โดยไม่ต้องใช้คอนแทกเตอร์บายพาสหรือตัวตรวจจับเฟสภายนอก"
+    },
+    {
+      "image": "",
+      "title_en": "Functional safety built in",
+      "title_th": "มีความปลอดภัยเชิงฟังก์ชันในตัว",
+      "body_en": "Dual-channel Safe Torque Off with two safety inputs and one EDM output, TÜV certified to ISO/EN 13849-1 Cat.3 PLe and IEC/EN 61508 SIL3, for simple wiring and easy integration into safety systems.",
+      "body_th": "Safe Torque Off แบบ 2 ช่องสัญญาณ มีอินพุตความปลอดภัย 2 จุดและเอาต์พุต EDM 1 จุด ผ่านการรับรองจาก TÜV ตาม ISO/EN 13849-1 Cat.3 PLe และ IEC/EN 61508 SIL3 เดินสายง่ายและต่อเข้ากับระบบความปลอดภัยได้สะดวก"
+    },
+    {
+      "image": "",
+      "title_en": "Easy engineering and modernization",
+      "title_th": "ตั้งค่าง่าย ปรับปรุงระบบเดิมได้สะดวก",
+      "body_en": "3 wires in and 3 wires out make retrofits simple. DriveWizard Plus handles setup, monitoring and parameter conversion from older drives, and DriveWorksEZ adds custom functions without a PLC. The removable terminal block keeps a parameter backup.",
+      "body_th": "ต่อสาย 3 เส้นเข้า 3 เส้นออก จึงติดตั้งแทนระบบเดิมได้ง่าย DriveWizard Plus ช่วยตั้งค่า เฝ้าดู และแปลงพารามิเตอร์จากอินเวอร์เตอร์รุ่นเก่า และ DriveWorksEZ เพิ่มฟังก์ชันเฉพาะงานได้โดยไม่ต้องใช้ PLC แผงขั้วต่อแบบถอดได้สำรองพารามิเตอร์ไว้"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Ratings",
+      "title_th": "พิกัด",
+      "rows": [
+        {
+          "value": "28 to 248 A (ND)",
+          "label_en": "200 VAC class three-phase",
+          "label_th": "200 VAC 3 เฟส"
+        },
+        {
+          "value": "11 to 930 A (ND)",
+          "label_en": "400 VAC class three-phase",
+          "label_th": "400 VAC 3 เฟส"
+        },
+        {
+          "value": "Three-phase 200 to 240 VAC, 380 to 480 VAC, 50/60 Hz, -15% to +10%",
+          "label_en": "Input voltage",
+          "label_th": "แรงดันไฟเข้า"
+        },
+        {
+          "value": "±3% (frequency fluctuation rate 1 Hz/100 ms or less)",
+          "label_en": "Allowable frequency fluctuation",
+          "label_th": "ความถี่ไฟเข้าที่ยอมให้เปลี่ยนแปลง"
+        },
+        {
+          "value": "HD: 150% of rated output current for 60 s; ND: 120% of rated output current for 60 s",
+          "label_en": "Overload tolerance",
+          "label_th": "พิกัดโหลดเกิน"
+        },
+        {
+          "value": "0.01 to 400 Hz",
+          "label_en": "Output frequency",
+          "label_th": "ความถี่เอาต์พุต"
+        },
+        {
+          "value": "4 kHz (user adjustable up to 10 kHz; up to 6 kHz on 180 A and above; 3 kHz on 930 A)",
+          "label_en": "Carrier frequency",
+          "label_th": "ความถี่พาหะ"
+        },
+        {
+          "value": "5% or less (IEEE 519 compliant)",
+          "label_en": "Harmonic current distortion",
+          "label_th": "ความเพี้ยนฮาร์มอนิกของกระแส"
+        },
+        {
+          "value": "0.98 or more (during rated operation)",
+          "label_en": "Input power factor",
+          "label_th": "เพาเวอร์แฟกเตอร์ด้านอินพุต"
+        },
+        {
+          "value": "Power regeneration built in; braking torque same as overload tolerance",
+          "label_en": "Braking",
+          "label_th": "การเบรก"
+        },
+        {
+          "value": "Built in up to 414 A; external EMC filter on 477 A and above; external LC filter on 720 A and above",
+          "label_en": "EMC filter",
+          "label_th": "ฟิลเตอร์ EMC"
+        }
+      ]
+    },
+    {
+      "title_en": "Control",
+      "title_th": "การควบคุม",
+      "rows": [
+        {
+          "value": "V/f, V/f with PG, open loop vector, closed loop vector, open loop vector for PM, advanced open loop vector for PM, closed loop vector for PM",
+          "label_en": "Control method",
+          "label_th": "วิธีควบคุม"
+        },
+        {
+          "value": "150% at 3 Hz (V/f, V/f w/PG), 200% at 0.3 Hz (OLV), 200% at 0 r/min (CLV, AOLV/PM, CLV/PM), 100% at 3 Hz (OLV/PM)",
+          "label_en": "Starting torque",
+          "label_th": "แรงบิดออกตัว"
+        },
+        {
+          "value": "1:40 (V/f), 1:200 (OLV), 1:1500 (CLV, CLV/PM), 1:20 (OLV/PM), 1:100 (AOLV/PM)",
+          "label_en": "Speed control range",
+          "label_th": "ช่วงควบคุมความเร็ว"
+        },
+        {
+          "value": "OLV: ±0.2%, CLV: ±0.02% (25°C ±10°C)",
+          "label_en": "Speed control accuracy",
+          "label_th": "ความแม่นยำการควบคุมความเร็ว"
+        },
+        {
+          "value": "OLV: 10 Hz, CLV: 250 Hz (25°C ±10°C)",
+          "label_en": "Speed response",
+          "label_th": "การตอบสนองความเร็ว"
+        },
+        {
+          "value": "0.0 to 6000.0 s (4 selectable combinations)",
+          "label_en": "Accel/decel time",
+          "label_th": "เวลาเร่ง/หน่วง"
+        },
+        {
+          "value": "Synchronous transfer with commercial power supply, torque control, droop control, zero servo, speed search, momentary power loss ride-thru, PID control with sleep function, energy saving control, 17 step speed, online tuning, overexcitation deceleration, high frequency injection",
+          "label_en": "Main control functions",
+          "label_th": "ฟังก์ชันควบคุมหลัก"
+        },
+        {
+          "value": "Rotational and stationary auto-tuning, inertia (ASR) tuning",
+          "label_en": "Auto-tuning",
+          "label_th": "Auto-tuning"
+        },
+        {
+          "value": "LCD operator JVOP-180 (standard, up to 13 languages) with copy function; removable terminal block with parameter backup",
+          "label_en": "Interface",
+          "label_th": "อินเทอร์เฟซ"
+        }
+      ]
+    },
+    {
+      "title_en": "I/O and communication",
+      "title_th": "I/O และการสื่อสาร",
+      "rows": [
+        {
+          "value": "8 multi-function digital inputs; 3 analog inputs (-10 to +10 VDC, 0/4 to 20 mA, A3 selectable as PTC input); pulse train input max. 32 kHz",
+          "label_en": "Inputs",
+          "label_th": "อินพุต"
+        },
+        {
+          "value": "2 safe torque off inputs (H1, H2); 1 safety electronic device monitor (EDM)",
+          "label_en": "Safety I/O",
+          "label_th": "I/O ความปลอดภัย"
+        },
+        {
+          "value": "1 fault relay; 3 multi-function relay outputs; pulse train output 0 to 32 kHz; 2 analog outputs (-10 to +10 VDC or 4 to 20 mA)",
+          "label_en": "Outputs",
+          "label_th": "เอาต์พุต"
+        },
+        {
+          "value": "MEMOBUS/Modbus RS-422/485, max. 115.2 kbps",
+          "label_en": "Communication (built in)",
+          "label_th": "การสื่อสาร (ในตัว)"
+        },
+        {
+          "value": "CC-Link (SI-C3), POWERLINK (SI-EL3), EtherNet/IP (SI-EN3, SI-EN3D), Modbus TCP (SI-EM3, SI-EM3D), PROFINET (SI-EP3), EtherCAT (SI-ES3), DeviceNet (SI-N3), PROFIBUS-DP (SI-P3), CANopen (SI-S3), MECHATROLINK-II (SI-T3)",
+          "label_en": "Communication options",
+          "label_th": "การสื่อสาร (เสริม)"
+        },
+        {
+          "value": "PG-B3 (open collector, 50 kHz), PG-X3 (line driver, 300 kHz), PG-F3 (EnDat), PG-RT3 (resolver)",
+          "label_en": "Encoder feedback options",
+          "label_th": "การ์ดเอนโค้ดเดอร์ (เสริม)"
+        },
+        {
+          "value": "AI-A3, AO-A3, DI-A3, DO-A3 I/O cards; PS-U10H 24 V control power supply; LED operator JVOP-182; copy unit JVOP-181; NEMA 1 kit; heatsink outside mounting kit",
+          "label_en": "Options",
+          "label_th": "อุปกรณ์เสริม"
+        },
+        {
+          "value": "DriveWizard Plus, DriveWorksEZ",
+          "label_en": "Software support tools",
+          "label_th": "ซอฟต์แวร์สนับสนุน"
+        }
+      ]
+    },
+    {
+      "title_en": "Protection and environment",
+      "title_th": "การป้องกันและสภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "IP00 (IP20/UL Type 1 with NEMA 1 kit)",
+          "label_en": "Protective design",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "-10 to +50°C (IP00); -10 to +40°C (IP20/UL Type 1)",
+          "label_en": "Ambient operating temperature",
+          "label_th": "อุณหภูมิใช้งาน"
+        },
+        {
+          "value": "-20 to +60°C (short-term during transportation)",
+          "label_en": "Storage temperature",
+          "label_th": "อุณหภูมิเก็บรักษา"
+        },
+        {
+          "value": "95% RH or less, non-condensing",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "Max. 1,000 m (up to 3,000 m with output current and voltage derating)",
+          "label_en": "Altitude",
+          "label_th": "ความสูงจากระดับน้ำทะเล"
+        },
+        {
+          "value": "Class 3CS (chemical gases), Class 3S2 (solid particles)",
+          "label_en": "Environmental conditions",
+          "label_th": "สภาวะแวดล้อม"
+        },
+        {
+          "value": "Safe Torque Off: ISO/EN 13849-1 Cat.3 PLe, IEC/EN 61508 SIL3",
+          "label_en": "Functional safety",
+          "label_th": "ความปลอดภัยเชิงฟังก์ชัน"
+        },
+        {
+          "value": "UL508C, IEC/EN 61800-3, IEC/EN 61800-5-1, CE, RoHS; marine: BV, NK, Lloyd's, DNV-GL, KR, ABS",
+          "label_en": "Certifications",
+          "label_th": "การรับรอง"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Elevators, lifts and escalators",
+      "title_th": "ลิฟต์และบันไดเลื่อน"
+    },
+    {
+      "image": "",
+      "title_en": "Cranes and hoists",
+      "title_th": "เครนและรอก"
+    },
+    {
+      "image": "",
+      "title_en": "Centrifuges, winders and downhill conveyors",
+      "title_th": "เครื่องหมุนเหวี่ยง เครื่องม้วน และสายพานลำเลียงขาลง"
+    },
+    {
+      "image": "",
+      "title_en": "Test benches",
+      "title_th": "แท่นทดสอบ"
+    },
+    {
+      "image": "",
+      "title_en": "Large fans, saws and machine tool spindles",
+      "title_th": "พัดลมขนาดใหญ่ เลื่อย และสปินเดิลเครื่องจักร"
+    },
+    {
+      "image": "",
+      "title_en": "Presses, dryers and vibratory equipment",
+      "title_th": "เครื่องอัด เครื่องอบแห้ง และอุปกรณ์สั่น"
+    },
+    {
+      "image": "",
+      "title_en": "Ships and offshore installations",
+      "title_th": "งานติดตั้งในเรือและนอกชายฝั่ง"
+    }
+  ],
+  "catalog_url": "https://www.yaskawa.eu.com/Global%20Assets/Downloads/Brochures_Catalogues/Inverter_Drives/U1000/YEU_Inv_U1000_EN_v3_web.pdf",
+  "model_prefixes": null,
+  "sources": [
+    {
+      "label": "U1000 Low Harmonics Regenerative Matrix Converter brochure (YEU_INV_U1000_EN v3, 11/2019), Yaskawa Europe, all pages",
+      "url": "https://www.yaskawa.eu.com/Global%20Assets/Downloads/Brochures_Catalogues/Inverter_Drives/U1000/YEU_Inv_U1000_EN_v3_web.pdf"
+    },
+    {
+      "label": "U1000 for Installations on Ships and Offshore flyer (YEU_INV_U1000_Marine_Flyer_EN_v1, 08/2018), Yaskawa Europe",
+      "url": "https://www.yaskawa.eu.com/Global%20Assets/Downloads/Brochures_Catalogues/Inverter_Drives/U1000/YEU_INV_U1000_Marine_Flyer_EN_v1.pdf"
+    },
+    {
+      "label": "Yaskawa Europe U1000 Matrix Converter product page",
+      "url": "https://www.yaskawa.eu.com/ac-drives/ac-drives/regenerative-solutions/u1000"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "family_name": "U1000 Series: Yaskawa Europe brochure title 'U1000 Low Harmonics Regenerative Matrix Converter', model code CIMR-U{region}{voltage}{spec}{current}{enclosure}{coating}{reserved}, product series letter U = U1000. Yaskawa Europe also lists 'U1000 Panel Solution' (separate series page u1000-panel-series_22915) and a UKCA declaration naming 'U1000/U1000L'; neither is covered here. Yaskawa America name 'U1000 Industrial MATRIX Drive' could not be checked (yaskawa.com blocked by a bot challenge). Page content is based on the Yaskawa Europe EN brochure (region code C, CIMR-UC...).",
+    "discontinued": "No legacy or discontinued statement for U1000 found. Yaskawa Europe lists U1000 under AC Drives > Regenerative Solutions (fetched 2026-12-11); its Legacy Drives page lists A1000, J1000, L1000A, L1000V and V1000 but not U1000. is_legacy false. is_new false. Yaskawa America status not checked (site blocked).",
+    "source_files": [
+      {
+        "file": "YEU_Inv_U1000_EN_v3_web.pdf",
+        "revision": "YEU_INV_U1000_EN v3, 11/2019, 5,416,284 bytes",
+        "url": "https://www.yaskawa.eu.com/Global%20Assets/Downloads/Brochures_Catalogues/Inverter_Drives/U1000/YEU_Inv_U1000_EN_v3_web.pdf",
+        "pages_used": "overview and features (matrix technology, regeneration, clean power, eco mode bypass, safety, DriveWizard Plus, DriveWorksEZ), applications list, power ratings 400 V and 200 V, model code, technical specification, dimensions, connection diagrams, options"
+      },
+      {
+        "file": "YEU_INV_U1000_Marine_Flyer_EN_v1.pdf",
+        "revision": "YEU_INV_U1000_Marine_Flyer_EN_v1, 08/2018, 487,412 bytes",
+        "url": "https://www.yaskawa.eu.com/Global%20Assets/Downloads/Brochures_Catalogues/Inverter_Drives/U1000/YEU_INV_U1000_Marine_Flyer_EN_v1.pdf",
+        "pages_used": "highlights list (certifications incl. CE, RoHS), 400 V ND/HD ratings up to 414 A"
+      },
+      {
+        "file": "u1000 product page (HTML)",
+        "revision": "fetched 2026-12-11",
+        "url": "https://www.yaskawa.eu.com/ac-drives/ac-drives/regenerative-solutions/u1000",
+        "pages_used": "category, document list, legacy status"
+      }
+    ],
+    "doc_conflicts": [
+      "Input power factor: brochure and marine flyer print '0.98% or more (During rated operation)'; brochure feature pages say power factor ~0.98 / 0.98. Page uses '0.98 or more' (the '%' read as a typo).",
+      "Environmental class: brochure prints 'Class 3CS (chemical gases)'. Page keeps the brochure text; may be a misprint of 3C2 (IEC 60721-3-3), confirm against technical manual.",
+      "Brochure clean power bullets say '3 wire in, 3 wire in'; read as '3 wires in, 3 wires out' as on other pages of the same brochure.",
+      "Carrier frequency: 400 V table 2 (0180 to 0930) shows '4 kHz (user adjustable up to 6 kHz)' and '3kHz' in the last column; page reads 3 kHz as applying to 930 A only. Scrambled table text, confirm in technical manual.",
+      "Brochure feature text mentions 'safety inputs' rated SIL3/PLe and also 'IEC 62061 (SIL3)' for the TÜV certificate; standard specs list IEC/EN 61508 SIL3. Page uses the standard specs."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (no applications paragraph; list put in application_items)",
+      "highlights[].image / application_items[].image",
+      "model_prefixes (null by instruction; no U1000 products in DB)",
+      "Motor kW/HP ratings (not given in the Europe brochure)",
+      "HD current ratings for 200 V class and for 400 V above 414 A (not in documents read)",
+      "Weight/dimensions not put on page (per-model tables only)",
+      "Technical manual details (not downloaded)"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "Low harmonics regenerative matrix converter: direct AC-to-AC drive with full power regeneration, THDi of 5% or less and a power factor of about 0.98.",
+        "why": "Built from brochure title and intro pages."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from brochure feature pages, ratings and technical specification."
+      },
+      {
+        "field": "highlights",
+        "text": "All 6 titles and bodies",
+        "why": "Condensed from brochure feature pages; titles chosen by editor."
+      },
+      {
+        "field": "key_specs / spec_groups 'Ratings' current ranges",
+        "text": "11 to 930 A; 28 to 248 A",
+        "why": "Smallest and largest ND rated output current from brochure power ratings tables (400 V 0011 to 0930, 200 V 0028 to 0248); 11 A confirmed by marine flyer ND row."
+      },
+      {
+        "field": "key_specs 'Regeneration'",
+        "text": "Full power regeneration, no braking resistor",
+        "why": "Short wording of brochure 'Built-in power regeneration' section."
+      },
+      {
+        "field": "spec_groups 'Ratings' EMC filter",
+        "text": "Built in up to 414 A; external EMC filter on 477 A and above; external LC filter on 720 A and above",
+        "why": "Combined from model code note (E: EMC filter built-in up to 414 A) and dimension table footnotes; built-in filter applies to spec code E models."
+      },
+      {
+        "field": "spec_groups 'Control' Main control functions",
+        "text": "Selected list",
+        "why": "Selected from brochure 'Main control functions' list."
+      },
+      {
+        "field": "spec_groups 'Protection and environment' Protective design",
+        "text": "IP00 (IP20/UL Type 1 with NEMA 1 kit)",
+        "why": "Model code enclosure A = IP00; ambient temperature row mentions IP20/UL Type 1 enclosure and options list NEMA 1 kits."
+      },
+      {
+        "field": "application_items",
+        "text": "7 items",
+        "why": "From brochure 'For a wide range of applications' list and intro (test bench), plus marine flyer; grouping by editor."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "Yaskawa America U1000 brochure / flyer (tried BL.U1000.01, FL.U1000.01, BL.U1000.02, FL.U1000.02, BL.U1000I.01, FL.U1000I.01)",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=BL.U1000.01&cmd=documents&openNewTab=true&documentName=BL.U1000.01.pdf",
+        "reason": "yaskawa.com returned a bot challenge page ('Just a moment...') instead of the PDF; document IDs not confirmed to exist"
+      },
+      {
+        "file": "Yaskawa America U1000 product page",
+        "url": "https://www.yaskawa.com/products/drives/industrial-ac-drives/regenerative-and-low-harmonic-solutions/u1000-industrial-matrix-drive",
+        "reason": "bot challenge page; URL guessed, not confirmed"
+      },
+      {
+        "file": "U1000 Technical Manual (Yaskawa Europe download d5280 / d5279)",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d5280",
+        "reason": "not downloaded in this pass (technical manuals are usually over 10 MB); needed to confirm carrier frequency per model and environment class"
+      }
+    ],
+    "variants": {
+      "model_code_pattern": "CIMR-U{region}{voltage}{spec}{current}{enclosure}{coating}{reserved}. Region: C = Europe (brochure). Voltage: 2 = 3-phase 200 VAC (0028-0248), 4 = 3-phase 400 VAC (0011-0930). Spec: A = standard, E = EMC filter built-in (up to 414 A). Enclosure: A = IP00. Coating: A = standard. Example: CIMR-UC4A0414AAA. Models 0477 and above end in AAB.",
+      "u1000_panel": "U1000 Panel Solution has its own Yaskawa Europe series page; not covered.",
+      "u1000l": "UKCA declaration title names 'U1000/U1000L'; U1000L not described in the documents read.",
+      "prefix_note": "model_prefixes left null by instruction. Candidate would be 'CIMR-U' (check it does not overlap other CIMR- series).",
+      "category_note": "Yaskawa Europe lists U1000 under AC Drives > Regenerative Solutions, next to D1000 and R1000."
+    }
+  }
+}

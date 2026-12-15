@@ -1,0 +1,419 @@
+{
+  "name": "A1000 Series",
+  "slug": "a1000-series",
+  "tagline": "High performance vector control drive for induction and PM motors, with closed loop speed control range of 1:1500, up to 630 kW.",
+  "tagline_th": "อินเวอร์เตอร์ควบคุมแบบเวกเตอร์ประสิทธิภาพสูง ขับได้ทั้งมอเตอร์เหนี่ยวนำและมอเตอร์ PM ช่วงควบคุมความเร็วสูงสุด 1:1500 ในโหมด closed loop พิกัดสูงสุด 630 kW",
+  "description": "A1000 is a high performance vector control AC drive for three-phase 200 V class (0.4 to 110 kW ND), 400 V class (0.4 to 630 kW ND) and 600 V class (0.75 to 185 kW ND) supplies. Each model can be set to a Heavy Duty rating (150% for 60 s) or a Normal Duty rating (120% for 60 s), so a motor one frame larger can be run on variable torque loads such as fans and pumps. The drive controls induction motors and synchronous PM motors with V/f, V/f with PG, open loop and closed loop vector, and open loop, advanced open loop and closed loop vector for PM, with a speed control range of up to 1:1500 and an output frequency of up to 400 Hz. Two Safe Disable inputs with an EDM output (PL d, SIL2) are built in. MEMOBUS/Modbus RS-422/RS-485 is standard, and option cards add EtherNet/IP, Modbus TCP/IP, PROFINET, LonWorks, DeviceNet, PROFIBUS-DP, MECHATROLINK-II/III, BACnet, EtherCAT, CC-Link and CANopen. Application presets, auto-tuning, DriveWizard Industrial and DriveWorksEZ make setup easy.",
+  "description_th": "A1000 คืออินเวอร์เตอร์ควบคุมแบบเวกเตอร์ประสิทธิภาพสูง ใช้กับไฟ 200 V 3 เฟส (0.4 ถึง 110 kW ND) 400 V 3 เฟส (0.4 ถึง 630 kW ND) และ 600 V 3 เฟส (0.75 ถึง 185 kW ND) ทุกรุ่นเลือกพิกัดได้ทั้ง Heavy Duty (150% 60 วินาที) และ Normal Duty (120% 60 วินาที) จึงขับมอเตอร์ที่ใหญ่ขึ้นหนึ่งขนาดได้ในงานโหลดแรงบิดแปรผัน เช่น พัดลมและปั๊ม ควบคุมได้ทั้งมอเตอร์เหนี่ยวนำและมอเตอร์ซิงโครนัส PM ด้วยการควบคุมแบบ V/f, V/f with PG, open loop และ closed loop vector และ open loop, advanced open loop และ closed loop vector สำหรับมอเตอร์ PM ช่วงควบคุมความเร็วสูงสุด 1:1500 และความถี่เอาต์พุตสูงสุด 400 Hz มีอินพุต Safe Disable 2 ช่องพร้อมเอาต์พุต EDM (PL d, SIL2) ในตัว มี MEMOBUS/Modbus RS-422/RS-485 เป็นมาตรฐาน และเพิ่ม EtherNet/IP, Modbus TCP/IP, PROFINET, LonWorks, DeviceNet, PROFIBUS-DP, MECHATROLINK-II/III, BACnet, EtherCAT, CC-Link และ CANopen ได้ด้วยการ์ดเสริม ตั้งค่าง่ายด้วย application preset, auto-tuning, DriveWizard Industrial และ DriveWorksEZ",
+  "key_specs": [
+    {
+      "value": "0.4 to 630 kW (ND)",
+      "label_en": "Rated motor output",
+      "label_th": "พิกัดมอเตอร์"
+    },
+    {
+      "value": "3-phase 200 V / 3-phase 400 V / 3-phase 600 V",
+      "label_en": "Power supply",
+      "label_th": "แหล่งจ่ายไฟ"
+    },
+    {
+      "value": "V/f, V/f with PG, open/closed loop vector, PM vector",
+      "label_en": "Control method",
+      "label_th": "วิธีควบคุม"
+    },
+    {
+      "value": "MEMOBUS/Modbus RS-422/RS-485 (built in); fieldbus option cards",
+      "label_en": "Communications",
+      "label_th": "การสื่อสาร"
+    }
+  ],
+  "highlights": [
+    {
+      "image": "",
+      "title_en": "Induction and PM motor control",
+      "title_th": "ควบคุมได้ทั้งมอเตอร์เหนี่ยวนำและมอเตอร์ PM",
+      "body_en": "A1000 runs induction motors and synchronous PM motors from one drive. Closed loop vector control reaches a speed control range of 1:1500 and 200% starting torque at 0 r/min, and open loop vector control gives 200% at 0.3 Hz. Torque control, zero servo and feed forward control are built in.",
+      "body_th": "A1000 ขับได้ทั้งมอเตอร์เหนี่ยวนำและมอเตอร์ซิงโครนัส PM ด้วยอินเวอร์เตอร์ตัวเดียว การควบคุมแบบ closed loop vector ให้ช่วงควบคุมความเร็ว 1:1500 และแรงบิดเริ่มต้น 200% ที่ 0 r/min ส่วน open loop vector ให้แรงบิด 200% ที่ 0.3 Hz มีฟังก์ชันควบคุมแรงบิด zero servo และ feed forward ในตัว"
+    },
+    {
+      "image": "",
+      "title_en": "Heavy Duty and Normal Duty ratings",
+      "title_th": "เลือกพิกัด Heavy Duty หรือ Normal Duty ได้",
+      "body_en": "Each drive can be set to Heavy Duty (150% for 60 s) for constant torque loads or Normal Duty (120% for 60 s) for variable torque loads, so it can run a motor one frame size larger on fans and pumps.",
+      "body_th": "ตั้งอินเวอร์เตอร์แต่ละตัวเป็นพิกัด Heavy Duty (150% 60 วินาที) สำหรับโหลดแรงบิดคงที่ หรือ Normal Duty (120% 60 วินาที) สำหรับโหลดแรงบิดแปรผันได้ จึงขับมอเตอร์ที่ใหญ่ขึ้นหนึ่งขนาดได้ในงานพัดลมและปั๊ม"
+    },
+    {
+      "image": "",
+      "title_en": "Built-in Safe Disable",
+      "title_th": "มี Safe Disable ในตัว",
+      "body_en": "Two Safe Disable inputs and one EDM safety monitor output meet ISO/EN 13849-1 Cat. 3 PL d and IEC/EN 61508 SIL2, so the drive output can be shut off safely without extra contactors.",
+      "body_th": "มีอินพุต Safe Disable 2 ช่องและเอาต์พุตมอนิเตอร์ความปลอดภัย EDM 1 ช่อง ผ่านมาตรฐาน ISO/EN 13849-1 Cat. 3 PL d และ IEC/EN 61508 SIL2 ตัดเอาต์พุตของอินเวอร์เตอร์ได้อย่างปลอดภัยโดยไม่ต้องใช้คอนแทคเตอร์เพิ่ม"
+    },
+    {
+      "image": "",
+      "title_en": "Network and I/O expansion",
+      "title_th": "ขยายเครือข่ายและ I/O ได้",
+      "body_en": "MEMOBUS/Modbus RS-422/RS-485 up to 115.2 kbps is built in. Option cards add major fieldbus and Ethernet networks, encoder feedback (line driver, HTL, EnDat/HIPERFACE, resolver) and extra analog and digital I/O.",
+      "body_th": "มี MEMOBUS/Modbus RS-422/RS-485 ความเร็วสูงสุด 115.2 kbps ในตัว และเพิ่ม fieldbus และเครือข่าย Ethernet หลัก การป้อนกลับจาก encoder (line driver, HTL, EnDat/HIPERFACE, resolver) และ I/O อนาล็อกและดิจิทัลเพิ่มเติมได้ด้วยการ์ดเสริม"
+    },
+    {
+      "image": "",
+      "title_en": "Easy setup and customization",
+      "title_th": "ตั้งค่าและปรับแต่งได้ง่าย",
+      "body_en": "Application presets set the parameters and I/O for common applications, and auto-tuning sets the motor parameters. The removable terminal block keeps a parameter backup, DriveWizard Industrial manages parameters from a PC, and DriveWorksEZ adds customized functions inside the drive.",
+      "body_th": "application preset ตั้งค่าพารามิเตอร์และ I/O สำหรับงานทั่วไปให้อัตโนมัติ และ auto-tuning ตั้งค่าพารามิเตอร์มอเตอร์ให้ ขั้วต่อแบบถอดได้เก็บสำรองค่าพารามิเตอร์ไว้ DriveWizard Industrial ใช้จัดการพารามิเตอร์จาก PC และ DriveWorksEZ เพิ่มฟังก์ชันเฉพาะงานภายในอินเวอร์เตอร์ได้"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Ratings",
+      "title_th": "พิกัด",
+      "rows": [
+        {
+          "value": "0.4 to 110 kW (ND)",
+          "label_en": "200 V class three-phase",
+          "label_th": "200 V 3 เฟส"
+        },
+        {
+          "value": "0.4 to 630 kW (ND)",
+          "label_en": "400 V class three-phase",
+          "label_th": "400 V 3 เฟส"
+        },
+        {
+          "value": "0.75 to 185 kW (ND)",
+          "label_en": "600 V class three-phase",
+          "label_th": "600 V 3 เฟส"
+        },
+        {
+          "value": "Three-phase 200 to 240 VAC, three-phase 380 to 480 VAC, three-phase 500 to 600 VAC, 50/60 Hz (-15% to +10%, frequency ±5%)",
+          "label_en": "Rated input voltage",
+          "label_th": "แรงดันไฟเข้า"
+        },
+        {
+          "value": "HD 150% 60 s; ND 120% 60 s",
+          "label_en": "Overload capability",
+          "label_th": "พิกัดโหลดเกิน"
+        },
+        {
+          "value": "400 Hz",
+          "label_en": "Max. output frequency",
+          "label_th": "ความถี่เอาต์พุตสูงสุด"
+        },
+        {
+          "value": "Built-in braking transistor (models 2A0004 to 2A0138, 4A0002 to 4A0072, 5A0003 to 5A0052); approx. 125% braking torque with dynamic braking resistor option (10% ED, 10 s)",
+          "label_en": "Braking",
+          "label_th": "การเบรก"
+        }
+      ]
+    },
+    {
+      "title_en": "Control",
+      "title_th": "การควบคุม",
+      "rows": [
+        {
+          "value": "V/f, V/f with PG, open loop vector, closed loop vector, PM open loop vector, PM advanced open loop vector, PM closed loop vector",
+          "label_en": "Control method",
+          "label_th": "วิธีควบคุม"
+        },
+        {
+          "value": "Induction motor, synchronous PM motor",
+          "label_en": "Motor types",
+          "label_th": "ชนิดมอเตอร์"
+        },
+        {
+          "value": "0.01 to 400 Hz",
+          "label_en": "Frequency control range",
+          "label_th": "ช่วงควบคุมความถี่"
+        },
+        {
+          "value": "Digital: 0.01 Hz; analog: 1/2048 of max. frequency (11-bit plus sign)",
+          "label_en": "Frequency setting resolution",
+          "label_th": "ความละเอียดการตั้งความถี่"
+        },
+        {
+          "value": "200%/0.3 Hz (OLV); 200%/0 r/min (CLV, AOLV/PM, CLV/PM); 100%/3 Hz (OLV/PM); 150%/3 Hz (V/f)",
+          "label_en": "Starting torque",
+          "label_th": "แรงบิดเริ่มต้น"
+        },
+        {
+          "value": "1:1500 (CLV, CLV/PM), 1:200 (OLV), 1:100 (AOLV/PM), 1:40 (V/f), 1:20 (OLV/PM)",
+          "label_en": "Speed control range",
+          "label_th": "ช่วงควบคุมความเร็ว"
+        },
+        {
+          "value": "50 Hz (CLV, CLV/PM); 10 Hz (OLV, OLV/PM, AOLV/PM)",
+          "label_en": "Speed response",
+          "label_th": "การตอบสนองความเร็ว"
+        },
+        {
+          "value": "0.0 to 6000.0 s (4 separate settings)",
+          "label_en": "Accel/decel time",
+          "label_th": "เวลาเร่ง/ลดความเร็ว"
+        },
+        {
+          "value": "2 kHz default; user adjustable 1 to 15 kHz (1 to 10 kHz on larger models)",
+          "label_en": "Carrier frequency",
+          "label_th": "ความถี่ carrier"
+        },
+        {
+          "value": "Torque control, droop control, speed/torque control switching, feed forward control, zero servo, momentary power loss ride-thru (KEB), speed search, PID control with sleep function, energy saving, overvoltage suppression, high slip braking, 17-step speed (max.), auto-tuning, online tuning, application presets, DriveWorksEZ",
+          "label_en": "Functions",
+          "label_th": "ฟังก์ชัน"
+        }
+      ]
+    },
+    {
+      "title_en": "I/O and communication",
+      "title_th": "I/O และการสื่อสาร",
+      "rows": [
+        {
+          "value": "8 (S1 to S8, sink/source selectable)",
+          "label_en": "Multi-function digital inputs",
+          "label_th": "อินพุตดิจิทัลอเนกประสงค์"
+        },
+        {
+          "value": "2 (H1, H2) and 1 EDM safety monitor output (DM+, DM-)",
+          "label_en": "Safe disable input",
+          "label_th": "อินพุต safe disable"
+        },
+        {
+          "value": "3 (A1 to A3): -10 to +10 V, 0 to 10 V (20 kΩ), 4 to 20 mA or 0 to 20 mA (250 Ω); A3 also PTC input",
+          "label_en": "Analog inputs",
+          "label_th": "อินพุตอนาล็อก"
+        },
+        {
+          "value": "1 (RP, max. 32 kHz)",
+          "label_en": "Pulse train input",
+          "label_th": "อินพุต pulse train"
+        },
+        {
+          "value": "4 relay outputs (MA/MB/MC fault, M1-M2, M3-M4, M5-M6; 250 VAC/30 VDC, 10 mA to 1 A); 24 VDC for digital inputs (max. 150 mA)",
+          "label_en": "Outputs",
+          "label_th": "เอาต์พุต"
+        },
+        {
+          "value": "Pulse train output (MP, max. 32 kHz), 2 analog outputs (FM, AM: -10 to +10 V, 0 to 10 V or 4 to 20 mA)",
+          "label_en": "Monitor outputs",
+          "label_th": "เอาต์พุตมอนิเตอร์"
+        },
+        {
+          "value": "MEMOBUS/Modbus RS-422/RS-485, max. 115.2 kbps",
+          "label_en": "Communication (built in)",
+          "label_th": "การสื่อสาร (ในตัว)"
+        },
+        {
+          "value": "EtherNet/IP (SI-EN3), Modbus TCP/IP (SI-EM3), PROFINET (SI-EP3), LonWorks (SI-W3), DeviceNet (SI-N3), PROFIBUS-DP (SI-P3), MECHATROLINK-II (SI-T3), MECHATROLINK-III (SI-ET3), BACnet (SI-B3), EtherCAT (SI-ES3), CC-Link (SI-C3), CANopen (SI-S3)",
+          "label_en": "Communication option cards",
+          "label_th": "การ์ดสื่อสารเสริม"
+        },
+        {
+          "value": "Line driver encoder (PG-X3), HTL/open collector encoder (PG-B3), EnDat/HIPERFACE encoder (PG-F3), resolver (PG-RT3)",
+          "label_en": "Encoder option cards",
+          "label_th": "การ์ด encoder เสริม"
+        },
+        {
+          "value": "Analog input (AI-A3), analog monitor (AO-A3), digital input (DI-A3), digital output (DO-A3)",
+          "label_en": "I/O option cards",
+          "label_th": "การ์ด I/O เสริม"
+        },
+        {
+          "value": "DriveWizard Industrial, DriveWorksEZ",
+          "label_en": "PC tool",
+          "label_th": "ซอฟต์แวร์ตั้งค่า"
+        }
+      ]
+    },
+    {
+      "title_en": "Protection and environment",
+      "title_th": "การป้องกันและสภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "IP00/Open Type, IP20/NEMA 1, UL Type 1",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "-10 to 40°C (IP20/NEMA 1, UL Type 1); -10 to 50°C (IP00); -10 to 45°C (finless type)",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "-20 to 60°C (short-term transport)",
+          "label_en": "Storage temperature",
+          "label_th": "อุณหภูมิเก็บรักษา"
+        },
+        {
+          "value": "95% RH or less (no condensation)",
+          "label_en": "Ambient humidity",
+          "label_th": "ความชื้นแวดล้อม"
+        },
+        {
+          "value": "Up to 1000 m without derating; up to 3000 m with derating",
+          "label_en": "Altitude",
+          "label_th": "ความสูงติดตั้ง"
+        },
+        {
+          "value": "10 to 20 Hz: 9.8 m/s² (4A0930, 4A1200: 5.9 m/s²); 20 to 55 Hz: 5.9 m/s² (2A0004 to 2A0211, 4A0002 to 4A0165, 5A0003 to 5A0099), 2.0 m/s² (2A0250 to 2A0415, 4A0208 to 4A1200, 5A0125 to 5A0242)",
+          "label_en": "Vibration",
+          "label_th": "ความสั่นสะเทือน"
+        },
+        {
+          "value": "UL508C, IEC/EN 61800-3, IEC/EN 61800-5-1, ISO/EN 13849-1 Cat. 3 PL d, IEC/EN 61508 SIL2, CSA",
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Water supply pumps",
+      "title_th": "ปั๊มน้ำประปา"
+    },
+    {
+      "image": "",
+      "title_en": "Conveyors",
+      "title_th": "สายพานลำเลียง"
+    },
+    {
+      "image": "",
+      "title_en": "Exhaust and HVAC fans",
+      "title_th": "พัดลมระบายอากาศและพัดลม HVAC"
+    },
+    {
+      "image": "",
+      "title_en": "Air compressors",
+      "title_th": "เครื่องอัดอากาศ"
+    }
+  ],
+  "catalog_url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC71061641&cmd=documents&openNewTab=true&documentName=SIEPC71061641.pdf",
+  "model_prefixes": null,
+  "sources": [
+    {
+      "label": "YASKAWA AC Drive A1000 Technical Manual (SIEP C710616 41H), cover, p.2, 138-140, 173, 500-501, 528-539",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC71061641&cmd=documents&openNewTab=true&documentName=SIEPC71061641.pdf"
+    },
+    {
+      "label": "Yaskawa America A1000 Drive product page",
+      "url": "https://www.yaskawa.com/products/drives/industrial-ac-drives/general-purpose-drives/a1000-drive"
+    },
+    {
+      "label": "Yaskawa Europe product phase out announcement of A1000, V1000, J1000 (24.02.2023)",
+      "url": "https://www.yaskawa.eu.com/ac-drives/product-announcements/a1000_v1000_j1000"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": true,
+  "_report": {
+    "status": "partial",
+    "family_name": "A1000 Series is correct: technical manual title 'YASKAWA AC Drive-A1000 High Performance Vector Control Drive'; Yaskawa America page 'A1000 Drive'; Yaskawa Europe announcement 'AC Drives series A1000'.",
+    "source_files": [
+      {
+        "file": "SIEPC71061641.pdf (A1000 Technical Manual, Americas, type CIMR-AUA)",
+        "revision": "SIEP C710616 41H, 34,159,046 bytes (downloaded without problems despite size)",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC71061641&cmd=documents&openNewTab=true&documentName=SIEPC71061641.pdf",
+        "pages_used": "cover (kW ND ranges per voltage class), 2 (quick reference: one frame larger, PM motor, auto-tuning), 138-140 (Tables 3.7-3.9 control circuit terminals), 173 (A1-06 application presets), 500-501 (Table 8.1 options), 528 (Table A.1 HD/ND), 529-537 (power ratings: input voltage, overload, carrier frequency, max. output frequency), 538-539 (A.3 drive specifications)"
+      },
+      {
+        "file": "a1000-drive (HTML product page, yaskawa.com)",
+        "revision": "fetched 2026-12-10",
+        "url": "https://www.yaskawa.com/products/drives/industrial-ac-drives/general-purpose-drives/a1000-drive",
+        "pages_used": "series name, 3/4 to 1000 HP intro, technical manual link"
+      },
+      {
+        "file": "a1000_v1000_j1000 (HTML announcement, yaskawa.eu.com)",
+        "revision": "24.02.2023, fetched 2026-12-10",
+        "url": "https://www.yaskawa.eu.com/ac-drives/product-announcements/a1000_v1000_j1000",
+        "pages_used": "phase out / discontinued dates and replacement by GA700 and GA500"
+      }
+    ],
+    "discontinued": "Yaskawa Europe announcement (24.02.2023): A1000 (CIMR-ACxxxxxxxxx-xxxx) phased out from 1 March 2023 and discontinued from 1 March 2024; no new orders from March 2024; replaced by GA700 and GA500. is_legacy set true. Note: Yaskawa America still lists 'A1000 Drive' under General Purpose Drives (no discontinuation notice there).",
+    "doc_conflicts": [
+      "Lifecycle: Yaskawa Europe says discontinued (March 2024); Yaskawa America product page still lists A1000 as a current General Purpose Drive. EU announcement used for is_legacy.",
+      "Data are from the Americas technical manual (CIMR-AUA, includes 600 V class). European models are CIMR-AC (EU announcement); European brochure/manual not found, so 600 V class availability in Europe not checked.",
+      "Yaskawa Europe product page URL (yaskawa.eu.com/_/productdetail/product/a1000-series_440) returned 500; not used.",
+      "Table 8.1 (p.500-501) prints option names and model numbers misaligned in the PDF text; card-to-network mapping taken from the order of the description column (SI-W3 LonWorks, SI-B3 BACnet)."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th (no applications paragraph; application presets put in application_items)",
+      "highlights[].image / application_items[].image",
+      "model_prefixes (null by instruction; no A1000 products in DB)",
+      "HD kW ranges per voltage class (manual gives kW only for ND on cover; ratings tables are in HP)",
+      "Weight/dimensions and per-model current not put on page"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "High performance vector control drive for induction and PM motors, with closed loop speed control range of 1:1500, up to 630 kW.",
+        "why": "Built from manual cover, p.2 and p.538 spec table."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from manual cover, p.2, 138-140, 500-501, 528-539."
+      },
+      {
+        "field": "highlights",
+        "text": "All 5 titles and bodies",
+        "why": "Condensed from manual p.2, 138-140, 173, 500-501, 528, 538-539; titles chosen by editor. 'without extra contactors' is editor wording for the Safe Disable function."
+      },
+      {
+        "field": "key_specs 'Rated motor output'",
+        "text": "0.4 to 630 kW (ND)",
+        "why": "Combined smallest and largest ND kW of all voltage classes on manual cover."
+      },
+      {
+        "field": "spec_groups 'Ratings' Rated input voltage",
+        "text": "Combined wording for 3 voltage classes",
+        "why": "Combined from power ratings tables p.529-537; DC input ranges omitted."
+      },
+      {
+        "field": "spec_groups 'Control' Carrier frequency",
+        "text": "2 kHz default; user adjustable 1 to 15 kHz (1 to 10 kHz on larger models)",
+        "why": "Combined Table A.1 p.528 and power ratings tables p.529-537; 'larger models' summarizes per-model columns."
+      },
+      {
+        "field": "spec_groups 'Control' Functions",
+        "text": "Torque control, droop control, ...",
+        "why": "Selected by editor from p.538 main control functions."
+      },
+      {
+        "field": "spec_groups 'I/O and communication' Outputs / Monitor outputs / Analog inputs",
+        "text": "Relay outputs, monitor outputs",
+        "why": "Combined from Tables 3.7/3.8 p.138-140."
+      },
+      {
+        "field": "spec_groups 'I/O and communication' Communication / Encoder / I/O option cards",
+        "text": "Lists with model codes",
+        "why": "From Table 8.1 p.500-501 (columns misaligned in text extraction, mapping by order)."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles",
+        "why": "Grouping chosen by editor, mirrors GA700 Series file. Added rows 'Motor types', 'Speed response', 'I/O option cards'."
+      },
+      {
+        "field": "application_items",
+        "text": "Water supply pumps, Conveyors, Exhaust and HVAC fans, Air compressors",
+        "why": "Taken from manual p.173 A1-06 application preset list (exhaust fan and HVAC fan merged); Thai titles by editor."
+      },
+      {
+        "field": "symbols lost in PDF text extraction",
+        "text": "°, ±, Ω, ²",
+        "why": "pdftotext output these as replacement characters or dropped them; restored by editor."
+      }
+    ],
+    "needs_manual_download": [],
+    "missing": [
+      "A1000 brochure/catalog from a Yaskawa domain not found (Yaskawa Europe product page returns 500; download center is script-driven). Brochure-level features and application text not used."
+    ],
+    "variants": {
+      "model_code_pattern": "CIMR-A{region}{voltage}A{current code}... Region: U = Americas (manual), C = Europe (EU announcement). Voltage: 2 = 3-phase 200 V (2A0004-2A0415), 4 = 3-phase 400 V (4A0002-4A1200), 5 = 3-phase 600 V (5A0003-5A0242).",
+      "prefix_note": "model_prefixes left null by instruction. A candidate prefix would be 'CIMR-A' (check against other CIMR- series before setting).",
+      "other_prefixes_used_in_system": "Option cards SI-xx3, PG-X3/PG-B3/PG-F3/PG-RT3, AI-A3/AO-A3/DI-A3/DO-A3; not part of this series."
+    }
+  }
+}
