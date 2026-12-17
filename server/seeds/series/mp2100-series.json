@@ -6,26 +6,10 @@
   "description": "The MP2100 is a machine controller of the MP2000 series with complete sequence control and motion control integrated into a half-size PCI board. Installed in a personal computer, it communicates at high speed with servo drives over MECHATROLINK-I or MECHATROLINK-II, controlling up to 21 stations including up to 16 servo axes, and has 5 digital inputs and 4 digital outputs on board. Up to four boards can be installed in one host computer. A library of 50 motion API functions for languages such as C is provided for host computer applications, and the self-configuration function detects connected MECHATROLINK-II devices and sets the required parameters automatically. The MP2101 is a high-speed version of the MP2100.",
   "description_th": "MP2100 คือ Machine Controller ในตระกูล MP2000 ที่รวม sequence control และ motion control ไว้บนบอร์ด PCI ขนาด half-size ติดตั้งในคอมพิวเตอร์แล้วสื่อสารกับเซอร์โวไดรฟ์ความเร็วสูงผ่าน MECHATROLINK-I หรือ MECHATROLINK-II ควบคุมได้สูงสุด 21 สถานี รวมแกนเซอร์โวสูงสุด 16 แกน มีอินพุตดิจิทัล 5 จุด และเอาต์พุตดิจิทัล 4 จุด บนบอร์ด ติดตั้งได้สูงสุด 4 บอร์ดต่อคอมพิวเตอร์หนึ่งเครื่อง มีไลบรารี motion API 50 ฟังก์ชันสำหรับภาษาอย่าง C เพื่อเขียนโปรแกรมบนคอมพิวเตอร์ และฟังก์ชัน self-configuration ตรวจหาอุปกรณ์ MECHATROLINK-II ที่ต่ออยู่และตั้งค่าพารามิเตอร์ให้อัตโนมัติ รุ่น MP2101 คือรุ่นความเร็วสูงของ MP2100",
   "key_specs": [
-    {
-      "value": "16 axes",
-      "label_en": "Max. servo axes per board",
-      "label_th": "จำนวนแกนเซอร์โวสูงสุดต่อบอร์ด"
-    },
-    {
-      "value": "21 stations",
-      "label_en": "Max. MECHATROLINK stations per board",
-      "label_th": "จำนวนสถานี MECHATROLINK สูงสุดต่อบอร์ด"
-    },
-    {
-      "value": "4 boards",
-      "label_en": "Max. boards per host computer",
-      "label_th": "จำนวนบอร์ดสูงสุดต่อคอมพิวเตอร์"
-    },
-    {
-      "value": "PCI half-size",
-      "label_en": "Board format",
-      "label_th": "รูปแบบบอร์ด"
-    }
+    { "value": "16 axes", "label_en": "Servo axes", "label_th": "แกนเซอร์โว", "note_en": "Max., per board", "note_th": "สูงสุด ต่อบอร์ด" },
+    { "value": "21 stations", "label_en": "MECHATROLINK stations", "label_th": "สถานี MECHATROLINK", "note_en": "Max., per board", "note_th": "สูงสุด ต่อบอร์ด" },
+    { "value": "4 boards", "label_en": "Max. boards", "label_th": "จำนวนบอร์ดสูงสุด", "note_en": "Per host computer", "note_th": "ต่อคอมพิวเตอร์โฮสต์" },
+    { "value": "PCI", "label_en": "Board format", "label_th": "รูปแบบบอร์ด", "note_en": "Half-size", "note_th": "Half-size" }
   ],
   "highlights": [
     {

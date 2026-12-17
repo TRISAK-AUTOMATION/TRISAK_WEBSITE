@@ -6,26 +6,10 @@
   "description": "ZFX is a vision sensor whose controller has a built-in 3.5\" TFT color LCD touch screen. Interactive menus guide setup in three steps (select inspection tools, choose inspection regions, set inspection parameters), and the AUTO function sets lighting, color filter and other parameters automatically, so no PC is needed for setup, maintenance or operation. ZFX-C10/C15 controllers connect one camera and ZFX-C20/C25 controllers connect two; -CD models add barcode and 2D code reading. Cameras with built-in lighting cover detection ranges from 5 × 4.9 mm to 150 × 148 mm, in monochrome or color, and C-mount cameras take any lens. Ethernet, USB, RS-232C/RS-422 and parallel I/O are provided for integration into the production line.",
   "description_th": "ZFX คือเซนเซอร์วิชันที่คอนโทรลเลอร์มีจอ LCD สี TFT ขนาด 3.5 นิ้ว ระบบสัมผัสในตัว เมนูแบบโต้ตอบช่วยนำทางการตั้งค่า 3 ขั้นตอน (เลือกเครื่องมือตรวจสอบ เลือกพื้นที่ตรวจสอบ และตั้งพารามิเตอร์) และฟังก์ชัน AUTO ตั้งค่าแสง ฟิลเตอร์สี และพารามิเตอร์อื่นให้อัตโนมัติ จึงไม่ต้องต่อ PC เพื่อตั้งค่า บำรุงรักษา หรือใช้งาน คอนโทรลเลอร์ ZFX-C10/C15 ต่อกล้องได้ 1 ตัว และ ZFX-C20/C25 ต่อได้ 2 ตัว รุ่น -CD อ่านบาร์โค้ดและโค้ด 2 มิติได้ด้วย กล้องแบบมีไฟส่องสว่างในตัวครอบคลุมพื้นที่ตรวจจับตั้งแต่ 5 × 4.9 mm ถึง 150 × 148 mm มีทั้งแบบขาวดำและแบบสี ส่วนกล้อง C-mount ใส่เลนส์ได้ตามต้องการ มี Ethernet, USB, RS-232C/RS-422 และ I/O แบบขนาน สำหรับเชื่อมต่อกับสายการผลิต",
   "key_specs": [
-    {
-      "value": "3.5\" TFT color LCD (320 × 240 pixels), touch panel",
-      "label_en": "Built-in monitor",
-      "label_th": "จอแสดงผลในตัว"
-    },
-    {
-      "value": "1 (ZFX-C10/C15) / 2 (ZFX-C20/C25)",
-      "label_en": "Connected cameras",
-      "label_th": "จำนวนกล้องที่ต่อได้"
-    },
-    {
-      "value": "32 (ZFX-C10/C15) / 128 (ZFX-C20/C25) items per bank",
-      "label_en": "Inspection items",
-      "label_th": "จำนวนรายการตรวจสอบ"
-    },
-    {
-      "value": "Barcode and 2D code (-CD models)",
-      "label_en": "Code reading",
-      "label_th": "การอ่านโค้ด"
-    }
+    { "value": "3.5-inch", "label_en": "Built-in monitor", "label_th": "จอแสดงผลในตัว", "note_en": "TFT color LCD 320 × 240, touch panel", "note_th": "LCD สี TFT 320 × 240 แบบทัชสกรีน" },
+    { "value": "Up to 2", "label_en": "Connected cameras", "label_th": "จำนวนกล้องที่ต่อได้", "note_en": "ZFX-C20/C25; 1 on ZFX-C10/C15", "note_th": "ZFX-C20/C25; ZFX-C10/C15 ต่อได้ 1" },
+    { "value": "128 items", "label_en": "Items per bank", "label_th": "รายการตรวจต่อแบงก์", "note_en": "ZFX-C20/C25; 32 on ZFX-C10/C15", "note_th": "ZFX-C20/C25; ZFX-C10/C15 ได้ 32" },
+    { "value": "Barcode / 2D", "label_en": "Code reading", "label_th": "การอ่านโค้ด", "note_en": "-CD models", "note_th": "รุ่น -CD" }
   ],
   "highlights": [
     {

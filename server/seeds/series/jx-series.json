@@ -6,26 +6,10 @@
   "description": "JX (3G3JX) is a compact V/f controlled inverter with ratings up to 7.5 kW: 200 V class single-phase 0.2 to 2.2 kW, 200 V class three-phase 0.2 to 7.5 kW and 400 V class three-phase 0.4 to 7.5 kW. The EMC filter is built in (EN61800-3 cat. C1 on single-phase, cat. C2 on three-phase models) and RS485 Modbus is built into the RJ45 port on the front, so inverters can be added to a network without option boards. PID control, automatic energy saving, emergency shut-off, second motor setting, micro-surge voltage suppression and PTC thermistor input are standard, and units can be mounted side by side. Parameters are set with the CX-Drive PC tool.",
   "description_th": "JX (3G3JX) คืออินเวอร์เตอร์ขนาดกะทัดรัดแบบควบคุม V/f พิกัดสูงสุด 7.5 kW มีรุ่น 200 V 1 เฟส 0.2 ถึง 2.2 kW, 200 V 3 เฟส 0.2 ถึง 7.5 kW และ 400 V 3 เฟส 0.4 ถึง 7.5 kW มี EMC filter ในตัว (EN61800-3 cat. C1 สำหรับรุ่น 1 เฟส และ cat. C2 สำหรับรุ่น 3 เฟส) และมี RS485 Modbus ในตัวผ่านพอร์ต RJ45 ด้านหน้า จึงต่อเข้าเครือข่ายได้โดยไม่ต้องใช้บอร์ดเสริม มีฟังก์ชัน PID, Automatic energy saving, Emergency shut-off, ตั้งค่ามอเตอร์ตัวที่ 2, ลด micro-surge voltage และอินพุต PTC thermistor เป็นมาตรฐาน ติดตั้งแบบ side-by-side ได้ และตั้งค่าพารามิเตอร์ด้วยซอฟต์แวร์ CX-Drive",
   "key_specs": [
-    {
-      "value": "0.2 to 7.5 kW",
-      "label_en": "Rated motor output",
-      "label_th": "พิกัดมอเตอร์"
-    },
-    {
-      "value": "1-phase 200 V / 3-phase 200 V / 3-phase 400 V",
-      "label_en": "Power supply",
-      "label_th": "แหล่งจ่ายไฟ"
-    },
-    {
-      "value": "V/f",
-      "label_en": "Control method",
-      "label_th": "วิธีควบคุม"
-    },
-    {
-      "value": "RS485 Modbus (built in)",
-      "label_en": "Communications",
-      "label_th": "การสื่อสาร"
-    }
+    { "value": "0.2–7.5 kW", "label_en": "Rated motor output", "label_th": "พิกัดมอเตอร์", "note_en": "", "note_th": "" },
+    { "value": "200 / 400 V", "label_en": "Power supply", "label_th": "แหล่งจ่ายไฟ", "note_en": "1-phase 200 V · 3-phase 200/400 V", "note_th": "1 เฟส 200 V · 3 เฟส 200/400 V" },
+    { "value": "V/f", "label_en": "Control method", "label_th": "วิธีควบคุม", "note_en": "", "note_th": "" },
+    { "value": "RS485 Modbus", "label_en": "Communications", "label_th": "การสื่อสาร", "note_en": "Built in", "note_th": "Built in" }
   ],
   "highlights": [
     {

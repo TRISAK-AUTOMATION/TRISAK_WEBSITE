@@ -6,26 +6,10 @@
   "description": "V680S is a high-frequency RFID system that conforms to ISO/IEC 18000-3 (15693) operating at 13.56 MHz. Each reader/writer combines antenna, amplifier and controller in one unit and comes with EtherNet/IP, PROFINET or Modbus TCP as a standard feature, so it connects to the host with one cable. Reader/writers are available in 50 × 50 × 30 mm, 75 × 75 × 40 mm and 120 × 120 × 40 mm sizes. A web browser can be used for setting, monitoring and communications with RF Tags, and LED indicators show the communications status. The system works with V680S-series RF Tags (2K or 8K bytes, FRAM, IP68 and IPX9K) and V680-series 1K-byte RF Tags.",
   "description_th": "V680S คือระบบ RFID ความถี่สูงที่เป็นไปตามมาตรฐาน ISO/IEC 18000-3 (15693) ทำงานที่ความถี่ 13.56 MHz เครื่องอ่าน/เขียนแต่ละตัวรวมเสาอากาศ ชุดขยายสัญญาณ และคอนโทรลเลอร์ไว้ในตัวเดียว และมี EtherNet/IP, PROFINET หรือ Modbus TCP มาให้เป็นมาตรฐาน จึงต่อกับโฮสต์ได้ด้วยสายเส้นเดียว มีขนาดให้เลือก 50 × 50 × 30 mm, 75 × 75 × 40 mm และ 120 × 120 × 40 mm ตั้งค่า ตรวจสอบ และสื่อสารกับ RF Tag ผ่านเว็บเบราว์เซอร์ได้ และมีไฟ LED แสดงสถานะการสื่อสาร ใช้งานร่วมกับ RF Tag ซีรีส์ V680S (2K หรือ 8K ไบต์, หน่วยความจำ FRAM, IP68 และ IPX9K) และ RF Tag ซีรีส์ V680 ขนาด 1K ไบต์ได้",
   "key_specs": [
-    {
-      "value": "13.56 MHz",
-      "label_en": "Frequency",
-      "label_th": "ความถี่"
-    },
-    {
-      "value": "ISO/IEC 18000-3 (15693)",
-      "label_en": "RFID standard",
-      "label_th": "มาตรฐาน RFID"
-    },
-    {
-      "value": "EtherNet/IP, PROFINET, Modbus TCP",
-      "label_en": "Host communications protocol",
-      "label_th": "โปรโตคอลสื่อสารกับโฮสต์"
-    },
-    {
-      "value": "24 VDC (-15% to +10%)",
-      "label_en": "Power supply voltage (reader/writer)",
-      "label_th": "แรงดันไฟเลี้ยง (เครื่องอ่าน/เขียน)"
-    }
+    { "value": "13.56 MHz", "label_en": "Frequency", "label_th": "ความถี่", "note_en": "", "note_th": "" },
+    { "value": "18000-3", "label_en": "RFID standard", "label_th": "มาตรฐาน RFID", "note_en": "ISO/IEC 18000-3 (15693)", "note_th": "ISO/IEC 18000-3 (15693)" },
+    { "value": "EtherNet/IP", "label_en": "Host protocol", "label_th": "โปรโตคอลกับโฮสต์", "note_en": "Also PROFINET, Modbus TCP", "note_th": "รวม PROFINET, Modbus TCP" },
+    { "value": "24 VDC", "label_en": "Power supply voltage", "label_th": "แรงดันไฟเลี้ยง", "note_en": "-15% to +10%; reader/writer", "note_th": "-15% to +10%; เครื่องอ่าน/เขียน" }
   ],
   "highlights": [
     {

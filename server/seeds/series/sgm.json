@@ -6,31 +6,10 @@
   "description": "SGM is the model prefix of Yaskawa AC servo motors. The current rotary lines are Σ-X (SGMXA, SGMXJ, SGMXP, SGMXG) with a 26-bit encoder and Σ-7 (SGM7A, SGM7J, SGM7P, SGM7G) with a 24-bit encoder. SGMXA/SGM7A are low inertia, high speed motors from 50 W to 7 kW; SGMXJ/SGM7J are medium inertia motors from 50 W to 750 W; SGMXP/SGM7P are medium inertia flat motors from 100 W to 1.5 kW; SGMXG/SGM7G are medium inertia, low speed, high torque motors at 1500 min-1 from 300 W to 15 kW. The direct drive motors SGM7D (iron core, outer rotor, large bore, rated 1.3 to 240 Nm) and SGMCS (rated 2 to 200 Nm) drive loads without a gearbox. Older Σ-V motors such as SGMJV are legacy products: still available, but not intended for new applications.",
   "description_th": "SGM คือรหัสนำหน้ารุ่นของเซอร์โวมอเตอร์ AC ของ Yaskawa มอเตอร์แบบหมุนรุ่นปัจจุบันคือ Σ-X (SGMXA, SGMXJ, SGMXP, SGMXG) ที่ใช้ encoder 26 บิต และ Σ-7 (SGM7A, SGM7J, SGM7P, SGM7G) ที่ใช้ encoder 24 บิต SGMXA/SGM7A เป็นมอเตอร์ low inertia ความเร็วสูง 50 W ถึง 7 kW, SGMXJ/SGM7J เป็นมอเตอร์ medium inertia 50 W ถึง 750 W, SGMXP/SGM7P เป็นมอเตอร์ medium inertia แบบแบน 100 W ถึง 1.5 kW และ SGMXG/SGM7G เป็นมอเตอร์ medium inertia ความเร็วต่ำ แรงบิดสูง ที่ 1500 min-1 ตั้งแต่ 300 W ถึง 15 kW ส่วนมอเตอร์ direct drive รุ่น SGM7D (แบบมีแกนเหล็ก โรเตอร์ด้านนอก รูกลางใหญ่ แรงบิดพิกัด 1.3 ถึง 240 Nm) และ SGMCS (แรงบิดพิกัด 2 ถึง 200 Nm) ขับโหลดได้โดยไม่ต้องใช้เกียร์ มอเตอร์ Σ-V รุ่นเก่า เช่น SGMJV เป็นสินค้า legacy ยังสั่งซื้อได้ แต่ไม่แนะนำสำหรับงานใหม่",
   "key_specs": [
-    {
-      "value": "50 W to 7 kW",
-      "label_en": "Rated output, Σ-X SGMXA (low inertia)",
-      "label_th": "กำลังพิกัด Σ-X SGMXA (low inertia)"
-    },
-    {
-      "value": "50 W to 750 W",
-      "label_en": "Rated output, Σ-X SGMXJ (medium inertia)",
-      "label_th": "กำลังพิกัด Σ-X SGMXJ (medium inertia)"
-    },
-    {
-      "value": "300 W to 15 kW",
-      "label_en": "Rated output, Σ-X SGMXG (1500 min-1)",
-      "label_th": "กำลังพิกัด Σ-X SGMXG (1500 min-1)"
-    },
-    {
-      "value": "26-bit / 24-bit",
-      "label_en": "Encoder resolution, Σ-X / Σ-7",
-      "label_th": "ความละเอียด encoder Σ-X / Σ-7"
-    },
-    {
-      "value": "1.3 to 240 Nm",
-      "label_en": "Rated torque, SGM7D direct drive",
-      "label_th": "แรงบิดพิกัด SGM7D direct drive"
-    }
+    { "value": "50 W–7 kW", "label_en": "Low-inertia output", "label_th": "กำลังพิกัด low inertia", "note_en": "Σ-X SGMXA, 3000 min-1", "note_th": "Σ-X SGMXA, 3000 min-1" },
+    { "value": "300 W–15 kW", "label_en": "Medium-inertia output", "label_th": "กำลังพิกัด medium inertia", "note_en": "Σ-X SGMXG, 1500 min-1", "note_th": "Σ-X SGMXG, 1500 min-1" },
+    { "value": "26-bit", "label_en": "Encoder resolution", "label_th": "ความละเอียด encoder", "note_en": "Σ-X · Σ-7: 24-bit", "note_th": "Σ-X · Σ-7: 24-bit" },
+    { "value": "1.3–240 Nm", "label_en": "Direct drive torque", "label_th": "แรงบิด direct drive", "note_en": "Rated, SGM7D", "note_th": "พิกัด, SGM7D" }
   ],
   "highlights": [
     {

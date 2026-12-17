@@ -6,26 +6,10 @@
   "description": "V1000 is a compact general-purpose AC drive for single-phase 200 V class (0.1 to 3.7 kW), three-phase 200 V class (0.1 to 18.5 kW) and three-phase 400 V class (0.2 to 18.5 kW) supplies. Each model has a Heavy Duty rating (150% for 60 s) and a Normal Duty rating (120% for 60 s) for fans, pumps and blowers. It offers open loop vector control (current vector), V/f control and PM open loop vector control for SPM and IPM motors, with 200% starting torque at 0.5 Hz. A two-channel Safe Torque Off input (SIL2, PL d) is built in, and DriveWorksEZ adds PLC-like functions inside the drive. MEMOBUS/Modbus (RS-485/RS-422) is standard, and option cards add PROFIBUS-DP, DeviceNet, CC-Link, CANopen, CompoNet, EtherNet/IP, Modbus TCP/IP, PROFINET, EtherCAT and MECHATROLINK-II/III. Yaskawa lists V1000 as a legacy product replaced by the GA500.",
   "description_th": "V1000 คืออินเวอร์เตอร์อเนกประสงค์ขนาดกะทัดรัด สำหรับไฟ 200 V 1 เฟส (0.1 ถึง 3.7 kW) 200 V 3 เฟส (0.1 ถึง 18.5 kW) และ 400 V 3 เฟส (0.2 ถึง 18.5 kW) ทุกรุ่นมีพิกัด Heavy Duty (150% 60 วินาที) และพิกัด Normal Duty (120% 60 วินาที) สำหรับงานพัดลม ปั๊ม และโบลเวอร์ ควบคุมได้แบบ open loop vector (current vector), V/f และ PM open loop vector สำหรับมอเตอร์ SPM และ IPM ให้แรงบิดเริ่มต้น 200% ที่ 0.5 Hz มีอินพุต Safe Torque Off แบบ 2 ช่อง (SIL2, PL d) ในตัว และใช้ DriveWorksEZ เพิ่มฟังก์ชันแบบ PLC ในอินเวอร์เตอร์ได้ มี MEMOBUS/Modbus (RS-485/RS-422) เป็นมาตรฐาน และเพิ่ม PROFIBUS-DP, DeviceNet, CC-Link, CANopen, CompoNet, EtherNet/IP, Modbus TCP/IP, PROFINET, EtherCAT และ MECHATROLINK-II/III ได้ด้วยการ์ดเสริม ปัจจุบัน Yaskawa จัด V1000 เป็นสินค้ารุ่นเก่า (legacy) และใช้ GA500 แทน",
   "key_specs": [
-    {
-      "value": "0.1 to 18.5 kW",
-      "label_en": "Rated motor output",
-      "label_th": "พิกัดมอเตอร์"
-    },
-    {
-      "value": "1-phase 200 V / 3-phase 200 V / 3-phase 400 V",
-      "label_en": "Power supply",
-      "label_th": "แหล่งจ่ายไฟ"
-    },
-    {
-      "value": "Open loop vector (current vector), V/f, PM open loop vector",
-      "label_en": "Control method",
-      "label_th": "วิธีควบคุม"
-    },
-    {
-      "value": "MEMOBUS/Modbus RS-485/RS-422 (built in); fieldbus option cards",
-      "label_en": "Communications",
-      "label_th": "การสื่อสาร"
-    }
+    { "value": "0.1–18.5 kW", "label_en": "Rated motor output", "label_th": "พิกัดมอเตอร์", "note_en": "", "note_th": "" },
+    { "value": "200 / 400 V", "label_en": "Power supply", "label_th": "แหล่งจ่ายไฟ", "note_en": "1-phase 200 V · 3-phase 200/400 V", "note_th": "1 เฟส 200 V · 3 เฟส 200/400 V" },
+    { "value": "1:100", "label_en": "Speed control range", "label_th": "ช่วงควบคุมความเร็ว", "note_en": "Open loop vector", "note_th": "Open loop vector" },
+    { "value": "RS-422/485", "label_en": "Built-in comms", "label_th": "การสื่อสารในตัว", "note_en": "MEMOBUS/Modbus · fieldbus options", "note_th": "MEMOBUS/Modbus · การ์ดฟิลด์บัสเสริม" }
   ],
   "highlights": [
     {

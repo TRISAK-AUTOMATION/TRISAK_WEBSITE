@@ -6,26 +6,10 @@
   "description": "R1000 is a power regenerative unit and an alternative to dynamic braking with braking resistors. It takes the DC voltage from the drive DC bus during regeneration and returns the excess braking energy to the power supply as a three-phase AC waveform, so other loads on the same grid can use it instead of it being wasted as heat. It is available for three-phase 200 V class (200 to 240 VAC, 3.5 to 105 kW) and three-phase 400 V class (380 to 480 VAC, 3.5 to 300 kW) supplies. R1000 is selected by braking power, so it can be smaller than the drive it serves, and it works with any conventional drive with full access to the DC bus, including single drives and systems with an interconnected DC bus. Ratings are 150% braking torque for 30 s, 100% for 30 s at 25% ED and 80% continuous, with an input power factor of 0.9 min. at rated load. Each system uses the R1000 unit with a current suppression reactor, a power coordinating reactor and input fuses.",
   "description_th": "R1000 คือชุดคืนพลังงาน (power regenerative unit) ใช้แทนการเบรกแบบ dynamic braking ที่ต้องใช้ตัวต้านทานเบรก ขณะมอเตอร์อยู่ในสภาวะคืนพลังงาน R1000 จะรับแรงดัน DC จากบัส DC ของอินเวอร์เตอร์ แล้วแปลงพลังงานเบรกส่วนเกินเป็นไฟ AC 3 เฟสส่งกลับสู่แหล่งจ่ายไฟ ให้โหลดอื่นในระบบไฟเดียวกันนำไปใช้แทนที่จะสูญเสียเป็นความร้อน มีให้เลือกสำหรับไฟ 200 V 3 เฟส (200 ถึง 240 VAC, 3.5 ถึง 105 kW) และ 400 V 3 เฟส (380 ถึง 480 VAC, 3.5 ถึง 300 kW) เลือกขนาดตามกำลังเบรก จึงเล็กกว่าอินเวอร์เตอร์ที่ใช้งานร่วมได้ และใช้ได้กับอินเวอร์เตอร์ทั่วไปที่เข้าถึงบัส DC ได้เต็มที่ ทั้งแบบตัวเดียวและระบบที่ต่อบัส DC ร่วมกัน พิกัดแรงบิดเบรก 150% 30 วินาที, 100% 30 วินาทีที่ 25% ED และ 80% ต่อเนื่อง ค่า power factor ด้านเข้าอย่างน้อย 0.9 ที่โหลดพิกัด ระบบแต่ละชุดประกอบด้วยตัว R1000, current suppression reactor, power coordinating reactor และฟิวส์ด้านเข้า",
   "key_specs": [
-    {
-      "value": "3.5 to 300 kW (regenerative capacity)",
-      "label_en": "Capacity",
-      "label_th": "พิกัดกำลังคืนพลังงาน"
-    },
-    {
-      "value": "3-phase 200 to 240 VAC / 3-phase 380 to 480 VAC, 50/60 Hz",
-      "label_en": "Power supply",
-      "label_th": "แหล่งจ่ายไฟ"
-    },
-    {
-      "value": "150% for 30 s; 100% for 30 s at 25% ED; 80% continuous",
-      "label_en": "Regenerative torque",
-      "label_th": "แรงบิดเบรกคืนพลังงาน"
-    },
-    {
-      "value": "0.9 min. (at rated load)",
-      "label_en": "Input power factor",
-      "label_th": "Power factor ด้านเข้า"
-    }
+    { "value": "3.5–300 kW", "label_en": "Capacity", "label_th": "พิกัดกำลังคืนพลังงาน", "note_en": "Regenerative capacity", "note_th": "Regenerative capacity" },
+    { "value": "200 / 400 V", "label_en": "Power supply", "label_th": "แหล่งจ่ายไฟ", "note_en": "3-phase 200–240 / 380–480 VAC, 50/60 Hz", "note_th": "3 เฟส 200–240 / 380–480 VAC, 50/60 Hz" },
+    { "value": "150% 30 s", "label_en": "Regenerative torque", "label_th": "แรงบิดเบรกคืนพลังงาน", "note_en": "80% continuous", "note_th": "80% ต่อเนื่อง" },
+    { "value": "0.9 min.", "label_en": "Input power factor", "label_th": "Power factor ด้านเข้า", "note_en": "At rated load", "note_th": "At rated load" }
   ],
   "highlights": [
     {

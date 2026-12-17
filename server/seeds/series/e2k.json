@@ -6,26 +6,10 @@
   "description": "E2K-C is a long-distance capacitive proximity sensor with adjustable sensitivity that detects both conductors and dielectrics. Standard Models sense up to 25 mm (adjustable 3 to 25 mm) and Noise-resistant Models up to 20 mm (adjustable 3 to 20 mm) for environments with strong noise. DC 3-wire and AC/DC 2-wire models carry CE marking.",
   "description_th": "E2K-C คือเซนเซอร์พร็อกซิมิตีแบบคาปาซิทีฟระยะตรวจจับไกลที่ปรับความไวได้ ตรวจจับได้ทั้งวัตถุที่เป็นตัวนำและไดอิเล็กทริก รุ่นมาตรฐานตรวจจับได้ถึง 25 mm (ปรับได้ 3 ถึง 25 mm) และรุ่นทนสัญญาณรบกวนตรวจจับได้ถึง 20 mm (ปรับได้ 3 ถึง 20 mm) สำหรับพื้นที่ที่มีสัญญาณรบกวนสูง รุ่น DC 3 สายและ AC/DC 2 สายได้รับเครื่องหมาย CE",
   "key_specs": [
-    {
-      "value": "25 mm",
-      "label_en": "Sensing distance (Standard Models, adjustable 3 to 25 mm)",
-      "label_th": "ระยะตรวจจับ (รุ่นมาตรฐาน ปรับได้ 3 ถึง 25 mm)"
-    },
-    {
-      "value": "20 mm",
-      "label_en": "Sensing distance (Noise-resistant Models, adjustable 3 to 20 mm)",
-      "label_th": "ระยะตรวจจับ (รุ่นทนสัญญาณรบกวน ปรับได้ 3 ถึง 20 mm)"
-    },
-    {
-      "value": "34 dia.",
-      "label_en": "Body size (unshielded)",
-      "label_th": "ขนาดตัวเซนเซอร์ (แบบไม่มีชีลด์)"
-    },
-    {
-      "value": "IP66",
-      "label_en": "Degree of protection, Standard Models (IEC 60529)",
-      "label_th": "ระดับการป้องกัน รุ่นมาตรฐาน (IEC 60529)"
-    }
+    { "value": "25 mm", "label_en": "Sensing distance", "label_th": "ระยะตรวจจับ", "note_en": "Standard Models, adjustable 3 to 25 mm", "note_th": "รุ่นมาตรฐาน ปรับได้ 3 ถึง 25 mm" },
+    { "value": "20 mm", "label_en": "Sensing distance", "label_th": "ระยะตรวจจับ", "note_en": "Noise-resistant, adj. 3–20 mm", "note_th": "รุ่นทนสัญญาณรบกวน ปรับได้ 3–20 mm" },
+    { "value": "34 dia.", "label_en": "Body size", "label_th": "ขนาดตัวเซนเซอร์", "note_en": "Unshielded", "note_th": "แบบไม่มีชีลด์" },
+    { "value": "IP66", "label_en": "Protection", "label_th": "ระดับการป้องกัน", "note_en": "Standard models, IEC 60529", "note_th": "รุ่นมาตรฐาน, IEC 60529" }
   ],
   "highlights": [
     {

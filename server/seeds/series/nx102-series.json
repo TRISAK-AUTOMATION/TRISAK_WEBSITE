@@ -6,26 +6,10 @@
   "description": "The NX102 is a compact NX-series CPU Unit in the Sysmac machine automation controller range. It synchronizes all machine devices with its PLC and Motion Engines and controls up to 12 axes via EtherCAT, including up to eight motion control axes with linear/circular interpolation and electronic cams. Each CPU Unit has one built-in EtherCAT port (up to 64 slaves) and two built-in EtherNet/IP ports with OPC UA server functionality, and up to 32 NX Units can be mounted directly to the CPU Unit. The NX102 has 5 MB of program capacity, runs on 24 VDC without battery backup and is programmed in Sysmac Studio according to IEC 61131-3. The NX102-□□20 Database Connection CPU Units connect directly to SQL databases with no special unit, software or middleware.",
   "description_th": "NX102 คือ CPU Unit ตระกูล NX ขนาดกะทัดรัดในกลุ่ม Machine Automation Controller ของ Sysmac ทำงานประสานอุปกรณ์ทั้งเครื่องด้วย PLC Engine และ Motion Engine ควบคุมได้สูงสุด 12 แกนผ่าน EtherCAT โดยเป็นแกน motion control ได้สูงสุด 8 แกน รองรับ linear/circular interpolation และ electronic cam CPU ทุกรุ่นมีพอร์ต EtherCAT ในตัว 1 พอร์ต (สูงสุด 64 slave) และพอร์ต EtherNet/IP ในตัว 2 พอร์ต พร้อมฟังก์ชัน OPC UA server ต่อ NX Unit เข้ากับ CPU ได้โดยตรงสูงสุด 32 ยูนิต NX102 มีความจุโปรแกรม 5 MB ใช้ไฟ 24 VDC โดยไม่ต้องใช้แบตเตอรี่สำรอง และเขียนโปรแกรมด้วย Sysmac Studio ตามมาตรฐาน IEC 61131-3 รุ่น NX102-□□20 (Database Connection CPU Unit) เชื่อมต่อฐานข้อมูล SQL ได้โดยตรงโดยไม่ต้องใช้ยูนิตพิเศษ ซอฟต์แวร์ หรือ middleware",
   "key_specs": [
-    {
-      "value": "5 MB",
-      "label_en": "Program capacity",
-      "label_th": "ความจุโปรแกรม"
-    },
-    {
-      "value": "12 axes",
-      "label_en": "Max. used real axes via EtherCAT (up to 8 motion control axes)",
-      "label_th": "จำนวนแกนจริงสูงสุดผ่าน EtherCAT (แกน motion control สูงสุด 8 แกน)"
-    },
-    {
-      "value": "64 slaves",
-      "label_en": "Max. EtherCAT slaves",
-      "label_th": "จำนวน EtherCAT slave สูงสุด"
-    },
-    {
-      "value": "32 units",
-      "label_en": "Max. NX Units on the CPU Unit",
-      "label_th": "จำนวน NX Unit สูงสุดที่ต่อกับ CPU"
-    }
+    { "value": "5 MB", "label_en": "Program capacity", "label_th": "ความจุโปรแกรม", "note_en": "", "note_th": "" },
+    { "value": "12 axes", "label_en": "Max. real axes", "label_th": "แกนจริงสูงสุด", "note_en": "8 motion + 4 single-axis position", "note_th": "motion 8 + position แกนเดี่ยว 4" },
+    { "value": "64 slaves", "label_en": "Max. EtherCAT slaves", "label_th": "จำนวน EtherCAT slave สูงสุด", "note_en": "", "note_th": "" },
+    { "value": "32 units", "label_en": "Max. NX Units", "label_th": "NX Unit สูงสุด", "note_en": "On CPU Rack; 432 per controller", "note_th": "บน CPU Rack; 432 ต่อคอนโทรลเลอร์" }
   ],
   "highlights": [
     {

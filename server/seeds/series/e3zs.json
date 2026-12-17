@@ -6,26 +6,10 @@
   "description": "The E3ZS is a Human Body Detection Sensor (Type 2) for production equipment. Connected to a G9SP Safety Controller it forms a Type 2 safety sensor (IEC 61496-1/-2, EN ISO 13849-1 PLc/Safety Category 2). The through-beam E3ZS-T81A senses opaque objects of 18 mm diameter or greater from 0.2 to 3 m.",
   "description_th": "E3ZS คือเซนเซอร์ตรวจจับร่างกายมนุษย์ (Type 2) สำหรับเครื่องจักรในการผลิต เมื่อต่อกับ Safety Controller G9SP จะเป็นเซนเซอร์นิรภัย Type 2 (IEC 61496-1/-2, EN ISO 13849-1 PLc/Safety Category 2) รุ่น Through-beam E3ZS-T81A ตรวจจับวัตถุทึบแสงเส้นผ่านศูนย์กลาง 18 mm ขึ้นไป ที่ระยะ 0.2 ถึง 3 m",
   "key_specs": [
-    {
-      "value": "0.2 to 3 m",
-      "label_en": "Sensing distance",
-      "label_th": "ระยะตรวจจับ"
-    },
-    {
-      "value": "Type 2",
-      "label_en": "ESPE/AOPD with G9SP (IEC 61496-1/-2)",
-      "label_th": "ESPE/AOPD เมื่อใช้กับ G9SP (IEC 61496-1/-2)"
-    },
-    {
-      "value": "PLc / Cat. 2",
-      "label_en": "EN ISO 13849-1 with G9SP",
-      "label_th": "EN ISO 13849-1 เมื่อใช้กับ G9SP"
-    },
-    {
-      "value": "1.0 ms",
-      "label_en": "Response time (stable light incident)",
-      "label_th": "เวลาตอบสนอง (สภาวะรับแสงคงที่)"
-    }
+    { "value": "0.2–3 m", "label_en": "Sensing distance", "label_th": "ระยะตรวจจับ", "note_en": "", "note_th": "" },
+    { "value": "Type 2", "label_en": "ESPE/AOPD with G9SP", "label_th": "ESPE/AOPD เมื่อใช้กับ G9SP", "note_en": "IEC 61496-1/-2", "note_th": "IEC 61496-1/-2" },
+    { "value": "PLc / Cat. 2", "label_en": "Safety level", "label_th": "ระดับความปลอดภัย", "note_en": "EN ISO 13849-1 with G9SP", "note_th": "EN ISO 13849-1 เมื่อใช้กับ G9SP" },
+    { "value": "1.0 ms", "label_en": "Response time", "label_th": "เวลาตอบสนอง", "note_en": "Stable light incident", "note_th": "สภาวะรับแสงคงที่" }
   ],
   "highlights": [
     {

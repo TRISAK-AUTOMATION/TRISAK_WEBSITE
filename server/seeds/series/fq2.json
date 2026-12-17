@@ -6,26 +6,10 @@
   "description": "FQ2 is a smart camera (vision sensor) with the image processor built into the camera unit, so no separate controller is needed. Integrated sensors combine the camera, high-power lighting and an adjustable lens, and C-mount models accept a lens of your choice. The lineup covers single-function, standard and high-resolution inspection models (FQ2-S1/S2/S3), inspection/ID models with OCR, bar code and 2D code reading (FQ2-S4) and an OCR sensor (FQ2-CH), with 350,000, 760,000 and 1.3 million pixel cameras in color or monochrome. Built-in Ethernet supports no-protocol TCP/UDP, FINS/TCP, EtherNet/IP, PLC Link and PROFINET. Up to 32 sensors can be set up from a single Touch Finder or Touch Finder for PC.",
   "description_th": "FQ2 คือสมาร์ทคาเมรา (Vision Sensor) ที่รวมหน่วยประมวลผลภาพไว้ในตัวกล้อง จึงไม่ต้องใช้คอนโทรลเลอร์แยก รุ่น Integrated Sensor รวมกล้อง ไฟส่องสว่างกำลังสูง และเลนส์ปรับโฟกัสได้ไว้ในตัวเดียว ส่วนรุ่น C-mount เลือกใช้เลนส์ได้เอง มีให้เลือกทั้งรุ่นตรวจสอบแบบฟังก์ชันเดียว แบบมาตรฐาน และแบบความละเอียดสูง (FQ2-S1/S2/S3) รุ่นตรวจสอบและอ่านรหัสที่อ่านได้ทั้ง OCR บาร์โค้ด และโค้ด 2 มิติ (FQ2-S4) และรุ่นอ่านตัวอักษร (FQ2-CH) กล้องมีความละเอียด 350,000, 760,000 และ 1.3 ล้านพิกเซล ทั้งแบบสีและขาวดำ มี Ethernet ในตัว รองรับ TCP/UDP แบบ no-protocol, FINS/TCP, EtherNet/IP, PLC Link และ PROFINET ตั้งค่าเซนเซอร์ได้สูงสุด 32 ตัวจาก Touch Finder หรือ Touch Finder for PC เพียงเครื่องเดียว",
   "key_specs": [
-    {
-      "value": "350,000 / 760,000 / 1.3 million pixels",
-      "label_en": "Camera resolution",
-      "label_th": "ความละเอียดกล้อง"
-    },
-    {
-      "value": "7.5 to 240 mm (integrated sensors)",
-      "label_en": "Field of view",
-      "label_th": "ขอบเขตการมองเห็น"
-    },
-    {
-      "value": "Ethernet TCP/UDP no-protocol, FINS/TCP, EtherNet/IP, PLC Link, PROFINET",
-      "label_en": "Communications",
-      "label_th": "การสื่อสาร"
-    },
-    {
-      "value": "IP67",
-      "label_en": "Degree of protection (integrated sensor)",
-      "label_th": "ระดับการป้องกัน (Integrated Sensor)"
-    }
+    { "value": "0.35–1.3 MP", "label_en": "Camera resolution", "label_th": "ความละเอียดกล้อง", "note_en": "350,000 / 760,000 / 1.3M pixels", "note_th": "350,000 / 760,000 / 1.3M พิกเซล" },
+    { "value": "7.5–240 mm", "label_en": "Field of view", "label_th": "ขอบเขตการมองเห็น", "note_en": "Integrated sensors", "note_th": "Integrated sensors" },
+    { "value": "EtherNet/IP", "label_en": "Communications", "label_th": "การสื่อสาร", "note_en": "PROFINET · FINS/TCP · PLC Link", "note_th": "PROFINET · FINS/TCP · PLC Link" },
+    { "value": "IP67", "label_en": "Degree of protection", "label_th": "ระดับการป้องกัน", "note_en": "Integrated sensor", "note_th": "Integrated Sensor" }
   ],
   "highlights": [
     {

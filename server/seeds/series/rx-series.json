@@ -6,26 +6,10 @@
   "description": "RX (3G3RX) is a high-performance general-purpose inverter for three-phase 200 V class motors from 0.4 to 55 kW and three-phase 400 V class motors from 0.4 to 132 kW (Constant Torque). Each model has a double rating: Constant Torque (150% for 60 s) and Variable Torque (120% for 60 s), so it can drive a motor one frame size bigger in variable torque applications such as pumps and fans. It offers V/f, sensorless vector, 0 Hz sensorless vector and closed-loop vector control, with 200% starting torque at 0.3 Hz in open loop and full torque at 0 Hz in closed loop. An EMC filter is built in. Drive Programming runs user programs of up to 1000 lines in the inverter, and simple positioning works without an external motion controller. RS485 Modbus is standard, and option boards add DeviceNet, PROFIBUS, EtherCAT, CompoNet, MECHATROLINK-II and encoder feedback.",
   "description_th": "RX (3G3RX) คืออินเวอร์เตอร์อเนกประสงค์สมรรถนะสูง สำหรับมอเตอร์ 200 V 3 เฟส 0.4 ถึง 55 kW และ 400 V 3 เฟส 0.4 ถึง 132 kW (พิกัด Constant Torque) ทุกรุ่นมีพิกัด 2 ระดับ ได้แก่ Constant Torque (150% 60 วินาที) และ Variable Torque (120% 60 วินาที) จึงขับมอเตอร์ที่ใหญ่ขึ้น 1 ขนาดได้ในงานโหลดแบบ variable torque เช่น ปั๊มและพัดลม ควบคุมได้แบบ V/f, sensorless vector, sensorless vector ที่ 0 Hz และ vector แบบ closed loop ให้แรงบิดเริ่มต้น 200% ที่ 0.3 Hz แบบ open loop และแรงบิดเต็มที่ 0 Hz แบบ closed loop มี EMC filter ในตัว Drive Programming รันโปรแกรมของผู้ใช้ได้สูงสุด 1000 บรรทัดในอินเวอร์เตอร์ และทำงาน positioning อย่างง่ายได้โดยไม่ต้องใช้ motion controller ภายนอก มี RS485 Modbus เป็นมาตรฐาน และเพิ่ม DeviceNet, PROFIBUS, EtherCAT, CompoNet, MECHATROLINK-II และ encoder feedback ได้ด้วยบอร์ดเสริม",
   "key_specs": [
-    {
-      "value": "0.4 to 132 kW (CT)",
-      "label_en": "Rated motor output",
-      "label_th": "พิกัดมอเตอร์"
-    },
-    {
-      "value": "3-phase 200 V / 3-phase 400 V",
-      "label_en": "Power supply",
-      "label_th": "แหล่งจ่ายไฟ"
-    },
-    {
-      "value": "V/f, sensorless vector, 0 Hz sensorless vector, closed-loop vector",
-      "label_en": "Control method",
-      "label_th": "วิธีควบคุม"
-    },
-    {
-      "value": "RS485 Modbus (built in); DeviceNet, PROFIBUS, EtherCAT, CompoNet, MECHATROLINK-II (option)",
-      "label_en": "Communications",
-      "label_th": "การสื่อสาร"
-    }
+    { "value": "0.4–132 kW", "label_en": "Rated motor output", "label_th": "พิกัดมอเตอร์", "note_en": "CT", "note_th": "CT" },
+    { "value": "200 / 400 V", "label_en": "Power supply", "label_th": "แหล่งจ่ายไฟ", "note_en": "3-phase 200/400 V", "note_th": "3 เฟส 200/400 V" },
+    { "value": "200%", "label_en": "Starting torque", "label_th": "แรงบิดเริ่มต้น", "note_en": "At 0.3 Hz, sensorless vector", "note_th": "ที่ 0.3 Hz, sensorless vector" },
+    { "value": "RS485 Modbus", "label_en": "Built-in comms", "label_th": "การสื่อสารในตัว", "note_en": "EtherCAT, PROFIBUS, DeviceNet options", "note_th": "ออปชัน EtherCAT, PROFIBUS, DeviceNet" }
   ],
   "highlights": [
     {

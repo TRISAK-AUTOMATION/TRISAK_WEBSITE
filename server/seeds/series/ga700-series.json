@@ -6,26 +6,10 @@
   "description": "GA700 is a general-purpose AC drive for industrial applications on three-phase 200 V class (0.55 to 110 kW) and three-phase 400 V class (0.55 to 630 kW) supplies. Each model has a Heavy Duty rating (150% for 60 s) and a Normal Duty rating (110% for 60 s). One drive controls induction motors, interior and surface permanent magnet motors and synchronous reluctance motors, with V/f, open loop and closed loop vector, PM vector and EZ Vector control, a speed control range of up to 1:1500 in closed loop and an output frequency of up to 590 Hz. A dual-channel Safe Torque Off with EDM output (SIL3, PL e) is built in. MEMOBUS/Modbus RS-485 is standard, and option cards add CC-Link, DeviceNet, CANopen, PROFIBUS-DP, MECHATROLINK-II/III, POWERLINK, EtherCAT, EtherNet/IP, Modbus TCP/IP and PROFINET. Setup is made easy by the LCD keypad with start-up wizards, DriveWizard, DriveWizard Mobile and DriveWorksEZ.",
   "description_th": "GA700 คืออินเวอร์เตอร์อเนกประสงค์สำหรับงานอุตสาหกรรม ใช้กับไฟ 200 V 3 เฟส (0.55 ถึง 110 kW) และ 400 V 3 เฟส (0.55 ถึง 630 kW) ทุกรุ่นมีพิกัด Heavy Duty (150% 60 วินาที) และพิกัด Normal Duty (110% 60 วินาที) อินเวอร์เตอร์ตัวเดียวควบคุมได้ทั้งมอเตอร์เหนี่ยวนำ มอเตอร์แม่เหล็กถาวรแบบ IPM และ SPM และมอเตอร์ synchronous reluctance ด้วยการควบคุมแบบ V/f, open loop และ closed loop vector, PM vector และ EZ Vector ช่วงควบคุมความเร็วสูงสุด 1:1500 ในโหมด closed loop และความถี่เอาต์พุตสูงสุด 590 Hz มี Safe Torque Off แบบ 2 ช่องพร้อมเอาต์พุต EDM (SIL3, PL e) ในตัว มี MEMOBUS/Modbus RS-485 เป็นมาตรฐาน และเพิ่ม CC-Link, DeviceNet, CANopen, PROFIBUS-DP, MECHATROLINK-II/III, POWERLINK, EtherCAT, EtherNet/IP, Modbus TCP/IP และ PROFINET ได้ด้วยการ์ดเสริม ตั้งค่าง่ายด้วยคีย์แพด LCD ที่มี start-up wizard, DriveWizard, DriveWizard Mobile และ DriveWorksEZ",
   "key_specs": [
-    {
-      "value": "0.55 to 630 kW",
-      "label_en": "Rated motor output",
-      "label_th": "พิกัดมอเตอร์"
-    },
-    {
-      "value": "3-phase 200 V / 3-phase 400 V",
-      "label_en": "Power supply",
-      "label_th": "แหล่งจ่ายไฟ"
-    },
-    {
-      "value": "V/f, open/closed loop vector, PM vector, EZ Vector",
-      "label_en": "Control method",
-      "label_th": "วิธีควบคุม"
-    },
-    {
-      "value": "MEMOBUS/Modbus RS-485 (built in); fieldbus option cards",
-      "label_en": "Communications",
-      "label_th": "การสื่อสาร"
-    }
+    { "value": "0.55–630 kW", "label_en": "Rated motor output", "label_th": "พิกัดมอเตอร์", "note_en": "", "note_th": "" },
+    { "value": "200 / 400 V", "label_en": "Power supply", "label_th": "แหล่งจ่ายไฟ", "note_en": "3-phase 200–240 / 380–480 VAC", "note_th": "3 เฟส 200–240 / 380–480 VAC" },
+    { "value": "1:1500", "label_en": "Speed control range", "label_th": "ช่วงควบคุมความเร็ว", "note_en": "CLV, CLV/PM", "note_th": "CLV, CLV/PM" },
+    { "value": "RS-485", "label_en": "Built-in comms", "label_th": "การสื่อสารในตัว", "note_en": "MEMOBUS/Modbus · fieldbus options", "note_th": "MEMOBUS/Modbus · การ์ดฟิลด์บัสเสริม" }
   ],
   "highlights": [
     {

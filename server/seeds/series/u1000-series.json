@@ -6,26 +6,10 @@
   "description": "U1000 (model CIMR-U...) is a highly efficient AC drive based on matrix converter technology. It converts AC to AC directly with no DC bus inside, so it can run fully regenerative (4-quadrant) and return braking energy to the power supply without braking units or braking resistors. Sinusoidal input current keeps the harmonic current distortion at 5% or less (IEEE 519 compliant) with an input power factor of about 0.98, without external harmonic filters, 12-pulse transformers or active front end units: 3 wires in, 3 wires out. The drive runs induction and PM motors with V/f, open loop vector and closed loop vector control, and has a built-in bypass function (Eco mode) that synchronizes the motor to the grid when running at grid frequency. It covers three-phase 200 to 240 VAC (28 to 248 A) and 380 to 480 VAC (11 to 930 A) supplies, with HD rating 150% and ND rating 120% overload for 60 seconds and output frequency up to 400 Hz. Dual-channel Safe Torque Off meets ISO/EN 13849-1 Cat.3 PLe and IEC/EN 61508 SIL3, and the drive is approved for marine installation (BV, NK, Lloyd's, DNV-GL, KR, ABS). It is designed for 10 years of maintenance-free use.",
   "description_th": "U1000 (รุ่น CIMR-U...) คืออินเวอร์เตอร์ประสิทธิภาพสูงที่ใช้เทคโนโลยี matrix converter แปลงไฟ AC เป็น AC โดยตรงโดยไม่มีวงจร DC bus ภายใน จึงทำงานแบบจ่ายพลังงานคืนได้เต็มที่ (4 ควอดแรนต์) และส่งพลังงานจากการเบรกกลับเข้าสู่แหล่งจ่ายไฟได้โดยไม่ต้องใช้ braking unit หรือตัวต้านทานเบรก กระแสอินพุตเป็นรูปไซน์ ทำให้ความเพี้ยนฮาร์มอนิกของกระแสไม่เกิน 5% (ตามแนวทาง IEEE 519) และเพาเวอร์แฟกเตอร์ด้านอินพุตประมาณ 0.98 โดยไม่ต้องใช้ฟิลเตอร์ฮาร์มอนิก หม้อแปลง 12 พัลส์ หรือชุด active front end ภายนอก ต่อสายเพียง 3 เส้นเข้า 3 เส้นออก ขับได้ทั้งมอเตอร์เหนี่ยวนำและมอเตอร์ PM ด้วยการควบคุมแบบ V/f, open loop vector และ closed loop vector มีฟังก์ชันบายพาสในตัว (Eco mode) ที่ซิงโครไนซ์มอเตอร์เข้ากับไฟกริดเมื่อทำงานที่ความถี่เท่ากับไฟกริด รองรับไฟ 3 เฟส 200 ถึง 240 VAC (28 ถึง 248 A) และ 380 ถึง 480 VAC (11 ถึง 930 A) รับโหลดเกินได้ 150% (HD) และ 120% (ND) นาน 60 วินาที ความถี่เอาต์พุตสูงสุด 400 Hz ฟังก์ชัน Safe Torque Off แบบ 2 ช่องสัญญาณได้ระดับ ISO/EN 13849-1 Cat.3 PLe และ IEC/EN 61508 SIL3 และได้รับการรับรองสำหรับติดตั้งในเรือ (BV, NK, Lloyd's, DNV-GL, KR, ABS) ออกแบบให้ใช้งานได้ 10 ปีโดยไม่ต้องบำรุงรักษา",
   "key_specs": [
-    {
-      "value": "11 to 930 A",
-      "label_en": "Rated output current (ND)",
-      "label_th": "พิกัดกระแสเอาต์พุต (ND)"
-    },
-    {
-      "value": "3-phase 200 to 240 VAC / 380 to 480 VAC",
-      "label_en": "Power supply",
-      "label_th": "แหล่งจ่ายไฟ"
-    },
-    {
-      "value": "5% or less (IEEE 519 compliant)",
-      "label_en": "Harmonic current distortion",
-      "label_th": "ความเพี้ยนฮาร์มอนิกของกระแส"
-    },
-    {
-      "value": "Full power regeneration, no braking resistor",
-      "label_en": "Regeneration",
-      "label_th": "การจ่ายพลังงานคืน"
-    }
+    { "value": "11–930 A", "label_en": "Rated output current", "label_th": "พิกัดกระแสเอาต์พุต", "note_en": "ND", "note_th": "ND" },
+    { "value": "200 / 400 V", "label_en": "Power supply", "label_th": "แหล่งจ่ายไฟ", "note_en": "3-phase 200–240 / 380–480 VAC", "note_th": "3 เฟส 200–240 / 380–480 VAC" },
+    { "value": "5% or less", "label_en": "Harmonic current distortion", "label_th": "ความเพี้ยนฮาร์มอนิกของกระแส", "note_en": "IEEE 519 compliant", "note_th": "IEEE 519 compliant" },
+    { "value": "Built in", "label_en": "Power regeneration", "label_th": "การจ่ายพลังงานคืน", "note_en": "No braking resistor needed", "note_th": "ไม่ต้องใช้ตัวต้านทานเบรก" }
   ],
   "highlights": [
     {

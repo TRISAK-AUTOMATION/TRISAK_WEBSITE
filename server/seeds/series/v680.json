@@ -6,10 +6,10 @@
   "description": "V680 is an electromagnetic induction RFID system that uses the 13.56 MHz frequency band and conforms to ISO/IEC 18000-3 (ISO/IEC 15693). V680 Antennas and Amplifier Units connect to a V680-series Controller (V680-CA5D01-V2/CA5D02-V2 ID Controllers, NX-V680C1/C2 RFID Units, CJ1W/CS1W-V680C1@ ID Sensor Units) to read and write RF Tags. The line-up also includes the V680-H01-V2 antenna with built-in amplifier, V680-HAM42-DRT/-PRT DeviceNet and PROFIBUS ID Slaves, V680-HAM91/-HAM81 ID Flag Sensors and V680-CH@D handheld reader writers. RF Tags are available with capacities from 1 to 8 kbytes.",
   "description_th": "V680 คือระบบ RFID แบบเหนี่ยวนำแม่เหล็กไฟฟ้า ใช้ย่านความถี่ 13.56 MHz และเป็นไปตามมาตรฐาน ISO/IEC 18000-3 (ISO/IEC 15693) ใช้งานโดยต่อเสาอากาศและชุดขยายสัญญาณ V680 เข้ากับคอนโทรลเลอร์ตระกูล V680 (ID Controller รุ่น V680-CA5D01-V2/CA5D02-V2, RFID Unit รุ่น NX-V680C1/C2 หรือ ID Sensor Unit รุ่น CJ1W/CS1W-V680C1@) เพื่ออ่านและเขียนข้อมูล RF Tag นอกจากนี้ยังมีเสาอากาศพร้อมชุดขยายสัญญาณในตัวรุ่น V680-H01-V2, ID Slave สำหรับ DeviceNet และ PROFIBUS รุ่น V680-HAM42-DRT/-PRT, ID Flag Sensor รุ่น V680-HAM91/-HAM81 และเครื่องอ่าน/เขียนแบบมือถือรุ่น V680-CH@D ส่วน RF Tag มีความจุตั้งแต่ 1 ถึง 8 kbytes",
   "key_specs": [
-    { "value": "13.56 MHz", "label_en": "Frequency", "label_th": "ความถี่" },
-    { "value": "ISO/IEC 18000-3 (ISO/IEC 15693)", "label_en": "RFID standard", "label_th": "มาตรฐาน RFID" },
-    { "value": "Up to 27 kbps", "label_en": "Data transmission speed", "label_th": "ความเร็วรับส่งข้อมูล" },
-    { "value": "1 to 8 kbytes", "label_en": "RF Tag memory capacity", "label_th": "ความจุหน่วยความจำ RF Tag" }
+    { "value": "13.56 MHz", "label_en": "Frequency", "label_th": "ความถี่", "note_en": "", "note_th": "" },
+    { "value": "18000-3", "label_en": "RFID standard", "label_th": "มาตรฐาน RFID", "note_en": "ISO/IEC 18000-3 · ISO/IEC 15693", "note_th": "ISO/IEC 18000-3 · ISO/IEC 15693" },
+    { "value": "27 kbps", "label_en": "Transmission speed", "label_th": "ความเร็วรับส่งข้อมูล", "note_en": "Max.", "note_th": "สูงสุด" },
+    { "value": "1–8 kbytes", "label_en": "Tag memory", "label_th": "หน่วยความจำ RF Tag", "note_en": "EEPROM or FRAM", "note_th": "EEPROM หรือ FRAM" }
   ],
   "highlights": [
     {
