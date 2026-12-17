@@ -177,6 +177,756 @@
   ],
   "is_new": false,
   "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Control method",
+        "label_th": "วิธีควบคุม",
+        "value": "Phase-to-phase sinusoidal PWM (sensorless vector control, V/f)"
+      },
+      {
+        "label_en": "Output frequency range",
+        "label_th": "ช่วงความถี่เอาต์พุต",
+        "value": "0.10–590.00 Hz"
+      },
+      {
+        "label_en": "Max. output frequency (rating table)",
+        "label_th": "ความถี่เอาต์พุตสูงสุด (ตารางพิกัด)",
+        "value": "400 Hz"
+      },
+      {
+        "label_en": "Max. output voltage",
+        "label_th": "แรงดันเอาต์พุตสูงสุด",
+        "value": "Proportional to input voltage"
+      },
+      {
+        "label_en": "Allowable voltage fluctuation",
+        "label_th": "ช่วงแรงดันที่ยอมให้",
+        "value": "-15% to +10%"
+      },
+      {
+        "label_en": "Allowable frequency fluctuation",
+        "label_th": "ช่วงความถี่ที่ยอมให้",
+        "value": "5%"
+      },
+      {
+        "label_en": "Starting torque",
+        "label_th": "แรงบิดขณะออกตัว",
+        "value": "200% at 0.5 Hz"
+      },
+      {
+        "label_en": "Overload capability",
+        "label_th": "ความสามารถรับโหลดเกิน",
+        "value": "Heavy duty (CT): 150% for 1 min; normal duty (VT): 120% for 1 min"
+      },
+      {
+        "label_en": "Frequency setting",
+        "label_th": "การตั้งความถี่",
+        "value": "0 to 10 VDC (10 kΩ), 4 to 20 mA (100 Ω), RS-485 Modbus, network options"
+      },
+      {
+        "label_en": "Pulse train input",
+        "label_th": "อินพุตพัลส์",
+        "value": "0 to 24 V, up to 32 kHz"
+      },
+      {
+        "label_en": "Accel/decel time",
+        "label_th": "เวลาเร่ง/ลดความเร็ว",
+        "value": "0.01 to 3,600.0 s (line/curve selection), 2nd accel/decel setting"
+      },
+      {
+        "label_en": "Instantaneous overcurrent",
+        "label_th": "กระแสเกินขณะหนึ่ง",
+        "value": "200% of rated current"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP20"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating: -10 to 50 °C (carrier frequency and output current must be reduced above 40 °C); storage: -20 to 65 °C"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "90% RH or less (no condensation)"
+      },
+      {
+        "label_en": "Installation",
+        "label_th": "สถานที่ติดตั้ง",
+        "value": "Indoor (no corrosive gas, dust, etc.), max. 1,000 m altitude"
+      },
+      {
+        "label_en": "Vibration",
+        "label_th": "การสั่นสะเทือน",
+        "value": "5.9 m/s² (0.6 G), 10 to 55 Hz"
+      }
+    ],
+    "columns": [
+      {
+        "key": "supply",
+        "label_en": "Input power supply",
+        "label_th": "แหล่งจ่ายไฟอินพุต",
+        "unit": "",
+        "tab": "Ratings",
+        "align": "left"
+      },
+      {
+        "key": "kw_ct",
+        "label_en": "Motor capacity, CT",
+        "label_th": "ขนาดมอเตอร์ CT",
+        "unit": "kW",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "kw_vt",
+        "label_en": "Motor capacity, VT",
+        "label_th": "ขนาดมอเตอร์ VT",
+        "unit": "kW",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "out_ct",
+        "label_en": "Rated output current, CT",
+        "label_th": "กระแสเอาต์พุตพิกัด CT",
+        "unit": "A",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "Output current CT (A)",
+        "short_label_th": "กระแสเอาต์พุต CT (A)"
+      },
+      {
+        "key": "out_vt",
+        "label_en": "Rated output current, VT",
+        "label_th": "กระแสเอาต์พุตพิกัด VT",
+        "unit": "A",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "Output current VT (A)",
+        "short_label_th": "กระแสเอาต์พุต VT (A)"
+      },
+      {
+        "key": "in_ct",
+        "label_en": "Rated input current, CT",
+        "label_th": "กระแสอินพุตพิกัด CT",
+        "unit": "A",
+        "tab": "Power supply",
+        "align": "right",
+        "short_label_en": "Input current CT (A)",
+        "short_label_th": "กระแสอินพุต CT (A)"
+      },
+      {
+        "key": "in_vt",
+        "label_en": "Rated input current, VT",
+        "label_th": "กระแสอินพุตพิกัด VT",
+        "unit": "A",
+        "tab": "Power supply",
+        "align": "right",
+        "short_label_en": "Input current VT (A)",
+        "short_label_th": "กระแสอินพุต VT (A)"
+      },
+      {
+        "key": "kva_l_ct",
+        "label_en": "Drive capacity at 200 / 380 V, CT",
+        "label_th": "พิกัดไดรฟ์ที่ 200 / 380 V CT",
+        "unit": "kVA",
+        "tab": "Power supply",
+        "align": "right",
+        "short_label_en": "kVA 200/380 V, CT",
+        "short_label_th": "kVA 200/380 V, CT"
+      },
+      {
+        "key": "kva_l_vt",
+        "label_en": "Drive capacity at 200 / 380 V, VT",
+        "label_th": "พิกัดไดรฟ์ที่ 200 / 380 V VT",
+        "unit": "kVA",
+        "tab": "Power supply",
+        "align": "right",
+        "short_label_en": "kVA 200/380 V, VT",
+        "short_label_th": "kVA 200/380 V, VT"
+      },
+      {
+        "key": "kva_h_ct",
+        "label_en": "Drive capacity at 240 / 480 V, CT",
+        "label_th": "พิกัดไดรฟ์ที่ 240 / 480 V CT",
+        "unit": "kVA",
+        "tab": "Power supply",
+        "align": "right",
+        "short_label_en": "kVA 240/480 V, CT",
+        "short_label_th": "kVA 240/480 V, CT"
+      },
+      {
+        "key": "kva_h_vt",
+        "label_en": "Drive capacity at 240 / 480 V, VT",
+        "label_th": "พิกัดไดรฟ์ที่ 240 / 480 V VT",
+        "unit": "kVA",
+        "tab": "Power supply",
+        "align": "right",
+        "short_label_en": "kVA 240/480 V, VT",
+        "short_label_th": "kVA 240/480 V, VT"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "3G3MX2-AB001-EV2",
+        "specs": {
+          "supply": "1-phase 200–240 V, 50/60 Hz",
+          "kw_ct": "0.1",
+          "kw_vt": "0.2",
+          "out_ct": "1.0",
+          "out_vt": "1.2",
+          "in_ct": "1.3",
+          "in_vt": "2.0",
+          "kva_l_ct": "0.2",
+          "kva_l_vt": "0.4",
+          "kva_h_ct": "0.3",
+          "kva_h_vt": "0.4"
+        }
+      },
+      {
+        "model_code": "3G3MX2-AB002-EV2",
+        "specs": {
+          "supply": "1-phase 200–240 V, 50/60 Hz",
+          "kw_ct": "0.2",
+          "kw_vt": "0.4",
+          "out_ct": "1.6",
+          "out_vt": "1.9",
+          "in_ct": "3.0",
+          "in_vt": "3.6",
+          "kva_l_ct": "0.5",
+          "kva_l_vt": "0.6",
+          "kva_h_ct": "0.6",
+          "kva_h_vt": "0.7"
+        }
+      },
+      {
+        "model_code": "3G3MX2-AB004-EV2",
+        "specs": {
+          "supply": "1-phase 200–240 V, 50/60 Hz",
+          "kw_ct": "0.4",
+          "kw_vt": "0.55",
+          "out_ct": "3.0",
+          "out_vt": "3.5",
+          "in_ct": "6.3",
+          "in_vt": "7.3",
+          "kva_l_ct": "1.0",
+          "kva_l_vt": "1.2",
+          "kva_h_ct": "1.2",
+          "kva_h_vt": "1.4"
+        }
+      },
+      {
+        "model_code": "3G3MX2-AB007-EV2",
+        "specs": {
+          "supply": "1-phase 200–240 V, 50/60 Hz",
+          "kw_ct": "0.75",
+          "kw_vt": "1.1",
+          "out_ct": "5.0",
+          "out_vt": "6.0",
+          "in_ct": "11.5",
+          "in_vt": "13.8",
+          "kva_l_ct": "1.7",
+          "kva_l_vt": "2.0",
+          "kva_h_ct": "2.0",
+          "kva_h_vt": "2.4"
+        }
+      },
+      {
+        "model_code": "3G3MX2-AB015-EV2",
+        "specs": {
+          "supply": "1-phase 200–240 V, 50/60 Hz",
+          "kw_ct": "1.5",
+          "kw_vt": "2.2",
+          "out_ct": "8.0",
+          "out_vt": "9.6",
+          "in_ct": "16.8",
+          "in_vt": "20.2",
+          "kva_l_ct": "2.7",
+          "kva_l_vt": "3.3",
+          "kva_h_ct": "3.3",
+          "kva_h_vt": "3.9"
+        }
+      },
+      {
+        "model_code": "3G3MX2-AB022-EV2",
+        "specs": {
+          "supply": "1-phase 200–240 V, 50/60 Hz",
+          "kw_ct": "2.2",
+          "kw_vt": "3.0",
+          "out_ct": "11.0",
+          "out_vt": "12.0",
+          "in_ct": "22.0",
+          "in_vt": "24.0",
+          "kva_l_ct": "3.8",
+          "kva_l_vt": "4.1",
+          "kva_h_ct": "4.5",
+          "kva_h_vt": "4.9"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A2001-EV2",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_ct": "0.1",
+          "kw_vt": "0.2",
+          "out_ct": "1.0",
+          "out_vt": "1.2",
+          "in_ct": "1.0",
+          "in_vt": "1.2",
+          "kva_l_ct": "0.2",
+          "kva_l_vt": "0.4",
+          "kva_h_ct": "0.3",
+          "kva_h_vt": "0.4"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A2002-EV2",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_ct": "0.2",
+          "kw_vt": "0.4",
+          "out_ct": "1.6",
+          "out_vt": "1.9",
+          "in_ct": "1.6",
+          "in_vt": "1.9",
+          "kva_l_ct": "0.5",
+          "kva_l_vt": "0.6",
+          "kva_h_ct": "0.6",
+          "kva_h_vt": "0.7"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A2004-EV2",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_ct": "0.4",
+          "kw_vt": "0.55",
+          "out_ct": "3.0",
+          "out_vt": "3.5",
+          "in_ct": "3.3",
+          "in_vt": "3.9",
+          "kva_l_ct": "1.0",
+          "kva_l_vt": "1.2",
+          "kva_h_ct": "1.2",
+          "kva_h_vt": "1.4"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A2007-EV2",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_ct": "0.75",
+          "kw_vt": "1.1",
+          "out_ct": "5.0",
+          "out_vt": "6.0",
+          "in_ct": "6.0",
+          "in_vt": "7.2",
+          "kva_l_ct": "1.7",
+          "kva_l_vt": "2.0",
+          "kva_h_ct": "2.0",
+          "kva_h_vt": "2.4"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A2015-EV2",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_ct": "1.5",
+          "kw_vt": "2.2",
+          "out_ct": "8.0",
+          "out_vt": "9.6",
+          "in_ct": "9.0",
+          "in_vt": "10.8",
+          "kva_l_ct": "2.7",
+          "kva_l_vt": "3.3",
+          "kva_h_ct": "3.3",
+          "kva_h_vt": "3.9"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A2022-EV2",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_ct": "2.2",
+          "kw_vt": "3.0",
+          "out_ct": "11.0",
+          "out_vt": "12.0",
+          "in_ct": "12.7",
+          "in_vt": "13.9",
+          "kva_l_ct": "3.8",
+          "kva_l_vt": "4.1",
+          "kva_h_ct": "4.5",
+          "kva_h_vt": "4.9"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A2037-EV2",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_ct": "3.7",
+          "kw_vt": "5.5",
+          "out_ct": "17.5",
+          "out_vt": "19.6",
+          "in_ct": "20.5",
+          "in_vt": "23.0",
+          "kva_l_ct": "6.0",
+          "kva_l_vt": "6.7",
+          "kva_h_ct": "7.2",
+          "kva_h_vt": "8.1"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A2055-EV2",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_ct": "5.5",
+          "kw_vt": "7.5",
+          "out_ct": "25.0",
+          "out_vt": "30.0",
+          "in_ct": "30.8",
+          "in_vt": "37.0",
+          "kva_l_ct": "8.6",
+          "kva_l_vt": "10.3",
+          "kva_h_ct": "10.3",
+          "kva_h_vt": "12.4"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A2075-EV2",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_ct": "7.5",
+          "kw_vt": "11",
+          "out_ct": "33.0",
+          "out_vt": "40.0",
+          "in_ct": "39.6",
+          "in_vt": "48.0",
+          "kva_l_ct": "11.4",
+          "kva_l_vt": "13.8",
+          "kva_h_ct": "13.7",
+          "kva_h_vt": "16.6"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A2110-EV2",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_ct": "11",
+          "kw_vt": "15",
+          "out_ct": "47.0",
+          "out_vt": "56.0",
+          "in_ct": "57.1",
+          "in_vt": "68.0",
+          "kva_l_ct": "16.2",
+          "kva_l_vt": "19.3",
+          "kva_h_ct": "19.5",
+          "kva_h_vt": "23.2"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A2150-EV2",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_ct": "15",
+          "kw_vt": "18.5",
+          "out_ct": "60.0",
+          "out_vt": "69.0",
+          "in_ct": "62.6",
+          "in_vt": "72.0",
+          "kva_l_ct": "20.7",
+          "kva_l_vt": "23.9",
+          "kva_h_ct": "24.9",
+          "kva_h_vt": "28.6"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A4004-EV2",
+        "specs": {
+          "supply": "3-phase 380–480 V, 50/60 Hz",
+          "kw_ct": "0.4",
+          "kw_vt": "0.75",
+          "out_ct": "1.8",
+          "out_vt": "2.1",
+          "in_ct": "1.8",
+          "in_vt": "2.1",
+          "kva_l_ct": "1.1",
+          "kva_l_vt": "1.3",
+          "kva_h_ct": "1.4",
+          "kva_h_vt": "1.7"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A4007-EV2",
+        "specs": {
+          "supply": "3-phase 380–480 V, 50/60 Hz",
+          "kw_ct": "0.75",
+          "kw_vt": "1.5",
+          "out_ct": "3.4",
+          "out_vt": "4.1",
+          "in_ct": "3.6",
+          "in_vt": "4.3",
+          "kva_l_ct": "2.2",
+          "kva_l_vt": "2.6",
+          "kva_h_ct": "2.8",
+          "kva_h_vt": "3.4"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A4015-EV2",
+        "specs": {
+          "supply": "3-phase 380–480 V, 50/60 Hz",
+          "kw_ct": "1.5",
+          "kw_vt": "2.2",
+          "out_ct": "4.8",
+          "out_vt": "5.4",
+          "in_ct": "5.2",
+          "in_vt": "5.9",
+          "kva_l_ct": "3.1",
+          "kva_l_vt": "3.5",
+          "kva_h_ct": "3.9",
+          "kva_h_vt": "4.4"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A4022-EV2",
+        "specs": {
+          "supply": "3-phase 380–480 V, 50/60 Hz",
+          "kw_ct": "2.2",
+          "kw_vt": "3.0",
+          "out_ct": "5.5",
+          "out_vt": "6.9",
+          "in_ct": "6.5",
+          "in_vt": "8.1",
+          "kva_l_ct": "3.6",
+          "kva_l_vt": "4.5",
+          "kva_h_ct": "4.5",
+          "kva_h_vt": "5.7"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A4030-EV2",
+        "specs": {
+          "supply": "3-phase 380–480 V, 50/60 Hz",
+          "kw_ct": "3.0",
+          "kw_vt": "4.0",
+          "out_ct": "7.2",
+          "out_vt": "8.8",
+          "in_ct": "7.7",
+          "in_vt": "9.4",
+          "kva_l_ct": "4.7",
+          "kva_l_vt": "5.7",
+          "kva_h_ct": "5.9",
+          "kva_h_vt": "7.3"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A4040-EV2",
+        "specs": {
+          "supply": "3-phase 380–480 V, 50/60 Hz",
+          "kw_ct": "4.0",
+          "kw_vt": "5.5",
+          "out_ct": "9.2",
+          "out_vt": "11.1",
+          "in_ct": "11.0",
+          "in_vt": "13.3",
+          "kva_l_ct": "6.0",
+          "kva_l_vt": "7.3",
+          "kva_h_ct": "7.6",
+          "kva_h_vt": "9.2"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A4055-EV2",
+        "specs": {
+          "supply": "3-phase 380–480 V, 50/60 Hz",
+          "kw_ct": "5.5",
+          "kw_vt": "7.5",
+          "out_ct": "14.8",
+          "out_vt": "17.5",
+          "in_ct": "16.9",
+          "in_vt": "20.0",
+          "kva_l_ct": "9.7",
+          "kva_l_vt": "11.5",
+          "kva_h_ct": "12.3",
+          "kva_h_vt": "14.5"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A4075-EV2",
+        "specs": {
+          "supply": "3-phase 380–480 V, 50/60 Hz",
+          "kw_ct": "7.5",
+          "kw_vt": "11",
+          "out_ct": "18.0",
+          "out_vt": "23.0",
+          "in_ct": "18.8",
+          "in_vt": "24.0",
+          "kva_l_ct": "11.8",
+          "kva_l_vt": "15.1",
+          "kva_h_ct": "14.9",
+          "kva_h_vt": "19.1"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A4110-EV2",
+        "specs": {
+          "supply": "3-phase 380–480 V, 50/60 Hz",
+          "kw_ct": "11",
+          "kw_vt": "15",
+          "out_ct": "24.0",
+          "out_vt": "31.0",
+          "in_ct": "29.4",
+          "in_vt": "38.0",
+          "kva_l_ct": "15.7",
+          "kva_l_vt": "20.4",
+          "kva_h_ct": "19.9",
+          "kva_h_vt": "25.7"
+        }
+      },
+      {
+        "model_code": "3G3MX2-A4150-EV2",
+        "specs": {
+          "supply": "3-phase 380–480 V, 50/60 Hz",
+          "kw_ct": "15",
+          "kw_vt": "18.5",
+          "out_ct": "31.0",
+          "out_vt": "38.0",
+          "in_ct": "35.9",
+          "in_vt": "44.0",
+          "kva_l_ct": "20.4",
+          "kva_l_vt": "25.0",
+          "kva_h_ct": "25.7",
+          "kva_h_vt": "31.5"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "AX-FIC1010-SE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "For 3G3MX2-EV2 AB001/AB002/AB004, 7.3 A (also listed: AX-FIC1010-SE-LL)",
+        "description_th": "สำหรับ 3G3MX2-EV2 AB001/AB002/AB004, 7.3 A (มีรุ่น AX-FIC1010-SE-LL ด้วย)"
+      },
+      {
+        "model_code": "AX-FIC1020-SE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "For 3G3MX2-EV2 AB007, 13.8 A (also listed: AX-FIC1020-SE-LL)",
+        "description_th": "สำหรับ 3G3MX2-EV2 AB007, 13.8 A (มีรุ่น AX-FIC1020-SE-LL ด้วย)"
+      },
+      {
+        "model_code": "AX-FIM1024-SE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "For 3G3MX2-EV2 AB015/AB022, 27 A (also listed: AX-FIM1024-SE-LL)",
+        "description_th": "สำหรับ 3G3MX2-EV2 AB015/AB022, 27 A (มีรุ่น AX-FIM1024-SE-LL ด้วย)"
+      },
+      {
+        "model_code": "AX-FIC1030-SE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "For 3G3MX2-EV2 AB015/AB022, 24 A (also listed: AX-FIC1030-SE-LL)",
+        "description_th": "สำหรับ 3G3MX2-EV2 AB015/AB022, 24 A (มีรุ่น AX-FIC1030-SE-LL ด้วย)"
+      },
+      {
+        "model_code": "AX-FIC4005-SE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "For 3G3MX2-EV2 A2001/A2002/A2004, A4004/A4007, 4.3 A (also listed: AX-FIC4005-SE-LL)",
+        "description_th": "สำหรับ 3G3MX2-EV2 A2001/A2002/A2004, A4004/A4007, 4.3 A (มีรุ่น AX-FIC4005-SE-LL ด้วย)"
+      },
+      {
+        "model_code": "AX-FIC4010-SE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "For 3G3MX2-EV2 A2007, A4015/A4022/A4030, 9.4 A (also listed: AX-FIC4010-SE-LL)",
+        "description_th": "สำหรับ 3G3MX2-EV2 A2007, A4015/A4022/A4030, 9.4 A (มีรุ่น AX-FIC4010-SE-LL ด้วย)"
+      },
+      {
+        "model_code": "AX-FIC4015-SE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "For 3G3MX2-EV2 A2015/A2022, A4040, 14 A (also listed: AX-FIC4015-SE-LL)",
+        "description_th": "สำหรับ 3G3MX2-EV2 A2015/A2022, A4040, 14 A (มีรุ่น AX-FIC4015-SE-LL ด้วย)"
+      },
+      {
+        "model_code": "AX-FIC4030-SE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "For 3G3MX2-EV2 A2037, A4055/A4075, 24 A (also listed: AX-FIC4030-SE-LL)",
+        "description_th": "สำหรับ 3G3MX2-EV2 A2037, A4055/A4075, 24 A (มีรุ่น AX-FIC4030-SE-LL ด้วย)"
+      },
+      {
+        "model_code": "AX-FIC4050-SE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "For 3G3MX2-EV2 A2055/A2075, A4110/A4150, 44 A (also listed: AX-FIC4050-SE-LL)",
+        "description_th": "สำหรับ 3G3MX2-EV2 A2055/A2075, A4110/A4150, 44 A (มีรุ่น AX-FIC4050-SE-LL ด้วย)"
+      },
+      {
+        "model_code": "AX-FIC4080-SE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "For 3G3MX2-EV2 A2075/A2110/A2150, 81 A (also listed: AX-FIC4080-SE-LL)",
+        "description_th": "สำหรับ 3G3MX2-EV2 A2075/A2110/A2150, 81 A (มีรุ่น AX-FIC4080-SE-LL ด้วย)"
+      },
+      {
+        "model_code": "AX-FER2102-PE",
+        "category_en": "Choke",
+        "category_th": "โช้ก",
+        "description_en": "Ferrite choke, 21 mm dia., for motors 2.2 kW or below",
+        "description_th": "โช้กเฟอร์ไรต์ 21 mm สำหรับมอเตอร์ไม่เกิน 2.2 kW"
+      },
+      {
+        "model_code": "AX-FER2815-PE",
+        "category_en": "Choke",
+        "category_th": "โช้ก",
+        "description_en": "Ferrite choke, 28 mm dia., for motors 15 kW or below",
+        "description_th": "โช้กเฟอร์ไรต์ 28 mm สำหรับมอเตอร์ไม่เกิน 15 kW"
+      },
+      {
+        "model_code": "AX-FER5045-PE",
+        "category_en": "Choke",
+        "category_th": "โช้ก",
+        "description_en": "Ferrite choke, 50 mm dia., for motors 45 kW or below",
+        "description_th": "โช้กเฟอร์ไรต์ 50 mm สำหรับมอเตอร์ไม่เกิน 45 kW"
+      },
+      {
+        "model_code": "3G3AX-OP01",
+        "category_en": "Digital operator",
+        "category_th": "ชุดควบคุมดิจิทัล",
+        "description_en": "LED remote operator, cable max. 3 m",
+        "description_th": "รีโมตโอเปอเรเตอร์ LED สายยาวสูงสุด 3 m"
+      },
+      {
+        "model_code": "3G3AX-CAJOP300-EE",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Remote operator cable, 3 m",
+        "description_th": "สายต่อรีโมตโอเปอเรเตอร์ 3 m"
+      },
+      {
+        "model_code": "4X-KITMINI",
+        "category_en": "Mounting kit",
+        "category_th": "ชุดยึด",
+        "description_en": "Panel mounting kit for LED operator",
+        "description_th": "ชุดยึดโอเปอเรเตอร์ LED บนหน้าตู้"
+      },
+      {
+        "model_code": "3G3AX-MX2-ECT",
+        "category_en": "Communication option",
+        "category_th": "บอร์ดสื่อสาร",
+        "description_en": "EtherCAT option board",
+        "description_th": "บอร์ดเสริม EtherCAT"
+      }
+    ]
+  },
   "_report": {
     "status": "partial",
     "family_name": "MX2 Series is correct. Current EU product page is titled 'MX2 Series Type EV2' and lists 27 models 3G3MX2-AB001-EV2 .. 3G3MX2-A4150-EV2. Older EU models (3G3MX2-A□□□□-E, IP54 -D-/-C-, finless -P-) appear in brochure I113E p.9 type designation; Asia/US version is 'MX2 Series V1 type' (3G3MX2-A□□□□-V1, brochure I917). All start with '3G3MX2-'.",
@@ -220,24 +970,107 @@
       "Ambient temperature lower limit (sign lost in extraction: '� 10�C to 50�C', likely -10°C; not stated)"
     ],
     "inferred": [
-      { "field": "tagline / tagline_th", "text": "General purpose inverter born to drive machines...", "why": "Built from datasheet p.1 'Born to drive machines' and feature list." },
-      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from datasheet I115E p.1-3, EU product page and brochure I917 p.6." },
-      { "field": "highlights", "text": "All 6 titles and bodies", "why": "Condensed from brochure I113E p.2-7 and datasheet p.1; titles chosen by editor." },
-      { "field": "key_specs 'Rated motor output'", "text": "0.1 to 15 kW (CT)", "why": "Combined from datasheet p.1 ratings list; CT label from p.2 table headings." },
-      { "field": "spec_groups 'I/O and communication' Multi-function inputs '7'", "text": "7", "why": "Counted from control circuit terminals 1-7 in datasheet p.12." },
-      { "field": "spec_groups 'I/O and communication' Outputs", "text": "2 transistor outputs (27 VDC, 50 mA max), 1 relay output (250 VAC 2.5 A), analog voltage output, pulse train output", "why": "Counted from datasheet p.12 terminal table (11/EDM, 12, AL0/AL1/AL2, AM analog output 10 VDC, EO pulse output); table extraction was scrambled." },
-      { "field": "spec_groups 'Protection and environment' Ambient temperature", "text": "Up to 50°C (...)", "why": "Lower limit sign unreadable in datasheet p.3 extraction; only upper limit stated." },
-      { "field": "application_items", "text": "Cranes, Winders, Pumps", "why": "From application software listed on EU product page (Crane solutions, RX/MX2 Winder application software, MX2 Pump Sequencer); not an applications list in a datasheet." },
-      { "field": "spec_groups grouping and labels", "text": "Group titles", "why": "Grouping chosen by editor." },
-      { "field": "symbols lost in PDF text extraction", "text": "°, ², Ω", "why": "pdftotext output replacement characters; restored by editor." }
+      {
+        "field": "tagline / tagline_th",
+        "text": "General purpose inverter born to drive machines...",
+        "why": "Built from datasheet p.1 'Born to drive machines' and feature list."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from datasheet I115E p.1-3, EU product page and brochure I917 p.6."
+      },
+      {
+        "field": "highlights",
+        "text": "All 6 titles and bodies",
+        "why": "Condensed from brochure I113E p.2-7 and datasheet p.1; titles chosen by editor."
+      },
+      {
+        "field": "key_specs 'Rated motor output'",
+        "text": "0.1 to 15 kW (CT)",
+        "why": "Combined from datasheet p.1 ratings list; CT label from p.2 table headings."
+      },
+      {
+        "field": "spec_groups 'I/O and communication' Multi-function inputs '7'",
+        "text": "7",
+        "why": "Counted from control circuit terminals 1-7 in datasheet p.12."
+      },
+      {
+        "field": "spec_groups 'I/O and communication' Outputs",
+        "text": "2 transistor outputs (27 VDC, 50 mA max), 1 relay output (250 VAC 2.5 A), analog voltage output, pulse train output",
+        "why": "Counted from datasheet p.12 terminal table (11/EDM, 12, AL0/AL1/AL2, AM analog output 10 VDC, EO pulse output); table extraction was scrambled."
+      },
+      {
+        "field": "spec_groups 'Protection and environment' Ambient temperature",
+        "text": "Up to 50°C (...)",
+        "why": "Lower limit sign unreadable in datasheet p.3 extraction; only upper limit stated."
+      },
+      {
+        "field": "application_items",
+        "text": "Cranes, Winders, Pumps",
+        "why": "From application software listed on EU product page (Crane solutions, RX/MX2 Winder application software, MX2 Pump Sequencer); not an applications list in a datasheet."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles",
+        "why": "Grouping chosen by editor."
+      },
+      {
+        "field": "symbols lost in PDF text extraction",
+        "text": "°, ², Ω",
+        "why": "pdftotext output replacement characters; restored by editor."
+      },
+      {
+        "field": "comparison",
+        "text": "Min. braking resistor, braking torque and reactor accessories left out",
+        "why": "Braking rows have 6 values for 11 models (merged cells) and cannot be mapped per model; reactors are sized per model (30+ codes)."
+      }
     ],
     "needs_manual_download": [
-      { "file": "MX2 Series Type EV2 User's Manual (Cat. No. I666), 28.5 MB (>10 MB)", "url": "https://files.omron.eu/downloads/latest/manual/en/i666_mx2_series_type_ev2_users_manual_en.pdf" },
-      { "file": "JX/MX2-V1/RX-V1 catalog I917-E1-08 (ia.omron.com, 403 for scripts, per JX run)", "url": "https://www.ia.omron.com/data_pdf/cat/jx_mx2-v1_rx-v1_i917-e1_8_2_csm1007299.pdf" }
+      {
+        "file": "MX2 Series Type EV2 User's Manual (Cat. No. I666), 28.5 MB (>10 MB)",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/i666_mx2_series_type_ev2_users_manual_en.pdf"
+      },
+      {
+        "file": "JX/MX2-V1/RX-V1 catalog I917-E1-08 (ia.omron.com, 403 for scripts, per JX run)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/jx_mx2-v1_rx-v1_i917-e1_8_2_csm1007299.pdf"
+      }
     ],
     "variants": {
       "included": "3G3MX2-AB□□□-EV2 (1-phase 200 V), 3G3MX2-A2□□□-EV2 (3-phase 200 V), 3G3MX2-A4□□□-EV2 (3-phase 400 V); also older 3G3MX2-A□□□□-E, IP54 3G3MX2-D/-C, finless -P- and 3G3MX2-A□□□□-V1 if present in products.",
       "other_prefixes_used_in_system": "3G3AX-MX2-ECT (EtherCAT option), 3G3AX-OP01, 3G3AX-CAJOP300-EE, AX-FIC (filters), AX-FER (chokes), braking resistors. Not caught by '3G3MX2-'. Prefix not changed."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "MX2-EV2 Variable Speed Drives datasheet (Cat. No. I115E-EN-02B), p.2-3, 15-17",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/i115e_mx2-ev2_-_variable_speed_drives_datasheet_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.common Ambient temperature",
+        "text": "-10 to 50 °C",
+        "why": "pdftotext shows \" 10C to 50C\"; minus sign restored by context. Check PDF.",
+        "source": "i115e_mx2-ev2 datasheet (Cat. No. I115E-EN-02B) p.3"
+      },
+      {
+        "field": "comparison.common Allowable frequency fluctuation",
+        "text": "5%",
+        "why": "Text shows \"5%\"; a ± sign may be lost in extraction. Check PDF.",
+        "source": "i115e_mx2-ev2 datasheet (Cat. No. I115E-EN-02B) p.2"
+      },
+      {
+        "field": "comparison.common Max. output frequency vs Output frequency range",
+        "text": "400 Hz / 0.10–590.00 Hz",
+        "why": "Rating table says max. output frequency 400 Hz, common specs say output frequency range 0.10..590.00 Hz. Both kept as written.",
+        "source": "i115e_mx2-ev2 datasheet (Cat. No. I115E-EN-02B) p.2-3"
+      },
+      {
+        "field": "comparison.accessories AX-FIC1030-SE / AX-FIM1024-SE",
+        "text": "both listed for AB015/AB022",
+        "why": "Filter table has footnotes *1 / *2 that pdftotext did not keep; meaning of the two options not verified.",
+        "source": "i115e_mx2-ev2 datasheet (Cat. No. I115E-EN-02B) p.15"
+      }
+    ]
   }
 }

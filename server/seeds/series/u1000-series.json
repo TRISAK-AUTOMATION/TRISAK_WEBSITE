@@ -444,6 +444,892 @@
       "u1000l": "UKCA declaration title names 'U1000/U1000L'; U1000L not described in the documents read.",
       "prefix_note": "model_prefixes left null by instruction. Candidate would be 'CIMR-U' (check it does not overlap other CIMR- series).",
       "category_note": "Yaskawa Europe lists U1000 under AC Drives > Regenerative Solutions, next to D1000 and R1000."
-    }
+    },
+    "review": [
+      {
+        "field": "comparison.models[].specs (HD rating)",
+        "text": "ND values only",
+        "why": "Power ratings tables give input current, input capacity and output current for ND only; HD current not stated per model.",
+        "source": "YEU_INV_U1000_EN v3, Power ratings"
+      },
+      {
+        "field": "comparison.models[].specs.carrier_max (CIMR-UC4A0930AAB)",
+        "text": "3 kHz",
+        "why": "0930 shows only '3kHz'; adjustable max. not stated, set '–'.",
+        "source": "YEU_INV_U1000_EN v3, Power ratings 400 V continued"
+      },
+      {
+        "field": "comparison.common Input power factor",
+        "text": "0.98% or more",
+        "why": "Brochure prints '0.98% or more'; written as 0.98 (power factor is not a percent).",
+        "source": "YEU_INV_U1000_EN v3, Power ratings"
+      },
+      {
+        "field": "comparison.accessories B84143B1000S080 / B84143B1600S080",
+        "text": "External EMC filter 400V table",
+        "why": "Table lists 5 models (0477–0930) but only 2 part numbers; model-to-filter mapping beyond 0477 unclear in text layer.",
+        "source": "YEU_INV_U1000_EN v3, Dimensions 720 A and above"
+      },
+      {
+        "field": "comparison.accessories EZZ022745A–F",
+        "text": "NEMA 1 kit A–F with 12 size lines",
+        "why": "Kit-letter-to-size pairing scrambled in text layer; kept as one entry.",
+        "source": "YEU_INV_U1000_EN v3, Options"
+      },
+      {
+        "field": "comparison.models[].model_code",
+        "text": "CIMR-UC4A0477AAB … 0930AAB",
+        "why": "Suffix B on 477 A and above as printed in the dimensions tables (spec letter 'o' shown as placeholder; A = standard used).",
+        "source": "YEU_INV_U1000_EN v3, Dimensions"
+      },
+      {
+        "field": "comparison.columns lc",
+        "text": "External (0720, 0900, 0930) / – (others)",
+        "why": "check-comparison REVIEW: only 3 of 33 models need an external LC filter; kept as a column.",
+        "source": "YEU_INV_U1000_EN v3, Dimensions 720 A and above"
+      }
+    ],
+    "comparison_sources": [
+      {
+        "label": "U1000 Low Harmonics Regenerative Matrix Converter brochure (YEU_INV_U1000_EN v3, 11/2019), Yaskawa Europe, Technical specification / Dimensions / Options",
+        "url": "https://www.yaskawa.eu.com/Global%20Assets/Downloads/Brochures_Catalogues/Inverter_Drives/U1000/YEU_Inv_U1000_EN_v3_web.pdf"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Input voltage",
+        "label_th": "แรงดันไฟเข้า",
+        "value": "200 V class: three-phase 200–240 VAC; 400 V class: three-phase 380–480 VAC; 50/60 Hz, -15% to +10%"
+      },
+      {
+        "label_en": "Allowable frequency fluctuation",
+        "label_th": "ความถี่ไฟเข้าที่ยอมให้เปลี่ยนแปลง",
+        "value": "±3% (frequency fluctuation rate 1 Hz/100 ms or less)"
+      },
+      {
+        "label_en": "Allowable phase voltage unbalance",
+        "label_th": "แรงดันเฟสไม่สมดุลที่ยอมได้",
+        "value": "2% or less"
+      },
+      {
+        "label_en": "Harmonic current distortion",
+        "label_th": "ความเพี้ยนฮาร์มอนิกของกระแส",
+        "value": "5% or less (IEEE 519 compliant)"
+      },
+      {
+        "label_en": "Input power factor",
+        "label_th": "Power factor อินพุต",
+        "value": "0.98 or more (during rated operation)"
+      },
+      {
+        "label_en": "Overload tolerance",
+        "label_th": "พิกัดโหลดเกิน",
+        "value": "HD: 150% of rated output current for 60 s; ND: 120% of rated output current for 60 s"
+      },
+      {
+        "label_en": "Max. output frequency",
+        "label_th": "ความถี่เอาต์พุตสูงสุด",
+        "value": "400 Hz (user adjustable)"
+      },
+      {
+        "label_en": "Max. output voltage",
+        "label_th": "แรงดันเอาต์พุตสูงสุด",
+        "value": "Proportional to input voltage"
+      },
+      {
+        "label_en": "Braking torque",
+        "label_th": "แรงบิดเบรก",
+        "value": "Same value as overload tolerance (power regeneration built in)"
+      },
+      {
+        "label_en": "Enclosure",
+        "label_th": "ตัวถัง",
+        "value": "IP00"
+      },
+      {
+        "label_en": "Model code specification letter",
+        "label_th": "ตัวอักษรสเปกในรหัสรุ่น",
+        "value": "A: standard; E: EMC filter built-in (up to 414 A)"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "-10 to +50 °C (IP00); -10 to +40 °C (IP20/UL Type 1)"
+      },
+      {
+        "label_en": "Storage temperature",
+        "label_th": "อุณหภูมิเก็บรักษา",
+        "value": "-20 to +60 °C"
+      },
+      {
+        "label_en": "Humidity",
+        "label_th": "ความชื้น",
+        "value": "95% RH or less (non-condensing)"
+      },
+      {
+        "label_en": "Altitude",
+        "label_th": "ความสูงติดตั้ง",
+        "value": "Max. 1,000 m (max. 3,000 m with output current and voltage derating)"
+      },
+      {
+        "label_en": "Standards",
+        "label_th": "มาตรฐาน",
+        "value": "UL508C, IEC/EN 61800-3, IEC/EN 61800-5-1, EN ISO 13849-1 Cat.3 PLe, IEC/EN 61508 SIL3; marine (BV, NK, Lloyd's, DNV-GL, KR, ABS)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "vclass",
+        "label_en": "Voltage class",
+        "label_th": "คลาสแรงดัน",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "out",
+        "label_en": "Rated output current (ND)",
+        "label_th": "กระแสเอาต์พุตพิกัด (ND)",
+        "unit": "A",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Output current ND (A)",
+        "short_label_th": "กระแสเอาต์พุต ND (A)"
+      },
+      {
+        "key": "in",
+        "label_en": "Input current (ND)",
+        "label_th": "กระแสอินพุต (ND)",
+        "unit": "A",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "kva",
+        "label_en": "Rated input capacity (ND)",
+        "label_th": "พิกัดกำลังอินพุต (ND)",
+        "unit": "kVA",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Input capacity ND (kVA)",
+        "short_label_th": "กำลังอินพุต ND (kVA)"
+      },
+      {
+        "key": "carrier",
+        "label_en": "Carrier frequency, default",
+        "label_th": "ความถี่พาหะ ค่าเริ่มต้น",
+        "unit": "kHz",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Carrier freq. (kHz)",
+        "short_label_th": "ความถี่พาหะ (kHz)"
+      },
+      {
+        "key": "carrier_max",
+        "label_en": "Carrier frequency, adjustable up to",
+        "label_th": "ความถี่พาหะ ปรับได้สูงสุด",
+        "unit": "kHz",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Carrier max. (kHz)",
+        "short_label_th": "พาหะสูงสุด (kHz)"
+      },
+      {
+        "key": "emc",
+        "label_en": "EMC filter",
+        "label_th": "ฟิลเตอร์ EMC",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "lc",
+        "label_en": "LC filter",
+        "label_th": "ฟิลเตอร์ LC",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "CIMR-UC2A0028AAA",
+        "specs": {
+          "vclass": "200 V",
+          "out": "28",
+          "in": "25",
+          "kva": "12",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC2A0042AAA",
+        "specs": {
+          "vclass": "200 V",
+          "out": "42",
+          "in": "38",
+          "kva": "17",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC2A0054AAA",
+        "specs": {
+          "vclass": "200 V",
+          "out": "54",
+          "in": "49",
+          "kva": "22",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC2A0068AAA",
+        "specs": {
+          "vclass": "200 V",
+          "out": "68",
+          "in": "62",
+          "kva": "28",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC2A0081AAA",
+        "specs": {
+          "vclass": "200 V",
+          "out": "81",
+          "in": "74",
+          "kva": "34",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC2A0104AAA",
+        "specs": {
+          "vclass": "200 V",
+          "out": "104",
+          "in": "95",
+          "kva": "43",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC2A0130AAA",
+        "specs": {
+          "vclass": "200 V",
+          "out": "130",
+          "in": "118",
+          "kva": "54",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC2A0154AAA",
+        "specs": {
+          "vclass": "200 V",
+          "out": "154",
+          "in": "140",
+          "kva": "64",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC2A0192AAA",
+        "specs": {
+          "vclass": "200 V",
+          "out": "192",
+          "in": "175",
+          "kva": "80",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC2A0248AAA",
+        "specs": {
+          "vclass": "200 V",
+          "out": "248",
+          "in": "226",
+          "kva": "103",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0011AAA",
+        "specs": {
+          "vclass": "400 V",
+          "out": "11",
+          "in": "10",
+          "kva": "9",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0014AAA",
+        "specs": {
+          "vclass": "400 V",
+          "out": "14",
+          "in": "13",
+          "kva": "12",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0021AAA",
+        "specs": {
+          "vclass": "400 V",
+          "out": "21",
+          "in": "19",
+          "kva": "17",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0027AAA",
+        "specs": {
+          "vclass": "400 V",
+          "out": "27",
+          "in": "25",
+          "kva": "22",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0034AAA",
+        "specs": {
+          "vclass": "400 V",
+          "out": "34",
+          "in": "31",
+          "kva": "28",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0040AAA",
+        "specs": {
+          "vclass": "400 V",
+          "out": "40",
+          "in": "36",
+          "kva": "33",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0052AAA",
+        "specs": {
+          "vclass": "400 V",
+          "out": "52",
+          "in": "47",
+          "kva": "43",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0065AAA",
+        "specs": {
+          "vclass": "400 V",
+          "out": "65",
+          "in": "59",
+          "kva": "54",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0077AAA",
+        "specs": {
+          "vclass": "400 V",
+          "out": "77",
+          "in": "70",
+          "kva": "64",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0096AAA",
+        "specs": {
+          "vclass": "400 V",
+          "out": "96",
+          "in": "87",
+          "kva": "80",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0124AAA",
+        "specs": {
+          "vclass": "400 V",
+          "out": "124",
+          "in": "113",
+          "kva": "103",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0156AAA",
+        "specs": {
+          "vclass": "400 V",
+          "out": "156",
+          "in": "142",
+          "kva": "130",
+          "carrier": "4",
+          "carrier_max": "10",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0180AAA",
+        "specs": {
+          "vclass": "400 V",
+          "out": "180",
+          "in": "164",
+          "kva": "150",
+          "carrier": "4",
+          "carrier_max": "6",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0216AAA",
+        "specs": {
+          "vclass": "400 V",
+          "out": "216",
+          "in": "197",
+          "kva": "180",
+          "carrier": "4",
+          "carrier_max": "6",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0240AAA",
+        "specs": {
+          "vclass": "400 V",
+          "out": "240",
+          "in": "218",
+          "kva": "200",
+          "carrier": "4",
+          "carrier_max": "6",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0302AAA",
+        "specs": {
+          "vclass": "400 V",
+          "out": "302",
+          "in": "275",
+          "kva": "251",
+          "carrier": "4",
+          "carrier_max": "6",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0361AAA",
+        "specs": {
+          "vclass": "400 V",
+          "out": "361",
+          "in": "329",
+          "kva": "300",
+          "carrier": "4",
+          "carrier_max": "6",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0414AAA",
+        "specs": {
+          "vclass": "400 V",
+          "out": "414",
+          "in": "377",
+          "kva": "344",
+          "carrier": "4",
+          "carrier_max": "6",
+          "emc": "Built-in (spec E)",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0477AAB",
+        "specs": {
+          "vclass": "400 V",
+          "out": "477",
+          "in": "434",
+          "kva": "396",
+          "carrier": "4",
+          "carrier_max": "6",
+          "emc": "External",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0590AAB",
+        "specs": {
+          "vclass": "400 V",
+          "out": "590",
+          "in": "537",
+          "kva": "490",
+          "carrier": "4",
+          "carrier_max": "6",
+          "emc": "External",
+          "lc": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0720AAB",
+        "specs": {
+          "vclass": "400 V",
+          "out": "720",
+          "in": "655",
+          "kva": "598",
+          "carrier": "4",
+          "carrier_max": "6",
+          "emc": "External",
+          "lc": "External"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0900AAB",
+        "specs": {
+          "vclass": "400 V",
+          "out": "900",
+          "in": "819",
+          "kva": "748",
+          "carrier": "4",
+          "carrier_max": "6",
+          "emc": "External",
+          "lc": "External"
+        }
+      },
+      {
+        "model_code": "CIMR-UC4A0930AAB",
+        "specs": {
+          "vclass": "400 V",
+          "out": "930",
+          "in": "846",
+          "kva": "773",
+          "carrier": "3",
+          "carrier_max": "–",
+          "emc": "External",
+          "lc": "External"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "EUJ711830",
+        "category_en": "External LC filter",
+        "category_th": "ฟิลเตอร์ LC ภายนอก",
+        "description_en": "400 V, for CIMR-UC4A0720AAB",
+        "description_th": "400 V สำหรับ CIMR-UC4A0720AAB"
+      },
+      {
+        "model_code": "EUJ711840",
+        "category_en": "External LC filter",
+        "category_th": "ฟิลเตอร์ LC ภายนอก",
+        "description_en": "400 V, for CIMR-UC4A0900AAB",
+        "description_th": "400 V สำหรับ CIMR-UC4A0900AAB"
+      },
+      {
+        "model_code": "EUJ711850",
+        "category_en": "External LC filter",
+        "category_th": "ฟิลเตอร์ LC ภายนอก",
+        "description_en": "400 V, for CIMR-UC4A0930AAB",
+        "description_th": "400 V สำหรับ CIMR-UC4A0930AAB"
+      },
+      {
+        "model_code": "B84143B1000S080",
+        "category_en": "External EMC filter",
+        "category_th": "ฟิลเตอร์ EMC ภายนอก",
+        "description_en": "400 V, for 477 A and above (first entry in the brochure table, CIMR-UC4A0477AAB)",
+        "description_th": "400 V สำหรับรุ่น 477 A ขึ้นไป (แถวแรกในตาราง CIMR-UC4A0477AAB)"
+      },
+      {
+        "model_code": "B84143B1600S080",
+        "category_en": "External EMC filter",
+        "category_th": "ฟิลเตอร์ EMC ภายนอก",
+        "description_en": "400 V, for 477 A and above (second entry in the brochure table)",
+        "description_th": "400 V สำหรับรุ่น 477 A ขึ้นไป (แถวที่สองในตาราง)"
+      },
+      {
+        "model_code": "AI-A3",
+        "category_en": "I/O option",
+        "category_th": "ออปชัน I/O",
+        "description_en": "Analog input card, 3 inputs",
+        "description_th": "การ์ดอินพุตอนาล็อก 3 ช่อง"
+      },
+      {
+        "model_code": "AO-A3",
+        "category_en": "I/O option",
+        "category_th": "ออปชัน I/O",
+        "description_en": "Analog output card, 2 additional outputs",
+        "description_th": "การ์ดเอาต์พุตอนาล็อกเพิ่ม 2 ช่อง"
+      },
+      {
+        "model_code": "DI-A3",
+        "category_en": "I/O option",
+        "category_th": "ออปชัน I/O",
+        "description_en": "Digital input card (BCD code)",
+        "description_th": "การ์ดอินพุตดิจิทัล (BCD)"
+      },
+      {
+        "model_code": "DO-A3",
+        "category_en": "I/O option",
+        "category_th": "ออปชัน I/O",
+        "description_en": "Digital output card (6 open collector, 2 relays)",
+        "description_th": "การ์ดเอาต์พุตดิจิทัล (open collector 6, รีเลย์ 2)"
+      },
+      {
+        "model_code": "SI-C3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "CC-Link",
+        "description_th": "CC-Link"
+      },
+      {
+        "model_code": "SI-EL3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "POWERLINK",
+        "description_th": "POWERLINK"
+      },
+      {
+        "model_code": "SI-EN3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "EtherNet/IP",
+        "description_th": "EtherNet/IP"
+      },
+      {
+        "model_code": "SI-EN3D",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "EtherNet/IP, dual port",
+        "description_th": "EtherNet/IP, แบบ 2 พอร์ต"
+      },
+      {
+        "model_code": "SI-EM3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "Modbus/TCP",
+        "description_th": "Modbus/TCP"
+      },
+      {
+        "model_code": "SI-EM3D",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "Modbus/TCP, dual port",
+        "description_th": "Modbus/TCP, แบบ 2 พอร์ต"
+      },
+      {
+        "model_code": "SI-EP3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "PROFINET",
+        "description_th": "PROFINET"
+      },
+      {
+        "model_code": "SI-ES3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "EtherCAT",
+        "description_th": "EtherCAT"
+      },
+      {
+        "model_code": "SI-N3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "DeviceNet",
+        "description_th": "DeviceNet"
+      },
+      {
+        "model_code": "SI-P3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "PROFIBUS-DP",
+        "description_th": "PROFIBUS-DP"
+      },
+      {
+        "model_code": "SI-S3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "CANopen",
+        "description_th": "CANopen"
+      },
+      {
+        "model_code": "SI-T3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "MECHATROLINK-II",
+        "description_th": "MECHATROLINK-II"
+      },
+      {
+        "model_code": "PS-U10H",
+        "category_en": "Power supply",
+        "category_th": "แหล่งจ่ายไฟ",
+        "description_en": "24 V control power supply card, 400 V",
+        "description_th": "การ์ดแหล่งจ่ายไฟควบคุม 24 V รุ่น 400 V"
+      },
+      {
+        "model_code": "PG-B3",
+        "category_en": "Speed feedback option",
+        "category_th": "ออปชันป้อนกลับความเร็ว",
+        "description_en": "Open collector PG interface, 50 kHz",
+        "description_th": "PG แบบ open collector 50 kHz"
+      },
+      {
+        "model_code": "PG-X3",
+        "category_en": "Speed feedback option",
+        "category_th": "ออปชันป้อนกลับความเร็ว",
+        "description_en": "Line driver PG interface, 300 kHz",
+        "description_th": "PG แบบ line driver 300 kHz"
+      },
+      {
+        "model_code": "PG-F3",
+        "category_en": "Speed feedback option",
+        "category_th": "ออปชันป้อนกลับความเร็ว",
+        "description_en": "EnDat encoder interface card",
+        "description_th": "การ์ดเชื่อมต่อเอนโค้ดเดอร์ EnDat"
+      },
+      {
+        "model_code": "PG-RT3",
+        "category_en": "Speed feedback option",
+        "category_th": "ออปชันป้อนกลับความเร็ว",
+        "description_en": "Resolver interface card",
+        "description_th": "การ์ดเชื่อมต่อ resolver"
+      },
+      {
+        "model_code": "JVOP-180",
+        "category_en": "Operator",
+        "category_th": "ชุดควบคุม (Operator)",
+        "description_en": "LCD operator, 1000 series (included as standard)",
+        "description_th": "LCD operator ซีรีส์ 1000 (ให้มาเป็นมาตรฐาน)"
+      },
+      {
+        "model_code": "JVOP-182",
+        "category_en": "Operator",
+        "category_th": "ชุดควบคุม (Operator)",
+        "description_en": "LED operator, 5-digit 8-segment, 1000 series",
+        "description_th": "LED operator 5 หลัก 8 segment ซีรีส์ 1000"
+      },
+      {
+        "model_code": "EZZ020642A",
+        "category_en": "Operator attachment",
+        "category_th": "อุปกรณ์ติดตั้ง Operator",
+        "description_en": "IP20 operator attachment with screws",
+        "description_th": "อุปกรณ์ติดตั้ง Operator IP20 แบบสกรู"
+      },
+      {
+        "model_code": "EZZ020642B",
+        "category_en": "Operator attachment",
+        "category_th": "อุปกรณ์ติดตั้ง Operator",
+        "description_en": "IP20 operator attachment with nuts",
+        "description_th": "อุปกรณ์ติดตั้ง Operator IP20 แบบน็อต"
+      },
+      {
+        "model_code": "EUOP-V11001",
+        "category_en": "Mounting frame",
+        "category_th": "เฟรมติดตั้ง",
+        "description_en": "IP54/65 LCD/LED operator mounting frame for cabinet door",
+        "description_th": "เฟรม IP54/65 ติดตั้ง Operator ที่ประตูตู้"
+      },
+      {
+        "model_code": "JVOP-181",
+        "category_en": "Copy unit",
+        "category_th": "ชุดคัดลอกพารามิเตอร์",
+        "description_en": "Copy unit with USB converter",
+        "description_th": "ชุดคัดลอกพารามิเตอร์พร้อมตัวแปลง USB"
+      },
+      {
+        "model_code": "WV001-YEG",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "1 m extension cable for remote digital operator",
+        "description_th": "สายต่อขยาย 1 m สำหรับ Operator ระยะไกล"
+      },
+      {
+        "model_code": "WV003-YEG",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "3 m extension cable for remote digital operator",
+        "description_th": "สายต่อขยาย 3 m สำหรับ Operator ระยะไกล"
+      },
+      {
+        "model_code": "EZZ022745A–F",
+        "category_en": "NEMA 1 kit",
+        "category_th": "ชุด NEMA 1",
+        "description_en": "NEMA 1 kits A to F by model size (200 V 28–248 A, 400 V 11–414 A)",
+        "description_th": "ชุด NEMA 1 แบบ A ถึง F ตามขนาดรุ่น (200 V 28–248 A, 400 V 11–414 A)"
+      }
+    ]
   }
 }

@@ -368,6 +368,323 @@
     "variants": {
       "included": "Gray scale sets ZFV-R1010/R1015/R1020/R1025/R5010/R5015/R5020/R5025; heads ZFV-SR10, ZFV-SR50; amplifiers ZFV-A10/A15/A20/A25. Colour heads ZFV-SC10, ZFV-SC50, ZFV-SC90, ZFV-SC150; amplifiers ZFV-CA40/CA45. Cables ZFV-XC3B, ZFV-XC8B, ZFV-XC3BR. All start with 'ZFV-'.",
       "other_prefixes_used_in_system": "Data storage units ZS-DSU11/ZS-DSU41, controller link unit ZS-XCN, panel-mounting adapters ZS-XPM1/ZS-XPM2 (brochure text shows 'ZS-XOM1', likely extraction error). Not caught by 'ZFV-'. Prefix not changed."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "ZFV Vision Sensor Brochure (KPP_ZFV_Colour_01_EN_INT)",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/zfv_brochure_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models",
+        "text": "Models = amplifier units ZFV-A10/A15/A20/A25 and ZFV-CA40/CA45; sensor heads listed as accessories",
+        "why": "Sets of sensor head + amplifier (ZFV-R1010, R1015, R1020, R1025, R5010, R5015, R5020, R5025) are not listed as rows; they combine ZFV-SR heads with ZFV-A amplifiers.",
+        "source": "zfv_brochure_en.pdf (KPP_ZFV_Colour_01_EN_INT) p.8"
+      },
+      {
+        "field": "comparison.models[].serial",
+        "text": "–",
+        "why": "Monochrome amplifier spec table lists no serial I/O row; colour amplifier lists USB 2.0 and RS-232C. check-comparison REVIEW: same value except '–'.",
+        "source": "zfv_brochure_en.pdf (KPP_ZFV_Colour_01_EN_INT) p.9-10"
+      },
+      {
+        "field": "comparison.models[].function",
+        "text": "–",
+        "why": "Colour amplifiers are not split into single-function/standard types.",
+        "source": "zfv_brochure_en.pdf (KPP_ZFV_Colour_01_EN_INT) p.8"
+      },
+      {
+        "field": "comparison.accessories ZFV-SC10..SC150",
+        "text": "Narrow View / Standard View / Wide View / Ultra-wide View",
+        "why": "Ordering table view names are column-scrambled and spec table calls ZFV-SC50 'Wide View'; view names left out of descriptions.",
+        "source": "zfv_brochure_en.pdf (KPP_ZFV_Colour_01_EN_INT) p.8 vs p.10"
+      },
+      {
+        "field": "comparison.accessories ZFV-SR50",
+        "text": "38–194 mm (ordering, spec header) vs chart label 31–187 mm",
+        "why": "Relation chart in the monochrome spec table shows 31 mm / 187 mm; ordering table and spec row say 38 to 194 mm.",
+        "source": "zfv_brochure_en.pdf (KPP_ZFV_Colour_01_EN_INT) p.8-9"
+      },
+      {
+        "field": "discontinued",
+        "text": "ZFV / ZFV-C orders closed March 2021",
+        "why": "From existing _report (Omron Japan family pages); all models in table affected.",
+        "source": "fa.omron.co.jp/products/family/1523/, /1746/"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "20.4–26.4 VDC (including ripple)"
+      },
+      {
+        "label_en": "Resolution",
+        "label_th": "ความละเอียด",
+        "value": "468 × 432 (H × V) max."
+      },
+      {
+        "label_en": "Sensing area",
+        "label_th": "พื้นที่ตรวจจับ",
+        "value": "Full screen"
+      },
+      {
+        "label_en": "Bank selection",
+        "label_th": "การเลือกแบงก์",
+        "value": "8 banks"
+      },
+      {
+        "label_en": "Output signals",
+        "label_th": "สัญญาณเอาต์พุต",
+        "value": "Control output (OUTPUT), enable output (ENABLE), error output (ERROR)"
+      },
+      {
+        "label_en": "Input signals",
+        "label_th": "สัญญาณอินพุต",
+        "value": "Measurement trigger (TRIG), bank selection (BANK1 to BANK3), teaching (TEACH)"
+      },
+      {
+        "label_en": "Sensor head interface",
+        "label_th": "อินเทอร์เฟซหัวเซนเซอร์",
+        "value": "Digital interface"
+      },
+      {
+        "label_en": "Image display",
+        "label_th": "จอแสดงภาพ",
+        "value": "1.8-inch TFT LCD (557 × 234 dots)"
+      },
+      {
+        "label_en": "Other functions",
+        "label_th": "ฟังก์ชันอื่น",
+        "value": "Output ON for OK or NG, ON/OFF delay, one-shot output, ECO mode"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP20 (IEC 60529)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "image",
+        "label_en": "Image type",
+        "label_th": "ชนิดภาพ",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "function",
+        "label_en": "Function type",
+        "label_th": "ชนิดฟังก์ชัน",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "output",
+        "label_en": "Output",
+        "label_th": "เอาต์พุต",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "inspection",
+        "label_en": "Inspection items",
+        "label_th": "รายการตรวจ",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "serial",
+        "label_en": "Serial I/O",
+        "label_th": "พอร์ตอนุกรม",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "current",
+        "label_en": "Current consumption, max.",
+        "label_th": "กระแสไฟสูงสุด",
+        "unit": "mA",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Current, max. (mA)"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "ZFV-A10",
+        "specs": {
+          "image": "Monochrome",
+          "function": "Single-function",
+          "output": "NPN",
+          "inspection": "Pattern, brightness",
+          "serial": "–",
+          "current": "600"
+        }
+      },
+      {
+        "model_code": "ZFV-A15",
+        "specs": {
+          "image": "Monochrome",
+          "function": "Single-function",
+          "output": "PNP",
+          "inspection": "Pattern, brightness",
+          "serial": "–",
+          "current": "600"
+        }
+      },
+      {
+        "model_code": "ZFV-A20",
+        "specs": {
+          "image": "Monochrome",
+          "function": "Standard",
+          "output": "NPN",
+          "inspection": "Pattern, brightness, area, width, position, count, characters",
+          "serial": "–",
+          "current": "600"
+        }
+      },
+      {
+        "model_code": "ZFV-A25",
+        "specs": {
+          "image": "Monochrome",
+          "function": "Standard",
+          "output": "PNP",
+          "inspection": "Pattern, brightness, area, width, position, count, characters",
+          "serial": "–",
+          "current": "600"
+        }
+      },
+      {
+        "model_code": "ZFV-CA40",
+        "specs": {
+          "image": "Color",
+          "function": "–",
+          "output": "NPN",
+          "inspection": "Pattern, brightness, area, width, position, count, hue",
+          "serial": "USB 2.0, RS-232C",
+          "current": "800"
+        }
+      },
+      {
+        "model_code": "ZFV-CA45",
+        "specs": {
+          "image": "Color",
+          "function": "–",
+          "output": "PNP",
+          "inspection": "Pattern, brightness, area, width, position, count, hue",
+          "serial": "USB 2.0, RS-232C",
+          "current": "800"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "ZFV-SR10",
+        "category_en": "Sensor head",
+        "category_th": "หัวเซนเซอร์",
+        "description_en": "Monochrome, narrow view; distance 34–49 mm; FOV 5 × 4.6 to 9 × 8.3 mm; red LED pulse lighting; cable 2 m",
+        "description_th": "ขาวดำ มุมแคบ; ระยะ 34–49 mm; FOV 5 × 4.6 ถึง 9 × 8.3 mm; ไฟ LED แดง; สาย 2 m"
+      },
+      {
+        "model_code": "ZFV-SR50",
+        "category_en": "Sensor head",
+        "category_th": "หัวเซนเซอร์",
+        "description_en": "Monochrome, wide view; distance 38–194 mm; FOV 10 × 9.2 to 50 × 46 mm; red LED pulse lighting; cable 2 m",
+        "description_th": "ขาวดำ มุมกว้าง; ระยะ 38–194 mm; FOV 10 × 9.2 ถึง 50 × 46 mm; ไฟ LED แดง; สาย 2 m"
+      },
+      {
+        "model_code": "ZFV-SC10",
+        "category_en": "Sensor head",
+        "category_th": "หัวเซนเซอร์",
+        "description_en": "Color; distance 34–49 mm; FOV 5 × 4.6 to 9 × 8.3 mm; 8 white LEDs; cable 2 m",
+        "description_th": "สี; ระยะ 34–49 mm; FOV 5 × 4.6 ถึง 9 × 8.3 mm; LED ขาว 8 ดวง; สาย 2 m"
+      },
+      {
+        "model_code": "ZFV-SC50",
+        "category_en": "Sensor head",
+        "category_th": "หัวเซนเซอร์",
+        "description_en": "Color; distance 31–187 mm; FOV 10 × 9.2 to 50 × 46 mm; 36 white LEDs; external lighting interface",
+        "description_th": "สี; ระยะ 31–187 mm; FOV 10 × 9.2 ถึง 50 × 46 mm; LED ขาว 36 ดวง; ต่อไฟภายนอกได้"
+      },
+      {
+        "model_code": "ZFV-SC90",
+        "category_en": "Sensor head",
+        "category_th": "หัวเซนเซอร์",
+        "description_en": "Color; distance 66–141 mm; FOV 50 × 46 to 90 × 83 mm",
+        "description_th": "สี; ระยะ 66–141 mm; FOV 50 × 46 ถึง 90 × 83 mm"
+      },
+      {
+        "model_code": "ZFV-SC150",
+        "category_en": "Sensor head",
+        "category_th": "หัวเซนเซอร์",
+        "description_en": "Color; distance 114–226 mm; FOV 90 × 83 to 150 × 138 mm",
+        "description_th": "สี; ระยะ 114–226 mm; FOV 90 × 83 ถึง 150 × 138 mm"
+      },
+      {
+        "model_code": "ZS-DSU11",
+        "category_en": "Data storage unit",
+        "category_th": "หน่วยเก็บข้อมูล",
+        "description_en": "24 VDC, NPN",
+        "description_th": "24 VDC, NPN"
+      },
+      {
+        "model_code": "ZS-DSU41",
+        "category_en": "Data storage unit",
+        "category_th": "หน่วยเก็บข้อมูล",
+        "description_en": "24 VDC, PNP",
+        "description_th": "24 VDC, PNP"
+      },
+      {
+        "model_code": "ZFV-XC3B",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Sensor head extension cable, 3 m",
+        "description_th": "สายต่อขยายหัวเซนเซอร์ 3 m"
+      },
+      {
+        "model_code": "ZFV-XC8B",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Sensor head extension cable, 8 m",
+        "description_th": "สายต่อขยายหัวเซนเซอร์ 8 m"
+      },
+      {
+        "model_code": "ZFV-XC3BR",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Sensor head extension cable, robot type, 3 m",
+        "description_th": "สายต่อขยายหัวเซนเซอร์ แบบ robot 3 m"
+      },
+      {
+        "model_code": "ZS-XCN",
+        "category_en": "Controller link unit",
+        "category_th": "หน่วยเชื่อมต่อคอนโทรลเลอร์",
+        "description_en": "Controller link unit",
+        "description_th": "หน่วยเชื่อมต่อคอนโทรลเลอร์"
+      },
+      {
+        "model_code": "ZS-XOM1",
+        "category_en": "Panel mounting adapter",
+        "category_th": "อะแดปเตอร์ติดตั้งบนแผง",
+        "description_en": "Panel mounting adapter, first unit",
+        "description_th": "อะแดปเตอร์ติดตั้งบนแผง ตัวแรก"
+      },
+      {
+        "model_code": "ZS-XPM2",
+        "category_en": "Panel mounting adapter",
+        "category_th": "อะแดปเตอร์ติดตั้งบนแผง",
+        "description_en": "Panel mounting adapter, additional units (for expansion)",
+        "description_th": "อะแดปเตอร์ติดตั้งบนแผง ตัวเพิ่ม (ขยาย)"
+      }
+    ]
   }
 }

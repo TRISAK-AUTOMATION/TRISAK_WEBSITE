@@ -466,6 +466,893 @@
       "model_code_pattern": "GA70{region}{voltage}{current code}{EMC filter}{enclosure}{environment}. Region: C = Europe. Voltage: 2 = 3-phase 200 V (2004-2415), 4 = 3-phase 400 V (4002-4H12). EMC filter: A no built-in filter, B C3 built-in (400 V class up to 675 A). Enclosure: A IP00, B IP20, W NEMA Type 12 heatsink. Environment: A standard, M moisture and dust. Examples: GA70C4004BBA, GA70C4250BBA; large 400 V models (4810 to 4H12) listed as GA70CxxxxAAM.",
       "prefix_note": "model_prefixes left empty by instruction. A candidate prefix would be 'GA70' (or 'GA70C' for Europe); check against GA500 ('GA50') and other GA products before setting.",
       "other_prefixes_used_in_system": "Option cards SI-xx3, JOHB-SMP3, PG-X3/PG-B3/PG-RT3, AI-A3/AO-A3/DI-A3/DO-A3; not part of this series."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "GA700 brochure YEU_INV_GA700_EN_v11 (05/2026), p.15-18 (specifications, options, ratings)",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d2124"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.columns (dimensions, weight)",
+        "text": "not included",
+        "why": "Ratings table has merged Height/Width/Depth/Weight cells spanning several rows; pdftotext cannot tell which rows each value covers. Add from the technical manual (96 MB, not downloaded) if needed.",
+        "source": "GA700 brochure YEU_INV_GA700_EN_v11 (05/2026), p.17-18"
+      },
+      {
+        "field": "comparison.models[].specs.dcl / brk",
+        "text": "No",
+        "why": "Brochure only says 'built-in (2110 to 2415; 4060 to 4675)' for DC link choke and 'built-in (2004 to 2313; 4002 to 4168)' for braking transistors; 'No' for the other models is inferred from those ranges.",
+        "source": "GA700 brochure YEU_INV_GA700_EN_v11 (05/2026), p.16"
+      },
+      {
+        "field": "comparison.models (GA70C4810AAM–GA70C4H12AAM)",
+        "text": "IP00, catalog code suffix AAM",
+        "why": "Brochure lists these under 'GA70CooooAAM' (enclosure A = IP00); the other rows are under 'GA70CooooBBA' (IP20, C3 filter built-in).",
+        "source": "GA700 brochure YEU_INV_GA700_EN_v11 (05/2026), p.18"
+      },
+      {
+        "field": "comparison.models[GA70C2415BBA].specs.kw_nd / a_nd",
+        "text": "–",
+        "why": "Brochure prints '110 / -' and '415 / -' (no ND rating).",
+        "source": "GA700 brochure YEU_INV_GA700_EN_v11 (05/2026), p.17"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Rated input voltage",
+        "label_th": "แรงดันไฟเข้าพิกัด",
+        "value": "200 V class: 200 to 240 VAC, 400 V class: 380 to 480 VAC, -15 to +10 %, 50/60 Hz ±5 %"
+      },
+      {
+        "label_en": "Overload capacity",
+        "label_th": "ความสามารถรับโหลดเกิน",
+        "value": "HD: 150 %/1 min; ND: 110 %/1 min"
+      },
+      {
+        "label_en": "Output frequency",
+        "label_th": "ความถี่เอาต์พุต",
+        "value": "0–590 Hz"
+      },
+      {
+        "label_en": "Carrier frequency",
+        "label_th": "ความถี่พาหะ",
+        "value": "8 kHz (HD) or 2 kHz (ND); max. 15 kHz"
+      },
+      {
+        "label_en": "Control inputs",
+        "label_th": "อินพุตควบคุม",
+        "value": "8 digital, 3 analog (current/voltage), 1 pulse (HTL, max. 32 kHz)"
+      },
+      {
+        "label_en": "Control outputs",
+        "label_th": "เอาต์พุตควบคุม",
+        "value": "4 digital, 2 analog (current/voltage), 1 pulse (HTL, max. 32 kHz), 24 VDC for sensors (max. 150 mA)"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "-10 to +50 °C (IP20), -10 to +40 °C (NEMA 1), up to +60 °C with derating"
+      },
+      {
+        "label_en": "Storage temperature",
+        "label_th": "อุณหภูมิจัดเก็บ",
+        "value": "-20 to +70 °C"
+      },
+      {
+        "label_en": "Humidity",
+        "label_th": "ความชื้น",
+        "value": "95 % RH or less (non-condensing)"
+      },
+      {
+        "label_en": "Altitude",
+        "label_th": "ความสูงติดตั้ง",
+        "value": "Up to 1,000 m without derating, up to 4,000 m with derating"
+      },
+      {
+        "label_en": "Functional safety",
+        "label_th": "ความปลอดภัยเชิงฟังก์ชัน",
+        "value": "STO per IEC 61800-5-2, SIL3 (IEC/EN 61508), PL e Cat. 3 (ISO/EN 13849-1)"
+      },
+      {
+        "label_en": "Standards",
+        "label_th": "มาตรฐาน",
+        "value": "CE, UL, cUL, EAC, RoHS"
+      },
+      {
+        "label_en": "Catalog code",
+        "label_th": "รหัสสินค้า",
+        "value": "GA70C + voltage class + rated current code + enclosure (A: IP00, B: IP20, W: NEMA Type 12) + EMC filter (A: none, B: C3 built-in) + environment (A: standard, M: moisture & dust)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "voltage",
+        "label_en": "Voltage class",
+        "label_th": "คลาสแรงดัน",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "kw_hd",
+        "label_en": "Max. motor power, HD",
+        "label_th": "กำลังมอเตอร์สูงสุด HD",
+        "unit": "kW",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "kw_nd",
+        "label_en": "Max. motor power, ND",
+        "label_th": "กำลังมอเตอร์สูงสุด ND",
+        "unit": "kW",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "a_hd",
+        "label_en": "Rated output current, HD",
+        "label_th": "กระแสเอาต์พุตพิกัด HD",
+        "unit": "A",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "a_nd",
+        "label_en": "Rated output current, ND",
+        "label_th": "กระแสเอาต์พุตพิกัด ND",
+        "unit": "A",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "dcl",
+        "label_en": "DC link choke",
+        "label_th": "DC link choke",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "brk",
+        "label_en": "Braking transistor",
+        "label_th": "ทรานซิสเตอร์เบรก",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "encl",
+        "label_en": "Enclosure",
+        "label_th": "ตัวถัง",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "GA70C2004BBA",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "0.55",
+          "kw_nd": "0.75",
+          "a_hd": "3.2",
+          "a_nd": "3.5",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C2006BBA",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "0.75",
+          "kw_nd": "1.1",
+          "a_hd": "5.0",
+          "a_nd": "6.0",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C2010BBA",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "1.5",
+          "kw_nd": "2.2",
+          "a_hd": "8.0",
+          "a_nd": "9.6",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C2012BBA",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "2.2",
+          "kw_nd": "3.0",
+          "a_hd": "11",
+          "a_nd": "12.2",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C2021BBA",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "4.0",
+          "kw_nd": "5.5",
+          "a_hd": "17.5",
+          "a_nd": "21",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C2030BBA",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "5.5",
+          "kw_nd": "7.5",
+          "a_hd": "25",
+          "a_nd": "30",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C2042BBA",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "7.5",
+          "kw_nd": "11",
+          "a_hd": "33",
+          "a_nd": "42",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C2056BBA",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "11",
+          "kw_nd": "15",
+          "a_hd": "47",
+          "a_nd": "56",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C2070BBA",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "15",
+          "kw_nd": "18.5",
+          "a_hd": "60",
+          "a_nd": "70",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C2082BBA",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "18.5",
+          "kw_nd": "22",
+          "a_hd": "75",
+          "a_nd": "82",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C2110BBA",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "22",
+          "kw_nd": "30",
+          "a_hd": "88",
+          "a_nd": "110",
+          "dcl": "Built-in",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C2138BBA",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "30",
+          "kw_nd": "37",
+          "a_hd": "115",
+          "a_nd": "138",
+          "dcl": "Built-in",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C2169BBA",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "37",
+          "kw_nd": "45",
+          "a_hd": "145",
+          "a_nd": "169",
+          "dcl": "Built-in",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C2211BBA",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "45",
+          "kw_nd": "55",
+          "a_hd": "180",
+          "a_nd": "211",
+          "dcl": "Built-in",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C2257BBA",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "55",
+          "kw_nd": "75",
+          "a_hd": "215",
+          "a_nd": "257",
+          "dcl": "Built-in",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C2313BBA",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "75",
+          "kw_nd": "90",
+          "a_hd": "283",
+          "a_nd": "313",
+          "dcl": "Built-in",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C2360BBA",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "90",
+          "kw_nd": "110",
+          "a_hd": "346",
+          "a_nd": "360",
+          "dcl": "Built-in",
+          "brk": "No",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C2415BBA",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "110",
+          "kw_nd": "–",
+          "a_hd": "415",
+          "a_nd": "–",
+          "dcl": "Built-in",
+          "brk": "No",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4002BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "0.55",
+          "kw_nd": "0.75",
+          "a_hd": "1.8",
+          "a_nd": "2.1",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4004BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "0.75",
+          "kw_nd": "1.5",
+          "a_hd": "3.4",
+          "a_nd": "4.1",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4005BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "1.5",
+          "kw_nd": "2.2",
+          "a_hd": "4.8",
+          "a_nd": "5.4",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4007BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "2.2",
+          "kw_nd": "3.0",
+          "a_hd": "5.5",
+          "a_nd": "7.1",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4009BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "3.0",
+          "kw_nd": "3.7",
+          "a_hd": "7.2",
+          "a_nd": "8.9",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4012BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "3.7",
+          "kw_nd": "5.5",
+          "a_hd": "9.2",
+          "a_nd": "11.9",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4018BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "5.5",
+          "kw_nd": "7.5",
+          "a_hd": "14.8",
+          "a_nd": "17.5",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4023BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "7.5",
+          "kw_nd": "11",
+          "a_hd": "18",
+          "a_nd": "23.4",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4031BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "11",
+          "kw_nd": "15",
+          "a_hd": "24",
+          "a_nd": "31",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4038BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "15",
+          "kw_nd": "18.5",
+          "a_hd": "31",
+          "a_nd": "38",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4044BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "18.5",
+          "kw_nd": "22",
+          "a_hd": "39",
+          "a_nd": "44",
+          "dcl": "No",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4060BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "22",
+          "kw_nd": "30",
+          "a_hd": "45",
+          "a_nd": "59.6",
+          "dcl": "Built-in",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4075BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "30",
+          "kw_nd": "37",
+          "a_hd": "60",
+          "a_nd": "74.9",
+          "dcl": "Built-in",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4089BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "37",
+          "kw_nd": "45",
+          "a_hd": "75",
+          "a_nd": "89.2",
+          "dcl": "Built-in",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4103BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "45",
+          "kw_nd": "55",
+          "a_hd": "91",
+          "a_nd": "103",
+          "dcl": "Built-in",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4140BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "55",
+          "kw_nd": "75",
+          "a_hd": "112",
+          "a_nd": "140",
+          "dcl": "Built-in",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4168BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "75",
+          "kw_nd": "90",
+          "a_hd": "150",
+          "a_nd": "168",
+          "dcl": "Built-in",
+          "brk": "Built-in",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4208BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "90",
+          "kw_nd": "110",
+          "a_hd": "180",
+          "a_nd": "208",
+          "dcl": "Built-in",
+          "brk": "No",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4250BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "110",
+          "kw_nd": "132",
+          "a_hd": "216",
+          "a_nd": "250",
+          "dcl": "Built-in",
+          "brk": "No",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4296BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "132",
+          "kw_nd": "160",
+          "a_hd": "260",
+          "a_nd": "296",
+          "dcl": "Built-in",
+          "brk": "No",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4371BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "160",
+          "kw_nd": "200",
+          "a_hd": "304",
+          "a_nd": "371",
+          "dcl": "Built-in",
+          "brk": "No",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4389BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "200",
+          "kw_nd": "220",
+          "a_hd": "371",
+          "a_nd": "389",
+          "dcl": "Built-in",
+          "brk": "No",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4453BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "220",
+          "kw_nd": "250",
+          "a_hd": "414",
+          "a_nd": "453",
+          "dcl": "Built-in",
+          "brk": "No",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4568BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "250",
+          "kw_nd": "315",
+          "a_hd": "453",
+          "a_nd": "568",
+          "dcl": "Built-in",
+          "brk": "No",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4675BBA",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "315",
+          "kw_nd": "355",
+          "a_hd": "605",
+          "a_nd": "675",
+          "dcl": "Built-in",
+          "brk": "No",
+          "encl": "IP20"
+        }
+      },
+      {
+        "model_code": "GA70C4810AAM",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "400",
+          "kw_nd": "450",
+          "a_hd": "720",
+          "a_nd": "810",
+          "dcl": "No",
+          "brk": "No",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "GA70C4930AAM",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "450",
+          "kw_nd": "500",
+          "a_hd": "810",
+          "a_nd": "930",
+          "dcl": "No",
+          "brk": "No",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "GA70C4H11AAM",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "500",
+          "kw_nd": "560",
+          "a_hd": "930",
+          "a_nd": "1090",
+          "dcl": "No",
+          "brk": "No",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "GA70C4H12AAM",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "560",
+          "kw_nd": "630",
+          "a_hd": "1090",
+          "a_nd": "1200",
+          "dcl": "No",
+          "brk": "No",
+          "encl": "IP00"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "SI-S3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "CANopen",
+        "description_th": "CANopen"
+      },
+      {
+        "model_code": "SI-C3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "CC-Link",
+        "description_th": "CC-Link"
+      },
+      {
+        "model_code": "SI-N3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "DeviceNet",
+        "description_th": "DeviceNet"
+      },
+      {
+        "model_code": "SI-T3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "MECHATROLINK-II",
+        "description_th": "MECHATROLINK-II"
+      },
+      {
+        "model_code": "SI-ET3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "MECHATROLINK-III",
+        "description_th": "MECHATROLINK-III"
+      },
+      {
+        "model_code": "JOHB-SMP3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "Multi-protocol card (EtherCAT, EtherNet/IP, Modbus/TCP, PROFINET)",
+        "description_th": "การ์ดหลายโปรโตคอล (EtherCAT, EtherNet/IP, Modbus/TCP, PROFINET)"
+      },
+      {
+        "model_code": "SI-EL3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "POWERLINK",
+        "description_th": "POWERLINK"
+      },
+      {
+        "model_code": "SI-P3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "PROFIBUS-DP",
+        "description_th": "PROFIBUS-DP"
+      },
+      {
+        "model_code": "PG-X3",
+        "category_en": "Motor feedback option",
+        "category_th": "การ์ดรับสัญญาณเอนโค้ดเดอร์",
+        "description_en": "Incremental encoder (line driver)",
+        "description_th": "เอนโค้ดเดอร์แบบ Incremental (line driver)"
+      },
+      {
+        "model_code": "PG-B3",
+        "category_en": "Motor feedback option",
+        "category_th": "การ์ดรับสัญญาณเอนโค้ดเดอร์",
+        "description_en": "Complementary encoder (HTL, open collector)",
+        "description_th": "เอนโค้ดเดอร์ Complementary (HTL, open collector)"
+      },
+      {
+        "model_code": "PG-RT3",
+        "category_en": "Motor feedback option",
+        "category_th": "การ์ดรับสัญญาณเอนโค้ดเดอร์",
+        "description_en": "Resolver interface for TS2640N321E64",
+        "description_th": "อินเทอร์เฟซ Resolver สำหรับ TS2640N321E64"
+      },
+      {
+        "model_code": "AI-A3",
+        "category_en": "I/O option",
+        "category_th": "การ์ด I/O",
+        "description_en": "Analog input, 3 channels, ±10 V / 4–20 mA",
+        "description_th": "อินพุตอนาล็อก 3 ช่อง, ±10 V / 4–20 mA"
+      },
+      {
+        "model_code": "AO-A3",
+        "category_en": "I/O option",
+        "category_th": "การ์ด I/O",
+        "description_en": "Analog output, 2 channels, ±10 V",
+        "description_th": "เอาต์พุตอนาล็อก 2 ช่อง, ±10 V"
+      },
+      {
+        "model_code": "DI-A3",
+        "category_en": "I/O option",
+        "category_th": "การ์ด I/O",
+        "description_en": "16 digital inputs, 24 V, sink or source",
+        "description_th": "อินพุตดิจิทัล 16 จุด, 24 V, sink หรือ source"
+      },
+      {
+        "model_code": "DO-A3",
+        "category_en": "I/O option",
+        "category_th": "การ์ด I/O",
+        "description_en": "6 photocoupler outputs (48 V, 50 mA), 2 relay outputs",
+        "description_th": "เอาต์พุตโฟโตคัปเปลอร์ 6 จุด (48 V, 50 mA), รีเลย์ 2 จุด"
+      }
+    ]
   }
 }

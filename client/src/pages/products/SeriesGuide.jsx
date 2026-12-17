@@ -5,7 +5,7 @@ import Breadcrumb from "../../components/Breadcrumb.jsx";
 import Reveal from "../../components/Reveal.jsx";
 import { SeriesVisual } from "../../components/SeriesCard.jsx";
 import GuideHighlights from "../../components/GuideHighlights.jsx";
-import { GuideFigures, GuideSources, GuideSpecs } from "../../components/GuideSections.jsx";
+import { GuideComparison, GuideFigures, GuideSources, GuideSpecs } from "../../components/GuideSections.jsx";
 import SeriesRow from "../../components/SeriesRow.jsx";
 import { useLanguage } from "../../i18n/LanguageContext.jsx";
 import { fill, seriesHref, tx, typeHref } from "../../utils/guide.js";
@@ -125,7 +125,11 @@ export default function SeriesGuide() {
 
       <GuideHighlights highlights={s.highlights} />
 
-      <GuideSpecs groups={groups} note={t("guide.modelsNote")} />
+      {s.comparison ? (
+        <GuideComparison comparison={s.comparison} />
+      ) : (
+        <GuideSpecs groups={groups} note={t("guide.modelsNote")} />
+      )}
 
       <GuideSources sources={s.sources} />
 

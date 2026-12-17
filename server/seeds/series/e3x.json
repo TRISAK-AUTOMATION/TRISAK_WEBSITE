@@ -1,0 +1,379 @@
+{
+  "slug": "e3x",
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Light source",
+        "label_th": "แหล่งกำเนิดแสง",
+        "value": "Red 4-element LED, 625 nm"
+      },
+      {
+        "label_en": "Response time (HS / Stnd / GIGA)",
+        "label_th": "เวลาตอบสนอง (HS / Stnd / GIGA)",
+        "value": "250 µs / 1 ms / 16 ms"
+      },
+      {
+        "label_en": "Mutual interference prevention",
+        "label_th": "ป้องกันการรบกวนกัน",
+        "value": "Up to 10 units (optical communications sync; disabled in SHS mode)"
+      },
+      {
+        "label_en": "Auto power control (APC)",
+        "label_th": "ควบคุมกำลังแสงอัตโนมัติ (APC)",
+        "value": "Always ON"
+      },
+      {
+        "label_en": "Functions",
+        "label_th": "ฟังก์ชัน",
+        "value": "Power tuning, differential detection, DPC, timer (OFF-delay, ON-delay, one-shot), zero reset, resetting settings, Eco mode"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "20 MΩ min. (at 500 VDC)"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันไฟฟ้า",
+        "value": "1,000 VAC, 50/60 Hz, 1 min"
+      },
+      {
+        "label_en": "Cover material",
+        "label_th": "วัสดุฝาครอบ",
+        "value": "Polycarbonate (PC)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "connection",
+        "label_en": "Connection",
+        "label_th": "การต่อสาย",
+        "unit": "",
+        "tab": "Electrical",
+        "align": "left"
+      },
+      {
+        "key": "output",
+        "label_en": "Output",
+        "label_th": "เอาต์พุต",
+        "unit": "",
+        "tab": "Electrical",
+        "align": "left"
+      },
+      {
+        "key": "supply",
+        "label_en": "Power supply",
+        "label_th": "แหล่งจ่ายไฟ",
+        "unit": "",
+        "tab": "Electrical",
+        "align": "left"
+      },
+      {
+        "key": "shs",
+        "label_en": "Response time (SHS)",
+        "label_th": "เวลาตอบสนอง (SHS)",
+        "unit": "µs",
+        "tab": "Electrical",
+        "align": "right"
+      },
+      {
+        "key": "power",
+        "label_en": "Power consumption (normal mode)",
+        "label_th": "กำลังไฟ (โหมดปกติ)",
+        "unit": "mW",
+        "tab": "Electrical",
+        "align": "right",
+        "short_label_en": "Power, normal (mW)",
+        "short_label_th": "กำลังไฟ โหมดปกติ (mW)"
+      },
+      {
+        "key": "units",
+        "label_en": "Max. connectable units",
+        "label_th": "ต่อพ่วงได้สูงสุด",
+        "unit": "",
+        "tab": "Electrical",
+        "align": "right",
+        "short_label_en": "Max. connectable units",
+        "short_label_th": "ต่อพ่วงได้สูงสุด (ตัว)"
+      },
+      {
+        "key": "ip",
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "unit": "",
+        "tab": "Mechanical",
+        "align": "left"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight (unit only)",
+        "label_th": "น้ำหนัก (ตัวเครื่อง)",
+        "unit": "g",
+        "tab": "Mechanical",
+        "align": "right"
+      },
+      {
+        "key": "case",
+        "label_en": "Case material",
+        "label_th": "วัสดุตัวเครื่อง",
+        "unit": "",
+        "tab": "Mechanical",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "E3X-HD11",
+        "base_model": "E3X-HD11",
+        "specs": {
+          "connection": "Pre-wired (2 m)",
+          "output": "NPN",
+          "supply": "12–24 VDC ±10%",
+          "shs": "50",
+          "power": "720",
+          "units": "16",
+          "ip": "IP50",
+          "weight": "65",
+          "case": "Polycarbonate (PC)"
+        }
+      },
+      {
+        "model_code": "E3X-HD41",
+        "base_model": "E3X-HD11",
+        "specs": {
+          "connection": "Pre-wired (2 m)",
+          "output": "PNP",
+          "supply": "12–24 VDC ±10%",
+          "shs": "55",
+          "power": "720",
+          "units": "16",
+          "ip": "IP50",
+          "weight": "65",
+          "case": "Polycarbonate (PC)"
+        }
+      },
+      {
+        "model_code": "E3X-HD6",
+        "base_model": "E3X-HD6",
+        "specs": {
+          "connection": "Wire-saving connector",
+          "output": "NPN",
+          "supply": "12–24 VDC ±10%",
+          "shs": "50",
+          "power": "720",
+          "units": "16",
+          "ip": "IP50",
+          "weight": "20",
+          "case": "Polycarbonate (PC)"
+        }
+      },
+      {
+        "model_code": "E3X-HD8",
+        "base_model": "E3X-HD6",
+        "specs": {
+          "connection": "Wire-saving connector",
+          "output": "PNP",
+          "supply": "12–24 VDC ±10%",
+          "shs": "55",
+          "power": "720",
+          "units": "16",
+          "ip": "IP50",
+          "weight": "20",
+          "case": "Polycarbonate (PC)"
+        }
+      },
+      {
+        "model_code": "E3X-HD14",
+        "base_model": "E3X-HD14",
+        "specs": {
+          "connection": "M8 connector",
+          "output": "NPN",
+          "supply": "12–24 VDC ±10%",
+          "shs": "50",
+          "power": "720",
+          "units": "16",
+          "ip": "IP50",
+          "weight": "25",
+          "case": "Polycarbonate (PC)"
+        }
+      },
+      {
+        "model_code": "E3X-HD44",
+        "base_model": "E3X-HD14",
+        "specs": {
+          "connection": "M8 connector",
+          "output": "PNP",
+          "supply": "12–24 VDC ±10%",
+          "shs": "55",
+          "power": "720",
+          "units": "16",
+          "ip": "IP50",
+          "weight": "25",
+          "case": "Polycarbonate (PC)"
+        }
+      },
+      {
+        "model_code": "E3X-HD0",
+        "base_model": "E3X-HD0",
+        "specs": {
+          "connection": "Connector for Sensor Communications Unit",
+          "output": "–",
+          "supply": "Via Sensor Communications Unit",
+          "shs": "–",
+          "power": "–",
+          "units": "16 (E3X-CRT), 30 (E3X-ECT)",
+          "ip": "–",
+          "weight": "25",
+          "case": "Heat-resistant ABS (connector: PBT)"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "E3X-CN11",
+        "category_en": "Wire-saving connector",
+        "category_th": "คอนเนกเตอร์ลดสาย",
+        "description_en": "Master connector, 3 conductors, 2 m",
+        "description_th": "คอนเนกเตอร์ Master, 3 สาย, 2 m"
+      },
+      {
+        "model_code": "E3X-CN12",
+        "category_en": "Wire-saving connector",
+        "category_th": "คอนเนกเตอร์ลดสาย",
+        "description_en": "Slave connector, 1 conductor, 2 m",
+        "description_th": "คอนเนกเตอร์ Slave, 1 สาย, 2 m"
+      },
+      {
+        "model_code": "XS3F-M421-402-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M8, 4-wire, straight, 2 m",
+        "description_th": "M8, 4 สาย, หัวตรง, 2 m"
+      },
+      {
+        "model_code": "XS3F-M421-405-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M8, 4-wire, straight, 5 m",
+        "description_th": "M8, 4 สาย, หัวตรง, 5 m"
+      },
+      {
+        "model_code": "XS3F-M422-402-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M8, 4-wire, L-shaped, 2 m",
+        "description_th": "M8, 4 สาย, หัวงอ, 2 m"
+      },
+      {
+        "model_code": "XS3F-M422-405-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M8, 4-wire, L-shaped, 5 m",
+        "description_th": "M8, 4 สาย, หัวงอ, 5 m"
+      },
+      {
+        "model_code": "E39-L143",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket",
+        "description_th": "ขายึดแอมพลิฟายเออร์"
+      },
+      {
+        "model_code": "PFP-100N",
+        "category_en": "DIN track",
+        "category_th": "ราง DIN",
+        "description_en": "Shallow type, 1 m",
+        "description_th": "แบบตื้น ยาว 1 m"
+      },
+      {
+        "model_code": "PFP-50N",
+        "category_en": "DIN track",
+        "category_th": "ราง DIN",
+        "description_en": "Shallow type, 0.5 m",
+        "description_th": "แบบตื้น ยาว 0.5 m"
+      },
+      {
+        "model_code": "PFP-100N2",
+        "category_en": "DIN track",
+        "category_th": "ราง DIN",
+        "description_en": "Deep type, 1 m",
+        "description_th": "แบบลึก ยาว 1 m"
+      },
+      {
+        "model_code": "PFP-M",
+        "category_en": "End plate",
+        "category_th": "แผ่นปิดท้าย",
+        "description_en": "End plate",
+        "description_th": "แผ่นปิดท้ายราง"
+      },
+      {
+        "model_code": "E3X-ECT",
+        "category_en": "Sensor Communications Unit",
+        "category_th": "หน่วยสื่อสารเซนเซอร์",
+        "description_en": "EtherCAT (discontinued end of October 2024)",
+        "description_th": "EtherCAT (เลิกผลิตปลายเดือนตุลาคม 2024)"
+      },
+      {
+        "model_code": "E3X-CRT",
+        "category_en": "Sensor Communications Unit",
+        "category_th": "หน่วยสื่อสารเซนเซอร์",
+        "description_en": "CompoNet (discontinued end of October 2024)",
+        "description_th": "CompoNet (เลิกผลิตปลายเดือนตุลาคม 2024)"
+      }
+    ]
+  },
+  "_report": {
+    "comparison_sources": [
+      {
+        "label": "E3X-HD Smart Fiber Amplifier Unit datasheet (e88e)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/e88e_e3x-hd_smart_fiber_amplifier_unit_datasheet_en.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "comparison",
+        "text": "E3X-HD amplifier models only",
+        "why": "Slug e3x = E3X-HD fiber amplifier (as in e3x-insert.mjs); older E3X-DA-S / E3X-MDA are discontinued per datasheet p.3.",
+        "source": "e88e p.2-3"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models[E3X-HD0]",
+        "text": "E3X-HD0",
+        "why": "Datasheet p.2: E3X-HD0, E3X-ECT, E3X-CRT discontinued at the end of October 2024.",
+        "source": "e88e p.2"
+      },
+      {
+        "field": "comparison.models[E3X-HD0].power / shs",
+        "text": "–",
+        "why": "Power and SHS rows are printed across all columns with a trailing '-'; not clear whether they apply to HD0, so left '–'.",
+        "source": "e88e p.3"
+      },
+      {
+        "field": "comparison.models[*].shs",
+        "text": "NPN 50 / PNP 55",
+        "why": "pdftotext dropped µ ('50 s', '55 s'); restored as µs.",
+        "source": "e88e p.3"
+      },
+      {
+        "field": "HD0 vibration / shock",
+        "text": "10–150 Hz 0.7 mm 80 min; 150 m/s²",
+        "why": "HD0 differs from standard (10–55 Hz 1.5 mm 2 h; 500 m/s²); not shown as columns.",
+        "source": "e88e p.3"
+      },
+      {
+        "field": "comparison.columns.power",
+        "text": "720 or –",
+        "why": "check-comparison REVIEW: same except HD0 –; kept as column.",
+        "source": "check-comparison.mjs"
+      },
+      {
+        "field": "comparison.columns.ip",
+        "text": "IP50 or –",
+        "why": "check-comparison REVIEW: HD0 has no IP rating (- in datasheet).",
+        "source": "e88e p.3"
+      }
+    ]
+  }
+}

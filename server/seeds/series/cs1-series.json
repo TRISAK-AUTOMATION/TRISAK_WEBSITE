@@ -156,13 +156,557 @@
   ],
   "is_new": false,
   "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Control method",
+        "label_th": "วิธีการควบคุม",
+        "value": "Stored program; cyclic scan and immediate processing"
+      },
+      {
+        "label_en": "Programming languages",
+        "label_th": "ภาษาโปรแกรม",
+        "value": "Ladder, SFC, ST, mnemonics"
+      },
+      {
+        "label_en": "Instruction length",
+        "label_th": "ความยาวคำสั่ง",
+        "value": "1–7 steps per instruction"
+      },
+      {
+        "label_en": "DM Area",
+        "label_th": "พื้นที่ DM",
+        "value": "32 Kwords"
+      },
+      {
+        "label_en": "Built-in communication ports",
+        "label_th": "พอร์ตสื่อสารในตัว",
+        "value": "Peripheral port and RS-232C port"
+      },
+      {
+        "label_en": "Memory Card",
+        "label_th": "Memory Card",
+        "value": "Supported (HMC-EF series flash memory)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "system",
+        "label_en": "CPU type",
+        "label_th": "ประเภท CPU",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "io",
+        "label_en": "I/O capacity",
+        "label_th": "จำนวน I/O สูงสุด",
+        "unit": "points",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "program",
+        "label_en": "Program capacity",
+        "label_th": "ความจุโปรแกรม",
+        "unit": "Ksteps",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "data_mem",
+        "label_en": "Data memory (DM + EM)",
+        "label_th": "หน่วยความจำข้อมูล (DM + EM)",
+        "unit": "Kwords",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Data memory (Kwords)",
+        "short_label_th": "หน่วยความจำข้อมูล (Kwords)"
+      },
+      {
+        "key": "exp_racks",
+        "label_en": "Expansion Racks, max.",
+        "label_th": "แร็กขยายสูงสุด",
+        "unit": "",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "ld_time",
+        "label_en": "Basic instruction time, min.",
+        "label_th": "เวลาคำสั่งพื้นฐาน ต่ำสุด",
+        "unit": "µs",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Basic instr. time (µs)",
+        "short_label_th": "เวลาคำสั่งพื้นฐาน (µs)"
+      },
+      {
+        "key": "instructions",
+        "label_en": "Ladder instructions",
+        "label_th": "จำนวนคำสั่งแลดเดอร์",
+        "unit": "",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "current",
+        "label_en": "Current consumption at 5 VDC",
+        "label_th": "กระแสไฟที่ 5 VDC",
+        "unit": "A",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Current at 5 VDC (A)"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "CS1G-CPU42H",
+        "specs": {
+          "system": "CS1-H",
+          "io": "960",
+          "program": "10",
+          "data_mem": "64",
+          "exp_racks": "2",
+          "ld_time": "0.04",
+          "instructions": "Approx. 400",
+          "current": "0.78"
+        }
+      },
+      {
+        "model_code": "CS1G-CPU43H",
+        "specs": {
+          "system": "CS1-H",
+          "io": "960",
+          "program": "20",
+          "data_mem": "64",
+          "exp_racks": "2",
+          "ld_time": "0.04",
+          "instructions": "Approx. 400",
+          "current": "0.78"
+        }
+      },
+      {
+        "model_code": "CS1G-CPU44H",
+        "specs": {
+          "system": "CS1-H",
+          "io": "1,280",
+          "program": "30",
+          "data_mem": "64",
+          "exp_racks": "3",
+          "ld_time": "0.04",
+          "instructions": "Approx. 400",
+          "current": "0.78"
+        }
+      },
+      {
+        "model_code": "CS1G-CPU45H",
+        "specs": {
+          "system": "CS1-H",
+          "io": "5,120",
+          "program": "60",
+          "data_mem": "128",
+          "exp_racks": "7",
+          "ld_time": "0.04",
+          "instructions": "Approx. 400",
+          "current": "0.78"
+        }
+      },
+      {
+        "model_code": "CS1H-CPU63H",
+        "specs": {
+          "system": "CS1-H",
+          "io": "5,120",
+          "program": "20",
+          "data_mem": "64",
+          "exp_racks": "7",
+          "ld_time": "0.02",
+          "instructions": "Approx. 400",
+          "current": "0.82"
+        }
+      },
+      {
+        "model_code": "CS1H-CPU64H",
+        "specs": {
+          "system": "CS1-H",
+          "io": "5,120",
+          "program": "30",
+          "data_mem": "64",
+          "exp_racks": "7",
+          "ld_time": "0.02",
+          "instructions": "Approx. 400",
+          "current": "0.82"
+        }
+      },
+      {
+        "model_code": "CS1H-CPU65H",
+        "specs": {
+          "system": "CS1-H",
+          "io": "5,120",
+          "program": "60",
+          "data_mem": "128",
+          "exp_racks": "7",
+          "ld_time": "0.02",
+          "instructions": "Approx. 400",
+          "current": "0.82"
+        }
+      },
+      {
+        "model_code": "CS1H-CPU66H",
+        "specs": {
+          "system": "CS1-H",
+          "io": "5,120",
+          "program": "120",
+          "data_mem": "256",
+          "exp_racks": "7",
+          "ld_time": "0.02",
+          "instructions": "Approx. 400",
+          "current": "0.82"
+        }
+      },
+      {
+        "model_code": "CS1H-CPU67H",
+        "specs": {
+          "system": "CS1-H",
+          "io": "5,120",
+          "program": "250",
+          "data_mem": "448",
+          "exp_racks": "7",
+          "ld_time": "0.02",
+          "instructions": "Approx. 400",
+          "current": "0.82"
+        }
+      },
+      {
+        "model_code": "CS1D-CPU65H",
+        "specs": {
+          "system": "CS1D Duplex CPU",
+          "io": "5,120",
+          "program": "60",
+          "data_mem": "128",
+          "exp_racks": "7",
+          "ld_time": "0.02",
+          "instructions": "Approx. 440",
+          "current": "0.82"
+        }
+      },
+      {
+        "model_code": "CS1D-CPU67H",
+        "specs": {
+          "system": "CS1D Duplex CPU",
+          "io": "5,120",
+          "program": "250",
+          "data_mem": "448",
+          "exp_racks": "7",
+          "ld_time": "0.02",
+          "instructions": "Approx. 440",
+          "current": "0.82"
+        }
+      },
+      {
+        "model_code": "CS1D-CPU67HA",
+        "specs": {
+          "system": "CS1D Duplex CPU",
+          "io": "5,120",
+          "program": "250",
+          "data_mem": "448",
+          "exp_racks": "7",
+          "ld_time": "0.02",
+          "instructions": "Approx. 440",
+          "current": "0.82"
+        }
+      },
+      {
+        "model_code": "CS1D-CPU68HA",
+        "specs": {
+          "system": "CS1D Duplex CPU",
+          "io": "5,120",
+          "program": "400",
+          "data_mem": "832",
+          "exp_racks": "7",
+          "ld_time": "0.02",
+          "instructions": "Approx. 440",
+          "current": "0.82"
+        }
+      },
+      {
+        "model_code": "CS1D-CPU42S",
+        "specs": {
+          "system": "CS1D Single CPU",
+          "io": "960",
+          "program": "10",
+          "data_mem": "64",
+          "exp_racks": "2",
+          "ld_time": "0.02",
+          "instructions": "Approx. 470",
+          "current": "–"
+        }
+      },
+      {
+        "model_code": "CS1D-CPU44S",
+        "specs": {
+          "system": "CS1D Single CPU",
+          "io": "1,280",
+          "program": "30",
+          "data_mem": "64",
+          "exp_racks": "3",
+          "ld_time": "0.02",
+          "instructions": "Approx. 470",
+          "current": "–"
+        }
+      },
+      {
+        "model_code": "CS1D-CPU44SA",
+        "specs": {
+          "system": "CS1D Single CPU",
+          "io": "1,280",
+          "program": "30",
+          "data_mem": "64",
+          "exp_racks": "3",
+          "ld_time": "0.02",
+          "instructions": "Approx. 470",
+          "current": "0.82"
+        }
+      },
+      {
+        "model_code": "CS1D-CPU65S",
+        "specs": {
+          "system": "CS1D Single CPU",
+          "io": "5,120",
+          "program": "60",
+          "data_mem": "128",
+          "exp_racks": "7",
+          "ld_time": "0.02",
+          "instructions": "Approx. 470",
+          "current": "0.82"
+        }
+      },
+      {
+        "model_code": "CS1D-CPU67S",
+        "specs": {
+          "system": "CS1D Single CPU",
+          "io": "5,120",
+          "program": "250",
+          "data_mem": "448",
+          "exp_racks": "7",
+          "ld_time": "0.02",
+          "instructions": "Approx. 470",
+          "current": "0.82"
+        }
+      },
+      {
+        "model_code": "CS1D-CPU67SA",
+        "specs": {
+          "system": "CS1D Single CPU",
+          "io": "5,120",
+          "program": "250",
+          "data_mem": "448",
+          "exp_racks": "7",
+          "ld_time": "0.02",
+          "instructions": "Approx. 470",
+          "current": "0.82"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "CS1W-BC023",
+        "category_en": "CPU Backplane",
+        "category_th": "แบ็กเพลน CPU",
+        "description_en": "2 slots (Expansion Racks cannot be connected)",
+        "description_th": "2 สล็อต (ต่อแร็กขยายไม่ได้)"
+      },
+      {
+        "model_code": "CS1W-BC033",
+        "category_en": "CPU Backplane",
+        "category_th": "แบ็กเพลน CPU",
+        "description_en": "3 slots",
+        "description_th": "3 สล็อต"
+      },
+      {
+        "model_code": "CS1W-BC053",
+        "category_en": "CPU Backplane",
+        "category_th": "แบ็กเพลน CPU",
+        "description_en": "5 slots",
+        "description_th": "5 สล็อต"
+      },
+      {
+        "model_code": "CS1W-BC083",
+        "category_en": "CPU Backplane",
+        "category_th": "แบ็กเพลน CPU",
+        "description_en": "8 slots",
+        "description_th": "8 สล็อต"
+      },
+      {
+        "model_code": "CS1W-BC103",
+        "category_en": "CPU Backplane",
+        "category_th": "แบ็กเพลน CPU",
+        "description_en": "10 slots",
+        "description_th": "10 สล็อต"
+      },
+      {
+        "model_code": "C200HW-PA204",
+        "category_en": "Power Supply Unit",
+        "category_th": "ยูนิตแหล่งจ่ายไฟ",
+        "description_en": "100–240 VAC; 4.6 A at 5 VDC",
+        "description_th": "100–240 VAC; 4.6 A ที่ 5 VDC"
+      },
+      {
+        "model_code": "C200HW-PA204C",
+        "category_en": "Power Supply Unit",
+        "category_th": "ยูนิตแหล่งจ่ายไฟ",
+        "description_en": "100–240 VAC, replacement notification; 4.6 A at 5 VDC",
+        "description_th": "100–240 VAC แจ้งเตือนเวลาเปลี่ยน; 4.6 A ที่ 5 VDC"
+      },
+      {
+        "model_code": "C200HW-PA204R",
+        "category_en": "Power Supply Unit",
+        "category_th": "ยูนิตแหล่งจ่ายไฟ",
+        "description_en": "100–240 VAC, RUN output; 4.6 A at 5 VDC",
+        "description_th": "100–240 VAC มีเอาต์พุต RUN; 4.6 A ที่ 5 VDC"
+      },
+      {
+        "model_code": "C200HW-PA204S",
+        "category_en": "Power Supply Unit",
+        "category_th": "ยูนิตแหล่งจ่ายไฟ",
+        "description_en": "100–120 VAC or 200–240 VAC, 0.8 A 24 VDC service power supply",
+        "description_th": "100–120 VAC หรือ 200–240 VAC มีไฟเลี้ยง 24 VDC 0.8 A"
+      },
+      {
+        "model_code": "C200HW-PA209R",
+        "category_en": "Power Supply Unit",
+        "category_th": "ยูนิตแหล่งจ่ายไฟ",
+        "description_en": "100–120 VAC or 200–240 VAC, RUN output; 9 A at 5 VDC",
+        "description_th": "100–120 VAC หรือ 200–240 VAC มีเอาต์พุต RUN; 9 A ที่ 5 VDC"
+      },
+      {
+        "model_code": "C200HW-PD024",
+        "category_en": "Power Supply Unit",
+        "category_th": "ยูนิตแหล่งจ่ายไฟ",
+        "description_en": "24 VDC input",
+        "description_th": "อินพุต 24 VDC"
+      },
+      {
+        "model_code": "C200HW-PD025",
+        "category_en": "Power Supply Unit",
+        "category_th": "ยูนิตแหล่งจ่ายไฟ",
+        "description_en": "24 VDC input",
+        "description_th": "อินพุต 24 VDC"
+      },
+      {
+        "model_code": "CS1D-PA207R",
+        "category_en": "CS1D Power Supply Unit",
+        "category_th": "ยูนิตแหล่งจ่ายไฟ CS1D",
+        "description_en": "100–120 VAC or 200–240 VAC, RUN output; 5 VDC at 7 A, 26 VDC at 1.3 A",
+        "description_th": "100–120 VAC หรือ 200–240 VAC มีเอาต์พุต RUN; 5 VDC 7 A, 26 VDC 1.3 A"
+      },
+      {
+        "model_code": "CS1D-PD024",
+        "category_en": "CS1D Power Supply Unit",
+        "category_th": "ยูนิตแหล่งจ่ายไฟ CS1D",
+        "description_en": "24 VDC input",
+        "description_th": "อินพุต 24 VDC"
+      },
+      {
+        "model_code": "CS1D-PD025",
+        "category_en": "CS1D Power Supply Unit",
+        "category_th": "ยูนิตแหล่งจ่ายไฟ CS1D",
+        "description_en": "24 VDC input; 5 VDC at 4.3 A",
+        "description_th": "อินพุต 24 VDC; 5 VDC 4.3 A"
+      },
+      {
+        "model_code": "CS1D-DPL01",
+        "category_en": "Duplex Unit",
+        "category_th": "Duplex Unit",
+        "description_en": "For Duplex CPU, Single I/O Expansion System",
+        "description_th": "สำหรับระบบ CPU คู่ ขยาย I/O เดี่ยว"
+      },
+      {
+        "model_code": "CS1D-DPL02D",
+        "category_en": "Duplex Unit",
+        "category_th": "Duplex Unit",
+        "description_en": "For Duplex CPU, Dual I/O Expansion System; replaceable online",
+        "description_th": "สำหรับระบบ CPU คู่ ขยาย I/O คู่; เปลี่ยนขณะทำงานได้"
+      },
+      {
+        "model_code": "CS1D-BC082S",
+        "category_en": "CS1D CPU Backplane",
+        "category_th": "แบ็กเพลน CPU CS1D",
+        "description_en": "Duplex CPU, Single I/O Expansion System; 8 slots",
+        "description_th": "ระบบ CPU คู่ ขยาย I/O เดี่ยว; 8 สล็อต"
+      },
+      {
+        "model_code": "CS1D-IC102D",
+        "category_en": "CS1D I/O Control Unit",
+        "category_th": "ยูนิตควบคุม I/O CS1D",
+        "description_en": "For expanding a Duplex CPU, Dual I/O Expansion System",
+        "description_th": "สำหรับขยายระบบ CPU คู่ ขยาย I/O คู่"
+      },
+      {
+        "model_code": "HMC-EF183",
+        "category_en": "Memory Card",
+        "category_th": "Memory Card",
+        "description_en": "Flash memory, 128 MB (not usable with all CPU Units)",
+        "description_th": "หน่วยความจำแฟลช 128 MB (ใช้ไม่ได้กับ CPU ทุกรุ่น)"
+      },
+      {
+        "model_code": "HMC-AP001",
+        "category_en": "Memory Card Adapter",
+        "category_th": "อะแดปเตอร์ Memory Card",
+        "description_en": "Memory Card Adapter",
+        "description_th": "อะแดปเตอร์สำหรับ Memory Card"
+      },
+      {
+        "model_code": "CS1W-SCB21",
+        "category_en": "Serial Communications Board",
+        "category_th": "บอร์ดสื่อสารอนุกรม",
+        "description_en": "2 × RS-232C ports, protocol macro function",
+        "description_th": "RS-232C 2 พอร์ต, มีฟังก์ชัน Protocol macro"
+      },
+      {
+        "model_code": "CS1W-SCB41",
+        "category_en": "Serial Communications Board",
+        "category_th": "บอร์ดสื่อสารอนุกรม",
+        "description_en": "1 × RS-232C + 1 × RS-422/485 port, protocol macro function",
+        "description_th": "RS-232C 1 พอร์ต + RS-422/485 1 พอร์ต, มีฟังก์ชัน Protocol macro"
+      },
+      {
+        "model_code": "CS1W-BAT01",
+        "category_en": "Battery",
+        "category_th": "แบตเตอรี่",
+        "description_en": "Battery set",
+        "description_th": "ชุดแบตเตอรี่"
+      }
+    ]
+  },
   "_report": {
     "status": "partial",
     "source_files": [
-      { "file": "w339_cs1g_h_cpu_units_operation_manual_en.pdf", "revision": "W339-E1-22, September 2024", "url": "https://files.omron.eu/downloads/latest/manual/en/w339_cs1g_h_cpu_units_operation_manual_en.pdf", "pages_used": "1-2-1 Features (p. 2-3), 2-1-1 CPU Unit Specifications (p. 70-78), 2-1-2 General Specifications (p. 78-80), 2-2-2 CPU Unit Capabilities (p. 83), 2-2-4 Data Communications (p. 85-86), 2-3 Basic System Configuration (CPU Backplanes)" },
-      { "file": "w405_cs1d_duplex_system_operation_manual_en.pdf", "revision": "W405-E1-16, September 2024", "url": "https://files.omron.eu/downloads/latest/manual/en/w405_cs1d_duplex_system_operation_manual_en.pdf", "pages_used": "1-1 CS1D Duplex System Overview and Features (p. 1-5), 2-1-1 Individual Specifications (p. 20-21), 2-1-2 Duplex Specifications (p. 22-23)" },
-      { "file": "cs1-series_discontinuation_notice_en.pdf", "revision": "20231031_DOP_00001, issued 6 Nov 2023, reissued May 2024", "url": "https://files.omron.eu/downloads/latest/discontinuation_notice/en/cs1-series_discontinuation_notice_en.pdf", "pages_used": "all (discontinued models, dates, recommended replacements)" },
-      { "file": "cj1_cs1_cpus_leaflet_en.pdf", "revision": "SF2P_CJ1+CS1_CPUs_EN_INT01_0305", "url": "https://files.omron.eu/downloads/latest/brochure/en/cj1_cs1_cpus_leaflet_en.pdf", "pages_used": "comparison table (only to cross-check CS1H/CS1G I/O, program capacity and 20/40 ns; CJ1 values not used)" }
+      {
+        "file": "w339_cs1g_h_cpu_units_operation_manual_en.pdf",
+        "revision": "W339-E1-22, September 2024",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/w339_cs1g_h_cpu_units_operation_manual_en.pdf",
+        "pages_used": "1-2-1 Features (p. 2-3), 2-1-1 CPU Unit Specifications (p. 70-78), 2-1-2 General Specifications (p. 78-80), 2-2-2 CPU Unit Capabilities (p. 83), 2-2-4 Data Communications (p. 85-86), 2-3 Basic System Configuration (CPU Backplanes)"
+      },
+      {
+        "file": "w405_cs1d_duplex_system_operation_manual_en.pdf",
+        "revision": "W405-E1-16, September 2024",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/w405_cs1d_duplex_system_operation_manual_en.pdf",
+        "pages_used": "1-1 CS1D Duplex System Overview and Features (p. 1-5), 2-1-1 Individual Specifications (p. 20-21), 2-1-2 Duplex Specifications (p. 22-23)"
+      },
+      {
+        "file": "cs1-series_discontinuation_notice_en.pdf",
+        "revision": "20231031_DOP_00001, issued 6 Nov 2023, reissued May 2024",
+        "url": "https://files.omron.eu/downloads/latest/discontinuation_notice/en/cs1-series_discontinuation_notice_en.pdf",
+        "pages_used": "all (discontinued models, dates, recommended replacements)"
+      },
+      {
+        "file": "cj1_cs1_cpus_leaflet_en.pdf",
+        "revision": "SF2P_CJ1+CS1_CPUs_EN_INT01_0305",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/cj1_cs1_cpus_leaflet_en.pdf",
+        "pages_used": "comparison table (only to cross-check CS1H/CS1G I/O, program capacity and 20/40 ns; CJ1 values not used)"
+      }
     ],
     "empty_fields": [
       "highlights[].image",
@@ -173,28 +717,138 @@
       "CS1D-CPU□□S/SA instruction execution times (W405 9-5, not read)"
     ],
     "inferred": [
-      { "field": "tagline / tagline_th", "text": "Rack-mounted modular PLC with high capacity and duplex options.", "why": "Written by editor from W339 1-2 features and W405 1-1 overview." },
-      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from W339 1-2-1 Features, 2-1-1 specs and W405 1-1." },
-      { "field": "key_specs 'Duplex'", "text": "Duplex", "why": "Label value chosen by editor to summarize W405 duplex CPU / power supply / communications features." },
-      { "field": "spec_groups 'CS1-H CPU Units' I/O points / program / data memory per model", "text": "Per-model values", "why": "W339 2-2-2 table columns are misaligned in text extraction; values paired to models by row order and cross-checked against the leaflet (CS1H: 5120 points, 20-250K steps, 64-448K words; CS1G: 960-5120, 10-60K, 64-128K) and W405 equivalents (CS1D-CPU44S = CS1G-CPU44H 1,280 points / 30K steps)." },
-      { "field": "spec_groups 'Basic instruction execution time' CS1G 0.04 μs", "text": "CS1G: 0.04 μs", "why": "From W339 2-2-2 table (0.02 / 0.04 column) and leaflet (20 ns / 40 ns); pairing CS1G = 0.04 by row order." },
-      { "field": "spec_groups symbol restoration", "text": "μs, ×, °C", "why": "pdftotext dropped μ, × and ° symbols (shown as 's', '�'); restored by editor." },
-      { "field": "spec_groups 'CS1D CPU Units' program capacity / I/O per model", "text": "Per-model values", "why": "W405 2-1-1 table columns are misaligned in text extraction; pairing by column order, cross-checked with W405 2-1-2 functional equivalence list (e.g. CPU65S = CS1H-CPU65H, CPU42S = CS1G-CPU42H)." },
-      { "field": "spec_groups 'Duplex Communications Units' Ethernet Units", "text": "and Ethernet Units", "why": "W405 1-1-1 figure shows Ethernet Units as duplex Communications Units; model numbers for duplex Ethernet not read." },
-      { "field": "spec_groups 'Power supply'", "text": "100 to 240 VAC, 100 to 120 / 200 to 240 VAC, or 24 VDC", "why": "Combined from W339 2-1-2 C200HW-PA204/PA204C/PA204R/PA204S/PA209R/PD024/PD025 columns." },
-      { "field": "spec_groups grouping and labels", "text": "Group titles", "why": "Grouping chosen by editor." },
-      { "field": "applications_en / application_items", "text": "Three application items", "why": "Written by editor from W339 (high capacity, C200H compatibility) and W405 (duplex for systems that must not stop); no application list in sources." },
-      { "field": "catalog_url", "text": "W339 operation manual", "why": "Datasheet P047 could not be downloaded (403); manual used instead. Replace with P047 once downloaded manually." },
-      { "field": "is_legacy", "text": "false", "why": "Discontinuation notice (final order end of March 2025, last shipping end of March 2026, maintenance close end of March 2032) covers ALL CS1H-CPU□□H and CS1G-CPU□□H CPU Units, CS1D-CPU65H/67H/65P/67P, all CS1W-BC/BI backplanes and 'a part of' CS1D and CS1W. CS1D-CPU67HA (recommended replacement) and other CS1D/CS1W models are not listed, so the whole series is not discontinued. Main agent may decide to mark legacy since the standard CS1H/CS1G CPUs are gone." }
+      {
+        "field": "tagline / tagline_th",
+        "text": "Rack-mounted modular PLC with high capacity and duplex options.",
+        "why": "Written by editor from W339 1-2 features and W405 1-1 overview."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from W339 1-2-1 Features, 2-1-1 specs and W405 1-1."
+      },
+      {
+        "field": "key_specs 'Duplex'",
+        "text": "Duplex",
+        "why": "Label value chosen by editor to summarize W405 duplex CPU / power supply / communications features."
+      },
+      {
+        "field": "spec_groups 'CS1-H CPU Units' I/O points / program / data memory per model",
+        "text": "Per-model values",
+        "why": "W339 2-2-2 table columns are misaligned in text extraction; values paired to models by row order and cross-checked against the leaflet (CS1H: 5120 points, 20-250K steps, 64-448K words; CS1G: 960-5120, 10-60K, 64-128K) and W405 equivalents (CS1D-CPU44S = CS1G-CPU44H 1,280 points / 30K steps)."
+      },
+      {
+        "field": "spec_groups 'Basic instruction execution time' CS1G 0.04 μs",
+        "text": "CS1G: 0.04 μs",
+        "why": "From W339 2-2-2 table (0.02 / 0.04 column) and leaflet (20 ns / 40 ns); pairing CS1G = 0.04 by row order."
+      },
+      {
+        "field": "spec_groups symbol restoration",
+        "text": "μs, ×, °C",
+        "why": "pdftotext dropped μ, × and ° symbols (shown as 's', '�'); restored by editor."
+      },
+      {
+        "field": "spec_groups 'CS1D CPU Units' program capacity / I/O per model",
+        "text": "Per-model values",
+        "why": "W405 2-1-1 table columns are misaligned in text extraction; pairing by column order, cross-checked with W405 2-1-2 functional equivalence list (e.g. CPU65S = CS1H-CPU65H, CPU42S = CS1G-CPU42H)."
+      },
+      {
+        "field": "spec_groups 'Duplex Communications Units' Ethernet Units",
+        "text": "and Ethernet Units",
+        "why": "W405 1-1-1 figure shows Ethernet Units as duplex Communications Units; model numbers for duplex Ethernet not read."
+      },
+      {
+        "field": "spec_groups 'Power supply'",
+        "text": "100 to 240 VAC, 100 to 120 / 200 to 240 VAC, or 24 VDC",
+        "why": "Combined from W339 2-1-2 C200HW-PA204/PA204C/PA204R/PA204S/PA209R/PD024/PD025 columns."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles",
+        "why": "Grouping chosen by editor."
+      },
+      {
+        "field": "applications_en / application_items",
+        "text": "Three application items",
+        "why": "Written by editor from W339 (high capacity, C200H compatibility) and W405 (duplex for systems that must not stop); no application list in sources."
+      },
+      {
+        "field": "catalog_url",
+        "text": "W339 operation manual",
+        "why": "Datasheet P047 could not be downloaded (403); manual used instead. Replace with P047 once downloaded manually."
+      },
+      {
+        "field": "is_legacy",
+        "text": "false",
+        "why": "Discontinuation notice (final order end of March 2025, last shipping end of March 2026, maintenance close end of March 2032) covers ALL CS1H-CPU□□H and CS1G-CPU□□H CPU Units, CS1D-CPU65H/67H/65P/67P, all CS1W-BC/BI backplanes and 'a part of' CS1D and CS1W. CS1D-CPU67HA (recommended replacement) and other CS1D/CS1W models are not listed, so the whole series is not discontinued. Main agent may decide to mark legacy since the standard CS1H/CS1G CPUs are gone."
+      },
+      {
+        "field": "comparison.models",
+        "text": "CS1D-CPU65P / CPU67P (process control) not listed",
+        "why": "Not in the W405 CPU Unit model table."
+      },
+      {
+        "field": "comparison.accessories",
+        "text": "CS-series-only backplanes CS1W-BC022/032/052/082/102 and programming consoles/cables not listed",
+        "why": "Kept the list to main ordering items."
+      }
     ],
     "needs_manual_download": [
-      { "file": "cs1g_cs1h_cs1w_cs1d_p047-e1_14_11_csm1004120.pdf (CS1 datasheet P047, 403 for scripts)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/cs1g_cs1h_cs1w_cs1d_p047-e1_14_11_csm1004120.pdf" },
-      { "file": "industrial.omron.eu CS1 product page (404 for /en/products/cs1, cs1h, cs1g, cs1d, cs1-series)", "url": "https://industrial.omron.eu/en/products/cs1" }
+      {
+        "file": "cs1g_cs1h_cs1w_cs1d_p047-e1_14_11_csm1004120.pdf (CS1 datasheet P047, 403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/cs1g_cs1h_cs1w_cs1d_p047-e1_14_11_csm1004120.pdf"
+      },
+      {
+        "file": "industrial.omron.eu CS1 product page (404 for /en/products/cs1, cs1h, cs1g, cs1d, cs1-series)",
+        "url": "https://industrial.omron.eu/en/products/cs1"
+      }
     ],
     "variants": {
       "included": "CS1H-CPU67H/66H/65H/64H/63H, CS1G-CPU45H/44H/43H/42H (W339); CS1D-CPU67HA/68HA/65H/67H/65P/67P, CS1D-CPU44SA/67SA/42S/44S/65S/67S, CS1D-DPL01/DPL02D, CS1D-PA/PD (W405); CS1W- backplanes, I/O and CPU Bus Units.",
       "excluded": "C200H-/C200HW- Units usable on CS1 racks (e.g. C200HW-PA204 Power Supply Units) have other prefixes and are not matched. CJ1W-/CJ2 units are not included.",
       "discontinued": "Per CS1 series Product Discontinuation Notice (issued 6 Nov 2023, reissued May 2024): final order end of March 2025, last shipping end of March 2026, maintenance close end of March 2032. Discontinued: CS1H-CPU67H/66H/65H/64H/63H, CS1G-CPU45H/44H/43H/42H (replacement NX102-9000 or CJ2H/CJ2M), CS1D-CPU67H/65H/67P/65P (replacement CS1D-CPU67HA), CS1W-BC/BI backplanes, CS1W-OC201S/OC211S, CS1W-DRM21-V1, PRM21, CORT21, EIP21, PNT21, ETN21, SLK11/21, SPU01-V2/02-V2, CT021/CT041/CTS21, V680-C11/C12, NCF71, NC271 and others, plus some CS1W-CN cables and C200HW-PA204C. Earlier -V1 CPU Units (CS1G/H-CPU□□-V1) are older and covered by fa.omron.co.jp notices (not downloaded). Prefix CS1W- is shared by units still sold for CS1D (e.g. CS1W-OC201/OC211)."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "CS1G/H-CPU□□H Operation Manual (W339-E1-22)",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/w339_cs1g_h_cpu_units_operation_manual_en.pdf"
+      },
+      {
+        "label": "CS1D Duplex System Operation Manual (W405-E1-16)",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/w405_cs1d_duplex_system_operation_manual_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models current (CS1D-CPU42S, CS1D-CPU44S)",
+        "text": "–",
+        "why": "Conflict: CPU Unit table (PDF p.61) gives 5 VDC at 0.79 A; current consumption table (PDF p.150) gives 0.78 A. Left as '–'.",
+        "source": "W405-E1-16 PDF p.61, p.150"
+      },
+      {
+        "field": "comparison.models exp_racks / io (CS1G-CPU42H/43H/44H)",
+        "text": "2 / 2 / 3 racks; 960 / 960 / 1,280 points",
+        "why": "Read from the p.83 capabilities table, whose rows are not aligned in the text; matches the p.89 ordering list.",
+        "source": "W339-E1-22 printed p.83, 89 (PDF p.122, 128)"
+      },
+      {
+        "field": "comparison.models ld_time (CS1D)",
+        "text": "0.02",
+        "why": "W405 gives one value 'Basic instructions: 0.02 µs or more' for all CS1D CPU Units, including CPU42S/44S which W405 says are equivalent to CS1G (0.04 µs in W339).",
+        "source": "W405-E1-16 PDF p.67; W339-E1-22 printed p.83"
+      },
+      {
+        "field": "comparison.accessories",
+        "text": "C200HW-PD024 / PD025 / CS1D-PD024 descriptions",
+        "why": "Ordering-table text is column-scrambled; only '24 VDC input' kept.",
+        "source": "W339-E1-22 printed p.90; W405-E1-16 PDF p.77-78"
+      },
+      {
+        "field": "comparison.models",
+        "text": "All CS1 CPU Units",
+        "why": "Sources list a CS1 series product discontinuation notice (11/2023, reissued 05/2024).",
+        "source": "cs1-series_discontinuation_notice_en.pdf"
+      }
+    ]
   }
 }

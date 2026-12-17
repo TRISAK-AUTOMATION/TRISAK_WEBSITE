@@ -410,6 +410,11 @@
         "file": "L1000E Technical Manual (SIEPYAIL1E01)",
         "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPYAIL1E01&cmd=documents&openNewTab=true&documentName=SIEPYAIL1E01.pdf",
         "reason": "larger than 10 MB (download stopped at 10,485,760 bytes)"
+      },
+      {
+        "file": "BL.L1000A.01",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=BL.L1000A.01&cmd=documents&openNewTab=true&documentName=BL.L1000A.01.pdf",
+        "reason": "bot challenge page instead of PDF (comparison pass); needed for per-model ratings table"
       }
     ],
     "variants": {
@@ -417,6 +422,7 @@
       "l1000e": "L1000E Drive (CIMR-LE, separate Yaskawa America product page) covers 200 V class 5 to 150 HP and 400 V class 5 to 175 HP, LED monitor panel standard (LCD optional), certifications UL, cUL, RoHS. Its overload is given as 133% for 30 s (flyer front), 133% for 60 s (flyer table header) and 150% for 30 s (brochure ratings), so it is not merged into this page.",
       "prefix_note": "model_prefixes left empty like hv600. Candidate would be 'CIMR-LU' (and 'CIMR-LE' for L1000E), to be confirmed against product data.",
       "category_note": "Yaskawa America lists L1000A and L1000E under Drives > Elevator Drives > Commercial Solutions. Related: R1000 regenerative unit, D1000 regenerative converter, DriveWizard iQrise."
-    }
+    },
+    "comparison_skip": "No per-model datasheet could be downloaded: yaskawa.com returns a bot-challenge page; no Yaskawa EU equivalent document."
   }
 }

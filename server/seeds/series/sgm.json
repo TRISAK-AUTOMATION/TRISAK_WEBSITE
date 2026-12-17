@@ -231,44 +231,1005 @@
     "status": "partial",
     "family_name": "SGM is not a Yaskawa series name; it is the common model prefix of Yaskawa AC servo motors (Σ-X SGMX□, Σ-7 SGM7□, Σ-V SGM□V, direct drive SGMCS/SGM7D). Kept name 'SGM' and slug 'sgm' by instruction.",
     "source_files": [
-      { "file": "download_d23371 (Sigma-X Sales Catalog, EU)", "revision": "YEU_MuC_Sigma-X_SalesCat EN v3, 10/2026, 2,550,742 bytes", "url": "https://www.yaskawa.eu.com/_downloads/download_d23371", "pages_used": "4-5 (model designation 200 V/400 V), 20 (SGMXA 200 V ratings: max. speed, ambient, IP67), SGMXG ratings pages (IP67)" },
-      { "file": "download_d2718 (Sigma-7 brochure, EU)", "revision": "YEU_MuC_Sigma-7-Series_EN_v4, 04/2024", "url": "https://www.yaskawa.eu.com/_downloads/download_d2718", "pages_used": "servomotor feature list, Product Overview 200V (rotary, direct drive, linear), model designation pages" },
-      { "file": "download_d5516 (Σ-7 Rotary Servomotor Product Manual)", "revision": "SIEP S800001 36J", "url": "https://www.yaskawa.eu.com/_downloads/download_d5516", "pages_used": "1.4.1 servomotor/SERVOPACK combinations (SGM7J, SGM7A, SGM7P, SGM7G capacities)" },
-      { "file": "yaskawa.com product pages (HTML)", "revision": "fetched 2026-12-14", "url": "https://www.yaskawa.com/products/motion/sigma-x-servo-products/rotary-servo-motors", "pages_used": "SGMXA, SGMXJ, SGMXP, SGMXG, SGM7D Direct Drive, SGMJV overview text" }
+      {
+        "file": "download_d23371 (Sigma-X Sales Catalog, EU)",
+        "revision": "YEU_MuC_Sigma-X_SalesCat EN v3, 10/2026, 2,550,742 bytes",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d23371",
+        "pages_used": "4-5 (model designation 200 V/400 V), 20 (SGMXA 200 V ratings: max. speed, ambient, IP67), SGMXG ratings pages (IP67)"
+      },
+      {
+        "file": "download_d2718 (Sigma-7 brochure, EU)",
+        "revision": "YEU_MuC_Sigma-7-Series_EN_v4, 04/2024",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d2718",
+        "pages_used": "servomotor feature list, Product Overview 200V (rotary, direct drive, linear), model designation pages"
+      },
+      {
+        "file": "download_d5516 (Σ-7 Rotary Servomotor Product Manual)",
+        "revision": "SIEP S800001 36J",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d5516",
+        "pages_used": "1.4.1 servomotor/SERVOPACK combinations (SGM7J, SGM7A, SGM7P, SGM7G capacities)"
+      },
+      {
+        "file": "yaskawa.com product pages (HTML)",
+        "revision": "fetched 2026-12-14",
+        "url": "https://www.yaskawa.com/products/motion/sigma-x-servo-products/rotary-servo-motors",
+        "pages_used": "SGMXA, SGMXJ, SGMXP, SGMXG, SGM7D Direct Drive, SGMJV overview text"
+      }
     ],
     "discontinued": [
-      { "model": "SGMJV (Σ-V)", "text": "SGMJV is a legacy product and no longer promoted. Legacy products can still be purchased, but are not intended for new applications.", "source": "https://www.yaskawa.com/products/motion/sigma-5-servo-products/rotary-servo-motors/sgmjv" }
+      {
+        "model": "SGMJV (Σ-V)",
+        "text": "SGMJV is a legacy product and no longer promoted. Legacy products can still be purchased, but are not intended for new applications.",
+        "source": "https://www.yaskawa.com/products/motion/sigma-5-servo-products/rotary-servo-motors/sgmjv"
+      }
     ],
     "doc_conflicts": [],
     "uncertain": [
-      { "field": "key_specs / spec_groups / highlights inertia class of SGMXA and SGMXJ", "text": "SGMXA low inertia, SGMXJ medium inertia", "why": "Sigma-X Sales Catalog (d23371) p.4 model designation says 'SGMXA Medium inertia, high speed' and 'SGMXJ Low inertia, high speed'. yaskawa.com product pages say SGMXA '50W – 7kW, Low Inertia' and SGMXJ '50W – 750W, Medium Inertia', matching the Σ-7 manual (SGM7A low, SGM7J medium). Used yaskawa.com wording." },
-      { "field": "spec_groups Σ-7 SGM7J capacity", "text": "50 W to 750 W", "why": "Sigma-7 brochure feature list says 'Medium inertia SGM7J up to 1.5kW', but its Product Overview and manual SIEP S800001 36J section 1.4.1 list SGM7J 50 W to 750 W. Used 750 W." },
-      { "field": "spec_groups Σ-X SGMXA capacity", "text": "50 W to 7 kW", "why": "From yaskawa.com SGMXA page. The EU Sales Catalog only lists SGMXA up to 1.5 kW (200 V) and 1.5 to 5 kW (400 V)." },
-      { "field": "spec_groups Σ-X Power supply voltage", "text": "200 VAC, 400 VAC (SGMXA, SGMXG)", "why": "EU Sales Catalog 400 V model designation covers SGMXA and SGMXG only; SGMXP voltage not checked (manual not downloaded)." }
+      {
+        "field": "key_specs / spec_groups / highlights inertia class of SGMXA and SGMXJ",
+        "text": "SGMXA low inertia, SGMXJ medium inertia",
+        "why": "Sigma-X Sales Catalog (d23371) p.4 model designation says 'SGMXA Medium inertia, high speed' and 'SGMXJ Low inertia, high speed'. yaskawa.com product pages say SGMXA '50W – 7kW, Low Inertia' and SGMXJ '50W – 750W, Medium Inertia', matching the Σ-7 manual (SGM7A low, SGM7J medium). Used yaskawa.com wording."
+      },
+      {
+        "field": "spec_groups Σ-7 SGM7J capacity",
+        "text": "50 W to 750 W",
+        "why": "Sigma-7 brochure feature list says 'Medium inertia SGM7J up to 1.5kW', but its Product Overview and manual SIEP S800001 36J section 1.4.1 list SGM7J 50 W to 750 W. Used 750 W."
+      },
+      {
+        "field": "spec_groups Σ-X SGMXA capacity",
+        "text": "50 W to 7 kW",
+        "why": "From yaskawa.com SGMXA page. The EU Sales Catalog only lists SGMXA up to 1.5 kW (200 V) and 1.5 to 5 kW (400 V)."
+      },
+      {
+        "field": "spec_groups Σ-X Power supply voltage",
+        "text": "200 VAC, 400 VAC (SGMXA, SGMXG)",
+        "why": "EU Sales Catalog 400 V model designation covers SGMXA and SGMXG only; SGMXP voltage not checked (manual not downloaded)."
+      }
     ],
-    "empty_fields": ["applications_en", "applications_th", "application_items"],
+    "empty_fields": [
+      "applications_en",
+      "applications_th",
+      "application_items"
+    ],
     "inferred": [
-      { "field": "tagline / tagline_th", "text": "Yaskawa AC servo motors: Σ-X and Σ-7 rotary motors from 50 W to 15 kW, plus direct drive motors.", "why": "Written by editor from the capacity ranges in sources." },
-      { "field": "description", "text": "SGM is the model prefix of Yaskawa AC servo motors ...", "why": "Umbrella summary combined by editor from the Sigma-X catalog, Sigma-7 brochure/manual and yaskawa.com pages. 'drive loads without a gearbox' is editor wording for direct drive." },
-      { "field": "spec_groups Σ-X SGMXP", "text": "Medium inertia, flat; 100 W to 1.5 kW; 3000 min-1", "why": "yaskawa.com says '100W – 1.5kW, Medium Inertia', 'shorter profile', 'speed of 3000 rpm'; word 'flat' taken from the Σ-7 SGM7P naming." },
-      { "field": "spec_groups Σ-X SGMXG", "text": "300 W to 15 kW", "why": "yaskawa.com header reads '300 – 15kW'; unit W added by editor." },
-      { "field": "spec_groups Σ-X Ambient temperature", "text": "0°C to 40°C (40°C to 60°C with derating)", "why": "Read from SGMXA and SGMXG rating tables in the EU Sales Catalog; assumed same for SGMXJ (not checked)." },
-      { "field": "highlights 'Inertia choices'", "text": "Low or medium inertia to match the load", "why": "Summarised by editor from motor type descriptions." },
-      { "field": "highlights 'Short flat motor' title", "text": "Short flat motor", "why": "Editor wording; source: 'shorter profile ... reduce motor length by 25%' (yaskawa.com SGMXP)." },
-      { "field": "highlights 'Sealed enclosure' note", "text": "excludes shaft opening", "why": "Taken from the Σ-7 manual footnote ('does not apply to the shaft opening'); assumed to apply to Σ-X too." },
-      { "field": "catalog_url", "text": "Sigma-X Sales Catalog", "why": "Chosen by editor as the main catalog for the current line." },
-      { "field": "symbols lost in PDF text extraction", "text": "°, Σ", "why": "pdftotext output replacement characters; restored by editor." }
+      {
+        "field": "tagline / tagline_th",
+        "text": "Yaskawa AC servo motors: Σ-X and Σ-7 rotary motors from 50 W to 15 kW, plus direct drive motors.",
+        "why": "Written by editor from the capacity ranges in sources."
+      },
+      {
+        "field": "description",
+        "text": "SGM is the model prefix of Yaskawa AC servo motors ...",
+        "why": "Umbrella summary combined by editor from the Sigma-X catalog, Sigma-7 brochure/manual and yaskawa.com pages. 'drive loads without a gearbox' is editor wording for direct drive."
+      },
+      {
+        "field": "spec_groups Σ-X SGMXP",
+        "text": "Medium inertia, flat; 100 W to 1.5 kW; 3000 min-1",
+        "why": "yaskawa.com says '100W – 1.5kW, Medium Inertia', 'shorter profile', 'speed of 3000 rpm'; word 'flat' taken from the Σ-7 SGM7P naming."
+      },
+      {
+        "field": "spec_groups Σ-X SGMXG",
+        "text": "300 W to 15 kW",
+        "why": "yaskawa.com header reads '300 – 15kW'; unit W added by editor."
+      },
+      {
+        "field": "spec_groups Σ-X Ambient temperature",
+        "text": "0°C to 40°C (40°C to 60°C with derating)",
+        "why": "Read from SGMXA and SGMXG rating tables in the EU Sales Catalog; assumed same for SGMXJ (not checked)."
+      },
+      {
+        "field": "highlights 'Inertia choices'",
+        "text": "Low or medium inertia to match the load",
+        "why": "Summarised by editor from motor type descriptions."
+      },
+      {
+        "field": "highlights 'Short flat motor' title",
+        "text": "Short flat motor",
+        "why": "Editor wording; source: 'shorter profile ... reduce motor length by 25%' (yaskawa.com SGMXP)."
+      },
+      {
+        "field": "highlights 'Sealed enclosure' note",
+        "text": "excludes shaft opening",
+        "why": "Taken from the Σ-7 manual footnote ('does not apply to the shaft opening'); assumed to apply to Σ-X too."
+      },
+      {
+        "field": "catalog_url",
+        "text": "Sigma-X Sales Catalog",
+        "why": "Chosen by editor as the main catalog for the current line."
+      },
+      {
+        "field": "symbols lost in PDF text extraction",
+        "text": "°, Σ",
+        "why": "pdftotext output replacement characters; restored by editor."
+      },
+      {
+        "field": "comparison",
+        "text": "Base model rows only (36)",
+        "why": "746 SGM products in DB; encoder/brake/shaft/option suffix variants collapsed to family × capacity × voltage. Scope: Σ-X SGMXA/SGMXG/SGMXJ from the EU Sigma-X catalog only."
+      }
     ],
     "needs_manual_download": [
-      { "title": "Sigma-7 200 V Product Catalog (YEU, 56.7 MB)", "url": "https://www.yaskawa.eu.com/_downloads/download_d2721" },
-      { "title": "Sigma-7 400 V Product Catalog (YEU, 27.5 MB)", "url": "https://www.yaskawa.eu.com/_downloads/download_d2727" },
-      { "title": "Sigma-X Rotary Servomotor Product Manual SIEP C230210 00 (over 10 MB)", "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC23021000&cmd=documents&documentName=siepc23021000h_7_0.pdf" },
-      { "title": "Sigma-X catalog YAI-KAEP C710812 03 (over 10 MB)", "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=YAI-KAEPC71081203&cmd=documents&documentName=YAI-KAEPC71081203.pdf" }
+      {
+        "title": "Sigma-7 200 V Product Catalog (YEU, 56.7 MB)",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d2721"
+      },
+      {
+        "title": "Sigma-7 400 V Product Catalog (YEU, 27.5 MB)",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d2727"
+      },
+      {
+        "title": "Sigma-X Rotary Servomotor Product Manual SIEP C230210 00 (over 10 MB)",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC23021000&cmd=documents&documentName=siepc23021000h_7_0.pdf"
+      },
+      {
+        "title": "Sigma-X catalog YAI-KAEP C710812 03 (over 10 MB)",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=YAI-KAEPC71081203&cmd=documents&documentName=YAI-KAEPC71081203.pdf"
+      }
     ],
     "variants": {
       "model_code_pattern": "Σ-X: SGMX{type A/J/P/G}-{capacity}{voltage A=200 VAC, D=400 VAC}{encoder U=26-bit absolute, W=26-bit batteryless absolute, H=26-bit compact batteryless absolute}{design A}{shaft}{options}{destination}{ancillary}, e.g. SGMXA-01AWA61A1. Σ-7: SGM7{type}-{capacity}{voltage}{encoder 6=24-bit batteryless absolute, 7=24-bit absolute, F=24-bit incremental}{design}{shaft}{options}, e.g. SGM7J-01A7A21.",
       "prefix_note": "model_prefixes left empty by instruction. A bare 'SGM' prefix would also catch every Yaskawa servo motor line; check overlap with any future per-generation series before setting.",
       "not_covered": "Σ-V (SGMAV, SGMGV, SGMSV, SGMEV, SGMMV, SGMVV) and Σ-II/earlier (SGMAH, SGMPH, SGMGH, SGMSH, SGMAS, SGMPS) not researched beyond the SGMJV legacy notice; SGM7M, SGM7E, SGM7F, SGMCV exist in Yaskawa docs but are not described here."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "Sigma-X Sales Catalog (YEU_MuC_Sigma-X_SalesCat EN v3, 10/2026)",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d23371"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models scope",
+        "text": "36 Σ-X base models (SGMXA, SGMXG, SGMXJ)",
+        "why": "DB has 746 SGM products (Σ-X, Σ-7, Σ-V, direct drive). Comparison covers only the Σ-X families with ratings in the EU Sigma-X catalog. Σ-7 (SGM7A/J/P/G), SGMXP, SGM7D/SGMCS and SGMJV are not in this table.",
+        "source": "download_d23371 (Sigma-X Sales Catalog (YEU_MuC_Sigma-X_SalesCat EN v3, 10/2026)) p.18-35"
+      },
+      {
+        "field": "comparison.models SGMXA 200 V",
+        "text": "SGMXA-20A to SGMXA-70A not included",
+        "why": "Torque-speed curves for SGMXA-20A, 25A, 30A, 40A, 50A, 70A appear on p.21, but the 200 V ratings table (p.20) lists only A5A to 15A. Not added without ratings.",
+        "source": "download_d23371 (Sigma-X Sales Catalog (YEU_MuC_Sigma-X_SalesCat EN v3, 10/2026)) p.20-21"
+      },
+      {
+        "field": "comparison.models model_code",
+        "text": "SGMXG-03A ... SGMXG-1ED",
+        "why": "Ratings tables write SGMXG-03AA, 05DA etc. (with design revision letter); written here as family + capacity + voltage like SGMXA/SGMXJ, matching the order codes (SGMXG-03AWA61A1).",
+        "source": "download_d23371 (Sigma-X Sales Catalog (YEU_MuC_Sigma-X_SalesCat EN v3, 10/2026)) p.26, 28, 30, 4-5"
+      },
+      {
+        "field": "comparison.max_speed SGMXG 400 V",
+        "text": "44D/55D/75D: 4,000; 1AD/1ED: 3,000",
+        "why": "Read from column position in the table (pdftotext -layout); the row has only two merged values. Check against PDF.",
+        "source": "download_d23371 (Sigma-X Sales Catalog (YEU_MuC_Sigma-X_SalesCat EN v3, 10/2026)) p.30"
+      },
+      {
+        "field": "comparison.mass",
+        "text": "Mass without brake, from dimension tables",
+        "why": "Taken from Mass [kg] 'without brake' of the standard shaft/encoder model in each dimension table (e.g. SGMXA-A5AA1A1, SGMXG-05DAFA1).",
+        "source": "download_d23371 (Sigma-X Sales Catalog (YEU_MuC_Sigma-X_SalesCat EN v3, 10/2026)) p.23, 24, 31, 32, 35"
+      },
+      {
+        "field": "comparison.inertia",
+        "text": "Rotor inertia without holding brake",
+        "why": "Standard encoder value. SGMXA/SGMXJ 200 V list different values with batteryless absolute encoder and with brake; not shown.",
+        "source": "download_d23371 (Sigma-X Sales Catalog (YEU_MuC_Sigma-X_SalesCat EN v3, 10/2026)) p.20, 26, 28, 30, 34"
+      },
+      {
+        "field": "comparison.common Encoder",
+        "text": "26-bit absolute / batteryless; H compact batteryless on 400 V",
+        "why": "Model designation p.4 (400 V) lists H, U, W; p.5 (200 V) lists U, W.",
+        "source": "download_d23371 (Sigma-X Sales Catalog (YEU_MuC_Sigma-X_SalesCat EN v3, 10/2026)) p.4-5"
+      },
+      {
+        "field": "comparison.accessories",
+        "text": "Power cable to motor mapping not given",
+        "why": "Power cable families are listed without which motor each fits (that is in the per-model ordering tables p.6-17). Check before use.",
+        "source": "download_d23371 (Sigma-X Sales Catalog (YEU_MuC_Sigma-X_SalesCat EN v3, 10/2026)) p.56-60"
+      },
+      {
+        "field": "inertia class SGMXA/SGMXJ",
+        "text": "SGMXA Medium inertia, high speed; SGMXJ Low inertia, high speed",
+        "why": "Catalog model designation conflicts with yaskawa.com pages (SGMXA low, SGMXJ medium). Existing conflict, not resolved here.",
+        "source": "download_d23371 (Sigma-X Sales Catalog (YEU_MuC_Sigma-X_SalesCat EN v3, 10/2026)) p.4-5"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Encoder",
+        "label_th": "Encoder",
+        "value": "26-bit absolute (U) or 26-bit batteryless absolute (W); 400 V models also 26-bit compact batteryless absolute (H)"
+      },
+      {
+        "label_en": "Time rating",
+        "label_th": "ลักษณะการใช้งาน",
+        "value": "Continuous"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "500 VDC, 10 MΩ min."
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "0 to 40 °C (40 to 60 °C with derating)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "20% to 80% RH (no condensation)"
+      },
+      {
+        "label_en": "Vibration class",
+        "label_th": "คลาสการสั่นสะเทือน",
+        "value": "V15"
+      },
+      {
+        "label_en": "Enclosure",
+        "label_th": "โครงสร้างป้องกัน",
+        "value": "Totally enclosed, self-cooled, IP67"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "49 m/s²"
+      },
+      {
+        "label_en": "Compatible SERVOPACKs",
+        "label_th": "SERVOPACK ที่ใช้ร่วมกัน",
+        "value": "Σ-X SGDXS (single-axis); SGDXW (dual-axis) and SGDXT (triple-axis) for 200 V models"
+      }
+    ],
+    "columns": [
+      {
+        "key": "voltage",
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "unit": "VAC",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "output",
+        "label_en": "Rated output",
+        "label_th": "กำลังพิกัด",
+        "unit": "W",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "torque",
+        "label_en": "Rated torque",
+        "label_th": "แรงบิดพิกัด",
+        "unit": "Nm",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "peak_torque",
+        "label_en": "Instantaneous peak torque",
+        "label_th": "แรงบิดสูงสุดชั่วขณะ",
+        "unit": "Nm",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "Peak torque (Nm)"
+      },
+      {
+        "key": "rated_speed",
+        "label_en": "Rated speed",
+        "label_th": "ความเร็วพิกัด",
+        "unit": "min-1",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "max_speed",
+        "label_en": "Max. speed",
+        "label_th": "ความเร็วสูงสุด",
+        "unit": "min-1",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "current",
+        "label_en": "Rated current",
+        "label_th": "กระแสพิกัด",
+        "unit": "Arms",
+        "tab": "Electrical & mechanical",
+        "align": "right"
+      },
+      {
+        "key": "max_current",
+        "label_en": "Instantaneous max. current",
+        "label_th": "กระแสสูงสุดชั่วขณะ",
+        "unit": "Arms",
+        "tab": "Electrical & mechanical",
+        "align": "right",
+        "short_label_en": "Max. current (Arms)"
+      },
+      {
+        "key": "inertia",
+        "label_en": "Rotor moment of inertia, without brake",
+        "label_th": "โมเมนต์ความเฉื่อยโรเตอร์ ไม่มีเบรก",
+        "unit": "×10⁻⁴ kg·m²",
+        "tab": "Electrical & mechanical",
+        "align": "right",
+        "short_label_en": "Rotor inertia (×10⁻⁴ kg·m²)",
+        "short_label_th": "ความเฉื่อย (×10⁻⁴ kg·m²)"
+      },
+      {
+        "key": "mass",
+        "label_en": "Mass, without brake",
+        "label_th": "น้ำหนัก ไม่มีเบรก",
+        "unit": "kg",
+        "tab": "Electrical & mechanical",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "SGMXA-A5A",
+        "specs": {
+          "voltage": "200",
+          "output": "50",
+          "torque": "0.159",
+          "peak_torque": "0.557",
+          "rated_speed": "3,000",
+          "max_speed": "7,000",
+          "current": "0.57",
+          "max_current": "2.1",
+          "inertia": "0.0220",
+          "mass": "0.3"
+        }
+      },
+      {
+        "model_code": "SGMXA-01A",
+        "specs": {
+          "voltage": "200",
+          "output": "100",
+          "torque": "0.318",
+          "peak_torque": "1.11",
+          "rated_speed": "3,000",
+          "max_speed": "7,000",
+          "current": "0.89",
+          "max_current": "3.2",
+          "inertia": "0.0340",
+          "mass": "0.4"
+        }
+      },
+      {
+        "model_code": "SGMXA-C2A",
+        "specs": {
+          "voltage": "200",
+          "output": "150",
+          "torque": "0.477",
+          "peak_torque": "1.67",
+          "rated_speed": "3,000",
+          "max_speed": "7,000",
+          "current": "1.5",
+          "max_current": "5.6",
+          "inertia": "0.0461",
+          "mass": "0.5"
+        }
+      },
+      {
+        "model_code": "SGMXA-02A",
+        "specs": {
+          "voltage": "200",
+          "output": "200",
+          "torque": "0.637",
+          "peak_torque": "2.23",
+          "rated_speed": "3,000",
+          "max_speed": "7,000",
+          "current": "1.5",
+          "max_current": "5.9",
+          "inertia": "0.139",
+          "mass": "0.8"
+        }
+      },
+      {
+        "model_code": "SGMXA-04A",
+        "specs": {
+          "voltage": "200",
+          "output": "400",
+          "torque": "1.27",
+          "peak_torque": "4.46",
+          "rated_speed": "3,000",
+          "max_speed": "7,000",
+          "current": "2.4",
+          "max_current": "9.3",
+          "inertia": "0.216",
+          "mass": "1.2"
+        }
+      },
+      {
+        "model_code": "SGMXA-06A",
+        "specs": {
+          "voltage": "200",
+          "output": "600",
+          "torque": "1.91",
+          "peak_torque": "6.69",
+          "rated_speed": "3,000",
+          "max_speed": "7,000",
+          "current": "4.5",
+          "max_current": "16.9",
+          "inertia": "0.315",
+          "mass": "1.6"
+        }
+      },
+      {
+        "model_code": "SGMXA-08A",
+        "specs": {
+          "voltage": "200",
+          "output": "750",
+          "torque": "2.39",
+          "peak_torque": "8.36",
+          "rated_speed": "3,000",
+          "max_speed": "7,000",
+          "current": "4.4",
+          "max_current": "16.8",
+          "inertia": "0.773",
+          "mass": "2.3"
+        }
+      },
+      {
+        "model_code": "SGMXA-10A",
+        "specs": {
+          "voltage": "200",
+          "output": "1,000",
+          "torque": "3.18",
+          "peak_torque": "11.1",
+          "rated_speed": "3,000",
+          "max_speed": "7,000",
+          "current": "6.4",
+          "max_current": "23.2",
+          "inertia": "0.969",
+          "mass": "3.1"
+        }
+      },
+      {
+        "model_code": "SGMXA-15A",
+        "specs": {
+          "voltage": "200",
+          "output": "1,500",
+          "torque": "4.90",
+          "peak_torque": "14.7",
+          "rated_speed": "3,000",
+          "max_speed": "7,000",
+          "current": "9.3",
+          "max_current": "28",
+          "inertia": "2.00",
+          "mass": "4.6"
+        }
+      },
+      {
+        "model_code": "SGMXA-15D",
+        "specs": {
+          "voltage": "400",
+          "output": "1,500",
+          "torque": "4.90",
+          "peak_torque": "14.7",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "4.5",
+          "max_current": "14",
+          "inertia": "2.00",
+          "mass": "4.6"
+        }
+      },
+      {
+        "model_code": "SGMXA-20D",
+        "specs": {
+          "voltage": "400",
+          "output": "2,000",
+          "torque": "6.36",
+          "peak_torque": "19.1",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "5.9",
+          "max_current": "20",
+          "inertia": "2.47",
+          "mass": "5.4"
+        }
+      },
+      {
+        "model_code": "SGMXA-25D",
+        "specs": {
+          "voltage": "400",
+          "output": "2,500",
+          "torque": "7.96",
+          "peak_torque": "23.9",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "7.4",
+          "max_current": "25",
+          "inertia": "3.19",
+          "mass": "6.8"
+        }
+      },
+      {
+        "model_code": "SGMXA-30D",
+        "specs": {
+          "voltage": "400",
+          "output": "3,000",
+          "torque": "9.80",
+          "peak_torque": "29.4",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "8.9",
+          "max_current": "28",
+          "inertia": "7.00",
+          "mass": "10.5"
+        }
+      },
+      {
+        "model_code": "SGMXA-40D",
+        "specs": {
+          "voltage": "400",
+          "output": "4,000",
+          "torque": "12.6",
+          "peak_torque": "37.8",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "12.5",
+          "max_current": "39",
+          "inertia": "9.60",
+          "mass": "13.5"
+        }
+      },
+      {
+        "model_code": "SGMXA-50D",
+        "specs": {
+          "voltage": "400",
+          "output": "5,000",
+          "torque": "15.8",
+          "peak_torque": "47.6",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "13.8",
+          "max_current": "42",
+          "inertia": "12.3",
+          "mass": "16.5"
+        }
+      },
+      {
+        "model_code": "SGMXG-03A",
+        "specs": {
+          "voltage": "200",
+          "output": "300",
+          "torque": "1.96",
+          "peak_torque": "5.88",
+          "rated_speed": "1,500",
+          "max_speed": "4,000",
+          "current": "2.8",
+          "max_current": "8.0",
+          "inertia": "2.48",
+          "mass": "2.6"
+        }
+      },
+      {
+        "model_code": "SGMXG-05A",
+        "specs": {
+          "voltage": "200",
+          "output": "450",
+          "torque": "2.86",
+          "peak_torque": "8.92",
+          "rated_speed": "1,500",
+          "max_speed": "4,000",
+          "current": "3.8",
+          "max_current": "11",
+          "inertia": "3.33",
+          "mass": "3.2"
+        }
+      },
+      {
+        "model_code": "SGMXG-05D",
+        "specs": {
+          "voltage": "400",
+          "output": "450",
+          "torque": "2.86",
+          "peak_torque": "8.92",
+          "rated_speed": "1,500",
+          "max_speed": "4,000",
+          "current": "1.9",
+          "max_current": "5.5",
+          "inertia": "3.33",
+          "mass": "3.2"
+        }
+      },
+      {
+        "model_code": "SGMXG-09A",
+        "specs": {
+          "voltage": "200",
+          "output": "850",
+          "torque": "5.39",
+          "peak_torque": "14.2",
+          "rated_speed": "1,500",
+          "max_speed": "4,000",
+          "current": "6.9",
+          "max_current": "17",
+          "inertia": "13.9",
+          "mass": "5.5"
+        }
+      },
+      {
+        "model_code": "SGMXG-09D",
+        "specs": {
+          "voltage": "400",
+          "output": "850",
+          "torque": "5.39",
+          "peak_torque": "14.2",
+          "rated_speed": "1,500",
+          "max_speed": "4,000",
+          "current": "3.5",
+          "max_current": "8.5",
+          "inertia": "13.9",
+          "mass": "5.5"
+        }
+      },
+      {
+        "model_code": "SGMXG-13A",
+        "specs": {
+          "voltage": "200",
+          "output": "1,300",
+          "torque": "8.34",
+          "peak_torque": "23.3",
+          "rated_speed": "1,500",
+          "max_speed": "4,000",
+          "current": "10.7",
+          "max_current": "28",
+          "inertia": "19.9",
+          "mass": "7.1"
+        }
+      },
+      {
+        "model_code": "SGMXG-13D",
+        "specs": {
+          "voltage": "400",
+          "output": "1,300",
+          "torque": "8.34",
+          "peak_torque": "23.3",
+          "rated_speed": "1,500",
+          "max_speed": "4,000",
+          "current": "5.4",
+          "max_current": "14",
+          "inertia": "19.9",
+          "mass": "7.1"
+        }
+      },
+      {
+        "model_code": "SGMXG-20D",
+        "specs": {
+          "voltage": "400",
+          "output": "1,800",
+          "torque": "11.5",
+          "peak_torque": "28.7",
+          "rated_speed": "1,500",
+          "max_speed": "4,000",
+          "current": "8.4",
+          "max_current": "21",
+          "inertia": "26.0",
+          "mass": "8.6"
+        }
+      },
+      {
+        "model_code": "SGMXG-30D",
+        "specs": {
+          "voltage": "400",
+          "output": "2,900",
+          "torque": "18.6",
+          "peak_torque": "45.1",
+          "rated_speed": "1,500",
+          "max_speed": "4,000",
+          "current": "11.9",
+          "max_current": "28",
+          "inertia": "46.0",
+          "mass": "13.5"
+        }
+      },
+      {
+        "model_code": "SGMXG-44D",
+        "specs": {
+          "voltage": "400",
+          "output": "4,400",
+          "torque": "28.4",
+          "peak_torque": "71.6",
+          "rated_speed": "1,500",
+          "max_speed": "4,000",
+          "current": "16.0",
+          "max_current": "41",
+          "inertia": "67.5",
+          "mass": "17.5"
+        }
+      },
+      {
+        "model_code": "SGMXG-55D",
+        "specs": {
+          "voltage": "400",
+          "output": "5,500",
+          "torque": "35.0",
+          "peak_torque": "102",
+          "rated_speed": "1,500",
+          "max_speed": "4,000",
+          "current": "18.6",
+          "max_current": "55",
+          "inertia": "89.0",
+          "mass": "21.5"
+        }
+      },
+      {
+        "model_code": "SGMXG-75D",
+        "specs": {
+          "voltage": "400",
+          "output": "7,500",
+          "torque": "48.0",
+          "peak_torque": "119",
+          "rated_speed": "1,500",
+          "max_speed": "4,000",
+          "current": "25.7",
+          "max_current": "63",
+          "inertia": "125",
+          "mass": "29.5"
+        }
+      },
+      {
+        "model_code": "SGMXG-1AD",
+        "specs": {
+          "voltage": "400",
+          "output": "11,000",
+          "torque": "70.0",
+          "peak_torque": "175",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "current": "28.1",
+          "max_current": "70",
+          "inertia": "242",
+          "mass": "57"
+        }
+      },
+      {
+        "model_code": "SGMXG-1ED",
+        "specs": {
+          "voltage": "400",
+          "output": "15,000",
+          "torque": "95.4",
+          "peak_torque": "224",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "current": "37.0",
+          "max_current": "85",
+          "inertia": "303",
+          "mass": "67"
+        }
+      },
+      {
+        "model_code": "SGMXJ-A5A",
+        "specs": {
+          "voltage": "200",
+          "output": "50",
+          "torque": "0.159",
+          "peak_torque": "0.557",
+          "rated_speed": "3,000",
+          "max_speed": "7,000",
+          "current": "0.55",
+          "max_current": "2.0",
+          "inertia": "0.0421",
+          "mass": "0.3"
+        }
+      },
+      {
+        "model_code": "SGMXJ-01A",
+        "specs": {
+          "voltage": "200",
+          "output": "100",
+          "torque": "0.318",
+          "peak_torque": "1.11",
+          "rated_speed": "3,000",
+          "max_speed": "7,000",
+          "current": "0.85",
+          "max_current": "3.1",
+          "inertia": "0.0669",
+          "mass": "0.4"
+        }
+      },
+      {
+        "model_code": "SGMXJ-C2A",
+        "specs": {
+          "voltage": "200",
+          "output": "150",
+          "torque": "0.477",
+          "peak_torque": "1.67",
+          "rated_speed": "3,000",
+          "max_speed": "7,000",
+          "current": "1.6",
+          "max_current": "5.7",
+          "inertia": "0.0946",
+          "mass": "0.5"
+        }
+      },
+      {
+        "model_code": "SGMXJ-02A",
+        "specs": {
+          "voltage": "200",
+          "output": "200",
+          "torque": "0.637",
+          "peak_torque": "2.23",
+          "rated_speed": "3,000",
+          "max_speed": "7,000",
+          "current": "1.6",
+          "max_current": "5.8",
+          "inertia": "0.263",
+          "mass": "0.8"
+        }
+      },
+      {
+        "model_code": "SGMXJ-04A",
+        "specs": {
+          "voltage": "200",
+          "output": "400",
+          "torque": "1.27",
+          "peak_torque": "4.46",
+          "rated_speed": "3,000",
+          "max_speed": "7,000",
+          "current": "2.5",
+          "max_current": "9.3",
+          "inertia": "0.486",
+          "mass": "1.1"
+        }
+      },
+      {
+        "model_code": "SGMXJ-06A",
+        "specs": {
+          "voltage": "200",
+          "output": "600",
+          "torque": "1.91",
+          "peak_torque": "6.69",
+          "rated_speed": "3,000",
+          "max_speed": "7,000",
+          "current": "4.2",
+          "max_current": "15.3",
+          "inertia": "0.800",
+          "mass": "1.6"
+        }
+      },
+      {
+        "model_code": "SGMXJ-08A",
+        "specs": {
+          "voltage": "200",
+          "output": "750",
+          "torque": "2.39",
+          "peak_torque": "8.36",
+          "rated_speed": "3,000",
+          "max_speed": "7,000",
+          "current": "4.4",
+          "max_current": "16.9",
+          "inertia": "1.59",
+          "mass": "2.2"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "SGDXS",
+        "category_en": "SERVOPACK",
+        "category_th": "SERVOPACK",
+        "description_en": "Σ-X single-axis servo drive, 200 V / 400 V",
+        "description_th": "เซอร์โวไดรฟ์ Σ-X 1 แกน 200 V / 400 V"
+      },
+      {
+        "model_code": "SGDXW",
+        "category_en": "SERVOPACK",
+        "category_th": "SERVOPACK",
+        "description_en": "Σ-X dual-axis servo drive, 200 V",
+        "description_th": "เซอร์โวไดรฟ์ Σ-X 2 แกน 200 V"
+      },
+      {
+        "model_code": "SGDXT",
+        "category_en": "SERVOPACK",
+        "category_th": "SERVOPACK",
+        "description_en": "Σ-X triple-axis servo drive, 200 V",
+        "description_th": "เซอร์โวไดรฟ์ Σ-X 3 แกน 200 V"
+      },
+      {
+        "model_code": "JWSP-XP2IF1-□□-G7",
+        "category_en": "Encoder cable",
+        "category_th": "สายเอนโค้ดเดอร์",
+        "description_en": "Batteryless absolute encoder, cable toward load, 3–20 m",
+        "description_th": "สำหรับเอนโค้ดเดอร์ batteryless absolute สายออกด้านโหลด 3–20 m"
+      },
+      {
+        "model_code": "JWSP-XP2IF2-□□-G7",
+        "category_en": "Encoder cable",
+        "category_th": "สายเอนโค้ดเดอร์",
+        "description_en": "Batteryless absolute encoder, cable away from load, 3–20 m",
+        "description_th": "สำหรับเอนโค้ดเดอร์ batteryless absolute สายออกด้านตรงข้ามโหลด 3–20 m"
+      },
+      {
+        "model_code": "JZSP-CSP12-E-G5",
+        "category_en": "Encoder cable",
+        "category_th": "สายเอนโค้ดเดอร์",
+        "description_en": "Cable with battery case (battery included), 0.3 m; required with absolute encoder",
+        "description_th": "สายพร้อมกล่องแบตเตอรี่ (มีแบตเตอรี่) 0.3 m ต้องใช้กับเอนโค้ดเดอร์ absolute"
+      },
+      {
+        "model_code": "JWSP-XMA5NF1-□□-M7",
+        "category_en": "Power cable",
+        "category_th": "สายกำลัง",
+        "description_en": "Motors without holding brake, cable toward load, 3–20 m",
+        "description_th": "มอเตอร์ไม่มีเบรก สายออกด้านโหลด 3–20 m"
+      },
+      {
+        "model_code": "JWSP-XMA5BF1-□□-M7",
+        "category_en": "Power cable",
+        "category_th": "สายกำลัง",
+        "description_en": "Motors with holding brake, cable toward load, 3–20 m",
+        "description_th": "มอเตอร์มีเบรก สายออกด้านโหลด 3–20 m"
+      },
+      {
+        "model_code": "JWSP-XM08NF1-□□-M7",
+        "category_en": "Power cable",
+        "category_th": "สายกำลัง",
+        "description_en": "Motors without holding brake, cable toward load, 3–20 m",
+        "description_th": "มอเตอร์ไม่มีเบรก สายออกด้านโหลด 3–20 m"
+      },
+      {
+        "model_code": "JWSP-XM08BF1-□□-M7",
+        "category_en": "Power cable",
+        "category_th": "สายกำลัง",
+        "description_en": "Motors with holding brake, cable toward load, 3–20 m",
+        "description_th": "มอเตอร์มีเบรก สายออกด้านโหลด 3–20 m"
+      },
+      {
+        "model_code": "JWSP-XM15NFL-□□-G7 / -D7",
+        "category_en": "Power cable",
+        "category_th": "สายกำลัง",
+        "description_en": "Motors with or without holding brake, right-angle plug, 3–20 m",
+        "description_th": "มอเตอร์มีหรือไม่มีเบรก หัวต่อมุมฉาก 3–20 m"
+      },
+      {
+        "model_code": "JWSP-XM20NFL-□□-D7",
+        "category_en": "Power cable",
+        "category_th": "สายกำลัง",
+        "description_en": "Motors with or without holding brake, right-angle plug, 3–20 m",
+        "description_th": "มอเตอร์มีหรือไม่มีเบรก หัวต่อมุมฉาก 3–20 m"
+      },
+      {
+        "model_code": "JWSP-XM30NFL-□□-D7",
+        "category_en": "Power cable",
+        "category_th": "สายกำลัง",
+        "description_en": "Motors with or without holding brake, right-angle plug, 3–20 m",
+        "description_th": "มอเตอร์มีหรือไม่มีเบรก หัวต่อมุมฉาก 3–20 m"
+      },
+      {
+        "model_code": "JWSP-XM55NFL-□□-D7",
+        "category_en": "Power cable",
+        "category_th": "สายกำลัง",
+        "description_en": "Motors with or without holding brake, right-angle plug, 3–20 m",
+        "description_th": "มอเตอร์มีหรือไม่มีเบรก หัวต่อมุมฉาก 3–20 m"
+      },
+      {
+        "model_code": "JWSP-XM5BNFL-□□-D7",
+        "category_en": "Power cable",
+        "category_th": "สายกำลัง",
+        "description_en": "Motors with or without holding brake, right-angle plug, 3–20 m",
+        "description_th": "มอเตอร์มีหรือไม่มีเบรก หัวต่อมุมฉาก 3–20 m"
+      },
+      {
+        "model_code": "JWSP-XM1ANFL-□□-D7",
+        "category_en": "Power cable",
+        "category_th": "สายกำลัง",
+        "description_en": "Motors with or without holding brake, right-angle plug, 3–20 m",
+        "description_th": "มอเตอร์มีหรือไม่มีเบรก หัวต่อมุมฉาก 3–20 m"
+      },
+      {
+        "model_code": "JWSP-XB0FL-□□-G7",
+        "category_en": "Brake cable",
+        "category_th": "สายเบรก",
+        "description_en": "Holding brake cable, 3–20 m",
+        "description_th": "สายเบรกค้าง 3–20 m"
+      }
+    ]
   }
 }

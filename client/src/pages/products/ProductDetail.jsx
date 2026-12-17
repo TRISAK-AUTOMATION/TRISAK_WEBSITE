@@ -5,9 +5,10 @@ import Breadcrumb from "../../components/Breadcrumb.jsx";
 import ProductImage from "../../components/ProductImage.jsx";
 import AvailabilityBadge from "../../components/AvailabilityBadge.jsx";
 import Reveal from "../../components/Reveal.jsx";
+import KeepHyphens from "../../components/KeepHyphens.jsx";
 import { SeriesVisual } from "../../components/SeriesCard.jsx";
 import GuideHighlights from "../../components/GuideHighlights.jsx";
-import { GuideFigures, GuideSources, GuideSpecs } from "../../components/GuideSections.jsx";
+import { GuideComparison, GuideFigures, GuideSources, GuideSpecs } from "../../components/GuideSections.jsx";
 import { productHref } from "../../utils/productAvailability.js";
 import { useLanguage } from "../../i18n/LanguageContext.jsx";
 import { categoryBreadcrumbItems } from "../../utils/categoryBreadcrumb.js";
@@ -76,12 +77,14 @@ export default function ProductDetail() {
   const features = (lang === "th" && product.features_th?.length ? product.features_th : product.features) || [];
   const description = tx(product, "description", lang);
   const tagline = tx(product, "short_description", lang);
-  // H1 = model code; the rest of the name ("VHV5-F AI-Powered Smart Code Reader") becomes the subtitle
+  // H1 = model code; the rest of the name becomes the subtitle:
+  // "VHV5-F AI-Powered Smart Code Reader" and "SYSMAC-DX1 Data Flow Controller" (model DX1) drop their first word
   const heading = product.model || product.name;
+  const [firstWord, ...rest] = product.name.split(" ");
   const subtitle = !product.model || product.name === product.model
     ? ""
-    : product.name.startsWith(product.model)
-      ? product.name.slice(product.model.length).trim()
+    : firstWord.endsWith(product.model)
+      ? rest.join(" ")
       : product.name;
   const specs = product.specs || [];
   const documents = product.documents || [];
@@ -90,13 +93,16 @@ export default function ProductDetail() {
   const guide = product.seriesGuide || {};
   const highlights = product.highlights?.length ? product.highlights : guide.highlights || [];
   const catalogUrl = documents[0]?.fileUrl || guide.catalogUrl;
-  // this product's own specs first, then the series tables
-  const specGroups = [
-    ...(specs.length
-      ? [{ title_en: product.model || product.name, rows: specs.map((s) => ({ label_en: s.label, value: s.value })) }]
-      : []),
-    ...(guide.specGroups || []),
-  ];
+  // this product's own specs first, then the series tables; a series with a model
+  // comparison shows only that (each value in one place, server/seeds/series/SPECS.md)
+  const specGroups = guide.comparison
+    ? []
+    : [
+        ...(specs.length
+          ? [{ title_en: product.model || product.name, rows: specs.map((s) => ({ label_en: s.label, value: s.value })) }]
+          : []),
+        ...(guide.specGroups || []),
+      ];
   // the contact form pre-selects "Products" and starts the message with the product
   const quoteHref = `/contacts?interest=products&topic=${encodeURIComponent(
     `${product.brand} ${product.model || product.name}`
@@ -131,17 +137,8 @@ export default function ProductDetail() {
                 {product.is_new && <span className="series-badge series-badge--new">{t("guide.newBadge")}</span>}
               </div>
               <h1>{heading}</h1>
-              {subtitle && (
-                <p className="product-detail__subtitle">
-                  {/* keep hyphenated words such as "AI-Powered" on one line */}
-                  {subtitle.split(" ").map((w, i) => (
-                    <span key={i} className={w.includes("-") ? "nowrap" : undefined}>
-                      {i > 0 ? ` ${w}` : w}
-                    </span>
-                  ))}
-                </p>
-              )}
-              {tagline && <p className="guide-series__tagline">{tagline}</p>}
+              {subtitle && <p className="product-detail__subtitle"><KeepHyphens text={subtitle} /></p>}
+              {tagline && <p className="guide-series__tagline"><KeepHyphens text={tagline} /></p>}
 
               {/* Active is the normal case: show the status only when it is a warning */}
               {product.availability_status !== "available" && (
@@ -235,6 +232,7 @@ export default function ProductDetail() {
       )}
 
       <GuideSpecs groups={specGroups} />
+      {guide.comparison && <GuideComparison comparison={guide.comparison} />}
 
       {documents.length > 0 && (
         <section className="guide-specs" aria-labelledby="guide-docs-title">

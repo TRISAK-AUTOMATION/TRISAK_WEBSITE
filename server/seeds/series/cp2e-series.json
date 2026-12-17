@@ -161,11 +161,1312 @@
   ],
   "is_new": false,
   "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Input type",
+        "label_th": "ชนิดอินพุต",
+        "value": "DC inputs"
+      },
+      {
+        "label_en": "Instructions",
+        "label_th": "จำนวนคำสั่ง",
+        "value": "Approx. 220"
+      },
+      {
+        "label_en": "Instruction execution time",
+        "label_th": "เวลาประมวลผลคำสั่ง",
+        "value": "LD 0.23 µs, MOV 1.76 µs"
+      },
+      {
+        "label_en": "Program language",
+        "label_th": "ภาษาโปรแกรม",
+        "value": "Ladder diagram; function blocks in ladder or ST"
+      },
+      {
+        "label_en": "Ambient operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "-20–60 °C"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "10–90%"
+      },
+      {
+        "label_en": "Ambient storage temperature",
+        "label_th": "อุณหภูมิจัดเก็บ",
+        "value": "-20–75 °C (excluding battery)"
+      },
+      {
+        "label_en": "Terminal block",
+        "label_th": "เทอร์มินัล",
+        "value": "Fixed (not removable), M3 screws"
+      },
+      {
+        "label_en": "Applicable standards",
+        "label_th": "มาตรฐาน",
+        "value": "EC Directives, KC, UL"
+      }
+    ],
+    "columns": [
+      {
+        "key": "type",
+        "label_en": "Unit type",
+        "label_th": "ประเภทยูนิต",
+        "unit": "",
+        "tab": "Configuration",
+        "align": "left"
+      },
+      {
+        "key": "inputs",
+        "label_en": "Built-in inputs",
+        "label_th": "อินพุตในตัว",
+        "unit": "points",
+        "tab": "Configuration",
+        "align": "right"
+      },
+      {
+        "key": "outputs",
+        "label_en": "Built-in outputs",
+        "label_th": "เอาต์พุตในตัว",
+        "unit": "points",
+        "tab": "Configuration",
+        "align": "right"
+      },
+      {
+        "key": "output_type",
+        "label_en": "Output type",
+        "label_th": "ชนิดเอาต์พุต",
+        "unit": "",
+        "tab": "Configuration",
+        "align": "left"
+      },
+      {
+        "key": "power",
+        "label_en": "Power supply",
+        "label_th": "แหล่งจ่ายไฟ",
+        "unit": "",
+        "tab": "Configuration",
+        "align": "left"
+      },
+      {
+        "key": "max_io",
+        "label_en": "Max. I/O with expansion",
+        "label_th": "I/O สูงสุดเมื่อขยาย",
+        "unit": "points",
+        "tab": "Configuration",
+        "align": "right",
+        "short_label_en": "Max. I/O (points)"
+      },
+      {
+        "key": "expansion",
+        "label_en": "Expansion Units, max.",
+        "label_th": "ยูนิตขยายสูงสุด",
+        "unit": "",
+        "tab": "Configuration",
+        "align": "right"
+      },
+      {
+        "key": "pulse",
+        "label_en": "Pulse outputs at 100 kHz",
+        "label_th": "เอาต์พุตพัลส์ 100 kHz",
+        "unit": "",
+        "tab": "Configuration",
+        "align": "right"
+      },
+      {
+        "key": "program",
+        "label_en": "Program capacity",
+        "label_th": "ความจุโปรแกรม",
+        "unit": "Ksteps",
+        "tab": "CPU and communication",
+        "align": "right"
+      },
+      {
+        "key": "data_mem",
+        "label_en": "Data memory",
+        "label_th": "หน่วยความจำข้อมูล",
+        "unit": "Kwords",
+        "tab": "CPU and communication",
+        "align": "right"
+      },
+      {
+        "key": "overhead",
+        "label_en": "Overhead time",
+        "label_th": "เวลา Overhead",
+        "unit": "ms",
+        "tab": "CPU and communication",
+        "align": "right"
+      },
+      {
+        "key": "ethernet",
+        "label_en": "Built-in Ethernet ports",
+        "label_th": "พอร์ต Ethernet ในตัว",
+        "unit": "",
+        "tab": "CPU and communication",
+        "align": "right"
+      },
+      {
+        "key": "rs232c",
+        "label_en": "Built-in RS-232C",
+        "label_th": "RS-232C ในตัว",
+        "unit": "",
+        "tab": "CPU and communication",
+        "align": "left"
+      },
+      {
+        "key": "rs485",
+        "label_en": "Built-in RS-485",
+        "label_th": "RS-485 ในตัว",
+        "unit": "",
+        "tab": "CPU and communication",
+        "align": "left"
+      },
+      {
+        "key": "usb",
+        "label_en": "Peripheral USB port",
+        "label_th": "พอร์ต USB",
+        "unit": "",
+        "tab": "CPU and communication",
+        "align": "left"
+      },
+      {
+        "key": "option",
+        "label_en": "Serial Option Boards, max.",
+        "label_th": "Serial Option Board สูงสุด",
+        "unit": "",
+        "tab": "CPU and communication",
+        "align": "right",
+        "short_label_en": "Option Boards, max."
+      }
+    ],
+    "models": [
+      {
+        "model_code": "CP2E-E14DR-A",
+        "specs": {
+          "type": "Essential (E)",
+          "inputs": "8",
+          "outputs": "6",
+          "output_type": "Relay",
+          "power": "100–240 VAC",
+          "max_io": "14",
+          "expansion": "0",
+          "pulse": "–",
+          "program": "4",
+          "data_mem": "4",
+          "overhead": "0.1",
+          "ethernet": "0",
+          "rs232c": "Yes",
+          "rs485": "No",
+          "usb": "Yes (USB 2.0 B-type)",
+          "option": "0"
+        }
+      },
+      {
+        "model_code": "CP2E-E20DR-A",
+        "specs": {
+          "type": "Essential (E)",
+          "inputs": "12",
+          "outputs": "8",
+          "output_type": "Relay",
+          "power": "100–240 VAC",
+          "max_io": "20",
+          "expansion": "0",
+          "pulse": "–",
+          "program": "4",
+          "data_mem": "4",
+          "overhead": "0.1",
+          "ethernet": "0",
+          "rs232c": "Yes",
+          "rs485": "No",
+          "usb": "Yes (USB 2.0 B-type)",
+          "option": "0"
+        }
+      },
+      {
+        "model_code": "CP2E-E30DR-A",
+        "specs": {
+          "type": "Essential (E)",
+          "inputs": "18",
+          "outputs": "12",
+          "output_type": "Relay",
+          "power": "100–240 VAC",
+          "max_io": "150",
+          "expansion": "3",
+          "pulse": "–",
+          "program": "4",
+          "data_mem": "4",
+          "overhead": "0.1",
+          "ethernet": "0",
+          "rs232c": "Yes",
+          "rs485": "No",
+          "usb": "Yes (USB 2.0 B-type)",
+          "option": "0"
+        }
+      },
+      {
+        "model_code": "CP2E-E40DR-A",
+        "specs": {
+          "type": "Essential (E)",
+          "inputs": "24",
+          "outputs": "16",
+          "output_type": "Relay",
+          "power": "100–240 VAC",
+          "max_io": "160",
+          "expansion": "3",
+          "pulse": "–",
+          "program": "4",
+          "data_mem": "4",
+          "overhead": "0.1",
+          "ethernet": "0",
+          "rs232c": "Yes",
+          "rs485": "No",
+          "usb": "Yes (USB 2.0 B-type)",
+          "option": "0"
+        }
+      },
+      {
+        "model_code": "CP2E-E60DR-A",
+        "specs": {
+          "type": "Essential (E)",
+          "inputs": "36",
+          "outputs": "24",
+          "output_type": "Relay",
+          "power": "100–240 VAC",
+          "max_io": "180",
+          "expansion": "3",
+          "pulse": "–",
+          "program": "4",
+          "data_mem": "4",
+          "overhead": "0.1",
+          "ethernet": "0",
+          "rs232c": "Yes",
+          "rs485": "No",
+          "usb": "Yes (USB 2.0 B-type)",
+          "option": "0"
+        }
+      },
+      {
+        "model_code": "CP2E-S30DR-A",
+        "specs": {
+          "type": "Standard (S)",
+          "inputs": "18",
+          "outputs": "12",
+          "output_type": "Relay",
+          "power": "100–240 VAC",
+          "max_io": "150",
+          "expansion": "3",
+          "pulse": "–",
+          "program": "8",
+          "data_mem": "8",
+          "overhead": "0.15",
+          "ethernet": "0",
+          "rs232c": "Yes",
+          "rs485": "Yes (not isolated)",
+          "usb": "Yes (USB 2.0 B-type)",
+          "option": "0"
+        }
+      },
+      {
+        "model_code": "CP2E-S30DT-D",
+        "specs": {
+          "type": "Standard (S)",
+          "inputs": "18",
+          "outputs": "12",
+          "output_type": "Transistor (sinking)",
+          "power": "24 VDC",
+          "max_io": "150",
+          "expansion": "3",
+          "pulse": "2",
+          "program": "8",
+          "data_mem": "8",
+          "overhead": "0.15",
+          "ethernet": "0",
+          "rs232c": "Yes",
+          "rs485": "Yes (not isolated)",
+          "usb": "Yes (USB 2.0 B-type)",
+          "option": "0"
+        }
+      },
+      {
+        "model_code": "CP2E-S30DT1-D",
+        "specs": {
+          "type": "Standard (S)",
+          "inputs": "18",
+          "outputs": "12",
+          "output_type": "Transistor (sourcing)",
+          "power": "24 VDC",
+          "max_io": "150",
+          "expansion": "3",
+          "pulse": "2",
+          "program": "8",
+          "data_mem": "8",
+          "overhead": "0.15",
+          "ethernet": "0",
+          "rs232c": "Yes",
+          "rs485": "Yes (not isolated)",
+          "usb": "Yes (USB 2.0 B-type)",
+          "option": "0"
+        }
+      },
+      {
+        "model_code": "CP2E-S40DR-A",
+        "specs": {
+          "type": "Standard (S)",
+          "inputs": "24",
+          "outputs": "16",
+          "output_type": "Relay",
+          "power": "100–240 VAC",
+          "max_io": "160",
+          "expansion": "3",
+          "pulse": "–",
+          "program": "8",
+          "data_mem": "8",
+          "overhead": "0.15",
+          "ethernet": "0",
+          "rs232c": "Yes",
+          "rs485": "Yes (not isolated)",
+          "usb": "Yes (USB 2.0 B-type)",
+          "option": "0"
+        }
+      },
+      {
+        "model_code": "CP2E-S40DT-D",
+        "specs": {
+          "type": "Standard (S)",
+          "inputs": "24",
+          "outputs": "16",
+          "output_type": "Transistor (sinking)",
+          "power": "24 VDC",
+          "max_io": "160",
+          "expansion": "3",
+          "pulse": "2",
+          "program": "8",
+          "data_mem": "8",
+          "overhead": "0.15",
+          "ethernet": "0",
+          "rs232c": "Yes",
+          "rs485": "Yes (not isolated)",
+          "usb": "Yes (USB 2.0 B-type)",
+          "option": "0"
+        }
+      },
+      {
+        "model_code": "CP2E-S40DT1-D",
+        "specs": {
+          "type": "Standard (S)",
+          "inputs": "24",
+          "outputs": "16",
+          "output_type": "Transistor (sourcing)",
+          "power": "24 VDC",
+          "max_io": "160",
+          "expansion": "3",
+          "pulse": "2",
+          "program": "8",
+          "data_mem": "8",
+          "overhead": "0.15",
+          "ethernet": "0",
+          "rs232c": "Yes",
+          "rs485": "Yes (not isolated)",
+          "usb": "Yes (USB 2.0 B-type)",
+          "option": "0"
+        }
+      },
+      {
+        "model_code": "CP2E-S60DR-A",
+        "specs": {
+          "type": "Standard (S)",
+          "inputs": "36",
+          "outputs": "24",
+          "output_type": "Relay",
+          "power": "100–240 VAC",
+          "max_io": "180",
+          "expansion": "3",
+          "pulse": "–",
+          "program": "8",
+          "data_mem": "8",
+          "overhead": "0.15",
+          "ethernet": "0",
+          "rs232c": "Yes",
+          "rs485": "Yes (not isolated)",
+          "usb": "Yes (USB 2.0 B-type)",
+          "option": "0"
+        }
+      },
+      {
+        "model_code": "CP2E-S60DT-D",
+        "specs": {
+          "type": "Standard (S)",
+          "inputs": "36",
+          "outputs": "24",
+          "output_type": "Transistor (sinking)",
+          "power": "24 VDC",
+          "max_io": "180",
+          "expansion": "3",
+          "pulse": "2",
+          "program": "8",
+          "data_mem": "8",
+          "overhead": "0.15",
+          "ethernet": "0",
+          "rs232c": "Yes",
+          "rs485": "Yes (not isolated)",
+          "usb": "Yes (USB 2.0 B-type)",
+          "option": "0"
+        }
+      },
+      {
+        "model_code": "CP2E-S60DT1-D",
+        "specs": {
+          "type": "Standard (S)",
+          "inputs": "36",
+          "outputs": "24",
+          "output_type": "Transistor (sourcing)",
+          "power": "24 VDC",
+          "max_io": "180",
+          "expansion": "3",
+          "pulse": "2",
+          "program": "8",
+          "data_mem": "8",
+          "overhead": "0.15",
+          "ethernet": "0",
+          "rs232c": "Yes",
+          "rs485": "Yes (not isolated)",
+          "usb": "Yes (USB 2.0 B-type)",
+          "option": "0"
+        }
+      },
+      {
+        "model_code": "CP2E-N14DR-A",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "8",
+          "outputs": "6",
+          "output_type": "Relay",
+          "power": "100–240 VAC",
+          "max_io": "14",
+          "expansion": "0",
+          "pulse": "–",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "1",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "1"
+        }
+      },
+      {
+        "model_code": "CP2E-N14DT-A",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "8",
+          "outputs": "6",
+          "output_type": "Transistor (sinking)",
+          "power": "100–240 VAC",
+          "max_io": "14",
+          "expansion": "0",
+          "pulse": "2",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "1",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "1"
+        }
+      },
+      {
+        "model_code": "CP2E-N14DR-D",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "8",
+          "outputs": "6",
+          "output_type": "Relay",
+          "power": "24 VDC",
+          "max_io": "14",
+          "expansion": "0",
+          "pulse": "–",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "1",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "1"
+        }
+      },
+      {
+        "model_code": "CP2E-N14DT-D",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "8",
+          "outputs": "6",
+          "output_type": "Transistor (sinking)",
+          "power": "24 VDC",
+          "max_io": "14",
+          "expansion": "0",
+          "pulse": "2",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "1",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "1"
+        }
+      },
+      {
+        "model_code": "CP2E-N14DT1-D",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "8",
+          "outputs": "6",
+          "output_type": "Transistor (sourcing)",
+          "power": "24 VDC",
+          "max_io": "14",
+          "expansion": "0",
+          "pulse": "2",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "1",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "1"
+        }
+      },
+      {
+        "model_code": "CP2E-N20DR-A",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "12",
+          "outputs": "8",
+          "output_type": "Relay",
+          "power": "100–240 VAC",
+          "max_io": "20",
+          "expansion": "0",
+          "pulse": "–",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "1",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "1"
+        }
+      },
+      {
+        "model_code": "CP2E-N20DT-A",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "12",
+          "outputs": "8",
+          "output_type": "Transistor (sinking)",
+          "power": "100–240 VAC",
+          "max_io": "20",
+          "expansion": "0",
+          "pulse": "2",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "1",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "1"
+        }
+      },
+      {
+        "model_code": "CP2E-N20DR-D",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "12",
+          "outputs": "8",
+          "output_type": "Relay",
+          "power": "24 VDC",
+          "max_io": "20",
+          "expansion": "0",
+          "pulse": "–",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "1",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "1"
+        }
+      },
+      {
+        "model_code": "CP2E-N20DT-D",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "12",
+          "outputs": "8",
+          "output_type": "Transistor (sinking)",
+          "power": "24 VDC",
+          "max_io": "20",
+          "expansion": "0",
+          "pulse": "2",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "1",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "1"
+        }
+      },
+      {
+        "model_code": "CP2E-N20DT1-D",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "12",
+          "outputs": "8",
+          "output_type": "Transistor (sourcing)",
+          "power": "24 VDC",
+          "max_io": "20",
+          "expansion": "0",
+          "pulse": "2",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "1",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "1"
+        }
+      },
+      {
+        "model_code": "CP2E-N30DR-A",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "18",
+          "outputs": "12",
+          "output_type": "Relay",
+          "power": "100–240 VAC",
+          "max_io": "150",
+          "expansion": "3",
+          "pulse": "–",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "2",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "2"
+        }
+      },
+      {
+        "model_code": "CP2E-N30DT-A",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "18",
+          "outputs": "12",
+          "output_type": "Transistor (sinking)",
+          "power": "100–240 VAC",
+          "max_io": "150",
+          "expansion": "3",
+          "pulse": "4",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "2",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "2"
+        }
+      },
+      {
+        "model_code": "CP2E-N30DR-D",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "18",
+          "outputs": "12",
+          "output_type": "Relay",
+          "power": "24 VDC",
+          "max_io": "150",
+          "expansion": "3",
+          "pulse": "–",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "2",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "2"
+        }
+      },
+      {
+        "model_code": "CP2E-N30DT-D",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "18",
+          "outputs": "12",
+          "output_type": "Transistor (sinking)",
+          "power": "24 VDC",
+          "max_io": "150",
+          "expansion": "3",
+          "pulse": "4",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "2",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "2"
+        }
+      },
+      {
+        "model_code": "CP2E-N30DT1-D",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "18",
+          "outputs": "12",
+          "output_type": "Transistor (sourcing)",
+          "power": "24 VDC",
+          "max_io": "150",
+          "expansion": "3",
+          "pulse": "4",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "2",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "2"
+        }
+      },
+      {
+        "model_code": "CP2E-N40DR-A",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "24",
+          "outputs": "16",
+          "output_type": "Relay",
+          "power": "100–240 VAC",
+          "max_io": "160",
+          "expansion": "3",
+          "pulse": "–",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "2",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "2"
+        }
+      },
+      {
+        "model_code": "CP2E-N40DT-A",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "24",
+          "outputs": "16",
+          "output_type": "Transistor (sinking)",
+          "power": "100–240 VAC",
+          "max_io": "160",
+          "expansion": "3",
+          "pulse": "4",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "2",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "2"
+        }
+      },
+      {
+        "model_code": "CP2E-N40DR-D",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "24",
+          "outputs": "16",
+          "output_type": "Relay",
+          "power": "24 VDC",
+          "max_io": "160",
+          "expansion": "3",
+          "pulse": "–",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "2",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "2"
+        }
+      },
+      {
+        "model_code": "CP2E-N40DT-D",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "24",
+          "outputs": "16",
+          "output_type": "Transistor (sinking)",
+          "power": "24 VDC",
+          "max_io": "160",
+          "expansion": "3",
+          "pulse": "4",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "2",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "2"
+        }
+      },
+      {
+        "model_code": "CP2E-N40DT1-D",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "24",
+          "outputs": "16",
+          "output_type": "Transistor (sourcing)",
+          "power": "24 VDC",
+          "max_io": "160",
+          "expansion": "3",
+          "pulse": "4",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "2",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "2"
+        }
+      },
+      {
+        "model_code": "CP2E-N60DR-A",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "36",
+          "outputs": "24",
+          "output_type": "Relay",
+          "power": "100–240 VAC",
+          "max_io": "180",
+          "expansion": "3",
+          "pulse": "–",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "2",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "2"
+        }
+      },
+      {
+        "model_code": "CP2E-N60DT-A",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "36",
+          "outputs": "24",
+          "output_type": "Transistor (sinking)",
+          "power": "100–240 VAC",
+          "max_io": "180",
+          "expansion": "3",
+          "pulse": "4",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "2",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "2"
+        }
+      },
+      {
+        "model_code": "CP2E-N60DR-D",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "36",
+          "outputs": "24",
+          "output_type": "Relay",
+          "power": "24 VDC",
+          "max_io": "180",
+          "expansion": "3",
+          "pulse": "–",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "2",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "2"
+        }
+      },
+      {
+        "model_code": "CP2E-N60DT-D",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "36",
+          "outputs": "24",
+          "output_type": "Transistor (sinking)",
+          "power": "24 VDC",
+          "max_io": "180",
+          "expansion": "3",
+          "pulse": "4",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "2",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "2"
+        }
+      },
+      {
+        "model_code": "CP2E-N60DT1-D",
+        "specs": {
+          "type": "Network (N)",
+          "inputs": "36",
+          "outputs": "24",
+          "output_type": "Transistor (sourcing)",
+          "power": "24 VDC",
+          "max_io": "180",
+          "expansion": "3",
+          "pulse": "4",
+          "program": "10",
+          "data_mem": "16",
+          "overhead": "0.2",
+          "ethernet": "2",
+          "rs232c": "No",
+          "rs485": "No",
+          "usb": "No",
+          "option": "2"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "CP2W-BAT02",
+        "category_en": "Battery",
+        "category_th": "แบตเตอรี่",
+        "description_en": "For N/S type CPU Units; needed for the clock function",
+        "description_th": "สำหรับ CPU รุ่น N/S; ต้องใช้เมื่อใช้นาฬิกา"
+      },
+      {
+        "model_code": "CP1W-CIF01",
+        "category_en": "Option Board (N type)",
+        "category_th": "Option Board (รุ่น N)",
+        "description_en": "RS-232C, 15 m max.",
+        "description_th": "RS-232C ระยะสูงสุด 15 m"
+      },
+      {
+        "model_code": "CP1W-CIF11",
+        "category_en": "Option Board (N type)",
+        "category_th": "Option Board (รุ่น N)",
+        "description_en": "Non-isolated RS-422A/485, 50 m max.",
+        "description_th": "RS-422A/485 แบบไม่แยกฉนวน ระยะสูงสุด 50 m"
+      },
+      {
+        "model_code": "CP1W-CIF12-V1",
+        "category_en": "Option Board (N type)",
+        "category_th": "Option Board (รุ่น N)",
+        "description_en": "Isolated RS-422A/485, 500 m max.",
+        "description_th": "RS-422A/485 แบบแยกฉนวน ระยะสูงสุด 500 m"
+      },
+      {
+        "model_code": "CP2W-CIFD1",
+        "category_en": "Option Board (N type)",
+        "category_th": "Option Board (รุ่น N)",
+        "description_en": "2 × RS-232C, 15 m max.",
+        "description_th": "RS-232C 2 พอร์ต ระยะสูงสุด 15 m"
+      },
+      {
+        "model_code": "CP2W-CIFD2",
+        "category_en": "Option Board (N type)",
+        "category_th": "Option Board (รุ่น N)",
+        "description_en": "RS-232C + isolated RS-485",
+        "description_th": "RS-232C + RS-485 แบบแยกฉนวน"
+      },
+      {
+        "model_code": "CP2W-CIFD3",
+        "category_en": "Option Board (N type)",
+        "category_th": "Option Board (รุ่น N)",
+        "description_en": "2 × isolated RS-485, 500 m max.",
+        "description_th": "RS-485 แบบแยกฉนวน 2 พอร์ต ระยะสูงสุด 500 m"
+      },
+      {
+        "model_code": "CP1W-ADB21",
+        "category_en": "Option Board (N type)",
+        "category_th": "Option Board (รุ่น N)",
+        "description_en": "2 analog inputs: 0–10 V (1/4000), 0–20 mA (1/2000)",
+        "description_th": "อินพุตอนาล็อก 2 ช่อง: 0–10 V (1/4000), 0–20 mA (1/2000)"
+      },
+      {
+        "model_code": "CP1W-DAB21V",
+        "category_en": "Option Board (N type)",
+        "category_th": "Option Board (รุ่น N)",
+        "description_en": "2 analog outputs: 0–10 V (1/4000)",
+        "description_th": "เอาต์พุตอนาล็อก 2 ช่อง: 0–10 V (1/4000)"
+      },
+      {
+        "model_code": "CP1W-MAB221",
+        "category_en": "Option Board (N type)",
+        "category_th": "Option Board (รุ่น N)",
+        "description_en": "2 analog inputs + 2 analog outputs",
+        "description_th": "อินพุตอนาล็อก 2 ช่อง + เอาต์พุตอนาล็อก 2 ช่อง"
+      },
+      {
+        "model_code": "CP1W-8ED",
+        "category_en": "Expansion I/O Unit",
+        "category_th": "ยูนิตขยาย I/O",
+        "description_en": "For E/S/N 30/40/60-point CPU Units",
+        "description_th": "สำหรับ CPU 30/40/60 จุด รุ่น E/S/N"
+      },
+      {
+        "model_code": "CP1W-8ER",
+        "category_en": "Expansion I/O Unit",
+        "category_th": "ยูนิตขยาย I/O",
+        "description_en": "For E/S/N 30/40/60-point CPU Units",
+        "description_th": "สำหรับ CPU 30/40/60 จุด รุ่น E/S/N"
+      },
+      {
+        "model_code": "CP1W-8ET",
+        "category_en": "Expansion I/O Unit",
+        "category_th": "ยูนิตขยาย I/O",
+        "description_en": "For E/S/N 30/40/60-point CPU Units",
+        "description_th": "สำหรับ CPU 30/40/60 จุด รุ่น E/S/N"
+      },
+      {
+        "model_code": "CP1W-8ET1",
+        "category_en": "Expansion I/O Unit",
+        "category_th": "ยูนิตขยาย I/O",
+        "description_en": "For E/S/N 30/40/60-point CPU Units",
+        "description_th": "สำหรับ CPU 30/40/60 จุด รุ่น E/S/N"
+      },
+      {
+        "model_code": "CP1W-16ER",
+        "category_en": "Expansion I/O Unit",
+        "category_th": "ยูนิตขยาย I/O",
+        "description_en": "For E/S/N 30/40/60-point CPU Units",
+        "description_th": "สำหรับ CPU 30/40/60 จุด รุ่น E/S/N"
+      },
+      {
+        "model_code": "CP1W-16ET",
+        "category_en": "Expansion I/O Unit",
+        "category_th": "ยูนิตขยาย I/O",
+        "description_en": "For E/S/N 30/40/60-point CPU Units",
+        "description_th": "สำหรับ CPU 30/40/60 จุด รุ่น E/S/N"
+      },
+      {
+        "model_code": "CP1W-16ET1",
+        "category_en": "Expansion I/O Unit",
+        "category_th": "ยูนิตขยาย I/O",
+        "description_en": "For E/S/N 30/40/60-point CPU Units",
+        "description_th": "สำหรับ CPU 30/40/60 จุด รุ่น E/S/N"
+      },
+      {
+        "model_code": "CP1W-20EDR1",
+        "category_en": "Expansion I/O Unit",
+        "category_th": "ยูนิตขยาย I/O",
+        "description_en": "For E/S/N 30/40/60-point CPU Units",
+        "description_th": "สำหรับ CPU 30/40/60 จุด รุ่น E/S/N"
+      },
+      {
+        "model_code": "CP1W-20EDT",
+        "category_en": "Expansion I/O Unit",
+        "category_th": "ยูนิตขยาย I/O",
+        "description_en": "For E/S/N 30/40/60-point CPU Units",
+        "description_th": "สำหรับ CPU 30/40/60 จุด รุ่น E/S/N"
+      },
+      {
+        "model_code": "CP1W-20EDT1",
+        "category_en": "Expansion I/O Unit",
+        "category_th": "ยูนิตขยาย I/O",
+        "description_en": "For E/S/N 30/40/60-point CPU Units",
+        "description_th": "สำหรับ CPU 30/40/60 จุด รุ่น E/S/N"
+      },
+      {
+        "model_code": "CP1W-32ER",
+        "category_en": "Expansion I/O Unit",
+        "category_th": "ยูนิตขยาย I/O",
+        "description_en": "For E/S/N 30/40/60-point CPU Units",
+        "description_th": "สำหรับ CPU 30/40/60 จุด รุ่น E/S/N"
+      },
+      {
+        "model_code": "CP1W-32ET",
+        "category_en": "Expansion I/O Unit",
+        "category_th": "ยูนิตขยาย I/O",
+        "description_en": "For E/S/N 30/40/60-point CPU Units",
+        "description_th": "สำหรับ CPU 30/40/60 จุด รุ่น E/S/N"
+      },
+      {
+        "model_code": "CP1W-32ET1",
+        "category_en": "Expansion I/O Unit",
+        "category_th": "ยูนิตขยาย I/O",
+        "description_en": "For E/S/N 30/40/60-point CPU Units",
+        "description_th": "สำหรับ CPU 30/40/60 จุด รุ่น E/S/N"
+      },
+      {
+        "model_code": "CP1W-40EDR",
+        "category_en": "Expansion I/O Unit",
+        "category_th": "ยูนิตขยาย I/O",
+        "description_en": "For E/S/N 30/40/60-point CPU Units",
+        "description_th": "สำหรับ CPU 30/40/60 จุด รุ่น E/S/N"
+      },
+      {
+        "model_code": "CP1W-40EDT",
+        "category_en": "Expansion I/O Unit",
+        "category_th": "ยูนิตขยาย I/O",
+        "description_en": "For E/S/N 30/40/60-point CPU Units",
+        "description_th": "สำหรับ CPU 30/40/60 จุด รุ่น E/S/N"
+      },
+      {
+        "model_code": "CP1W-40EDT1",
+        "category_en": "Expansion I/O Unit",
+        "category_th": "ยูนิตขยาย I/O",
+        "description_en": "For E/S/N 30/40/60-point CPU Units",
+        "description_th": "สำหรับ CPU 30/40/60 จุด รุ่น E/S/N"
+      },
+      {
+        "model_code": "CP1W-AD041",
+        "category_en": "Expansion Unit",
+        "category_th": "ยูนิตขยาย",
+        "description_en": "Analog input",
+        "description_th": "อินพุตอนาล็อก"
+      },
+      {
+        "model_code": "CP1W-AD042",
+        "category_en": "Expansion Unit",
+        "category_th": "ยูนิตขยาย",
+        "description_en": "Analog input",
+        "description_th": "อินพุตอนาล็อก"
+      },
+      {
+        "model_code": "CP1W-DA021",
+        "category_en": "Expansion Unit",
+        "category_th": "ยูนิตขยาย",
+        "description_en": "Analog output",
+        "description_th": "เอาต์พุตอนาล็อก"
+      },
+      {
+        "model_code": "CP1W-DA041",
+        "category_en": "Expansion Unit",
+        "category_th": "ยูนิตขยาย",
+        "description_en": "Analog output",
+        "description_th": "เอาต์พุตอนาล็อก"
+      },
+      {
+        "model_code": "CP1W-DA042",
+        "category_en": "Expansion Unit",
+        "category_th": "ยูนิตขยาย",
+        "description_en": "Analog output",
+        "description_th": "เอาต์พุตอนาล็อก"
+      },
+      {
+        "model_code": "CP1W-MAD11",
+        "category_en": "Expansion Unit",
+        "category_th": "ยูนิตขยาย",
+        "description_en": "Analog I/O",
+        "description_th": "อนาล็อก I/O"
+      },
+      {
+        "model_code": "CP1W-MAD42",
+        "category_en": "Expansion Unit",
+        "category_th": "ยูนิตขยาย",
+        "description_en": "Analog I/O",
+        "description_th": "อนาล็อก I/O"
+      },
+      {
+        "model_code": "CP1W-MAD44",
+        "category_en": "Expansion Unit",
+        "category_th": "ยูนิตขยาย",
+        "description_en": "Analog I/O",
+        "description_th": "อนาล็อก I/O"
+      },
+      {
+        "model_code": "CP1W-TS001",
+        "category_en": "Expansion Unit",
+        "category_th": "ยูนิตขยาย",
+        "description_en": "Temperature sensor input",
+        "description_th": "อินพุตเซนเซอร์อุณหภูมิ"
+      },
+      {
+        "model_code": "CP1W-TS002",
+        "category_en": "Expansion Unit",
+        "category_th": "ยูนิตขยาย",
+        "description_en": "Temperature sensor input",
+        "description_th": "อินพุตเซนเซอร์อุณหภูมิ"
+      },
+      {
+        "model_code": "CP1W-TS003",
+        "category_en": "Expansion Unit",
+        "category_th": "ยูนิตขยาย",
+        "description_en": "Temperature sensor input",
+        "description_th": "อินพุตเซนเซอร์อุณหภูมิ"
+      },
+      {
+        "model_code": "CP1W-TS004",
+        "category_en": "Expansion Unit",
+        "category_th": "ยูนิตขยาย",
+        "description_en": "Temperature sensor input",
+        "description_th": "อินพุตเซนเซอร์อุณหภูมิ"
+      },
+      {
+        "model_code": "CP1W-TS101",
+        "category_en": "Expansion Unit",
+        "category_th": "ยูนิตขยาย",
+        "description_en": "Temperature sensor input",
+        "description_th": "อินพุตเซนเซอร์อุณหภูมิ"
+      },
+      {
+        "model_code": "CP1W-TS102",
+        "category_en": "Expansion Unit",
+        "category_th": "ยูนิตขยาย",
+        "description_en": "Temperature sensor input",
+        "description_th": "อินพุตเซนเซอร์อุณหภูมิ"
+      },
+      {
+        "model_code": "CP1W-CN811",
+        "category_en": "I/O Connecting Cable",
+        "category_th": "สายต่อ I/O",
+        "description_en": "Expansion I/O connecting cable",
+        "description_th": "สายต่อยูนิตขยาย I/O"
+      }
+    ]
+  },
   "_report": {
     "status": "success",
     "source_files": [
-      { "file": "p145_cp2e_datasheet_en.pdf", "revision": "P145-E1-07 1126 (0919), CSM_2_8", "url": "https://files.omron.eu/downloads/latest/datasheet/en/p145_cp2e_datasheet_en.pdf", "pages_used": "1, 10-14, 15 (Ethernet), 43 (CP1E comparison)" },
-      { "file": "p144_cp2e_brochure_en.pdf", "revision": "P144-E1-02 1224 (0919)", "url": "https://files.omron.eu/downloads/latest/brochure/en/p144_cp2e_brochure_en.pdf?v=1734935642", "pages_used": "2-11" }
+      {
+        "file": "p145_cp2e_datasheet_en.pdf",
+        "revision": "P145-E1-07 1126 (0919), CSM_2_8",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/p145_cp2e_datasheet_en.pdf",
+        "pages_used": "1, 10-14, 15 (Ethernet), 43 (CP1E comparison)"
+      },
+      {
+        "file": "p144_cp2e_brochure_en.pdf",
+        "revision": "P144-E1-02 1224 (0919)",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/p144_cp2e_brochure_en.pdf?v=1734935642",
+        "pages_used": "2-11"
+      }
     ],
     "discovery_note": "PDF links found via Omron EU product page https://industrial.omron.eu/en/products/cp2e (used only to locate files.omron.eu links, not as a data source). https://www.ia.omron.com product pages return 403 to scripts.",
     "empty_fields": [
@@ -173,19 +1474,71 @@
       "application_items[].image"
     ],
     "inferred": [
-      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from datasheet p.1 features and p.10-14 general/performance specs and brochure lineup p.8." },
-      { "field": "tagline_th", "text": "Micro PLC สำหรับเก็บข้อมูลและสื่อสารระหว่างเครื่องจักร (Machine to Machine)", "why": "Translation of datasheet subtitle 'Micro PLC designed to support data collection and Machine to Machine communication'." },
-      { "field": "highlights", "text": "Titles and bodies", "why": "Condensed from datasheet features list p.1 and brochure p.4-7; grouping and wording by editor." },
-      { "field": "highlights 'Function blocks' body", "text": "Omron function blocks for positioning, Ethernet send/receive, Modbus-RTU master and PID with autotuning", "why": "Collected from FB callouts in brochure p.3-7 (downloadable from www.ia.omron.com/cp_fb)." },
-      { "field": "key_specs '180'", "text": "Max. I/O points 180", "why": "Datasheet p.11: CP2E-@60D@-@: 180 (60 built in, 40 x 3 expansion); largest value chosen as series max." },
-      { "field": "spec_groups 'High-speed counters'", "text": "Incremental pulse input counts only", "why": "Simplified from datasheet p.11 table (up/down, pulse+direction and differential phase modes omitted). Column layout garbled in text extraction; E/S column vs N14/20 vs N30/40/60 split read from table order." },
-      { "field": "spec_groups 'Pulse outputs' for CP2E-N", "text": "CP2E-N14/20: 2 outputs; N30/40/60: 4 outputs (1 Hz to 100 kHz)", "why": "Datasheet p.12; brochure p.8 describes CP2E-N14/20 as 2-axis and N30/40/60 as 4-axis positioning." },
-      { "field": "spec_groups 'Peripheral USB port'", "text": "CP2E-N: none", "why": "Datasheet p.12 table shows USB 'Conforming to USB 2.0 B-type' spanning E/S columns and 'None' in N column; brochure p.8 lineup icons show 'USB port' for N type too (likely greyed-out icon). Check against PDF." },
-      { "field": "spec_groups 'Built-in serial ports'", "text": "CP2E-E: RS-232C; CP2E-S: RS-232C, RS-485", "why": "Datasheet p.12 and brochure p.8 (CP2E-E: 1 x RS-232C port; CP2E-S: 1 x RS-232C + 1 x RS-485)." },
-      { "field": "spec_groups 'Dimensions'", "text": "Range 86 to 195 mm width", "why": "Condensed from datasheet p.10 per-size dimensions (30 pt: 130 mm, 40 pt: 150 mm widths omitted)." },
-      { "field": "spec_groups symbols", "text": "°C, ×, µs", "why": "Restored from latin1 PDF text extraction." },
-      { "field": "spec_groups grouping and labels", "text": "Group titles CPU and memory / I/O / Communication / General", "why": "Grouping chosen by editor." },
-      { "field": "applications_en / application_items", "text": "Seven application items", "why": "Taken from application examples in brochure p.5-7 (packaging machine, pick and place, assembling lines, semiautomatic assembling machines, small extrusion machine, multi-level parking, waste disposal equipment, grain storage facility)." }
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from datasheet p.1 features and p.10-14 general/performance specs and brochure lineup p.8."
+      },
+      {
+        "field": "tagline_th",
+        "text": "Micro PLC สำหรับเก็บข้อมูลและสื่อสารระหว่างเครื่องจักร (Machine to Machine)",
+        "why": "Translation of datasheet subtitle 'Micro PLC designed to support data collection and Machine to Machine communication'."
+      },
+      {
+        "field": "highlights",
+        "text": "Titles and bodies",
+        "why": "Condensed from datasheet features list p.1 and brochure p.4-7; grouping and wording by editor."
+      },
+      {
+        "field": "highlights 'Function blocks' body",
+        "text": "Omron function blocks for positioning, Ethernet send/receive, Modbus-RTU master and PID with autotuning",
+        "why": "Collected from FB callouts in brochure p.3-7 (downloadable from www.ia.omron.com/cp_fb)."
+      },
+      {
+        "field": "key_specs '180'",
+        "text": "Max. I/O points 180",
+        "why": "Datasheet p.11: CP2E-@60D@-@: 180 (60 built in, 40 x 3 expansion); largest value chosen as series max."
+      },
+      {
+        "field": "spec_groups 'High-speed counters'",
+        "text": "Incremental pulse input counts only",
+        "why": "Simplified from datasheet p.11 table (up/down, pulse+direction and differential phase modes omitted). Column layout garbled in text extraction; E/S column vs N14/20 vs N30/40/60 split read from table order."
+      },
+      {
+        "field": "spec_groups 'Pulse outputs' for CP2E-N",
+        "text": "CP2E-N14/20: 2 outputs; N30/40/60: 4 outputs (1 Hz to 100 kHz)",
+        "why": "Datasheet p.12; brochure p.8 describes CP2E-N14/20 as 2-axis and N30/40/60 as 4-axis positioning."
+      },
+      {
+        "field": "spec_groups 'Peripheral USB port'",
+        "text": "CP2E-N: none",
+        "why": "Datasheet p.12 table shows USB 'Conforming to USB 2.0 B-type' spanning E/S columns and 'None' in N column; brochure p.8 lineup icons show 'USB port' for N type too (likely greyed-out icon). Check against PDF."
+      },
+      {
+        "field": "spec_groups 'Built-in serial ports'",
+        "text": "CP2E-E: RS-232C; CP2E-S: RS-232C, RS-485",
+        "why": "Datasheet p.12 and brochure p.8 (CP2E-E: 1 x RS-232C port; CP2E-S: 1 x RS-232C + 1 x RS-485)."
+      },
+      {
+        "field": "spec_groups 'Dimensions'",
+        "text": "Range 86 to 195 mm width",
+        "why": "Condensed from datasheet p.10 per-size dimensions (30 pt: 130 mm, 40 pt: 150 mm widths omitted)."
+      },
+      {
+        "field": "spec_groups symbols",
+        "text": "°C, ×, µs",
+        "why": "Restored from latin1 PDF text extraction."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles CPU and memory / I/O / Communication / General",
+        "why": "Grouping chosen by editor."
+      },
+      {
+        "field": "applications_en / application_items",
+        "text": "Seven application items",
+        "why": "Taken from application examples in brochure p.5-7 (packaging machine, pick and place, assembling lines, semiautomatic assembling machines, small extrusion machine, multi-level parking, waste disposal equipment, grain storage facility)."
+      }
     ],
     "needs_manual_download": [],
     "variants": {
@@ -193,6 +1546,38 @@
       "excluded": "Optional products CP2W-BAT02, CP2W-CIFD1/2/3, CP1W-* Option Boards and Expansion Units, CXONE-* software have other prefixes and are not matched.",
       "discontinued": "No CP2E model is documented as discontinued in the sources used.",
       "note": "Not every CP2E model has Ethernet: only CP2E-N has built-in Ethernet; CP2E-S and CP2E-E do not. Datasheet text also contains typos 'CP2E-30DT-D/40DT-D/60DT-D' (missing type letter), ignored."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "CP2E Programmable Controller Datasheet (P145-E1-07)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/p145_cp2e_datasheet_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models inputs / outputs / output_type / power",
+        "text": "From model code",
+        "why": "Per-model values taken from the Model Number Structure legend (p.4) applied to each model code in the ordering tables (p.5-6).",
+        "source": "P145-E1-07 p.4-6"
+      },
+      {
+        "field": "comparison.models pulse",
+        "text": "2 / 4 / –",
+        "why": "Datasheet: pulse outputs on transistor-output models only; S: 2, N14/20: 2, N30/40/60: 4, E: none. Relay models set to '–'.",
+        "source": "P145-E1-07 p.12"
+      },
+      {
+        "field": "comparison.models current consumption",
+        "text": "not included",
+        "why": "Current consumption column in the ordering tables p.5-6 is not row-aligned in the extracted text; per-model values could not be mapped safely.",
+        "source": "P145-E1-07 p.5-6"
+      },
+      {
+        "field": "comparison.accessories (CP1W Expansion Units)",
+        "text": "Descriptions",
+        "why": "Extracted only model codes and unit categories from the expansion tables p.8-9; detailed specs not written.",
+        "source": "P145-E1-07 p.8-9"
+      }
+    ]
   }
 }

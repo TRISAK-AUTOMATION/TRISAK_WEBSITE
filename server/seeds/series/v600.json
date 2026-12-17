@@ -276,6 +276,13 @@
       "included": "Read/Write Heads V600-H07, H11, H11-5, H51, H52, HS51, HS61, HS63, HS67; Amplifier V600-HA51; Data Carriers V600-D23P53/54/55/61/66N/66SP/71/72, V600-D8KF04, D8KR04, D8KR11, D8KR12D, D8KR13; ID Controllers V600-CA5D01/02; Handheld V600-CHUD, V600-CH1D-V2, V600-CH1D-PSI; ID Sensor Units CJ1W-V600C11/C12, CS1W-V600C11/C12; cables V600-A4x/A5x, holder V600-A84.",
       "excluded": "None.",
       "discontinued": "Whole series discontinued per RF-054 (Nov 2021): last order September 2024, last shipment December 2024. Replacement is V680/V680S (13.56 MHz, not intermixable). is_legacy set true."
-    }
+    },
+    "comparison_skip": "Only official document is the V600 discontinuation notice (RF-054): it compares each V600 product with its V680 replacement in separate per-product tables; no shared spec table across V600 models.",
+    "comparison_sources": [
+      {
+        "label": "Discontinuation Notice of V600 Series RFID Products, RF-054",
+        "url": "https://assets.omron.com/m/b9eab931132f487/original/V600-Product-Discontinuations_EN_202110_RF-054.pdf"
+      }
+    ]
   }
 }

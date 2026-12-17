@@ -7,39 +7,32 @@
   "description_th": "AI Defect Inspection เพิ่มอัลกอริทึมตรวจจับตำหนิด้วย AI แบบใหม่และ AI แบบเรียนรู้ด้วยตัวเอง (self-learning AI) ให้กับระบบ Vision รุ่น FH Series อัลกอริทึมจะไม่สนใจความแตกต่างของรูปร่าง สี ความเงา และพื้นหลังที่ซับซ้อน เช่น รอยเชื่อมและเงา ซึ่งไม่ใช่ตำหนิ แล้วตรวจจับเฉพาะตำหนิจริง จึงลดการตรวจจับเกิน (overdetection) ได้มาก self-learning AI จะเลือกภาพที่เหมาะสมที่สุดมาเรียนรู้และสร้าง AI model ให้เองอัตโนมัติ การตั้งค่าจึงมีเพียง 3 ขั้นตอน: เตรียมภาพ ทำเครื่องหมายตำหนิ (annotation) และกดปุ่ม [Start learning] ภาพตัวอย่างชุดเดิมจะให้ผลการเรียนรู้เหมือนเดิมทุกครั้ง การประมวลผลด้วย AI ใช้ร่วมกับการประมวลผลแบบ rule-based ใน inspection flow แบบ flow chart เดียวกันได้ เช่น วัดพื้นที่ของตำหนิที่ AI แยกออกมาเพื่อตัดสิน OK/NG เป็นตัวเลข การใช้งานทำได้โดยเพิ่ม license ของ AI Defect Inspection (FH-UMLIC-08 แบบ perpetual license) ลงใน FH controller เช่น FH-5552 ซึ่งต่อกล้องได้ 2, 4 หรือ 8 ตัวตามรุ่น",
   "key_specs": [
     {
-      "value": "AI Defect Inspection (self-learning AI)",
+      "value": "On-device AI",
       "label_en": "AI function",
-      "label_th": "ฟังก์ชัน AI"
+      "label_th": "ฟังก์ชัน AI",
+      "note_en": "Self-learning · AI + rule-based",
+      "note_th": "Self-learning · AI + rule-based"
     },
     {
-      "value": "FH-UMLIC-08, perpetual license",
+      "value": "Perpetual",
       "label_en": "License",
-      "label_th": "License"
+      "label_th": "ไลเซนส์",
+      "note_en": "FH-UMLIC-08 · no subscription",
+      "note_th": "FH-UMLIC-08 · ไม่ต้องต่ออายุ"
     },
     {
-      "value": "FH-5552 Series (Intel Core i7, 8 cores)",
+      "value": "Core i7",
       "label_en": "Controller",
-      "label_th": "Controller"
+      "label_th": "คอนโทรลเลอร์",
+      "note_en": "FH-5552 Series",
+      "note_th": "FH-5552 Series"
     },
     {
-      "value": "2, 4 or 8 (FH-5552 / FH-5552-10 / FH-5552-20)",
+      "value": "2, 4 or 8",
       "label_en": "Connectable cameras",
-      "label_th": "จำนวนกล้องที่ต่อได้"
-    },
-    {
-      "value": "32 GB RAM, 128 GB ROM",
-      "label_en": "Memory, storage",
-      "label_th": "หน่วยความจำ"
-    },
-    {
-      "value": "EtherNet/IP, PROFINET, EtherCAT, Non-procedure (TCP/UDP)",
-      "label_en": "Communication",
-      "label_th": "การสื่อสาร"
-    },
-    {
-      "value": "20.4 to 26.4 VDC",
-      "label_en": "Power-supply voltage",
-      "label_th": "แรงดันไฟเลี้ยง"
+      "label_th": "จำนวนกล้องที่ต่อได้",
+      "note_en": "FH-5552 / -10 / -20",
+      "note_th": "FH-5552 / -10 / -20"
     }
   ],
   "highlights": [
@@ -354,20 +347,76 @@
   "applications_en": "Automotive parts, electronic components, foods and pharmaceuticals",
   "applications_th": "ชิ้นส่วนยานยนต์ ชิ้นส่วนอิเล็กทรอนิกส์ อาหารและยา",
   "application_items": [
-    { "image": "", "title_en": "Inspection for coil winding defects", "title_th": "ตรวจตำหนิการพันขดลวด" },
-    { "image": "", "title_en": "Inspection for welding spatter on stators", "title_th": "ตรวจสะเก็ดงานเชื่อมบน stator" },
-    { "image": "", "title_en": "Inspection of stator powder coating", "title_th": "ตรวจการเคลือบผงบน stator" },
-    { "image": "", "title_en": "Inspection for scratches on motor cores", "title_th": "ตรวจรอยขีดข่วนบนแกนมอเตอร์" },
-    { "image": "", "title_en": "Inspection for scratches/dents on cylindrical batteries", "title_th": "ตรวจรอยขีดข่วน/รอยบุบบนแบตเตอรี่ทรงกระบอก" },
-    { "image": "", "title_en": "Inspection of laminated battery tab welding", "title_th": "ตรวจการเชื่อม tab ของแบตเตอรี่แบบ laminated" },
-    { "image": "", "title_en": "Inspection for scratches/dents on condensers", "title_th": "ตรวจรอยขีดข่วน/รอยบุบบน condenser" },
-    { "image": "", "title_en": "Inspection for solder splatter on PCBs", "title_th": "ตรวจสะเก็ดตะกั่วบน PCB" },
-    { "image": "", "title_en": "Inspection for soldering defects", "title_th": "ตรวจตำหนิการบัดกรี" },
-    { "image": "", "title_en": "Inspection for contaminants after wire bonding", "title_th": "ตรวจสิ่งปนเปื้อนหลัง wire bonding" },
-    { "image": "", "title_en": "Inspection for package sealing defects", "title_th": "ตรวจตำหนิการซีลบรรจุภัณฑ์" },
-    { "image": "", "title_en": "Inspection for chips on glass bottle finishes", "title_th": "ตรวจรอยบิ่นที่ปากขวดแก้ว" },
-    { "image": "", "title_en": "Inspection for burns/chips on biscuits", "title_th": "ตรวจรอยไหม้/รอยบิ่นบนบิสกิต" },
-    { "image": "", "title_en": "Inspection for scratches on vial caps", "title_th": "ตรวจรอยขีดข่วนบนฝา vial" }
+    {
+      "image": "",
+      "title_en": "Inspection for coil winding defects",
+      "title_th": "ตรวจตำหนิการพันขดลวด"
+    },
+    {
+      "image": "",
+      "title_en": "Inspection for welding spatter on stators",
+      "title_th": "ตรวจสะเก็ดงานเชื่อมบน stator"
+    },
+    {
+      "image": "",
+      "title_en": "Inspection of stator powder coating",
+      "title_th": "ตรวจการเคลือบผงบน stator"
+    },
+    {
+      "image": "",
+      "title_en": "Inspection for scratches on motor cores",
+      "title_th": "ตรวจรอยขีดข่วนบนแกนมอเตอร์"
+    },
+    {
+      "image": "",
+      "title_en": "Inspection for scratches/dents on cylindrical batteries",
+      "title_th": "ตรวจรอยขีดข่วน/รอยบุบบนแบตเตอรี่ทรงกระบอก"
+    },
+    {
+      "image": "",
+      "title_en": "Inspection of laminated battery tab welding",
+      "title_th": "ตรวจการเชื่อม tab ของแบตเตอรี่แบบ laminated"
+    },
+    {
+      "image": "",
+      "title_en": "Inspection for scratches/dents on condensers",
+      "title_th": "ตรวจรอยขีดข่วน/รอยบุบบน condenser"
+    },
+    {
+      "image": "",
+      "title_en": "Inspection for solder splatter on PCBs",
+      "title_th": "ตรวจสะเก็ดตะกั่วบน PCB"
+    },
+    {
+      "image": "",
+      "title_en": "Inspection for soldering defects",
+      "title_th": "ตรวจตำหนิการบัดกรี"
+    },
+    {
+      "image": "",
+      "title_en": "Inspection for contaminants after wire bonding",
+      "title_th": "ตรวจสิ่งปนเปื้อนหลัง wire bonding"
+    },
+    {
+      "image": "",
+      "title_en": "Inspection for package sealing defects",
+      "title_th": "ตรวจตำหนิการซีลบรรจุภัณฑ์"
+    },
+    {
+      "image": "",
+      "title_en": "Inspection for chips on glass bottle finishes",
+      "title_th": "ตรวจรอยบิ่นที่ปากขวดแก้ว"
+    },
+    {
+      "image": "",
+      "title_en": "Inspection for burns/chips on biscuits",
+      "title_th": "ตรวจรอยไหม้/รอยบิ่นบนบิสกิต"
+    },
+    {
+      "image": "",
+      "title_en": "Inspection for scratches on vial caps",
+      "title_th": "ตรวจรอยขีดข่วนบนฝา vial"
+    }
   ],
   "catalog_url": "https://files.omron.eu/downloads/latest/brochure/en/q363_vision_system_fh_series_ai_defect_inspection_brochure_en.pdf",
   "model_prefixes": "",
@@ -461,6 +510,235 @@
       {
         "file": "ia.omron.com FH family pages (lineup/specification; 403 for scripts)",
         "url": "https://www.ia.omron.com/products/family/3210/lineup.html"
+      }
+    ],
+    "comparison_sources": [
+      {
+        "label": "FH Series Product Brochure (FH-5552 ratings and specifications)",
+        "url": "https://assets.omron.com/asset/2b1ff9c7-ba7a-4507-a78c-fe2b5dfc8ec9/FH-Series-Product-Brochure.pdf"
+      },
+      {
+        "label": "Vision System FH Series AI Defect Inspection Brochure (Q363-E1-01)",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/q363_vision_system_fh_series_ai_defect_inspection_brochure_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models[].cameras",
+        "text": "FH-5552: 2, FH-5552-10: 4, FH-5552-20: 8",
+        "why": "Ordering table rows are shifted in pdftotext (camera count one row off); values taken from ratings table, consistent with ferrite core count 2/4/8.",
+        "source": "FH-Series-Product-Brochure.pdf (assets.omron.com) p.19 vs p.31-32"
+      },
+      {
+        "field": "comparison.models[].cur_load",
+        "text": "5.6 / 7.7 / 12.2 A max.",
+        "why": "Applies when intelligent compact CMOS camera, SWIR camera or listed FLV/FL lighting controllers are connected; condition shortened in the label.",
+        "source": "FH-Series-Product-Brochure.pdf (assets.omron.com) p.31"
+      },
+      {
+        "field": "comparison.models",
+        "text": "FH-5552, FH-5552-10, FH-5552-20",
+        "why": "AI Defect Inspection brochure names only 'FH-5552-*' controllers; the -10/-20 variants are inferred from the FH-5552 Series rows of the FH brochure.",
+        "source": "q363 brochure p.8; FH-Series-Product-Brochure.pdf (assets.omron.com) p.19"
+      },
+      {
+        "field": "discontinued",
+        "text": "FH-5552 series",
+        "why": "Existing _report notes search snippets about FH-5x52 being replaced by FH-5x53; not confirmed from a document.",
+        "source": "existing _report.discontinued"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "AI Defect Inspection",
+        "label_th": "AI Defect Inspection",
+        "value": "Added to the controller with a perpetual license (see accessories)"
+      },
+      {
+        "label_en": "CPU",
+        "label_th": "CPU",
+        "value": "Intel Core i7 processor, 8 cores (new generation)"
+      },
+      {
+        "label_en": "Memory, storage",
+        "label_th": "หน่วยความจำ, พื้นที่เก็บข้อมูล",
+        "value": "RAM 32 GB, ROM 128 GB"
+      },
+      {
+        "label_en": "Other AI functions",
+        "label_th": "ฟังก์ชัน AI อื่น",
+        "value": "AI Scratch Detect Filter, AI FineMatching"
+      },
+      {
+        "label_en": "Parallel I/O",
+        "label_th": "Parallel I/O",
+        "value": "NPN/PNP (common)"
+      },
+      {
+        "label_en": "Operation modes",
+        "label_th": "โหมดการทำงาน",
+        "value": "Standard, double speed multi-input, non-stop adjustment, multi-line random-trigger (max. 8 lines), parallel processing"
+      },
+      {
+        "label_en": "Supported cameras",
+        "label_th": "กล้องที่รองรับ",
+        "value": "All FH-S series and FZ-S series cameras (OMRON I/F)"
+      },
+      {
+        "label_en": "Number of scenes",
+        "label_th": "จำนวนซีน",
+        "value": "128"
+      },
+      {
+        "label_en": "Ethernet",
+        "label_th": "Ethernet",
+        "value": "1000BASE-T × 2, no-protocol (TCP/UDP)"
+      },
+      {
+        "label_en": "Industrial networks",
+        "label_th": "เครือข่ายอุตสาหกรรม",
+        "value": "EtherNet/IP (target), PROFINET (slave, conformance class A), EtherCAT (slave)"
+      },
+      {
+        "label_en": "Serial communication",
+        "label_th": "การสื่อสารอนุกรม",
+        "value": "RS-232C × 1"
+      },
+      {
+        "label_en": "Monitor interface",
+        "label_th": "อินเทอร์เฟซจอภาพ",
+        "value": "DVI-I output (analog RGB and DVI-D single link) × 1"
+      },
+      {
+        "label_en": "USB interface",
+        "label_th": "อินเทอร์เฟซ USB",
+        "value": "USB 3.0 host × 2, USB 2.0 host × 4 (bus power 5 V/0.5 A per port)"
+      },
+      {
+        "label_en": "SD card interface",
+        "label_th": "ช่องการ์ด SD",
+        "value": "SDHC × 1"
+      },
+      {
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "20.4–26.4 VDC"
+      },
+      {
+        "label_en": "Built-in fan",
+        "label_th": "พัดลมในตัว",
+        "value": "Yes"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating: 0–45 °C; storage: -20–65 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "Operating and storage: 35–85% RH (no condensation)"
+      },
+      {
+        "label_en": "Vibration tolerance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "10–150 Hz, half amplitude 0.1 mm, 15 m/s², 8 min/count, 10 counts, 3 directions"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "150 m/s², up/down, front/behind, left/right"
+      },
+      {
+        "label_en": "Dimensions",
+        "label_th": "ขนาด",
+        "value": "190 × 115 × 182.5 mm (height including feet)"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP20 (IEC 60529)"
+      },
+      {
+        "label_en": "Case material",
+        "label_th": "วัสดุตัวเครื่อง",
+        "value": "Cover: zinc-plated steel; side plate: aluminum (A6063)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "cameras",
+        "label_en": "Connectable cameras",
+        "label_th": "จำนวนกล้องที่ต่อได้",
+        "unit": "",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "cur_load",
+        "label_en": "Current, with camera/lighting load",
+        "label_th": "กระแสไฟ เมื่อต่อกล้อง/ไฟส่องที่ระบุ",
+        "unit": "A",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Current, loaded (A)",
+        "short_label_th": "กระแส มีโหลด (A)"
+      },
+      {
+        "key": "cur_other",
+        "label_en": "Current, other cases",
+        "label_th": "กระแสไฟ กรณีอื่น",
+        "unit": "A",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight, approx.",
+        "label_th": "น้ำหนักโดยประมาณ",
+        "unit": "kg",
+        "tab": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "FH-5552",
+        "specs": {
+          "cameras": "2",
+          "cur_load": "5.6",
+          "cur_other": "4.5",
+          "weight": "3.4"
+        }
+      },
+      {
+        "model_code": "FH-5552-10",
+        "specs": {
+          "cameras": "4",
+          "cur_load": "7.7",
+          "cur_other": "5.5",
+          "weight": "3.6"
+        }
+      },
+      {
+        "model_code": "FH-5552-20",
+        "specs": {
+          "cameras": "8",
+          "cur_load": "12.2",
+          "cur_other": "7.3",
+          "weight": "3.6"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "FH-UMLIC-08",
+        "category_en": "Software license",
+        "category_th": "ไลเซนส์ซอฟต์แวร์",
+        "description_en": "License for AI Defect Inspection (perpetual)",
+        "description_th": "ไลเซนส์ AI Defect Inspection (ถาวร)"
       }
     ]
   }

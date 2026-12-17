@@ -1,0 +1,289 @@
+{
+  "slug": "e3as",
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Sensing method",
+        "label_th": "วิธีตรวจจับ",
+        "value": "Triangulation"
+      },
+      {
+        "label_en": "Light source",
+        "label_th": "แหล่งกำเนิดแสง",
+        "value": "Red laser, 660 nm, Class 1 (IEC/EN 60825-1:2014)"
+      },
+      {
+        "label_en": "Connection",
+        "label_th": "การต่อสาย",
+        "value": "Pre-wired 2 m, M8 connector, M12 pre-wired Smartclick connector (0.3 m)"
+      },
+      {
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "10–30 VDC (including 10% ripple (p-p)), Class 2"
+      },
+      {
+        "label_en": "Current consumption",
+        "label_th": "กระแสที่ใช้",
+        "value": "100 mA max."
+      },
+      {
+        "label_en": "Response time",
+        "label_th": "เวลาตอบสนอง",
+        "value": "1.5 ms / 10 ms / 50 ms selectable"
+      },
+      {
+        "label_en": "Threshold setting",
+        "label_th": "การตั้งค่า threshold",
+        "value": "Teaching, manual operation, IO-Link"
+      },
+      {
+        "label_en": "Mutual interference prevention",
+        "label_th": "ป้องกันการรบกวนกัน",
+        "value": "4 units max."
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating: -10 to 50 °C; storage: -25 to 70 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP67, IP67G, IP69K"
+      },
+      {
+        "label_en": "Case material",
+        "label_th": "วัสดุตัวเรือน",
+        "value": "Stainless steel SUS316L"
+      }
+    ],
+    "columns": [
+      {
+        "key": "beam",
+        "label_en": "Beam",
+        "label_th": "ลำแสง",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "output",
+        "label_en": "Output",
+        "label_th": "เอาต์พุต",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "distance",
+        "label_en": "Sensing distance",
+        "label_th": "ระยะตรวจจับ",
+        "unit": "mm",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "spot",
+        "label_en": "Spot size",
+        "label_th": "ขนาดจุดแสง",
+        "unit": "mm",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "display",
+        "label_en": "Display minimum unit",
+        "label_th": "หน่วยแสดงผลต่ำสุด",
+        "unit": "mm",
+        "tab": "",
+        "align": "right",
+        "short_label_th": "หน่วยแสดงผลต่ำสุด (mm)"
+      },
+      {
+        "key": "inc",
+        "label_en": "Ambient light, incandescent",
+        "label_th": "แสงรบกวน หลอดไส้",
+        "unit": "lx",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Incandescent light (lx)"
+      },
+      {
+        "key": "sun",
+        "label_en": "Ambient light, sunlight",
+        "label_th": "แสงรบกวน แสงแดด",
+        "unit": "lx",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Sunlight (lx)"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "E3AS-HL500MN",
+        "base_model": "E3AS-HL500M",
+        "specs": {
+          "beam": "Spot",
+          "output": "NPN",
+          "distance": "35–500",
+          "spot": "2.5 × 1.5 (at 500 mm)",
+          "display": "1",
+          "inc": "20,000",
+          "sun": "25,000"
+        }
+      },
+      {
+        "model_code": "E3AS-HL500MT",
+        "base_model": "E3AS-HL500M",
+        "specs": {
+          "beam": "Spot",
+          "output": "PNP / IO-Link COM3",
+          "distance": "35–500",
+          "spot": "2.5 × 1.5 (at 500 mm)",
+          "display": "1",
+          "inc": "20,000",
+          "sun": "25,000"
+        }
+      },
+      {
+        "model_code": "E3AS-HL500LMN",
+        "base_model": "E3AS-HL500LM",
+        "specs": {
+          "beam": "Line",
+          "output": "NPN",
+          "distance": "35–500",
+          "spot": "18 × 1.5 (at 500 mm)",
+          "display": "1",
+          "inc": "20,000",
+          "sun": "25,000"
+        }
+      },
+      {
+        "model_code": "E3AS-HL500LMT",
+        "base_model": "E3AS-HL500LM",
+        "specs": {
+          "beam": "Line",
+          "output": "PNP / IO-Link COM3",
+          "distance": "35–500",
+          "spot": "18 × 1.5 (at 500 mm)",
+          "display": "1",
+          "inc": "20,000",
+          "sun": "25,000"
+        }
+      },
+      {
+        "model_code": "E3AS-HL150MN",
+        "base_model": "E3AS-HL150M",
+        "specs": {
+          "beam": "Spot",
+          "output": "NPN",
+          "distance": "35–150",
+          "spot": "2.5 × 1.3 (at 150 mm)",
+          "display": "0.1",
+          "inc": "8,000",
+          "sun": "16,000"
+        }
+      },
+      {
+        "model_code": "E3AS-HL150MT",
+        "base_model": "E3AS-HL150M",
+        "specs": {
+          "beam": "Spot",
+          "output": "PNP / IO-Link COM3",
+          "distance": "35–150",
+          "spot": "2.5 × 1.3 (at 150 mm)",
+          "display": "0.1",
+          "inc": "8,000",
+          "sun": "16,000"
+        }
+      },
+      {
+        "model_code": "E3AS-HL150LMN",
+        "base_model": "E3AS-HL150LM",
+        "specs": {
+          "beam": "Line",
+          "output": "NPN",
+          "distance": "35–150",
+          "spot": "8 × 1.3 (at 150 mm)",
+          "display": "0.1",
+          "inc": "8,000",
+          "sun": "16,000"
+        }
+      },
+      {
+        "model_code": "E3AS-HL150LMT",
+        "base_model": "E3AS-HL150LM",
+        "specs": {
+          "beam": "Line",
+          "output": "PNP / IO-Link COM3",
+          "distance": "35–150",
+          "spot": "8 × 1.3 (at 150 mm)",
+          "display": "0.1",
+          "inc": "8,000",
+          "sun": "16,000"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "E39-L261",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Flexible mounting bracket, SUS304 (post ordered separately)",
+        "description_th": "ขายึดแบบปรับได้ SUS304 (ซื้อเสาแยก)"
+      },
+      {
+        "model_code": "E39-L262",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Post, 50 mm",
+        "description_th": "เสายึด 50 mm"
+      },
+      {
+        "model_code": "E39-L263",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Post, 100 mm",
+        "description_th": "เสายึด 100 mm"
+      },
+      {
+        "model_code": "E39-E16",
+        "category_en": "Air blow unit",
+        "category_th": "ชุดเป่าลม",
+        "description_en": "Air blow unit (air tube not included)",
+        "description_th": "ชุดเป่าลมทำความสะอาด (ไม่รวมท่อลม)"
+      }
+    ]
+  },
+  "_report": {
+    "comparison_sources": [
+      {
+        "label": "E3AS-HL Series datasheet (Omron)",
+        "url": "https://assets.omron.com/m/382aa2d93484cece/original/E3AS-HL-Sensor-Datasheet.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "comparison.models",
+        "text": "8 rows (4 types × NPN/PNP)",
+        "why": "Comparison covers the E3AS-HL datasheet only. model_code without connection suffix; pre-wired 2M/5M, M8 (M3), M12 Smartclick (-M1TJ 0.3M) and M8 pre-wired (-M3J) variants collapse into one row. COM2 models mentioned as also available are not listed.",
+        "source": "E3AS-HL datasheet p.2"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models[].spot",
+        "text": "2.5 × 1.5 (at 500 mm)",
+        "why": "'×' came out garbled in pdftotext; restored from context.",
+        "source": "E3AS-HL datasheet p.6"
+      },
+      {
+        "field": "comparison (standard detectable difference)",
+        "text": "35–180 mm: 9 mm … / 35–50 mm: 1 mm …",
+        "why": "Multi-range value per model not put in a cell (1 cell = 1 value); see datasheet.",
+        "source": "E3AS-HL datasheet p.6"
+      }
+    ]
+  }
+}

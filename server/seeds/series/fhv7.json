@@ -388,6 +388,860 @@
         "url": "https://www.fa.omron.co.jp/data_pdf/cat/fhv7_q264-e1_8_2_csm1066920.pdf"
       }
     ],
-    "file_name_note": "File is fhv7.json but slug is fhv7-series as instructed; validate.mjs checks slug == file name and will report that mismatch."
+    "file_name_note": "File is fhv7.json but slug is fhv7-series as instructed; validate.mjs checks slug == file name and will report that mismatch.",
+    "comparison_sources": [
+      {
+        "label": "FHV7 Series Smart Camera Datasheet (FHV7X models, 2023)",
+        "url": "https://assets.omron.com/m/5b7b425323354538/original/Smart-Camera-FHV7X-Series-Datasheet-20230523.pdf"
+      },
+      {
+        "label": "FHV7 Series Smart Camera Datasheet (FHV7H models, Q239I-E-03)",
+        "url": "https://assets.omron.com/m/df52e4882bc8edc5/original/FHV7-Series-Smart-Camera-Datasheet.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models",
+        "text": "24 C-mount base models (FHV7X/FHV7H-□□□□-C)",
+        "why": "All-in-one codes with lens/lighting modules (e.g. FHV7X-C004-S06-W) are combinations of a base camera with FHV-LEM / FHV-LTM modules, listed as accessories; not separate rows.",
+        "source": "Smart-Camera-FHV7X-Series-Datasheet-20230523.pdf p.2-5"
+      },
+      {
+        "field": "comparison.models[].logging",
+        "text": "FHV7X: 645/161/79/50/39/19; FHV7H: 214/52/25/15/12/5",
+        "why": "Values differ between the two datasheets by line; 39 (FHV7X-□063R) is printed on a shifted line in pdftotext.",
+        "source": "Smart-Camera-FHV7X-Series-Datasheet-20230523.pdf p.33; FHV7-Series-Smart-Camera-Datasheet.pdf (Q239I-E-03) p.12"
+      },
+      {
+        "field": "comparison.models[].fps / acq",
+        "text": "12 MP (□120R): 19 fps (25.0 ms)",
+        "why": "As written in both datasheets; 19 fps does not match 25.0 ms acquisition time.",
+        "source": "Smart-Camera-FHV7X-Series-Datasheet-20230523.pdf p.33; FHV7-Series-Smart-Camera-Datasheet.pdf (Q239I-E-03) p.12"
+      },
+      {
+        "field": "comparison.models FHV7X vs FHV7H",
+        "text": "X = 64-bit OS model",
+        "why": "FHV7X legend marks 'X' as 64-bit OS; FHV7H legend gives no meaning for 'H'. Both datasheets otherwise list the same imaging specs.",
+        "source": "Smart-Camera-FHV7X-Series-Datasheet-20230523.pdf p.2; FHV7-Series-Smart-Camera-Datasheet.pdf (Q239I-E-03) p.2"
+      },
+      {
+        "field": "comparison.accessories FHV-LEM-S□□",
+        "text": "59–1,000 / 60–1,000 / 60–1,000 / 110–2,000 / 188–2,000 mm",
+        "why": "Datasheet row is labelled 'Focal length range' but values are installation distances; written as distance.",
+        "source": "Smart-Camera-FHV7X-Series-Datasheet-20230523.pdf p.35"
+      },
+      {
+        "field": "comparison.accessories FHV-VD*/VN*/VU* cables",
+        "text": "D = I/O, N = Ethernet, U = data unit, L = right-angle, X = super bend resistant",
+        "why": "Cable names and codes are column-scrambled; pairing inferred from item order.",
+        "source": "Smart-Camera-FHV7X-Series-Datasheet-20230523.pdf p.28-29"
+      },
+      {
+        "field": "discontinued",
+        "text": "FHV7H models; FHV7X models",
+        "why": "Existing _report: FHV7H appears superseded by FHV7X (2023 selection guide); a FHV7X discontinuation notice (Dec 2026, replacement FHV7Y) is cited in the fhv7-ai report.",
+        "source": "existing _report.discontinued (fhv7, fhv7-ai)"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Lens mounting",
+        "label_th": "การติดตั้งเลนส์",
+        "value": "C mount; or FHV lens module (autofocus) in all-in-one models"
+      },
+      {
+        "label_en": "Number of scenes",
+        "label_th": "จำนวนซีน",
+        "value": "128 (up to 1,024 with scene group conversion tool)"
+      },
+      {
+        "label_en": "UI operation",
+        "label_th": "การใช้งาน UI",
+        "value": "Remote Operation Tool; flow editing"
+      },
+      {
+        "label_en": "Serial",
+        "label_th": "อนุกรม",
+        "value": "RS-232C × 1"
+      },
+      {
+        "label_en": "Ethernet",
+        "label_th": "Ethernet",
+        "value": "1000BASE-T × 1, no-protocol (TCP/UDP)"
+      },
+      {
+        "label_en": "Industrial networks",
+        "label_th": "เครือข่ายอุตสาหกรรม",
+        "value": "EtherNet/IP (target), PROFINET (slave, conformance class A)"
+      },
+      {
+        "label_en": "Parallel I/O",
+        "label_th": "Parallel I/O",
+        "value": "NPN/PNP common; 4 inputs, 5 outputs"
+      },
+      {
+        "label_en": "SD card interface",
+        "label_th": "ช่องการ์ด SD",
+        "value": "microSD (SDHC) × 1"
+      },
+      {
+        "label_en": "Supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "21.6–26.4 VDC (24.0–26.4 VDC with 20 m I/O cable)"
+      },
+      {
+        "label_en": "Current consumption",
+        "label_th": "กระแสไฟ",
+        "value": "With lighting module: 4.2 A or less; without: 0.60 A"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating: 0–40 °C; storage: -25–65 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "Operating and storage: 35–85% RH (no condensation)"
+      },
+      {
+        "label_en": "Vibration tolerance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "10–150 Hz, half amplitude 0.35 mm (0.15 mm with FHV-LEM-S lens module), X/Y/Z, 8 min/count, 10 counts"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "150 m/s², 6 directions, 3 times each"
+      },
+      {
+        "label_en": "Dimensions",
+        "label_th": "ขนาด",
+        "value": "110 × 68.5 × 55.5 mm (H × W × D)"
+      },
+      {
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "value": "Approx. 670 g"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP67 with lighting module or waterproof hood; otherwise IP40 (IEC 60529)"
+      },
+      {
+        "label_en": "Case material",
+        "label_th": "วัสดุตัวเครื่อง",
+        "value": "Aluminum die-cast (ADC12)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "color",
+        "label_en": "Color/monochrome",
+        "label_th": "สี/ขาวดำ",
+        "unit": "",
+        "tab": "Imaging",
+        "align": "left"
+      },
+      {
+        "key": "pixels",
+        "label_en": "Effective pixels, H × V",
+        "label_th": "พิกเซลใช้งาน H × V",
+        "unit": "",
+        "tab": "Imaging",
+        "align": "right"
+      },
+      {
+        "key": "element",
+        "label_en": "CMOS image element",
+        "label_th": "เซนเซอร์ภาพ CMOS",
+        "unit": "",
+        "tab": "Imaging",
+        "align": "left"
+      },
+      {
+        "key": "pixel",
+        "label_en": "Pixel size",
+        "label_th": "ขนาดพิกเซล",
+        "unit": "µm",
+        "tab": "Imaging",
+        "align": "right"
+      },
+      {
+        "key": "shutter",
+        "label_en": "Shutter system",
+        "label_th": "ระบบชัตเตอร์",
+        "unit": "",
+        "tab": "Imaging",
+        "align": "left"
+      },
+      {
+        "key": "speed",
+        "label_en": "Shutter speed",
+        "label_th": "ความเร็วชัตเตอร์",
+        "unit": "µs",
+        "tab": "Imaging",
+        "align": "right"
+      },
+      {
+        "key": "fps",
+        "label_en": "Frame rate",
+        "label_th": "อัตราเฟรม",
+        "unit": "fps",
+        "tab": "Imaging",
+        "align": "right"
+      },
+      {
+        "key": "acq",
+        "label_en": "Image acquisition time",
+        "label_th": "เวลารับภาพ",
+        "unit": "ms",
+        "tab": "Imaging",
+        "align": "right",
+        "short_label_en": "Acquisition time (ms)"
+      },
+      {
+        "key": "captured",
+        "label_en": "Captured images, max.",
+        "label_th": "จำนวนภาพที่จับได้สูงสุด",
+        "unit": "",
+        "tab": "Memory",
+        "align": "right"
+      },
+      {
+        "key": "logging",
+        "label_en": "Logging images, max.",
+        "label_th": "จำนวนภาพที่บันทึกได้สูงสุด",
+        "unit": "",
+        "tab": "Memory",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "FHV7X-C004-C",
+        "specs": {
+          "color": "Color",
+          "pixels": "720 × 540",
+          "element": "1/2.9-inch eq.",
+          "pixel": "6.9 × 6.9",
+          "shutter": "Global",
+          "speed": "1–100,000",
+          "fps": "430",
+          "acq": "2.3",
+          "captured": "256",
+          "logging": "645"
+        }
+      },
+      {
+        "model_code": "FHV7X-M004-C",
+        "specs": {
+          "color": "Monochrome",
+          "pixels": "720 × 540",
+          "element": "1/2.9-inch eq.",
+          "pixel": "6.9 × 6.9",
+          "shutter": "Global",
+          "speed": "1–100,000",
+          "fps": "430",
+          "acq": "2.3",
+          "captured": "256",
+          "logging": "645"
+        }
+      },
+      {
+        "model_code": "FHV7X-C016-C",
+        "specs": {
+          "color": "Color",
+          "pixels": "1440 × 1080",
+          "element": "1/2.9-inch eq.",
+          "pixel": "3.45 × 3.45",
+          "shutter": "Global",
+          "speed": "1–100,000",
+          "fps": "224",
+          "acq": "4.5",
+          "captured": "64",
+          "logging": "161"
+        }
+      },
+      {
+        "model_code": "FHV7X-M016-C",
+        "specs": {
+          "color": "Monochrome",
+          "pixels": "1440 × 1080",
+          "element": "1/2.9-inch eq.",
+          "pixel": "3.45 × 3.45",
+          "shutter": "Global",
+          "speed": "1–100,000",
+          "fps": "224",
+          "acq": "4.5",
+          "captured": "64",
+          "logging": "161"
+        }
+      },
+      {
+        "model_code": "FHV7X-C032-C",
+        "specs": {
+          "color": "Color",
+          "pixels": "2048 × 1536",
+          "element": "1/1.8-inch eq.",
+          "pixel": "3.45 × 3.45",
+          "shutter": "Global",
+          "speed": "1–100,000",
+          "fps": "55",
+          "acq": "18.0",
+          "captured": "36",
+          "logging": "79"
+        }
+      },
+      {
+        "model_code": "FHV7X-M032-C",
+        "specs": {
+          "color": "Monochrome",
+          "pixels": "2048 × 1536",
+          "element": "1/1.8-inch eq.",
+          "pixel": "3.45 × 3.45",
+          "shutter": "Global",
+          "speed": "1–100,000",
+          "fps": "55",
+          "acq": "18.0",
+          "captured": "36",
+          "logging": "79"
+        }
+      },
+      {
+        "model_code": "FHV7X-C050-C",
+        "specs": {
+          "color": "Color",
+          "pixels": "2448 × 2048",
+          "element": "2/3-inch eq.",
+          "pixel": "3.45 × 3.45",
+          "shutter": "Global",
+          "speed": "1–100,000",
+          "fps": "35",
+          "acq": "28.0",
+          "captured": "25",
+          "logging": "50"
+        }
+      },
+      {
+        "model_code": "FHV7X-M050-C",
+        "specs": {
+          "color": "Monochrome",
+          "pixels": "2448 × 2048",
+          "element": "2/3-inch eq.",
+          "pixel": "3.45 × 3.45",
+          "shutter": "Global",
+          "speed": "1–100,000",
+          "fps": "35",
+          "acq": "28.0",
+          "captured": "25",
+          "logging": "50"
+        }
+      },
+      {
+        "model_code": "FHV7X-C063R-C",
+        "specs": {
+          "color": "Color",
+          "pixels": "3072 × 2048",
+          "element": "1/1.8-inch eq.",
+          "pixel": "2.4 × 2.4",
+          "shutter": "Rolling (global reset mode)",
+          "speed": "55–100,000",
+          "fps": "59",
+          "acq": "16.7",
+          "captured": "19",
+          "logging": "39"
+        }
+      },
+      {
+        "model_code": "FHV7X-M063R-C",
+        "specs": {
+          "color": "Monochrome",
+          "pixels": "3072 × 2048",
+          "element": "1/1.8-inch eq.",
+          "pixel": "2.4 × 2.4",
+          "shutter": "Rolling (global reset mode)",
+          "speed": "55–100,000",
+          "fps": "59",
+          "acq": "16.7",
+          "captured": "19",
+          "logging": "39"
+        }
+      },
+      {
+        "model_code": "FHV7X-C120R-C",
+        "specs": {
+          "color": "Color",
+          "pixels": "4000 × 3000",
+          "element": "1/1.7-inch eq.",
+          "pixel": "1.85 × 1.85",
+          "shutter": "Rolling (global reset mode)",
+          "speed": "84–100,000",
+          "fps": "19",
+          "acq": "25.0",
+          "captured": "10",
+          "logging": "19"
+        }
+      },
+      {
+        "model_code": "FHV7X-M120R-C",
+        "specs": {
+          "color": "Monochrome",
+          "pixels": "4000 × 3000",
+          "element": "1/1.7-inch eq.",
+          "pixel": "1.85 × 1.85",
+          "shutter": "Rolling (global reset mode)",
+          "speed": "84–100,000",
+          "fps": "19",
+          "acq": "25.0",
+          "captured": "10",
+          "logging": "19"
+        }
+      },
+      {
+        "model_code": "FHV7H-C004-C",
+        "specs": {
+          "color": "Color",
+          "pixels": "720 × 540",
+          "element": "1/2.9-inch eq.",
+          "pixel": "6.9 × 6.9",
+          "shutter": "Global",
+          "speed": "1–100,000",
+          "fps": "430",
+          "acq": "2.3",
+          "captured": "256",
+          "logging": "214"
+        }
+      },
+      {
+        "model_code": "FHV7H-M004-C",
+        "specs": {
+          "color": "Monochrome",
+          "pixels": "720 × 540",
+          "element": "1/2.9-inch eq.",
+          "pixel": "6.9 × 6.9",
+          "shutter": "Global",
+          "speed": "1–100,000",
+          "fps": "430",
+          "acq": "2.3",
+          "captured": "256",
+          "logging": "214"
+        }
+      },
+      {
+        "model_code": "FHV7H-C016-C",
+        "specs": {
+          "color": "Color",
+          "pixels": "1440 × 1080",
+          "element": "1/2.9-inch eq.",
+          "pixel": "3.45 × 3.45",
+          "shutter": "Global",
+          "speed": "1–100,000",
+          "fps": "224",
+          "acq": "4.5",
+          "captured": "64",
+          "logging": "52"
+        }
+      },
+      {
+        "model_code": "FHV7H-M016-C",
+        "specs": {
+          "color": "Monochrome",
+          "pixels": "1440 × 1080",
+          "element": "1/2.9-inch eq.",
+          "pixel": "3.45 × 3.45",
+          "shutter": "Global",
+          "speed": "1–100,000",
+          "fps": "224",
+          "acq": "4.5",
+          "captured": "64",
+          "logging": "52"
+        }
+      },
+      {
+        "model_code": "FHV7H-C032-C",
+        "specs": {
+          "color": "Color",
+          "pixels": "2048 × 1536",
+          "element": "1/1.8-inch eq.",
+          "pixel": "3.45 × 3.45",
+          "shutter": "Global",
+          "speed": "1–100,000",
+          "fps": "55",
+          "acq": "18.0",
+          "captured": "36",
+          "logging": "25"
+        }
+      },
+      {
+        "model_code": "FHV7H-M032-C",
+        "specs": {
+          "color": "Monochrome",
+          "pixels": "2048 × 1536",
+          "element": "1/1.8-inch eq.",
+          "pixel": "3.45 × 3.45",
+          "shutter": "Global",
+          "speed": "1–100,000",
+          "fps": "55",
+          "acq": "18.0",
+          "captured": "36",
+          "logging": "25"
+        }
+      },
+      {
+        "model_code": "FHV7H-C050-C",
+        "specs": {
+          "color": "Color",
+          "pixels": "2448 × 2048",
+          "element": "2/3-inch eq.",
+          "pixel": "3.45 × 3.45",
+          "shutter": "Global",
+          "speed": "1–100,000",
+          "fps": "35",
+          "acq": "28.0",
+          "captured": "25",
+          "logging": "15"
+        }
+      },
+      {
+        "model_code": "FHV7H-M050-C",
+        "specs": {
+          "color": "Monochrome",
+          "pixels": "2448 × 2048",
+          "element": "2/3-inch eq.",
+          "pixel": "3.45 × 3.45",
+          "shutter": "Global",
+          "speed": "1–100,000",
+          "fps": "35",
+          "acq": "28.0",
+          "captured": "25",
+          "logging": "15"
+        }
+      },
+      {
+        "model_code": "FHV7H-C063R-C",
+        "specs": {
+          "color": "Color",
+          "pixels": "3072 × 2048",
+          "element": "1/1.8-inch eq.",
+          "pixel": "2.4 × 2.4",
+          "shutter": "Rolling (global reset mode)",
+          "speed": "55–100,000",
+          "fps": "59",
+          "acq": "16.7",
+          "captured": "19",
+          "logging": "12"
+        }
+      },
+      {
+        "model_code": "FHV7H-M063R-C",
+        "specs": {
+          "color": "Monochrome",
+          "pixels": "3072 × 2048",
+          "element": "1/1.8-inch eq.",
+          "pixel": "2.4 × 2.4",
+          "shutter": "Rolling (global reset mode)",
+          "speed": "55–100,000",
+          "fps": "59",
+          "acq": "16.7",
+          "captured": "19",
+          "logging": "12"
+        }
+      },
+      {
+        "model_code": "FHV7H-C120R-C",
+        "specs": {
+          "color": "Color",
+          "pixels": "4000 × 3000",
+          "element": "1/1.7-inch eq.",
+          "pixel": "1.85 × 1.85",
+          "shutter": "Rolling (global reset mode)",
+          "speed": "84–100,000",
+          "fps": "19",
+          "acq": "25.0",
+          "captured": "10",
+          "logging": "5"
+        }
+      },
+      {
+        "model_code": "FHV7H-M120R-C",
+        "specs": {
+          "color": "Monochrome",
+          "pixels": "4000 × 3000",
+          "element": "1/1.7-inch eq.",
+          "pixel": "1.85 × 1.85",
+          "shutter": "Rolling (global reset mode)",
+          "speed": "84–100,000",
+          "fps": "19",
+          "acq": "25.0",
+          "captured": "10",
+          "logging": "5"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "FHV-LEM-H06",
+        "category_en": "Lens module",
+        "category_th": "โมดูลเลนส์",
+        "description_en": "High-speed, liquid lens autofocus, f = 6 mm; distance 102–650 mm",
+        "description_th": "ความเร็วสูง โฟกัสอัตโนมัติ liquid lens, f = 6 mm; ระยะ 102–650 mm"
+      },
+      {
+        "model_code": "FHV-LEM-H19",
+        "category_en": "Lens module",
+        "category_th": "โมดูลเลนส์",
+        "description_en": "High-speed, liquid lens autofocus, f = 19 mm; distance 202–1,050 mm",
+        "description_th": "ความเร็วสูง โฟกัสอัตโนมัติ liquid lens, f = 19 mm; ระยะ 202–1,050 mm"
+      },
+      {
+        "model_code": "FHV-LEM-S06",
+        "category_en": "Lens module",
+        "category_th": "โมดูลเลนส์",
+        "description_en": "Standard, mechanical autofocus, f = 6 mm; 59–1,000 mm",
+        "description_th": "มาตรฐาน โฟกัสอัตโนมัติเชิงกล, f = 6 mm; 59–1,000 mm"
+      },
+      {
+        "model_code": "FHV-LEM-S09",
+        "category_en": "Lens module",
+        "category_th": "โมดูลเลนส์",
+        "description_en": "Standard, mechanical autofocus, f = 9 mm; 60–1,000 mm",
+        "description_th": "มาตรฐาน โฟกัสอัตโนมัติเชิงกล, f = 9 mm; 60–1,000 mm"
+      },
+      {
+        "model_code": "FHV-LEM-S12",
+        "category_en": "Lens module",
+        "category_th": "โมดูลเลนส์",
+        "description_en": "Standard, mechanical autofocus, f = 12 mm; 60–1,000 mm",
+        "description_th": "มาตรฐาน โฟกัสอัตโนมัติเชิงกล, f = 12 mm; 60–1,000 mm"
+      },
+      {
+        "model_code": "FHV-LEM-S16",
+        "category_en": "Lens module",
+        "category_th": "โมดูลเลนส์",
+        "description_en": "Standard, mechanical autofocus, f = 16 mm; 110–2,000 mm",
+        "description_th": "มาตรฐาน โฟกัสอัตโนมัติเชิงกล, f = 16 mm; 110–2,000 mm"
+      },
+      {
+        "model_code": "FHV-LEM-S25",
+        "category_en": "Lens module",
+        "category_th": "โมดูลเลนส์",
+        "description_en": "Standard, mechanical autofocus, f = 25 mm; 188–2,000 mm",
+        "description_th": "มาตรฐาน โฟกัสอัตโนมัติเชิงกล, f = 25 mm; 188–2,000 mm"
+      },
+      {
+        "model_code": "FHV-LTM-W",
+        "category_en": "Lighting module",
+        "category_th": "โมดูลไฟส่อง",
+        "description_en": "White",
+        "description_th": "สีขาว"
+      },
+      {
+        "model_code": "FHV-LTM-R",
+        "category_en": "Lighting module",
+        "category_th": "โมดูลไฟส่อง",
+        "description_en": "Red",
+        "description_th": "สีแดง"
+      },
+      {
+        "model_code": "FHV-LTM-IR",
+        "category_en": "Lighting module",
+        "category_th": "โมดูลไฟส่อง",
+        "description_en": "Infrared",
+        "description_th": "อินฟราเรด"
+      },
+      {
+        "model_code": "FHV-LTM-MC",
+        "category_en": "Lighting module",
+        "category_th": "โมดูลไฟส่อง",
+        "description_en": "Multi color",
+        "description_th": "หลายสี"
+      },
+      {
+        "model_code": "FHV-XPL",
+        "category_en": "Optical filter",
+        "category_th": "ฟิลเตอร์แสง",
+        "description_en": "Polarization filter, visible light",
+        "description_th": "ฟิลเตอร์โพลาไรซ์ แสงที่มองเห็น"
+      },
+      {
+        "model_code": "FHV-XPL-IR",
+        "category_en": "Optical filter",
+        "category_th": "ฟิลเตอร์แสง",
+        "description_en": "Polarization filter, infrared and visible light",
+        "description_th": "ฟิลเตอร์โพลาไรซ์ อินฟราเรดและแสงที่มองเห็น"
+      },
+      {
+        "model_code": "FHV-XDF",
+        "category_en": "Optical filter",
+        "category_th": "ฟิลเตอร์แสง",
+        "description_en": "Diffusion filter",
+        "description_th": "ฟิลเตอร์กระจายแสง"
+      },
+      {
+        "model_code": "FHV-XHD-LEM",
+        "category_en": "Waterproof hood",
+        "category_th": "ฝาครอบกันน้ำ",
+        "description_en": "For lens modules (IP67 without lighting module)",
+        "description_th": "สำหรับโมดูลเลนส์ (IP67 เมื่อไม่ใช้โมดูลไฟ)"
+      },
+      {
+        "model_code": "FHV-XHD-S",
+        "category_en": "Waterproof hood",
+        "category_th": "ฝาครอบกันน้ำ",
+        "description_en": "For C-mount lens, short (3Z4S-LE SV-V series)",
+        "description_th": "สำหรับเลนส์ C-mount แบบสั้น (3Z4S-LE SV-V)"
+      },
+      {
+        "model_code": "FHV-XHD-L",
+        "category_en": "Waterproof hood",
+        "category_th": "ฝาครอบกันน้ำ",
+        "description_en": "For C-mount lens, long (3Z4S-LE SV-H series)",
+        "description_th": "สำหรับเลนส์ C-mount แบบยาว (3Z4S-LE SV-H)"
+      },
+      {
+        "model_code": "FHV-VDB2 □M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "I/O cable, bend resistant; 2, 3, 5, 10, 20 m",
+        "description_th": "สาย I/O ทนการดัดงอ; 2, 3, 5, 10, 20 m"
+      },
+      {
+        "model_code": "FHV-VDLB2 □M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "I/O cable, bend resistant, right-angle; 2, 3, 5, 10, 20 m",
+        "description_th": "สาย I/O ทนการดัดงอ หัวงอฉาก; 2, 3, 5, 10, 20 m"
+      },
+      {
+        "model_code": "FHV-VDBX2 □M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "I/O cable, super bend resistant; 5, 10 m",
+        "description_th": "สาย I/O ทนการดัดงอสูง; 5, 10 m"
+      },
+      {
+        "model_code": "FHV-VDLBX2 □M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "I/O cable, super bend resistant, right-angle; 5, 10 m",
+        "description_th": "สาย I/O ทนการดัดงอสูง หัวงอฉาก; 5, 10 m"
+      },
+      {
+        "model_code": "FHV-VNB2 □M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Ethernet cable, bend resistant; 2, 3, 5, 10, 20 m",
+        "description_th": "สาย Ethernet ทนการดัดงอ; 2, 3, 5, 10, 20 m"
+      },
+      {
+        "model_code": "FHV-VNLB2 □M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Ethernet cable, bend resistant, right-angle; 2, 3, 5, 10, 20 m",
+        "description_th": "สาย Ethernet ทนการดัดงอ หัวงอฉาก; 2, 3, 5, 10, 20 m"
+      },
+      {
+        "model_code": "FHV-VNBX2 □M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Ethernet cable, super bend resistant; 5, 10 m",
+        "description_th": "สาย Ethernet ทนการดัดงอสูง; 5, 10 m"
+      },
+      {
+        "model_code": "FHV-VNLBX2 □M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Ethernet cable, super bend resistant, right-angle; 5, 10 m",
+        "description_th": "สาย Ethernet ทนการดัดงอสูง หัวงอฉาก; 5, 10 m"
+      },
+      {
+        "model_code": "FHV-VFLX-GD",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "External light conversion cable for MDMC / photometric stereo light; 0.1 m",
+        "description_th": "สายแปลงไฟภายนอก สำหรับไฟ MDMC / photometric stereo; 0.1 m"
+      },
+      {
+        "model_code": "FHV-SDU10",
+        "category_en": "Smart camera data unit",
+        "category_th": "หน่วยข้อมูลสมาร์ทคาเมรา",
+        "description_en": "Parallel interface",
+        "description_th": "อินเทอร์เฟซ Parallel"
+      },
+      {
+        "model_code": "FHV-SDU30",
+        "category_en": "Smart camera data unit",
+        "category_th": "หน่วยข้อมูลสมาร์ทคาเมรา",
+        "description_en": "EtherCAT interface",
+        "description_th": "อินเทอร์เฟซ EtherCAT"
+      },
+      {
+        "model_code": "FHV-VUB2 □M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Smart camera data unit cable, bend resistant; 2, 3, 5, 10, 20 m",
+        "description_th": "สายหน่วยข้อมูล ทนการดัดงอ; 2, 3, 5, 10, 20 m"
+      },
+      {
+        "model_code": "FHV-VULB2 □M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Smart camera data unit cable, bend resistant, right-angle; 2, 3, 5, 10, 20 m",
+        "description_th": "สายหน่วยข้อมูล ทนการดัดงอ หัวงอฉาก; 2, 3, 5, 10, 20 m"
+      },
+      {
+        "model_code": "FHV-VUBX2 □M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Smart camera data unit cable, super bend resistant; 5, 10 m",
+        "description_th": "สายหน่วยข้อมูล ทนการดัดงอสูง; 5, 10 m"
+      },
+      {
+        "model_code": "FHV-VULBX2 □M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Smart camera data unit cable, super bend resistant, right-angle; 5, 10 m",
+        "description_th": "สายหน่วยข้อมูล ทนการดัดงอสูง หัวงอฉาก; 5, 10 m"
+      },
+      {
+        "model_code": "XW2Z-S013-□",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Parallel I/O cable; 2 m (-2) or 5 m (-5)",
+        "description_th": "สาย Parallel I/O; 2 m (-2) หรือ 5 m (-5)"
+      },
+      {
+        "model_code": "XW2Z-□□□EE",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Parallel I/O cable for connector-terminal conversion unit; 0.5–5 m",
+        "description_th": "สาย Parallel I/O สำหรับชุดแปลงขั้วต่อ; 0.5–5 m"
+      },
+      {
+        "model_code": "FHV-XMT-7",
+        "category_en": "Mounting",
+        "category_th": "อุปกรณ์ยึด",
+        "description_en": "Base mount for smart cameras and lighting controllers",
+        "description_th": "ฐานยึดสมาร์ทคาเมราและตัวควบคุมไฟ"
+      },
+      {
+        "model_code": "FHV-XMT-7-TCC",
+        "category_en": "Mounting",
+        "category_th": "อุปกรณ์ยึด",
+        "description_en": "Base mount for lighting controllers",
+        "description_th": "ฐานยึดตัวควบคุมไฟ"
+      },
+      {
+        "model_code": "W4S1-05D",
+        "category_en": "Switching hub",
+        "category_th": "สวิตชิงฮับ",
+        "description_en": "Industrial switching hub for EtherNet/IP and Ethernet, 5 ports, 0.07 A",
+        "description_th": "สวิตชิงฮับอุตสาหกรรม EtherNet/IP และ Ethernet 5 พอร์ต 0.07 A"
+      }
+    ]
   }
 }

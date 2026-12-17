@@ -1,4 +1,5 @@
 import pool from "../config/db.js";
+import { loadSeriesComparison } from "../utils/seriesComparison.js";
 
 export async function listBrands(req, res) {
   try {
@@ -433,6 +434,7 @@ export async function getProductBySlug(req, res) {
             applicationItems: series_application_items || [],
             sources: series_sources || [],
             catalogUrl: series_catalog_url || null,
+            comparison: await loadSeriesComparison(product.series_id),
           }
         : null,
       images: images.rows,

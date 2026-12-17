@@ -6,10 +6,26 @@
   "description": "The NB Series is Omron's compact, feature-rich and economical programmable terminal (HMI) range. All models have a 65,536-color TFT LCD touch screen with long-life LED backlight, in 3.5-inch (NB3Q), 5.6-inch (NB5Q), 7-inch (NB7W) and 10.1-inch (NB10W) sizes, and an IP65 front. TW01B models add USB Host for USB memory sticks and a 10/100BASE-T Ethernet port; all models have serial communication and a USB Slave port for screen transfer and PictBridge printing. The NB Series connects to Omron CP, CJ, CS, NJ, NX1P and NX102 controllers as well as many third-party PLCs, temperature controllers and inverters, supports remote access by web browser, VNC and FTP, and is programmed with the free NB-Designer software. The NB-S (NB-Simple) models NB7W-TW10B (RS-232C only) and NB7W-TW11B (Ethernet only) are also offered.",
   "description_th": "NB Series คือ Programmable Terminal (HMI) ขนาดกะทัดรัดของ Omron ฟังก์ชันครบ ราคาประหยัด ทุกรุ่นใช้จอสัมผัส TFT LCD 65,536 สี พร้อม LED backlight อายุยาว มีขนาด 3.5 นิ้ว (NB3Q), 5.6 นิ้ว (NB5Q), 7 นิ้ว (NB7W) และ 10.1 นิ้ว (NB10W) ด้านหน้าได้มาตรฐาน IP65 รุ่น TW01B เพิ่ม USB Host สำหรับ USB memory stick และพอร์ต Ethernet 10/100BASE-T ทุกรุ่นมีพอร์ตสื่อสารแบบ serial และพอร์ต USB Slave สำหรับโอนข้อมูลหน้าจอและพิมพ์ผ่าน PictBridge NB Series เชื่อมต่อกับคอนโทรลเลอร์ Omron ตระกูล CP, CJ, CS, NJ, NX1P และ NX102 รวมถึง PLC, temperature controller และ inverter ของผู้ผลิตอื่นได้หลายยี่ห้อ รองรับการเข้าถึงระยะไกลผ่าน web browser, VNC และ FTP และเขียนหน้าจอด้วยซอฟต์แวร์ NB-Designer ที่ดาวน์โหลดได้ฟรี นอกจากนี้ยังมีรุ่น NB-S (NB-Simple) คือ NB7W-TW10B (RS-232C อย่างเดียว) และ NB7W-TW11B (Ethernet อย่างเดียว)",
   "key_specs": [
-    { "value": "3.5 to 10.1 inch", "label_en": "Screen size (TFT LCD)", "label_th": "ขนาดจอ (TFT LCD)" },
-    { "value": "65,536", "label_en": "Display colors", "label_th": "จำนวนสีที่แสดงผล" },
-    { "value": "128 MB", "label_en": "Internal memory (including system area)", "label_th": "หน่วยความจำภายใน (รวมพื้นที่ระบบ)" },
-    { "value": "IP65", "label_en": "Front enclosure rating", "label_th": "มาตรฐานการป้องกันด้านหน้า" }
+    {
+      "value": "3.5 to 10.1 inch",
+      "label_en": "Screen size (TFT LCD)",
+      "label_th": "ขนาดจอ (TFT LCD)"
+    },
+    {
+      "value": "65,536",
+      "label_en": "Display colors",
+      "label_th": "จำนวนสีที่แสดงผล"
+    },
+    {
+      "value": "128 MB",
+      "label_en": "Internal memory (including system area)",
+      "label_th": "หน่วยความจำภายใน (รวมพื้นที่ระบบ)"
+    },
+    {
+      "value": "IP65",
+      "label_en": "Front enclosure rating",
+      "label_th": "มาตรฐานการป้องกันด้านหน้า"
+    }
   ],
   "highlights": [
     {
@@ -88,85 +104,241 @@
       "title_en": "Models",
       "title_th": "รุ่น",
       "rows": [
-        { "value": "NB3Q-TW00B, NB3Q-TW01B: 3.5 inch, 320 × 240 dots", "label_en": "NB3Q", "label_th": "NB3Q" },
-        { "value": "NB5Q-TW00B, NB5Q-TW01B: 5.6 inch, 320 × 234 dots", "label_en": "NB5Q", "label_th": "NB5Q" },
-        { "value": "NB7W-TW00B, NB7W-TW01B: 7 inch, 800 × 480 dots", "label_en": "NB7W", "label_th": "NB7W" },
-        { "value": "NB10W-TW01B: 10.1 inch, 800 × 480 dots", "label_en": "NB10W", "label_th": "NB10W" },
-        { "value": "NB7W-TW10B: 7 inch, 800 × 480 dots, RS-232C only; NB7W-TW11B: 7 inch, 800 × 480 dots, Ethernet only", "label_en": "NB-S series (NB-Simple)", "label_th": "NB-S series (NB-Simple)" },
-        { "value": "TW00B: serial only; TW01B: serial, USB Host and Ethernet", "label_en": "Model suffix", "label_th": "รหัสท้ายรุ่น" }
+        {
+          "value": "NB3Q-TW00B, NB3Q-TW01B: 3.5 inch, 320 × 240 dots",
+          "label_en": "NB3Q",
+          "label_th": "NB3Q"
+        },
+        {
+          "value": "NB5Q-TW00B, NB5Q-TW01B: 5.6 inch, 320 × 234 dots",
+          "label_en": "NB5Q",
+          "label_th": "NB5Q"
+        },
+        {
+          "value": "NB7W-TW00B, NB7W-TW01B: 7 inch, 800 × 480 dots",
+          "label_en": "NB7W",
+          "label_th": "NB7W"
+        },
+        {
+          "value": "NB10W-TW01B: 10.1 inch, 800 × 480 dots",
+          "label_en": "NB10W",
+          "label_th": "NB10W"
+        },
+        {
+          "value": "NB7W-TW10B: 7 inch, 800 × 480 dots, RS-232C only; NB7W-TW11B: 7 inch, 800 × 480 dots, Ethernet only",
+          "label_en": "NB-S series (NB-Simple)",
+          "label_th": "NB-S series (NB-Simple)"
+        },
+        {
+          "value": "TW00B: serial only; TW01B: serial, USB Host and Ethernet",
+          "label_en": "Model suffix",
+          "label_th": "รหัสท้ายรุ่น"
+        }
       ]
     },
     {
       "title_en": "Display",
       "title_th": "จอแสดงผล",
       "rows": [
-        { "value": "TFT LCD, color", "label_en": "Display type", "label_th": "ชนิดจอ" },
-        { "value": "65,536", "label_en": "Number of colors", "label_th": "จำนวนสี" },
-        { "value": "LED; 50,000 hours of operating time at 25°C (typical, until brightness decreases by 40%)", "label_en": "Backlight and lifetime", "label_th": "Backlight และอายุการใช้งาน" },
-        { "value": "Analog resistive membrane type, resolution 1024 × 1024, life: 1 million touch operations", "label_en": "Touch panel", "label_th": "ทัชพาเนล" }
+        {
+          "value": "TFT LCD, color",
+          "label_en": "Display type",
+          "label_th": "ชนิดจอ"
+        },
+        {
+          "value": "65,536",
+          "label_en": "Number of colors",
+          "label_th": "จำนวนสี"
+        },
+        {
+          "value": "LED; 50,000 hours of operating time at 25°C (typical, until brightness decreases by 40%)",
+          "label_en": "Backlight and lifetime",
+          "label_th": "Backlight และอายุการใช้งาน"
+        },
+        {
+          "value": "Analog resistive membrane type, resolution 1024 × 1024, life: 1 million touch operations",
+          "label_en": "Touch panel",
+          "label_th": "ทัชพาเนล"
+        }
       ]
     },
     {
       "title_en": "Functionality",
       "title_th": "ฟังก์ชัน",
       "rows": [
-        { "value": "128 MB (including system area)", "label_en": "Internal memory", "label_th": "หน่วยความจำภายใน" },
-        { "value": "USB memory (TW01B models)", "label_en": "Memory interface", "label_th": "Memory interface" },
-        { "value": "RS-232C/422A/485 (not isolated), 15 m max. (RS-232C), 500 m max. (RS-422A/485), D-Sub 9-pin", "label_en": "Serial (COM1)", "label_th": "Serial (COM1)" },
-        { "value": "NB5Q/NB7W/NB10W: RS-232C, 15 m max., D-Sub 9-pin; NB3Q has COM1 only", "label_en": "Serial (COM2)", "label_th": "Serial (COM2)" },
-        { "value": "TW01B models: 1 port, equivalent to USB 2.0 full speed, type A, output power 5 V, 150 mA", "label_en": "USB Host", "label_th": "USB Host" },
-        { "value": "1 port, equivalent to USB 2.0 full speed, type B, 5 m max. (screen data transmission with a PC and PictBridge printing)", "label_en": "USB Slave", "label_th": "USB Slave" },
-        { "value": "TW01B models and NB7W-TW11B: 10/100BASE-T", "label_en": "Ethernet", "label_th": "Ethernet" },
-        { "value": "PictBridge support", "label_en": "Printer connection", "label_th": "การต่อเครื่องพิมพ์" }
+        {
+          "value": "128 MB (including system area)",
+          "label_en": "Internal memory",
+          "label_th": "หน่วยความจำภายใน"
+        },
+        {
+          "value": "USB memory (TW01B models)",
+          "label_en": "Memory interface",
+          "label_th": "Memory interface"
+        },
+        {
+          "value": "RS-232C/422A/485 (not isolated), 15 m max. (RS-232C), 500 m max. (RS-422A/485), D-Sub 9-pin",
+          "label_en": "Serial (COM1)",
+          "label_th": "Serial (COM1)"
+        },
+        {
+          "value": "NB5Q/NB7W/NB10W: RS-232C, 15 m max., D-Sub 9-pin; NB3Q has COM1 only",
+          "label_en": "Serial (COM2)",
+          "label_th": "Serial (COM2)"
+        },
+        {
+          "value": "TW01B models: 1 port, equivalent to USB 2.0 full speed, type A, output power 5 V, 150 mA",
+          "label_en": "USB Host",
+          "label_th": "USB Host"
+        },
+        {
+          "value": "1 port, equivalent to USB 2.0 full speed, type B, 5 m max. (screen data transmission with a PC and PictBridge printing)",
+          "label_en": "USB Slave",
+          "label_th": "USB Slave"
+        },
+        {
+          "value": "TW01B models and NB7W-TW11B: 10/100BASE-T",
+          "label_en": "Ethernet",
+          "label_th": "Ethernet"
+        },
+        {
+          "value": "PictBridge support",
+          "label_en": "Printer connection",
+          "label_th": "การต่อเครื่องพิมพ์"
+        }
       ]
     },
     {
       "title_en": "General specifications",
       "title_th": "ข้อมูลทั่วไป",
       "rows": [
-        { "value": "20.4 to 27.6 VDC (24 VDC -15 to 15%)", "label_en": "Power supply voltage", "label_th": "แรงดันไฟเลี้ยง" },
-        { "value": "NB3Q-TW00B/TW01B: 5 W/9 W; NB5Q-TW00B/TW01B: 6 W/10 W; NB7W-TW00B/TW01B: 7 W/11 W; NB10W-TW01B: 14 W", "label_en": "Power consumption", "label_th": "กำลังไฟที่ใช้" },
-        { "value": "NB3Q: 103.8 × 129.8 × 52.8 mm; NB5Q: 142 × 184 × 46 mm; NB7W: 148 × 202 × 46 mm; NB10W: 210.8 × 268.8 × 54.0 mm (H × W × D)", "label_en": "Dimensions", "label_th": "ขนาด" },
-        { "value": "NB3Q: 119.0 × 93.0 mm; NB5Q: 172.4 × 131.0 mm; NB7W: 191.0 × 137.0 mm; NB10W: 258.0 × 200.0 mm (+0.5/-0); panel thickness 1.6 to 4.8 mm", "label_en": "Panel cutout", "label_th": "ขนาดช่องเจาะแผง" },
-        { "value": "NB3Q-TW00B/TW01B: 300 g/305 g max.; NB5Q-TW00B/TW01B: 620 g/627 g max.; NB7W-TW00B/TW01B: 710 g/715 g max.; NB10W-TW01B: 1,525 g max.", "label_en": "Weight", "label_th": "น้ำหนัก" },
-        { "value": "5 years (at 25°C); in-factory battery replacement for NB10W only", "label_en": "Battery lifetime", "label_th": "อายุแบตเตอรี่" },
-        { "value": "Front operation part: IP65 (dust proof and drip proof only from the front of the panel)", "label_en": "Enclosure rating (front)", "label_th": "มาตรฐานการป้องกัน (ด้านหน้า)" },
-        { "value": "Compliant with IEC61000-4-4, 2 kV (power cable)", "label_en": "Noise immunity", "label_th": "ความทนสัญญาณรบกวน" },
-        { "value": "0 to 50°C", "label_en": "Ambient operating temperature", "label_th": "อุณหภูมิใช้งาน" },
-        { "value": "10% to 90% RH (without condensation)", "label_en": "Ambient operating humidity", "label_th": "ความชื้นใช้งาน" },
-        { "value": "EC Directives, KC, cUL508 (NB7W-TW10B/TW11B: EU Directives, UL61010-2-201)", "label_en": "Applicable standards", "label_th": "มาตรฐานที่รองรับ" }
+        {
+          "value": "20.4 to 27.6 VDC (24 VDC -15 to 15%)",
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "NB3Q-TW00B/TW01B: 5 W/9 W; NB5Q-TW00B/TW01B: 6 W/10 W; NB7W-TW00B/TW01B: 7 W/11 W; NB10W-TW01B: 14 W",
+          "label_en": "Power consumption",
+          "label_th": "กำลังไฟที่ใช้"
+        },
+        {
+          "value": "NB3Q: 103.8 × 129.8 × 52.8 mm; NB5Q: 142 × 184 × 46 mm; NB7W: 148 × 202 × 46 mm; NB10W: 210.8 × 268.8 × 54.0 mm (H × W × D)",
+          "label_en": "Dimensions",
+          "label_th": "ขนาด"
+        },
+        {
+          "value": "NB3Q: 119.0 × 93.0 mm; NB5Q: 172.4 × 131.0 mm; NB7W: 191.0 × 137.0 mm; NB10W: 258.0 × 200.0 mm (+0.5/-0); panel thickness 1.6 to 4.8 mm",
+          "label_en": "Panel cutout",
+          "label_th": "ขนาดช่องเจาะแผง"
+        },
+        {
+          "value": "NB3Q-TW00B/TW01B: 300 g/305 g max.; NB5Q-TW00B/TW01B: 620 g/627 g max.; NB7W-TW00B/TW01B: 710 g/715 g max.; NB10W-TW01B: 1,525 g max.",
+          "label_en": "Weight",
+          "label_th": "น้ำหนัก"
+        },
+        {
+          "value": "5 years (at 25°C); in-factory battery replacement for NB10W only",
+          "label_en": "Battery lifetime",
+          "label_th": "อายุแบตเตอรี่"
+        },
+        {
+          "value": "Front operation part: IP65 (dust proof and drip proof only from the front of the panel)",
+          "label_en": "Enclosure rating (front)",
+          "label_th": "มาตรฐานการป้องกัน (ด้านหน้า)"
+        },
+        {
+          "value": "Compliant with IEC61000-4-4, 2 kV (power cable)",
+          "label_en": "Noise immunity",
+          "label_th": "ความทนสัญญาณรบกวน"
+        },
+        {
+          "value": "0 to 50°C",
+          "label_en": "Ambient operating temperature",
+          "label_th": "อุณหภูมิใช้งาน"
+        },
+        {
+          "value": "10% to 90% RH (without condensation)",
+          "label_en": "Ambient operating humidity",
+          "label_th": "ความชื้นใช้งาน"
+        },
+        {
+          "value": "EC Directives, KC, cUL508 (NB7W-TW10B/TW11B: EU Directives, UL61010-2-201)",
+          "label_en": "Applicable standards",
+          "label_th": "มาตรฐานที่รองรับ"
+        }
       ]
     },
     {
       "title_en": "Software",
       "title_th": "ซอฟต์แวร์",
       "rows": [
-        { "value": "NB-Designer (free download from Omron's regional websites); Windows 10, 8.1, 8, 7, Vista, XP (SP3 or higher, except XP 64-bit)", "label_en": "Programming software", "label_th": "ซอฟต์แวร์เขียนหน้าจอ" },
-        { "value": "NB5Q-TW01B, NB7W-TW01B: version 1.10 or higher; NB3Q-TW0□B, NB10W-TW01B: version 1.20 or higher; NB7W-TW1□B: version 1.40 or higher", "label_en": "Required NB-Designer version", "label_th": "เวอร์ชัน NB-Designer ที่ต้องใช้" }
+        {
+          "value": "NB-Designer (free download from Omron's regional websites); Windows 10, 8.1, 8, 7, Vista, XP (SP3 or higher, except XP 64-bit)",
+          "label_en": "Programming software",
+          "label_th": "ซอฟต์แวร์เขียนหน้าจอ"
+        },
+        {
+          "value": "NB5Q-TW01B, NB7W-TW01B: version 1.10 or higher; NB3Q-TW0□B, NB10W-TW01B: version 1.20 or higher; NB7W-TW1□B: version 1.40 or higher",
+          "label_en": "Required NB-Designer version",
+          "label_th": "เวอร์ชัน NB-Designer ที่ต้องใช้"
+        }
       ]
     }
   ],
   "applications_en": "Packaging machines, from lid placing to in-line filling, sealing and labeling\nFood processing machines\nPlastics machines\nTextile machines",
   "applications_th": "เครื่องจักรบรรจุภัณฑ์ ตั้งแต่เครื่องปิดฝาไปจนถึงเครื่องบรรจุ ซีล และติดฉลากแบบ in-line\nเครื่องจักรแปรรูปอาหาร\nเครื่องจักรพลาสติก\nเครื่องจักรสิ่งทอ",
   "application_items": [
-    { "image": "", "title_en": "Packaging machines, from lid placing to in-line filling, sealing and labeling", "title_th": "เครื่องจักรบรรจุภัณฑ์ ตั้งแต่เครื่องปิดฝาไปจนถึงเครื่องบรรจุ ซีล และติดฉลากแบบ in-line" },
-    { "image": "", "title_en": "Food processing machines", "title_th": "เครื่องจักรแปรรูปอาหาร" },
-    { "image": "", "title_en": "Plastics machines", "title_th": "เครื่องจักรพลาสติก" },
-    { "image": "", "title_en": "Textile machines", "title_th": "เครื่องจักรสิ่งทอ" }
+    {
+      "image": "",
+      "title_en": "Packaging machines, from lid placing to in-line filling, sealing and labeling",
+      "title_th": "เครื่องจักรบรรจุภัณฑ์ ตั้งแต่เครื่องปิดฝาไปจนถึงเครื่องบรรจุ ซีล และติดฉลากแบบ in-line"
+    },
+    {
+      "image": "",
+      "title_en": "Food processing machines",
+      "title_th": "เครื่องจักรแปรรูปอาหาร"
+    },
+    {
+      "image": "",
+      "title_en": "Plastics machines",
+      "title_th": "เครื่องจักรพลาสติก"
+    },
+    {
+      "image": "",
+      "title_en": "Textile machines",
+      "title_th": "เครื่องจักรสิ่งทอ"
+    }
   ],
   "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/v412_nb_series_hmi_datasheet_en.pdf",
   "model_prefixes": "NB3Q-, NB5Q-, NB7W-, NB10W-",
   "sources": [
-    { "label": "NB Series Programmable Terminal datasheet (V412-E1-12)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/v412_nb_series_hmi_datasheet_en.pdf" },
-    { "label": "NB series/NB-S series Data Sheet (V439I-E3-04, 2021)", "url": "https://assets.omron.com/m/49748108769ab09b/original/NB-Series-Data-Sheet.pdf" }
+    {
+      "label": "NB Series Programmable Terminal datasheet (V412-E1-12)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/v412_nb_series_hmi_datasheet_en.pdf"
+    },
+    {
+      "label": "NB series/NB-S series Data Sheet (V439I-E3-04, 2021)",
+      "url": "https://assets.omron.com/m/49748108769ab09b/original/NB-Series-Data-Sheet.pdf"
+    }
   ],
   "is_new": false,
   "is_legacy": false,
   "_report": {
     "status": "partial",
     "source_files": [
-      { "file": "v412_nb_series_hmi_datasheet_en.pdf", "revision": "V412-E1-12, CSM_11_5 0121(1211)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/v412_nb_series_hmi_datasheet_en.pdf", "pages_used": "p.1-3 features; p.4 remote access; p.5 screen creation; p.6 applications, alarms, trending, security; p.7 connectivity, system configuration; p.8 ordering, options, NB-Designer versions; p.9 HMI/functionality specs; p.10 general specs; p.11 dimensions, panel cutout, related manuals; p.12-13 connectable devices" },
-      { "file": "NB-Series-Data-Sheet.pdf", "revision": "V439I-E3-04 (2021)", "url": "https://assets.omron.com/m/49748108769ab09b/original/NB-Series-Data-Sheet.pdf", "pages_used": "p.1 system configuration notes (NB7W-TW10B/TW11B ports); p.2 ordering incl. NB-S series, NB-Designer 1.40 for NB7W-TW1□B; p.3 touch panel, NB-Simple functionality; p.4 general specs (NB7W-TW11B 6 W, standards for TW10B/TW11B); p.5 related manuals (V122 NB-S Series User's Manual)" }
+      {
+        "file": "v412_nb_series_hmi_datasheet_en.pdf",
+        "revision": "V412-E1-12, CSM_11_5 0121(1211)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/v412_nb_series_hmi_datasheet_en.pdf",
+        "pages_used": "p.1-3 features; p.4 remote access; p.5 screen creation; p.6 applications, alarms, trending, security; p.7 connectivity, system configuration; p.8 ordering, options, NB-Designer versions; p.9 HMI/functionality specs; p.10 general specs; p.11 dimensions, panel cutout, related manuals; p.12-13 connectable devices"
+      },
+      {
+        "file": "NB-Series-Data-Sheet.pdf",
+        "revision": "V439I-E3-04 (2021)",
+        "url": "https://assets.omron.com/m/49748108769ab09b/original/NB-Series-Data-Sheet.pdf",
+        "pages_used": "p.1 system configuration notes (NB7W-TW10B/TW11B ports); p.2 ordering incl. NB-S series, NB-Designer 1.40 for NB7W-TW1□B; p.3 touch panel, NB-Simple functionality; p.4 general specs (NB7W-TW11B 6 W, standards for TW10B/TW11B); p.5 related manuals (V122 NB-S Series User's Manual)"
+      }
     ],
     "empty_fields": [
       "highlights[].image",
@@ -176,25 +348,79 @@
       "NB Series Setup Manual V107 / NB-Designer Operation Manual V106 not read"
     ],
     "inferred": [
-      { "field": "tagline / tagline_th", "text": "Whole tagline", "why": "Built from V412 p.7 'The feature-rich, economic programmable terminal' and screen size range p.3." },
-      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from V412 p.3-13 and V439I p.1-2." },
-      { "field": "highlights", "text": "Three highlight texts", "why": "Paraphrased from V412 p.4-7 and p.12-13." },
-      { "field": "spec_groups 'Model suffix'", "text": "TW00B: serial only; TW01B: serial, USB Host and Ethernet", "why": "Derived by editor from V412 p.8 ordering specs and p.7 note *1." },
-      { "field": "spec_groups 'Serial (COM2)'", "text": "NB5Q/NB7W/NB10W: RS-232C ...", "why": "V412 p.9 table columns interleaved in text extraction; paired by order with V412 p.7 note *2 (NB3Q has COM1 only)." },
-      { "field": "spec_groups 'Power consumption' / 'Weight'", "text": "Per-model values", "why": "V412 p.9-10 values listed left to right in the column order TW00B/TW01B per size; paired by position." },
-      { "field": "spec_groups grouping and labels; symbols × and °C", "text": "Group titles; symbols", "why": "Grouping chosen by editor; pdftotext dropped × and ° symbols, restored by editor. '2 KV' written as '2 kV'." },
-      { "field": "applications_en / application_items", "text": "Four application lines", "why": "Shortened from V412 p.6 'packaging, food, plastics and textiles ... lid placing ... in-line filling or sealing/labeling'." },
-      { "field": "website_category", "text": "HMI / Programmable Terminal", "why": "Suggested by editor; series already exists in DB, keep its current category." }
+      {
+        "field": "tagline / tagline_th",
+        "text": "Whole tagline",
+        "why": "Built from V412 p.7 'The feature-rich, economic programmable terminal' and screen size range p.3."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from V412 p.3-13 and V439I p.1-2."
+      },
+      {
+        "field": "highlights",
+        "text": "Three highlight texts",
+        "why": "Paraphrased from V412 p.4-7 and p.12-13."
+      },
+      {
+        "field": "spec_groups 'Model suffix'",
+        "text": "TW00B: serial only; TW01B: serial, USB Host and Ethernet",
+        "why": "Derived by editor from V412 p.8 ordering specs and p.7 note *1."
+      },
+      {
+        "field": "spec_groups 'Serial (COM2)'",
+        "text": "NB5Q/NB7W/NB10W: RS-232C ...",
+        "why": "V412 p.9 table columns interleaved in text extraction; paired by order with V412 p.7 note *2 (NB3Q has COM1 only)."
+      },
+      {
+        "field": "spec_groups 'Power consumption' / 'Weight'",
+        "text": "Per-model values",
+        "why": "V412 p.9-10 values listed left to right in the column order TW00B/TW01B per size; paired by position."
+      },
+      {
+        "field": "spec_groups grouping and labels; symbols × and °C",
+        "text": "Group titles; symbols",
+        "why": "Grouping chosen by editor; pdftotext dropped × and ° symbols, restored by editor. '2 KV' written as '2 kV'."
+      },
+      {
+        "field": "applications_en / application_items",
+        "text": "Four application lines",
+        "why": "Shortened from V412 p.6 'packaging, food, plastics and textiles ... lid placing ... in-line filling or sealing/labeling'."
+      },
+      {
+        "field": "website_category",
+        "text": "HMI / Programmable Terminal",
+        "why": "Suggested by editor; series already exists in DB, keep its current category."
+      }
     ],
     "conflicts": [
-      { "item": "Screen size range", "detail": "V412 p.3 says 'from 3.5 to 10.1 inch'; V412 p.7 and V439I p.1 say 'from 3 to 10 inches'. Used 3.5 to 10.1 inch (ordering table)." },
-      { "item": "Touch panel", "detail": "V412 p.9: 'Analog resistive membrane type, resolution 1024 × 1024, life: 1 million touch operations'. V439I p.3: 'resistive type, operation force 0.5 to 0.8 N, press endurance min. 1,000,000 times'. Used V412." },
-      { "item": "Ethernet on NB-S", "detail": "Ethernet row value 'TW01B models and NB7W-TW11B' from V439I p.1 note *1; V412 does not list NB7W-TW10B/TW11B." },
-      { "item": "-V1 versions", "detail": "Web search snippet of ia.omron.com lineup listed NB3Q-TW00B-V1 etc.; page returned 403 and no document read mentions -V1. Prefixes still match them if present." }
+      {
+        "item": "Screen size range",
+        "detail": "V412 p.3 says 'from 3.5 to 10.1 inch'; V412 p.7 and V439I p.1 say 'from 3 to 10 inches'. Used 3.5 to 10.1 inch (ordering table)."
+      },
+      {
+        "item": "Touch panel",
+        "detail": "V412 p.9: 'Analog resistive membrane type, resolution 1024 × 1024, life: 1 million touch operations'. V439I p.3: 'resistive type, operation force 0.5 to 0.8 N, press endurance min. 1,000,000 times'. Used V412."
+      },
+      {
+        "item": "Ethernet on NB-S",
+        "detail": "Ethernet row value 'TW01B models and NB7W-TW11B' from V439I p.1 note *1; V412 does not list NB7W-TW10B/TW11B."
+      },
+      {
+        "item": "-V1 versions",
+        "detail": "Web search snippet of ia.omron.com lineup listed NB3Q-TW00B-V1 etc.; page returned 403 and no document read mentions -V1. Prefixes still match them if present."
+      }
     ],
     "needs_manual_download": [
-      { "url": "https://www.fa.omron.co.jp/data_pdf/cat/nb_v467-e1_2_2.pdf", "reason": "403 Forbidden" },
-      { "url": "https://www.ia.omron.com/products/family/3894/lineup.html", "reason": "403 Forbidden (lineup / -V1 models / discontinuation status)" }
+      {
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/nb_v467-e1_2_2.pdf",
+        "reason": "403 Forbidden"
+      },
+      {
+        "url": "https://www.ia.omron.com/products/family/3894/lineup.html",
+        "reason": "403 Forbidden (lineup / -V1 models / discontinuation status)"
+      }
     ],
     "variants": {
       "included": "NB3Q-TW00B, NB3Q-TW01B, NB5Q-TW00B, NB5Q-TW01B, NB7W-TW00B, NB7W-TW01B, NB10W-TW01B (V412 p.8); NB-S series NB7W-TW10B, NB7W-TW11B (V439I p.2), also matched by prefix NB7W-.",
@@ -202,6 +428,302 @@
       "item_code_mapping": "None of the documents read map Omron item codes (NB3Q0002G, NB5Q0001F, NB7W0002B, NB100004M, NB150002F, NB3Q0701C ...) to model numbers. Item codes have no dash, so prefixes ending in '-' will not match products.item_no; only products.model can match.",
       "discontinued": "No discontinuation notice found in V412-E1-12 or V439I-E3-04."
     },
-    "website_category": "HMI > Programmable Terminal (keep existing DB category)"
+    "website_category": "HMI > Programmable Terminal (keep existing DB category)",
+    "review": [
+      {
+        "field": "comparison.models.usb_host",
+        "text": "Yes / No",
+        "why": "From ordering table: only TW01B models list 'USB Host, Ethernet'.",
+        "source": "v412 ordering page"
+      },
+      {
+        "field": "comparison.common Battery lifetime",
+        "text": "5 years",
+        "why": "Footnote: in-factory battery replacement only for NB10W.",
+        "source": "v412 p.10"
+      }
+    ],
+    "comparison_sources": [
+      {
+        "label": "NB Series Programmable Terminal datasheet (V412-E1-12)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/v412_nb_series_hmi_datasheet_en.pdf"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Display",
+        "label_th": "จอแสดงผล",
+        "value": "TFT LCD, 65,536 colors"
+      },
+      {
+        "label_en": "Backlight",
+        "label_th": "แบ็คไลท์",
+        "value": "LED, 50,000 hours at 25 °C"
+      },
+      {
+        "label_en": "Touch panel",
+        "label_th": "ทัชพาเนล",
+        "value": "Analog resistive membrane, 1024 × 1024, 1 million operations"
+      },
+      {
+        "label_en": "Internal memory",
+        "label_th": "หน่วยความจำภายใน",
+        "value": "128 MB (including system area)"
+      },
+      {
+        "label_en": "USB slave",
+        "label_th": "USB slave",
+        "value": "USB 2.0 full speed, Type-B, 5 m"
+      },
+      {
+        "label_en": "Line voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "20.4–27.6 VDC (24 VDC ±15%)"
+      },
+      {
+        "label_en": "Battery lifetime",
+        "label_th": "อายุแบตเตอรี่",
+        "value": "5 years at 25 °C"
+      },
+      {
+        "label_en": "Enclosure rating",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP65, front operation part"
+      },
+      {
+        "label_en": "Ambient operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "0–50 °C"
+      },
+      {
+        "label_en": "Ambient operating humidity",
+        "label_th": "ความชื้นใช้งาน",
+        "value": "10–90% RH (no condensation)"
+      },
+      {
+        "label_en": "Standards",
+        "label_th": "มาตรฐาน",
+        "value": "EC Directives, KC, cUL508"
+      }
+    ],
+    "columns": [
+      {
+        "key": "size",
+        "label_en": "Screen size",
+        "label_th": "ขนาดหน้าจอ",
+        "unit": "inch",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "res",
+        "label_en": "Resolution",
+        "label_th": "ความละเอียด",
+        "unit": "dots",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "usb_host",
+        "label_en": "USB host",
+        "label_th": "USB host",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "ethernet",
+        "label_en": "Ethernet",
+        "label_th": "Ethernet",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "dims",
+        "label_en": "Dimensions (H × W × D)",
+        "label_th": "ขนาด (สูง × กว้าง × ลึก)",
+        "unit": "mm",
+        "tab": "",
+        "align": "left",
+        "short_label_th": "ขนาด สxกxล (mm)"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight, max.",
+        "label_th": "น้ำหนักสูงสุด",
+        "unit": "g",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "power",
+        "label_en": "Power consumption",
+        "label_th": "การกินไฟ",
+        "unit": "W",
+        "tab": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "NB3Q-TW00B",
+        "specs": {
+          "size": "3.5",
+          "res": "320 × 240",
+          "usb_host": "No",
+          "ethernet": "No",
+          "dims": "103.8 × 129.8 × 52.8",
+          "weight": "300",
+          "power": "5"
+        }
+      },
+      {
+        "model_code": "NB3Q-TW01B",
+        "specs": {
+          "size": "3.5",
+          "res": "320 × 240",
+          "usb_host": "Yes",
+          "ethernet": "10/100BASE-T",
+          "dims": "103.8 × 129.8 × 52.8",
+          "weight": "305",
+          "power": "9"
+        }
+      },
+      {
+        "model_code": "NB5Q-TW00B",
+        "specs": {
+          "size": "5.6",
+          "res": "320 × 234",
+          "usb_host": "No",
+          "ethernet": "No",
+          "dims": "142 × 184 × 46",
+          "weight": "620",
+          "power": "6"
+        }
+      },
+      {
+        "model_code": "NB5Q-TW01B",
+        "specs": {
+          "size": "5.6",
+          "res": "320 × 234",
+          "usb_host": "Yes",
+          "ethernet": "10/100BASE-T",
+          "dims": "142 × 184 × 46",
+          "weight": "627",
+          "power": "10"
+        }
+      },
+      {
+        "model_code": "NB7W-TW00B",
+        "specs": {
+          "size": "7",
+          "res": "800 × 480",
+          "usb_host": "No",
+          "ethernet": "No",
+          "dims": "148 × 202 × 46",
+          "weight": "710",
+          "power": "7"
+        }
+      },
+      {
+        "model_code": "NB7W-TW01B",
+        "specs": {
+          "size": "7",
+          "res": "800 × 480",
+          "usb_host": "Yes",
+          "ethernet": "10/100BASE-T",
+          "dims": "148 × 202 × 46",
+          "weight": "715",
+          "power": "11"
+        }
+      },
+      {
+        "model_code": "NB10W-TW01B",
+        "specs": {
+          "size": "10.1",
+          "res": "800 × 480",
+          "usb_host": "Yes",
+          "ethernet": "10/100BASE-T",
+          "dims": "210.8 × 268.8 × 54.0",
+          "weight": "1,525",
+          "power": "14"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "XW2Z-200T",
+        "category_en": "PLC connecting cable",
+        "category_th": "สายต่อ PLC",
+        "description_en": "NB to PLC via RS-232C (CP/CJ/CS), 2 m",
+        "description_th": "NB ต่อ PLC ผ่าน RS-232C (CP/CJ/CS) ยาว 2 m"
+      },
+      {
+        "model_code": "XW2Z-500T",
+        "category_en": "PLC connecting cable",
+        "category_th": "สายต่อ PLC",
+        "description_en": "NB to PLC via RS-232C (CP/CJ/CS), 5 m",
+        "description_th": "NB ต่อ PLC ผ่าน RS-232C (CP/CJ/CS) ยาว 5 m"
+      },
+      {
+        "model_code": "NB-RSEXT-2M",
+        "category_en": "PLC connecting cable",
+        "category_th": "สายต่อ PLC",
+        "description_en": "NB to PLC via RS-422A/485, 2 m",
+        "description_th": "NB ต่อ PLC ผ่าน RS-422A/485 ยาว 2 m"
+      },
+      {
+        "model_code": "NB3Q-KBA04",
+        "category_en": "Display protective sheet",
+        "category_th": "แผ่นกันรอยหน้าจอ",
+        "description_en": "For NB3Q, 5 sheets",
+        "description_th": "สำหรับ NB3Q 5 แผ่น"
+      },
+      {
+        "model_code": "NB5Q-KBA04",
+        "category_en": "Display protective sheet",
+        "category_th": "แผ่นกันรอยหน้าจอ",
+        "description_en": "For NB5Q, 5 sheets",
+        "description_th": "สำหรับ NB5Q 5 แผ่น"
+      },
+      {
+        "model_code": "NB7W-KBA04",
+        "category_en": "Display protective sheet",
+        "category_th": "แผ่นกันรอยหน้าจอ",
+        "description_en": "For NB7W, 5 sheets",
+        "description_th": "สำหรับ NB7W 5 แผ่น"
+      },
+      {
+        "model_code": "NB10W-KBA04",
+        "category_en": "Display protective sheet",
+        "category_th": "แผ่นกันรอยหน้าจอ",
+        "description_en": "For NB10W, 5 sheets",
+        "description_th": "สำหรับ NB10W 5 แผ่น"
+      },
+      {
+        "model_code": "NB5Q-ATT01",
+        "category_en": "Attachment",
+        "category_th": "อุปกรณ์ติดตั้ง",
+        "description_en": "Mounting bracket for NT31/NT31C cutout to NB5Q",
+        "description_th": "ขายึดสำหรับใส่ NB5Q แทน NT31/NT31C"
+      },
+      {
+        "model_code": "FZ-MEM2G",
+        "category_en": "USB memory",
+        "category_th": "หน่วยความจำ USB",
+        "description_en": "2 GB",
+        "description_th": "2 GB"
+      },
+      {
+        "model_code": "FZ-MEM8G",
+        "category_en": "USB memory",
+        "category_th": "หน่วยความจำ USB",
+        "description_en": "8 GB",
+        "description_th": "8 GB"
+      }
+    ]
   }
 }

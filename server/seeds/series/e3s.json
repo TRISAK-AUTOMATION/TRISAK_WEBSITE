@@ -1,0 +1,461 @@
+{
+  "slug": "e3s",
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Housing",
+        "label_th": "ตัวเรือน",
+        "value": "Rectangular, horizontal or vertical type; PBT case"
+      },
+      {
+        "label_en": "Connection",
+        "label_th": "การต่อสาย",
+        "value": "Pre-wired or connector (connector types without self-diagnostic functions only)"
+      },
+      {
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "10–30 VDC, ripple 10% max."
+      },
+      {
+        "label_en": "Control output",
+        "label_th": "เอาต์พุตควบคุม",
+        "value": "Open collector, 30 VDC, 100 mA max. (residual voltage 1 V max.)"
+      },
+      {
+        "label_en": "Operation mode",
+        "label_th": "โหมดการทำงาน",
+        "value": "Light-ON/Dark-ON switchable"
+      },
+      {
+        "label_en": "Response time",
+        "label_th": "เวลาตอบสนอง",
+        "value": "0.5 ms max."
+      },
+      {
+        "label_en": "Sensitivity adjustment",
+        "label_th": "การปรับความไว",
+        "value": "Two-turn (endless) adjuster with indicator"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating: -25 to 55 °C; storage: -40 to 70 °C (no icing)"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP67 (IEC), NEMA 4X"
+      }
+    ],
+    "columns": [
+      {
+        "key": "method",
+        "label_en": "Sensing method",
+        "label_th": "วิธีตรวจจับ",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "output",
+        "label_en": "Output",
+        "label_th": "เอาต์พุต",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "distance",
+        "label_en": "Sensing distance",
+        "label_th": "ระยะตรวจจับ",
+        "unit": "",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "light",
+        "label_en": "Light source",
+        "label_th": "แหล่งกำเนิดแสง",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "diag",
+        "label_en": "Timer and self-diagnostic functions",
+        "label_th": "ไทเมอร์และฟังก์ชันวินิจฉัยตัวเอง",
+        "unit": "",
+        "tab": "",
+        "align": "left",
+        "short_label_en": "Timer / self-diagnosis",
+        "short_label_th": "ไทเมอร์/วินิจฉัยตัวเอง"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "E3S-AT11",
+        "base_model": "E3S-AT11",
+        "specs": {
+          "method": "Through-beam",
+          "output": "NPN",
+          "distance": "7 m",
+          "light": "Red, 700 nm",
+          "diag": "No"
+        }
+      },
+      {
+        "model_code": "E3S-AT31",
+        "base_model": "E3S-AT11",
+        "specs": {
+          "method": "Through-beam",
+          "output": "PNP",
+          "distance": "7 m",
+          "light": "Red, 700 nm",
+          "diag": "No"
+        }
+      },
+      {
+        "model_code": "E3S-AT21",
+        "base_model": "E3S-AT21",
+        "specs": {
+          "method": "Through-beam",
+          "output": "NPN",
+          "distance": "7 m",
+          "light": "Red, 700 nm",
+          "diag": "Yes"
+        }
+      },
+      {
+        "model_code": "E3S-AT41",
+        "base_model": "E3S-AT21",
+        "specs": {
+          "method": "Through-beam",
+          "output": "PNP",
+          "distance": "7 m",
+          "light": "Red, 700 nm",
+          "diag": "Yes"
+        }
+      },
+      {
+        "model_code": "E3S-AR11",
+        "base_model": "E3S-AR11",
+        "specs": {
+          "method": "Retro-reflective (polarized)",
+          "output": "NPN",
+          "distance": "0.1–2 m",
+          "light": "Red, 700 nm",
+          "diag": "No"
+        }
+      },
+      {
+        "model_code": "E3S-AR31",
+        "base_model": "E3S-AR11",
+        "specs": {
+          "method": "Retro-reflective (polarized)",
+          "output": "PNP",
+          "distance": "0.1–2 m",
+          "light": "Red, 700 nm",
+          "diag": "No"
+        }
+      },
+      {
+        "model_code": "E3S-AR21",
+        "base_model": "E3S-AR21",
+        "specs": {
+          "method": "Retro-reflective (polarized)",
+          "output": "NPN",
+          "distance": "0.1–2 m",
+          "light": "Red, 700 nm",
+          "diag": "Yes"
+        }
+      },
+      {
+        "model_code": "E3S-AR41",
+        "base_model": "E3S-AR21",
+        "specs": {
+          "method": "Retro-reflective (polarized)",
+          "output": "PNP",
+          "distance": "0.1–2 m",
+          "light": "Red, 700 nm",
+          "diag": "Yes"
+        }
+      },
+      {
+        "model_code": "E3S-AD13",
+        "base_model": "E3S-AD13",
+        "specs": {
+          "method": "Diffuse-reflective",
+          "output": "NPN",
+          "distance": "10 cm",
+          "light": "Infrared, 880 nm",
+          "diag": "No"
+        }
+      },
+      {
+        "model_code": "E3S-AD33",
+        "base_model": "E3S-AD13",
+        "specs": {
+          "method": "Diffuse-reflective",
+          "output": "PNP",
+          "distance": "10 cm",
+          "light": "Infrared, 880 nm",
+          "diag": "No"
+        }
+      },
+      {
+        "model_code": "E3S-AD23",
+        "base_model": "E3S-AD23",
+        "specs": {
+          "method": "Diffuse-reflective",
+          "output": "NPN",
+          "distance": "10 cm",
+          "light": "Infrared, 880 nm",
+          "diag": "Yes"
+        }
+      },
+      {
+        "model_code": "E3S-AD43",
+        "base_model": "E3S-AD23",
+        "specs": {
+          "method": "Diffuse-reflective",
+          "output": "PNP",
+          "distance": "10 cm",
+          "light": "Infrared, 880 nm",
+          "diag": "Yes"
+        }
+      },
+      {
+        "model_code": "E3S-AD11",
+        "base_model": "E3S-AD11",
+        "specs": {
+          "method": "Diffuse-reflective",
+          "output": "NPN",
+          "distance": "20 cm",
+          "light": "Red, 700 nm",
+          "diag": "No"
+        }
+      },
+      {
+        "model_code": "E3S-AD31",
+        "base_model": "E3S-AD11",
+        "specs": {
+          "method": "Diffuse-reflective",
+          "output": "PNP",
+          "distance": "20 cm",
+          "light": "Red, 700 nm",
+          "diag": "No"
+        }
+      },
+      {
+        "model_code": "E3S-AD21",
+        "base_model": "E3S-AD21",
+        "specs": {
+          "method": "Diffuse-reflective",
+          "output": "NPN",
+          "distance": "20 cm",
+          "light": "Red, 700 nm",
+          "diag": "Yes"
+        }
+      },
+      {
+        "model_code": "E3S-AD41",
+        "base_model": "E3S-AD21",
+        "specs": {
+          "method": "Diffuse-reflective",
+          "output": "PNP",
+          "distance": "20 cm",
+          "light": "Red, 700 nm",
+          "diag": "Yes"
+        }
+      },
+      {
+        "model_code": "E3S-AD12",
+        "base_model": "E3S-AD12",
+        "specs": {
+          "method": "Diffuse-reflective",
+          "output": "NPN",
+          "distance": "70 cm",
+          "light": "Infrared, 880 nm",
+          "diag": "No"
+        }
+      },
+      {
+        "model_code": "E3S-AD32",
+        "base_model": "E3S-AD12",
+        "specs": {
+          "method": "Diffuse-reflective",
+          "output": "PNP",
+          "distance": "70 cm",
+          "light": "Infrared, 880 nm",
+          "diag": "No"
+        }
+      },
+      {
+        "model_code": "E3S-AD22",
+        "base_model": "E3S-AD22",
+        "specs": {
+          "method": "Diffuse-reflective",
+          "output": "NPN",
+          "distance": "70 cm",
+          "light": "Infrared, 880 nm",
+          "diag": "Yes"
+        }
+      },
+      {
+        "model_code": "E3S-AD42",
+        "base_model": "E3S-AD22",
+        "specs": {
+          "method": "Diffuse-reflective",
+          "output": "PNP",
+          "distance": "70 cm",
+          "light": "Infrared, 880 nm",
+          "diag": "Yes"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "E39-S46",
+        "category_en": "Slit",
+        "category_th": "สลิต",
+        "description_en": "Slits for through-beam models (2, 1 and 0.5 mm)",
+        "description_th": "สลิตสำหรับรุ่น through-beam (2, 1 และ 0.5 mm)"
+      },
+      {
+        "model_code": "E39-L59",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket",
+        "description_th": "ขายึด"
+      },
+      {
+        "model_code": "E39-L81",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket for vertical sensor",
+        "description_th": "ขายึดสำหรับรุ่นแนวตั้ง"
+      },
+      {
+        "model_code": "E39-E6",
+        "category_en": "Filter",
+        "category_th": "ฟิลเตอร์",
+        "description_en": "Mutual interference prevention filter for through-beam",
+        "description_th": "ฟิลเตอร์ป้องกันการรบกวนกันสำหรับ through-beam"
+      },
+      {
+        "model_code": "E39-R5",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Reflector for optical axis adjustment (through-beam)",
+        "description_th": "แผ่นสะท้อนสำหรับปรับแนวแกนแสง (through-beam)"
+      },
+      {
+        "model_code": "E39-R4",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Reflector",
+        "description_th": "แผ่นสะท้อนแสง"
+      },
+      {
+        "model_code": "E39-R3",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Mini-reflector",
+        "description_th": "แผ่นสะท้อนขนาดเล็ก"
+      },
+      {
+        "model_code": "XS2F-D421-DC0-A",
+        "category_en": "Connector cable",
+        "category_th": "สายคอนเนคเตอร์",
+        "description_en": "Standard, straight, 3-conductor, 2 m",
+        "description_th": "มาตรฐาน หัวตรง 3 สาย ยาว 2 m"
+      },
+      {
+        "model_code": "XS2F-D421-GC0-A",
+        "category_en": "Connector cable",
+        "category_th": "สายคอนเนคเตอร์",
+        "description_en": "Standard, straight, 3-conductor, 5 m",
+        "description_th": "มาตรฐาน หัวตรง 3 สาย ยาว 5 m"
+      },
+      {
+        "model_code": "XS2F-D422-DC0-A",
+        "category_en": "Connector cable",
+        "category_th": "สายคอนเนคเตอร์",
+        "description_en": "Standard, L-shape, 3-conductor, 2 m",
+        "description_th": "มาตรฐาน หัวงอ 3 สาย ยาว 2 m"
+      },
+      {
+        "model_code": "XS2F-D422-GC0-A",
+        "category_en": "Connector cable",
+        "category_th": "สายคอนเนคเตอร์",
+        "description_en": "Standard, L-shape, 3-conductor, 5 m",
+        "description_th": "มาตรฐาน หัวงอ 3 สาย ยาว 5 m"
+      },
+      {
+        "model_code": "XS2F-D421-D80-R",
+        "category_en": "Connector cable",
+        "category_th": "สายคอนเนคเตอร์",
+        "description_en": "Robot (vibration-proof), straight, 4-conductor, 2 m",
+        "description_th": "สายทนการเคลื่อนไหว หัวตรง 4 สาย ยาว 2 m"
+      },
+      {
+        "model_code": "XS2F-D421-G80-R",
+        "category_en": "Connector cable",
+        "category_th": "สายคอนเนคเตอร์",
+        "description_en": "Robot (vibration-proof), straight, 4-conductor, 5 m",
+        "description_th": "สายทนการเคลื่อนไหว หัวตรง 4 สาย ยาว 5 m"
+      },
+      {
+        "model_code": "XS2F-D422-D80-R",
+        "category_en": "Connector cable",
+        "category_th": "สายคอนเนคเตอร์",
+        "description_en": "Robot (vibration-proof), L-shape, 2 m",
+        "description_th": "สายทนการเคลื่อนไหว หัวงอ ยาว 2 m"
+      },
+      {
+        "model_code": "XS2F-D422-G80-R",
+        "category_en": "Connector cable",
+        "category_th": "สายคอนเนคเตอร์",
+        "description_en": "Robot (vibration-proof), L-shape, 5 m",
+        "description_th": "สายทนการเคลื่อนไหว หัวงอ ยาว 5 m"
+      }
+    ]
+  },
+  "_report": {
+    "comparison_sources": [
+      {
+        "label": "E3S-A Built-in Amplifier Photoelectric Sensor datasheet (Omron Europe, e220)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/e220_e3s-a_built-in_amplifier_photoelectric_sensor_datasheet_en.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "comparison.models",
+        "text": "20 rows (10 types × NPN/PNP)",
+        "why": "Comparison covers E3S-A only. model_code = horizontal pre-wired code; vertical (…6@/7@/8@/9@) and connector (…6/…7/…8) variants collapse into one row (see common Housing/Connection). E3S-CL (distance-settable, metal case, separate datasheet with different spec items) left out of the table.",
+        "source": "e220 datasheet p.A-231–A-233; E3S-CL datasheet CSM_E3S-CL_DS_E_4_2"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models[].distance (diffuse 10 / 20 / 70 cm)",
+        "text": "10 cm / 20 cm / 70 cm",
+        "why": "Nominal distance from the ordering table; ratings table gives rated ranges (e.g. 0.1–10 cm, 0.1–20 cm, 0–70 cm) but its columns are scrambled in pdftotext, so per-model current consumption, standard sensing object and hysteresis were not put in the table.",
+        "source": "e220 datasheet p.A-234"
+      },
+      {
+        "field": "comparison.models[].light",
+        "text": "10 cm and 70 cm: Infrared, 880 nm; others: Red, 700 nm",
+        "why": "Taken from the specifications table header rows ('880 nm (infrared) / 700 nm (red) / 880 nm (infrared)') matched to the ordering table note 'light source: infrared'.",
+        "source": "e220 datasheet p.A-231, A-233"
+      },
+      {
+        "field": "comparison.models[].base_model",
+        "text": "E3S-AT11/31",
+        "why": "NPN/PNP pairs grouped by base_model written as 'NPN code/PNP suffix'.",
+        "source": "e220 datasheet p.A-231"
+      }
+    ]
+  }
+}

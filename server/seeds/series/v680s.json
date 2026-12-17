@@ -276,6 +276,412 @@
   ],
   "is_new": false,
   "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Frequency / standard",
+        "label_th": "ความถี่ / มาตรฐาน",
+        "value": "13.56 MHz, ISO/IEC 18000-3 (ISO 15693)"
+      },
+      {
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "24 VDC (-15% to +10%)"
+      },
+      {
+        "label_en": "Current consumption",
+        "label_th": "กระแสสิ้นเปลือง",
+        "value": "0.2 A max."
+      },
+      {
+        "label_en": "Host interface",
+        "label_th": "อินเทอร์เฟซโฮสต์",
+        "value": "Ethernet 10BASE-T/100BASE-TX"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating: -10 to 55 °C; storage: -25 to 70 °C (no icing)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "Operating and storage: 25% to 85% (no condensation)"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "20 MΩ min. (at 500 VDC) between cable terminals and case"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันไฟฟ้า",
+        "value": "1,000 VAC, 50/60 Hz for 1 min between cable terminals and case"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "10 to 500 Hz, 1.5 mm double amplitude, 100 m/s², 10 sweeps in 3 axes, 11 min each"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "500 m/s², 3 times each in 6 directions (18 times)"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP67 (IEC 60529:2001); oil resistance equivalent to IP67F (JIS C 0920:2003, Appendix 1)"
+      },
+      {
+        "label_en": "Materials",
+        "label_th": "วัสดุ",
+        "value": "Case: PBT resin; filling: urethane resin"
+      }
+    ],
+    "columns": [
+      {
+        "key": "size",
+        "label_en": "Dimensions (W × H × D)",
+        "label_th": "ขนาด (กว้าง × สูง × ลึก)",
+        "unit": "mm",
+        "tab": "",
+        "align": "left",
+        "short_label_th": "ขนาด กxสxล (mm)"
+      },
+      {
+        "key": "network",
+        "label_en": "Network",
+        "label_th": "เครือข่าย",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "mass",
+        "label_en": "Mass, approx.",
+        "label_th": "น้ำหนักโดยประมาณ",
+        "unit": "g",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "cable",
+        "label_en": "Host / power connection",
+        "label_th": "การต่อโฮสต์ / ไฟเลี้ยง",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "mounting",
+        "label_en": "Installation",
+        "label_th": "การติดตั้ง",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "V680S-HMD63-EIP",
+        "base_model": "V680S-HMD63",
+        "specs": {
+          "size": "50 × 50 × 30",
+          "network": "EtherNet/IP",
+          "mass": "240",
+          "cable": "Attached 0.5 m cable with two M12 connectors (not removable)",
+          "mounting": "Two M4 screws"
+        }
+      },
+      {
+        "model_code": "V680S-HMD63-PNT",
+        "base_model": "V680S-HMD63",
+        "specs": {
+          "size": "50 × 50 × 30",
+          "network": "PROFINET",
+          "mass": "240",
+          "cable": "Attached 0.5 m cable with two M12 connectors (not removable)",
+          "mounting": "Two M4 screws"
+        }
+      },
+      {
+        "model_code": "V680S-HMD63-ETN",
+        "base_model": "V680S-HMD63",
+        "specs": {
+          "size": "50 × 50 × 30",
+          "network": "Modbus TCP",
+          "mass": "120",
+          "cable": "Special connector (V680S-A4@/A5@ cables)",
+          "mounting": "Two M4 screws"
+        }
+      },
+      {
+        "model_code": "V680S-HMD64-EIP",
+        "base_model": "V680S-HMD64",
+        "specs": {
+          "size": "75 × 75 × 40",
+          "network": "EtherNet/IP",
+          "mass": "390",
+          "cable": "Attached 0.5 m cable with two M12 connectors (not removable)",
+          "mounting": "Four M4 screws"
+        }
+      },
+      {
+        "model_code": "V680S-HMD64-PNT",
+        "base_model": "V680S-HMD64",
+        "specs": {
+          "size": "75 × 75 × 40",
+          "network": "PROFINET",
+          "mass": "390",
+          "cable": "Attached 0.5 m cable with two M12 connectors (not removable)",
+          "mounting": "Four M4 screws"
+        }
+      },
+      {
+        "model_code": "V680S-HMD64-ETN",
+        "base_model": "V680S-HMD64",
+        "specs": {
+          "size": "75 × 75 × 40",
+          "network": "Modbus TCP",
+          "mass": "270",
+          "cable": "Special connector (V680S-A4@/A5@ cables)",
+          "mounting": "Four M4 screws"
+        }
+      },
+      {
+        "model_code": "V680S-HMD66-EIP",
+        "base_model": "V680S-HMD66",
+        "specs": {
+          "size": "120 × 120 × 40",
+          "network": "EtherNet/IP",
+          "mass": "760",
+          "cable": "Attached 0.5 m cable with two M12 connectors (not removable)",
+          "mounting": "Four M4 screws"
+        }
+      },
+      {
+        "model_code": "V680S-HMD66-PNT",
+        "base_model": "V680S-HMD66",
+        "specs": {
+          "size": "120 × 120 × 40",
+          "network": "PROFINET",
+          "mass": "760",
+          "cable": "Attached 0.5 m cable with two M12 connectors (not removable)",
+          "mounting": "Four M4 screws"
+        }
+      },
+      {
+        "model_code": "V680S-HMD66-ETN",
+        "base_model": "V680S-HMD66",
+        "specs": {
+          "size": "120 × 120 × 40",
+          "network": "Modbus TCP",
+          "mass": "640",
+          "cable": "Special connector (V680S-A4@/A5@ cables)",
+          "mounting": "Four M4 screws"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "V680S-D2KF67M",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "2-kbyte RF tag, for flush mounting on metallic surface",
+        "description_th": "RF Tag 2-kbyte ติดราบบนผิวโลหะ"
+      },
+      {
+        "model_code": "V680S-D2KF67",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "2-kbyte RF tag, for flush mounting on non-metallic surface",
+        "description_th": "RF Tag 2-kbyte ติดราบบนผิวอโลหะ"
+      },
+      {
+        "model_code": "V680S-D2KF68M",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "2-kbyte RF tag, for flush mounting on metallic surface",
+        "description_th": "RF Tag 2-kbyte ติดราบบนผิวโลหะ"
+      },
+      {
+        "model_code": "V680S-D2KF68",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "2-kbyte RF tag, for flush mounting on non-metallic surface",
+        "description_th": "RF Tag 2-kbyte ติดราบบนผิวอโลหะ"
+      },
+      {
+        "model_code": "V680S-D8KF67M",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "8-kbyte RF tag, for flush mounting on metallic surface (Reader/Writer version 2.00 or higher)",
+        "description_th": "RF Tag 8-kbyte ติดราบบนผิวโลหะ (ใช้กับ Reader/Writer เวอร์ชัน 2.00 ขึ้นไป)"
+      },
+      {
+        "model_code": "V680S-D8KF67",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "8-kbyte RF tag, for flush mounting on non-metallic surface (Reader/Writer version 2.00 or higher)",
+        "description_th": "RF Tag 8-kbyte ติดราบบนผิวอโลหะ (ใช้กับ Reader/Writer เวอร์ชัน 2.00 ขึ้นไป)"
+      },
+      {
+        "model_code": "V680S-D8KF68M",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "8-kbyte RF tag, for flush mounting on metallic surface (Reader/Writer version 2.00 or higher)",
+        "description_th": "RF Tag 8-kbyte ติดราบบนผิวโลหะ (ใช้กับ Reader/Writer เวอร์ชัน 2.00 ขึ้นไป)"
+      },
+      {
+        "model_code": "V680S-D8KF68",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "8-kbyte RF tag, for flush mounting on non-metallic surface (Reader/Writer version 2.00 or higher)",
+        "description_th": "RF Tag 8-kbyte ติดราบบนผิวอโลหะ (ใช้กับ Reader/Writer เวอร์ชัน 2.00 ขึ้นไป)"
+      },
+      {
+        "model_code": "V680-D1KP54T",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "1-kbyte, 20 dia. × 2.7 mm RF tag, for flush mounting on non-metallic surface",
+        "description_th": "RF Tag 1-kbyte, 20 dia. × 2.7 mm ติดราบบนผิวอโลหะ"
+      },
+      {
+        "model_code": "V680-D1KP66MT",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "1-kbyte RF tag, for flush mounting on metallic surface",
+        "description_th": "RF Tag 1-kbyte ติดราบบนผิวโลหะ"
+      },
+      {
+        "model_code": "V680-D1KP66T",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "1-kbyte RF tag, for flush mounting on non-metallic surface",
+        "description_th": "RF Tag 1-kbyte ติดราบบนผิวอโลหะ"
+      },
+      {
+        "model_code": "V680-D1KP66T-SP",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "1-kbyte, 95 × 36.5 × 6.5 mm RF tag, for flush mounting on non-metallic surface",
+        "description_th": "RF Tag 1-kbyte, 95 × 36.5 × 6.5 mm ติดราบบนผิวอโลหะ"
+      },
+      {
+        "model_code": "V680-D1KP58HTN",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "1-kbyte, 80 dia. × 10 mm RF tag, for mounting with special attachment",
+        "description_th": "RF Tag 1-kbyte, 80 dia. × 10 mm ติดตั้งด้วยตัวยึดเฉพาะ"
+      },
+      {
+        "model_code": "V600-A86",
+        "category_en": "Tag attachment",
+        "category_th": "ตัวยึด Tag",
+        "description_en": "Attachment for V680-D1KP66T",
+        "description_th": "ตัวยึดสำหรับ V680-D1KP66T"
+      },
+      {
+        "model_code": "V680-A80",
+        "category_en": "Tag attachment",
+        "category_th": "ตัวยึด Tag",
+        "description_en": "Attachment for V680-D1KP58HTN",
+        "description_th": "ตัวยึดสำหรับ V680-D1KP58HTN"
+      },
+      {
+        "model_code": "V700-A80",
+        "category_en": "Tag attachment",
+        "category_th": "ตัวยึด Tag",
+        "description_en": "Attachment for V680-D1KP54T",
+        "description_th": "ตัวยึดสำหรับ V680-D1KP54T"
+      },
+      {
+        "model_code": "V680S-A63",
+        "category_en": "Connector cover",
+        "category_th": "ฝาครอบคอนเนกเตอร์",
+        "description_en": "Standard type, POM, four fixing screws, for V680S-HMD63-ETN",
+        "description_th": "แบบมาตรฐาน POM ยึดสกรู 4 จุด สำหรับ V680S-HMD63-ETN"
+      },
+      {
+        "model_code": "V680S-A64",
+        "category_en": "Connector cover",
+        "category_th": "ฝาครอบคอนเนกเตอร์",
+        "description_en": "Standard type, POM, four fixing screws, for V680S-HMD64-ETN",
+        "description_th": "แบบมาตรฐาน POM ยึดสกรู 4 จุด สำหรับ V680S-HMD64-ETN"
+      },
+      {
+        "model_code": "V680S-A66",
+        "category_en": "Connector cover",
+        "category_th": "ฝาครอบคอนเนกเตอร์",
+        "description_en": "Standard type, POM, four fixing screws, for V680S-HMD66-ETN",
+        "description_th": "แบบมาตรฐาน POM ยึดสกรู 4 จุด สำหรับ V680S-HMD66-ETN"
+      },
+      {
+        "model_code": "V680S-A63-S",
+        "category_en": "Connector cover",
+        "category_th": "ฝาครอบคอนเนกเตอร์",
+        "description_en": "Slim type, PBT, two fixing screws, for V680S-HMD63-ETN",
+        "description_th": "แบบบาง PBT ยึดสกรู 2 จุด สำหรับ V680S-HMD63-ETN"
+      },
+      {
+        "model_code": "V680S-A64-S",
+        "category_en": "Connector cover",
+        "category_th": "ฝาครอบคอนเนกเตอร์",
+        "description_en": "Slim type, PBT, two fixing screws, for V680S-HMD64-ETN",
+        "description_th": "แบบบาง PBT ยึดสกรู 2 จุด สำหรับ V680S-HMD64-ETN"
+      },
+      {
+        "model_code": "V680S-A41",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Modbus TCP cable, special connector to RJ45, 2 / 5 / 10 m",
+        "description_th": "สาย Modbus TCP คอนเนกเตอร์เฉพาะ–RJ45 ยาว 2 / 5 / 10 m"
+      },
+      {
+        "model_code": "V680S-A51",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Modbus TCP flexible cable, special connector to RJ45, 2 / 5 / 10 m",
+        "description_th": "สาย Modbus TCP แบบอ่อน คอนเนกเตอร์เฉพาะ–RJ45 ยาว 2 / 5 / 10 m"
+      },
+      {
+        "model_code": "V680S-A42",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Modbus TCP cable, special connector to loose wires, 2 / 5 / 10 m",
+        "description_th": "สาย Modbus TCP คอนเนกเตอร์เฉพาะ–ปลายเปลือย ยาว 2 / 5 / 10 m"
+      },
+      {
+        "model_code": "V680S-A40",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Modbus TCP extension cable, special connector on both ends, 10 / 20 / 50 m",
+        "description_th": "สายต่อขยาย Modbus TCP คอนเนกเตอร์เฉพาะทั้งสองด้าน ยาว 10 / 20 / 50 m"
+      },
+      {
+        "model_code": "V680S-A50",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Modbus TCP flexible extension cable, special connector on both ends, 2 / 10 / 20 m",
+        "description_th": "สายต่อขยาย Modbus TCP แบบอ่อน คอนเนกเตอร์เฉพาะทั้งสองด้าน ยาว 2 / 10 / 20 m"
+      },
+      {
+        "model_code": "XS5W-T421-@MC-K",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Recommended Ethernet cable for EtherNet/IP and PROFINET (M12 straight to RJ45), AWG22 2-pair",
+        "description_th": "สาย Ethernet แนะนำสำหรับ EtherNet/IP และ PROFINET (M12 ตรง–RJ45) AWG22 2 คู่"
+      },
+      {
+        "model_code": "XS5F-D42@-@80-F",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Recommended power cable for EtherNet/IP and PROFINET models, fire-retardant robot cable, straight / angled",
+        "description_th": "สายไฟเลี้ยงแนะนำสำหรับรุ่น EtherNet/IP และ PROFINET สายโรบอททนไฟ หัวตรง / หัวงอ"
+      }
+    ]
+  },
   "_report": {
     "status": "partial",
     "frequency": "\"V680S High Frequency RFID Reader/Writer ... 13.56 MHz\" and \"Conforms to ISO/IEC 18000-3 (15693) operating at 13.56 MHz\" in RFID Selection Guide p.5 => HF. Datasheet Q75I-E-06 p.1 and brochure p.1 state only 'Conforms to ISO/IEC 18000-3 (15693)' without a frequency value.",
@@ -338,6 +744,11 @@
         "field": "key_specs / spec_groups grouping and labels",
         "text": "Group titles Communication/Reader/writer/Environment/RF Tag",
         "why": "Grouping chosen by editor."
+      },
+      {
+        "field": "comparison",
+        "text": "Communication distance not compared",
+        "why": "Distance is given per reader/writer + tag combination, not per reader/writer."
       }
     ],
     "needs_manual_download": [
@@ -354,6 +765,42 @@
       "included": "Reader/writers V680S-HMD63/64/66-EIP, -PNT, -ETN; RF Tags V680S-D2KF67(M), V680S-D2KF68(M), V680S-D8KF67(M), V680S-D8KF68(M) (8K tags need reader/writer version 2.00 or higher); connector covers V680S-A63, -A64, -A66, -A63-S, -A64-S; Modbus TCP cables V680S-A40, -A41, -A42, -A50, -A51. All start with 'V680S-'.",
       "other_prefixes_used_in_system": "V680-series RF Tags V680-D1KP54T, V680-D1KP66T, V680-D1KP66MT, V680-D1KP66T-SP, V680-D1KP58HTN; attachments V600-A86, V680-A80, V700-A80; Ethernet cables XS5W-T421/T422-□MC-K; power cables XS5F-D421/D422-□80-F; switching hubs W4S1-03B/-05B/-05C. These are not caught by 'V680S-' (V680- items belong to the V680 series). Prefix not changed.",
       "discontinued": "None marked discontinued in downloaded documents."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "V680S Series RFID System Datasheet (Q75I-E-06), p.1-5",
+        "url": "https://assets.omron.com/m/7f2f4bfec5e3ea73/original/V680S-RFID-System-Datasheet.pdf"
+      },
+      {
+        "label": "RFID Selection Guide (frequency / standard)",
+        "url": "https://assets.omron.com/m/8ae6817ad97cee3/original/RFID-Selection-Guide.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.columns network",
+        "text": "EIP = EtherNet/IP, PNT = PROFINET, ETN = Modbus TCP",
+        "why": "Ratings table lists \"EtherNet/IP, PROFINET\" for both -EIP and -PNT; ordering table network column is scrambled in text extraction. Mapped by model suffix.",
+        "source": "V680S Series RFID System Datasheet (Q75I-E-06) p.1, 5"
+      },
+      {
+        "field": "comparison.columns cable",
+        "text": "EIP/PNT: attached 0.5 m cable; ETN: special connector",
+        "why": "Note under the EtherNet/IP-PROFINET table: \"0.5 m cable with two M12 connectors is attached\"; ETN connection taken from the Modbus TCP cable tables.",
+        "source": "V680S Series RFID System Datasheet (Q75I-E-06) p.3-5"
+      },
+      {
+        "field": "comparison.columns mass",
+        "text": "EIP/PNT 240 / 390 / 760 g; ETN 120 / 270 / 640 g",
+        "why": "Two separate rating tables; EIP/PNT mass likely includes the attached cable (not stated).",
+        "source": "V680S Series RFID System Datasheet (Q75I-E-06) p.5"
+      },
+      {
+        "field": "comparison.accessories XS5W / XS5F",
+        "text": "XS5W-T421-@MC-K, XS5F-D42@-@80-F",
+        "why": "Listed as cable families (several lengths / straight or angled); per-length codes are in the datasheet.",
+        "source": "V680S Series RFID System Datasheet (Q75I-E-06) p.3"
+      }
+    ]
   }
 }

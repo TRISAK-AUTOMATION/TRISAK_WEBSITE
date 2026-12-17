@@ -70,5 +70,18 @@ Highlights ต้องอ่านแล้วสบายตา กวาด�
 | `55–2,000 mm` | Focus range | Depending on lens |
 | `4,000 /min` | Reading speed | Parts per minute |
 
+กฎเนื้อหาเพิ่มเติม
+- ห้ามใช้รหัสรุ่นหรือรหัสชิ้นส่วนเป็น `value` (เช่น `FH-UMLIC-08`, `FH-5552`) ให้ย้ายไปไว้ใน `note`
+- ห้ามมีวงเล็บใน `value` และห้ามตัดข้อความด้วย `…` ถ้าไม่พอดีกล่องให้แก้ที่ข้อมูล (หน้าเว็บไม่ซ่อนข้อความด้วย CSS)
+
+ตัวอย่าง FH-AI
+
+| value | label | note |
+|---|---|---|
+| `On-device AI` | AI function | Self-learning · AI + rule-based |
+| `Perpetual` | License | FH-UMLIC-08 · no subscription |
+| `Core i7` | Controller | FH-5552 Series |
+| `2, 4 or 8` | Connectable cameras | FH-5552 / -10 / -20 |
+
 ผิด: ใส่ทั้งประโยคใน `value` เช่น `2.3 MP (80 FPS) or 5 MP (40 FPS), global shutter` หรือเว้น label ว่าง
-`validate.mjs` ตรวจจำนวนข้อ ความยาว value/note และจำนวนคำของ label ให้อัตโนมัติ
+`validate.mjs` ตรวจจำนวนข้อ ความยาว value/note จำนวนคำของ label วงเล็บ รหัสชิ้นส่วน และ `…` ใน value ให้อัตโนมัติ

@@ -1,0 +1,16 @@
+{
+  "slug": "e32",
+  "_report": {
+    "comparison_skip": "Official E32 fiber unit datasheet not obtained: Fiber Sensor Selection Guide (files.omron.eu e418) is 16.6 MB (>10 MB); fa.omron.co.jp / ia.omron.com PDFs return 403. E3NX-FA datasheet sensing-distance tables are amplifier-specific and column-scrambled in pdftotext, so not used.",
+    "needs_manual_download": [
+      {
+        "label": "Fiber Sensor Selection Guide (e418), 16.6 MB",
+        "url": "https://files.omron.eu/downloads/latest/catalogue/en/e418_fiber_sensor_selection_selection_guide_en.pdf?v=5"
+      },
+      {
+        "label": "E32/E3NX-FA/E3NW catalog (403)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/e32_e3nx-fa_e3nw_e418-e1_20_5_csm1002396.pdf"
+      }
+    ]
+  }
+}

@@ -451,6 +451,317 @@
     "variants": {
       "included": "ZX2-LD50, ZX2-LD50L, ZX2-LD100, ZX2-LD100L, ZX2-LD50V sensor heads; ZX2-LDA11/LDA41 amplifiers; ZX2-CAL calculating unit; ZX2-SF11 communications interface unit; ZX2-XC1R/XC4R/XC9R/XC20R extension cables. All start with 'ZX2-'.",
       "other_prefixes_used_in_system": "E39-L178 (for ZX2-LD50/LD50L/LD50V) and E39-L179 (for ZX2-LD100/LD100L) mounting brackets. Not caught by 'ZX2-'. Prefix not changed."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "ZX2 datasheet CSM_ZX2_DS_E_6_7",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/zx2_-_smart_sensors_laser_sensors_cmos_type_datasheet_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models ZX2-LD50/LD50L/LD100/LD100L",
+        "text": "discontinued",
+        "why": "Discontinuation notice (Dec 1, 2026): these four heads discontinued, last order end of March 2028; LD50V not mentioned.",
+        "source": "20261030_zx2-ld_laser_displacement_sensor_discontinuation_notice_en.pdf (existing _report)"
+      },
+      {
+        "field": "comparison.models size",
+        "text": "ø60 / 60 × 2,600 …",
+        "why": "Datasheet gives beam size as 'Approx. 60 µm dia.' and 'Approx. 60 µm × 2.6 mm'; mm part converted to µm to keep one unit.",
+        "source": "zx2_-_smart_sensors_laser_sensors_cmos_type_datasheet_en.pdf p.5"
+      },
+      {
+        "field": "comparison.models",
+        "text": "cable variant 0.5M",
+        "why": "Ordering codes end with '0.5M' (cable length); collapsed.",
+        "source": "zx2_-_smart_sensors_laser_sensors_cmos_type_datasheet_en.pdf p.2"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Light source",
+        "label_th": "แหล่งกำเนิดแสง",
+        "value": "Visible semiconductor laser, 660 nm"
+      },
+      {
+        "label_en": "Laser class",
+        "label_th": "คลาสเลเซอร์",
+        "value": "Class 1 (JIS, IEC/EN, FDA, GB/T)"
+      },
+      {
+        "label_en": "Ambient illuminance",
+        "label_th": "ความสว่างแวดล้อม",
+        "value": "Incandescent lamp: 10,000 lx max. (receiving side)"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating: 0–50 °C; storage: -15–70 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "Operating and storage: 35–85% (no condensation)"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันไฟฟ้า",
+        "value": "1,000 VAC 50/60 Hz for 1 min"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "Destruction: 10–150 Hz, 0.7 mm double amplitude, 80 min each in X, Y and Z"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "Destruction: 300 m/s², 3 times each in 6 directions"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP67 (IEC 60529)"
+      },
+      {
+        "label_en": "Connection method",
+        "label_th": "วิธีการต่อ",
+        "value": "Connector, robot cable 0.5 m"
+      },
+      {
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "value": "Approx. 160 g packed (sensor head approx. 75 g)"
+      },
+      {
+        "label_en": "Material",
+        "label_th": "วัสดุ",
+        "value": "Case and cover: PBT; optical window: glass; internal thread: brass; cable: PVC"
+      }
+    ],
+    "columns": [
+      {
+        "key": "sys",
+        "label_en": "Optical system",
+        "label_th": "ระบบออปติก",
+        "unit": "",
+        "tab": "Optical",
+        "align": "left"
+      },
+      {
+        "key": "bt",
+        "label_en": "Beam shape",
+        "label_th": "รูปร่างลำแสง",
+        "unit": "",
+        "tab": "Optical",
+        "align": "left"
+      },
+      {
+        "key": "center",
+        "label_en": "Measurement center",
+        "label_th": "ระยะกึ่งกลางการวัด",
+        "unit": "mm",
+        "tab": "Optical",
+        "align": "right",
+        "short_label_th": "ระยะกึ่งกลางวัด (mm)"
+      },
+      {
+        "key": "range",
+        "label_en": "Measurement range",
+        "label_th": "ช่วงการวัด",
+        "unit": "mm",
+        "tab": "Optical",
+        "align": "right"
+      },
+      {
+        "key": "size",
+        "label_en": "Beam size",
+        "label_th": "ขนาดลำแสง",
+        "unit": "µm",
+        "tab": "Optical",
+        "align": "left"
+      },
+      {
+        "key": "res",
+        "label_en": "Resolution",
+        "label_th": "ความละเอียด",
+        "unit": "µm",
+        "tab": "Performance",
+        "align": "right"
+      },
+      {
+        "key": "lin",
+        "label_en": "Linearity",
+        "label_th": "ความเป็นเชิงเส้น",
+        "unit": "% F.S.",
+        "tab": "Performance",
+        "align": "left"
+      },
+      {
+        "key": "tc",
+        "label_en": "Temperature characteristic",
+        "label_th": "คุณลักษณะอุณหภูมิ",
+        "unit": "% F.S./°C",
+        "tab": "Performance",
+        "align": "right",
+        "short_label_en": "Temp. char. (% F.S./°C)",
+        "short_label_th": "ผลอุณหภูมิ (% F.S./°C)"
+      },
+      {
+        "key": "pow",
+        "label_en": "Laser output",
+        "label_th": "กำลังเลเซอร์",
+        "unit": "mW",
+        "tab": "Optical",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "ZX2-LD50V",
+        "specs": {
+          "sys": "Regular reflective",
+          "bt": "Spot",
+          "center": "48",
+          "range": "±5",
+          "size": "ø60",
+          "res": "1.5",
+          "lin": "±0.3 (entire range)",
+          "tc": "0.06",
+          "pow": "0.24 max."
+        }
+      },
+      {
+        "model_code": "ZX2-LD50",
+        "specs": {
+          "sys": "Diffuse reflective",
+          "bt": "Spot",
+          "center": "50",
+          "range": "±10",
+          "size": "ø60",
+          "res": "1.5",
+          "lin": "±0.1 (40–50 mm)",
+          "tc": "0.02",
+          "pow": "1 max."
+        }
+      },
+      {
+        "model_code": "ZX2-LD50L",
+        "specs": {
+          "sys": "Diffuse reflective",
+          "bt": "Line",
+          "center": "50",
+          "range": "±10",
+          "size": "60 × 2,600",
+          "res": "1.5",
+          "lin": "±0.05 (40–50 mm)",
+          "tc": "0.02",
+          "pow": "1 max."
+        }
+      },
+      {
+        "model_code": "ZX2-LD100",
+        "specs": {
+          "sys": "Diffuse reflective",
+          "bt": "Spot",
+          "center": "100",
+          "range": "±35",
+          "size": "ø110",
+          "res": "5",
+          "lin": "±0.1 (65–100 mm)",
+          "tc": "0.02",
+          "pow": "1 max."
+        }
+      },
+      {
+        "model_code": "ZX2-LD100L",
+        "specs": {
+          "sys": "Diffuse reflective",
+          "bt": "Line",
+          "center": "100",
+          "range": "±35",
+          "size": "110 × 2,700",
+          "res": "5",
+          "lin": "±0.05 (65–100 mm)",
+          "tc": "0.02",
+          "pow": "1 max."
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "ZX2-LDA11",
+        "category_en": "Amplifier unit",
+        "category_th": "แอมพลิฟายเออร์",
+        "description_en": "DC, NPN output, 2 m cable",
+        "description_th": "ไฟ DC เอาต์พุต NPN สาย 2 m"
+      },
+      {
+        "model_code": "ZX2-LDA41",
+        "category_en": "Amplifier unit",
+        "category_th": "แอมพลิฟายเออร์",
+        "description_en": "DC, PNP output, 2 m cable",
+        "description_th": "ไฟ DC เอาต์พุต PNP สาย 2 m"
+      },
+      {
+        "model_code": "ZX2-CAL",
+        "category_en": "Calculating unit",
+        "category_th": "หน่วยคำนวณ",
+        "description_en": "Calculating unit between amplifiers",
+        "description_th": "หน่วยคำนวณระหว่างแอมพลิฟายเออร์"
+      },
+      {
+        "model_code": "ZX2-SF11",
+        "category_en": "Communication interface unit",
+        "category_th": "หน่วยอินเทอร์เฟซสื่อสาร",
+        "description_en": "RS-232C",
+        "description_th": "RS-232C"
+      },
+      {
+        "model_code": "ZX2-XC1R",
+        "category_en": "Sensor head extension cable",
+        "category_th": "สายต่อขยายหัวเซนเซอร์",
+        "description_en": "1 m (cannot be coupled)",
+        "description_th": "1 m (ห้ามต่อพ่วงกัน)"
+      },
+      {
+        "model_code": "ZX2-XC4R",
+        "category_en": "Sensor head extension cable",
+        "category_th": "สายต่อขยายหัวเซนเซอร์",
+        "description_en": "4 m (cannot be coupled)",
+        "description_th": "4 m (ห้ามต่อพ่วงกัน)"
+      },
+      {
+        "model_code": "ZX2-XC9R",
+        "category_en": "Sensor head extension cable",
+        "category_th": "สายต่อขยายหัวเซนเซอร์",
+        "description_en": "9 m (cannot be coupled)",
+        "description_th": "9 m (ห้ามต่อพ่วงกัน)"
+      },
+      {
+        "model_code": "ZX2-XC20R",
+        "category_en": "Sensor head extension cable",
+        "category_th": "สายต่อขยายหัวเซนเซอร์",
+        "description_en": "20 m (cannot be coupled)",
+        "description_th": "20 m (ห้ามต่อพ่วงกัน)"
+      },
+      {
+        "model_code": "E39-L178",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "For ZX2-LD50V / LD50L / LD50 (bracket, nut plate, 2 screws)",
+        "description_th": "สำหรับ ZX2-LD50V / LD50L / LD50 (ขายึด แผ่นนัต สกรู 2 ตัว)"
+      },
+      {
+        "model_code": "E39-L179",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "For ZX2-LD100L / LD100",
+        "description_th": "สำหรับ ZX2-LD100L / LD100"
+      }
+    ]
   }
 }

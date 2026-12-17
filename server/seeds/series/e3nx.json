@@ -1,0 +1,760 @@
+{
+  "slug": "e3nx",
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Control output",
+        "label_th": "เอาต์พุตควบคุม",
+        "value": "Open collector, 30 VDC max.; load current 100 mA max. (1 to 3 units), 20 mA max. (4 to 30 units)"
+      },
+      {
+        "label_en": "Response time (HS / Stnd / GIGA)",
+        "label_th": "เวลาตอบสนอง (HS / Stnd / GIGA)",
+        "value": "250 µs / 1 ms / 16 ms"
+      },
+      {
+        "label_en": "Sensitivity adjustment",
+        "label_th": "การปรับความไว",
+        "value": "Smart Tuning (2-point, full auto, position, maximum sensitivity, power, percentage tuning) or manual"
+      },
+      {
+        "label_en": "Ambient illumination",
+        "label_th": "แสงรบกวนสูงสุด",
+        "value": "Incandescent lamp: 20,000 lx max.; sunlight: 30,000 lx max."
+      },
+      {
+        "label_en": "Storage temperature",
+        "label_th": "อุณหภูมิจัดเก็บ",
+        "value": "–30–70 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "35–85% (no condensation)"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "20 MΩ min. (at 500 VDC)"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันไฟฟ้า",
+        "value": "1,000 VAC, 50/60 Hz, 1 min"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "10–55 Hz, 1.5 mm double amplitude, 2 h each in X, Y, Z"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "500 m/s², 3 times each in X, Y, Z"
+      },
+      {
+        "label_en": "Materials",
+        "label_th": "วัสดุ",
+        "value": "Case and cover: polycarbonate (PC)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "type",
+        "label_en": "Type",
+        "label_th": "ประเภท",
+        "unit": "",
+        "tab": "General",
+        "align": "left"
+      },
+      {
+        "key": "connection",
+        "label_en": "Connection",
+        "label_th": "การต่อสาย",
+        "unit": "",
+        "tab": "General",
+        "align": "left"
+      },
+      {
+        "key": "output",
+        "label_en": "Output",
+        "label_th": "เอาต์พุต",
+        "unit": "",
+        "tab": "General",
+        "align": "left"
+      },
+      {
+        "key": "outputs",
+        "label_en": "Control outputs",
+        "label_th": "จำนวนเอาต์พุต",
+        "unit": "",
+        "tab": "General",
+        "align": "right"
+      },
+      {
+        "key": "inputs",
+        "label_en": "External inputs",
+        "label_th": "จำนวนอินพุตภายนอก",
+        "unit": "",
+        "tab": "General",
+        "align": "right"
+      },
+      {
+        "key": "light",
+        "label_en": "Light source",
+        "label_th": "แหล่งกำเนิดแสง",
+        "unit": "",
+        "tab": "Performance",
+        "align": "left"
+      },
+      {
+        "key": "shs",
+        "label_en": "Response time (SHS)",
+        "label_th": "เวลาตอบสนอง (SHS)",
+        "unit": "µs",
+        "tab": "Performance",
+        "align": "right"
+      },
+      {
+        "key": "power",
+        "label_en": "Power consumption, 24 VDC",
+        "label_th": "กำลังไฟที่ 24 VDC",
+        "unit": "mW",
+        "tab": "Performance",
+        "align": "right",
+        "short_label_en": "Power at 24 VDC (mW)",
+        "short_label_th": "กำลังไฟ 24 VDC (mW)"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight (sensor only)",
+        "label_th": "น้ำหนัก (ตัวเครื่อง)",
+        "unit": "g",
+        "tab": "Performance",
+        "align": "right"
+      },
+      {
+        "key": "temp",
+        "label_en": "Operating temperature (1–2 units)",
+        "label_th": "อุณหภูมิใช้งาน (1–2 ตัว)",
+        "unit": "°C",
+        "tab": "Performance",
+        "align": "right",
+        "short_label_en": "Oper. temp, 1–2 units (°C)",
+        "short_label_th": "อุณหภูมิใช้งาน 1–2 ตัว (°C)"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "E3NX-FA11",
+        "base_model": "E3NX-FA11",
+        "specs": {
+          "type": "Standard",
+          "connection": "Pre-wired (2 m)",
+          "output": "NPN",
+          "outputs": "1",
+          "inputs": "–",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "30",
+          "power": "840",
+          "weight": "75",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FA41",
+        "base_model": "E3NX-FA11",
+        "specs": {
+          "type": "Standard",
+          "connection": "Pre-wired (2 m)",
+          "output": "PNP",
+          "outputs": "1",
+          "inputs": "–",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "30",
+          "power": "840",
+          "weight": "75",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FA11-5",
+        "base_model": "E3NX-FA11-5",
+        "specs": {
+          "type": "Standard",
+          "connection": "Pre-wired (2 m)",
+          "output": "NPN",
+          "outputs": "1",
+          "inputs": "–",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "30",
+          "power": "840",
+          "weight": "75",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FA6",
+        "base_model": "E3NX-FA6",
+        "specs": {
+          "type": "Standard",
+          "connection": "Wire-saving connector",
+          "output": "NPN",
+          "outputs": "1",
+          "inputs": "–",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "30",
+          "power": "840",
+          "weight": "20",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FA8",
+        "base_model": "E3NX-FA6",
+        "specs": {
+          "type": "Standard",
+          "connection": "Wire-saving connector",
+          "output": "PNP",
+          "outputs": "1",
+          "inputs": "–",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "30",
+          "power": "840",
+          "weight": "20",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FA21",
+        "base_model": "E3NX-FA21",
+        "specs": {
+          "type": "Advanced",
+          "connection": "Pre-wired (2 m)",
+          "output": "NPN",
+          "outputs": "2",
+          "inputs": "1",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "32",
+          "power": "920",
+          "weight": "75",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FA51",
+        "base_model": "E3NX-FA21",
+        "specs": {
+          "type": "Advanced",
+          "connection": "Pre-wired (2 m)",
+          "output": "PNP",
+          "outputs": "2",
+          "inputs": "1",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "32",
+          "power": "920",
+          "weight": "75",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FA7",
+        "base_model": "E3NX-FA7",
+        "specs": {
+          "type": "Advanced",
+          "connection": "Wire-saving connector",
+          "output": "NPN",
+          "outputs": "1",
+          "inputs": "1",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "30",
+          "power": "920",
+          "weight": "20",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FA9",
+        "base_model": "E3NX-FA7",
+        "specs": {
+          "type": "Advanced",
+          "connection": "Wire-saving connector",
+          "output": "PNP",
+          "outputs": "1",
+          "inputs": "1",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "30",
+          "power": "920",
+          "weight": "20",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FA7TW",
+        "base_model": "E3NX-FA7TW",
+        "specs": {
+          "type": "Advanced",
+          "connection": "Wire-saving connector",
+          "output": "NPN",
+          "outputs": "2",
+          "inputs": "–",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "32",
+          "power": "920",
+          "weight": "20",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FA9TW",
+        "base_model": "E3NX-FA7TW",
+        "specs": {
+          "type": "Advanced",
+          "connection": "Wire-saving connector",
+          "output": "PNP",
+          "outputs": "2",
+          "inputs": "–",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "32",
+          "power": "920",
+          "weight": "20",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FA24",
+        "base_model": "E3NX-FA24",
+        "specs": {
+          "type": "Advanced",
+          "connection": "M8 connector",
+          "output": "NPN",
+          "outputs": "1",
+          "inputs": "1",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "30",
+          "power": "920",
+          "weight": "25",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FA54",
+        "base_model": "E3NX-FA24",
+        "specs": {
+          "type": "Advanced",
+          "connection": "M8 connector",
+          "output": "PNP",
+          "outputs": "1",
+          "inputs": "1",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "30",
+          "power": "920",
+          "weight": "25",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FA54TW",
+        "base_model": "E3NX-FA54TW",
+        "specs": {
+          "type": "Advanced",
+          "connection": "M8 connector",
+          "output": "PNP",
+          "outputs": "2",
+          "inputs": "–",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "32",
+          "power": "920",
+          "weight": "25",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FA51-IL3",
+        "base_model": "E3NX-FA51-IL3",
+        "specs": {
+          "type": "IO-Link",
+          "connection": "Pre-wired (2 m)",
+          "output": "PNP",
+          "outputs": "2",
+          "inputs": "1",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "50",
+          "power": "780",
+          "weight": "75",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FA54-IL3",
+        "base_model": "E3NX-FA54-IL3",
+        "specs": {
+          "type": "IO-Link",
+          "connection": "M8 connector",
+          "output": "PNP",
+          "outputs": "2",
+          "inputs": "1",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "50",
+          "power": "780",
+          "weight": "25",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FAH11",
+        "base_model": "E3NX-FAH11",
+        "specs": {
+          "type": "Infrared",
+          "connection": "Pre-wired (2 m)",
+          "output": "NPN",
+          "outputs": "1",
+          "inputs": "–",
+          "light": "Infrared LED, 870 nm",
+          "shs": "30",
+          "power": "1,080",
+          "weight": "75",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FAH41",
+        "base_model": "E3NX-FAH11",
+        "specs": {
+          "type": "Infrared",
+          "connection": "Pre-wired (2 m)",
+          "output": "PNP",
+          "outputs": "1",
+          "inputs": "–",
+          "light": "Infrared LED, 870 nm",
+          "shs": "30",
+          "power": "1,080",
+          "weight": "75",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FAH6",
+        "base_model": "E3NX-FAH6",
+        "specs": {
+          "type": "Infrared",
+          "connection": "Wire-saving connector",
+          "output": "NPN",
+          "outputs": "1",
+          "inputs": "–",
+          "light": "Infrared LED, 870 nm",
+          "shs": "30",
+          "power": "1,080",
+          "weight": "20",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FAH8",
+        "base_model": "E3NX-FAH6",
+        "specs": {
+          "type": "Infrared",
+          "connection": "Wire-saving connector",
+          "output": "PNP",
+          "outputs": "1",
+          "inputs": "–",
+          "light": "Infrared LED, 870 nm",
+          "shs": "30",
+          "power": "1,080",
+          "weight": "20",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FA11AN",
+        "base_model": "E3NX-FA11AN",
+        "specs": {
+          "type": "Analog output",
+          "connection": "Pre-wired (2 m)",
+          "output": "NPN",
+          "outputs": "2",
+          "inputs": "–",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "80",
+          "power": "960",
+          "weight": "75",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FA41AN",
+        "base_model": "E3NX-FA11AN",
+        "specs": {
+          "type": "Analog output",
+          "connection": "Pre-wired (2 m)",
+          "output": "PNP",
+          "outputs": "2",
+          "inputs": "–",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "80",
+          "power": "960",
+          "weight": "75",
+          "temp": "–25–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FA10",
+        "base_model": "E3NX-FA10",
+        "specs": {
+          "type": "Sensor Communications Unit",
+          "connection": "Pre-wired (2 m) + connector for Sensor Communications Unit",
+          "output": "NPN",
+          "outputs": "1",
+          "inputs": "–",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "32",
+          "power": "920",
+          "weight": "45",
+          "temp": "0–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FA40",
+        "base_model": "E3NX-FA10",
+        "specs": {
+          "type": "Sensor Communications Unit",
+          "connection": "Pre-wired (2 m) + connector for Sensor Communications Unit",
+          "output": "PNP",
+          "outputs": "1",
+          "inputs": "–",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "32",
+          "power": "920",
+          "weight": "45",
+          "temp": "0–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FA0",
+        "base_model": "E3NX-FA0",
+        "specs": {
+          "type": "Sensor Communications Unit",
+          "connection": "Connector for Sensor Communications Unit",
+          "output": "–",
+          "outputs": "–",
+          "inputs": "–",
+          "light": "Red 4-element LED, 625 nm",
+          "shs": "32",
+          "power": "920",
+          "weight": "25",
+          "temp": "0–55"
+        }
+      },
+      {
+        "model_code": "E3NX-FAH0",
+        "base_model": "E3NX-FAH0",
+        "specs": {
+          "type": "Sensor Communications Unit",
+          "connection": "Connector for Sensor Communications Unit",
+          "output": "–",
+          "outputs": "–",
+          "inputs": "–",
+          "light": "Infrared LED, 870 nm",
+          "shs": "–",
+          "power": "1,080",
+          "weight": "25",
+          "temp": "0–55"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "E3X-CN11",
+        "category_en": "Wire-saving connector",
+        "category_th": "คอนเนกเตอร์ลดสาย",
+        "description_en": "Master connector, 3 conductors, 2 m",
+        "description_th": "คอนเนกเตอร์ Master, 3 สาย, 2 m"
+      },
+      {
+        "model_code": "E3X-CN12",
+        "category_en": "Wire-saving connector",
+        "category_th": "คอนเนกเตอร์ลดสาย",
+        "description_en": "Slave connector, 1 conductor, 2 m",
+        "description_th": "คอนเนกเตอร์ Slave, 1 สาย, 2 m"
+      },
+      {
+        "model_code": "E3X-CN21",
+        "category_en": "Wire-saving connector",
+        "category_th": "คอนเนกเตอร์ลดสาย",
+        "description_en": "Master connector, 4 conductors, 2 m",
+        "description_th": "คอนเนกเตอร์ Master, 4 สาย, 2 m"
+      },
+      {
+        "model_code": "E3X-CN22",
+        "category_en": "Wire-saving connector",
+        "category_th": "คอนเนกเตอร์ลดสาย",
+        "description_en": "Slave connector, 2 conductors, 2 m",
+        "description_th": "คอนเนกเตอร์ Slave, 2 สาย, 2 m"
+      },
+      {
+        "model_code": "XS3F-M421-402-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M8, 4-wire, straight, 2 m",
+        "description_th": "M8, 4 สาย, หัวตรง, 2 m"
+      },
+      {
+        "model_code": "XS3F-M421-405-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M8, 4-wire, straight, 5 m",
+        "description_th": "M8, 4 สาย, หัวตรง, 5 m"
+      },
+      {
+        "model_code": "XS3F-M422-402-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M8, 4-wire, L-shaped, 2 m",
+        "description_th": "M8, 4 สาย, หัวงอ, 2 m"
+      },
+      {
+        "model_code": "XS3F-M422-405-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M8, 4-wire, L-shaped, 5 m",
+        "description_th": "M8, 4 สาย, หัวงอ, 5 m"
+      },
+      {
+        "model_code": "E39-L143",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket",
+        "description_th": "ขายึดแอมพลิฟายเออร์"
+      },
+      {
+        "model_code": "PFP-100N",
+        "category_en": "DIN track",
+        "category_th": "ราง DIN",
+        "description_en": "Shallow type, 1 m",
+        "description_th": "แบบตื้น ยาว 1 m"
+      },
+      {
+        "model_code": "PFP-50N",
+        "category_en": "DIN track",
+        "category_th": "ราง DIN",
+        "description_en": "Shallow type, 0.5 m",
+        "description_th": "แบบตื้น ยาว 0.5 m"
+      },
+      {
+        "model_code": "PFP-100N2",
+        "category_en": "DIN track",
+        "category_th": "ราง DIN",
+        "description_en": "Deep type, 1 m",
+        "description_th": "แบบลึก ยาว 1 m"
+      },
+      {
+        "model_code": "PFP-M",
+        "category_en": "End plate",
+        "category_th": "แผ่นปิดท้าย",
+        "description_en": "End plate",
+        "description_th": "แผ่นปิดท้ายราง"
+      },
+      {
+        "model_code": "E39-G25 FOR E3NX-FA",
+        "category_en": "Cover",
+        "category_th": "ฝาครอบ",
+        "description_en": "Replacement cover for E3NX-FA",
+        "description_th": "ฝาครอบสำรองสำหรับ E3NX-FA"
+      },
+      {
+        "model_code": "E3NW-ECT",
+        "category_en": "Sensor Communications Unit",
+        "category_th": "หน่วยสื่อสารเซนเซอร์",
+        "description_en": "EtherCAT",
+        "description_th": "EtherCAT"
+      },
+      {
+        "model_code": "E3NW-CRT",
+        "category_en": "Sensor Communications Unit",
+        "category_th": "หน่วยสื่อสารเซนเซอร์",
+        "description_en": "CompoNet (E3NX-FAH0 cannot be connected)",
+        "description_th": "CompoNet (ต่อ E3NX-FAH0 ไม่ได้)"
+      },
+      {
+        "model_code": "E3NW-CCL",
+        "category_en": "Sensor Communications Unit",
+        "category_th": "หน่วยสื่อสารเซนเซอร์",
+        "description_en": "CC-Link",
+        "description_th": "CC-Link"
+      },
+      {
+        "model_code": "E3NW-DS",
+        "category_en": "Distributed Sensor Unit",
+        "category_th": "หน่วยเซนเซอร์กระจาย",
+        "description_en": "Connects to any Sensor Communications Unit",
+        "description_th": "ต่อได้กับหน่วยสื่อสารเซนเซอร์ทุกรุ่น"
+      }
+    ]
+  },
+  "_report": {
+    "comparison_sources": [
+      {
+        "label": "E3NX-FA Smart Fiber Amplifier Unit datasheet (e426)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/e426_e3nx-fa_datasheet_en.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "comparison.models",
+        "text": "NPN/PNP pairs share one base_model; separate rows",
+        "why": "Ratings tables pair NPN and PNP codes per column.",
+        "source": "e426 p.12-15"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models[E3NX-FA7TW/FA9TW].weight",
+        "text": "20",
+        "why": "Weight row p.13 lists 8 values for 9 columns; FA7TW value read as the wire-saving 'Approx. 60 g/approx. 20 g'.",
+        "source": "e426_e3nx-fa_datasheet_en.pdf p.13"
+      },
+      {
+        "field": "comparison.models[E3NX-FA10/FA0].shs",
+        "text": "32",
+        "why": "'Operate or reset: 32 µs' printed once across the Sensor Communications Unit columns; applied to FA10/FA40 and FA0. FAH0 (infrared) left '–'.",
+        "source": "e426 p.16"
+      },
+      {
+        "field": "comparison.models[E3NX-FA10].connection",
+        "text": "Pre-wired (2 m) + connector for Sensor Communications Unit",
+        "why": "Ordering table p.10 column-scrambled; inferred from FA10 2M code and weight 45 g.",
+        "source": "e426 p.10, p.17"
+      },
+      {
+        "field": "comparison.models[*].power",
+        "text": "Normal mode at 24 VDC",
+        "why": "Eco ON/LO values and 10–30 VDC values in footnotes not shown.",
+        "source": "e426 p.12, 14, 16"
+      },
+      {
+        "field": "comparison.models[E3NX-FA11-5].shs",
+        "text": "30",
+        "why": "SHS2 mode of FA11-5 is 60 µs each (mutual interference prevention for 2 units).",
+        "source": "e426 p.12"
+      },
+      {
+        "field": "MTTFD",
+        "text": "230 / 220 / 220 / 210 / 110 / 210 / 220 / 210",
+        "why": "8 values for 9 columns, cannot be assigned per model; left out.",
+        "source": "e426 p.13"
+      },
+      {
+        "field": "comparison.common / µ sign",
+        "text": "30 s, 250 s",
+        "why": "pdftotext dropped µ; restored as µs from context.",
+        "source": "e426 p.12"
+      },
+      {
+        "field": "comparison.columns.inputs",
+        "text": "1 or –",
+        "why": "check-comparison REVIEW: same value 1 except – (models without external input); kept as column.",
+        "source": "check-comparison.mjs"
+      }
+    ]
+  }
+}

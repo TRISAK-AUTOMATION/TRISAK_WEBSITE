@@ -330,6 +330,761 @@
     "e3zg_e3zs": {
       "decision": "separate_series",
       "evidence": "E3ZS: own datasheet titled 'Single-beam Safety Sensor ... E3ZS' (F26I-E-02, E3ZS_Datasheet_en_201512_F26I-E-02_rev10_2-pdf.pdf, page 1), and the E3Z datasheet CSM_E3Z_DS_E_18_10 does not list E3ZS anywhere. E3ZG: not_found — no E3ZG model appears in CSM_E3Z_DS_E_18_10 or any official Omron document found (the E3Z datasheet only lists slit-type 'E3Z-G61/G62/G81/G82 ... Refer to E3Z-G.', page 2, which is the separate E3Z-G grooved-type family, not E3ZG-R61/T61/T61A)."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "E3Z datasheet, CSM_E3Z_DS_E_18_10",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/e3z_compact_photoelectric_sensor_with_built-in_amplifier_datasheet_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models (E3Z-T62/T82 light)",
+        "text": "Infrared LED (870 nm)",
+        "why": "Ratings table p.5 is column-scrambled in pdftotext; light source text spans the T61 and T62 columns, read as applying to both.",
+        "source": "e3z_compact_photoelectric_sensor_with_built-in_amplifier_datasheet_en.pdf (CSM_E3Z_DS_E_18_10) p.5"
+      },
+      {
+        "field": "comparison.models (E3Z-T61A/T81A light)",
+        "text": "Red LED (660 nm)",
+        "why": "Same scrambled table p.5; value placed by column position.",
+        "source": "e3z_compact_photoelectric_sensor_with_built-in_amplifier_datasheet_en.pdf (CSM_E3Z_DS_E_18_10) p.5"
+      },
+      {
+        "field": "comparison.models (distance, retro-reflective)",
+        "text": "E3Z-R61 4,000; E3Z-R61K 3,000; E3Z-B61 500; E3Z-B62 2,000",
+        "why": "Rated with E39-R1S reflector; with E39-R1: R61 3 m, R61K 2 m. Minimum distance to reflector: R61 100 mm, R61K 150 mm, B61 80 mm, B62 500 mm.",
+        "source": "e3z_compact_photoelectric_sensor_with_built-in_amplifier_datasheet_en.pdf (CSM_E3Z_DS_E_18_10) p.5-7"
+      },
+      {
+        "field": "comparison.models (E3Z-D61 distance)",
+        "text": "100",
+        "why": "Ratings give 100 mm (white paper 100 × 100 mm); ordering table shows 5 to 100 mm wide view.",
+        "source": "e3z_compact_photoelectric_sensor_with_built-in_amplifier_datasheet_en.pdf (CSM_E3Z_DS_E_18_10) p.2, p.5"
+      },
+      {
+        "field": "comparison.models (E3Z-L61 / E3Z-L63 distance)",
+        "text": "90±30 / 30±20",
+        "why": "± sign garbled by pdftotext; read from context.",
+        "source": "e3z_compact_photoelectric_sensor_with_built-in_amplifier_datasheet_en.pdf (CSM_E3Z_DS_E_18_10) p.5-6"
+      },
+      {
+        "field": "comparison.models",
+        "text": "E3Z-LS61/LS63/G61/G62 (and PNP) not in comparison",
+        "why": "Ordering table p.2 lists them but refers to separate E3Z-LS and E3Z-G datasheets for ratings; not covered by this document.",
+        "source": "e3z_compact_photoelectric_sensor_with_built-in_amplifier_datasheet_en.pdf (CSM_E3Z_DS_E_18_10) p.2"
+      },
+      {
+        "field": "comparison.columns.current",
+        "text": "35 (through-beam)",
+        "why": "Through-beam total 35 mA max. = emitter 15 mA + receiver 20 mA.",
+        "source": "e3z_compact_photoelectric_sensor_with_built-in_amplifier_datasheet_en.pdf (CSM_E3Z_DS_E_18_10) p.5, p.7"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "12 to 24 VDC ±10%, ripple (p-p) 10% max."
+      },
+      {
+        "label_en": "Control output",
+        "label_th": "เอาต์พุตควบคุม",
+        "value": "Open collector, load power supply 26.4 VDC max., load current 100 mA max.; Light-ON/Dark-ON selectable"
+      },
+      {
+        "label_en": "Sensitivity adjustment",
+        "label_th": "การปรับความไว",
+        "value": "One-turn adjuster"
+      },
+      {
+        "label_en": "Ambient illumination",
+        "label_th": "แสงรบกวนภายนอก",
+        "value": "Incandescent lamp: 3,000 lx max.; sunlight: 10,000 lx max."
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating: -25 to 55 °C (some connector models down to -40 °C); storage: -40 to 70 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP67 (IEC)"
+      },
+      {
+        "label_en": "Connection method",
+        "label_th": "การเชื่อมต่อ",
+        "value": "Pre-wired cable (2 m) or M8 connector; oil-resistant models: pre-wired cable (2 m) or M8 pre-wired connector"
+      },
+      {
+        "label_en": "Case material",
+        "label_th": "วัสดุตัวเรือน",
+        "value": "PBT (polybutylene terephthalate)"
+      },
+      {
+        "label_en": "Indicators",
+        "label_th": "ไฟแสดงสถานะ",
+        "value": "Operation (orange), stability (green); through-beam emitter: power (red)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "method",
+        "label_en": "Sensing method",
+        "label_th": "วิธีตรวจจับ",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "output",
+        "label_en": "Output",
+        "label_th": "เอาต์พุต",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "distance",
+        "label_en": "Sensing distance",
+        "label_th": "ระยะตรวจจับ",
+        "unit": "mm",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "light",
+        "label_en": "Light source",
+        "label_th": "แหล่งกำเนิดแสง",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "response",
+        "label_en": "Response time",
+        "label_th": "เวลาตอบสนอง",
+        "unit": "ms",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "current",
+        "label_en": "Current consumption",
+        "label_th": "กระแสไฟที่ใช้",
+        "unit": "mA",
+        "tab": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "E3Z-T61",
+        "base_model": "E3Z-T61",
+        "specs": {
+          "output": "NPN",
+          "method": "Through-beam",
+          "distance": "15,000",
+          "light": "Infrared LED (870 nm)",
+          "response": "1",
+          "current": "35"
+        }
+      },
+      {
+        "model_code": "E3Z-T81",
+        "base_model": "E3Z-T61",
+        "specs": {
+          "output": "PNP",
+          "method": "Through-beam",
+          "distance": "15,000",
+          "light": "Infrared LED (870 nm)",
+          "response": "1",
+          "current": "35"
+        }
+      },
+      {
+        "model_code": "E3Z-T61A",
+        "base_model": "E3Z-T61A",
+        "specs": {
+          "output": "NPN",
+          "method": "Through-beam",
+          "distance": "10,000",
+          "light": "Red LED (660 nm)",
+          "response": "1",
+          "current": "35"
+        }
+      },
+      {
+        "model_code": "E3Z-T81A",
+        "base_model": "E3Z-T61A",
+        "specs": {
+          "output": "PNP",
+          "method": "Through-beam",
+          "distance": "10,000",
+          "light": "Red LED (660 nm)",
+          "response": "1",
+          "current": "35"
+        }
+      },
+      {
+        "model_code": "E3Z-T62",
+        "base_model": "E3Z-T62",
+        "specs": {
+          "output": "NPN",
+          "method": "Through-beam",
+          "distance": "30,000",
+          "light": "Infrared LED (870 nm)",
+          "response": "2",
+          "current": "35"
+        }
+      },
+      {
+        "model_code": "E3Z-T82",
+        "base_model": "E3Z-T62",
+        "specs": {
+          "output": "PNP",
+          "method": "Through-beam",
+          "distance": "30,000",
+          "light": "Infrared LED (870 nm)",
+          "response": "2",
+          "current": "35"
+        }
+      },
+      {
+        "model_code": "E3Z-R61",
+        "base_model": "E3Z-R61",
+        "specs": {
+          "output": "NPN",
+          "method": "Retro-reflective with MSR",
+          "distance": "4,000",
+          "light": "Red LED (660 nm)",
+          "response": "1",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3Z-R81",
+        "base_model": "E3Z-R61",
+        "specs": {
+          "output": "PNP",
+          "method": "Retro-reflective with MSR",
+          "distance": "4,000",
+          "light": "Red LED (660 nm)",
+          "response": "1",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3Z-B61",
+        "base_model": "E3Z-B61",
+        "specs": {
+          "output": "NPN",
+          "method": "Retro-reflective for clear plastic bottles",
+          "distance": "500",
+          "light": "Red LED (660 nm)",
+          "response": "1",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3Z-B81",
+        "base_model": "E3Z-B61",
+        "specs": {
+          "output": "PNP",
+          "method": "Retro-reflective for clear plastic bottles",
+          "distance": "500",
+          "light": "Red LED (660 nm)",
+          "response": "1",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3Z-B62",
+        "base_model": "E3Z-B62",
+        "specs": {
+          "output": "NPN",
+          "method": "Retro-reflective for clear plastic bottles",
+          "distance": "2,000",
+          "light": "Red LED (660 nm)",
+          "response": "1",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3Z-B82",
+        "base_model": "E3Z-B62",
+        "specs": {
+          "output": "PNP",
+          "method": "Retro-reflective for clear plastic bottles",
+          "distance": "2,000",
+          "light": "Red LED (660 nm)",
+          "response": "1",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3Z-D61",
+        "base_model": "E3Z-D61",
+        "specs": {
+          "output": "NPN",
+          "method": "Diffuse-reflective",
+          "distance": "100",
+          "light": "Infrared LED (870 nm)",
+          "response": "1",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3Z-D81",
+        "base_model": "E3Z-D61",
+        "specs": {
+          "output": "PNP",
+          "method": "Diffuse-reflective",
+          "distance": "100",
+          "light": "Infrared LED (870 nm)",
+          "response": "1",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3Z-D62",
+        "base_model": "E3Z-D62",
+        "specs": {
+          "output": "NPN",
+          "method": "Diffuse-reflective",
+          "distance": "1,000",
+          "light": "Infrared LED (870 nm)",
+          "response": "1",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3Z-D82",
+        "base_model": "E3Z-D62",
+        "specs": {
+          "output": "PNP",
+          "method": "Diffuse-reflective",
+          "distance": "1,000",
+          "light": "Infrared LED (870 nm)",
+          "response": "1",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3Z-L61",
+        "base_model": "E3Z-L61",
+        "specs": {
+          "output": "NPN",
+          "method": "Diffuse-reflective (narrow beam)",
+          "distance": "90±30",
+          "light": "Red LED (650 nm)",
+          "response": "1",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3Z-L81",
+        "base_model": "E3Z-L61",
+        "specs": {
+          "output": "PNP",
+          "method": "Diffuse-reflective (narrow beam)",
+          "distance": "90±30",
+          "light": "Red LED (650 nm)",
+          "response": "1",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3Z-L63",
+        "base_model": "E3Z-L63",
+        "specs": {
+          "output": "NPN",
+          "method": "Limited-reflective for transparent glass",
+          "distance": "30±20",
+          "light": "Red LED (660 nm)",
+          "response": "1",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3Z-L83",
+        "base_model": "E3Z-L63",
+        "specs": {
+          "output": "PNP",
+          "method": "Limited-reflective for transparent glass",
+          "distance": "30±20",
+          "light": "Red LED (660 nm)",
+          "response": "1",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3Z-T61K",
+        "base_model": "E3Z-T61K",
+        "specs": {
+          "output": "NPN",
+          "method": "Through-beam (oil-resistant)",
+          "distance": "15,000",
+          "light": "Infrared LED (870 nm)",
+          "response": "1",
+          "current": "35"
+        }
+      },
+      {
+        "model_code": "E3Z-T81K",
+        "base_model": "E3Z-T61K",
+        "specs": {
+          "output": "PNP",
+          "method": "Through-beam (oil-resistant)",
+          "distance": "15,000",
+          "light": "Infrared LED (870 nm)",
+          "response": "1",
+          "current": "35"
+        }
+      },
+      {
+        "model_code": "E3Z-R61K",
+        "base_model": "E3Z-R61K",
+        "specs": {
+          "output": "NPN",
+          "method": "Retro-reflective with MSR (oil-resistant)",
+          "distance": "3,000",
+          "light": "Red LED (660 nm)",
+          "response": "1",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3Z-R81K",
+        "base_model": "E3Z-R61K",
+        "specs": {
+          "output": "PNP",
+          "method": "Retro-reflective with MSR (oil-resistant)",
+          "distance": "3,000",
+          "light": "Red LED (660 nm)",
+          "response": "1",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3Z-D61K",
+        "base_model": "E3Z-D61K",
+        "specs": {
+          "output": "NPN",
+          "method": "Diffuse-reflective (oil-resistant)",
+          "distance": "100",
+          "light": "Infrared LED (860 nm)",
+          "response": "1",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3Z-D81K",
+        "base_model": "E3Z-D61K",
+        "specs": {
+          "output": "PNP",
+          "method": "Diffuse-reflective (oil-resistant)",
+          "distance": "100",
+          "light": "Infrared LED (860 nm)",
+          "response": "1",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3Z-D62K",
+        "base_model": "E3Z-D62K",
+        "specs": {
+          "output": "NPN",
+          "method": "Diffuse-reflective (oil-resistant)",
+          "distance": "1,000",
+          "light": "Infrared LED (860 nm)",
+          "response": "1",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3Z-D82K",
+        "base_model": "E3Z-D62K",
+        "specs": {
+          "output": "PNP",
+          "method": "Diffuse-reflective (oil-resistant)",
+          "distance": "1,000",
+          "light": "Infrared LED (860 nm)",
+          "response": "1",
+          "current": "30"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "E39-S65A",
+        "category_en": "Slit",
+        "category_th": "สลิต",
+        "description_en": "Slit 0.5 mm dia., set for emitter and receiver (through-beam)",
+        "description_th": "สลิต 0.5 mm dia. ชุดสำหรับตัวส่งและตัวรับ (Through-beam)"
+      },
+      {
+        "model_code": "E39-S65B",
+        "category_en": "Slit",
+        "category_th": "สลิต",
+        "description_en": "Slit 1 mm dia., set for emitter and receiver (through-beam)",
+        "description_th": "สลิต 1 mm dia. ชุดสำหรับตัวส่งและตัวรับ (Through-beam)"
+      },
+      {
+        "model_code": "E39-S65C",
+        "category_en": "Slit",
+        "category_th": "สลิต",
+        "description_en": "Slit 2 mm dia., set for emitter and receiver (through-beam)",
+        "description_th": "สลิต 2 mm dia. ชุดสำหรับตัวส่งและตัวรับ (Through-beam)"
+      },
+      {
+        "model_code": "E39-S65D",
+        "category_en": "Slit",
+        "category_th": "สลิต",
+        "description_en": "Slit 0.5 × 10 mm, set for emitter and receiver (through-beam)",
+        "description_th": "สลิต 0.5 × 10 mm ชุดสำหรับตัวส่งและตัวรับ (Through-beam)"
+      },
+      {
+        "model_code": "E39-S65E",
+        "category_en": "Slit",
+        "category_th": "สลิต",
+        "description_en": "Slit 1 × 10 mm, set for emitter and receiver (through-beam)",
+        "description_th": "สลิต 1 × 10 mm ชุดสำหรับตัวส่งและตัวรับ (Through-beam)"
+      },
+      {
+        "model_code": "E39-S65F",
+        "category_en": "Slit",
+        "category_th": "สลิต",
+        "description_en": "Slit 2 × 10 mm, set for emitter and receiver (through-beam)",
+        "description_th": "สลิต 2 × 10 mm ชุดสำหรับตัวส่งและตัวรับ (Through-beam)"
+      },
+      {
+        "model_code": "E39-R1",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Reflector for retro-reflective models",
+        "description_th": "แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective"
+      },
+      {
+        "model_code": "E39-R1S",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Reflector for retro-reflective models",
+        "description_th": "แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective"
+      },
+      {
+        "model_code": "E39-R2",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Reflector for retro-reflective models",
+        "description_th": "แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective"
+      },
+      {
+        "model_code": "E39-R9",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Reflector for retro-reflective models",
+        "description_th": "แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective"
+      },
+      {
+        "model_code": "E39-R10",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Reflector for retro-reflective models",
+        "description_th": "แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective"
+      },
+      {
+        "model_code": "E39-R1K",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Reflector for retro-reflective models",
+        "description_th": "แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective"
+      },
+      {
+        "model_code": "E39-R3",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Reflector for retro-reflective models",
+        "description_th": "แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective"
+      },
+      {
+        "model_code": "E39-RS1",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Tape reflector",
+        "description_th": "แผ่นสะท้อนแสงแบบเทป"
+      },
+      {
+        "model_code": "E39-RS2",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Tape reflector",
+        "description_th": "แผ่นสะท้อนแสงแบบเทป"
+      },
+      {
+        "model_code": "E39-RS3",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Tape reflector",
+        "description_th": "แผ่นสะท้อนแสงแบบเทป"
+      },
+      {
+        "model_code": "E39-E11",
+        "category_en": "Mutual interference protection filter",
+        "category_th": "ฟิลเตอร์ป้องกันการรบกวนกัน",
+        "description_en": "Polarizing filters for E3Z-T@@A, 2 sets (4 pieces)",
+        "description_th": "ฟิลเตอร์โพลาไรซ์สำหรับ E3Z-T@@A, 2 ชุด (4 ชิ้น)"
+      },
+      {
+        "model_code": "E39-L153",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "E39-L104",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "E39-L43",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "E39-L142",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "E39-L44",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "E39-L98",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "E39-L150",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "E39-L151",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "E39-L144",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "XS3F-M421-402-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M8 4-pin socket, Straight, 2 m, standard cable",
+        "description_th": "ซ็อกเก็ต M8 4 ขา, ตรง, 2 m, สายมาตรฐาน"
+      },
+      {
+        "model_code": "XS3F-M421-405-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M8 4-pin socket, Straight, 5 m, standard cable",
+        "description_th": "ซ็อกเก็ต M8 4 ขา, ตรง, 5 m, สายมาตรฐาน"
+      },
+      {
+        "model_code": "XS3F-M422-402-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M8 4-pin socket, L-shaped, 2 m, standard cable",
+        "description_th": "ซ็อกเก็ต M8 4 ขา, งอฉาก, 2 m, สายมาตรฐาน"
+      },
+      {
+        "model_code": "XS3F-M422-405-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M8 4-pin socket, L-shaped, 5 m, standard cable",
+        "description_th": "ซ็อกเก็ต M8 4 ขา, งอฉาก, 5 m, สายมาตรฐาน"
+      },
+      {
+        "model_code": "XS3F-M421-402-L",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M8 4-pin socket, Straight, 2 m, PUR cable",
+        "description_th": "ซ็อกเก็ต M8 4 ขา, ตรง, 2 m, สาย PUR"
+      },
+      {
+        "model_code": "XS3F-M421-405-L",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M8 4-pin socket, Straight, 5 m, PUR cable",
+        "description_th": "ซ็อกเก็ต M8 4 ขา, ตรง, 5 m, สาย PUR"
+      },
+      {
+        "model_code": "XS3F-M422-402-L",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M8 4-pin socket, L-shaped, 2 m, PUR cable",
+        "description_th": "ซ็อกเก็ต M8 4 ขา, งอฉาก, 2 m, สาย PUR"
+      },
+      {
+        "model_code": "XS3F-M422-405-L",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M8 4-pin socket, L-shaped, 5 m, PUR cable",
+        "description_th": "ซ็อกเก็ต M8 4 ขา, งอฉาก, 5 m, สาย PUR"
+      },
+      {
+        "model_code": "XS3F-M421-402-R",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M8 4-pin socket, Straight, 2 m, vibration-proof robot cable",
+        "description_th": "ซ็อกเก็ต M8 4 ขา, ตรง, 2 m, สายทนแรงสั่นสำหรับหุ่นยนต์"
+      },
+      {
+        "model_code": "XS3F-M421-405-R",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M8 4-pin socket, Straight, 5 m, vibration-proof robot cable",
+        "description_th": "ซ็อกเก็ต M8 4 ขา, ตรง, 5 m, สายทนแรงสั่นสำหรับหุ่นยนต์"
+      },
+      {
+        "model_code": "XS3F-M422-402-R",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M8 4-pin socket, L-shaped, 2 m, vibration-proof robot cable",
+        "description_th": "ซ็อกเก็ต M8 4 ขา, งอฉาก, 2 m, สายทนแรงสั่นสำหรับหุ่นยนต์"
+      },
+      {
+        "model_code": "XS3F-M422-405-R",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M8 4-pin socket, L-shaped, 5 m, vibration-proof robot cable",
+        "description_th": "ซ็อกเก็ต M8 4 ขา, งอฉาก, 5 m, สายทนแรงสั่นสำหรับหุ่นยนต์"
+      }
+    ]
   }
 }

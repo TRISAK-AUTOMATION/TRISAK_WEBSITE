@@ -6,10 +6,26 @@
   "description": "The MP2100 is a machine controller of the MP2000 series with complete sequence control and motion control integrated into a half-size PCI board. Installed in a personal computer, it communicates at high speed with servo drives over MECHATROLINK-I or MECHATROLINK-II, controlling up to 21 stations including up to 16 servo axes, and has 5 digital inputs and 4 digital outputs on board. Up to four boards can be installed in one host computer. A library of 50 motion API functions for languages such as C is provided for host computer applications, and the self-configuration function detects connected MECHATROLINK-II devices and sets the required parameters automatically. The MP2101 is a high-speed version of the MP2100.",
   "description_th": "MP2100 คือ Machine Controller ในตระกูล MP2000 ที่รวม sequence control และ motion control ไว้บนบอร์ด PCI ขนาด half-size ติดตั้งในคอมพิวเตอร์แล้วสื่อสารกับเซอร์โวไดรฟ์ความเร็วสูงผ่าน MECHATROLINK-I หรือ MECHATROLINK-II ควบคุมได้สูงสุด 21 สถานี รวมแกนเซอร์โวสูงสุด 16 แกน มีอินพุตดิจิทัล 5 จุด และเอาต์พุตดิจิทัล 4 จุด บนบอร์ด ติดตั้งได้สูงสุด 4 บอร์ดต่อคอมพิวเตอร์หนึ่งเครื่อง มีไลบรารี motion API 50 ฟังก์ชันสำหรับภาษาอย่าง C เพื่อเขียนโปรแกรมบนคอมพิวเตอร์ และฟังก์ชัน self-configuration ตรวจหาอุปกรณ์ MECHATROLINK-II ที่ต่ออยู่และตั้งค่าพารามิเตอร์ให้อัตโนมัติ รุ่น MP2101 คือรุ่นความเร็วสูงของ MP2100",
   "key_specs": [
-    { "value": "16 axes", "label_en": "Max. servo axes per board", "label_th": "จำนวนแกนเซอร์โวสูงสุดต่อบอร์ด" },
-    { "value": "21 stations", "label_en": "Max. MECHATROLINK stations per board", "label_th": "จำนวนสถานี MECHATROLINK สูงสุดต่อบอร์ด" },
-    { "value": "4 boards", "label_en": "Max. boards per host computer", "label_th": "จำนวนบอร์ดสูงสุดต่อคอมพิวเตอร์" },
-    { "value": "PCI half-size", "label_en": "Board format", "label_th": "รูปแบบบอร์ด" }
+    {
+      "value": "16 axes",
+      "label_en": "Max. servo axes per board",
+      "label_th": "จำนวนแกนเซอร์โวสูงสุดต่อบอร์ด"
+    },
+    {
+      "value": "21 stations",
+      "label_en": "Max. MECHATROLINK stations per board",
+      "label_th": "จำนวนสถานี MECHATROLINK สูงสุดต่อบอร์ด"
+    },
+    {
+      "value": "4 boards",
+      "label_en": "Max. boards per host computer",
+      "label_th": "จำนวนบอร์ดสูงสุดต่อคอมพิวเตอร์"
+    },
+    {
+      "value": "PCI half-size",
+      "label_en": "Board format",
+      "label_th": "รูปแบบบอร์ด"
+    }
   ],
   "highlights": [
     {
@@ -68,56 +84,160 @@
       "title_en": "Hardware",
       "title_th": "ฮาร์ดแวร์",
       "rows": [
-        { "value": "MP2100: JAPMC-MC2100-E, JAPMC-MC2100; MP2101 (high-speed version): JAPMC-MC2102-E", "label_en": "Models", "label_th": "รุ่น" },
-        { "value": "+5 VDC supplied from PCI bus, approx. 0.5 A max.", "label_en": "Power supply", "label_th": "แหล่งจ่ายไฟ" },
-        { "value": "MP2100: 8 MBytes (user area 5.5 MBytes); MP2101: 16 MBytes (user area 11.5 MBytes)", "label_en": "Flash memory", "label_th": "หน่วยความจำ Flash" },
-        { "value": "16 MBytes", "label_en": "SDRAM", "label_th": "SDRAM" },
-        { "value": "256 kBytes: M registers, S registers, trace memory, alarm history (battery backup)", "label_en": "SRAM", "label_th": "SRAM" },
-        { "value": "5 digital inputs (1 also used as interrupt input), 24 VDC, 4.1 mA (TYP), source/sink mode; 4 digital outputs, 24 VDC, 100 mA (TYP), open-collector sink mode", "label_en": "I/O signals", "label_th": "สัญญาณ I/O" },
-        { "value": "106.68 × 174.63 mm (W × D), PCI half-size", "label_en": "Dimensions", "label_th": "ขนาด" },
-        { "value": "140 g", "label_en": "Approx. mass", "label_th": "น้ำหนักโดยประมาณ" }
+        {
+          "value": "MP2100: JAPMC-MC2100-E, JAPMC-MC2100; MP2101 (high-speed version): JAPMC-MC2102-E",
+          "label_en": "Models",
+          "label_th": "รุ่น"
+        },
+        {
+          "value": "+5 VDC supplied from PCI bus, approx. 0.5 A max.",
+          "label_en": "Power supply",
+          "label_th": "แหล่งจ่ายไฟ"
+        },
+        {
+          "value": "MP2100: 8 MBytes (user area 5.5 MBytes); MP2101: 16 MBytes (user area 11.5 MBytes)",
+          "label_en": "Flash memory",
+          "label_th": "หน่วยความจำ Flash"
+        },
+        {
+          "value": "16 MBytes",
+          "label_en": "SDRAM",
+          "label_th": "SDRAM"
+        },
+        {
+          "value": "256 kBytes: M registers, S registers, trace memory, alarm history (battery backup)",
+          "label_en": "SRAM",
+          "label_th": "SRAM"
+        },
+        {
+          "value": "5 digital inputs (1 also used as interrupt input), 24 VDC, 4.1 mA (TYP), source/sink mode; 4 digital outputs, 24 VDC, 100 mA (TYP), open-collector sink mode",
+          "label_en": "I/O signals",
+          "label_th": "สัญญาณ I/O"
+        },
+        {
+          "value": "106.68 × 174.63 mm (W × D), PCI half-size",
+          "label_en": "Dimensions",
+          "label_th": "ขนาด"
+        },
+        {
+          "value": "140 g",
+          "label_en": "Approx. mass",
+          "label_th": "น้ำหนักโดยประมาณ"
+        }
       ]
     },
     {
       "title_en": "Motion network",
       "title_th": "เครือข่าย Motion",
       "rows": [
-        { "value": "MECHATROLINK-I (4 Mbps) or MECHATROLINK-II (10 Mbps), 1 channel", "label_en": "Interface", "label_th": "อินเทอร์เฟซ" },
-        { "value": "Up to 21 stations (SERVOPACK and I/O), SERVOPACK for up to 16 axes", "label_en": "Connectable stations", "label_th": "จำนวนสถานีที่ต่อได้" },
-        { "value": "9 stations max. at 1 ms; 21 stations max. at 2 ms", "label_en": "Stations by communication cycle (built-in SVB)", "label_th": "จำนวนสถานีตามรอบการสื่อสาร (SVB ในตัว)" },
-        { "value": "Up to 4 boards per host computer (84 stations, 64 servo axes)", "label_en": "Boards per host computer", "label_th": "จำนวนบอร์ดต่อคอมพิวเตอร์" }
+        {
+          "value": "MECHATROLINK-I (4 Mbps) or MECHATROLINK-II (10 Mbps), 1 channel",
+          "label_en": "Interface",
+          "label_th": "อินเทอร์เฟซ"
+        },
+        {
+          "value": "Up to 21 stations (SERVOPACK and I/O), SERVOPACK for up to 16 axes",
+          "label_en": "Connectable stations",
+          "label_th": "จำนวนสถานีที่ต่อได้"
+        },
+        {
+          "value": "9 stations max. at 1 ms; 21 stations max. at 2 ms",
+          "label_en": "Stations by communication cycle (built-in SVB)",
+          "label_th": "จำนวนสถานีตามรอบการสื่อสาร (SVB ในตัว)"
+        },
+        {
+          "value": "Up to 4 boards per host computer (84 stations, 64 servo axes)",
+          "label_en": "Boards per host computer",
+          "label_th": "จำนวนบอร์ดต่อคอมพิวเตอร์"
+        }
       ]
     },
     {
       "title_en": "PLC functions",
       "title_th": "ฟังก์ชัน PLC",
       "rows": [
-        { "value": "Ladder diagram (relay circuit); text-type language (numeric and logic operations)", "label_en": "Programming languages", "label_th": "ภาษาโปรแกรม" },
-        { "value": "High-speed scan 1 to 32 ms, low-speed scan 2 to 300 ms (integral multiple of MECHATROLINK communication cycle); MP2101: high-speed scan 0.5 to 32 ms, low-speed scan 2 to 300 ms (0.5 ms units)", "label_en": "Scan time setting", "label_th": "การตั้งเวลา scan" },
-        { "value": "DWG.A 64, DWG.I 64, DWG.H 200, DWG.L 500 drawings max.; up to 1,000 steps per drawing; up to 500 user functions; up to 256 motion/sequence programs", "label_en": "User drawings and programs", "label_th": "Drawing และโปรแกรมผู้ใช้" },
-        { "value": "M registers 64 kwords; S registers 8 kwords; I/O registers 32 kwords each; C registers 16 kwords", "label_en": "Data memory", "label_th": "หน่วยความจำข้อมูล" },
-        { "value": "128 kwords (32 kwords × 4 groups), 16 points defined", "label_en": "Data trace", "label_th": "Data trace" }
+        {
+          "value": "Ladder diagram (relay circuit); text-type language (numeric and logic operations)",
+          "label_en": "Programming languages",
+          "label_th": "ภาษาโปรแกรม"
+        },
+        {
+          "value": "High-speed scan 1 to 32 ms, low-speed scan 2 to 300 ms (integral multiple of MECHATROLINK communication cycle); MP2101: high-speed scan 0.5 to 32 ms, low-speed scan 2 to 300 ms (0.5 ms units)",
+          "label_en": "Scan time setting",
+          "label_th": "การตั้งเวลา scan"
+        },
+        {
+          "value": "DWG.A 64, DWG.I 64, DWG.H 200, DWG.L 500 drawings max.; up to 1,000 steps per drawing; up to 500 user functions; up to 256 motion/sequence programs",
+          "label_en": "User drawings and programs",
+          "label_th": "Drawing และโปรแกรมผู้ใช้"
+        },
+        {
+          "value": "M registers 64 kwords; S registers 8 kwords; I/O registers 32 kwords each; C registers 16 kwords",
+          "label_en": "Data memory",
+          "label_th": "หน่วยความจำข้อมูล"
+        },
+        {
+          "value": "128 kwords (32 kwords × 4 groups), 16 points defined",
+          "label_en": "Data trace",
+          "label_th": "Data trace"
+        }
       ]
     },
     {
       "title_en": "Motion control",
       "title_th": "Motion control",
       "rows": [
-        { "value": "Up to 16 axes", "label_en": "Controlled axes per module", "label_th": "จำนวนแกนที่ควบคุมต่อโมดูล" },
-        { "value": "Up to 16 linear axes, 2 circular axes, 3 helical axes", "label_en": "Interpolation", "label_th": "Interpolation" },
-        { "value": "Positioning, external positioning, zero point return, interpolation, JOG, STEP; speed, torque and phase control (MECHATROLINK-II only)", "label_en": "Control functions", "label_th": "ฟังก์ชันการควบคุม" },
-        { "value": "mm, inch, deg, pulse, m", "label_en": "Reference unit", "label_th": "หน่วยคำสั่ง" },
-        { "value": "Linear, asymmetric, S-curve, exponent", "label_en": "Acceleration/deceleration type", "label_th": "รูปแบบเร่ง/ลดความเร็ว" }
+        {
+          "value": "Up to 16 axes",
+          "label_en": "Controlled axes per module",
+          "label_th": "จำนวนแกนที่ควบคุมต่อโมดูล"
+        },
+        {
+          "value": "Up to 16 linear axes, 2 circular axes, 3 helical axes",
+          "label_en": "Interpolation",
+          "label_th": "Interpolation"
+        },
+        {
+          "value": "Positioning, external positioning, zero point return, interpolation, JOG, STEP; speed, torque and phase control (MECHATROLINK-II only)",
+          "label_en": "Control functions",
+          "label_th": "ฟังก์ชันการควบคุม"
+        },
+        {
+          "value": "mm, inch, deg, pulse, m",
+          "label_en": "Reference unit",
+          "label_th": "หน่วยคำสั่ง"
+        },
+        {
+          "value": "Linear, asymmetric, S-curve, exponent",
+          "label_en": "Acceleration/deceleration type",
+          "label_th": "รูปแบบเร่ง/ลดความเร็ว"
+        }
       ]
     },
     {
       "title_en": "Environment",
       "title_th": "สภาพแวดล้อม",
       "rows": [
-        { "value": "0 to 55 °C", "label_en": "Operating temperature", "label_th": "อุณหภูมิใช้งาน" },
-        { "value": "-25 to 85 °C", "label_en": "Storage temperature", "label_th": "อุณหภูมิเก็บรักษา" },
-        { "value": "30% to 95% (no condensation)", "label_en": "Humidity", "label_th": "ความชื้น" },
-        { "value": "EN 55011, EN 61000-6-2, EN 61000-6-4 (Group 1 Class A)", "label_en": "Conformity standards", "label_th": "มาตรฐาน" }
+        {
+          "value": "0 to 55 °C",
+          "label_en": "Operating temperature",
+          "label_th": "อุณหภูมิใช้งาน"
+        },
+        {
+          "value": "-25 to 85 °C",
+          "label_en": "Storage temperature",
+          "label_th": "อุณหภูมิเก็บรักษา"
+        },
+        {
+          "value": "30% to 95% (no condensation)",
+          "label_en": "Humidity",
+          "label_th": "ความชื้น"
+        },
+        {
+          "value": "EN 55011, EN 61000-6-2, EN 61000-6-4 (Group 1 Class A)",
+          "label_en": "Conformity standards",
+          "label_th": "มาตรฐาน"
+        }
       ]
     }
   ],
@@ -161,18 +281,56 @@
       "No official product page or catalog for MP2100 found on Yaskawa domains (yaskawa.com MP2100 page returns 404)"
     ],
     "inferred": [
-      { "field": "tagline / tagline_th", "text": "Whole tagline", "why": "Built from manual p.1-2 features and 'Using this Manual' intro." },
-      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from manual p.1-2 features and p.2-2 hardware specs; 'MP2000 series' from download path/folder name and MPE720 manual title." },
-      { "field": "highlights", "text": "Four highlight texts", "why": "Paraphrased from manual p.1-2 features (1)-(5)." },
-      { "field": "key_specs / spec_groups labels and grouping", "text": "Group titles and labels", "why": "Grouping chosen by editor." },
-      { "field": "spec_groups 'Models'", "text": "MP2100 = JAPMC-MC2100-E/-MC2100; MP2101 = JAPMC-MC2102-E", "why": "Pairing from p.2-2 table columns (interleaved in text extraction) and safety precautions model list." },
-      { "field": "spec_groups 'Operating/Storage temperature', 'Humidity', 'Conformity standards'", "text": "Values", "why": "p.2-3 environment table columns interleaved in text extraction; values paired with items by order." },
-      { "field": "spec_groups symbols", "text": "×, °C", "why": "pdftotext dropped these symbols; restored by editor." },
-      { "field": "spec_groups 'Stations by communication cycle (built-in SVB)'", "text": "9 stations at 1 ms; 21 at 2 ms", "why": "Read from MP2100M system configuration figure (built-in SVB of CPU Module) p.1-10 / p.2-17; applied to MP2100 since its CPU board is equivalent (p.1-4)." }
+      {
+        "field": "tagline / tagline_th",
+        "text": "Whole tagline",
+        "why": "Built from manual p.1-2 features and 'Using this Manual' intro."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from manual p.1-2 features and p.2-2 hardware specs; 'MP2000 series' from download path/folder name and MPE720 manual title."
+      },
+      {
+        "field": "highlights",
+        "text": "Four highlight texts",
+        "why": "Paraphrased from manual p.1-2 features (1)-(5)."
+      },
+      {
+        "field": "key_specs / spec_groups labels and grouping",
+        "text": "Group titles and labels",
+        "why": "Grouping chosen by editor."
+      },
+      {
+        "field": "spec_groups 'Models'",
+        "text": "MP2100 = JAPMC-MC2100-E/-MC2100; MP2101 = JAPMC-MC2102-E",
+        "why": "Pairing from p.2-2 table columns (interleaved in text extraction) and safety precautions model list."
+      },
+      {
+        "field": "spec_groups 'Operating/Storage temperature', 'Humidity', 'Conformity standards'",
+        "text": "Values",
+        "why": "p.2-3 environment table columns interleaved in text extraction; values paired with items by order."
+      },
+      {
+        "field": "spec_groups symbols",
+        "text": "×, °C",
+        "why": "pdftotext dropped these symbols; restored by editor."
+      },
+      {
+        "field": "spec_groups 'Stations by communication cycle (built-in SVB)'",
+        "text": "9 stations at 1 ms; 21 at 2 ms",
+        "why": "Read from MP2100M system configuration figure (built-in SVB of CPU Module) p.1-10 / p.2-17; applied to MP2100 since its CPU board is equivalent (p.1-4)."
+      }
     ],
     "conflicts": [
-      { "item": "Battery-backed memory", "detail": "p.2-2 hardware specs: SRAM 256 kBytes (battery backup). p.2-4 PLC function list: battery backup 512 kBytes. Page uses 256 kBytes from hardware specs; verify." },
-      { "item": "Manual cover title", "detail": "PDF cover and EU download page title read 'MP210/MP210M', while body text and file name say MP2100/MP2100M; treated as the MP2100 manual." }
+      {
+        "item": "Battery-backed memory",
+        "detail": "p.2-2 hardware specs: SRAM 256 kBytes (battery backup). p.2-4 PLC function list: battery backup 512 kBytes. Page uses 256 kBytes from hardware specs; verify."
+      },
+      {
+        "item": "Manual cover title",
+        "detail": "PDF cover and EU download page title read 'MP210/MP210M', while body text and file name say MP2100/MP2100M; treated as the MP2100 manual."
+      }
     ],
     "needs_manual_download": [],
     "variants": {
@@ -180,6 +338,356 @@
       "not_matched": "Base model 'JAPMC-MC2100' (no dash suffix) is NOT matched by prefix 'JAPMC-MC2100-'. MP2101 'JAPMC-MC2102-E' is also not matched; add 'JAPMC-MC2102-' if wanted. MP2100M/MP2101M (JAPMC-MC2140(-E), JAPMC-MC2142-E) and T variants (JAPMC-MC2102T-E, JAPMC-MC2142T-E) are covered by the same manual but left out of prefixes.",
       "discontinued": "No discontinuation notice found in the documents read. yaskawa.com MP-series page no longer lists MP2100 (MP2100 URL 404), but no legacy statement found; is_legacy left false. Verify."
     },
-    "website_category": "Machine Controller (PC board type)"
+    "website_category": "Machine Controller (PC board type)",
+    "review": [
+      {
+        "field": "comparison.models",
+        "text": "JAPMC-MC2100-E / JAPMC-MC2100, JAPMC-MC2140-E / JAPMC-MC2140",
+        "why": "Models with and without -E suffix listed as the same board; kept one row (-E) each",
+        "source": "mp2100 manual SIEP C880700 01E p.1-6, 2-2"
+      },
+      {
+        "field": "comparison.columns.flash / mass / current",
+        "text": "MP2100/MP2100M 8 MB; MP2101/MP2101M 16 MB; 0.5 A / 1.0 A; 140 g / 210 g",
+        "why": "pdftotext table layout scrambled; values assigned by board pairs from text 'MP2100/MP2100M 8 MBytes' and two-column layout (MP2100/MP2101 vs MP2100M/MP2101M)",
+        "source": "SIEP C880700 01E p.2-2"
+      },
+      {
+        "field": "comparison.accessories",
+        "text": "Optional Modules",
+        "why": "Optional Modules usable only with MP2100M/MP2101M via MP2100MEX + MP2200 base unit + EXIOIF; list limited to motion, CPU, I/O and main communication modules",
+        "source": "SIEP C880700 01E p.1-6–1-7"
+      },
+      {
+        "field": "comparison.accessories",
+        "text": "JAPMC-CM2302-E ... JAPMC-CM2308-E",
+        "why": "Accessory model list taken from MP3300 catalog ordering list (same MP2000 optional modules); -E models only",
+        "source": "KAEP C880725 03F p.56"
+      }
+    ],
+    "comparison_sources": [
+      {
+        "label": "MP2100/MP2100M User's Manual Design and Maintenance (SIEP C880700 01E)",
+        "url": "https://www.yaskawa.eu.com/Global%20Assets/Downloads/Technical_Documentation/MP_Machine%20Controller/MP2000%20Series/MP2100_MP2100M/MP2100_MP2100M_USER_S_MANUAL_DESIGN_AND_MAINTENANCE_SIEP_C880700_01.pdf"
+      },
+      {
+        "label": "Machine Controller MP3300 catalog (KAEP C880725 03F)",
+        "url": "https://www.e-mechatronics.com/download/datas/catalog/kaepc88072503/kaepc88072503f_5_0.pdf"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Power supply",
+        "label_th": "แหล่งจ่ายไฟ",
+        "value": "+5 VDC supplied from PCI bus"
+      },
+      {
+        "label_en": "SDRAM",
+        "label_th": "SDRAM",
+        "value": "16 MB"
+      },
+      {
+        "label_en": "SRAM",
+        "label_th": "SRAM",
+        "value": "256 kB: M registers, S registers, trace memory, alarm history (battery backup)"
+      },
+      {
+        "label_en": "Transmission speed",
+        "label_th": "ความเร็วการสื่อสาร",
+        "value": "4 Mbps (MECHATROLINK-I) or 10 Mbps (MECHATROLINK-II)"
+      },
+      {
+        "label_en": "Built-in I/O",
+        "label_th": "I/O ในตัว",
+        "value": "5 inputs (1 also interrupt input), 24 VDC, 4.1 mA, sink/source; 4 outputs, 24 VDC, 100 mA, open-collector sink"
+      },
+      {
+        "label_en": "Low-speed scan setting",
+        "label_th": "การตั้งเวลา low-speed scan",
+        "value": "2–300 ms"
+      },
+      {
+        "label_en": "Dimensions",
+        "label_th": "ขนาด",
+        "value": "106.68 × 174.63 mm (W × D), PCI half-size"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating: 0–55 °C; storage: -25–85 °C"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "30%–95% RH (no condensation)"
+      },
+      {
+        "label_en": "Conformity standards",
+        "label_th": "มาตรฐาน",
+        "value": "EN 55011, EN 61000-6-2, EN 61000-6-4 (Group 1, Class A)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "current",
+        "label_en": "Current consumption, max.",
+        "label_th": "กระแสที่ใช้สูงสุด",
+        "unit": "A",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Current, max. (A)",
+        "short_label_th": "กระแสสูงสุด (A)"
+      },
+      {
+        "key": "flash",
+        "label_en": "Flash memory",
+        "label_th": "หน่วยความจำ Flash",
+        "unit": "MB",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "user_area",
+        "label_en": "User area",
+        "label_th": "พื้นที่ผู้ใช้",
+        "unit": "MB",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "ml_channels",
+        "label_en": "Motion network channels",
+        "label_th": "จำนวนช่อง Motion network",
+        "unit": "",
+        "tab": "",
+        "align": "right",
+        "short_label_th": "ช่อง Motion network"
+      },
+      {
+        "key": "stations",
+        "label_en": "Connectable stations, max.",
+        "label_th": "จำนวนสถานีสูงสุด",
+        "unit": "",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "axes",
+        "label_en": "Servo axes, max.",
+        "label_th": "จำนวนแกนเซอร์โวสูงสุด",
+        "unit": "",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "hs_scan",
+        "label_en": "High-speed scan setting",
+        "label_th": "การตั้งเวลา high-speed scan",
+        "unit": "ms",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "High-speed scan (ms)",
+        "short_label_th": "High-speed scan (ms)"
+      },
+      {
+        "key": "mass",
+        "label_en": "Approx. mass",
+        "label_th": "น้ำหนักโดยประมาณ",
+        "unit": "g",
+        "tab": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "JAPMC-MC2100-E",
+        "specs": {
+          "current": "0.5",
+          "flash": "8",
+          "user_area": "5.5",
+          "ml_channels": "1",
+          "stations": "21",
+          "axes": "16",
+          "hs_scan": "1–32",
+          "mass": "140"
+        }
+      },
+      {
+        "model_code": "JAPMC-MC2102-E",
+        "specs": {
+          "current": "0.5",
+          "flash": "16",
+          "user_area": "11.5",
+          "ml_channels": "1",
+          "stations": "21",
+          "axes": "16",
+          "hs_scan": "0.5–32",
+          "mass": "140"
+        }
+      },
+      {
+        "model_code": "JAPMC-MC2140-E",
+        "specs": {
+          "current": "1.0",
+          "flash": "8",
+          "user_area": "5.5",
+          "ml_channels": "2",
+          "stations": "42",
+          "axes": "32",
+          "hs_scan": "0.5–32",
+          "mass": "210"
+        }
+      },
+      {
+        "model_code": "JAPMC-MC2142-E",
+        "specs": {
+          "current": "1.0",
+          "flash": "16",
+          "user_area": "11.5",
+          "ml_channels": "2",
+          "stations": "42",
+          "axes": "32",
+          "hs_scan": "0.5–32",
+          "mass": "210"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "JAPMC-EX2100",
+        "category_en": "Rack expansion",
+        "category_th": "ขยายแร็ก",
+        "description_en": "MP2100MEX expansion interface board for MP2100M/MP2101M, up to 3 MP2200 racks",
+        "description_th": "บอร์ด MP2100MEX สำหรับ MP2100M/MP2101M ต่อแร็ก MP2200 ได้สูงสุด 3 แร็ก"
+      },
+      {
+        "model_code": "JAPMC-EX2200-E",
+        "category_en": "Rack expansion",
+        "category_th": "ขยายแร็ก",
+        "description_en": "EXIOIF expansion interface module, up to 4 racks",
+        "description_th": "EXIOIF โมดูลเชื่อมต่อระหว่างแร็ก สูงสุด 4 แร็ก"
+      },
+      {
+        "model_code": "JEPMC-BU2200-E",
+        "category_en": "Rack expansion",
+        "category_th": "ขยายแร็ก",
+        "description_en": "MP2200 base unit MBU-01, 100/200 VAC, 9 slots",
+        "description_th": "Base unit MP2200 MBU-01, 100/200 VAC, 9 ช่อง"
+      },
+      {
+        "model_code": "JEPMC-BU2210-E",
+        "category_en": "Rack expansion",
+        "category_th": "ขยายแร็ก",
+        "description_en": "MP2200 base unit MBU-02, 24 VDC, 9 slots",
+        "description_th": "Base unit MP2200 MBU-02, 24 VDC, 9 ช่อง"
+      },
+      {
+        "model_code": "JAPMC-MC2310-E",
+        "category_en": "Motion module",
+        "category_th": "โมดูล Motion",
+        "description_en": "SVB-01, 1 channel MECHATROLINK-II",
+        "description_th": "SVB-01, MECHATROLINK-II 1 ช่อง"
+      },
+      {
+        "model_code": "JAPMC-MC2320-E",
+        "category_en": "Motion module",
+        "category_th": "โมดูล Motion",
+        "description_en": "SVC-01, 1 channel MECHATROLINK-III",
+        "description_th": "SVC-01, MECHATROLINK-III 1 ช่อง"
+      },
+      {
+        "model_code": "JAPMC-MC2300-E",
+        "category_en": "Motion module",
+        "category_th": "โมดูล Motion",
+        "description_en": "SVA-01, analog output, 2-axis servo control",
+        "description_th": "SVA-01, เอาต์พุตอนาล็อก ควบคุมเซอร์โว 2 แกน"
+      },
+      {
+        "model_code": "JAPMC-PL2310-E",
+        "category_en": "Motion module",
+        "category_th": "โมดูล Motion",
+        "description_en": "PO-01, pulse output, 4-axis servo control",
+        "description_th": "PO-01, เอาต์พุตพัลส์ ควบคุมเซอร์โว 4 แกน"
+      },
+      {
+        "model_code": "JAPMC-CP2700-E",
+        "category_en": "CPU module",
+        "category_th": "โมดูล CPU",
+        "description_en": "MPU-01 multiple-CPU module with CPU and SVC-01 functions",
+        "description_th": "MPU-01 โมดูล Multi-CPU มีฟังก์ชัน CPU และ SVC-01"
+      },
+      {
+        "model_code": "JAPMC-IO2300-E",
+        "category_en": "I/O module",
+        "category_th": "โมดูล I/O",
+        "description_en": "LIO-01, 16 inputs, 16 outputs (sinking), 1 pulse input",
+        "description_th": "LIO-01, อินพุต 16 จุด เอาต์พุต 16 จุด (sink), อินพุตพัลส์ 1 ช่อง"
+      },
+      {
+        "model_code": "JAPMC-CM2302-E",
+        "category_en": "Communication module",
+        "category_th": "โมดูลสื่อสาร",
+        "description_en": "218IF-02, RS-232C / Ethernet 100 Mbps",
+        "description_th": "218IF-02, RS-232C / Ethernet 100 Mbps"
+      },
+      {
+        "model_code": "JAPMC-CM2310-E",
+        "category_en": "Communication module",
+        "category_th": "โมดูลสื่อสาร",
+        "description_en": "217IF-01, RS-232C / RS-422 / 485",
+        "description_th": "217IF-01, RS-232C / RS-422 / 485"
+      },
+      {
+        "model_code": "JAPMC-CM2320-E",
+        "category_en": "Communication module",
+        "category_th": "โมดูลสื่อสาร",
+        "description_en": "260IF-01, RS-232C / DeviceNet",
+        "description_th": "260IF-01, RS-232C / DeviceNet"
+      },
+      {
+        "model_code": "JAPMC-CM2330-E",
+        "category_en": "Communication module",
+        "category_th": "โมดูลสื่อสาร",
+        "description_en": "261IF-01, RS-232C / PROFIBUS",
+        "description_th": "261IF-01, RS-232C / PROFIBUS"
+      },
+      {
+        "model_code": "JAPMC-CM2304-E",
+        "category_en": "Communication module",
+        "category_th": "โมดูลสื่อสาร",
+        "description_en": "263IF-01, EtherNet/IP",
+        "description_th": "263IF-01, EtherNet/IP"
+      },
+      {
+        "model_code": "JAPMC-CM2305-E",
+        "category_en": "Communication module",
+        "category_th": "โมดูลสื่อสาร",
+        "description_en": "264IF-01, EtherCAT slave",
+        "description_th": "264IF-01, EtherCAT slave"
+      },
+      {
+        "model_code": "JAPMC-CM2306-E",
+        "category_en": "Communication module",
+        "category_th": "โมดูลสื่อสาร",
+        "description_en": "266IF-01, PROFINET master",
+        "description_th": "266IF-01, PROFINET master"
+      },
+      {
+        "model_code": "JAPMC-CM2307-E",
+        "category_en": "Communication module",
+        "category_th": "โมดูลสื่อสาร",
+        "description_en": "266IF-02, PROFINET slave",
+        "description_th": "266IF-02, PROFINET slave"
+      },
+      {
+        "model_code": "JAPMC-CM2308-E",
+        "category_en": "Communication module",
+        "category_th": "โมดูลสื่อสาร",
+        "description_en": "269IF-01, CC-Link IE Field slave",
+        "description_th": "269IF-01, CC-Link IE Field slave"
+      }
+    ]
   }
 }

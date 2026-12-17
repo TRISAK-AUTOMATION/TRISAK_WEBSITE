@@ -350,7 +350,8 @@
 
 /* ---- series page ---- */
 .guide-series {
-  padding: calc(var(--header-offset, 72px) + clamp(28px, 4vw, 48px)) 0 clamp(36px, 5vw, 56px);
+  /* the page already starts below the fixed header: 32-48px to the breadcrumb */
+  padding: clamp(32px, 3vw, 48px) 0 clamp(48px, 4.5vw, 64px);
   background: linear-gradient(180deg, #f4f7ff 0%, #ffffff 100%);
 }
 
@@ -440,7 +441,8 @@
 
 /* key figures */
 .guide-figures {
-  padding: clamp(8px, 2vw, 16px) 0 clamp(36px, 5vw, 56px);
+  /* gap above comes from .guide-series bottom padding (48-64px) */
+  padding: 0 0 clamp(36px, 5vw, 56px);
 }
 
 .guide-figures__list {
@@ -472,11 +474,7 @@
   font-weight: 800;
   line-height: 1.15;
   color: var(--accent-signal);
-  /* value is ≤ 12 characters; clamp guards against longer data */
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+  /* never clipped: a value that does not fit is fixed in the data (≤ 12 characters) */
 }
 
 .guide-figures__item dt {
@@ -499,7 +497,7 @@
 
 .guide-about__text p {
   margin: 0 0 16px;
-  max-width: 72ch;
+  max-width: 720px;
   font-size: clamp(1.02rem, 1.3vw, 1.12rem);
   line-height: 1.8;
   color: #2a3558;
@@ -785,6 +783,10 @@
   .guide-figures__item:nth-child(n + 3) {
     border-top: 1px solid rgba(13, 41, 151, 0.14);
   }
+  /* 3 boxes: the last one takes the whole row, so no empty slot */
+  .guide-figures__item:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -892,9 +894,11 @@
 }
 .guide-series__visual:has(> img) {
   border: 1px solid var(--line);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
 }
+/* product fills 88% of the frame width */
 .guide-series__visual img {
-  padding: 8%;
+  padding: 6%;
 }
 @media (max-width: 860px) {
   .guide-series__visual {
@@ -917,4 +921,262 @@
 /* off-white photo backgrounds melt into the white frame */
 .series-visual img {
   mix-blend-mode: multiply;
+}
+
+/* ---- specifications of a series with several models (GuideComparison) ---- */
+/* every part shares the container's left edge; 48-64px between parts */
+.guide-compare__part + .guide-compare__part {
+  margin-top: clamp(48px, 5vw, 64px);
+}
+
+.guide-compare__title {
+  margin: 0 0 16px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #0b1b3f;
+}
+
+/* A. common specs: label 220-260px, at most 900px wide; two column pairs on desktop when long */
+.guide-compare__common {
+  max-width: 900px;
+  margin: 0;
+}
+
+.guide-compare__pair {
+  display: grid;
+  grid-template-columns: clamp(220px, 24vw, 260px) minmax(0, 1fr);
+  gap: 16px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+  break-inside: avoid;
+}
+
+.guide-compare__pair:first-child {
+  border-top: 0;
+}
+
+.guide-compare__pair dt {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.guide-compare__pair dd {
+  margin: 0;
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #0b1b3f;
+}
+
+@media (min-width: 1280px) {
+  .guide-compare__common.is-two {
+    max-width: none;
+    columns: 2;
+    column-gap: 48px;
+  }
+  .guide-compare__common.is-two .guide-compare__pair {
+    grid-template-columns: 220px minmax(0, 1fr);
+  }
+  /* each column's first item has no top rule */
+  .guide-compare__common.is-two .guide-compare__pair {
+    border-top: 0;
+    border-bottom: 1px solid var(--line);
+  }
+}
+
+@media (max-width: 640px) {
+  .guide-compare__pair {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
+
+.guide-compare__tabs,
+.guide-compare__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-bottom: 14px;
+}
+
+.guide-compare__tab {
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  font: inherit;
+  font-size: 14px;
+  color: #2a3558;
+  cursor: pointer;
+}
+
+.guide-compare__tab.is-active {
+  border-color: var(--accent-signal);
+  background: var(--accent-signal);
+  color: #fff;
+}
+
+.guide-compare__filter {
+  display: flex;
+  max-width: 100%;
+  min-width: 0;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.guide-compare__filter select {
+  padding: 6px 10px;
+  min-width: 0;
+  max-width: 100%;
+  text-overflow: ellipsis;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  font: inherit;
+  color: #0b1b3f;
+  background: #fff;
+}
+
+/* B/C. the frame carries the edge shadows; the box scrolls sideways only, never up/down */
+.guide-compare__frame {
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.guide-compare__frame::before,
+.guide-compare__frame::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 4;
+  width: 18px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.guide-compare__frame::before {
+  left: var(--model-col, 0);
+  background: linear-gradient(90deg, rgba(11, 27, 63, 0.12), transparent);
+}
+
+.guide-compare__frame::after {
+  right: 0;
+  background: linear-gradient(270deg, rgba(11, 27, 63, 0.12), transparent);
+}
+
+.guide-compare__frame.more-left::before,
+.guide-compare__frame.more-right::after {
+  opacity: 1;
+}
+
+/* overflow-x only when it has to scroll: a scroll box would stop the header sticking to the page */
+.guide-compare__scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+@media (min-width: 1280px) {
+  .guide-compare__scroll {
+    overflow: visible;
+  }
+}
+
+.guide-compare__table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 14.5px;
+  line-height: 1.45;
+}
+
+.guide-compare__table th,
+.guide-compare__table td {
+  padding: 11px 14px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+  background: #fff;
+}
+
+.guide-compare__table td {
+  white-space: nowrap;
+  color: #0b1b3f;
+}
+
+/* spec columns 100-140px, Model 140-160px; headers wrap (2 lines max: short_label ≤ 30 characters) */
+.guide-compare__table--models thead th {
+  min-width: 100px;
+  max-width: 140px;
+  white-space: normal;
+}
+
+.guide-compare__table--models thead th:first-child,
+.guide-compare__table--models tbody th {
+  min-width: 140px;
+  width: 150px;
+  max-width: 160px;
+}
+
+.guide-compare__table .is-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* band colour per variant group (base_model), thicker line between groups */
+.guide-compare__table tbody tr.is-band > * {
+  background: #f6f8fd;
+}
+
+.guide-compare__table tbody tr.is-group-start > * {
+  border-top: 2px solid rgba(13, 41, 151, 0.22);
+}
+
+.guide-compare__table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+/* header sticks under the menu bar while the page scrolls; Model column sticks left, solid background */
+.guide-compare__table thead th {
+  position: sticky;
+  top: var(--header-height, 72px);
+  z-index: 2;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.35;
+  vertical-align: bottom;
+  color: var(--text-muted);
+  background: #eef2fb;
+}
+
+/* phones: the box scrolls sideways, so sticky cannot follow the page; ScrollTable moves the header instead */
+.guide-compare__frame.is-sideways thead th {
+  top: 0;
+  transform: translateY(var(--head-y, 0));
+}
+
+.guide-compare__table tbody th {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  font-weight: 700;
+  white-space: nowrap;
+  color: #0b1b3f;
+}
+
+.guide-compare__table thead th:first-child {
+  left: 0;
+  z-index: 3;
+}
+
+.guide-compare__table tbody th a {
+  color: var(--accent-signal);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }

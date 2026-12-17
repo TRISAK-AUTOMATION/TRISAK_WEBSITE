@@ -167,13 +167,412 @@
   ],
   "is_new": false,
   "is_legacy": true,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "I/O capacity",
+        "label_th": "จำนวน I/O สูงสุด",
+        "value": "2,560 points"
+      },
+      {
+        "label_en": "Instruction execution time",
+        "label_th": "เวลาประมวลผลคำสั่ง",
+        "value": "Basic instructions: 0.04 µs min.; special instructions: 0.06 µs min."
+      },
+      {
+        "label_en": "DM Area",
+        "label_th": "พื้นที่ DM",
+        "value": "32 Kwords"
+      },
+      {
+        "label_en": "Timers / counters",
+        "label_th": "ไทเมอร์ / เคาน์เตอร์",
+        "value": "4,096 each"
+      },
+      {
+        "label_en": "Max. connectable Units",
+        "label_th": "จำนวนยูนิตสูงสุด",
+        "value": "10 per rack, 40 per PLC"
+      },
+      {
+        "label_en": "Max. Expansion Racks",
+        "label_th": "แร็กขยายสูงสุด",
+        "value": "3"
+      },
+      {
+        "label_en": "Pulse I/O Modules",
+        "label_th": "Pulse I/O Module",
+        "value": "2 max. (CPU unit version 2.0 or later)"
+      },
+      {
+        "label_en": "Peripheral port",
+        "label_th": "พอร์ต Peripheral",
+        "value": "USB 2.0 B-type"
+      },
+      {
+        "label_en": "Battery",
+        "label_th": "แบตเตอรี่",
+        "value": "CJ1W-BAT01"
+      }
+    ],
+    "columns": [
+      {
+        "key": "program",
+        "label_en": "Program capacity",
+        "label_th": "ความจุโปรแกรม",
+        "unit": "Ksteps",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "data_mem",
+        "label_en": "Data memory (DM + EM)",
+        "label_th": "หน่วยความจำข้อมูล (DM + EM)",
+        "unit": "Kwords",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Data memory (Kwords)",
+        "short_label_th": "หน่วยความจำข้อมูล (Kwords)"
+      },
+      {
+        "key": "ethernet",
+        "label_en": "Built-in EtherNet/IP port",
+        "label_th": "พอร์ต EtherNet/IP ในตัว",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "serial",
+        "label_en": "Serial port",
+        "label_th": "พอร์ตอนุกรม",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "overhead",
+        "label_en": "Overhead time (normal mode)",
+        "label_th": "เวลา Overhead (โหมดปกติ)",
+        "unit": "µs",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Overhead time (µs)"
+      },
+      {
+        "key": "current",
+        "label_en": "Current consumption at 5 VDC",
+        "label_th": "กระแสไฟที่ 5 VDC",
+        "unit": "A",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Current at 5 VDC (A)"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight, max.",
+        "label_th": "น้ำหนักสูงสุด",
+        "unit": "g",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "width",
+        "label_en": "Unit width",
+        "label_th": "ความกว้างยูนิต",
+        "unit": "mm",
+        "tab": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "CJ2M-CPU11",
+        "specs": {
+          "program": "5",
+          "data_mem": "64",
+          "ethernet": "No",
+          "serial": "RS-232C (built-in)",
+          "overhead": "160",
+          "current": "0.5",
+          "weight": "130",
+          "width": "31"
+        }
+      },
+      {
+        "model_code": "CJ2M-CPU12",
+        "specs": {
+          "program": "10",
+          "data_mem": "64",
+          "ethernet": "No",
+          "serial": "RS-232C (built-in)",
+          "overhead": "160",
+          "current": "0.5",
+          "weight": "130",
+          "width": "31"
+        }
+      },
+      {
+        "model_code": "CJ2M-CPU13",
+        "specs": {
+          "program": "20",
+          "data_mem": "64",
+          "ethernet": "No",
+          "serial": "RS-232C (built-in)",
+          "overhead": "160",
+          "current": "0.5",
+          "weight": "130",
+          "width": "31"
+        }
+      },
+      {
+        "model_code": "CJ2M-CPU14",
+        "specs": {
+          "program": "30",
+          "data_mem": "160",
+          "ethernet": "No",
+          "serial": "RS-232C (built-in)",
+          "overhead": "160",
+          "current": "0.5",
+          "weight": "130",
+          "width": "31"
+        }
+      },
+      {
+        "model_code": "CJ2M-CPU15",
+        "specs": {
+          "program": "60",
+          "data_mem": "160",
+          "ethernet": "No",
+          "serial": "RS-232C (built-in)",
+          "overhead": "160",
+          "current": "0.5",
+          "weight": "130",
+          "width": "31"
+        }
+      },
+      {
+        "model_code": "CJ2M-CPU31",
+        "specs": {
+          "program": "5",
+          "data_mem": "64",
+          "ethernet": "Yes",
+          "serial": "Via Serial Option Board",
+          "overhead": "270",
+          "current": "0.7",
+          "weight": "190",
+          "width": "62"
+        }
+      },
+      {
+        "model_code": "CJ2M-CPU32",
+        "specs": {
+          "program": "10",
+          "data_mem": "64",
+          "ethernet": "Yes",
+          "serial": "Via Serial Option Board",
+          "overhead": "270",
+          "current": "0.7",
+          "weight": "190",
+          "width": "62"
+        }
+      },
+      {
+        "model_code": "CJ2M-CPU33",
+        "specs": {
+          "program": "20",
+          "data_mem": "64",
+          "ethernet": "Yes",
+          "serial": "Via Serial Option Board",
+          "overhead": "270",
+          "current": "0.7",
+          "weight": "190",
+          "width": "62"
+        }
+      },
+      {
+        "model_code": "CJ2M-CPU34",
+        "specs": {
+          "program": "30",
+          "data_mem": "160",
+          "ethernet": "Yes",
+          "serial": "Via Serial Option Board",
+          "overhead": "270",
+          "current": "0.7",
+          "weight": "190",
+          "width": "62"
+        }
+      },
+      {
+        "model_code": "CJ2M-CPU35",
+        "specs": {
+          "program": "60",
+          "data_mem": "160",
+          "ethernet": "Yes",
+          "serial": "Via Serial Option Board",
+          "overhead": "270",
+          "current": "0.7",
+          "weight": "190",
+          "width": "62"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "CJ2M-MD211",
+        "category_en": "Pulse I/O Module",
+        "category_th": "Pulse I/O Module",
+        "description_en": "Sinking outputs, MIL connector; 10 inputs, 6 outputs (2 pulse, 2 PWM)",
+        "description_th": "เอาต์พุตแบบ Sinking, คอนเนกเตอร์ MIL; 10 อินพุต, 6 เอาต์พุต (พัลส์ 2, PWM 2)"
+      },
+      {
+        "model_code": "CJ2M-MD212",
+        "category_en": "Pulse I/O Module",
+        "category_th": "Pulse I/O Module",
+        "description_en": "Sourcing outputs, MIL connector; 10 inputs, 6 outputs (2 pulse, 2 PWM)",
+        "description_th": "เอาต์พุตแบบ Sourcing, คอนเนกเตอร์ MIL; 10 อินพุต, 6 เอาต์พุต (พัลส์ 2, PWM 2)"
+      },
+      {
+        "model_code": "CP1W-CIF01",
+        "category_en": "Serial Option Board",
+        "category_th": "Serial Option Board",
+        "description_en": "RS-232C, for CJ2M-CPU3□; 15 m max.",
+        "description_th": "RS-232C สำหรับ CJ2M-CPU3□; ระยะสูงสุด 15 m"
+      },
+      {
+        "model_code": "CP1W-CIF11",
+        "category_en": "Serial Option Board",
+        "category_th": "Serial Option Board",
+        "description_en": "RS-422A/485, for CJ2M-CPU3□; 50 m max.",
+        "description_th": "RS-422A/485 สำหรับ CJ2M-CPU3□; ระยะสูงสุด 50 m"
+      },
+      {
+        "model_code": "CP1W-CIF12",
+        "category_en": "Serial Option Board",
+        "category_th": "Serial Option Board",
+        "description_en": "Isolated RS-422A/485, for CJ2M-CPU3□; 500 m max.",
+        "description_th": "RS-422A/485 แบบแยกฉนวน สำหรับ CJ2M-CPU3□; ระยะสูงสุด 500 m"
+      },
+      {
+        "model_code": "CJ1W-PA205R",
+        "category_en": "Power Supply Unit",
+        "category_th": "ยูนิตแหล่งจ่ายไฟ",
+        "description_en": "100–240 VAC, RUN output; 5.0 A at 5 VDC, 0.8 A at 24 VDC",
+        "description_th": "100–240 VAC มีเอาต์พุต RUN; 5.0 A ที่ 5 VDC, 0.8 A ที่ 24 VDC"
+      },
+      {
+        "model_code": "CJ1W-PA205C",
+        "category_en": "Power Supply Unit",
+        "category_th": "ยูนิตแหล่งจ่ายไฟ",
+        "description_en": "100–240 VAC, replacement notification; 5.0 A at 5 VDC, 0.8 A at 24 VDC",
+        "description_th": "100–240 VAC แจ้งเตือนเวลาเปลี่ยน; 5.0 A ที่ 5 VDC, 0.8 A ที่ 24 VDC"
+      },
+      {
+        "model_code": "CJ1W-PA202",
+        "category_en": "Power Supply Unit",
+        "category_th": "ยูนิตแหล่งจ่ายไฟ",
+        "description_en": "100–240 VAC; 2.8 A at 5 VDC, 0.4 A at 24 VDC",
+        "description_th": "100–240 VAC; 2.8 A ที่ 5 VDC, 0.4 A ที่ 24 VDC"
+      },
+      {
+        "model_code": "CJ1W-PD025",
+        "category_en": "Power Supply Unit",
+        "category_th": "ยูนิตแหล่งจ่ายไฟ",
+        "description_en": "24 VDC; 5.0 A at 5 VDC, 0.8 A at 24 VDC",
+        "description_th": "24 VDC; 5.0 A ที่ 5 VDC, 0.8 A ที่ 24 VDC"
+      },
+      {
+        "model_code": "CJ1W-PD022",
+        "category_en": "Power Supply Unit",
+        "category_th": "ยูนิตแหล่งจ่ายไฟ",
+        "description_en": "24 VDC, non-insulated; 2.0 A at 5 VDC, 0.4 A at 24 VDC",
+        "description_th": "24 VDC แบบไม่แยกฉนวน; 2.0 A ที่ 5 VDC, 0.4 A ที่ 24 VDC"
+      },
+      {
+        "model_code": "HMC-EF183",
+        "category_en": "Memory Card",
+        "category_th": "Memory Card",
+        "description_en": "Flash memory, 128 MB",
+        "description_th": "หน่วยความจำแฟลช 128 MB"
+      },
+      {
+        "model_code": "HMC-EF283",
+        "category_en": "Memory Card",
+        "category_th": "Memory Card",
+        "description_en": "Flash memory, 256 MB",
+        "description_th": "หน่วยความจำแฟลช 256 MB"
+      },
+      {
+        "model_code": "HMC-EF583",
+        "category_en": "Memory Card",
+        "category_th": "Memory Card",
+        "description_en": "Flash memory, 512 MB",
+        "description_th": "หน่วยความจำแฟลช 512 MB"
+      },
+      {
+        "model_code": "HMC-AP001",
+        "category_en": "Memory Card Adapter",
+        "category_th": "อะแดปเตอร์ Memory Card",
+        "description_en": "For PCMCIA slot in a personal computer",
+        "description_th": "สำหรับช่อง PCMCIA ของคอมพิวเตอร์"
+      },
+      {
+        "model_code": "CJ1W-IC101",
+        "category_en": "I/O Control Unit",
+        "category_th": "ยูนิตควบคุม I/O",
+        "description_en": "Required on the CPU Rack to connect an Expansion Rack",
+        "description_th": "ต้องใช้บนแร็ก CPU เพื่อต่อแร็กขยาย"
+      },
+      {
+        "model_code": "CJ1W-II101",
+        "category_en": "I/O Interface Unit",
+        "category_th": "ยูนิตอินเทอร์เฟซ I/O",
+        "description_en": "One required on each Expansion Rack",
+        "description_th": "ต้องใช้ 1 ตัวบนแร็กขยายแต่ละแร็ก"
+      },
+      {
+        "model_code": "CJ1W-TER01",
+        "category_en": "End Cover",
+        "category_th": "ฝาปิดท้าย",
+        "description_en": "Connects to the right end of the rack",
+        "description_th": "ติดที่ปลายขวาของแร็ก"
+      },
+      {
+        "model_code": "CJ1W-BAT01",
+        "category_en": "Battery",
+        "category_th": "แบตเตอรี่",
+        "description_en": "Backup battery for CJ2 CPU Unit",
+        "description_th": "แบตเตอรี่สำรองสำหรับ CPU CJ2"
+      }
+    ]
+  },
   "_report": {
     "status": "partial",
     "source_files": [
-      { "file": "w472_cj2_cpu_units_hardware_users_manual_en.pdf", "revision": "W472-E1-16 (0723)", "url": "https://files.omron.eu/downloads/latest/manual/en/w472_cj2_cpu_units_hardware_users_manual_en.pdf", "pages_used": "1-2 to 1-12 (features), 1-13 General Specifications, 1-14 to 1-20 Performance Specifications" },
-      { "file": "w486_cj2m-md21x_pulse_i_o_module_users_manual_en.pdf", "revision": "W486-E1-02 (0217)", "url": "https://files.omron.eu/downloads/latest/manual/en/w486_cj2m-md21x_pulse_i_o_module_users_manual_en.pdf", "pages_used": "1-2 (models MD211/MD212), 3-9 (connector)" },
-      { "file": "cj2_series_brochure_en.pdf", "revision": "CD_EN-01 (undated, 'Available as of Q3 2010')", "url": "https://files.omron.eu/downloads/latest/brochure/en/cj2_series_brochure_en.pdf", "pages_used": "2-8 (CJ2M overview, USB, Pulse I/O), 16 accessories" },
-      { "file": "cj2m-cpuxx_discontinuation_notice_en.pdf", "revision": "20260401_DOP_00001, issued 14 April 2026 (Europe only)", "url": "https://files.omron.eu/downloads/latest/discontinuation_notice/en/cj2m-cpuxx_discontinuation_notice_en.pdf", "pages_used": "all 3 pages (dates, replacement table, 3,000 pps tag data link value)" }
+      {
+        "file": "w472_cj2_cpu_units_hardware_users_manual_en.pdf",
+        "revision": "W472-E1-16 (0723)",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/w472_cj2_cpu_units_hardware_users_manual_en.pdf",
+        "pages_used": "1-2 to 1-12 (features), 1-13 General Specifications, 1-14 to 1-20 Performance Specifications"
+      },
+      {
+        "file": "w486_cj2m-md21x_pulse_i_o_module_users_manual_en.pdf",
+        "revision": "W486-E1-02 (0217)",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/w486_cj2m-md21x_pulse_i_o_module_users_manual_en.pdf",
+        "pages_used": "1-2 (models MD211/MD212), 3-9 (connector)"
+      },
+      {
+        "file": "cj2_series_brochure_en.pdf",
+        "revision": "CD_EN-01 (undated, 'Available as of Q3 2010')",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/cj2_series_brochure_en.pdf",
+        "pages_used": "2-8 (CJ2M overview, USB, Pulse I/O), 16 accessories"
+      },
+      {
+        "file": "cj2m-cpuxx_discontinuation_notice_en.pdf",
+        "revision": "20260401_DOP_00001, issued 14 April 2026 (Europe only)",
+        "url": "https://files.omron.eu/downloads/latest/discontinuation_notice/en/cj2m-cpuxx_discontinuation_notice_en.pdf",
+        "pages_used": "all 3 pages (dates, replacement table, 3,000 pps tag data link value)"
+      }
     ],
     "empty_fields": [
       "highlights[].image",
@@ -183,30 +582,132 @@
       "Clock accuracy, power interrupt detection, detailed W473 software functions (W473 not downloaded)"
     ],
     "inferred": [
-      { "field": "tagline / tagline_th", "text": "Modular CJ-series CPU for general machine automation, with USB, optional EtherNet/IP and Pulse I/O.", "why": "Written by editor from brochure 'CJ2M for basic machine automation' and W472 feature list." },
-      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarised from brochure p.7 and W472 1-1 / 1-3." },
-      { "field": "key_specs '5K to 60K steps'", "text": "5K to 60K steps", "why": "Range taken from W472 User Memory row (CPU11/31 to CPU15/35) and brochure 'from 5 Ksteps to 60 Ksteps'." },
-      { "field": "key_specs '100 kpps × 4'", "text": "100 kpps × 4", "why": "W472: pulse outputs 4 max. (2 per Pulse I/O Module), 1 pps to 100 kpps; combined by editor." },
-      { "field": "spec_groups 'EM Area' bank mapping", "text": "CPU11/12/13, 31/32/33: × 1 bank; CPU14/15, 34/35: × 4 banks", "why": "W472 table header spans interleaved in text extraction; mapping confirmed with brochure ordering table data memory 64K (5K/10K/20K steps) vs 160K (30K/60K steps) and discontinuation notice '32k words x 4bank max'." },
-      { "field": "spec_groups 'CPU Bus Units'", "text": "CJ2M-CPU1□: 16; CJ2M-CPU3□: 15", "why": "W472 rows are interleaved in extraction; value paired to CPU Bus Units row by editor (consistent with existing CJ Series page)." },
-      { "field": "spec_groups 'Storage temperature'", "text": "-20 to 70 °C", "why": "pdftotext dropped the minus sign ('20 to 70C'); restored by editor." },
-      { "field": "spec_groups 'Tag data links' 3,000 pps", "text": "3,000 pps", "why": "From discontinuation notice CJ2M-CPU3□ column and W472 '3,000 packets per second'." },
-      { "field": "spec_groups 'Memory Card' (OMRON HMC-EF series)", "text": "HMC-EF series", "why": "Model series read from brochure accessories table (HMC-EF183/283/583), which is misaligned in extraction." },
-      { "field": "spec_groups symbols lost in PDF text extraction", "text": "μ, ×, °", "why": "pdftotext dropped these symbols; restored by editor." },
-      { "field": "spec_groups grouping and labels", "text": "Group titles", "why": "Grouping chosen by editor." },
-      { "field": "applications_en / application_items", "text": "Packaging machines; General machine automation; Positioning with pulse-train servo or stepper drives; Upgrades from CJ1 CPU Units", "why": "First two from brochure 'ideal for packaging and general machine automation'; positioning from Pulse I/O description; CJ1 upgrade from brochure 'CJ2 can directly replace any CJ1 CPU' and replacement guide P068 listed on Omron EU page." },
-      { "field": "catalog_url", "text": "P059 CJ2-series datasheet", "why": "Listed on Omron EU CJ Series page and URL confirmed live (HTTP 200), but file is 18.7 MB and was not downloaded or read." },
-      { "field": "is_legacy", "text": "true", "why": "Omron Europe discontinuation notice (14 April 2026): CJ2M-CPU3□ discontinued globally (last order end of March 2027), CJ2M-CPU1□ discontinued in Europe only (last order end of June 2027); replacement CJ3M-CPU1□/3□. CJ2M-MD21□ Pulse I/O Modules are not discontinued (listed for use with CJ3M)." }
+      {
+        "field": "tagline / tagline_th",
+        "text": "Modular CJ-series CPU for general machine automation, with USB, optional EtherNet/IP and Pulse I/O.",
+        "why": "Written by editor from brochure 'CJ2M for basic machine automation' and W472 feature list."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarised from brochure p.7 and W472 1-1 / 1-3."
+      },
+      {
+        "field": "key_specs '5K to 60K steps'",
+        "text": "5K to 60K steps",
+        "why": "Range taken from W472 User Memory row (CPU11/31 to CPU15/35) and brochure 'from 5 Ksteps to 60 Ksteps'."
+      },
+      {
+        "field": "key_specs '100 kpps × 4'",
+        "text": "100 kpps × 4",
+        "why": "W472: pulse outputs 4 max. (2 per Pulse I/O Module), 1 pps to 100 kpps; combined by editor."
+      },
+      {
+        "field": "spec_groups 'EM Area' bank mapping",
+        "text": "CPU11/12/13, 31/32/33: × 1 bank; CPU14/15, 34/35: × 4 banks",
+        "why": "W472 table header spans interleaved in text extraction; mapping confirmed with brochure ordering table data memory 64K (5K/10K/20K steps) vs 160K (30K/60K steps) and discontinuation notice '32k words x 4bank max'."
+      },
+      {
+        "field": "spec_groups 'CPU Bus Units'",
+        "text": "CJ2M-CPU1□: 16; CJ2M-CPU3□: 15",
+        "why": "W472 rows are interleaved in extraction; value paired to CPU Bus Units row by editor (consistent with existing CJ Series page)."
+      },
+      {
+        "field": "spec_groups 'Storage temperature'",
+        "text": "-20 to 70 °C",
+        "why": "pdftotext dropped the minus sign ('20 to 70C'); restored by editor."
+      },
+      {
+        "field": "spec_groups 'Tag data links' 3,000 pps",
+        "text": "3,000 pps",
+        "why": "From discontinuation notice CJ2M-CPU3□ column and W472 '3,000 packets per second'."
+      },
+      {
+        "field": "spec_groups 'Memory Card' (OMRON HMC-EF series)",
+        "text": "HMC-EF series",
+        "why": "Model series read from brochure accessories table (HMC-EF183/283/583), which is misaligned in extraction."
+      },
+      {
+        "field": "spec_groups symbols lost in PDF text extraction",
+        "text": "μ, ×, °",
+        "why": "pdftotext dropped these symbols; restored by editor."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles",
+        "why": "Grouping chosen by editor."
+      },
+      {
+        "field": "applications_en / application_items",
+        "text": "Packaging machines; General machine automation; Positioning with pulse-train servo or stepper drives; Upgrades from CJ1 CPU Units",
+        "why": "First two from brochure 'ideal for packaging and general machine automation'; positioning from Pulse I/O description; CJ1 upgrade from brochure 'CJ2 can directly replace any CJ1 CPU' and replacement guide P068 listed on Omron EU page."
+      },
+      {
+        "field": "catalog_url",
+        "text": "P059 CJ2-series datasheet",
+        "why": "Listed on Omron EU CJ Series page and URL confirmed live (HTTP 200), but file is 18.7 MB and was not downloaded or read."
+      },
+      {
+        "field": "is_legacy",
+        "text": "true",
+        "why": "Omron Europe discontinuation notice (14 April 2026): CJ2M-CPU3□ discontinued globally (last order end of March 2027), CJ2M-CPU1□ discontinued in Europe only (last order end of June 2027); replacement CJ3M-CPU1□/3□. CJ2M-MD21□ Pulse I/O Modules are not discontinued (listed for use with CJ3M)."
+      },
+      {
+        "field": "comparison.models width",
+        "text": "62 / 31",
+        "why": "From the unit width table p.5-8 (CJ2M-CPU3□ 62 mm, CPU1□ 31 mm), matching the existing spec_groups dimensions."
+      }
     ],
     "needs_manual_download": [
-      { "file": "p059_cj2-series_programmable_controller_datasheet_en.pdf (CJ2 datasheet P059, 18.7 MB > 10 MB)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/p059_cj2-series_programmable_controller_datasheet_en.pdf" },
-      { "file": "w473_cj2_cpu_units_software_users_manual_en.pdf (CJ2 Software User's Manual W473, 10.6 MB > 10 MB)", "url": "https://files.omron.eu/downloads/latest/manual/en/w473_cj2_cpu_units_software_users_manual_en.pdf" },
-      { "file": "industrial.omron.eu CJ2M product page (404; CJ2M now only on the CJ Series page)", "url": "https://industrial.omron.eu/en/products/cj2m" }
+      {
+        "file": "p059_cj2-series_programmable_controller_datasheet_en.pdf (CJ2 datasheet P059, 18.7 MB > 10 MB)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/p059_cj2-series_programmable_controller_datasheet_en.pdf"
+      },
+      {
+        "file": "w473_cj2_cpu_units_software_users_manual_en.pdf (CJ2 Software User's Manual W473, 10.6 MB > 10 MB)",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/w473_cj2_cpu_units_software_users_manual_en.pdf"
+      },
+      {
+        "file": "industrial.omron.eu CJ2M product page (404; CJ2M now only on the CJ Series page)",
+        "url": "https://industrial.omron.eu/en/products/cj2m"
+      }
     ],
     "variants": {
       "included": "CJ2M-CPU11, CJ2M-CPU12, CJ2M-CPU13, CJ2M-CPU14, CJ2M-CPU15 (Simple, RS-232C), CJ2M-CPU31, CJ2M-CPU32, CJ2M-CPU33, CJ2M-CPU34, CJ2M-CPU35 (Standard, EtherNet/IP), CJ2M-MD211 / CJ2M-MD212 Pulse I/O Modules. All start with 'CJ2M-'.",
       "excluded": "CJ2H CPU Units, CJ1 and CJ3M CPU Units (separate series); CP1W- option boards, CJ1W-BAT01, HMC-EF memory cards and other accessories have other prefixes and are not matched.",
       "discontinued": "Yes, per Omron Europe notice dated 14 April 2026: CJ2M-CPU3□ last order end of March 2027 / last shipping end of June 2027 (global); CJ2M-CPU1□ last order end of June 2027 / last shipping end of September 2027 (Europe only, CE marking withdrawn). Replacement: CJ3M-CPU1□/3□ (program, I/O units and wiring compatible)."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "CJ2 CPU Unit Hardware User's Manual (W472-E1-16)",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/w472_cj2_cpu_units_hardware_users_manual_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models data_mem",
+        "text": "64 / 160",
+        "why": "p.2-6 table is not row-aligned in the text; mapped by the EM banks in Performance Specifications p.1-15 (CPU11/12/13, 31/32/33: 1 bank; CPU14/15, 34/35: 4 banks).",
+        "source": "W472-E1-16 p.1-15, 2-6"
+      },
+      {
+        "field": "comparison.models weight",
+        "text": "190 (CPU3□) / 130 (CPU1□)",
+        "why": "Includes End Cover and battery; CPU3□ excludes the Serial Option Board.",
+        "source": "W472-E1-16 p.2-6"
+      },
+      {
+        "field": "comparison.models",
+        "text": "All CJ2M-CPU units",
+        "why": "Sources list a CJ2M-CPU discontinuation notice / upgrade to CJ3M (14 April 2026).",
+        "source": "cj2m-cpuxx_discontinuation_notice_en.pdf"
+      },
+      {
+        "field": "comparison.accessories CP1W-CIF12",
+        "text": "CP1W-CIF12",
+        "why": "Manual says CP1W-CIF12 also means CP1W-CIF12-V1.",
+        "source": "W472-E1-16 p.1-8"
+      }
+    ]
   }
 }

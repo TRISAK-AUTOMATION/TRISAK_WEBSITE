@@ -138,12 +138,395 @@
   ],
   "is_new": false,
   "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Ambient operating humidity",
+        "label_th": "ความชื้นขณะใช้งาน",
+        "value": "35% to 95% (no condensation)"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "20 MΩ min. (at 500 VDC) between cable terminals and case"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันไฟฟ้า",
+        "value": "1,000 VAC (50/60 Hz) for 1 min between cable terminals and case, leakage current 5 mA max."
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP67 (IEC 60529); antenna oil resistance to OMRON in-house standard (former JEM1030, equivalent to IP67g). Connector: IP67/IP65 on -W (waterproof connector), not waterproof on -R and HS51"
+      },
+      {
+        "label_en": "Connection",
+        "label_th": "การต่อ",
+        "value": "Detachable amplifier unit type: connects to V680-HA63A/HA63B amplifier unit"
+      }
+    ],
+    "columns": [
+      {
+        "key": "shape",
+        "label_en": "Shape",
+        "label_th": "รูปทรง",
+        "unit": "",
+        "tab": "General",
+        "align": "left"
+      },
+      {
+        "key": "size",
+        "label_en": "Dimensions",
+        "label_th": "ขนาด",
+        "unit": "mm",
+        "tab": "General",
+        "align": "left"
+      },
+      {
+        "key": "cable",
+        "label_en": "Cable / connector",
+        "label_th": "สาย / คอนเนกเตอร์",
+        "unit": "",
+        "tab": "General",
+        "align": "left"
+      },
+      {
+        "key": "length",
+        "label_en": "Cable length",
+        "label_th": "ความยาวสาย",
+        "unit": "m",
+        "tab": "General",
+        "align": "left"
+      },
+      {
+        "key": "material",
+        "label_en": "Materials",
+        "label_th": "วัสดุ",
+        "unit": "",
+        "tab": "General",
+        "align": "left"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight, approx.",
+        "label_th": "น้ำหนักโดยประมาณ",
+        "unit": "g",
+        "tab": "General",
+        "align": "left"
+      },
+      {
+        "key": "t_op",
+        "label_en": "Operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "unit": "°C",
+        "tab": "Environment",
+        "align": "right"
+      },
+      {
+        "key": "t_st",
+        "label_en": "Storage temperature",
+        "label_th": "อุณหภูมิเก็บรักษา",
+        "unit": "°C",
+        "tab": "Environment",
+        "align": "right"
+      },
+      {
+        "key": "vib",
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "unit": "",
+        "tab": "Environment",
+        "align": "left"
+      },
+      {
+        "key": "shock",
+        "label_en": "Shock resistance (X, Y, Z, 3 times each)",
+        "label_th": "ทนแรงกระแทก (แกน X, Y, Z แกนละ 3 ครั้ง)",
+        "unit": "m/s²",
+        "tab": "Environment",
+        "align": "right",
+        "short_label_en": "Shock (m/s²)",
+        "short_label_th": "ทนแรงกระแทก (m/s²)"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "V680-HS51",
+        "specs": {
+          "shape": "Cylindrical",
+          "size": "M12 × 35",
+          "cable": "Standard cable, non-waterproof connector",
+          "length": "2",
+          "material": "ABS, brass, epoxy resin filling",
+          "weight": "55 (with 2 m cable)",
+          "t_op": "-10 to 60",
+          "t_st": "-25 to 75",
+          "vib": "10–2,000 Hz, 1.5 mm double amplitude, 150 m/s², 10 sweeps in X, Y, Z, 15 min each",
+          "shock": "1,000"
+        }
+      },
+      {
+        "model_code": "V680-HS52",
+        "specs": {
+          "shape": "Cylindrical",
+          "size": "M22 × 65",
+          "cable": "-W: standard cable, waterproof connector; -R: flexible cable, non-waterproof connector",
+          "length": "2 or 12.5",
+          "material": "ABS, brass, epoxy resin filling",
+          "weight": "850 (with 12.5 m cable)",
+          "t_op": "-10 to 60",
+          "t_st": "-25 to 75",
+          "vib": "10–500 Hz, 1.5 mm double amplitude, 100 m/s², 10 sweeps in X, Y, Z, 8 min each",
+          "shock": "500"
+        }
+      },
+      {
+        "model_code": "V680-HS63",
+        "specs": {
+          "shape": "Square",
+          "size": "40 × 53 × 23",
+          "cable": "-W: standard cable, waterproof connector; -R: flexible cable, non-waterproof connector",
+          "length": "2 or 12.5",
+          "material": "ABS, epoxy resin filling",
+          "weight": "850 (with 12.5 m cable)",
+          "t_op": "-10 to 60",
+          "t_st": "-25 to 75",
+          "vib": "10–500 Hz, 1.5 mm double amplitude, 100 m/s², 10 sweeps in X, Y, Z, 11 min each",
+          "shock": "500"
+        }
+      },
+      {
+        "model_code": "V680-HS65",
+        "specs": {
+          "shape": "Square",
+          "size": "100 × 100 × 30",
+          "cable": "-W: standard cable, waterproof connector; -R: flexible cable, non-waterproof connector",
+          "length": "2 or 12.5",
+          "material": "ABS, epoxy resin filling",
+          "weight": "1,100 (with 12.5 m cable)",
+          "t_op": "-25 to 70",
+          "t_st": "-40 to 85",
+          "vib": "10–500 Hz, 1.5 mm double amplitude, 100 m/s², 10 sweeps in X, Y, Z, 11 min each",
+          "shock": "500"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "V680-HA63A",
+        "category_en": "Amplifier unit",
+        "category_th": "ชุดขยายสัญญาณ",
+        "description_en": "For 1-kbyte ID tags, 25 × 40 × 65 mm, cable 5 m or 10 m",
+        "description_th": "สำหรับ ID Tag 1 kbyte, 25 × 40 × 65 mm, สาย 5 m หรือ 10 m"
+      },
+      {
+        "model_code": "V680-HA63B",
+        "category_en": "Amplifier unit",
+        "category_th": "ชุดขยายสัญญาณ",
+        "description_en": "For 2-/8-/32-kbyte ID tags, 25 × 40 × 65 mm, cable 5 m or 10 m",
+        "description_th": "สำหรับ ID Tag 2/8/32 kbyte, 25 × 40 × 65 mm, สาย 5 m หรือ 10 m"
+      },
+      {
+        "model_code": "V680-H01-V2",
+        "category_en": "Read/write antenna (built-in amplifier)",
+        "category_th": "เสาอากาศอ่าน/เขียน (มีแอมป์ในตัว)",
+        "description_en": "Square, 250 × 200 × 35 mm, cable 0.5 m; connect with V700-A40-W antenna cable (max. 30.5 m)",
+        "description_th": "ทรงสี่เหลี่ยม 250 × 200 × 35 mm สาย 0.5 m ต่อด้วยสาย V700-A40-W (สูงสุด 30.5 m)"
+      },
+      {
+        "model_code": "V700-A40-W",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Antenna cable for V680-H01-V2 to controller",
+        "description_th": "สายต่อ V680-H01-V2 กับคอนโทรลเลอร์"
+      },
+      {
+        "model_code": "V680-CA5D01-V2",
+        "category_en": "Controller",
+        "category_th": "คอนโทรลเลอร์",
+        "description_en": "DC power supply, 1 amplifier, RS-232C / RS-422 / RS-485",
+        "description_th": "ไฟ DC ต่อแอมป์ได้ 1 ตัว RS-232C / RS-422 / RS-485"
+      },
+      {
+        "model_code": "V680-CA5D02-V2",
+        "category_en": "Controller",
+        "category_th": "คอนโทรลเลอร์",
+        "description_en": "DC power supply, 2 amplifiers, RS-232C / RS-422 / RS-485",
+        "description_th": "ไฟ DC ต่อแอมป์ได้ 2 ตัว RS-232C / RS-422 / RS-485"
+      },
+      {
+        "model_code": "CJ1W-V680C11",
+        "category_en": "ID Sensor Unit",
+        "category_th": "ID Sensor Unit",
+        "description_en": "CJ1 Special I/O Unit, 1 head",
+        "description_th": "CJ1 Special I/O Unit ต่อหัวได้ 1 หัว"
+      },
+      {
+        "model_code": "CJ1W-V680C12",
+        "category_en": "ID Sensor Unit",
+        "category_th": "ID Sensor Unit",
+        "description_en": "CJ1 Special I/O Unit, 2 heads",
+        "description_th": "CJ1 Special I/O Unit ต่อหัวได้ 2 หัว"
+      },
+      {
+        "model_code": "CS1W-V680C11",
+        "category_en": "ID Sensor Unit",
+        "category_th": "ID Sensor Unit",
+        "description_en": "CS1 Special I/O Unit, 1 head",
+        "description_th": "CS1 Special I/O Unit ต่อหัวได้ 1 หัว"
+      },
+      {
+        "model_code": "CS1W-V680C12",
+        "category_en": "ID Sensor Unit",
+        "category_th": "ID Sensor Unit",
+        "description_en": "CS1 Special I/O Unit, 2 heads, external 24 VDC",
+        "description_th": "CS1 Special I/O Unit ต่อหัวได้ 2 หัว ใช้ไฟภายนอก 24 VDC"
+      },
+      {
+        "model_code": "V680-CH1D",
+        "category_en": "Handheld reader/writer",
+        "category_th": "เครื่องอ่าน/เขียนแบบมือถือ",
+        "description_en": "With standard serial connector",
+        "description_th": "คอนเนกเตอร์อนุกรมมาตรฐาน"
+      },
+      {
+        "model_code": "V680-CHUD",
+        "category_en": "Handheld reader/writer",
+        "category_th": "เครื่องอ่าน/เขียนแบบมือถือ",
+        "description_en": "With USB connector, cable 0.8 m or 1.9 m",
+        "description_th": "คอนเนกเตอร์ USB สาย 0.8 m หรือ 1.9 m"
+      },
+      {
+        "model_code": "V680-CH1D-PSI",
+        "category_en": "Handheld reader/writer",
+        "category_th": "เครื่องอ่าน/เขียนแบบมือถือ",
+        "description_en": "For Psion Teklogix handheld terminal",
+        "description_th": "สำหรับเครื่องมือถือ Psion Teklogix"
+      },
+      {
+        "model_code": "V600-A22",
+        "category_en": "AC adapter",
+        "category_th": "อะแดปเตอร์ AC",
+        "description_en": "AC adapter for V680-CH1D",
+        "description_th": "อะแดปเตอร์ AC สำหรับ V680-CH1D"
+      },
+      {
+        "model_code": "V680-D1KP52MT",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "Battery-less ID tag, 1 kbyte, 8 dia. × 5 mm, For embedding in metallic or non-metallic surface",
+        "description_th": "ID Tag ไม่ใช้แบตเตอรี่ 1 kbyte, 8 dia. × 5 mm, ฝังในโลหะหรืออโลหะได้"
+      },
+      {
+        "model_code": "V680-D1KP53M",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "Battery-less ID tag, 1 kbyte, 10 dia. × 4.5 mm, For embedding in metallic or non-metallic surface",
+        "description_th": "ID Tag ไม่ใช้แบตเตอรี่ 1 kbyte, 10 dia. × 4.5 mm, ฝังในโลหะหรืออโลหะได้"
+      },
+      {
+        "model_code": "V680-D1KP54T",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "Battery-less ID tag, 1 kbyte, 20 dia. × 2.7 mm, For flush mounting on non-metallic surface",
+        "description_th": "ID Tag ไม่ใช้แบตเตอรี่ 1 kbyte, 20 dia. × 2.7 mm, ติดราบบนผิวอโลหะ"
+      },
+      {
+        "model_code": "V680-D1KP66MT",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "Battery-less ID tag, 1 kbyte, 34 × 34 × 3.5 mm, For flush mounting on metallic surface",
+        "description_th": "ID Tag ไม่ใช้แบตเตอรี่ 1 kbyte, 34 × 34 × 3.5 mm, ติดราบบนผิวโลหะ"
+      },
+      {
+        "model_code": "V680-D1KP66T",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "Battery-less ID tag, 1 kbyte, 34 × 34 × 3.5 mm, For flush mounting on non-metallic surface",
+        "description_th": "ID Tag ไม่ใช้แบตเตอรี่ 1 kbyte, 34 × 34 × 3.5 mm, ติดราบบนผิวอโลหะ"
+      },
+      {
+        "model_code": "V680-D1KP66T-SP",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "Battery-less ID tag, 1 kbyte, 95 × 36.5 × 6.5 mm, For flush mounting on non-metallic surface",
+        "description_th": "ID Tag ไม่ใช้แบตเตอรี่ 1 kbyte, 95 × 36.5 × 6.5 mm, ติดราบบนผิวอโลหะ"
+      },
+      {
+        "model_code": "V680-D1KP58HT",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "Battery-less ID tag, 1 kbyte, 80 dia. × 10 mm, For flush mounting on non-metallic surface",
+        "description_th": "ID Tag ไม่ใช้แบตเตอรี่ 1 kbyte, 80 dia. × 10 mm, ติดราบบนผิวอโลหะ"
+      },
+      {
+        "model_code": "V680-D2KF52M",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "Battery-less ID tag, 2 kbytes, 8 dia. × 5 mm, For embedding in metallic or non-metallic surface",
+        "description_th": "ID Tag ไม่ใช้แบตเตอรี่ 2 kbytes, 8 dia. × 5 mm, ฝังในโลหะหรืออโลหะได้"
+      },
+      {
+        "model_code": "V680-D2KF67M",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "Battery-less ID tag, 2 kbytes, 40 × 40 × 4.5 mm, For flush mounting on metallic surface",
+        "description_th": "ID Tag ไม่ใช้แบตเตอรี่ 2 kbytes, 40 × 40 × 4.5 mm, ติดราบบนผิวโลหะ"
+      },
+      {
+        "model_code": "V680-D2KF67",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "Battery-less ID tag, 2 kbytes, 40 × 40 × 4.5 mm, For flush mounting on non-metallic surface",
+        "description_th": "ID Tag ไม่ใช้แบตเตอรี่ 2 kbytes, 40 × 40 × 4.5 mm, ติดราบบนผิวอโลหะ"
+      },
+      {
+        "model_code": "V680-D8KF67M",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "Battery-less ID tag, 8 kbytes, 40 × 40 × 4.5 mm, For flush mounting on metallic surface",
+        "description_th": "ID Tag ไม่ใช้แบตเตอรี่ 8 kbytes, 40 × 40 × 4.5 mm, ติดราบบนผิวโลหะ"
+      },
+      {
+        "model_code": "V680-D8KF67",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "Battery-less ID tag, 8 kbytes, 40 × 40 × 4.5 mm, For flush mounting on non-metallic surface",
+        "description_th": "ID Tag ไม่ใช้แบตเตอรี่ 8 kbytes, 40 × 40 × 4.5 mm, ติดราบบนผิวอโลหะ"
+      },
+      {
+        "model_code": "V680-D8KF68",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "Battery-less ID tag, 8 kbytes, 86 × 54 × 10 mm, For flush mounting on non-metallic surface",
+        "description_th": "ID Tag ไม่ใช้แบตเตอรี่ 8 kbytes, 86 × 54 × 10 mm, ติดราบบนผิวอโลหะ"
+      },
+      {
+        "model_code": "V680-D32KF68",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "Battery-less ID tag, 32 kbytes, 86 × 54 × 10 mm, For flush mounting on non-metallic surface",
+        "description_th": "ID Tag ไม่ใช้แบตเตอรี่ 32 kbytes, 86 × 54 × 10 mm, ติดราบบนผิวอโลหะ"
+      }
+    ]
+  },
   "_report": {
     "status": "partial",
     "frequency": "\"The product uses the 13.56-MHz frequency band to communicate with RF Tags\" (Safety Precautions) in Q267I-E3-01 p.49 and Q151-E1-06 p.36; \"data transmission speeds as high as 27 kbps at an operating frequency of 13.56 MHz\" in Q151-E1-06 p.2 => HF 13.56 MHz",
     "source_files": [
-      { "file": "V680-Series-Datasheet.pdf (Q267I-E3-01)", "revision": "Q267I-E3-01, 2020", "url": "https://assets.omron.com/m/591a8d1517a0c276/original/V680-Series-Datasheet.pdf", "pages_used": "1-3, 11-12, 15, 49" },
-      { "file": "V680-Series-Datasheet.pdf (Q151-E1-06)", "revision": "Q151-E1-06, 04/10", "url": "https://assets.omron.com/m/1006af350f00fdad/original/V680-Series-Datasheet.pdf", "pages_used": "1-2, 6, 36" }
+      {
+        "file": "V680-Series-Datasheet.pdf (Q267I-E3-01)",
+        "revision": "Q267I-E3-01, 2020",
+        "url": "https://assets.omron.com/m/591a8d1517a0c276/original/V680-Series-Datasheet.pdf",
+        "pages_used": "1-3, 11-12, 15, 49"
+      },
+      {
+        "file": "V680-Series-Datasheet.pdf (Q151-E1-06)",
+        "revision": "Q151-E1-06, 04/10",
+        "url": "https://assets.omron.com/m/1006af350f00fdad/original/V680-Series-Datasheet.pdf",
+        "pages_used": "1-2, 6, 36"
+      }
     ],
     "empty_fields": [
       "highlights[].image",
@@ -153,23 +536,103 @@
       "NX-V680C, CJ1W/CS1W-V680C, HAM42, HAM91/81, CH@D detailed specs not included"
     ],
     "inferred": [
-      { "field": "tagline / tagline_th", "text": "13.56 MHz HF RFID system conforming to ISO/IEC 18000-3 (ISO/IEC 15693).", "why": "Built from datasheet title 'RFID Systems with ISO/IEC 18000-3 (15693) Compliance' and the 13.56-MHz warning; 'HF' added by editor." },
-      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from Q267I-E3-01 p.1 system configuration and bullets." },
-      { "field": "key_specs / spec_groups 'Up to 27 kbps'", "text": "Up to 27 kbps", "why": "From older datasheet Q151-E1-06 p.2/p.6; not restated in Q267I-E3-01." },
-      { "field": "spec_groups 'RF Tag memory' types", "text": "1 kbyte (EEPROM), 2 kbytes (FRAM), 8 kbytes (FRAM)", "why": "Read from combination table headers on Q267I-E3-01 p.3; 2/8-kbyte tags in this table are mostly V680S-D@KF6@ models." },
-      { "field": "spec_groups symbols lost in PDF text extraction", "text": "°C, ×", "why": "pdftotext dropped ° and × symbols; restored by editor. Check against the PDF." },
-      { "field": "spec_groups 'Antenna' / 'Amplifier Unit' values", "text": "HS63/HS65/H01-V2 dimensions and IP; HA63 IP/dimensions/cable length", "why": "Columns in p.11-12 tables were interleaved in text extraction; model-to-value pairing read from table order." },
-      { "field": "spec_groups grouping and labels", "text": "Group titles Communication/ID Controller/Antenna/Amplifier Unit", "why": "Grouping chosen by editor." },
-      { "field": "applications_en / application_items", "text": "Four application items", "why": "Taken from photo captions on cover page of Q151-E1-06 p.1." }
+      {
+        "field": "tagline / tagline_th",
+        "text": "13.56 MHz HF RFID system conforming to ISO/IEC 18000-3 (ISO/IEC 15693).",
+        "why": "Built from datasheet title 'RFID Systems with ISO/IEC 18000-3 (15693) Compliance' and the 13.56-MHz warning; 'HF' added by editor."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from Q267I-E3-01 p.1 system configuration and bullets."
+      },
+      {
+        "field": "key_specs / spec_groups 'Up to 27 kbps'",
+        "text": "Up to 27 kbps",
+        "why": "From older datasheet Q151-E1-06 p.2/p.6; not restated in Q267I-E3-01."
+      },
+      {
+        "field": "spec_groups 'RF Tag memory' types",
+        "text": "1 kbyte (EEPROM), 2 kbytes (FRAM), 8 kbytes (FRAM)",
+        "why": "Read from combination table headers on Q267I-E3-01 p.3; 2/8-kbyte tags in this table are mostly V680S-D@KF6@ models."
+      },
+      {
+        "field": "spec_groups symbols lost in PDF text extraction",
+        "text": "°C, ×",
+        "why": "pdftotext dropped ° and × symbols; restored by editor. Check against the PDF."
+      },
+      {
+        "field": "spec_groups 'Antenna' / 'Amplifier Unit' values",
+        "text": "HS63/HS65/H01-V2 dimensions and IP; HA63 IP/dimensions/cable length",
+        "why": "Columns in p.11-12 tables were interleaved in text extraction; model-to-value pairing read from table order."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles Communication/ID Controller/Antenna/Amplifier Unit",
+        "why": "Grouping chosen by editor."
+      },
+      {
+        "field": "applications_en / application_items",
+        "text": "Four application items",
+        "why": "Taken from photo captions on cover page of Q151-E1-06 p.1."
+      }
     ],
     "needs_manual_download": [
-      { "file": "v680_q266-e1_2_1_csm1001035.pdf (403 for scripts)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/v680_q266-e1_2_1_csm1001035.pdf?id=1863" },
-      { "file": "v680 series_q267-e1_1_21_csm1003322.pdf (403 for scripts)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/v680%20series_q267-e1_1_21_csm1003322.pdf?id=1863" }
+      {
+        "file": "v680_q266-e1_2_1_csm1001035.pdf (403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/v680_q266-e1_2_1_csm1001035.pdf?id=1863"
+      },
+      {
+        "file": "v680 series_q267-e1_1_21_csm1003322.pdf (403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/v680%20series_q267-e1_1_21_csm1003322.pdf?id=1863"
+      },
+      {
+        "file": "V680-Series-Datasheet.pdf (Q267I-E3-01, 2020; 17 MB, over the 10 MB limit) for comparison check",
+        "url": "https://assets.omron.com/m/591a8d1517a0c276/original/V680-Series-Datasheet.pdf"
+      }
     ],
     "variants": {
       "included": "Q267I-E3-01: V680-CA5D01-V2/CA5D02-V2, V680-HA63A/HA63B, V680-HS51, V680-HS52-W/-R, V680-HS63-W/-R, V680-HS65-W/-R, V680-H01-V2, V680-HAM42-DRT/-PRT, V680-HAM91/-HAM81, V680-CH1D, V680-CH1D-PSI, V680-CHUD, V680-D1KP52MT, V680-D1KP53M, V680-D1KP54T, V680-D1KP66T, V680-D1KP66MT, V680-D1KP66T-SP, V680-D1KP58HTN, V680-D1KP52M-BT01/BT11, V680-D2KF52M, V680-D2KF52M-BT01/BT11, V680-A60, V680-A80/A81. All start with 'V680-'.",
       "excluded": "V680S-D2KF6@/D8KF6@ tags listed in the same datasheet start with 'V680S-' (V680S series). NX-V680C1/C2, CJ1W/CS1W-V680C1@ and V700-A4@ cables have other prefixes and are not matched.",
       "discontinued": "Listed in Q151-E1-06 (2010) but not in Q267I-E3-01 (2020): V680-D1KF67M, V680-D2KF67/-D2KF67M, V680-D8KF67/-D8KF67M, V680-D32KF68, V680-D1KP58HT, V680-D2KP52M, V680-CA5D01 (non -V2). Likely replaced (e.g. by V680S-D@KF6@ and V680-D1KP58HTN); no discontinuation notice found, not marked discontinued."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "V680 Series Datasheet (Q151-E1-06, 04/10), p.8-9, 14-17",
+        "url": "https://assets.omron.com/m/1006af350f00fdad/original/V680-Series-Datasheet.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.columns t_op / t_st",
+        "text": "-10 to 60, -25 to 75 (HS51/52/63); -25 to 70, -40 to 85 (HS65)",
+        "why": "pdftotext dropped the minus signs (\"10 to 60qC\", \"25 to 75qC\"); restored by context. Check PDF.",
+        "source": "V680 Series Datasheet (Q151-E1-06) p.14"
+      },
+      {
+        "field": "comparison.models",
+        "text": "Read/write antennas (detachable amplifier type) as models",
+        "why": "The V680 datasheet gives each component its own spec table; only the HS51/52/63/65 antennas share one. Amplifiers, V680-H01-V2, controllers, ID sensor units, handhelds and ID tags are listed as accessories. Communication distance depends on the antenna/tag combination and is not compared.",
+        "source": "V680 Series Datasheet (Q151-E1-06) p.8-17"
+      },
+      {
+        "field": "comparison.models V680-HS52 / HS63 / HS65",
+        "text": "-W / -R variants and 2 / 12.5 m cable in one row",
+        "why": "Variants differ only in cable and connector type (brief: one row per base model).",
+        "source": "V680 Series Datasheet (Q151-E1-06) p.8, 14"
+      },
+      {
+        "field": "comparison.columns weight",
+        "text": "V680-HS52 850 g and V680-HS63 850 g (with 12.5 m cable)",
+        "why": "In the HS52/HS51 table the 850 g cell spans HS52-W/-R; mapped to HS52.",
+        "source": "V680 Series Datasheet (Q151-E1-06) p.14"
+      },
+      {
+        "field": "comparison_sources",
+        "text": "Q151-E1-06 (2010) used instead of Q267I-E3-01 (2020)",
+        "why": "The current datasheet PDF (assets.omron.com, 17 MB) is over the 10 MB limit; older revision used. Values may have changed.",
+        "source": "https://assets.omron.com/m/591a8d1517a0c276/original/V680-Series-Datasheet.pdf"
+      }
+    ]
   }
 }
