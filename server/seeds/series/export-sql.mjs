@@ -20,6 +20,15 @@ out.push("SELECT setval(pg_get_serial_sequence('series', 'id'), GREATEST((SELECT
 const { rows: links } = await pool.query(
   "SELECT series_id, array_agg(id ORDER BY id) ids FROM products WHERE series_id = ANY($1) GROUP BY series_id", [IDS]);
 for (const l of links) out.push(`UPDATE products SET series_id = ${l.series_id} WHERE id IN (${l.ids.join(", ")}) AND series_id IS NULL;`);
+// model comparison (migration 075): replaced as a whole per series
+for (const t of ["series_common_specs", "series_spec_columns", "series_models", "series_accessories"]) {
+  const { rows: cr } = await pool.query(`SELECT * FROM ${t} WHERE series_id = ANY($1) ORDER BY series_id, sort_order, id`, [IDS]);
+  out.push(`DELETE FROM ${t} WHERE series_id IN (${IDS.join(", ")});`);
+  for (const r of cr) {
+    const cols = Object.keys(r).filter((c) => c !== "id");
+    out.push(`INSERT INTO ${t} (${cols.join(", ")}) VALUES (${cols.map((c) => lit(r[c])).join(", ")});`);
+  }
+}
 out.push("COMMIT;");
 console.log(out.join("\n\n"));
 await pool.end();

@@ -407,6 +407,538 @@
     "variants": {
       "included": "Controllers ZFX-C10/C15/C20/C25 and -CD versions; cameras ZFX-SR10/SR50, ZFX-SC10/SC50/SC90/SC150 (+W IP67 versions), ZFX-S, ZFX-SC; cables ZFX-VS/VSR/XC3A/XC8A/XC3AR/VP/XPT2A/XPT2B; console ZFX-KP; ZFX-XPM. All start with 'ZFX-'.",
       "other_prefixes_used_in_system": "Monitor cable FZ-VM, console FZ-M08, panel mount adapters / LCD monitor ZFV-LT□, external lighting 3Z4S-LT. Not caught by 'ZFX-'. Prefix not changed."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "ZFX Vision Sensor brochure (KPP_ZFX_EN_INT02, datasheet Cat. No. E381-E1-02)",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/zfx_brochure_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models[].cameras / setup / memory / current",
+        "text": "ZFX-C10/C15: 1 camera, 32 items, 1.0 A; ZFX-C20/C25: 2 cameras, 128 items, 1.5 A",
+        "why": "Spec table header shows two value columns spread over 4 controllers; assigned C10/C15 vs C20/C25 by column position and the 'Max. 100 images (50 for 2 x cameras)' note.",
+        "source": "zfx_brochure_en.pdf (Cat. No. E381-E1-02) p.9"
+      },
+      {
+        "field": "comparison.models[].circuit",
+        "text": "C10 NPN, C15 PNP, C20 NPN, C25 PNP",
+        "why": "Read from 'Circuit type NPN PNP NPN PNP' row in spec table; ordering table is column-scrambled.",
+        "source": "zfx_brochure_en.pdf (Cat. No. E381-E1-02) p.8-9"
+      },
+      {
+        "field": "comparison.accessories ZFX-SC50",
+        "text": "31–187 mm (spec table) vs 34–187 mm (ordering table)",
+        "why": "Setting distance conflict between two tables in the same document; spec table value used in description.",
+        "source": "zfx_brochure_en.pdf (Cat. No. E381-E1-02) p.8 vs p.9"
+      },
+      {
+        "field": "comparison.accessories ZFX-KP / FZ-M08 / ZFX-XPM / ZFV-LT*",
+        "text": "Console ZFX-KP, LCD monitor FZ-M08, panel mount ZFX-XPM, lights ZFV-LTL01/02/04, ZFV-LTF01",
+        "why": "Accessory table text is column-scrambled; codes paired to item names by order.",
+        "source": "zfx_brochure_en.pdf (Cat. No. E381-E1-02) p.8"
+      },
+      {
+        "field": "comparison.common Vibration resistance",
+        "text": "10–150 Hz, single amplitude 0.35 mm, 50 m/s², 10 times for 8 min",
+        "why": "pdftotext layout unclear whether '10 times for 8 minutes' is per axis.",
+        "source": "zfx_brochure_en.pdf (Cat. No. E381-E1-02) p.9"
+      },
+      {
+        "field": "discontinued",
+        "text": "ZFX-C□□-CD",
+        "why": "Existing _report mentions an Omron Japan notice (2012) reportedly covering ZFX-C□□-CD models; not read (403).",
+        "source": "fa.omron.co.jp/data_pdf/closed/2012185.pdf (not downloaded)"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Processing resolution",
+        "label_th": "ความละเอียดการประมวลผล",
+        "value": "464 × 464 (H × V) with ZFX-SR□/SC□ cameras; 608 × 464 (H × V) with ZFX-S/SC cameras"
+      },
+      {
+        "label_en": "LCD monitor",
+        "label_th": "จอ LCD",
+        "value": "3.5-inch TFT color LCD (320 × 240 pixels)"
+      },
+      {
+        "label_en": "Parallel I/O",
+        "label_th": "Parallel I/O",
+        "value": "12 inputs (RESET, DSA, DI0 to 8, TRIG), 22 outputs (OR, ERROR, RUN, ENABLE, GATE, STGOUT0, DO0 to 15)"
+      },
+      {
+        "label_en": "Serial interface",
+        "label_th": "อินเทอร์เฟซอนุกรม",
+        "value": "USB 2.0 × 1 (full speed, mini-B); RS-232C or RS-422 × 1, max. 115,200 bps (not at the same time)"
+      },
+      {
+        "label_en": "Ethernet",
+        "label_th": "Ethernet",
+        "value": "100BASE-TX/10BASE-T × 1"
+      },
+      {
+        "label_en": "Monitor output",
+        "label_th": "เอาต์พุตจอภาพ",
+        "value": "Analog RGB × 1 (VGA 640 × 480)"
+      },
+      {
+        "label_en": "Memory card",
+        "label_th": "การ์ดหน่วยความจำ",
+        "value": "SD card slot × 1"
+      },
+      {
+        "label_en": "Operation",
+        "label_th": "การใช้งาน",
+        "value": "Touch panel, keys, console connection"
+      },
+      {
+        "label_en": "Registered banks",
+        "label_th": "จำนวนแบงก์",
+        "value": "32"
+      },
+      {
+        "label_en": "Edge inspection",
+        "label_th": "การตรวจขอบ",
+        "value": "Position, width, count"
+      },
+      {
+        "label_en": "Brightness/color inspection",
+        "label_th": "การตรวจความสว่าง/สี",
+        "value": "Brightness, hue"
+      },
+      {
+        "label_en": "Code reading (-CD models)",
+        "label_th": "การอ่านรหัส (รุ่น -CD)",
+        "value": "Bar code (JAN/EAN/UPC, Code 39, Codabar (NW-7), ITF, Code 93, Code 128, GS1-128, GS1 DataBar, Pharmacode); 2D code (Data Matrix ECC200, QR Code, MicroQR Code, PDF417, MicroPDF417, MaxiCode, Aztec Code, Codablock)"
+      },
+      {
+        "label_en": "Position correction",
+        "label_th": "การชดเชยตำแหน่ง",
+        "value": "1 model search, 2 model search, position, area"
+      },
+      {
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "21.6–26.4 VDC (including ripple)"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating: 0–50 °C; storage: -15–60 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "Operating and storage: 35–85% (no condensation)"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP20 (IEC 60529)"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "10–150 Hz, single amplitude 0.35 mm, 50 m/s², 10 times for 8 min"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "150 m/s², 3 times each in 6 directions"
+      }
+    ],
+    "columns": [
+      {
+        "key": "cameras",
+        "label_en": "Connectable cameras",
+        "label_th": "จำนวนกล้องที่ต่อได้",
+        "unit": "",
+        "tab": "Hardware",
+        "align": "right"
+      },
+      {
+        "key": "circuit",
+        "label_en": "Output circuit",
+        "label_th": "วงจรเอาต์พุต",
+        "unit": "",
+        "tab": "Hardware",
+        "align": "left"
+      },
+      {
+        "key": "code",
+        "label_en": "Code reading",
+        "label_th": "อ่านรหัส",
+        "unit": "",
+        "tab": "Hardware",
+        "align": "left"
+      },
+      {
+        "key": "memory",
+        "label_en": "Image memory, max.",
+        "label_th": "หน่วยความจำภาพสูงสุด",
+        "unit": "images",
+        "tab": "Hardware",
+        "align": "right",
+        "short_label_th": "บันทึกภาพสูงสุด (images)"
+      },
+      {
+        "key": "current",
+        "label_en": "Current consumption, max.",
+        "label_th": "กระแสไฟสูงสุด",
+        "unit": "A",
+        "tab": "Hardware",
+        "align": "right",
+        "short_label_en": "Current, max. (A)"
+      },
+      {
+        "key": "setup",
+        "label_en": "Setup items per bank",
+        "label_th": "รายการตั้งค่าต่อแบงก์",
+        "unit": "",
+        "tab": "Functions",
+        "align": "right"
+      },
+      {
+        "key": "shape",
+        "label_en": "Shape inspection",
+        "label_th": "การตรวจรูปร่าง",
+        "unit": "",
+        "tab": "Functions",
+        "align": "left"
+      },
+      {
+        "key": "size",
+        "label_en": "Size inspection",
+        "label_th": "การตรวจขนาด",
+        "unit": "",
+        "tab": "Functions",
+        "align": "left"
+      },
+      {
+        "key": "app",
+        "label_en": "Application inspection",
+        "label_th": "การตรวจตามงาน",
+        "unit": "",
+        "tab": "Functions",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "ZFX-C10",
+        "base_model": "ZFX-C10",
+        "specs": {
+          "cameras": "1",
+          "circuit": "NPN",
+          "code": "No",
+          "memory": "100",
+          "current": "1.0",
+          "setup": "32",
+          "shape": "Pattern, sensitive search",
+          "size": "Area",
+          "app": "Defects"
+        }
+      },
+      {
+        "model_code": "ZFX-C10-CD",
+        "base_model": "ZFX-C10",
+        "specs": {
+          "cameras": "1",
+          "circuit": "NPN",
+          "code": "Yes",
+          "memory": "100",
+          "current": "1.0",
+          "setup": "32",
+          "shape": "Pattern, sensitive search",
+          "size": "Area",
+          "app": "Defects"
+        }
+      },
+      {
+        "model_code": "ZFX-C15",
+        "base_model": "ZFX-C15",
+        "specs": {
+          "cameras": "1",
+          "circuit": "PNP",
+          "code": "No",
+          "memory": "100",
+          "current": "1.0",
+          "setup": "32",
+          "shape": "Pattern, sensitive search",
+          "size": "Area",
+          "app": "Defects"
+        }
+      },
+      {
+        "model_code": "ZFX-C15-CD",
+        "base_model": "ZFX-C15",
+        "specs": {
+          "cameras": "1",
+          "circuit": "PNP",
+          "code": "Yes",
+          "memory": "100",
+          "current": "1.0",
+          "setup": "32",
+          "shape": "Pattern, sensitive search",
+          "size": "Area",
+          "app": "Defects"
+        }
+      },
+      {
+        "model_code": "ZFX-C20",
+        "base_model": "ZFX-C20",
+        "specs": {
+          "cameras": "2",
+          "circuit": "NPN",
+          "code": "No",
+          "memory": "100 (50 with 2 cameras)",
+          "current": "1.5",
+          "setup": "128",
+          "shape": "Pattern, sensitive, graphic, flexible search",
+          "size": "Area, labeling",
+          "app": "Defects, grouping"
+        }
+      },
+      {
+        "model_code": "ZFX-C20-CD",
+        "base_model": "ZFX-C20",
+        "specs": {
+          "cameras": "2",
+          "circuit": "NPN",
+          "code": "Yes",
+          "memory": "100 (50 with 2 cameras)",
+          "current": "1.5",
+          "setup": "128",
+          "shape": "Pattern, sensitive, graphic, flexible search",
+          "size": "Area, labeling",
+          "app": "Defects, grouping"
+        }
+      },
+      {
+        "model_code": "ZFX-C25",
+        "base_model": "ZFX-C25",
+        "specs": {
+          "cameras": "2",
+          "circuit": "PNP",
+          "code": "No",
+          "memory": "100 (50 with 2 cameras)",
+          "current": "1.5",
+          "setup": "128",
+          "shape": "Pattern, sensitive, graphic, flexible search",
+          "size": "Area, labeling",
+          "app": "Defects, grouping"
+        }
+      },
+      {
+        "model_code": "ZFX-C25-CD",
+        "base_model": "ZFX-C25",
+        "specs": {
+          "cameras": "2",
+          "circuit": "PNP",
+          "code": "Yes",
+          "memory": "100 (50 with 2 cameras)",
+          "current": "1.5",
+          "setup": "128",
+          "shape": "Pattern, sensitive, graphic, flexible search",
+          "size": "Area, labeling",
+          "app": "Defects, grouping"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "ZFX-SR10",
+        "category_en": "Camera",
+        "category_th": "กล้อง",
+        "description_en": "Monochrome, with lighting; FOV 5 × 4.9 to 9 × 8.9 mm; distance 34–49 mm; cable 2 m",
+        "description_th": "ขาวดำ มีไฟส่องในตัว; FOV 5 × 4.9 ถึง 9 × 8.9 mm; ระยะ 34–49 mm; สาย 2 m"
+      },
+      {
+        "model_code": "ZFX-SR50",
+        "category_en": "Camera",
+        "category_th": "กล้อง",
+        "description_en": "Monochrome, with lighting; FOV 10 × 9.8 to 50 × 49 mm; distance 38–194 mm; cable 2 m",
+        "description_th": "ขาวดำ มีไฟส่องในตัว; FOV 10 × 9.8 ถึง 50 × 49 mm; ระยะ 38–194 mm; สาย 2 m"
+      },
+      {
+        "model_code": "ZFX-SC10",
+        "category_en": "Camera",
+        "category_th": "กล้อง",
+        "description_en": "Color, with lighting; FOV 5 × 4.9 to 9 × 8.9 mm; distance 34–49 mm; cable 2 m",
+        "description_th": "สี มีไฟส่องในตัว; FOV 5 × 4.9 ถึง 9 × 8.9 mm; ระยะ 34–49 mm; สาย 2 m"
+      },
+      {
+        "model_code": "ZFX-SC50",
+        "category_en": "Camera",
+        "category_th": "กล้อง",
+        "description_en": "Color, with lighting; FOV 10 × 9.8 to 50 × 49 mm; distance 31–187 mm; IP65",
+        "description_th": "สี มีไฟส่องในตัว; FOV 10 × 9.8 ถึง 50 × 49 mm; ระยะ 31–187 mm; IP65"
+      },
+      {
+        "model_code": "ZFX-SC50W",
+        "category_en": "Camera",
+        "category_th": "กล้อง",
+        "description_en": "As ZFX-SC50, IP67",
+        "description_th": "เหมือน ZFX-SC50 แต่ IP67"
+      },
+      {
+        "model_code": "ZFX-SC90",
+        "category_en": "Camera",
+        "category_th": "กล้อง",
+        "description_en": "Color, with lighting; FOV 50 × 49 to 90 × 89 mm; distance 67–142 mm; IP65",
+        "description_th": "สี มีไฟส่องในตัว; FOV 50 × 49 ถึง 90 × 89 mm; ระยะ 67–142 mm; IP65"
+      },
+      {
+        "model_code": "ZFX-SC90W",
+        "category_en": "Camera",
+        "category_th": "กล้อง",
+        "description_en": "As ZFX-SC90, IP67",
+        "description_th": "เหมือน ZFX-SC90 แต่ IP67"
+      },
+      {
+        "model_code": "ZFX-SC150",
+        "category_en": "Camera",
+        "category_th": "กล้อง",
+        "description_en": "Color, with lighting; FOV 90 × 89 to 150 × 148 mm; distance 115–227 mm; IP65",
+        "description_th": "สี มีไฟส่องในตัว; FOV 90 × 89 ถึง 150 × 148 mm; ระยะ 115–227 mm; IP65"
+      },
+      {
+        "model_code": "ZFX-SC150W",
+        "category_en": "Camera",
+        "category_th": "กล้อง",
+        "description_en": "As ZFX-SC150, IP67",
+        "description_th": "เหมือน ZFX-SC150 แต่ IP67"
+      },
+      {
+        "model_code": "ZFX-S",
+        "category_en": "Camera",
+        "category_th": "กล้อง",
+        "description_en": "Monochrome, camera only, C-mount lens; needs ZFX-VS/VSR cable",
+        "description_th": "ขาวดำ กล้องอย่างเดียว เลนส์ C-mount; ต้องใช้สาย ZFX-VS/VSR"
+      },
+      {
+        "model_code": "ZFX-SC",
+        "category_en": "Camera",
+        "category_th": "กล้อง",
+        "description_en": "Color, camera only, C-mount lens; needs ZFX-VS/VSR cable",
+        "description_th": "สี กล้องอย่างเดียว เลนส์ C-mount; ต้องใช้สาย ZFX-VS/VSR"
+      },
+      {
+        "model_code": "ZFX-VS",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Camera cable, normal, 3 m or 8 m (for ZFX-S/SC)",
+        "description_th": "สายกล้อง แบบปกติ 3 m หรือ 8 m (สำหรับ ZFX-S/SC)"
+      },
+      {
+        "model_code": "ZFX-VSR",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Camera cable, robot type, 3 m (for ZFX-S/SC)",
+        "description_th": "สายกล้อง แบบ robot 3 m (สำหรับ ZFX-S/SC)"
+      },
+      {
+        "model_code": "ZFX-XC3A",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Camera extension cable, normal, 3 m",
+        "description_th": "สายต่อขยายกล้อง แบบปกติ 3 m"
+      },
+      {
+        "model_code": "ZFX-XC8A",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Camera extension cable, normal, 8 m",
+        "description_th": "สายต่อขยายกล้อง แบบปกติ 8 m"
+      },
+      {
+        "model_code": "ZFX-XC3AR",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Camera extension cable, robot type, 3 m",
+        "description_th": "สายต่อขยายกล้อง แบบ robot 3 m"
+      },
+      {
+        "model_code": "ZFX-VP",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Parallel I/O cable, 2 m or 5 m",
+        "description_th": "สาย Parallel I/O 2 m หรือ 5 m"
+      },
+      {
+        "model_code": "ZFX-XPT2A",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "RS-232C cable, 2 m",
+        "description_th": "สาย RS-232C 2 m"
+      },
+      {
+        "model_code": "ZFX-XPT2B",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "RS-422 cable, 2 m",
+        "description_th": "สาย RS-422 2 m"
+      },
+      {
+        "model_code": "FZ-VM",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Monitor cable, 2 m or 5 m",
+        "description_th": "สายจอภาพ 2 m หรือ 5 m"
+      },
+      {
+        "model_code": "ZFX-KP",
+        "category_en": "Console",
+        "category_th": "คอนโซล",
+        "description_en": "Console (2 m / 5 m)",
+        "description_th": "คอนโซล (2 m / 5 m)"
+      },
+      {
+        "model_code": "FZ-M08",
+        "category_en": "LCD monitor",
+        "category_th": "จอ LCD",
+        "description_en": "External LCD monitor",
+        "description_th": "จอ LCD ภายนอก"
+      },
+      {
+        "model_code": "ZFX-XPM",
+        "category_en": "Panel mount adapter",
+        "category_th": "อะแดปเตอร์ติดตั้งบนแผง",
+        "description_en": "Panel mount adapter",
+        "description_th": "อะแดปเตอร์ติดตั้งบนแผง"
+      },
+      {
+        "model_code": "ZFV-LTL01",
+        "category_en": "Optional lighting",
+        "category_th": "ไฟส่องเสริม",
+        "description_en": "Bar lighting",
+        "description_th": "ไฟแบบแท่ง"
+      },
+      {
+        "model_code": "ZFV-LTL02",
+        "category_en": "Optional lighting",
+        "category_th": "ไฟส่องเสริม",
+        "description_en": "Bar double-lighting",
+        "description_th": "ไฟแบบแท่งคู่"
+      },
+      {
+        "model_code": "ZFV-LTL04",
+        "category_en": "Optional lighting",
+        "category_th": "ไฟส่องเสริม",
+        "description_en": "Bar low-angle lighting",
+        "description_th": "ไฟแบบแท่งมุมต่ำ"
+      },
+      {
+        "model_code": "ZFV-LTF01",
+        "category_en": "Optional lighting",
+        "category_th": "ไฟส่องเสริม",
+        "description_en": "Light source for through-beam",
+        "description_th": "แหล่งแสงสำหรับแบบส่องผ่าน"
+      }
+    ]
   }
 }

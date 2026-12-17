@@ -272,6 +272,552 @@
   ],
   "is_new": false,
   "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Control method",
+        "label_th": "วิธีควบคุม",
+        "value": "Phase-to-phase sinusoidal modulation PWM (V/f)"
+      },
+      {
+        "label_en": "Output frequency range",
+        "label_th": "ช่วงความถี่เอาต์พุต",
+        "value": "0.5–400 Hz"
+      },
+      {
+        "label_en": "Max. output frequency",
+        "label_th": "ความถี่เอาต์พุตสูงสุด",
+        "value": "400 Hz"
+      },
+      {
+        "label_en": "Allowable voltage fluctuation",
+        "label_th": "ช่วงแรงดันที่ยอมให้",
+        "value": "-15% to +10%"
+      },
+      {
+        "label_en": "Allowable frequency fluctuation",
+        "label_th": "ช่วงความถี่ที่ยอมให้",
+        "value": "5%"
+      },
+      {
+        "label_en": "Overload capability",
+        "label_th": "ความสามารถรับโหลดเกิน",
+        "value": "150% of rated output current for 1 min"
+      },
+      {
+        "label_en": "Frequency setting",
+        "label_th": "การตั้งความถี่",
+        "value": "0 to 10 VDC (10 kΩ), 4 to 20 mA (250 Ω), frequency setting volume, RS-485 Modbus"
+      },
+      {
+        "label_en": "Analog inputs",
+        "label_th": "อินพุตอนาล็อก",
+        "value": "2 inputs: 0 to 10 V (20 kΩ), 4 to 20 mA (250 Ω)"
+      },
+      {
+        "label_en": "Accel/decel time",
+        "label_th": "เวลาเร่ง/ลดความเร็ว",
+        "value": "0.01 to 3,000 s (line/curve selection), 2nd accel/decel setting"
+      },
+      {
+        "label_en": "Motor overload protection",
+        "label_th": "ป้องกันมอเตอร์โหลดเกิน",
+        "value": "Electronic thermal overload relay and PTC thermistor input"
+      },
+      {
+        "label_en": "Instantaneous overcurrent",
+        "label_th": "กระแสเกินขณะหนึ่ง",
+        "value": "180% of rated current"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP20"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating: -10 to 50 °C (carrier frequency and output current must be reduced above 40 °C); storage: -20 to 65 °C"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "90% RH or less (no condensation)"
+      },
+      {
+        "label_en": "Installation",
+        "label_th": "สถานที่ติดตั้ง",
+        "value": "Indoor (no corrosive gas, dust, etc.), max. 1,000 m altitude"
+      },
+      {
+        "label_en": "Vibration",
+        "label_th": "การสั่นสะเทือน",
+        "value": "5.9 m/s² (0.6 G), 10 to 55 Hz"
+      }
+    ],
+    "columns": [
+      {
+        "key": "supply",
+        "label_en": "Input power supply",
+        "label_th": "แหล่งจ่ายไฟอินพุต",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "motor_kw",
+        "label_en": "Applicable motor capacity",
+        "label_th": "ขนาดมอเตอร์ที่ใช้ได้",
+        "unit": "kW",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Motor capacity (kW)",
+        "short_label_th": "ขนาดมอเตอร์ (kW)"
+      },
+      {
+        "key": "kva_low",
+        "label_en": "Inverter capacity, 200 V / 380 V",
+        "label_th": "พิกัดอินเวอร์เตอร์ ที่ 200 V / 380 V",
+        "unit": "kVA",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Capacity 200/380 V (kVA)",
+        "short_label_th": "พิกัด 200/380 V (kVA)"
+      },
+      {
+        "key": "kva_high",
+        "label_en": "Inverter capacity, 240 V / 480 V",
+        "label_th": "พิกัดอินเวอร์เตอร์ ที่ 240 V / 480 V",
+        "unit": "kVA",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Capacity 240/480 V (kVA)",
+        "short_label_th": "พิกัด 240/480 V (kVA)"
+      },
+      {
+        "key": "out_current",
+        "label_en": "Rated output current",
+        "label_th": "กระแสเอาต์พุตพิกัด",
+        "unit": "A",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "in_current",
+        "label_en": "Rated input current",
+        "label_th": "กระแสอินพุตพิกัด",
+        "unit": "A",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "vout",
+        "label_en": "Max. output voltage",
+        "label_th": "แรงดันเอาต์พุตสูงสุด",
+        "unit": "V",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "emc",
+        "label_en": "Built-in EMC filter",
+        "label_th": "EMC filter ในตัว",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "3G3JX-AB002-EF",
+        "specs": {
+          "supply": "1-phase 200–240 V, 50/60 Hz",
+          "motor_kw": "0.2",
+          "kva_low": "0.4",
+          "kva_high": "0.5",
+          "out_current": "1.4",
+          "in_current": "3.1",
+          "vout": "0–240",
+          "emc": "C1"
+        }
+      },
+      {
+        "model_code": "3G3JX-AB004-EF",
+        "specs": {
+          "supply": "1-phase 200–240 V, 50/60 Hz",
+          "motor_kw": "0.4",
+          "kva_low": "0.9",
+          "kva_high": "1.0",
+          "out_current": "2.6",
+          "in_current": "5.8",
+          "vout": "0–240",
+          "emc": "C1"
+        }
+      },
+      {
+        "model_code": "3G3JX-AB007-EF",
+        "specs": {
+          "supply": "1-phase 200–240 V, 50/60 Hz",
+          "motor_kw": "0.75",
+          "kva_low": "1.3",
+          "kva_high": "1.6",
+          "out_current": "4.0",
+          "in_current": "9.0",
+          "vout": "0–240",
+          "emc": "C1"
+        }
+      },
+      {
+        "model_code": "3G3JX-AB015-EF",
+        "specs": {
+          "supply": "1-phase 200–240 V, 50/60 Hz",
+          "motor_kw": "1.5",
+          "kva_low": "2.4",
+          "kva_high": "2.9",
+          "out_current": "7.1",
+          "in_current": "16.0",
+          "vout": "0–240",
+          "emc": "C1"
+        }
+      },
+      {
+        "model_code": "3G3JX-AB022-EF",
+        "specs": {
+          "supply": "1-phase 200–240 V, 50/60 Hz",
+          "motor_kw": "2.2",
+          "kva_low": "3.4",
+          "kva_high": "4.1",
+          "out_current": "10.0",
+          "in_current": "22.5",
+          "vout": "0–240",
+          "emc": "C1"
+        }
+      },
+      {
+        "model_code": "3G3JX-A2002-E",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "motor_kw": "0.2",
+          "kva_low": "0.4",
+          "kva_high": "0.5",
+          "out_current": "1.4",
+          "in_current": "1.8",
+          "vout": "0–240",
+          "emc": "–"
+        }
+      },
+      {
+        "model_code": "3G3JX-A2004-E",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "motor_kw": "0.4",
+          "kva_low": "0.9",
+          "kva_high": "1.0",
+          "out_current": "2.6",
+          "in_current": "3.4",
+          "vout": "0–240",
+          "emc": "–"
+        }
+      },
+      {
+        "model_code": "3G3JX-A2007-E",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "motor_kw": "0.75",
+          "kva_low": "1.3",
+          "kva_high": "1.6",
+          "out_current": "4.0",
+          "in_current": "5.2",
+          "vout": "0–240",
+          "emc": "–"
+        }
+      },
+      {
+        "model_code": "3G3JX-A2015-E",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "motor_kw": "1.5",
+          "kva_low": "2.4",
+          "kva_high": "2.9",
+          "out_current": "7.1",
+          "in_current": "9.3",
+          "vout": "0–240",
+          "emc": "–"
+        }
+      },
+      {
+        "model_code": "3G3JX-A2022-E",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "motor_kw": "2.2",
+          "kva_low": "3.4",
+          "kva_high": "4.1",
+          "out_current": "10.0",
+          "in_current": "13.0",
+          "vout": "0–240",
+          "emc": "–"
+        }
+      },
+      {
+        "model_code": "3G3JX-A2037-E",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "motor_kw": "3.7",
+          "kva_low": "5.5",
+          "kva_high": "6.6",
+          "out_current": "15.9",
+          "in_current": "20.0",
+          "vout": "0–240",
+          "emc": "–"
+        }
+      },
+      {
+        "model_code": "3G3JX-A2055-E",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "motor_kw": "5.5",
+          "kva_low": "8.3",
+          "kva_high": "9.9",
+          "out_current": "24.0",
+          "in_current": "30.0",
+          "vout": "0–240",
+          "emc": "–"
+        }
+      },
+      {
+        "model_code": "3G3JX-A2075-E",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "motor_kw": "7.5",
+          "kva_low": "11.0",
+          "kva_high": "13.3",
+          "out_current": "32.0",
+          "in_current": "40.0",
+          "vout": "0–240",
+          "emc": "–"
+        }
+      },
+      {
+        "model_code": "3G3JX-A4004-EF",
+        "specs": {
+          "supply": "3-phase 380–480 V, 50/60 Hz",
+          "motor_kw": "0.4",
+          "kva_low": "0.9",
+          "kva_high": "1.2",
+          "out_current": "1.5",
+          "in_current": "2.0",
+          "vout": "0–480",
+          "emc": "C2"
+        }
+      },
+      {
+        "model_code": "3G3JX-A4007-EF",
+        "specs": {
+          "supply": "3-phase 380–480 V, 50/60 Hz",
+          "motor_kw": "0.75",
+          "kva_low": "1.6",
+          "kva_high": "2.0",
+          "out_current": "2.5",
+          "in_current": "3.3",
+          "vout": "0–480",
+          "emc": "C2"
+        }
+      },
+      {
+        "model_code": "3G3JX-A4015-EF",
+        "specs": {
+          "supply": "3-phase 380–480 V, 50/60 Hz",
+          "motor_kw": "1.5",
+          "kva_low": "2.5",
+          "kva_high": "3.1",
+          "out_current": "3.8",
+          "in_current": "5.0",
+          "vout": "0–480",
+          "emc": "C2"
+        }
+      },
+      {
+        "model_code": "3G3JX-A4022-EF",
+        "specs": {
+          "supply": "3-phase 380–480 V, 50/60 Hz",
+          "motor_kw": "2.2",
+          "kva_low": "3.6",
+          "kva_high": "4.5",
+          "out_current": "5.5",
+          "in_current": "7.0",
+          "vout": "0–480",
+          "emc": "C2"
+        }
+      },
+      {
+        "model_code": "3G3JX-A4040-EF",
+        "specs": {
+          "supply": "3-phase 380–480 V, 50/60 Hz",
+          "motor_kw": "4.0",
+          "kva_low": "5.6",
+          "kva_high": "7.1",
+          "out_current": "8.6",
+          "in_current": "11.0",
+          "vout": "0–480",
+          "emc": "C2"
+        }
+      },
+      {
+        "model_code": "3G3JX-A4055-EF",
+        "specs": {
+          "supply": "3-phase 380–480 V, 50/60 Hz",
+          "motor_kw": "5.5",
+          "kva_low": "8.5",
+          "kva_high": "10.8",
+          "out_current": "13.0",
+          "in_current": "16.5",
+          "vout": "0–480",
+          "emc": "C2"
+        }
+      },
+      {
+        "model_code": "3G3JX-A4075-EF",
+        "specs": {
+          "supply": "3-phase 380–480 V, 50/60 Hz",
+          "motor_kw": "7.5",
+          "kva_low": "10.5",
+          "kva_high": "13.3",
+          "out_current": "16.0",
+          "in_current": "20.0",
+          "vout": "0–480",
+          "emc": "C2"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "AX-FIJ1006-RE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "Footprint filter for 3G3JX-AB002/AB004, 6 A",
+        "description_th": "ฟิลเตอร์แบบรองใต้ตัวเครื่อง สำหรับ 3G3JX-AB002/AB004, 6 A"
+      },
+      {
+        "model_code": "AX-FIJ1010-RE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "Footprint filter for 3G3JX-AB007, 10 A",
+        "description_th": "ฟิลเตอร์แบบรองใต้ตัวเครื่อง สำหรับ 3G3JX-AB007, 10 A"
+      },
+      {
+        "model_code": "AX-FIJ1026-RE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "Footprint filter for 3G3JX-AB015/AB022, 26 A",
+        "description_th": "ฟิลเตอร์แบบรองใต้ตัวเครื่อง สำหรับ 3G3JX-AB015/AB022, 26 A"
+      },
+      {
+        "model_code": "AX-FIJ2006-RE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "Footprint filter for 3G3JX-A2002/A2004/A2007, 6 A",
+        "description_th": "ฟิลเตอร์แบบรองใต้ตัวเครื่อง สำหรับ 3G3JX-A2002/A2004/A2007, 6 A"
+      },
+      {
+        "model_code": "AX-FIJ2020-RE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "Footprint filter for 3G3JX-A2015/A2022/A2037, 20 A",
+        "description_th": "ฟิลเตอร์แบบรองใต้ตัวเครื่อง สำหรับ 3G3JX-A2015/A2022/A2037, 20 A"
+      },
+      {
+        "model_code": "AX-FIJ2040-RE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "Footprint filter for 3G3JX-A2055/A2075, 40 A",
+        "description_th": "ฟิลเตอร์แบบรองใต้ตัวเครื่อง สำหรับ 3G3JX-A2055/A2075, 40 A"
+      },
+      {
+        "model_code": "AX-FIJ3005-RE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "Footprint filter for 3G3JX-A4004/A4007/A4015, 5 A",
+        "description_th": "ฟิลเตอร์แบบรองใต้ตัวเครื่อง สำหรับ 3G3JX-A4004/A4007/A4015, 5 A"
+      },
+      {
+        "model_code": "AX-FIJ3011-RE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "Footprint filter for 3G3JX-A4022/A4040, 11 A",
+        "description_th": "ฟิลเตอร์แบบรองใต้ตัวเครื่อง สำหรับ 3G3JX-A4022/A4040, 11 A"
+      },
+      {
+        "model_code": "AX-FIJ3020-RE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "Footprint filter for 3G3JX-A4055/A4075, 20 A",
+        "description_th": "ฟิลเตอร์แบบรองใต้ตัวเครื่อง สำหรับ 3G3JX-A4055/A4075, 20 A"
+      },
+      {
+        "model_code": "AX-FER2102-RE",
+        "category_en": "Choke",
+        "category_th": "โช้ก",
+        "description_en": "Output ferrite choke, 21 mm dia., for motors 2.2 kW or below",
+        "description_th": "โช้กเฟอร์ไรต์ด้านเอาต์พุต 21 mm สำหรับมอเตอร์ไม่เกิน 2.2 kW"
+      },
+      {
+        "model_code": "AX-FER2515-RE",
+        "category_en": "Choke",
+        "category_th": "โช้ก",
+        "description_en": "Output ferrite choke, 25 mm dia., for motors 7.5 kW or below",
+        "description_th": "โช้กเฟอร์ไรต์ด้านเอาต์พุต 25 mm สำหรับมอเตอร์ไม่เกิน 7.5 kW"
+      },
+      {
+        "model_code": "AX-OP05-E",
+        "category_en": "Digital operator",
+        "category_th": "ชุดควบคุมดิจิทัล",
+        "description_en": "5-line LCD remote operator with copy function, cable max. 3 m (shows 2 lines with JX)",
+        "description_th": "รีโมตโอเปอเรเตอร์ LCD 5 บรรทัด มีฟังก์ชันคัดลอก สายยาวสูงสุด 3 m (JX แสดง 2 บรรทัด)"
+      },
+      {
+        "model_code": "3G3AX-OP01",
+        "category_en": "Digital operator",
+        "category_th": "ชุดควบคุมดิจิทัล",
+        "description_en": "LED remote operator, cable max. 3 m",
+        "description_th": "รีโมตโอเปอเรเตอร์ LED สายยาวสูงสุด 3 m"
+      },
+      {
+        "model_code": "3G3AX-CAJOP300-EE",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Remote operator cable, 3 m",
+        "description_th": "สายต่อรีโมตโอเปอเรเตอร์ 3 m"
+      },
+      {
+        "model_code": "4X-KITMINI",
+        "category_en": "Mounting kit",
+        "category_th": "ชุดยึด",
+        "description_en": "Panel mounting kit for LED operator",
+        "description_th": "ชุดยึดโอเปอเรเตอร์ LED บนหน้าตู้"
+      },
+      {
+        "model_code": "3G3AX-PCACN2",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "USB converter cable (RJ45 to USB)",
+        "description_th": "สายแปลง RJ45 เป็น USB"
+      },
+      {
+        "model_code": "3G3AX-CTB020-EE",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "RJ45 T-branch cable for RS-422 connection",
+        "description_th": "สายแยก RJ45 แบบ T สำหรับต่อ RS-422"
+      },
+      {
+        "model_code": "3G3AX-CTR150-EE",
+        "category_en": "Terminator",
+        "category_th": "ตัวต้านทานปลายสาย",
+        "description_en": "RJ45 terminator resistor for RS-422 connection",
+        "description_th": "ตัวต้านทานปลายสาย RJ45 สำหรับ RS-422"
+      }
+    ]
+  },
   "_report": {
     "status": "partial",
     "family_name": "JX Series is correct: brochure I110E-EN-02 title 'JX INVERTER', type designation 3G3JX-□□□□-E(F); replace guide I924 calls it '3G3JX series Compact Simplified Inverter'. All inverter models start with '3G3JX-'. Accessories (AX-FIJ, AX-RAI, AX-RC, AX-RAO, AX-FER, 3G3AX-) use other prefixes and are not caught.",
@@ -352,6 +898,11 @@
         "field": "symbols lost in PDF text extraction",
         "text": "°, Ω",
         "why": "pdftotext output these as replacement characters; restored by editor."
+      },
+      {
+        "field": "comparison",
+        "text": "Braking torque, cooling method and per-model weight/dimensions not in the table",
+        "why": "Those rows in the brochure spec/dimension tables span merged cells that pdftotext cannot map to single models; reactors (input/output AC, DC) left out of accessories (30+ codes, sized per model)."
       }
     ],
     "needs_manual_download": [
@@ -367,6 +918,38 @@
     "variants": {
       "included": "3G3JX-AB□□□-EF (single-phase 200 V, built-in filter), 3G3JX-A2□□□-E (three-phase 200 V), 3G3JX-A4□□□-EF (three-phase 400 V, built-in filter). Brochure p.14 prints two 400 V models as '3G3JXA4055-EF' / '3G3JXA4075-EF' without the hyphen (likely typo); these would not match '3G3JX-' if stored that way in products.",
       "other_prefixes_used_in_system": "AX-FIJ (filters), AX-RAI/AX-RC/AX-RAO (reactors), AX-FER (chokes), AX-OP05-E, 3G3AX-OP01, 3G3AX-CAJOP300-EE, 3G3AX-PCACN2, 3G3AX-CTB020-EE, 3G3AX-CTR150-EE, 4X-KITMINI. Not caught by '3G3JX-'. Prefix not changed."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "JX Inverter brochure (Cat. No. I110E-EN-02), p.7, 14-15",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/jx_brochure_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.common Ambient temperature",
+        "text": "-10 to 50 °C",
+        "why": "pdftotext dropped the minus sign (\"10C to 50C\"); restored as -10 °C by context (storage -20 °C, same as MX2). Check PDF.",
+        "source": "jx_brochure_en.pdf (Cat. No. I110E-EN-02) p.8"
+      },
+      {
+        "field": "comparison.common Allowable frequency fluctuation",
+        "text": "5%",
+        "why": "Text shows \"+5%\"; the ± sign is probably garbled. Written as \"5%\". Check PDF.",
+        "source": "jx_brochure_en.pdf (Cat. No. I110E-EN-02) p.7"
+      },
+      {
+        "field": "comparison.columns emc",
+        "text": "3-phase 200 V: \"–\"",
+        "why": "Ordering codes for 3-phase 200 V end in -E (no F = built-in EMC filter, per type designation); spec table only says \"EMC filter (C1 single phase)\". Inferred: no built-in filter.",
+        "source": "jx_brochure_en.pdf (Cat. No. I110E-EN-02) p.7, 14"
+      },
+      {
+        "field": "comparison.models 3G3JX-A4055-EF / A4075-EF",
+        "text": "3G3JXA4055-EF / 3G3JXA4075-EF",
+        "why": "Ordering table prints these without the hyphen; written with hyphen like the other models.",
+        "source": "jx_brochure_en.pdf (Cat. No. I110E-EN-02) p.14"
+      }
+    ]
   }
 }

@@ -387,6 +387,442 @@
     "variants": {
       "included": "Sensor heads ZG2-WDS3VT/WDS8T/WDS22/WDS70 (0.5M/2M), controllers ZG2-WDC11/WDC11A/WDC41/WDC41A, data storage unit ZG2-DSU11/DSU41 (discontinued), extension cables ZG2-XC3CR/XC8CR/XC15CR/XC25CR, real-time parallel output unit ZG-RPD11-N/RPD41-N.",
       "other_prefixes_used_in_system": "RS-232C cables ZS-XPT3/ZS-XRS3, mounting adaptors ZS-XPM1/XPM2, controller link unit ZS-XCN, memory cards HMC-EF283/EF583. Not caught by 'ZG2-,ZG-'. First-gen ZG models not documented in the files read."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "ZG2 Series catalog Q167-E1-03",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/q167_zg2_brochure_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models tc",
+        "text": "WDS8T 0.03, WDS22 0.02, WDS70 0.02, WDS3VT 0.08",
+        "why": "Ratings table prints 3 values for 4 heads; 0.03 under WDS8T, 0.02 between WDS22/WDS70, 0.08 under WDS3VT. WDS22 value assumed 0.02 from position; check PDF.",
+        "source": "q167_zg2_brochure_en.pdf p.12"
+      },
+      {
+        "field": "comparison.models wl/pow/cls",
+        "text": "WDS8T/22/70: 658 nm, 5 mW max. (1 mW exposure), Class 2 + Class 3B (FDA); WDS3VT: 650 nm, 1 mW, Class 2 incl. FDA",
+        "why": "Merged cells in the light-source rows; assigned by column position.",
+        "source": "q167_zg2_brochure_en.pdf p.12"
+      },
+      {
+        "field": "comparison.models ZG2-WDS3VT rd/rr",
+        "text": "regular 22.3 ±0.5, diffuse 10.6 ±0.4 (high-precision mode)",
+        "why": "WDS3VT header lists regular reflective before diffuse; ranges given in high-precision mode.",
+        "source": "q167_zg2_brochure_en.pdf p.11-12"
+      },
+      {
+        "field": "comparison.models obj",
+        "text": "WDS70: non-transparent objects only",
+        "why": "Measurement-object row assigned by column position.",
+        "source": "q167_zg2_brochure_en.pdf p.12"
+      },
+      {
+        "field": "comparison.accessories ZG2-DSU11/DSU41",
+        "text": "discontinued end of September 2024",
+        "why": "Footnote marker shared with 'setup software attached' note; discontinuation assumed for the data storage units (as in the existing _report.discontinued).",
+        "source": "q167_zg2_brochure_en.pdf p.11"
+      },
+      {
+        "field": "comparison.models",
+        "text": "cable variants 2M / 0.5M collapsed",
+        "why": "Each head is sold with 2 m or 0.5 m cable; cable length in common.",
+        "source": "q167_zg2_brochure_en.pdf p.11"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Linearity (height direction)",
+        "label_th": "ความเป็นเชิงเส้น (แนวสูง)",
+        "value": "±0.1% F.S."
+      },
+      {
+        "label_en": "Light source",
+        "label_th": "แหล่งกำเนิดแสง",
+        "value": "Visible semiconductor laser"
+      },
+      {
+        "label_en": "Indicators",
+        "label_th": "ไฟแสดงสถานะ",
+        "value": "STANDBY (green), LD_ON (green)"
+      },
+      {
+        "label_en": "Ambient illuminance",
+        "label_th": "ความสว่างแวดล้อม",
+        "value": "7,000 lx max. on the receiving face (incandescent lamp)"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating: 0–50 °C; storage: -15–60 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "Operating and storage: 35–85% (no condensation)"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "Destruction: 10–150 Hz, 0.35 mm single amplitude, 80 min each in X, Y and Z"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "Destruction: 150 m/s², 3 times each in 6 directions"
+      },
+      {
+        "label_en": "Material",
+        "label_th": "วัสดุ",
+        "value": "Case: aluminum die-cast; front cover: glass; cable: heat-resistant PVC; connector: zinc alloy or brass"
+      },
+      {
+        "label_en": "Cable length",
+        "label_th": "ความยาวสาย",
+        "value": "0.5 m or 2 m (flexible cable)"
+      },
+      {
+        "label_en": "Minimum bending radius",
+        "label_th": "รัศมีดัดโค้งต่ำสุด",
+        "value": "68 mm"
+      }
+    ],
+    "columns": [
+      {
+        "key": "sys",
+        "label_en": "Optical system",
+        "label_th": "ระบบออปติก",
+        "unit": "",
+        "tab": "Optical",
+        "align": "left"
+      },
+      {
+        "key": "rd",
+        "label_en": "Range, diffuse reflective",
+        "label_th": "ช่วงวัด แบบสะท้อนกระจาย",
+        "unit": "mm",
+        "tab": "Optical",
+        "align": "right",
+        "short_label_en": "Range, diffuse (mm)",
+        "short_label_th": "ช่วงวัด สะท้อนกระจาย (mm)"
+      },
+      {
+        "key": "rr",
+        "label_en": "Range, regular reflective",
+        "label_th": "ช่วงวัด แบบสะท้อนตรง",
+        "unit": "mm",
+        "tab": "Optical",
+        "align": "right",
+        "short_label_en": "Range, regular (mm)",
+        "short_label_th": "ช่วงวัด สะท้อนตรง (mm)"
+      },
+      {
+        "key": "wid",
+        "label_en": "Measuring width",
+        "label_th": "ความกว้างการวัด",
+        "unit": "mm",
+        "tab": "Optical",
+        "align": "right"
+      },
+      {
+        "key": "beam",
+        "label_en": "Beam shape",
+        "label_th": "รูปร่างลำแสง",
+        "unit": "",
+        "tab": "Optical",
+        "align": "left"
+      },
+      {
+        "key": "wl",
+        "label_en": "Wavelength",
+        "label_th": "ความยาวคลื่น",
+        "unit": "nm",
+        "tab": "Optical",
+        "align": "right"
+      },
+      {
+        "key": "pow",
+        "label_en": "Laser output",
+        "label_th": "กำลังเลเซอร์",
+        "unit": "",
+        "tab": "Optical",
+        "align": "left"
+      },
+      {
+        "key": "cls",
+        "label_en": "Laser class",
+        "label_th": "คลาสเลเซอร์",
+        "unit": "",
+        "tab": "Optical",
+        "align": "left"
+      },
+      {
+        "key": "rh",
+        "label_en": "Resolution, height",
+        "label_th": "ความละเอียด แนวสูง",
+        "unit": "µm",
+        "tab": "Performance",
+        "align": "right"
+      },
+      {
+        "key": "rw",
+        "label_en": "Resolution, width",
+        "label_th": "ความละเอียด แนวกว้าง",
+        "unit": "µm",
+        "tab": "Performance",
+        "align": "right"
+      },
+      {
+        "key": "tc",
+        "label_en": "Temperature characteristic",
+        "label_th": "คุณลักษณะอุณหภูมิ",
+        "unit": "% F.S./°C",
+        "tab": "Performance",
+        "align": "right",
+        "short_label_en": "Temp. char. (% F.S./°C)",
+        "short_label_th": "ผลอุณหภูมิ (% F.S./°C)"
+      },
+      {
+        "key": "obj",
+        "label_en": "Measurement object",
+        "label_th": "ชิ้นงานที่วัดได้",
+        "unit": "",
+        "tab": "Performance",
+        "align": "left"
+      },
+      {
+        "key": "ip",
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "unit": "",
+        "tab": "Mechanical",
+        "align": "left"
+      },
+      {
+        "key": "w",
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "unit": "g",
+        "tab": "Mechanical",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "ZG2-WDS3VT",
+        "specs": {
+          "sys": "Regular and diffuse reflective",
+          "rd": "10.6 ±0.4",
+          "rr": "22.3 ±0.5",
+          "wid": "3 (typical)",
+          "beam": "25 µm × 4 mm (typical)",
+          "wl": "650",
+          "pow": "1 mW max.",
+          "cls": "Class 2 (JIS, IEC/EN, FDA, GB/T)",
+          "rh": "0.25",
+          "rw": "5",
+          "tc": "0.08",
+          "obj": "Non-transparent and transparent objects",
+          "ip": "IP67",
+          "w": "300"
+        }
+      },
+      {
+        "model_code": "ZG2-WDS8T",
+        "specs": {
+          "sys": "Regular and diffuse reflective",
+          "rd": "50 ±3",
+          "rr": "44 ±2",
+          "wid": "8 (typical)",
+          "beam": "30 µm × 24 mm (typical)",
+          "wl": "658",
+          "pow": "5 mW max. (1 mW max. exposure)",
+          "cls": "Class 2 (JIS, IEC/EN, GB/T); Class 3B (FDA)",
+          "rh": "1",
+          "rw": "13",
+          "tc": "0.03",
+          "obj": "Non-transparent and transparent objects",
+          "ip": "IP66",
+          "w": "500"
+        }
+      },
+      {
+        "model_code": "ZG2-WDS22",
+        "specs": {
+          "sys": "Regular and diffuse reflective",
+          "rd": "100 ±12",
+          "rr": "94 ±10",
+          "wid": "22 (typical)",
+          "beam": "60 µm × 45 mm (typical)",
+          "wl": "658",
+          "pow": "5 mW max. (1 mW max. exposure)",
+          "cls": "Class 2 (JIS, IEC/EN, GB/T); Class 3B (FDA)",
+          "rh": "2.5",
+          "rw": "35",
+          "tc": "0.02",
+          "obj": "Non-transparent and transparent objects",
+          "ip": "IP66",
+          "w": "500"
+        }
+      },
+      {
+        "model_code": "ZG2-WDS70",
+        "specs": {
+          "sys": "Diffuse reflective",
+          "rd": "210 ±48",
+          "rr": "–",
+          "wid": "70 (typical)",
+          "beam": "120 µm × 75 mm (typical)",
+          "wl": "658",
+          "pow": "5 mW max. (1 mW max. exposure)",
+          "cls": "Class 2 (JIS, IEC/EN, GB/T); Class 3B (FDA)",
+          "rh": "6",
+          "rw": "111",
+          "tc": "0.02",
+          "obj": "Non-transparent objects",
+          "ip": "IP66",
+          "w": "650"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "ZG2-WDC11",
+        "category_en": "Sensor controller",
+        "category_th": "คอนโทรลเลอร์",
+        "description_en": "24 VDC, NPN",
+        "description_th": "24 VDC, NPN"
+      },
+      {
+        "model_code": "ZG2-WDC11A",
+        "category_en": "Sensor controller",
+        "category_th": "คอนโทรลเลอร์",
+        "description_en": "24 VDC, NPN, with PC setup support software",
+        "description_th": "24 VDC, NPN, มีซอฟต์แวร์ตั้งค่าบน PC"
+      },
+      {
+        "model_code": "ZG2-WDC41",
+        "category_en": "Sensor controller",
+        "category_th": "คอนโทรลเลอร์",
+        "description_en": "24 VDC, PNP",
+        "description_th": "24 VDC, PNP"
+      },
+      {
+        "model_code": "ZG2-WDC41A",
+        "category_en": "Sensor controller",
+        "category_th": "คอนโทรลเลอร์",
+        "description_en": "24 VDC, PNP, with PC setup support software",
+        "description_th": "24 VDC, PNP, มีซอฟต์แวร์ตั้งค่าบน PC"
+      },
+      {
+        "model_code": "ZG2-DSU11",
+        "category_en": "Data storage unit",
+        "category_th": "หน่วยเก็บข้อมูล",
+        "description_en": "24 VDC, NPN (discontinued end of September 2024)",
+        "description_th": "24 VDC, NPN (เลิกผลิตสิ้นเดือนกันยายน 2024)"
+      },
+      {
+        "model_code": "ZG2-DSU41",
+        "category_en": "Data storage unit",
+        "category_th": "หน่วยเก็บข้อมูล",
+        "description_en": "24 VDC, PNP (discontinued end of September 2024)",
+        "description_th": "24 VDC, PNP (เลิกผลิตสิ้นเดือนกันยายน 2024)"
+      },
+      {
+        "model_code": "ZG-RPD11-N",
+        "category_en": "Real-time parallel output unit",
+        "category_th": "หน่วยเอาต์พุตขนานแบบเรียลไทม์",
+        "description_en": "NPN",
+        "description_th": "NPN"
+      },
+      {
+        "model_code": "ZG-RPD41-N",
+        "category_en": "Real-time parallel output unit",
+        "category_th": "หน่วยเอาต์พุตขนานแบบเรียลไทม์",
+        "description_en": "PNP",
+        "description_th": "PNP"
+      },
+      {
+        "model_code": "ZG2-XC3CR",
+        "category_en": "Sensor head extension cable",
+        "category_th": "สายต่อขยายหัวเซนเซอร์",
+        "description_en": "Robot cable, 3 m",
+        "description_th": "สาย Robot ยาว 3 m"
+      },
+      {
+        "model_code": "ZG2-XC8CR",
+        "category_en": "Sensor head extension cable",
+        "category_th": "สายต่อขยายหัวเซนเซอร์",
+        "description_en": "Robot cable, 8 m",
+        "description_th": "สาย Robot ยาว 8 m"
+      },
+      {
+        "model_code": "ZG2-XC15CR",
+        "category_en": "Sensor head extension cable",
+        "category_th": "สายต่อขยายหัวเซนเซอร์",
+        "description_en": "Robot cable, 15 m",
+        "description_th": "สาย Robot ยาว 15 m"
+      },
+      {
+        "model_code": "ZG2-XC25CR",
+        "category_en": "Sensor head extension cable",
+        "category_th": "สายต่อขยายหัวเซนเซอร์",
+        "description_en": "Robot cable, 25 m",
+        "description_th": "สาย Robot ยาว 25 m"
+      },
+      {
+        "model_code": "ZS-XPT3",
+        "category_en": "RS-232C cable",
+        "category_th": "สาย RS-232C",
+        "description_en": "For PLC/PT connection, 2 m",
+        "description_th": "สำหรับต่อ PLC/PT ยาว 2 m"
+      },
+      {
+        "model_code": "ZS-XRS3",
+        "category_en": "RS-232C cable",
+        "category_th": "สาย RS-232C",
+        "description_en": "For personal computer connection, 2 m",
+        "description_th": "สำหรับต่อคอมพิวเตอร์ ยาว 2 m"
+      },
+      {
+        "model_code": "ZS-XPM1",
+        "category_en": "Parallel mounting adaptor",
+        "category_th": "อะแดปเตอร์ติดตั้งเรียงกัน",
+        "description_en": "For 1 unit",
+        "description_th": "สำหรับ 1 ยูนิต"
+      },
+      {
+        "model_code": "ZS-XPM2",
+        "category_en": "Parallel mounting adaptor",
+        "category_th": "อะแดปเตอร์ติดตั้งเรียงกัน",
+        "description_en": "For 2 units or more",
+        "description_th": "สำหรับ 2 ยูนิตขึ้นไป"
+      },
+      {
+        "model_code": "ZS-XCN",
+        "category_en": "Controller Link unit",
+        "category_th": "หน่วย Controller Link",
+        "description_en": "Controller Link unit",
+        "description_th": "หน่วยเชื่อมต่อ Controller Link"
+      },
+      {
+        "model_code": "HMC-EF283",
+        "category_en": "Memory card",
+        "category_th": "เมมโมรี่การ์ด",
+        "description_en": "256 MB",
+        "description_th": "256 MB"
+      },
+      {
+        "model_code": "HMC-EF583",
+        "category_en": "Memory card",
+        "category_th": "เมมโมรี่การ์ด",
+        "description_en": "512 MB",
+        "description_th": "512 MB"
+      }
+    ]
   }
 }

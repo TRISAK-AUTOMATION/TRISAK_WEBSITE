@@ -414,6 +414,890 @@
       "model_code_pattern": "CIMR-A{region}{voltage}A{current code}... Region: U = Americas (manual), C = Europe (EU announcement). Voltage: 2 = 3-phase 200 V (2A0004-2A0415), 4 = 3-phase 400 V (4A0002-4A1200), 5 = 3-phase 600 V (5A0003-5A0242).",
       "prefix_note": "model_prefixes left null by instruction. A candidate prefix would be 'CIMR-A' (check against other CIMR- series before setting).",
       "other_prefixes_used_in_system": "Option cards SI-xx3, PG-X3/PG-B3/PG-F3/PG-RT3, AI-A3/AO-A3/DI-A3/DO-A3; not part of this series."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "A1000 Broschüre (German) YEU_INV_A1000_DE_v5_1215, Dec. 2015, p.16-19 (dimensions, options, model key, ratings)",
+        "url": "https://www.yaskawa.eu.com/Global%20Assets/Downloads/Brochures_Catalogues/Inverter_Drives/A1000_Standard/A1000_Brochure_DE.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison (source language/region)",
+        "text": "German Europe brochure, CIMR-AC codes",
+        "why": "English EU brochure returns 404; yaskawa.com PDFs are behind a Cloudflare challenge; Americas manual (CIMR-AU) is 34 MB. Values translated from German (decimal comma converted).",
+        "source": "A1000 Broschüre (German) YEU_INV_A1000_DE_v5_1215, Dec. 2015"
+      },
+      {
+        "field": "comparison.models (CIMR-AC2A0008, CIMR-AC2A0018)",
+        "text": "0008: ND 1.5 kW / HD 1.1 kW; 0018: ND 4.0 kW / HD 3 kW",
+        "why": "Listed in the enclosure overview table (p.16) but not in the ratings table (p.19); not added as rows.",
+        "source": "A1000 Broschüre (German) YEU_INV_A1000_DE_v5_1215, Dec. 2015, p.16 vs p.19"
+      },
+      {
+        "field": "comparison.models[CIMR-AC4A0088].specs.fc_hd",
+        "text": "75*5",
+        "why": "Footnote *5 text is not in the brochure; carrier basis left '–'.",
+        "source": "A1000 Broschüre (German) YEU_INV_A1000_DE_v5_1215, Dec. 2015, p.19"
+      },
+      {
+        "field": "comparison.models[].specs.encl",
+        "text": "NEMA Type 1 up to 2A0081 / 4A0044; IP00 from 2A0110 / 4A0058",
+        "why": "Taken from which dimension table (NEMA Type 1 vs IP00) lists the model; other enclosures available on request.",
+        "source": "A1000 Broschüre (German) YEU_INV_A1000_DE_v5_1215, Dec. 2015, p.16-17"
+      },
+      {
+        "field": "comparison.columns (dimensions, weight)",
+        "text": "not included",
+        "why": "Dimension tables have merged cells across rows; pdftotext cannot assign values per model reliably.",
+        "source": "A1000 Broschüre (German) YEU_INV_A1000_DE_v5_1215, Dec. 2015, p.16-17"
+      },
+      {
+        "field": "discontinued",
+        "text": "A1000 phase out",
+        "why": "Yaskawa Europe announced A1000/V1000/J1000 phase out (24.02.2023), see existing sources.",
+        "source": "yaskawa.eu.com product announcement a1000_v1000_j1000"
+      },
+      {
+        "field": "comparison.accessories (FB-40xxxA)",
+        "text": "drive-to-filter assignment not stored",
+        "why": "EMC filter table columns scrambled in text extraction.",
+        "source": "A1000 Broschüre (German) YEU_INV_A1000_DE_v5_1215, Dec. 2015, p.18"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Rated current basis, ND",
+        "label_th": "เงื่อนไขกระแสพิกัด ND",
+        "value": "Max. carrier frequency 2 kHz; rated current drops if carrier frequency is raised"
+      },
+      {
+        "label_en": "Motor power basis",
+        "label_th": "เงื่อนไขกำลังมอเตอร์",
+        "value": "4-pole YASKAWA motor, 60 Hz, 200 V or 400 V"
+      },
+      {
+        "label_en": "Model code",
+        "label_th": "รหัสรุ่น",
+        "value": "CIMR-AC + voltage (2: 3-phase 200–240 VAC, 4: 3-phase 380–480 VAC) + A + rated current code + enclosure (A: IP00, F: NEMA Type 1, T: IP54 wall mount, W: IP54 ready) + A + A"
+      }
+    ],
+    "columns": [
+      {
+        "key": "voltage",
+        "label_en": "Voltage class",
+        "label_th": "คลาสแรงดัน",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "kw_hd",
+        "label_en": "Max. motor power, HD",
+        "label_th": "กำลังมอเตอร์สูงสุด HD",
+        "unit": "kW",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "kw_nd",
+        "label_en": "Max. motor power, ND",
+        "label_th": "กำลังมอเตอร์สูงสุด ND",
+        "unit": "kW",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "a_hd",
+        "label_en": "Rated output current, HD",
+        "label_th": "กระแสเอาต์พุตพิกัด HD",
+        "unit": "A",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "a_nd",
+        "label_en": "Rated output current, ND",
+        "label_th": "กระแสเอาต์พุตพิกัด ND",
+        "unit": "A",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "fc_hd",
+        "label_en": "Carrier freq. basis, HD",
+        "label_th": "ความถี่พาหะอ้างอิง HD",
+        "unit": "kHz",
+        "tab": "",
+        "align": "right",
+        "short_label_th": "ความถี่พาหะ HD (kHz)"
+      },
+      {
+        "key": "encl",
+        "label_en": "Standard enclosure",
+        "label_th": "ตัวถังมาตรฐาน",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "CIMR-AC2A0004",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "0.4",
+          "kw_nd": "0.75",
+          "a_hd": "3.2",
+          "a_nd": "3.5",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC2A0006",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "0.75",
+          "kw_nd": "1.1",
+          "a_hd": "5",
+          "a_nd": "6",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC2A0010",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "1.5",
+          "kw_nd": "2.2",
+          "a_hd": "8",
+          "a_nd": "9.6",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC2A0012",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "2.2",
+          "kw_nd": "3",
+          "a_hd": "11",
+          "a_nd": "12",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC2A0021",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "4.0",
+          "kw_nd": "5.5",
+          "a_hd": "17.5",
+          "a_nd": "21",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC2A0030",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "5.5",
+          "kw_nd": "7.5",
+          "a_hd": "25",
+          "a_nd": "30",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC2A0040",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "7.5",
+          "kw_nd": "11",
+          "a_hd": "33",
+          "a_nd": "40",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC2A0056",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "11",
+          "kw_nd": "15",
+          "a_hd": "47",
+          "a_nd": "56",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC2A0069",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "15",
+          "kw_nd": "18.5",
+          "a_hd": "60",
+          "a_nd": "69",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC2A0081",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "18.5",
+          "kw_nd": "22",
+          "a_hd": "75",
+          "a_nd": "81",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC2A0110",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "22",
+          "kw_nd": "30",
+          "a_hd": "85",
+          "a_nd": "110",
+          "fc_hd": "8",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC2A0138",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "30",
+          "kw_nd": "37",
+          "a_hd": "115",
+          "a_nd": "138",
+          "fc_hd": "8",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC2A0169",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "37",
+          "kw_nd": "45",
+          "a_hd": "145",
+          "a_nd": "169",
+          "fc_hd": "5",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC2A0211",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "45",
+          "kw_nd": "55",
+          "a_hd": "180",
+          "a_nd": "211",
+          "fc_hd": "5",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC2A0250",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "55",
+          "kw_nd": "75",
+          "a_hd": "215",
+          "a_nd": "250",
+          "fc_hd": "5",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC2A0312",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "75",
+          "kw_nd": "90",
+          "a_hd": "283",
+          "a_nd": "312",
+          "fc_hd": "5",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC2A0360",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "90",
+          "kw_nd": "110",
+          "a_hd": "346",
+          "a_nd": "360",
+          "fc_hd": "5",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC2A0415",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "110",
+          "kw_nd": "110",
+          "a_hd": "415",
+          "a_nd": "415",
+          "fc_hd": "2",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0002",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "0.4",
+          "kw_nd": "0.75",
+          "a_hd": "1.8",
+          "a_nd": "2.1",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0004",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "0.75",
+          "kw_nd": "1.5",
+          "a_hd": "3.4",
+          "a_nd": "4.1",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0005",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "1.5",
+          "kw_nd": "2.2",
+          "a_hd": "4.8",
+          "a_nd": "5.4",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0007",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "2.2",
+          "kw_nd": "3",
+          "a_hd": "5.5",
+          "a_nd": "6.9",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0009",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "3",
+          "kw_nd": "4.0",
+          "a_hd": "7.2",
+          "a_nd": "8.8",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0011",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "4.0",
+          "kw_nd": "5.5",
+          "a_hd": "9.2",
+          "a_nd": "11.1",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0018",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "5.5",
+          "kw_nd": "7.5",
+          "a_hd": "14.8",
+          "a_nd": "17.5",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0023",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "7.5",
+          "kw_nd": "11",
+          "a_hd": "18",
+          "a_nd": "23",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0031",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "11",
+          "kw_nd": "15",
+          "a_hd": "24",
+          "a_nd": "31",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0038",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "15",
+          "kw_nd": "18.5",
+          "a_hd": "31",
+          "a_nd": "38",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0044",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "18.5",
+          "kw_nd": "22",
+          "a_hd": "39",
+          "a_nd": "44",
+          "fc_hd": "8",
+          "encl": "NEMA Type 1"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0058",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "22",
+          "kw_nd": "30",
+          "a_hd": "45",
+          "a_nd": "58",
+          "fc_hd": "8",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0072",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "30",
+          "kw_nd": "37",
+          "a_hd": "60",
+          "a_nd": "72",
+          "fc_hd": "8",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0088",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "37",
+          "kw_nd": "45",
+          "a_hd": "75",
+          "a_nd": "88",
+          "fc_hd": "–",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0103",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "45",
+          "kw_nd": "55",
+          "a_hd": "91",
+          "a_nd": "103",
+          "fc_hd": "8",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0139",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "55",
+          "kw_nd": "75",
+          "a_hd": "112",
+          "a_nd": "139",
+          "fc_hd": "5",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0165",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "75",
+          "kw_nd": "90",
+          "a_hd": "150",
+          "a_nd": "165",
+          "fc_hd": "5",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0208",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "90",
+          "kw_nd": "110",
+          "a_hd": "180",
+          "a_nd": "208",
+          "fc_hd": "5",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0250",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "110",
+          "kw_nd": "132",
+          "a_hd": "216",
+          "a_nd": "250",
+          "fc_hd": "5",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0296",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "132",
+          "kw_nd": "160",
+          "a_hd": "260",
+          "a_nd": "296",
+          "fc_hd": "5",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0362",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "160",
+          "kw_nd": "185",
+          "a_hd": "304",
+          "a_nd": "362",
+          "fc_hd": "5",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0414",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "185",
+          "kw_nd": "220",
+          "a_hd": "370",
+          "a_nd": "414",
+          "fc_hd": "5",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0515",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "220",
+          "kw_nd": "250",
+          "a_hd": "450",
+          "a_nd": "515",
+          "fc_hd": "2",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0675",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "315",
+          "kw_nd": "355",
+          "a_hd": "605",
+          "a_nd": "675",
+          "fc_hd": "2",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A0930",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "450",
+          "kw_nd": "500",
+          "a_hd": "810",
+          "a_nd": "930",
+          "fc_hd": "2",
+          "encl": "IP00"
+        }
+      },
+      {
+        "model_code": "CIMR-AC4A1200",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "560",
+          "kw_nd": "630",
+          "a_hd": "1090",
+          "a_nd": "1200",
+          "fc_hd": "2",
+          "encl": "IP00"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "FB-40008A",
+        "category_en": "EMC filter",
+        "category_th": "ฟิลเตอร์ EMC",
+        "description_en": "400 V class (Block); drive assignment per brochure table",
+        "description_th": "คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก"
+      },
+      {
+        "model_code": "FB-40014A",
+        "category_en": "EMC filter",
+        "category_th": "ฟิลเตอร์ EMC",
+        "description_en": "400 V class (Block); drive assignment per brochure table",
+        "description_th": "คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก"
+      },
+      {
+        "model_code": "FB-40025A",
+        "category_en": "EMC filter",
+        "category_th": "ฟิลเตอร์ EMC",
+        "description_en": "400 V class (Block); drive assignment per brochure table",
+        "description_th": "คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก"
+      },
+      {
+        "model_code": "FB-40044A",
+        "category_en": "EMC filter",
+        "category_th": "ฟิลเตอร์ EMC",
+        "description_en": "400 V class (Block); drive assignment per brochure table",
+        "description_th": "คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก"
+      },
+      {
+        "model_code": "FB-40060A",
+        "category_en": "EMC filter",
+        "category_th": "ฟิลเตอร์ EMC",
+        "description_en": "400 V class (Block); drive assignment per brochure table",
+        "description_th": "คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก"
+      },
+      {
+        "model_code": "FB-40072A",
+        "category_en": "EMC filter",
+        "category_th": "ฟิลเตอร์ EMC",
+        "description_en": "400 V class (Block); drive assignment per brochure table",
+        "description_th": "คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก"
+      },
+      {
+        "model_code": "FB-40105A",
+        "category_en": "EMC filter",
+        "category_th": "ฟิลเตอร์ EMC",
+        "description_en": "400 V class (Block); drive assignment per brochure table",
+        "description_th": "คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก"
+      },
+      {
+        "model_code": "FB-40170A",
+        "category_en": "EMC filter",
+        "category_th": "ฟิลเตอร์ EMC",
+        "description_en": "400 V class (Block); drive assignment per brochure table",
+        "description_th": "คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก"
+      },
+      {
+        "model_code": "FB-40250A",
+        "category_en": "EMC filter",
+        "category_th": "ฟิลเตอร์ EMC",
+        "description_en": "400 V class (Block); drive assignment per brochure table",
+        "description_th": "คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก"
+      },
+      {
+        "model_code": "FB-40414A",
+        "category_en": "EMC filter",
+        "category_th": "ฟิลเตอร์ EMC",
+        "description_en": "400 V class (Block); drive assignment per brochure table",
+        "description_th": "คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก"
+      },
+      {
+        "model_code": "FB-40675A",
+        "category_en": "EMC filter",
+        "category_th": "ฟิลเตอร์ EMC",
+        "description_en": "400 V class (Block); drive assignment per brochure table",
+        "description_th": "คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก"
+      },
+      {
+        "model_code": "FB-41200A",
+        "category_en": "EMC filter",
+        "category_th": "ฟิลเตอร์ EMC",
+        "description_en": "400 V class (Block); drive assignment per brochure table",
+        "description_th": "คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก"
+      },
+      {
+        "model_code": "B06040 series",
+        "category_en": "Input reactor",
+        "category_th": "รีแอกเตอร์ด้านอินพุต",
+        "description_en": "Reduces harmonics",
+        "description_th": "ลดฮาร์มอนิก"
+      },
+      {
+        "model_code": "AI-A3",
+        "category_en": "I/O option",
+        "category_th": "การ์ด I/O",
+        "description_en": "Analog input, 3 channels, ±10 V / 4–20 mA",
+        "description_th": "อินพุตอนาล็อก 3 ช่อง, ±10 V / 4–20 mA"
+      },
+      {
+        "model_code": "DI-A3",
+        "category_en": "I/O option",
+        "category_th": "การ์ด I/O",
+        "description_en": "16-bit digital speed reference input, +24 V",
+        "description_th": "อินพุตดิจิทัลตั้งความเร็ว 16 บิต, +24 V"
+      },
+      {
+        "model_code": "AO-A3",
+        "category_en": "I/O option",
+        "category_th": "การ์ด I/O",
+        "description_en": "Analog output, 2 channels, ±10 V",
+        "description_th": "เอาต์พุตอนาล็อก 2 ช่อง, ±10 V"
+      },
+      {
+        "model_code": "DO-A3",
+        "category_en": "I/O option",
+        "category_th": "การ์ด I/O",
+        "description_en": "6 photocoupler outputs (48 V, 50 mA), 2 relay outputs",
+        "description_th": "เอาต์พุตโฟโตคัปเปลอร์ 6 จุด (48 V, 50 mA), รีเลย์ 2 จุด"
+      },
+      {
+        "model_code": "SI-N3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "DeviceNet",
+        "description_th": "DeviceNet"
+      },
+      {
+        "model_code": "SI-C3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "CC-Link",
+        "description_th": "CC-Link"
+      },
+      {
+        "model_code": "SI-S3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "CANopen",
+        "description_th": "CANopen"
+      },
+      {
+        "model_code": "SI-T3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "MECHATROLINK",
+        "description_th": "MECHATROLINK"
+      },
+      {
+        "model_code": "SI-P3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "PROFIBUS-DP",
+        "description_th": "PROFIBUS-DP"
+      },
+      {
+        "model_code": "PG-B3",
+        "category_en": "Motor feedback option",
+        "category_th": "การ์ดรับสัญญาณเอนโค้ดเดอร์",
+        "description_en": "Open-collector PG (HTL), approx. 50 kHz max.",
+        "description_th": "PG แบบ open collector (HTL), สูงสุดประมาณ 50 kHz"
+      },
+      {
+        "model_code": "PG-X3",
+        "category_en": "Motor feedback option",
+        "category_th": "การ์ดรับสัญญาณเอนโค้ดเดอร์",
+        "description_en": "Line-driver PG (RS-422), approx. 300 kHz max.",
+        "description_th": "PG แบบ line driver (RS-422), สูงสุดประมาณ 300 kHz"
+      },
+      {
+        "model_code": "JVOP-182",
+        "category_en": "Operator",
+        "category_th": "ชุดปุ่มกดแสดงผล",
+        "description_en": "LED operator",
+        "description_th": "ชุดปุ่มกดแบบ LED"
+      },
+      {
+        "model_code": "ERF-150WJ series",
+        "category_en": "Braking resistor",
+        "category_th": "ตัวต้านทานเบรก",
+        "description_en": "3 % ED, models up to 3.7 kW",
+        "description_th": "3 % ED, รุ่นถึง 3.7 kW"
+      },
+      {
+        "model_code": "CDBR series",
+        "category_en": "Braking unit",
+        "category_th": "ชุดเบรก",
+        "description_en": "Braking transistor unit for use with a braking resistor",
+        "description_th": "ชุดทรานซิสเตอร์เบรก ใช้ร่วมกับตัวต้านทานเบรก"
+      },
+      {
+        "model_code": "PS-A10H",
+        "category_en": "24 V power supply",
+        "category_th": "แหล่งจ่ายไฟ 24 V",
+        "description_en": "External supply for control circuit and option cards",
+        "description_th": "จ่ายไฟภายนอกให้วงจรควบคุมและการ์ดเสริม"
+      },
+      {
+        "model_code": "PS-A10L",
+        "category_en": "24 V power supply",
+        "category_th": "แหล่งจ่ายไฟ 24 V",
+        "description_en": "External supply for control circuit and option cards",
+        "description_th": "จ่ายไฟภายนอกให้วงจรควบคุมและการ์ดเสริม"
+      },
+      {
+        "model_code": "JVOP-181",
+        "category_en": "USB copy unit",
+        "category_th": "ชุดคัดลอกผ่าน USB",
+        "description_en": "RJ-45/USB adapter, copies parameter settings",
+        "description_th": "อะแดปเตอร์ RJ-45/USB คัดลอกค่าพารามิเตอร์"
+      },
+      {
+        "model_code": "WV001",
+        "category_en": "Operator extension cable",
+        "category_th": "สายต่อชุดปุ่มกด",
+        "description_en": "1 m, for LED and LCD operator",
+        "description_th": "1 m สำหรับชุดปุ่มกด LED และ LCD"
+      },
+      {
+        "model_code": "WV003",
+        "category_en": "Operator extension cable",
+        "category_th": "สายต่อชุดปุ่มกด",
+        "description_en": "3 m, for LED and LCD operator",
+        "description_th": "3 m สำหรับชุดปุ่มกด LED และ LCD"
+      }
+    ]
   }
 }

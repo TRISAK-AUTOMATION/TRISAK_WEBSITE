@@ -315,6 +315,487 @@
       "included": "E2K-C25ME1/ME2/MF1/MF2/MY1/MY2 (Standard, 2 m), E2K-C20MC1/MC2/MT1/MT2 (Noise-resistant, 2 m). UL model E2K-C25MY1-US noted on p.1.",
       "excluded": "E2K-F and E2K-L are not in CSM_E2K-C_DS_E_6_5; not included.",
       "discontinued": "None marked discontinued in the datasheet. Omron product lineup page (ia.omron.com/products/family/470) returned 403, so status not checked online."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "E2K-C datasheet CSM_E2K-C_DS_E_6_5",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/e2k-c_long-distance_capacitive_proximity_sensor_datasheet_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models ind",
+        "text": "E/F: Detection indicator (red); Y: Operation indicator (red)",
+        "why": "Indicator row in the standard-model table is column-scrambled by pdftotext; split by column order. Check PDF.",
+        "source": "e2k-c_long-distance_capacitive_proximity_sensor_datasheet_en.pdf p.2"
+      },
+      {
+        "field": "comparison.models E2K-C20MC/T",
+        "text": "current, leakage, load, residual voltage",
+        "why": "Noise-resistant table (p.3) extraction mixes the C and T columns; values assigned by column order (C: 13 mA, 250 mA max., 2.5 V; T: leakage 1.5/1.7/2.5 mA, 5–200 mA, 10 V AC / 8 V DC). Check PDF.",
+        "source": "e2k-c_long-distance_capacitive_proximity_sensor_datasheet_en.pdf p.3"
+      },
+      {
+        "field": "comparison.models E2K-C25MY resid",
+        "text": "See engineering data",
+        "why": "Datasheet gives no number for Y-model residual voltage, only 'Refer to Engineering Data on page 4'.",
+        "source": "e2k-c_long-distance_capacitive_proximity_sensor_datasheet_en.pdf p.2"
+      },
+      {
+        "field": "comparison.models E2K-C20MT freq",
+        "text": "25 (AC), 40 (DC)",
+        "why": "One model, value depends on power supply type.",
+        "source": "e2k-c_long-distance_capacitive_proximity_sensor_datasheet_en.pdf p.3"
+      },
+      {
+        "field": "comparison.common Differential travel",
+        "text": "adjusted to rated distance ±10%",
+        "why": "Datasheet: 25 mm for standard models, 20 mm for noise-resistant; merged as 'rated distance'.",
+        "source": "e2k-c_long-distance_capacitive_proximity_sensor_datasheet_en.pdf p.2-3"
+      },
+      {
+        "field": "comparison.columns",
+        "text": "Voltage influence omitted",
+        "why": "Differs by model (±2% in ±15% range for DC; +20/-10% at 100 VAC, ±20% at 200 VAC for Y) and tabs already at 8 columns.",
+        "source": "e2k-c_long-distance_capacitive_proximity_sensor_datasheet_en.pdf p.2-3"
+      },
+      {
+        "field": "comparison.accessories Y92E-KC25",
+        "text": "Provided with the standard models",
+        "why": "Noise-resistant accessory list names only bracket and M4 screws.",
+        "source": "e2k-c_long-distance_capacitive_proximity_sensor_datasheet_en.pdf p.1-3"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Sensing method",
+        "label_th": "หลักการตรวจจับ",
+        "value": "Capacitive, unshielded, adjustable sensitivity"
+      },
+      {
+        "label_en": "Detectable object",
+        "label_th": "วัตถุที่ตรวจจับได้",
+        "value": "Conductors and dielectrics"
+      },
+      {
+        "label_en": "Standard sensing object",
+        "label_th": "วัตถุมาตรฐาน",
+        "value": "Grounded metal plate 50 × 50 × 1 mm"
+      },
+      {
+        "label_en": "Differential travel",
+        "label_th": "ระยะต่างการทำงาน",
+        "value": "15% max. of sensing distance (when adjusted to rated distance ±10% with standard sensing object)"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating and storage: -25–70 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "Operating and storage: 35–95% (no condensation)"
+      },
+      {
+        "label_en": "Temperature influence",
+        "label_th": "ผลของอุณหภูมิ",
+        "value": "±15% max. of sensing distance at 23 °C within -10–55 °C; ±25% max. within -25–70 °C"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "50 MΩ min. (at 500 VDC)"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "Destruction: 10–55 Hz, 1.5 mm double amplitude, 2 h each in X, Y and Z"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "Destruction: 500 m/s², 10 times each in X, Y and Z"
+      },
+      {
+        "label_en": "Connection method",
+        "label_th": "วิธีการต่อ",
+        "value": "Pre-wired, 2 m cable"
+      }
+    ],
+    "columns": [
+      {
+        "key": "kind",
+        "label_en": "Type",
+        "label_th": "ประเภท",
+        "unit": "",
+        "tab": "General",
+        "align": "left"
+      },
+      {
+        "key": "sn",
+        "label_en": "Sensing distance",
+        "label_th": "ระยะตรวจจับ",
+        "unit": "mm",
+        "tab": "General",
+        "align": "right"
+      },
+      {
+        "key": "adj",
+        "label_en": "Adjustable range",
+        "label_th": "ช่วงปรับตั้ง",
+        "unit": "mm",
+        "tab": "General",
+        "align": "right"
+      },
+      {
+        "key": "mode",
+        "label_en": "Operation mode",
+        "label_th": "โหมดการทำงาน",
+        "unit": "",
+        "tab": "General",
+        "align": "left"
+      },
+      {
+        "key": "ind",
+        "label_en": "Indicator",
+        "label_th": "ไฟแสดงสถานะ",
+        "unit": "",
+        "tab": "General",
+        "align": "left"
+      },
+      {
+        "key": "ip",
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "unit": "",
+        "tab": "General",
+        "align": "left"
+      },
+      {
+        "key": "case",
+        "label_en": "Case material",
+        "label_th": "วัสดุตัวเรือน",
+        "unit": "",
+        "tab": "General",
+        "align": "left"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight (packed)",
+        "label_th": "น้ำหนัก (รวมบรรจุภัณฑ์)",
+        "unit": "g",
+        "tab": "General",
+        "align": "right",
+        "short_label_en": "Weight, packed (g)",
+        "short_label_th": "น้ำหนักรวมกล่อง (g)"
+      },
+      {
+        "key": "out",
+        "label_en": "Output configuration",
+        "label_th": "รูปแบบเอาต์พุต",
+        "unit": "",
+        "tab": "Electrical",
+        "align": "left"
+      },
+      {
+        "key": "sup",
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "unit": "",
+        "tab": "Electrical",
+        "align": "left"
+      },
+      {
+        "key": "cur",
+        "label_en": "Current consumption",
+        "label_th": "กระแสสิ้นเปลือง",
+        "unit": "mA",
+        "tab": "Electrical",
+        "align": "left",
+        "short_label_en": "Current cons. (mA)"
+      },
+      {
+        "key": "leak",
+        "label_en": "Leakage current",
+        "label_th": "กระแสรั่ว",
+        "unit": "mA",
+        "tab": "Electrical",
+        "align": "left"
+      },
+      {
+        "key": "load",
+        "label_en": "Load current",
+        "label_th": "กระแสโหลด",
+        "unit": "mA",
+        "tab": "Electrical",
+        "align": "right"
+      },
+      {
+        "key": "resid",
+        "label_en": "Residual voltage",
+        "label_th": "แรงดันตกค้าง",
+        "unit": "V",
+        "tab": "Electrical",
+        "align": "left"
+      },
+      {
+        "key": "freq",
+        "label_en": "Response frequency",
+        "label_th": "ความถี่ตอบสนอง",
+        "unit": "Hz",
+        "tab": "Electrical",
+        "align": "right"
+      },
+      {
+        "key": "diel",
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันไฟฟ้า",
+        "unit": "VAC",
+        "tab": "Electrical",
+        "align": "right",
+        "short_label_th": "ทนแรงดัน (VAC)"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "E2K-C25ME1",
+        "base_model": "E2K-C25ME",
+        "specs": {
+          "kind": "Standard",
+          "sn": "25",
+          "adj": "3–25",
+          "mode": "NO",
+          "ind": "Detection indicator (red)",
+          "ip": "IP66",
+          "case": "Heat-resistant ABS",
+          "weight": "200",
+          "out": "DC 3-wire, NPN",
+          "sup": "12–24 VDC (10–30 VDC)",
+          "cur": "10 (12 VDC), 16 (24 VDC)",
+          "leak": "–",
+          "load": "200 max.",
+          "resid": "2 max. (200 mA, 2 m cable)",
+          "freq": "70",
+          "diel": "1,000"
+        }
+      },
+      {
+        "model_code": "E2K-C25ME2",
+        "base_model": "E2K-C25ME",
+        "specs": {
+          "kind": "Standard",
+          "sn": "25",
+          "adj": "3–25",
+          "mode": "NC",
+          "ind": "Detection indicator (red)",
+          "ip": "IP66",
+          "case": "Heat-resistant ABS",
+          "weight": "200",
+          "out": "DC 3-wire, NPN",
+          "sup": "12–24 VDC (10–30 VDC)",
+          "cur": "10 (12 VDC), 16 (24 VDC)",
+          "leak": "–",
+          "load": "200 max.",
+          "resid": "2 max. (200 mA, 2 m cable)",
+          "freq": "70",
+          "diel": "1,000"
+        }
+      },
+      {
+        "model_code": "E2K-C25MF1",
+        "base_model": "E2K-C25MF",
+        "specs": {
+          "kind": "Standard",
+          "sn": "25",
+          "adj": "3–25",
+          "mode": "NO",
+          "ind": "Detection indicator (red)",
+          "ip": "IP66",
+          "case": "Heat-resistant ABS",
+          "weight": "200",
+          "out": "DC 3-wire, PNP",
+          "sup": "12–24 VDC (10–30 VDC)",
+          "cur": "10 (12 VDC), 16 (24 VDC)",
+          "leak": "–",
+          "load": "200 max.",
+          "resid": "2 max. (200 mA, 2 m cable)",
+          "freq": "70",
+          "diel": "1,000"
+        }
+      },
+      {
+        "model_code": "E2K-C25MF2",
+        "base_model": "E2K-C25MF",
+        "specs": {
+          "kind": "Standard",
+          "sn": "25",
+          "adj": "3–25",
+          "mode": "NC",
+          "ind": "Detection indicator (red)",
+          "ip": "IP66",
+          "case": "Heat-resistant ABS",
+          "weight": "200",
+          "out": "DC 3-wire, PNP",
+          "sup": "12–24 VDC (10–30 VDC)",
+          "cur": "10 (12 VDC), 16 (24 VDC)",
+          "leak": "–",
+          "load": "200 max.",
+          "resid": "2 max. (200 mA, 2 m cable)",
+          "freq": "70",
+          "diel": "1,000"
+        }
+      },
+      {
+        "model_code": "E2K-C25MY1",
+        "base_model": "E2K-C25MY",
+        "specs": {
+          "kind": "Standard",
+          "sn": "25",
+          "adj": "3–25",
+          "mode": "NO",
+          "ind": "Operation indicator (red)",
+          "ip": "IP66",
+          "case": "Heat-resistant ABS",
+          "weight": "200",
+          "out": "AC 2-wire",
+          "sup": "100–220 VAC (90–250 VAC), 50/60 Hz",
+          "cur": "–",
+          "leak": "1 (100 VAC), 2 (200 VAC)",
+          "load": "5–200",
+          "resid": "See engineering data",
+          "freq": "10",
+          "diel": "1,500"
+        }
+      },
+      {
+        "model_code": "E2K-C25MY2",
+        "base_model": "E2K-C25MY",
+        "specs": {
+          "kind": "Standard",
+          "sn": "25",
+          "adj": "3–25",
+          "mode": "NC",
+          "ind": "Operation indicator (red)",
+          "ip": "IP66",
+          "case": "Heat-resistant ABS",
+          "weight": "200",
+          "out": "AC 2-wire",
+          "sup": "100–220 VAC (90–250 VAC), 50/60 Hz",
+          "cur": "–",
+          "leak": "1 (100 VAC), 2 (200 VAC)",
+          "load": "5–200",
+          "resid": "See engineering data",
+          "freq": "10",
+          "diel": "1,500"
+        }
+      },
+      {
+        "model_code": "E2K-C20MC1",
+        "base_model": "E2K-C20MC",
+        "specs": {
+          "kind": "Noise-resistant",
+          "sn": "20",
+          "adj": "3–20",
+          "mode": "NO",
+          "ind": "Operation indicator (yellow)",
+          "ip": "IP65",
+          "case": "PBT",
+          "weight": "240",
+          "out": "DC 3-wire, NPN",
+          "sup": "12–24 VDC (10–30 VDC)",
+          "cur": "13 (24 VDC)",
+          "leak": "–",
+          "load": "250 max.",
+          "resid": "2.5 max. (250 mA, 2 m cable)",
+          "freq": "40",
+          "diel": "1,000"
+        }
+      },
+      {
+        "model_code": "E2K-C20MC2",
+        "base_model": "E2K-C20MC",
+        "specs": {
+          "kind": "Noise-resistant",
+          "sn": "20",
+          "adj": "3–20",
+          "mode": "NC",
+          "ind": "Operation indicator (yellow)",
+          "ip": "IP65",
+          "case": "PBT",
+          "weight": "240",
+          "out": "DC 3-wire, NPN",
+          "sup": "12–24 VDC (10–30 VDC)",
+          "cur": "13 (24 VDC)",
+          "leak": "–",
+          "load": "250 max.",
+          "resid": "2.5 max. (250 mA, 2 m cable)",
+          "freq": "40",
+          "diel": "1,000"
+        }
+      },
+      {
+        "model_code": "E2K-C20MT1",
+        "base_model": "E2K-C20MT",
+        "specs": {
+          "kind": "Noise-resistant",
+          "sn": "20",
+          "adj": "3–20",
+          "mode": "NO",
+          "ind": "Operation indicator (yellow)",
+          "ip": "IP65",
+          "case": "PBT",
+          "weight": "240",
+          "out": "AC/DC 2-wire",
+          "sup": "24–240 VAC (20–250 VAC) 50/60 Hz or 24–240 VDC (20–250 VDC)",
+          "cur": "–",
+          "leak": "1.5 (24 VDC), 1.7 (110 VAC), 2.5 (250 VAC)",
+          "load": "5–200",
+          "resid": "10 max. (AC), 8 max. (DC)",
+          "freq": "25 (AC), 40 (DC)",
+          "diel": "1,500"
+        }
+      },
+      {
+        "model_code": "E2K-C20MT2",
+        "base_model": "E2K-C20MT",
+        "specs": {
+          "kind": "Noise-resistant",
+          "sn": "20",
+          "adj": "3–20",
+          "mode": "NC",
+          "ind": "Operation indicator (yellow)",
+          "ip": "IP65",
+          "case": "PBT",
+          "weight": "240",
+          "out": "AC/DC 2-wire",
+          "sup": "24–240 VAC (20–250 VAC) 50/60 Hz or 24–240 VDC (20–250 VDC)",
+          "cur": "–",
+          "leak": "1.5 (24 VDC), 1.7 (110 VAC), 2.5 (250 VAC)",
+          "load": "5–200",
+          "resid": "10 max. (AC), 8 max. (DC)",
+          "freq": "25 (AC), 40 (DC)",
+          "diel": "1,500"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "Y92E-A34",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket, 34 mm dia.; provided with the product",
+        "description_th": "ขายึดสำหรับขนาด 34 mm แถมมากับสินค้า"
+      },
+      {
+        "model_code": "Y92E-KC25",
+        "category_en": "Sensitivity adjustment driver",
+        "category_th": "ไขควงปรับความไว",
+        "description_en": "Provided with the standard models",
+        "description_th": "แถมมากับรุ่นมาตรฐาน"
+      }
+    ]
   }
 }

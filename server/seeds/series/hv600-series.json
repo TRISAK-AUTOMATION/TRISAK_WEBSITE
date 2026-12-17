@@ -400,12 +400,19 @@
         "why": "Selected from brochure p.4 application list (booster pumps, condensing fans, chiller compressors, cooling tower fans, chilled water pumps, fan arrays, condenser water pumps, supply and return fans)."
       }
     ],
-    "needs_manual_download": [],
+    "needs_manual_download": [
+      {
+        "file": "BL.HV600.01 / DT.HV600.01",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=DT.HV600.01&cmd=documents&openNewTab=true&documentName=DT.HV600.01.pdf",
+        "reason": "bot challenge page instead of PDF (comparison pass); needed for per-model ratings table"
+      }
+    ],
     "variants": {
       "model_code_pattern": "HV60{region}{voltage}{current}{enclosure}{EMC filter}{environment}. Region: U = Americas. Voltage: 2 = 208 VAC three-phase (2011-2273), 4 = 480 VAC three-phase (4005-4302). Enclosure: F = IP20/UL Type 1, V = IP55/UL Type 12, T = IP55/UL Type 12 with switch, B = IP20/Protected Chassis. EMC filter: C = built-in EMC filter for C2. Environment: A = standard. Examples: HV60U4005CFA, HV60U2011CVA, HV60U4180CBA.",
       "prefix_note": "model_prefixes left empty by instruction. Candidate would be 'HV60U' / 'HV60' prefix, to be confirmed against product data.",
       "other_prefixes_used_in_system": "Bluetooth keypad JVOP-KPLCD04ABB (ordered separately); not part of this series. Narrow/Enclosed electronic bypass and configured packages, and HV600 Redundant Package, are separate products on the product page and not included here.",
       "category_note": "Yaskawa America lists HV600 under Drives > HVAC Drives > Fan & Pump Drives."
-    }
+    },
+    "comparison_skip": "No per-model datasheet could be downloaded: yaskawa.com returns a bot-challenge page; no Yaskawa EU equivalent document."
   }
 }

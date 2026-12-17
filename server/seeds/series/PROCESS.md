@@ -34,6 +34,7 @@
   แล้วตอบกลับ agent หลัก **บรรทัดเดียว**: สำเร็จ / บางส่วน / ล้มเหลว (ห้ามส่งเนื้อหา PDF กลับ)
 - `highlights` เขียนตาม [HIGHLIGHTS.md](HIGHLIGHTS.md) (4–8 ข้อ, ไอคอน Tabler, หัวข้อ ≤ 3 คำ, ข้อความ ≤ 10 คำ, เงื่อนไขไว้ใน note)
 - `key_specs` 3–4 ข้อ: `value` ≤ 12 ตัวอักษร, `label` 1–3 คำ, เงื่อนไขไว้ใน `note_en`/`note_th` (ดูท้าย [HIGHLIGHTS.md](HIGHLIGHTS.md))
+- Series ที่มีหลายรุ่น เขียน `comparison` ตาม [SPECS.md](SPECS.md) (สเปกร่วม / ตารางเทียบรุ่น / อุปกรณ์ที่ใช้ร่วม)
 - ค่าที่ไม่มีในเอกสารให้เว้นว่าง **ห้ามเดา**
 - ข้อความที่สรุปหรืออนุมานเอง ให้ทำเครื่องหมายในคีย์ `_report.inferred` ของไฟล์ JSON
   (`_report` จะถูกตัดออกก่อนเขียนลง DB)
@@ -52,6 +53,8 @@
 - ตั้ง `model_prefixes` ให้ลงท้ายด้วย `-` (เช่น `E3Z-`) และเช็กว่าไม่จับสินค้าซ้อนกับ series อื่น
   - หมายเหตุ: ระบบผูกสินค้าเทียบ prefix กับ `products.model` และ `products.item_no` เท่านั้น
     ถ้า prefix ที่ลงท้าย `-` ผูกสินค้าไม่ได้ (เช่น `item_no` ไม่มีขีด) ให้รายงานผู้ใช้ ห้ามเปลี่ยนรูปแบบ prefix เอง
+- Series ที่มี `comparison`: `node seeds/series/apply-comparison.mjs <slug> [...]` แล้ว `node seeds/series/add-review.mjs <slug> [...]`
+  (รัน `add-review.mjs` ครั้งเดียวต่อรอบ ก่อน commit: มันเทียบกับ HEAD ถ้ารันซ้ำจะได้แถวซ้ำ)
 - เพิ่ม id ของ series ใหม่ใน `IDS` ของ `export-sql.mjs` แล้วอัปเดต `series-data.sql`
   ```
   cd server

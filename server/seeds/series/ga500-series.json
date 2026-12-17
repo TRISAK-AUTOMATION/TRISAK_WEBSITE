@@ -478,6 +478,1184 @@
       "model_code_pattern": "GA50{region}{voltage}{current}{EMC filter}{enclosure}{environment} (brochure p.14), manual form CIPR-GA50{region}xxxx... Region: A Japan, B China, C Europe, T Asia, U Americas. Voltage: B = 1-phase 240 V (B001-B018), 2 = 3-phase 240 V (2001-2082), 4 = 3-phase 480 V (4001-4060). EMC filter: A none, E built-in. Enclosure: B IP20/Protected Chassis, J finless (IP20/UL Open Type). Environment: A standard; manual also lists K, M, N, P, S. Examples: GA50UB001ABA, GA50U2082ABA, GA50U4060ABA.",
       "prefix_note": "model_prefixes left empty by instruction (no GA500 products in DB). Possible prefixes 'GA50' / 'CIPR-GA50' would also match GA501 models listed in the same selection guide.",
       "other_prefixes_used_in_system": "Option cards SI-P3, SI-N3, SI-S3, SI-C3, SI-T3, SI-ET3, JOHB-SMP3-MB; option card carrier JOHB-GA50; keypads JVOP-KPLCA04MEB, JVOP-KPLCC04MBB; not part of this series."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "GA500 brochure YEU_INV_GA500_EN_v5 (06/2024), Technical Data pages (specification overview, ratings, accessories)",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d2113"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models[].specs (w, h, d_no, d_emc, d_fin)",
+        "text": "B002 W; B002 H; B002 Dn; B002 Dw; B002 finless D; 2002 W; 2002 H; 2002 Dn; 2002 Dw; 2002 finless D; 2006 finless D; 2010 finless D; 2021 finless D; 2042 W; 2042 H; 2042 Dn; 2042 Dw; 2042 finless D; 2082 W; 2082 H; 2082 Dn; 2082 Dw; 4002 W; 4002 H; 4005 W; 4005 H; 4005 Dn; 4005 Dw; 4005 finless D; 4009 W; 4009 H; 4009 Dn; 4009 Dw; 4009 finless D; 4023 W; 4023 H; 4023 Dn; 4023 Dw; 4023 finless D; 4038 W; 4038 H; 4038 Dn; 4038 Dw; 4038 finless D; 4060 W; 4060 H; 4060 Dn; 4060 Dw",
+        "why": "Blank cells in the ratings table read as merged with the row above (same frame size); the value of the row above was copied. Check against the PDF.",
+        "source": "GA500 brochure YEU_INV_GA500_EN_v5 (06/2024), ratings tables"
+      },
+      {
+        "field": "comparison.models[].model_code",
+        "text": "GA50C<code>",
+        "why": "Brochure is the Europe edition (region C, CIPR-GA50C...); the existing sources use the Americas catalog code GA50U. Full code adds EMC filter / enclosure / environment letters (e.g. CIPR-GA50C4004EBAA).",
+        "source": "GA500 brochure YEU_INV_GA500_EN_v5 (06/2024), model code page"
+      },
+      {
+        "field": "comparison.models[GA50CB018, GA50C2082, GA50C4044, GA50C4060].specs.d_fin / wt_fin",
+        "text": "–",
+        "why": "Not listed in the IP20 finless ratings table.",
+        "source": "GA500 brochure YEU_INV_GA500_EN_v5 (06/2024), IP20 finless ratings"
+      },
+      {
+        "field": "comparison.models[GA50CB018].specs",
+        "text": "kw_nd –, a_nd –, d_emc –, wt_emc –",
+        "why": "Brochure prints '-' (HD only; footnote: available only without built-in EMC filter).",
+        "source": "GA500 brochure YEU_INV_GA500_EN_v5 (06/2024), IP20 standard ratings, 1-phase"
+      },
+      {
+        "field": "comparison.accessories (JOHB-GA50 / JOHB-GA500)",
+        "text": "JOHB-GA50 'Communication Option Case' vs JOHB-GA500 'Option Card Mounting Kit'",
+        "why": "Specification overview and accessories table give different codes for what may be the same part; both kept.",
+        "source": "GA500 brochure YEU_INV_GA500_EN_v5 (06/2024), specification overview vs accessories table"
+      },
+      {
+        "field": "comparison.columns.wt_no / d_no",
+        "text": "no EMC filter = GA50CxxxxABAA; with EMC filter = GA50CxxxxEBAA",
+        "why": "Per table footnotes *2/*3.",
+        "source": "GA500 brochure YEU_INV_GA500_EN_v5 (06/2024), ratings footnotes"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Rated input voltage",
+        "label_th": "แรงดันไฟเข้าพิกัด",
+        "value": "200 to 240 VAC, -15 to +10 %; 380 to 480 VAC, -15 to +10 %"
+      },
+      {
+        "label_en": "Overload capacity",
+        "label_th": "ความสามารถรับโหลดเกิน",
+        "value": "HD: 150 %/1 min; ND: 110 %/1 min"
+      },
+      {
+        "label_en": "Output frequency",
+        "label_th": "ความถี่เอาต์พุต",
+        "value": "0–590 Hz; up to 1,000 Hz (PM motor) and 2,000 Hz (IM motor) optional"
+      },
+      {
+        "label_en": "Carrier frequency",
+        "label_th": "ความถี่พาหะ",
+        "value": "8 kHz (HD) or 2 kHz (ND); max. 15 kHz"
+      },
+      {
+        "label_en": "Braking transistor",
+        "label_th": "ทรานซิสเตอร์เบรก",
+        "value": "Integrated"
+      },
+      {
+        "label_en": "Control inputs",
+        "label_th": "อินพุตควบคุม",
+        "value": "7 digital, 2 analog (1 V/I, 1 V), 1 pulse"
+      },
+      {
+        "label_en": "Control outputs",
+        "label_th": "เอาต์พุตควบคุม",
+        "value": "1 relay, 2 photocoupler, 1 pulse, 1 analog"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "IP20: -10 to +50 °C (+60 °C with derating); UL Type 1: -10 to +40 °C (+50 °C with derating); finless: -10 to +35 °C (+60 °C with derating)"
+      },
+      {
+        "label_en": "Storage temperature",
+        "label_th": "อุณหภูมิจัดเก็บ",
+        "value": "-20 to +70 °C"
+      },
+      {
+        "label_en": "Humidity",
+        "label_th": "ความชื้น",
+        "value": "95 % RH or less (non-condensing)"
+      },
+      {
+        "label_en": "Altitude",
+        "label_th": "ความสูงติดตั้ง",
+        "value": "Up to 1,000 m without derating, up to 4,000 m with derating"
+      },
+      {
+        "label_en": "Protection design",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP20 standard, UL Type 1 kit (optional)"
+      },
+      {
+        "label_en": "Functional safety",
+        "label_th": "ความปลอดภัยเชิงฟังก์ชัน",
+        "value": "STO, IEC/EN 61508 SIL3, PL e"
+      },
+      {
+        "label_en": "Standards",
+        "label_th": "มาตรฐาน",
+        "value": "CE, UL, cUL, REACH, RoHS"
+      },
+      {
+        "label_en": "Model code",
+        "label_th": "รหัสรุ่น",
+        "value": "CIPR-GA50C + voltage class + rated current code + EMC filter (A: none, E: built-in) + enclosure (B: IP20 standard, J: IP20 finless) + environment (A: standard, P: rugged) + application (A: standard, C: high frequency)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "voltage",
+        "label_en": "Power supply",
+        "label_th": "แหล่งจ่ายไฟ",
+        "unit": "",
+        "tab": "Ratings",
+        "align": "left"
+      },
+      {
+        "key": "kw_hd",
+        "label_en": "Max. motor power, HD",
+        "label_th": "กำลังมอเตอร์สูงสุด HD",
+        "unit": "kW",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "kw_nd",
+        "label_en": "Max. motor power, ND",
+        "label_th": "กำลังมอเตอร์สูงสุด ND",
+        "unit": "kW",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "a_hd",
+        "label_en": "Rated output current, HD",
+        "label_th": "กระแสเอาต์พุตพิกัด HD",
+        "unit": "A",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "a_nd",
+        "label_en": "Rated output current, ND",
+        "label_th": "กระแสเอาต์พุตพิกัด ND",
+        "unit": "A",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "w",
+        "label_en": "Width",
+        "label_th": "ความกว้าง",
+        "unit": "mm",
+        "tab": "Mechanical",
+        "align": "right"
+      },
+      {
+        "key": "h",
+        "label_en": "Height",
+        "label_th": "ความสูง",
+        "unit": "mm",
+        "tab": "Mechanical",
+        "align": "right"
+      },
+      {
+        "key": "d_no",
+        "label_en": "Depth, no EMC filter",
+        "label_th": "ความลึก ไม่มีฟิลเตอร์ EMC",
+        "unit": "mm",
+        "tab": "Mechanical",
+        "align": "right",
+        "short_label_th": "ลึก ไม่มี EMC (mm)"
+      },
+      {
+        "key": "d_emc",
+        "label_en": "Depth, with EMC filter",
+        "label_th": "ความลึก มีฟิลเตอร์ EMC",
+        "unit": "mm",
+        "tab": "Mechanical",
+        "align": "right",
+        "short_label_th": "ลึก มี EMC (mm)"
+      },
+      {
+        "key": "wt_no",
+        "label_en": "Weight, no EMC filter",
+        "label_th": "น้ำหนัก ไม่มีฟิลเตอร์ EMC",
+        "unit": "kg",
+        "tab": "Mechanical",
+        "align": "right",
+        "short_label_th": "น้ำหนัก ไม่มี EMC (kg)"
+      },
+      {
+        "key": "wt_emc",
+        "label_en": "Weight, with EMC filter",
+        "label_th": "น้ำหนัก มีฟิลเตอร์ EMC",
+        "unit": "kg",
+        "tab": "Mechanical",
+        "align": "right",
+        "short_label_th": "น้ำหนัก มี EMC (kg)"
+      },
+      {
+        "key": "d_fin",
+        "label_en": "Depth, finless type",
+        "label_th": "ความลึก แบบไม่มีครีบ",
+        "unit": "mm",
+        "tab": "Mechanical",
+        "align": "right"
+      },
+      {
+        "key": "wt_fin",
+        "label_en": "Weight, finless type",
+        "label_th": "น้ำหนัก แบบไม่มีครีบ",
+        "unit": "kg",
+        "tab": "Mechanical",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "GA50CB001",
+        "specs": {
+          "voltage": "200 V, 1-phase",
+          "kw_hd": "0.1",
+          "kw_nd": "0.18",
+          "a_hd": "0.8",
+          "a_nd": "1.2",
+          "w": "68",
+          "h": "128",
+          "d_no": "76",
+          "d_emc": "116",
+          "wt_no": "0.5",
+          "wt_emc": "0.7",
+          "d_fin": "71",
+          "wt_fin": "0.6"
+        }
+      },
+      {
+        "model_code": "GA50CB002",
+        "specs": {
+          "voltage": "200 V, 1-phase",
+          "kw_hd": "0.25",
+          "kw_nd": "0.37",
+          "a_hd": "1.6",
+          "a_nd": "1.9",
+          "w": "68",
+          "h": "128",
+          "d_no": "76",
+          "d_emc": "116",
+          "wt_no": "0.5",
+          "wt_emc": "0.7",
+          "d_fin": "71",
+          "wt_fin": "0.6"
+        }
+      },
+      {
+        "model_code": "GA50CB004",
+        "specs": {
+          "voltage": "200 V, 1-phase",
+          "kw_hd": "0.55",
+          "kw_nd": "0.75",
+          "a_hd": "3",
+          "a_nd": "3.5",
+          "w": "68",
+          "h": "128",
+          "d_no": "118",
+          "d_emc": "158",
+          "wt_no": "0.8",
+          "wt_emc": "1",
+          "d_fin": "81",
+          "wt_fin": "0.6"
+        }
+      },
+      {
+        "model_code": "GA50CB006",
+        "specs": {
+          "voltage": "200 V, 1-phase",
+          "kw_hd": "1.1",
+          "kw_nd": "1.1",
+          "a_hd": "5",
+          "a_nd": "6",
+          "w": "108",
+          "h": "128",
+          "d_no": "137.5",
+          "d_emc": "182.5",
+          "wt_no": "1.5",
+          "wt_emc": "1.8",
+          "d_fin": "81",
+          "wt_fin": "0.9"
+        }
+      },
+      {
+        "model_code": "GA50CB010",
+        "specs": {
+          "voltage": "200 V, 1-phase",
+          "kw_hd": "1.5",
+          "kw_nd": "2.2",
+          "a_hd": "8",
+          "a_nd": "9.6",
+          "w": "108",
+          "h": "128",
+          "d_no": "154",
+          "d_emc": "199",
+          "wt_no": "1.5",
+          "wt_emc": "1.8",
+          "d_fin": "92.5",
+          "wt_fin": "1"
+        }
+      },
+      {
+        "model_code": "GA50CB012",
+        "specs": {
+          "voltage": "200 V, 1-phase",
+          "kw_hd": "2.2",
+          "kw_nd": "3.0",
+          "a_hd": "11",
+          "a_nd": "12.2",
+          "w": "140",
+          "h": "128",
+          "d_no": "163",
+          "d_emc": "203",
+          "wt_no": "2.1",
+          "wt_emc": "2.7",
+          "d_fin": "98",
+          "wt_fin": "1.2"
+        }
+      },
+      {
+        "model_code": "GA50CB018",
+        "specs": {
+          "voltage": "200 V, 1-phase",
+          "kw_hd": "4.0",
+          "kw_nd": "–",
+          "a_hd": "17.6",
+          "a_nd": "–",
+          "w": "170",
+          "h": "128",
+          "d_no": "180",
+          "d_emc": "–",
+          "wt_no": "2.9",
+          "wt_emc": "–",
+          "d_fin": "–",
+          "wt_fin": "–"
+        }
+      },
+      {
+        "model_code": "GA50C2001",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "0.1",
+          "kw_nd": "0.18",
+          "a_hd": "0.8",
+          "a_nd": "1.2",
+          "w": "68",
+          "h": "128",
+          "d_no": "76",
+          "d_emc": "116",
+          "wt_no": "0.5",
+          "wt_emc": "0.6",
+          "d_fin": "71",
+          "wt_fin": "0.6"
+        }
+      },
+      {
+        "model_code": "GA50C2002",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "0.25",
+          "kw_nd": "0.37",
+          "a_hd": "1.6",
+          "a_nd": "1.9",
+          "w": "68",
+          "h": "128",
+          "d_no": "76",
+          "d_emc": "116",
+          "wt_no": "0.5",
+          "wt_emc": "0.6",
+          "d_fin": "71",
+          "wt_fin": "0.6"
+        }
+      },
+      {
+        "model_code": "GA50C2004",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "0.55",
+          "kw_nd": "0.75",
+          "a_hd": "3",
+          "a_nd": "3.5",
+          "w": "68",
+          "h": "128",
+          "d_no": "108",
+          "d_emc": "148",
+          "wt_no": "0.8",
+          "wt_emc": "0.9",
+          "d_fin": "71",
+          "wt_fin": "0.6"
+        }
+      },
+      {
+        "model_code": "GA50C2006",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "1.1",
+          "kw_nd": "1.1",
+          "a_hd": "5",
+          "a_nd": "6",
+          "w": "68",
+          "h": "128",
+          "d_no": "128",
+          "d_emc": "168",
+          "wt_no": "0.9",
+          "wt_emc": "1.1",
+          "d_fin": "71",
+          "wt_fin": "0.6"
+        }
+      },
+      {
+        "model_code": "GA50C2008",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "1.1",
+          "kw_nd": "1.5",
+          "a_hd": "6.9",
+          "a_nd": "8",
+          "w": "108",
+          "h": "128",
+          "d_no": "129",
+          "d_emc": "174",
+          "wt_no": "1.5",
+          "wt_emc": "1.6",
+          "d_fin": "72.5",
+          "wt_fin": "0.8"
+        }
+      },
+      {
+        "model_code": "GA50C2010",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "1.5",
+          "kw_nd": "2.2",
+          "a_hd": "8",
+          "a_nd": "9.6",
+          "w": "108",
+          "h": "128",
+          "d_no": "129",
+          "d_emc": "174",
+          "wt_no": "1.5",
+          "wt_emc": "1.6",
+          "d_fin": "72.5",
+          "wt_fin": "0.8"
+        }
+      },
+      {
+        "model_code": "GA50C2012",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "2.2",
+          "kw_nd": "3.0",
+          "a_hd": "11",
+          "a_nd": "12.2",
+          "w": "108",
+          "h": "128",
+          "d_no": "137.5",
+          "d_emc": "182.5",
+          "wt_no": "1.5",
+          "wt_emc": "1.6",
+          "d_fin": "81",
+          "wt_fin": "0.9"
+        }
+      },
+      {
+        "model_code": "GA50C2018",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "3.0",
+          "kw_nd": "3.7",
+          "a_hd": "14",
+          "a_nd": "17.5",
+          "w": "140",
+          "h": "128",
+          "d_no": "143",
+          "d_emc": "193",
+          "wt_no": "2",
+          "wt_emc": "2.4",
+          "d_fin": "78",
+          "wt_fin": "1.2"
+        }
+      },
+      {
+        "model_code": "GA50C2021",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "4.0",
+          "kw_nd": "5.5",
+          "a_hd": "17.6",
+          "a_nd": "21",
+          "w": "140",
+          "h": "128",
+          "d_no": "143",
+          "d_emc": "193",
+          "wt_no": "2",
+          "wt_emc": "2.4",
+          "d_fin": "78",
+          "wt_fin": "1.2"
+        }
+      },
+      {
+        "model_code": "GA50C2030",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "5.5",
+          "kw_nd": "7.5",
+          "a_hd": "25",
+          "a_nd": "30",
+          "w": "140",
+          "h": "260",
+          "d_no": "140",
+          "d_emc": "196",
+          "wt_no": "3.4",
+          "wt_emc": "3.9",
+          "d_fin": "145",
+          "wt_fin": "2.9"
+        }
+      },
+      {
+        "model_code": "GA50C2042",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "7.5",
+          "kw_nd": "11",
+          "a_hd": "33",
+          "a_nd": "42",
+          "w": "140",
+          "h": "260",
+          "d_no": "140",
+          "d_emc": "196",
+          "wt_no": "3.6",
+          "wt_emc": "4.1",
+          "d_fin": "145",
+          "wt_fin": "3.1"
+        }
+      },
+      {
+        "model_code": "GA50C2056",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "11",
+          "kw_nd": "15",
+          "a_hd": "47",
+          "a_nd": "56",
+          "w": "180",
+          "h": "300",
+          "d_no": "143",
+          "d_emc": "196",
+          "wt_no": "5.5",
+          "wt_emc": "6",
+          "d_fin": "147",
+          "wt_fin": "4.5"
+        }
+      },
+      {
+        "model_code": "GA50C2070",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "15",
+          "kw_nd": "18.5",
+          "a_hd": "60",
+          "a_nd": "70",
+          "w": "220",
+          "h": "350",
+          "d_no": "187",
+          "d_emc": "216",
+          "wt_no": "7.5",
+          "wt_emc": "8.5",
+          "d_fin": "152",
+          "wt_fin": "6.0"
+        }
+      },
+      {
+        "model_code": "GA50C2082",
+        "specs": {
+          "voltage": "200 V, 3-phase",
+          "kw_hd": "18.5",
+          "kw_nd": "22",
+          "a_hd": "75",
+          "a_nd": "82",
+          "w": "220",
+          "h": "350",
+          "d_no": "187",
+          "d_emc": "216",
+          "wt_no": "8",
+          "wt_emc": "9",
+          "d_fin": "–",
+          "wt_fin": "–"
+        }
+      },
+      {
+        "model_code": "GA50C4001",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "0.37",
+          "kw_nd": "0.37",
+          "a_hd": "1.2",
+          "a_nd": "1.2",
+          "w": "108",
+          "h": "128",
+          "d_no": "81",
+          "d_emc": "126",
+          "wt_no": "0.8",
+          "wt_emc": "1.4",
+          "d_fin": "75",
+          "wt_fin": "0.8"
+        }
+      },
+      {
+        "model_code": "GA50C4002",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "0.55",
+          "kw_nd": "0.75",
+          "a_hd": "1.8",
+          "a_nd": "2.1",
+          "w": "108",
+          "h": "128",
+          "d_no": "99",
+          "d_emc": "144",
+          "wt_no": "0.9",
+          "wt_emc": "1.5",
+          "d_fin": "75",
+          "wt_fin": "0.8"
+        }
+      },
+      {
+        "model_code": "GA50C4004",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "1.1",
+          "kw_nd": "1.5",
+          "a_hd": "3.4",
+          "a_nd": "4.1",
+          "w": "108",
+          "h": "128",
+          "d_no": "137.5",
+          "d_emc": "182.5",
+          "wt_no": "1.5",
+          "wt_emc": "1.9",
+          "d_fin": "83.5",
+          "wt_fin": "0.9"
+        }
+      },
+      {
+        "model_code": "GA50C4005",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "1.5",
+          "kw_nd": "2.2",
+          "a_hd": "4.8",
+          "a_nd": "5.4",
+          "w": "108",
+          "h": "128",
+          "d_no": "137.5",
+          "d_emc": "182.5",
+          "wt_no": "1.5",
+          "wt_emc": "1.9",
+          "d_fin": "83.5",
+          "wt_fin": "1.0"
+        }
+      },
+      {
+        "model_code": "GA50C4007",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "2.2",
+          "kw_nd": "3.0",
+          "a_hd": "5.6",
+          "a_nd": "7.1",
+          "w": "108",
+          "h": "128",
+          "d_no": "154",
+          "d_emc": "199",
+          "wt_no": "1.5",
+          "wt_emc": "1.9",
+          "d_fin": "100",
+          "wt_fin": "1.0"
+        }
+      },
+      {
+        "model_code": "GA50C4009",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "3.0",
+          "kw_nd": "4.0",
+          "a_hd": "7.3",
+          "a_nd": "8.9",
+          "w": "108",
+          "h": "128",
+          "d_no": "154",
+          "d_emc": "199",
+          "wt_no": "1.5",
+          "wt_emc": "1.9",
+          "d_fin": "100",
+          "wt_fin": "1.0"
+        }
+      },
+      {
+        "model_code": "GA50C4012",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "4.0",
+          "kw_nd": "5.5",
+          "a_hd": "9.2",
+          "a_nd": "11.9",
+          "w": "140",
+          "h": "128",
+          "d_no": "143",
+          "d_emc": "193",
+          "wt_no": "2",
+          "wt_emc": "2.6",
+          "d_fin": "78",
+          "wt_fin": "1.2"
+        }
+      },
+      {
+        "model_code": "GA50C4018",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "5.5",
+          "kw_nd": "7.5",
+          "a_hd": "14.8",
+          "a_nd": "17.5",
+          "w": "140",
+          "h": "260",
+          "d_no": "140",
+          "d_emc": "196",
+          "wt_no": "3",
+          "wt_emc": "3.9",
+          "d_fin": "145",
+          "wt_fin": "2.6"
+        }
+      },
+      {
+        "model_code": "GA50C4023",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "7.5",
+          "kw_nd": "11",
+          "a_hd": "18",
+          "a_nd": "23.4",
+          "w": "140",
+          "h": "260",
+          "d_no": "140",
+          "d_emc": "196",
+          "wt_no": "3.2",
+          "wt_emc": "3.9",
+          "d_fin": "145",
+          "wt_fin": "2.8"
+        }
+      },
+      {
+        "model_code": "GA50C4031",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "11",
+          "kw_nd": "15",
+          "a_hd": "24",
+          "a_nd": "31",
+          "w": "180",
+          "h": "300",
+          "d_no": "143",
+          "d_emc": "196",
+          "wt_no": "4.6",
+          "wt_emc": "5.5",
+          "d_fin": "147",
+          "wt_fin": "4.1"
+        }
+      },
+      {
+        "model_code": "GA50C4038",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "15",
+          "kw_nd": "18.5",
+          "a_hd": "31",
+          "a_nd": "38",
+          "w": "180",
+          "h": "300",
+          "d_no": "143",
+          "d_emc": "196",
+          "wt_no": "4.8",
+          "wt_emc": "5.5",
+          "d_fin": "147",
+          "wt_fin": "4.3"
+        }
+      },
+      {
+        "model_code": "GA50C4044",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "18.5",
+          "kw_nd": "22",
+          "a_hd": "39",
+          "a_nd": "44",
+          "w": "190",
+          "h": "350",
+          "d_no": "204",
+          "d_emc": "251",
+          "wt_no": "6.5",
+          "wt_emc": "8",
+          "d_fin": "–",
+          "wt_fin": "–"
+        }
+      },
+      {
+        "model_code": "GA50C4060",
+        "specs": {
+          "voltage": "400 V, 3-phase",
+          "kw_hd": "22",
+          "kw_nd": "30",
+          "a_hd": "45",
+          "a_nd": "60",
+          "w": "190",
+          "h": "350",
+          "d_no": "204",
+          "d_emc": "251",
+          "wt_no": "6.5",
+          "wt_emc": "8.5",
+          "d_fin": "–",
+          "wt_fin": "–"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "ZPZ-GA50V1",
+        "category_en": "DIN rail attachment",
+        "category_th": "ชุดยึดราง DIN",
+        "description_en": "For GA50C B001, B002, B004, 2001, 2002, 2004, 2006",
+        "description_th": "สำหรับ GA50C B001, B002, B004, 2001, 2002, 2004, 2006"
+      },
+      {
+        "model_code": "ZPSA-GA50V1-1",
+        "category_en": "External heatsink mounting kit",
+        "category_th": "ชุดติดตั้งฮีตซิงก์ภายนอก",
+        "description_en": "For GA50C B001, B002, 2001, 2002",
+        "description_th": "สำหรับ GA50C B001, B002, 2001, 2002"
+      },
+      {
+        "model_code": "ZBAA-GA50V1-1",
+        "category_en": "UL Type 1 kit",
+        "category_th": "ชุด UL Type 1",
+        "description_en": "For GA50C B001, B002, 2001, 2002, 2004, 2006",
+        "description_th": "สำหรับ GA50C B001, B002, 2001, 2002, 2004, 2006"
+      },
+      {
+        "model_code": "ZHZ-GA50V1",
+        "category_en": "Shield clamp kit",
+        "category_th": "ชุดแคลมป์ชีลด์",
+        "description_en": "For GA50C B001, B002, B004, 2001, 2002, 2004, 2006",
+        "description_th": "สำหรับ GA50C B001, B002, B004, 2001, 2002, 2004, 2006"
+      },
+      {
+        "model_code": "ZPSA-GA50V1-2",
+        "category_en": "External heatsink mounting kit",
+        "category_th": "ชุดติดตั้งฮีตซิงก์ภายนอก",
+        "description_en": "For GA50C B004, 2004",
+        "description_th": "สำหรับ GA50C B004, 2004"
+      },
+      {
+        "model_code": "ZBAA-GA50V1-2",
+        "category_en": "UL Type 1 kit",
+        "category_th": "ชุด UL Type 1",
+        "description_en": "For GA50C B004",
+        "description_th": "สำหรับ GA50C B004"
+      },
+      {
+        "model_code": "ZPZ-GA50V2",
+        "category_en": "DIN rail attachment",
+        "category_th": "ชุดยึดราง DIN",
+        "description_en": "For GA50C B006, B010, 2008, 2010, 2012, 4001, 4002, 4004, 4005, 4007, 4009",
+        "description_th": "สำหรับ GA50C B006, B010, 2008, 2010, 2012, 4001, 4002, 4004, 4005, 4007, 4009"
+      },
+      {
+        "model_code": "ZPSA-GA50V2-2",
+        "category_en": "External heatsink mounting kit",
+        "category_th": "ชุดติดตั้งฮีตซิงก์ภายนอก",
+        "description_en": "For GA50C B006, 4002, 4004",
+        "description_th": "สำหรับ GA50C B006, 4002, 4004"
+      },
+      {
+        "model_code": "ZBAA-GA50V2-1",
+        "category_en": "UL Type 1 kit",
+        "category_th": "ชุด UL Type 1",
+        "description_en": "For GA50C B006, 2012",
+        "description_th": "สำหรับ GA50C B006, 2012"
+      },
+      {
+        "model_code": "ZHZ-GA50V2",
+        "category_en": "Shield clamp kit",
+        "category_th": "ชุดแคลมป์ชีลด์",
+        "description_en": "For GA50C B006, B010, 2008, 2010, 2012, 4001, 4002, 4004, 4005, 4007, 4009",
+        "description_th": "สำหรับ GA50C B006, B010, 2008, 2010, 2012, 4001, 4002, 4004, 4005, 4007, 4009"
+      },
+      {
+        "model_code": "ZPSA-GA50V2-3",
+        "category_en": "External heatsink mounting kit",
+        "category_th": "ชุดติดตั้งฮีตซิงก์ภายนอก",
+        "description_en": "For GA50C B010, 2008, 2010, 2012, 4005, 4007, 4009",
+        "description_th": "สำหรับ GA50C B010, 2008, 2010, 2012, 4005, 4007, 4009"
+      },
+      {
+        "model_code": "ZBAA-GA50V2-2",
+        "category_en": "UL Type 1 kit",
+        "category_th": "ชุด UL Type 1",
+        "description_en": "For GA50C B010, 4005, 4007, 4009",
+        "description_th": "สำหรับ GA50C B010, 4005, 4007, 4009"
+      },
+      {
+        "model_code": "ZPZ-GA50V3",
+        "category_en": "DIN rail attachment",
+        "category_th": "ชุดยึดราง DIN",
+        "description_en": "For GA50C B012, 2018, 2021, 4012",
+        "description_th": "สำหรับ GA50C B012, 2018, 2021, 4012"
+      },
+      {
+        "model_code": "ZPSA-GA50V3-1",
+        "category_en": "External heatsink mounting kit",
+        "category_th": "ชุดติดตั้งฮีตซิงก์ภายนอก",
+        "description_en": "For GA50C B012, 2018, 2021, 4012",
+        "description_th": "สำหรับ GA50C B012, 2018, 2021, 4012"
+      },
+      {
+        "model_code": "ZBAA-GA50V3-1",
+        "category_en": "UL Type 1 kit",
+        "category_th": "ชุด UL Type 1",
+        "description_en": "For GA50C B012",
+        "description_th": "สำหรับ GA50C B012"
+      },
+      {
+        "model_code": "ZHZ-GA50V3",
+        "category_en": "Shield clamp kit",
+        "category_th": "ชุดแคลมป์ชีลด์",
+        "description_en": "For GA50C B012, 2018, 2021, 4012",
+        "description_th": "สำหรับ GA50C B012, 2018, 2021, 4012"
+      },
+      {
+        "model_code": "EZZ08122D",
+        "category_en": "DIN rail attachment",
+        "category_th": "ชุดยึดราง DIN",
+        "description_en": "For GA50C B018",
+        "description_th": "สำหรับ GA50C B018"
+      },
+      {
+        "model_code": "ZPSA-GA50V4-1",
+        "category_en": "External heatsink mounting kit",
+        "category_th": "ชุดติดตั้งฮีตซิงก์ภายนอก",
+        "description_en": "For GA50C B018",
+        "description_th": "สำหรับ GA50C B018"
+      },
+      {
+        "model_code": "ZBAA-GA50V4-1",
+        "category_en": "UL Type 1 kit",
+        "category_th": "ชุด UL Type 1",
+        "description_en": "For GA50C B018",
+        "description_th": "สำหรับ GA50C B018"
+      },
+      {
+        "model_code": "ZHZ-GA50V4",
+        "category_en": "Shield clamp kit",
+        "category_th": "ชุดแคลมป์ชีลด์",
+        "description_en": "For GA50C B018",
+        "description_th": "สำหรับ GA50C B018"
+      },
+      {
+        "model_code": "ZPSA-GA50V1-3",
+        "category_en": "External heatsink mounting kit",
+        "category_th": "ชุดติดตั้งฮีตซิงก์ภายนอก",
+        "description_en": "For GA50C 2006",
+        "description_th": "สำหรับ GA50C 2006"
+      },
+      {
+        "model_code": "ZBAA-GA50V2-3",
+        "category_en": "UL Type 1 kit",
+        "category_th": "ชุด UL Type 1",
+        "description_en": "For GA50C 2008, 2010",
+        "description_th": "สำหรับ GA50C 2008, 2010"
+      },
+      {
+        "model_code": "ZBAA-GA50V3-2",
+        "category_en": "UL Type 1 kit",
+        "category_th": "ชุด UL Type 1",
+        "description_en": "For GA50C 2018, 2021, 4012",
+        "description_th": "สำหรับ GA50C 2018, 2021, 4012"
+      },
+      {
+        "model_code": "ZPSA-GA50V5-1",
+        "category_en": "External heatsink mounting kit",
+        "category_th": "ชุดติดตั้งฮีตซิงก์ภายนอก",
+        "description_en": "For GA50C 2030, 2042, 4018, 4023",
+        "description_th": "สำหรับ GA50C 2030, 2042, 4018, 4023"
+      },
+      {
+        "model_code": "ZBAA-GA50V5-1",
+        "category_en": "UL Type 1 kit",
+        "category_th": "ชุด UL Type 1",
+        "description_en": "For GA50C 2030, 2042, 4018, 4023",
+        "description_th": "สำหรับ GA50C 2030, 2042, 4018, 4023"
+      },
+      {
+        "model_code": "ZHZ-GA50V5",
+        "category_en": "Shield clamp kit",
+        "category_th": "ชุดแคลมป์ชีลด์",
+        "description_en": "For GA50C 2030, 2042, 4018, 4023",
+        "description_th": "สำหรับ GA50C 2030, 2042, 4018, 4023"
+      },
+      {
+        "model_code": "ZPSA-GA50V6-1",
+        "category_en": "External heatsink mounting kit",
+        "category_th": "ชุดติดตั้งฮีตซิงก์ภายนอก",
+        "description_en": "For GA50C 2056, 4031, 4038",
+        "description_th": "สำหรับ GA50C 2056, 4031, 4038"
+      },
+      {
+        "model_code": "ZBAA-GA50V6-1",
+        "category_en": "UL Type 1 kit",
+        "category_th": "ชุด UL Type 1",
+        "description_en": "For GA50C 2056, 4031, 4038",
+        "description_th": "สำหรับ GA50C 2056, 4031, 4038"
+      },
+      {
+        "model_code": "ZHZ-GA50V6",
+        "category_en": "Shield clamp kit",
+        "category_th": "ชุดแคลมป์ชีลด์",
+        "description_en": "For GA50C 2056, 4031, 4038",
+        "description_th": "สำหรับ GA50C 2056, 4031, 4038"
+      },
+      {
+        "model_code": "ZPSA-GA50V7-1",
+        "category_en": "External heatsink mounting kit",
+        "category_th": "ชุดติดตั้งฮีตซิงก์ภายนอก",
+        "description_en": "For GA50C 2070, 2082",
+        "description_th": "สำหรับ GA50C 2070, 2082"
+      },
+      {
+        "model_code": "ZBAA-GA50V7-1",
+        "category_en": "UL Type 1 kit",
+        "category_th": "ชุด UL Type 1",
+        "description_en": "For GA50C 2070, 2082",
+        "description_th": "สำหรับ GA50C 2070, 2082"
+      },
+      {
+        "model_code": "ZHZ-GA50V7",
+        "category_en": "Shield clamp kit",
+        "category_th": "ชุดแคลมป์ชีลด์",
+        "description_en": "For GA50C 2070, 2082",
+        "description_th": "สำหรับ GA50C 2070, 2082"
+      },
+      {
+        "model_code": "ZPSA-GA50V2-1",
+        "category_en": "External heatsink mounting kit",
+        "category_th": "ชุดติดตั้งฮีตซิงก์ภายนอก",
+        "description_en": "For GA50C 4001",
+        "description_th": "สำหรับ GA50C 4001"
+      },
+      {
+        "model_code": "ZBAA-GA50V2-4",
+        "category_en": "UL Type 1 kit",
+        "category_th": "ชุด UL Type 1",
+        "description_en": "For GA50C 4001, 4002",
+        "description_th": "สำหรับ GA50C 4001, 4002"
+      },
+      {
+        "model_code": "ZBAA-GA50V2-5",
+        "category_en": "UL Type 1 kit",
+        "category_th": "ชุด UL Type 1",
+        "description_en": "For GA50C 4004",
+        "description_th": "สำหรับ GA50C 4004"
+      },
+      {
+        "model_code": "ZPSA-GA50V8-1",
+        "category_en": "External heatsink mounting kit",
+        "category_th": "ชุดติดตั้งฮีตซิงก์ภายนอก",
+        "description_en": "For GA50C 4044, 4060",
+        "description_th": "สำหรับ GA50C 4044, 4060"
+      },
+      {
+        "model_code": "ZBAA-GA50V8-1",
+        "category_en": "UL Type 1 kit",
+        "category_th": "ชุด UL Type 1",
+        "description_en": "For GA50C 4044, 4060",
+        "description_th": "สำหรับ GA50C 4044, 4060"
+      },
+      {
+        "model_code": "ZHZ-GA50V8",
+        "category_en": "Shield clamp kit",
+        "category_th": "ชุดแคลมป์ชีลด์",
+        "description_en": "For GA50C 4044, 4060",
+        "description_th": "สำหรับ GA50C 4044, 4060"
+      },
+      {
+        "model_code": "SI-S3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "CANopen",
+        "description_th": "CANopen"
+      },
+      {
+        "model_code": "SI-C3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "CC-Link",
+        "description_th": "CC-Link"
+      },
+      {
+        "model_code": "SI-N3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "DeviceNet",
+        "description_th": "DeviceNet"
+      },
+      {
+        "model_code": "SI-ET3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "MECHATROLINK-III",
+        "description_th": "MECHATROLINK-III"
+      },
+      {
+        "model_code": "SI-EL3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "POWERLINK",
+        "description_th": "POWERLINK"
+      },
+      {
+        "model_code": "SI-P3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "PROFIBUS-DP",
+        "description_th": "PROFIBUS-DP"
+      },
+      {
+        "model_code": "JOHB-SMP3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "Multi-protocol card (EtherCAT, EtherNet/IP, Modbus/TCP, PROFINET)",
+        "description_th": "การ์ดหลายโปรโตคอล (EtherCAT, EtherNet/IP, Modbus/TCP, PROFINET)"
+      },
+      {
+        "model_code": "JOHB-GA50",
+        "category_en": "Communication option case",
+        "category_th": "เคสการ์ดสื่อสาร",
+        "description_en": "Required when using a communication option",
+        "description_th": "จำเป็นเมื่อใช้การ์ดสื่อสาร"
+      },
+      {
+        "model_code": "JOHB-GA500",
+        "category_en": "Option card mounting kit",
+        "category_th": "ชุดติดตั้งการ์ดเสริม",
+        "description_en": "Option card mounting kit (accessories table)",
+        "description_th": "ชุดติดตั้งการ์ดเสริม (ตารางอุปกรณ์เสริม)"
+      }
+    ]
   }
 }

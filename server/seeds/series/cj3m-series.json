@@ -1,0 +1,12 @@
+{
+  "slug": "cj3m-series",
+  "_report": {
+    "comparison_skip": "CJ3M brochure P179 returns 403 (ia.omron.com and fa.omron.co.jp); no CJ3M datasheet found on files.omron.eu or industrial.omron.eu (404).",
+    "needs_manual_download": [
+      {
+        "file": "cj3m_p179-e1_1_1.pdf (CJ3M brochure P179-E1-01, 403 for scripts)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/cj3m_p179-e1_1_1.pdf?id=3984"
+      }
+    ]
+  }
+}

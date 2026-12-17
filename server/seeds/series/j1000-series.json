@@ -476,6 +476,719 @@
       "model_code_pattern": "CIMR-J{region}{voltage}A{model}{enclosure}{env}{rev}, e.g. CIMR-JU2A0001BAA / CIMR-JC2A0001BAA. Region: A Japan, B China, C Europe, T Asia, U USA (manual 31D p.17). Voltage: B single-phase 200 V, 2 three-phase 200 V, 4 three-phase 400 V. Models: BA0001-BA0010, 2A0001-2A0020, 4A0001-4A0011. Enclosure: B IP20/Open-Chassis, J finless (brochure).",
       "prefix_note": "model_prefixes left empty: the only common literal prefix ending in '-' is 'CIMR-', which also matches V1000, A1000, GA500 etc. Per-region prefixes without '-' (CIMR-JA, CIMR-JB, CIMR-JC, CIMR-JT, CIMR-JU) would be needed; house rule requires '-' ending, so main agent/user must decide.",
       "other_docs_seen": "Yaskawa Europe also hosts German (download_d2133) and Polish (download_d2138) brochures, J1000 Finless Installation Manual (download_d5225) and Quick Start Guide CIMR-JC (download_d5228); not needed for content."
-    }
+    },
+    "review": [
+      {
+        "field": "comparison.models[].specs.nd_a",
+        "text": "CIMR-JCBA0003: 3.3; CIMR-JC2A0004: 3.5",
+        "why": "Brochure prints \"3.5 (3.3)\" in the shared 2A0004/BA0003 column; the bracketed value was taken as the single-phase BA0003 value.",
+        "source": "J1000 brochure YEU_Inv_J1000_EN_v8 (02/2017), specifications table p.7"
+      },
+      {
+        "field": "comparison.models[].specs.hd_fc",
+        "text": "10 / 8",
+        "why": "Carrier frequency taken from the HD current footnotes (*2 = 10 kHz, *3 = 8 kHz); single-phase models assumed to share the footnote of their column.",
+        "source": "J1000 brochure YEU_Inv_J1000_EN_v8 (02/2017), p.7"
+      },
+      {
+        "field": "comparison.models[].specs.in_nd / in_hd",
+        "text": "input currents",
+        "why": "Input currents are not in the brochure; taken from the technical manual power ratings tables.",
+        "source": "J1000 Technical Manual SIEP C710606 31D, Appendix A (Power Ratings)"
+      },
+      {
+        "field": "comparison.models[].specs.wJ",
+        "text": "CIMR-JCBA0006 0.6 kg, CIMR-JCBA0010 0.6 kg",
+        "why": "Finless weights for BA0006J/BA0010J are lower than smaller models in the brochure table; copied as printed, check PDF.",
+        "source": "J1000 brochure YEU_Inv_J1000_EN_v8 (02/2017), Cold Plate dimension table p.6"
+      },
+      {
+        "field": "comparison.models",
+        "text": "2A0008J, 2A0018J",
+        "why": "Cold-plate dimension table lists 2A0008J and 2A0018J, which have no rating in the specifications table; not added as models.",
+        "source": "J1000 brochure YEU_Inv_J1000_EN_v8 (02/2017), p.6"
+      },
+      {
+        "field": "comparison.models",
+        "text": "J1000 legacy",
+        "why": "Series is listed under Legacy Drives on yaskawa.eu.com; check availability.",
+        "source": "yaskawa.eu.com J1000 product page"
+      },
+      {
+        "field": "comparison.common.Braking transistor",
+        "text": "Built-in",
+        "why": "Manual refers to the \"drive internal braking transistor\"; no per-model table states it.",
+        "source": "J1000 Technical Manual SIEP C710606 31D, parameter E1-01 note"
+      }
+    ],
+    "comparison_sources": [
+      {
+        "label": "J1000 brochure YEU_Inv_J1000_EN_v8 (02/2017)",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d2134"
+      },
+      {
+        "label": "J1000 Technical Manual SIEP C710606 31D",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC71060631&cmd=documents&openNewTab=true&documentName=SIEPC71060631.pdf"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Control method",
+        "label_th": "วิธีควบคุม",
+        "value": "V/f control"
+      },
+      {
+        "label_en": "Output frequency range",
+        "label_th": "ช่วงความถี่เอาต์พุต",
+        "value": "0.01–400 Hz"
+      },
+      {
+        "label_en": "Max. output voltage",
+        "label_th": "แรงดันเอาต์พุตสูงสุด",
+        "value": "200 V class: three-phase 200–240 V; 400 V class: three-phase 380–480 V (proportional to input voltage)"
+      },
+      {
+        "label_en": "Rated input voltage",
+        "label_th": "แรงดันอินพุต",
+        "value": "Single-phase 200–240 V, three-phase 200–240 V or three-phase 380–480 V, +10%/-15%, 50/60 Hz ±5%"
+      },
+      {
+        "label_en": "Overload capacity",
+        "label_th": "ความสามารถรับโหลดเกิน",
+        "value": "ND: 120% for 60 s; HD: 150% for 60 s"
+      },
+      {
+        "label_en": "Carrier frequency for ND current",
+        "label_th": "ความถี่พาหะของกระแส ND",
+        "value": "2 kHz (Swing PWM); higher carrier frequency requires current derating"
+      },
+      {
+        "label_en": "Starting torque",
+        "label_th": "แรงบิดขณะเริ่มหมุน",
+        "value": "150% / 3 Hz"
+      },
+      {
+        "label_en": "Speed control range",
+        "label_th": "ช่วงควบคุมความเร็ว",
+        "value": "1:20"
+      },
+      {
+        "label_en": "Braking transistor",
+        "label_th": "ทรานซิสเตอร์เบรก",
+        "value": "Built-in (braking resistor optional)"
+      },
+      {
+        "label_en": "Enclosure",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP20; B = standard fin, J = finless (cold plate)"
+      },
+      {
+        "label_en": "Height",
+        "label_th": "ความสูง",
+        "value": "128 mm (all models)"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "-10 to +50 °C (IP20 open chassis); storage -20 to +60 °C"
+      },
+      {
+        "label_en": "Humidity",
+        "label_th": "ความชื้น",
+        "value": "95% RH or less (no condensation)"
+      },
+      {
+        "label_en": "Altitude",
+        "label_th": "ระดับความสูง",
+        "value": "Max. 1,000 m (derate 1% per 100 m above 1,000 m, max. 3,000 m)"
+      },
+      {
+        "label_en": "Standards",
+        "label_th": "มาตรฐาน",
+        "value": "CE, UL, cUL, RoHS"
+      }
+    ],
+    "columns": [
+      {
+        "key": "supply",
+        "label_en": "Power supply",
+        "label_th": "แหล่งจ่ายไฟ",
+        "unit": "",
+        "tab": "Ratings",
+        "align": "left"
+      },
+      {
+        "key": "nd_kw",
+        "label_en": "Motor output, ND",
+        "label_th": "กำลังมอเตอร์ ND",
+        "unit": "kW",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "hd_kw",
+        "label_en": "Motor output, HD",
+        "label_th": "กำลังมอเตอร์ HD",
+        "unit": "kW",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "nd_a",
+        "label_en": "Rated output current, ND",
+        "label_th": "กระแสเอาต์พุต ND",
+        "unit": "A",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "Output current, ND (A)"
+      },
+      {
+        "key": "hd_a",
+        "label_en": "Rated output current, HD",
+        "label_th": "กระแสเอาต์พุต HD",
+        "unit": "A",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "Output current, HD (A)"
+      },
+      {
+        "key": "hd_fc",
+        "label_en": "Carrier freq. for HD current",
+        "label_th": "ความถี่พาหะของกระแส HD",
+        "unit": "kHz",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "HD carrier freq. (kHz)",
+        "short_label_th": "ความถี่พาหะ HD (kHz)"
+      },
+      {
+        "key": "nd_kva",
+        "label_en": "Rated output capacity, ND",
+        "label_th": "พิกัดกำลังเอาต์พุต ND",
+        "unit": "kVA",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "Output capacity, ND (kVA)",
+        "short_label_th": "กำลังเอาต์พุต ND (kVA)"
+      },
+      {
+        "key": "hd_kva",
+        "label_en": "Rated output capacity, HD",
+        "label_th": "พิกัดกำลังเอาต์พุต HD",
+        "unit": "kVA",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "Output capacity, HD (kVA)",
+        "short_label_th": "กำลังเอาต์พุต HD (kVA)"
+      },
+      {
+        "key": "in_nd",
+        "label_en": "Input current, ND",
+        "label_th": "กระแสอินพุต ND",
+        "unit": "A",
+        "tab": "Input & mechanical",
+        "align": "right"
+      },
+      {
+        "key": "in_hd",
+        "label_en": "Input current, HD",
+        "label_th": "กระแสอินพุต HD",
+        "unit": "A",
+        "tab": "Input & mechanical",
+        "align": "right"
+      },
+      {
+        "key": "w",
+        "label_en": "Width",
+        "label_th": "ความกว้าง",
+        "unit": "mm",
+        "tab": "Input & mechanical",
+        "align": "right"
+      },
+      {
+        "key": "d",
+        "label_en": "Depth",
+        "label_th": "ความลึก",
+        "unit": "mm",
+        "tab": "Input & mechanical",
+        "align": "right"
+      },
+      {
+        "key": "wB",
+        "label_en": "Weight, standard fin (B)",
+        "label_th": "น้ำหนัก รุ่นครีบมาตรฐาน (B)",
+        "unit": "kg",
+        "tab": "Input & mechanical",
+        "align": "right",
+        "short_label_en": "Weight, std fin B (kg)",
+        "short_label_th": "น้ำหนัก รุ่น B (kg)"
+      },
+      {
+        "key": "wJ",
+        "label_en": "Weight, finless (J)",
+        "label_th": "น้ำหนัก รุ่นไม่มีครีบ (J)",
+        "unit": "kg",
+        "tab": "Input & mechanical",
+        "align": "right",
+        "short_label_th": "น้ำหนัก รุ่น J (kg)"
+      },
+      {
+        "key": "cool",
+        "label_en": "Cooling",
+        "label_th": "การระบายความร้อน",
+        "unit": "",
+        "tab": "Input & mechanical",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "CIMR-JCBA0001",
+        "specs": {
+          "supply": "Single-phase 200 V",
+          "nd_kw": "0.2",
+          "hd_kw": "0.1",
+          "nd_a": "1.2",
+          "hd_a": "0.8",
+          "hd_fc": "10",
+          "nd_kva": "0.5",
+          "hd_kva": "0.3",
+          "in_nd": "2.0",
+          "in_hd": "1.4",
+          "w": "68",
+          "d": "76",
+          "wB": "0.6",
+          "wJ": "0.6",
+          "cool": "Self-cooled"
+        }
+      },
+      {
+        "model_code": "CIMR-JCBA0002",
+        "specs": {
+          "supply": "Single-phase 200 V",
+          "nd_kw": "0.4",
+          "hd_kw": "0.2",
+          "nd_a": "1.9",
+          "hd_a": "1.6",
+          "hd_fc": "10",
+          "nd_kva": "0.7",
+          "hd_kva": "0.6",
+          "in_nd": "3.6",
+          "in_hd": "2.8",
+          "w": "68",
+          "d": "76",
+          "wB": "0.6",
+          "wJ": "0.6",
+          "cool": "Self-cooled"
+        }
+      },
+      {
+        "model_code": "CIMR-JCBA0003",
+        "specs": {
+          "supply": "Single-phase 200 V",
+          "nd_kw": "0.75",
+          "hd_kw": "0.4",
+          "nd_a": "3.3",
+          "hd_a": "3.0",
+          "hd_fc": "10",
+          "nd_kva": "1.3",
+          "hd_kva": "1.1",
+          "in_nd": "7.3",
+          "in_hd": "5.5",
+          "w": "68",
+          "d": "118",
+          "wB": "1.0",
+          "wJ": "0.8",
+          "cool": "Self-cooled"
+        }
+      },
+      {
+        "model_code": "CIMR-JCBA0006",
+        "specs": {
+          "supply": "Single-phase 200 V",
+          "nd_kw": "1.1",
+          "hd_kw": "0.75",
+          "nd_a": "6.0",
+          "hd_a": "5.0",
+          "hd_fc": "10",
+          "nd_kva": "2.3",
+          "hd_kva": "1.9",
+          "in_nd": "13.8",
+          "in_hd": "11.0",
+          "w": "108",
+          "d": "137.5",
+          "wB": "1.7",
+          "wJ": "0.6",
+          "cool": "Self-cooled"
+        }
+      },
+      {
+        "model_code": "CIMR-JCBA0010",
+        "specs": {
+          "supply": "Single-phase 200 V",
+          "nd_kw": "2.2",
+          "hd_kw": "1.5",
+          "nd_a": "9.6",
+          "hd_a": "8.0",
+          "hd_fc": "8",
+          "nd_kva": "3.7",
+          "hd_kva": "3.0",
+          "in_nd": "20.2",
+          "in_hd": "14.1",
+          "w": "108",
+          "d": "154",
+          "wB": "1.8",
+          "wJ": "0.6",
+          "cool": "Fan cooled"
+        }
+      },
+      {
+        "model_code": "CIMR-JC2A0001",
+        "specs": {
+          "supply": "Three-phase 200 V",
+          "nd_kw": "0.2",
+          "hd_kw": "0.1",
+          "nd_a": "1.2",
+          "hd_a": "0.8",
+          "hd_fc": "10",
+          "nd_kva": "0.5",
+          "hd_kva": "0.3",
+          "in_nd": "1.1",
+          "in_hd": "0.7",
+          "w": "68",
+          "d": "76",
+          "wB": "0.6",
+          "wJ": "0.6",
+          "cool": "Self-cooled"
+        }
+      },
+      {
+        "model_code": "CIMR-JC2A0002",
+        "specs": {
+          "supply": "Three-phase 200 V",
+          "nd_kw": "0.4",
+          "hd_kw": "0.2",
+          "nd_a": "1.9",
+          "hd_a": "1.6",
+          "hd_fc": "10",
+          "nd_kva": "0.7",
+          "hd_kva": "0.6",
+          "in_nd": "1.9",
+          "in_hd": "1.5",
+          "w": "68",
+          "d": "76",
+          "wB": "0.6",
+          "wJ": "0.6",
+          "cool": "Self-cooled"
+        }
+      },
+      {
+        "model_code": "CIMR-JC2A0004",
+        "specs": {
+          "supply": "Three-phase 200 V",
+          "nd_kw": "0.75",
+          "hd_kw": "0.4",
+          "nd_a": "3.5",
+          "hd_a": "3.0",
+          "hd_fc": "10",
+          "nd_kva": "1.3",
+          "hd_kva": "1.1",
+          "in_nd": "3.9",
+          "in_hd": "2.9",
+          "w": "68",
+          "d": "108",
+          "wB": "0.9",
+          "wJ": "0.7",
+          "cool": "Self-cooled"
+        }
+      },
+      {
+        "model_code": "CIMR-JC2A0006",
+        "specs": {
+          "supply": "Three-phase 200 V",
+          "nd_kw": "1.1",
+          "hd_kw": "0.75",
+          "nd_a": "6.0",
+          "hd_a": "5.0",
+          "hd_fc": "10",
+          "nd_kva": "2.3",
+          "hd_kva": "1.9",
+          "in_nd": "7.3",
+          "in_hd": "5.8",
+          "w": "68",
+          "d": "128",
+          "wB": "1.1",
+          "wJ": "0.7",
+          "cool": "Fan cooled"
+        }
+      },
+      {
+        "model_code": "CIMR-JC2A0010",
+        "specs": {
+          "supply": "Three-phase 200 V",
+          "nd_kw": "2.2",
+          "hd_kw": "1.5",
+          "nd_a": "9.6",
+          "hd_a": "8.0",
+          "hd_fc": "8",
+          "nd_kva": "3.7",
+          "hd_kva": "3.0",
+          "in_nd": "10.8",
+          "in_hd": "7.5",
+          "w": "108",
+          "d": "129",
+          "wB": "1.7",
+          "wJ": "1.0",
+          "cool": "Fan cooled"
+        }
+      },
+      {
+        "model_code": "CIMR-JC2A0012",
+        "specs": {
+          "supply": "Three-phase 200 V",
+          "nd_kw": "3.0",
+          "hd_kw": "2.2",
+          "nd_a": "12.0",
+          "hd_a": "11.0",
+          "hd_fc": "8",
+          "nd_kva": "4.6",
+          "hd_kva": "4.2",
+          "in_nd": "13.9",
+          "in_hd": "11.0",
+          "w": "108",
+          "d": "137.5",
+          "wB": "1.7",
+          "wJ": "1.0",
+          "cool": "Fan cooled"
+        }
+      },
+      {
+        "model_code": "CIMR-JC2A0020",
+        "specs": {
+          "supply": "Three-phase 200 V",
+          "nd_kw": "5.5",
+          "hd_kw": "4.0",
+          "nd_a": "19.6",
+          "hd_a": "17.5",
+          "hd_fc": "8",
+          "nd_kva": "7.5",
+          "hd_kva": "6.7",
+          "in_nd": "24.0",
+          "in_hd": "18.9",
+          "w": "140",
+          "d": "143",
+          "wB": "2.4",
+          "wJ": "1.3",
+          "cool": "Fan cooled"
+        }
+      },
+      {
+        "model_code": "CIMR-JC4A0001",
+        "specs": {
+          "supply": "Three-phase 400 V",
+          "nd_kw": "0.4",
+          "hd_kw": "0.2",
+          "nd_a": "1.2",
+          "hd_a": "1.2",
+          "hd_fc": "8",
+          "nd_kva": "0.9",
+          "hd_kva": "0.9",
+          "in_nd": "1.2",
+          "in_hd": "1.2",
+          "w": "108",
+          "d": "81",
+          "wB": "1.0",
+          "wJ": "0.9",
+          "cool": "Self-cooled"
+        }
+      },
+      {
+        "model_code": "CIMR-JC4A0002",
+        "specs": {
+          "supply": "Three-phase 400 V",
+          "nd_kw": "0.75",
+          "hd_kw": "0.4",
+          "nd_a": "2.1",
+          "hd_a": "1.8",
+          "hd_fc": "8",
+          "nd_kva": "1.6",
+          "hd_kva": "1.4",
+          "in_nd": "2.1",
+          "in_hd": "1.8",
+          "w": "108",
+          "d": "99",
+          "wB": "1.2",
+          "wJ": "0.9",
+          "cool": "Self-cooled"
+        }
+      },
+      {
+        "model_code": "CIMR-JC4A0004",
+        "specs": {
+          "supply": "Three-phase 400 V",
+          "nd_kw": "1.5",
+          "hd_kw": "0.75",
+          "nd_a": "4.1",
+          "hd_a": "3.4",
+          "hd_fc": "8",
+          "nd_kva": "3.1",
+          "hd_kva": "2.6",
+          "in_nd": "4.3",
+          "in_hd": "3.2",
+          "w": "108",
+          "d": "137.5",
+          "wB": "1.7",
+          "wJ": "1.0",
+          "cool": "Self-cooled"
+        }
+      },
+      {
+        "model_code": "CIMR-JC4A0005",
+        "specs": {
+          "supply": "Three-phase 400 V",
+          "nd_kw": "2.2",
+          "hd_kw": "1.5",
+          "nd_a": "5.4",
+          "hd_a": "4.8",
+          "hd_fc": "8",
+          "nd_kva": "4.1",
+          "hd_kva": "3.7",
+          "in_nd": "5.9",
+          "in_hd": "4.4",
+          "w": "108",
+          "d": "154",
+          "wB": "1.7",
+          "wJ": "1.0",
+          "cool": "Fan cooled"
+        }
+      },
+      {
+        "model_code": "CIMR-JC4A0007",
+        "specs": {
+          "supply": "Three-phase 400 V",
+          "nd_kw": "3.0",
+          "hd_kw": "2.2",
+          "nd_a": "6.9",
+          "hd_a": "5.5",
+          "hd_fc": "8",
+          "nd_kva": "5.3",
+          "hd_kva": "4.2",
+          "in_nd": "8.1",
+          "in_hd": "6.0",
+          "w": "108",
+          "d": "154",
+          "wB": "1.7",
+          "wJ": "1.1",
+          "cool": "Fan cooled"
+        }
+      },
+      {
+        "model_code": "CIMR-JC4A0009",
+        "specs": {
+          "supply": "Three-phase 400 V",
+          "nd_kw": "3.7",
+          "hd_kw": "3.0",
+          "nd_a": "8.8",
+          "hd_a": "7.2",
+          "hd_fc": "8",
+          "nd_kva": "6.7",
+          "hd_kva": "5.5",
+          "in_nd": "9.4",
+          "in_hd": "8.2",
+          "w": "108",
+          "d": "154",
+          "wB": "1.7",
+          "wJ": "1.1",
+          "cool": "Fan cooled"
+        }
+      },
+      {
+        "model_code": "CIMR-JC4A0011",
+        "specs": {
+          "supply": "Three-phase 400 V",
+          "nd_kw": "5.5",
+          "hd_kw": "3.7",
+          "nd_a": "11.1",
+          "hd_a": "9.2",
+          "hd_fc": "8",
+          "nd_kva": "8.5",
+          "hd_kva": "7.0",
+          "in_nd": "14.0",
+          "in_hd": "10.4",
+          "w": "140",
+          "d": "143",
+          "wB": "2.4",
+          "wJ": "1.3",
+          "cool": "Fan cooled"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "JVOP-182",
+        "category_en": "Operator",
+        "category_th": "ชุดควบคุม",
+        "description_en": "Remote LED operator with copy function, cable max. 3 m (needs SI-232/J or SI-232/JC)",
+        "description_th": "ชุดควบคุม LED ระยะไกล มีฟังก์ชันคัดลอก สายยาวสุด 3 m (ต้องใช้ SI-232/J หรือ SI-232/JC)"
+      },
+      {
+        "model_code": "JVOP-181",
+        "category_en": "Copy unit",
+        "category_th": "ชุดคัดลอกพารามิเตอร์",
+        "description_en": "USB/copy unit: copy and verify parameters, PC USB adapter (needs SI-232/JC)",
+        "description_th": "ชุดคัดลอกและตรวจสอบพารามิเตอร์ ใช้ต่อ USB กับ PC (ต้องใช้ SI-232/JC)"
+      },
+      {
+        "model_code": "SI-232/JC",
+        "category_en": "Communication interface",
+        "category_th": "อินเทอร์เฟซสื่อสาร",
+        "description_en": "RS-232C interface unit (removable) for PC, copy unit or LED operator",
+        "description_th": "ยูนิตอินเทอร์เฟซ RS-232C แบบถอดได้ สำหรับ PC, ชุดคัดลอก หรือชุดควบคุม LED"
+      },
+      {
+        "model_code": "SI-232/J",
+        "category_en": "Communication interface",
+        "category_th": "อินเทอร์เฟซสื่อสาร",
+        "description_en": "RS-232C remote operator interface for LED operator, copy unit or PC",
+        "description_th": "อินเทอร์เฟซ RS-232C สำหรับชุดควบคุม LED ระยะไกล ชุดคัดลอก หรือ PC"
+      },
+      {
+        "model_code": "SI-485/J",
+        "category_en": "Communication interface",
+        "category_th": "อินเทอร์เฟซสื่อสาร",
+        "description_en": "RS-422/RS-485 interface for MEMOBUS/Modbus communication",
+        "description_th": "อินเทอร์เฟซ RS-422/RS-485 สำหรับสื่อสาร MEMOBUS/Modbus"
+      },
+      {
+        "model_code": "AI-V3/J",
+        "category_en": "Potentiometer option",
+        "category_th": "ออปชันโพเทนชิโอมิเตอร์",
+        "description_en": "Potentiometer for setting the frequency reference at the drive",
+        "description_th": "โพเทนชิโอมิเตอร์ตั้งความถี่ที่ตัวไดรฟ์"
+      },
+      {
+        "model_code": "EZZ020568",
+        "category_en": "Mounting kit",
+        "category_th": "ชุดติดตั้ง",
+        "description_en": "Heatsink external mounting attachment (side-by-side possible)",
+        "description_th": "ชุดติดตั้งให้ฮีตซิงก์อยู่นอกตู้ (ติดตั้งชิดกันได้)"
+      },
+      {
+        "model_code": "EZZ08122",
+        "category_en": "Mounting kit",
+        "category_th": "ชุดติดตั้ง",
+        "description_en": "DIN rail attachment",
+        "description_th": "ชุดติดตั้งบนราง DIN"
+      },
+      {
+        "model_code": "EZZ020564",
+        "category_en": "Enclosure kit",
+        "category_th": "ชุดเปลือกหุ้ม",
+        "description_en": "NEMA Type 1 kit",
+        "description_th": "ชุดแปลงเป็น NEMA Type 1"
+      }
+    ]
   }
 }

@@ -323,6 +323,329 @@
       }
     ],
     "needs_manual_download": [],
-    "models_not_covered": []
+    "models_not_covered": [],
+    "comparison_sources": [
+      {
+        "label": "E3ZR-C datasheet, Cat. No. E106E-EN-01",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/e106e_e3zr-c_oil-resistant_photoelectric_sensors_datasheet_en.pdf?v=1"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models (E3ZR-CR distance)",
+        "text": "2,500",
+        "why": "Rated with E39-R1R oil-resistant reflector; min. distance to reflector 100 mm.",
+        "source": "e106e_e3zr-c_oil-resistant_photoelectric_sensors_datasheet_en.pdf (E106E-EN-01) p.2-3"
+      },
+      {
+        "field": "comparison.models (E3ZR-CT current)",
+        "text": "35",
+        "why": "Total 35 mA max. (emitter 15 mA, receiver 20 mA).",
+        "source": "e106e_e3zr-c_oil-resistant_photoelectric_sensors_datasheet_en.pdf (E106E-EN-01) p.3"
+      },
+      {
+        "field": "comparison.common (Ambient temperature)",
+        "text": "Operating: 25 to 55 °C, storage: 40 to 70 °C",
+        "why": "Minus signs appear dropped by pdftotext; not put in common. Check PDF p.3.",
+        "source": "e106e_e3zr-c_oil-resistant_photoelectric_sensors_datasheet_en.pdf (E106E-EN-01) p.3"
+      },
+      {
+        "field": "comparison.models (E3ZR-CR61D)",
+        "text": "E3ZR-CR61D 2M / -M1TJ",
+        "why": "Ordering table layout for retro-reflective NPN Dark-ON rows is scrambled; model codes exist in text.",
+        "source": "e106e_e3zr-c_oil-resistant_photoelectric_sensors_datasheet_en.pdf (E106E-EN-01) p.2"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "12 to 24 VDC ±10%, ripple (p-p) 10% max."
+      },
+      {
+        "label_en": "Control output",
+        "label_th": "เอาต์พุตควบคุม",
+        "value": "Open collector, output power supply 26.4 VDC max., output current 100 mA max. (residual voltage 2 V max.)"
+      },
+      {
+        "label_en": "Response time",
+        "label_th": "เวลาตอบสนอง",
+        "value": "Operate or reset: 1 ms max."
+      },
+      {
+        "label_en": "Sensitivity adjustment",
+        "label_th": "การปรับความไว",
+        "value": "None"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP67 (IEC 60529), IP67G (JIS C 0920 Annex 1)"
+      },
+      {
+        "label_en": "Connection method",
+        "label_th": "การเชื่อมต่อ",
+        "value": "Pre-wired cable (2 m / 5 m) or M12 Smartclick pre-wired connector (0.3 m)"
+      },
+      {
+        "label_en": "Housing material",
+        "label_th": "วัสดุตัวเรือน",
+        "value": "SUS316L"
+      },
+      {
+        "label_en": "Cable material",
+        "label_th": "วัสดุสายไฟ",
+        "value": "Fluororesin"
+      }
+    ],
+    "columns": [
+      {
+        "key": "method",
+        "label_en": "Sensing method",
+        "label_th": "วิธีตรวจจับ",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "output",
+        "label_en": "Output",
+        "label_th": "เอาต์พุต",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "mode",
+        "label_en": "Operation mode",
+        "label_th": "โหมดการทำงาน",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "distance",
+        "label_en": "Sensing distance",
+        "label_th": "ระยะตรวจจับ",
+        "unit": "mm",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "light",
+        "label_en": "Light source",
+        "label_th": "แหล่งกำเนิดแสง",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "current",
+        "label_en": "Current consumption",
+        "label_th": "กระแสไฟที่ใช้",
+        "unit": "mA",
+        "tab": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "E3ZR-CT61L",
+        "base_model": "E3ZR-CT61",
+        "specs": {
+          "method": "Through-beam",
+          "output": "NPN",
+          "mode": "Light-ON",
+          "distance": "30,000",
+          "light": "Red LED (624 nm)",
+          "current": "35"
+        }
+      },
+      {
+        "model_code": "E3ZR-CT61D",
+        "base_model": "E3ZR-CT61",
+        "specs": {
+          "method": "Through-beam",
+          "output": "NPN",
+          "mode": "Dark-ON",
+          "distance": "30,000",
+          "light": "Red LED (624 nm)",
+          "current": "35"
+        }
+      },
+      {
+        "model_code": "E3ZR-CT81L",
+        "base_model": "E3ZR-CT81",
+        "specs": {
+          "method": "Through-beam",
+          "output": "PNP",
+          "mode": "Light-ON",
+          "distance": "30,000",
+          "light": "Red LED (624 nm)",
+          "current": "35"
+        }
+      },
+      {
+        "model_code": "E3ZR-CT81D",
+        "base_model": "E3ZR-CT81",
+        "specs": {
+          "method": "Through-beam",
+          "output": "PNP",
+          "mode": "Dark-ON",
+          "distance": "30,000",
+          "light": "Red LED (624 nm)",
+          "current": "35"
+        }
+      },
+      {
+        "model_code": "E3ZR-CR61L",
+        "base_model": "E3ZR-CR61",
+        "specs": {
+          "method": "Retro-reflective with MSR",
+          "output": "NPN",
+          "mode": "Light-ON",
+          "distance": "2,500",
+          "light": "Red LED (660 nm)",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3ZR-CR61D",
+        "base_model": "E3ZR-CR61",
+        "specs": {
+          "method": "Retro-reflective with MSR",
+          "output": "NPN",
+          "mode": "Dark-ON",
+          "distance": "2,500",
+          "light": "Red LED (660 nm)",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3ZR-CR81L",
+        "base_model": "E3ZR-CR81",
+        "specs": {
+          "method": "Retro-reflective with MSR",
+          "output": "PNP",
+          "mode": "Light-ON",
+          "distance": "2,500",
+          "light": "Red LED (660 nm)",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3ZR-CR81D",
+        "base_model": "E3ZR-CR81",
+        "specs": {
+          "method": "Retro-reflective with MSR",
+          "output": "PNP",
+          "mode": "Dark-ON",
+          "distance": "2,500",
+          "light": "Red LED (660 nm)",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3ZR-CD61L",
+        "base_model": "E3ZR-CD61",
+        "specs": {
+          "method": "Diffuse-reflective",
+          "output": "NPN",
+          "mode": "Light-ON",
+          "distance": "500",
+          "light": "Red LED (624 nm)",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3ZR-CD61D",
+        "base_model": "E3ZR-CD61",
+        "specs": {
+          "method": "Diffuse-reflective",
+          "output": "NPN",
+          "mode": "Dark-ON",
+          "distance": "500",
+          "light": "Red LED (624 nm)",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3ZR-CD81L",
+        "base_model": "E3ZR-CD81",
+        "specs": {
+          "method": "Diffuse-reflective",
+          "output": "PNP",
+          "mode": "Light-ON",
+          "distance": "500",
+          "light": "Red LED (624 nm)",
+          "current": "30"
+        }
+      },
+      {
+        "model_code": "E3ZR-CD81D",
+        "base_model": "E3ZR-CD81",
+        "specs": {
+          "method": "Diffuse-reflective",
+          "output": "PNP",
+          "mode": "Dark-ON",
+          "distance": "500",
+          "light": "Red LED (624 nm)",
+          "current": "30"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "XS5FR-D423-D80-RB1",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M12 Smartclick socket, straight, 2 m, for -M1TJ models",
+        "description_th": "ซ็อกเก็ต M12 Smartclick, ตรง, 2 m, สำหรับรุ่น -M1TJ"
+      },
+      {
+        "model_code": "XS5FR-D423-G80-RB1",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M12 Smartclick socket, straight, 5 m, for -M1TJ models",
+        "description_th": "ซ็อกเก็ต M12 Smartclick, ตรง, 5 m, สำหรับรุ่น -M1TJ"
+      },
+      {
+        "model_code": "XS5FR-D423-J80-RB1",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M12 Smartclick socket, straight, 10 m, for -M1TJ models",
+        "description_th": "ซ็อกเก็ต M12 Smartclick, ตรง, 10 m, สำหรับรุ่น -M1TJ"
+      },
+      {
+        "model_code": "E39-L153",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "E39-L104",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "E39-L98",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "E39-R1R",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Oil-resistant reflector for E3ZR-CR",
+        "description_th": "แผ่นสะท้อนแสงทนน้ำมันสำหรับ E3ZR-CR"
+      }
+    ]
   }
 }

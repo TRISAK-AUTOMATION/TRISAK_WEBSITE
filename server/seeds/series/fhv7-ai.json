@@ -424,6 +424,366 @@
     "variants": {
       "included": "AI Detection Cameras FHV7X-C016-S06-W-01, -S09-W-01, -S12-W-01, -S16-W-01, -S25-W-01 (1.6 MP color, white light).",
       "other_prefixes_used_in_system": "Cables FHV-VDB2/VDLB2/VNB2/VNLB2/VUB2/VULB2, data unit FHV-SDU10, filters FHV-XPL/XDF, accessories FHV-X..., XW2Z-/XW2R- cables, hub W4S1-05D. Shared with standard FHV7; not included."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "FHV7-AI Series AI Detection Camera Datasheet (Q366-E1-03)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/fhv7-ai_ai_detection_camera_datasheet_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models[].fov",
+        "text": "S12: 16.5 × 12.5 – 407 × 305; S16: 27 × 20 – 614 × 460; S25: 30 × 23 – 390 × 290",
+        "why": "Ordering table values used. Optical charts on the same page show S12 near end 17 × 12.5, S16 far end 614 × 461 and S25 far end 391 × 293.",
+        "source": "fhv7-ai_ai_detection_camera_datasheet_en.pdf (Q366-E1-03) p.9 (table vs charts)"
+      },
+      {
+        "field": "comparison.models[].distance / fov",
+        "text": "Row order S06 → S25",
+        "why": "Ordering table columns are scrambled in pdftotext; distance/FOV paired to focal length using the per-model optical charts.",
+        "source": "fhv7-ai_ai_detection_camera_datasheet_en.pdf (Q366-E1-03) p.9"
+      },
+      {
+        "field": "comparison.accessories FHV-VDB2/VDLB2/VNB2/VNLB2",
+        "text": "VD = I/O, VN = Ethernet, L = right-angle",
+        "why": "Cable names and codes are column-scrambled; pairing inferred from the item order and the FHV7 datasheet.",
+        "source": "fhv7-ai_ai_detection_camera_datasheet_en.pdf (Q366-E1-03) p.10"
+      },
+      {
+        "field": "comparison.common Minimum inspectable size",
+        "text": "8 mm at 50 mm Y field of view",
+        "why": "Example picked from the reference table (180 px) to show scale.",
+        "source": "fhv7-ai_ai_detection_camera_datasheet_en.pdf (Q366-E1-03) p.9"
+      },
+      {
+        "field": "discontinued",
+        "text": "FHV7X-C016-S##-W-01",
+        "why": "Existing _report: FHV7X discontinuation notice (Dec 2026, replacement FHV7Y) lists standard FHV7X-C016-S##-W but not the -W-01 AI models; status unclear.",
+        "source": "existing _report.discontinued"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Image element",
+        "label_th": "เซนเซอร์ภาพ",
+        "value": "1/2.9-inch equivalent CMOS, color"
+      },
+      {
+        "label_en": "Effective pixels",
+        "label_th": "จำนวนพิกเซล",
+        "value": "1440 × 1080 (H × V), 1.6 million pixels"
+      },
+      {
+        "label_en": "Pixel size",
+        "label_th": "ขนาดพิกเซล",
+        "value": "3.45 × 3.45 µm"
+      },
+      {
+        "label_en": "Shutter system",
+        "label_th": "ระบบชัตเตอร์",
+        "value": "Global shutter"
+      },
+      {
+        "label_en": "Frame rate",
+        "label_th": "อัตราเฟรม",
+        "value": "224 fps (image acquisition time 4.5 ms)"
+      },
+      {
+        "label_en": "Lens",
+        "label_th": "เลนส์",
+        "value": "Standard lens module (autofocus)"
+      },
+      {
+        "label_en": "Light color",
+        "label_th": "สีของแสง",
+        "value": "White; LED risk group 2"
+      },
+      {
+        "label_en": "Minimum inspectable size",
+        "label_th": "ขนาดเล็กสุดที่ตรวจได้",
+        "value": "180 × 180 pixels (e.g. 8 mm at 50 mm Y field of view)"
+      },
+      {
+        "label_en": "Ethernet",
+        "label_th": "Ethernet",
+        "value": "1000BASE-T, no-protocol (TCP)"
+      },
+      {
+        "label_en": "Industrial networks",
+        "label_th": "เครือข่ายอุตสาหกรรม",
+        "value": "EtherNet/IP (target), PROFINET (slave, conformance class A)"
+      },
+      {
+        "label_en": "Parallel I/O",
+        "label_th": "Parallel I/O",
+        "value": "NPN/PNP common; high-speed input 1, general input 3, high-speed output 1, general output 4"
+      },
+      {
+        "label_en": "SD card interface",
+        "label_th": "ช่องการ์ด SD",
+        "value": "microSD (SDHC)"
+      },
+      {
+        "label_en": "Supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "21.6–26.4 VDC (24.0–26.4 VDC with 20 m I/O cable)"
+      },
+      {
+        "label_en": "Current consumption",
+        "label_th": "กระแสไฟ",
+        "value": "4.2 A or less"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating: 0–40 °C; storage: -25–65 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "Operating and storage: 35–85% RH (no condensation)"
+      },
+      {
+        "label_en": "Vibration tolerance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "10–150 Hz, half amplitude 0.15 mm, X/Y/Z, 8 min/count, 10 counts"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "150 m/s², 6 directions, 3 times each"
+      },
+      {
+        "label_en": "Dimensions",
+        "label_th": "ขนาด",
+        "value": "113.5 × 91.0 × 103.4 mm (H × W × D)"
+      },
+      {
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "value": "Approx. 990 g"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP67 (IEC 60529); IP40 with connector cap removed"
+      },
+      {
+        "label_en": "Case material",
+        "label_th": "วัสดุตัวเครื่อง",
+        "value": "Housing: aluminum die-cast (ADC12); imaging part: polycarbonate"
+      },
+      {
+        "label_en": "UI operation",
+        "label_th": "การใช้งาน UI",
+        "value": "Remote Operation Tool"
+      }
+    ],
+    "columns": [
+      {
+        "key": "focal",
+        "label_en": "Lens focal length",
+        "label_th": "ความยาวโฟกัสเลนส์",
+        "unit": "mm",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "distance",
+        "label_en": "Installation distance",
+        "label_th": "ระยะติดตั้งกล้อง",
+        "unit": "mm",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "fov",
+        "label_en": "Field of view (X × Y)",
+        "label_th": "ระยะมองเห็น (X × Y)",
+        "unit": "mm",
+        "tab": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "FHV7X-C016-S06-W-01",
+        "specs": {
+          "focal": "6",
+          "distance": "59–1,000",
+          "fov": "39 × 29 – 845 × 624"
+        }
+      },
+      {
+        "model_code": "FHV7X-C016-S09-W-01",
+        "specs": {
+          "focal": "9",
+          "distance": "60–1,000",
+          "fov": "23.5 × 17.5 – 543 × 407"
+        }
+      },
+      {
+        "model_code": "FHV7X-C016-S12-W-01",
+        "specs": {
+          "focal": "12",
+          "distance": "60–1,000",
+          "fov": "16.5 × 12.5 – 407 × 305"
+        }
+      },
+      {
+        "model_code": "FHV7X-C016-S16-W-01",
+        "specs": {
+          "focal": "16",
+          "distance": "110–2,000",
+          "fov": "27 × 20 – 614 × 460"
+        }
+      },
+      {
+        "model_code": "FHV7X-C016-S25-W-01",
+        "specs": {
+          "focal": "25",
+          "distance": "188–2,000",
+          "fov": "30 × 23 – 390 × 290"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "FHV-VDB2 □M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "I/O cable, bend resistant; 2, 3, 5, 10, 20 m",
+        "description_th": "สาย I/O ทนการดัดงอ; 2, 3, 5, 10, 20 m"
+      },
+      {
+        "model_code": "FHV-VDLB2 □M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "I/O cable, bend resistant, right-angle; 2, 3, 5, 10, 20 m",
+        "description_th": "สาย I/O ทนการดัดงอ หัวงอฉาก; 2, 3, 5, 10, 20 m"
+      },
+      {
+        "model_code": "FHV-VNB2 □M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Ethernet cable, bend resistant; 2, 3, 5, 10, 20 m",
+        "description_th": "สาย Ethernet ทนการดัดงอ; 2, 3, 5, 10, 20 m"
+      },
+      {
+        "model_code": "FHV-VNLB2 □M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Ethernet cable, bend resistant, right-angle; 2, 3, 5, 10, 20 m",
+        "description_th": "สาย Ethernet ทนการดัดงอ หัวงอฉาก; 2, 3, 5, 10, 20 m"
+      },
+      {
+        "model_code": "FHV-SDU10",
+        "category_en": "Smart camera data unit",
+        "category_th": "หน่วยข้อมูลสมาร์ทคาเมรา",
+        "description_en": "Parallel interface",
+        "description_th": "อินเทอร์เฟซ Parallel"
+      },
+      {
+        "model_code": "FHV-VUB2 □M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Smart camera data unit cable, bend resistant; 2, 3, 5, 10, 20 m",
+        "description_th": "สายหน่วยข้อมูล ทนการดัดงอ; 2, 3, 5, 10, 20 m"
+      },
+      {
+        "model_code": "FHV-VULB2 □M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Smart camera data unit cable, bend resistant, right-angle; 2, 3, 5, 10, 20 m",
+        "description_th": "สายหน่วยข้อมูล ทนการดัดงอ หัวงอฉาก; 2, 3, 5, 10, 20 m"
+      },
+      {
+        "model_code": "XW2Z-S013-□",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Parallel I/O cable; 2 m (-2) or 5 m (-5)",
+        "description_th": "สาย Parallel I/O; 2 m (-2) หรือ 5 m (-5)"
+      },
+      {
+        "model_code": "XW2Z-□□□EE",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Parallel I/O cable for connector-terminal conversion unit; 0.5–5 m",
+        "description_th": "สาย Parallel I/O สำหรับชุดแปลงขั้วต่อ; 0.5–5 m"
+      },
+      {
+        "model_code": "FHV-XPL",
+        "category_en": "Optical filter",
+        "category_th": "ฟิลเตอร์แสง",
+        "description_en": "Polarization filter, visible light",
+        "description_th": "ฟิลเตอร์โพลาไรซ์ แสงที่มองเห็น"
+      },
+      {
+        "model_code": "FHV-XDF",
+        "category_en": "Optical filter",
+        "category_th": "ฟิลเตอร์แสง",
+        "description_en": "Diffusion filter",
+        "description_th": "ฟิลเตอร์กระจายแสง"
+      },
+      {
+        "model_code": "FHV-XMT-7",
+        "category_en": "Mounting",
+        "category_th": "อุปกรณ์ยึด",
+        "description_en": "Base mount for smart cameras and lighting controllers",
+        "description_th": "ฐานยึดสมาร์ทคาเมราและตัวควบคุมไฟ"
+      },
+      {
+        "model_code": "FHV-XCV",
+        "category_en": "Spare part",
+        "category_th": "อะไหล่",
+        "description_en": "Light cover (for replacement)",
+        "description_th": "ฝาครอบไฟ (สำหรับเปลี่ยน)"
+      },
+      {
+        "model_code": "FHV-XWP-LTM",
+        "category_en": "Spare part",
+        "category_th": "อะไหล่",
+        "description_en": "Waterproof packing for lighting module (5 pcs)",
+        "description_th": "ปะเก็นกันน้ำสำหรับโมดูลไฟ (5 ชิ้น)"
+      },
+      {
+        "model_code": "FHV-XWC-ECN",
+        "category_en": "Spare part",
+        "category_th": "อะไหล่",
+        "description_en": "Waterproof cap for Ethernet connector",
+        "description_th": "ฝากันน้ำสำหรับขั้วต่อ Ethernet"
+      },
+      {
+        "model_code": "FHV-XWC-LCN",
+        "category_en": "Spare part",
+        "category_th": "อะไหล่",
+        "description_en": "Waterproof cap for light connector",
+        "description_th": "ฝากันน้ำสำหรับขั้วต่อไฟ"
+      },
+      {
+        "model_code": "FHV-XLS-LTM",
+        "category_en": "Spare part",
+        "category_th": "อะไหล่",
+        "description_en": "Light-shielding for lighting module (3 pcs, consumable)",
+        "description_th": "แผ่นกันแสงสำหรับโมดูลไฟ (3 ชิ้น, วัสดุสิ้นเปลือง)"
+      },
+      {
+        "model_code": "FHV-XSCR-MSD",
+        "category_en": "Spare part",
+        "category_th": "อะไหล่",
+        "description_en": "Screw for microSD card cover (10 pcs)",
+        "description_th": "สกรูฝาครอบ microSD (10 ชิ้น)"
+      },
+      {
+        "model_code": "W4S1-05D",
+        "category_en": "Switching hub",
+        "category_th": "สวิตชิงฮับ",
+        "description_en": "Industrial switching hub for EtherNet/IP and Ethernet, 5 ports, 0.07 A",
+        "description_th": "สวิตชิงฮับอุตสาหกรรม EtherNet/IP และ Ethernet 5 พอร์ต 0.07 A"
+      }
+    ]
   }
 }

@@ -257,6 +257,153 @@
   ],
   "is_new": false,
   "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Frequency",
+        "label_th": "ความถี่",
+        "value": "134.2 kHz"
+      },
+      {
+        "label_en": "Radiated magnetic field strength",
+        "label_th": "ความแรงสนามแม่เหล็กที่แผ่ออก",
+        "value": "Max. 35 dBµA/m at 10 m"
+      },
+      {
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "24 VDC (+10%, -15%)"
+      },
+      {
+        "label_en": "Host interface",
+        "label_th": "อินเทอร์เฟซโฮสต์",
+        "value": "RS-232C (host or V700-L22 CIDRW controller), RS-485 (multidrop); not at the same time"
+      },
+      {
+        "label_en": "Indicators",
+        "label_th": "ไฟแสดงสถานะ",
+        "value": "RUN, COMM, NORM, ERROR"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP20 (IEC 60529:2001)"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating: 0 to 40 °C; storage: -15 to 65 °C (no icing)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "Operating and storage: 35% to 85% (no condensation)"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "20 MΩ min. (100 VDC megger) between power supply terminal and frame ground terminal"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันไฟฟ้า",
+        "value": "1,000 VAC, 50/60 Hz for 1 min, leakage current 5 mA max."
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "10 to 150 Hz, 0.20 mm double amplitude, max. 15 m/s², 10 sweeps of 8 min in 3 directions"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "150 m/s², 3 times each in 6 directions"
+      },
+      {
+        "label_en": "Ground",
+        "label_th": "การต่อลงดิน",
+        "value": "100 Ω or less"
+      },
+      {
+        "label_en": "Case material",
+        "label_th": "วัสดุตัวเครื่อง",
+        "value": "PC/ABS resin"
+      },
+      {
+        "label_en": "Dimensions",
+        "label_th": "ขนาด",
+        "value": "80 × 185 × 43 mm (W × H × D, excluding protruding parts)"
+      },
+      {
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "value": "Approx. 250 g"
+      },
+      {
+        "label_en": "Mounting",
+        "label_th": "การติดตั้ง",
+        "value": "Four M4 screws (1.2 N·m)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "head",
+        "label_en": "CIDRW head",
+        "label_th": "หัวอ่าน CIDRW",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "current",
+        "label_en": "Current consumption, max.",
+        "label_th": "กระแสสิ้นเปลืองสูงสุด",
+        "unit": "mA",
+        "tab": "",
+        "align": "right",
+        "short_label_th": "กระแสสิ้นเปลืองสูงสุด (mA)"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "V640-HAM11-V4",
+        "specs": {
+          "head": "V640-HS61",
+          "current": "150"
+        }
+      },
+      {
+        "model_code": "V640-HAM11-L-V2",
+        "specs": {
+          "head": "V640-HS62",
+          "current": "400"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "V640-HS61",
+        "category_en": "CIDRW head",
+        "category_th": "หัวอ่าน CIDRW",
+        "description_en": "CIDRW head for V640-HAM11-V4",
+        "description_th": "หัวอ่าน CIDRW สำหรับ V640-HAM11-V4"
+      },
+      {
+        "model_code": "V640-HS62",
+        "category_en": "CIDRW head",
+        "category_th": "หัวอ่าน CIDRW",
+        "description_en": "CIDRW head for V640-HAM11-L-V2, IP20, coaxial cable 1.9 m",
+        "description_th": "หัวอ่าน CIDRW สำหรับ V640-HAM11-L-V2, IP20, สายโคแอกเชียล 1.9 m"
+      },
+      {
+        "model_code": "V700-L22",
+        "category_en": "CIDRW controller",
+        "category_th": "คอนโทรลเลอร์ CIDRW",
+        "description_en": "CIDRW controller, connects to the RS-232C / RS-485 port (supports SECS commands)",
+        "description_th": "คอนโทรลเลอร์ CIDRW ต่อพอร์ต RS-232C / RS-485 (รองรับคำสั่ง SECS)"
+      }
+    ]
+  },
   "_report": {
     "status": "partial",
     "frequency": "\"134.2 kHz\" (General specifications, Frequency row) and \"communicates with ID Tags using the 134 kHz frequency band\" (Precautions 7.About mounting) in V640-HAM11-V4/-L-V2 Instruction Sheet p.1; \"V640 Low Frequency RFID System ... ISO/IEC 18000-2 ... operating at 134 kHz (SEMI E99)\" in RFID Selection Guide p.4 => LF",
@@ -339,12 +486,52 @@
       {
         "file": "V640 Electromagnetic Inductive RFID System, SEMI Datasheet (Omron UK page, login required)",
         "url": "https://industrial.omron.co.uk/en/products/v640-semi"
+      },
+      {
+        "file": "v640_series_ds_e_10_6_csm1356.pdf (for comparison; 403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/v640_series_ds_e_10_6_csm1356.pdf?id=1474"
       }
     ],
     "variants": {
       "included": "V640-HAM11-V4, V640-HAM11-L-V2 (amplifier units), V640-HS61, V640-HS62 (CIDRW heads), V640-A90 (connector kit mentioned in HAM11 sheet). All start with 'V640-'.",
       "excluded": "Ethernet amplifier type and V700-L22 controller not covered (no spec document; V700 prefix differs).",
       "discontinued": "HAM11 sheet title mentions V640-HAM11-V3(-L) alongside -V4; its status could not be checked (datasheet and ia.omron.com lineup page returned 403). Not marked discontinued in downloaded documents."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "V640-HAM11-V4 / V640-HAM11-L-V2 Instruction Sheet (9702946, Jun 2019), p.1",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/9702946_v640-ham11-v4_-ham11-l-v2_instruction_sheet_en.pdf"
+      },
+      {
+        "label": "V640-HS62 CIDRW Head Instruction Sheet (7934348, Oct 2014)",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/7934348_v640-hs62_instruction_sheet_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.common Ambient temperature",
+        "text": "storage: -15 to 65 °C",
+        "why": "Text shows \"Storage: 15^ to 65^\"; minus sign restored by context. Check PDF.",
+        "source": "9702946_v640-ham11-v4_-ham11-l-v2_instruction_sheet_en.pdf (Jun 2019) p.1"
+      },
+      {
+        "field": "comparison.common Radiated magnetic field strength",
+        "text": "Max. 35 dBµA/m at 10 m",
+        "why": "Text shows \"35 dBA/m\"; µ restored.",
+        "source": "9702946_v640-ham11-v4_-ham11-l-v2_instruction_sheet_en.pdf (Jun 2019) p.1"
+      },
+      {
+        "field": "comparison",
+        "text": "Amplifier units only",
+        "why": "Main V640 datasheet (fa.omron.co.jp) returns 403, so only the amplifier instruction sheet was used; communication distance and V640-HS61 / ID tag specs not compared.",
+        "source": "9702946_v640-ham11-v4_-ham11-l-v2_instruction_sheet_en.pdf (Jun 2019) p.1"
+      },
+      {
+        "field": "comparison.accessories V700-L22",
+        "text": "V700-L22",
+        "why": "Named in the instruction sheet as CIDRW controller; the Selection Guide writes V700-L22-V2 for SECS commands. Model suffix not verified.",
+        "source": "9702946_v640-ham11-v4_-ham11-l-v2_instruction_sheet_en.pdf (Jun 2019) p.1; RFID-Selection-Guide.pdf p.1"
+      }
+    ]
   }
 }

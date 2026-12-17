@@ -362,6 +362,13 @@
         "url": "https://www.fa.omron.co.jp/data_pdf/cat/e3zs_ds_e_5_1_csm1061082.pdf"
       }
     ],
-    "models_not_covered": []
+    "models_not_covered": [],
+    "comparison_skip": "Only one model (E3ZS-T81A, PNP through-beam 0.2 to 3 m) in the datasheet ordering table; G9SP controllers and F39-CN3 / E39-L104 are accessories. spec_groups stays.",
+    "comparison_sources": [
+      {
+        "label": "E3ZS datasheet, F26I-E-02 (12/15)",
+        "url": "https://assets.omron.com/m/04da02791f7b0ee3/original/E3ZS_Datasheet_en_201512_F26I-E-02_rev10_2-pdf.pdf"
+      }
+    ]
   }
 }

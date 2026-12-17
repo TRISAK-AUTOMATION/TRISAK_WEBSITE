@@ -182,14 +182,46 @@
   "applications_en": "",
   "applications_th": "",
   "application_items": [
-    { "image": "", "title_en": "Elevators, lifts and escalators", "title_th": "ลิฟต์และบันไดเลื่อน" },
-    { "image": "", "title_en": "Cranes and hoists", "title_th": "เครนและรอก" },
-    { "image": "", "title_en": "Centrifuges", "title_th": "เครื่องหมุนเหวี่ยง" },
-    { "image": "", "title_en": "Winders and unwinders", "title_th": "เครื่องม้วนและคลายม้วน" },
-    { "image": "", "title_en": "Downhill conveyors", "title_th": "สายพานลำเลียงขาลง" },
-    { "image": "", "title_en": "Saws, large fans, machine tool spindles", "title_th": "เลื่อย พัดลมขนาดใหญ่ และสปินเดิลเครื่องจักรกล" },
-    { "image": "", "title_en": "Presses, dryers, vibratory equipment", "title_th": "เครื่องเพรส เครื่องอบแห้ง และอุปกรณ์สั่นสะเทือน" },
-    { "image": "", "title_en": "Test dynamometers", "title_th": "ไดนาโมมิเตอร์ทดสอบ" }
+    {
+      "image": "",
+      "title_en": "Elevators, lifts and escalators",
+      "title_th": "ลิฟต์และบันไดเลื่อน"
+    },
+    {
+      "image": "",
+      "title_en": "Cranes and hoists",
+      "title_th": "เครนและรอก"
+    },
+    {
+      "image": "",
+      "title_en": "Centrifuges",
+      "title_th": "เครื่องหมุนเหวี่ยง"
+    },
+    {
+      "image": "",
+      "title_en": "Winders and unwinders",
+      "title_th": "เครื่องม้วนและคลายม้วน"
+    },
+    {
+      "image": "",
+      "title_en": "Downhill conveyors",
+      "title_th": "สายพานลำเลียงขาลง"
+    },
+    {
+      "image": "",
+      "title_en": "Saws, large fans, machine tool spindles",
+      "title_th": "เลื่อย พัดลมขนาดใหญ่ และสปินเดิลเครื่องจักรกล"
+    },
+    {
+      "image": "",
+      "title_en": "Presses, dryers, vibratory equipment",
+      "title_th": "เครื่องเพรส เครื่องอบแห้ง และอุปกรณ์สั่นสะเทือน"
+    },
+    {
+      "image": "",
+      "title_en": "Test dynamometers",
+      "title_th": "ไดนาโมมิเตอร์ทดสอบ"
+    }
   ],
   "catalog_url": "https://www.yaskawa.eu.com/_downloads/download_d2151",
   "model_prefixes": "",
@@ -262,26 +294,584 @@
       "Per-model dimensions/weights not put on page"
     ],
     "inferred": [
-      { "field": "tagline / tagline_th", "text": "Power regenerative unit that feeds braking energy ... 3.5 to 300 kW.", "why": "Built from EU brochure intro and QSG cover kW ranges." },
-      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from EU brochure p.1-3 and specifications, QSG cover, US brochure p.3 (DC to three-phase AC conversion, system components)." },
-      { "field": "highlights", "text": "All 5 titles and bodies", "why": "Condensed from EU brochure feature texts and US flyer/brochure; titles by editor. ROI sentence from US flyer/brochure." },
-      { "field": "spec_groups 'I/O and communication' Inputs/Outputs", "text": "8 DI, 3 AI, 4 relay outputs, 2 AO with terminal names", "why": "Counts from US flyer; terminal names and ratings read from EU brochure connection diagram." },
-      { "field": "spec_groups 'Environment and standards' Enclosure", "text": "IP20/UL Type 1 (smaller models), IP00/open type (larger models)", "why": "Generalized from EU dimensions table and US selection table footnotes (FAA = UL Type 1/IP20, AAA = Open-Type/IP00); exact split not put on page." },
-      { "field": "spec_groups 'Environment and standards' Standards", "text": "Combined list", "why": "Union of EU brochure, US flyer and US brochure certifications." },
-      { "field": "spec_groups grouping and labels", "text": "Group titles", "why": "Grouping chosen by editor, mirrors V1000 file." },
-      { "field": "application_items", "text": "8 items", "why": "Merged from EU brochure 'For a wide range of applications' list and US flyer typical applications; Thai titles by editor." },
-      { "field": "symbols lost in PDF text extraction", "text": "°, ±, ²", "why": "pdftotext output replacement characters; restored by editor." }
+      {
+        "field": "tagline / tagline_th",
+        "text": "Power regenerative unit that feeds braking energy ... 3.5 to 300 kW.",
+        "why": "Built from EU brochure intro and QSG cover kW ranges."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from EU brochure p.1-3 and specifications, QSG cover, US brochure p.3 (DC to three-phase AC conversion, system components)."
+      },
+      {
+        "field": "highlights",
+        "text": "All 5 titles and bodies",
+        "why": "Condensed from EU brochure feature texts and US flyer/brochure; titles by editor. ROI sentence from US flyer/brochure."
+      },
+      {
+        "field": "spec_groups 'I/O and communication' Inputs/Outputs",
+        "text": "8 DI, 3 AI, 4 relay outputs, 2 AO with terminal names",
+        "why": "Counts from US flyer; terminal names and ratings read from EU brochure connection diagram."
+      },
+      {
+        "field": "spec_groups 'Environment and standards' Enclosure",
+        "text": "IP20/UL Type 1 (smaller models), IP00/open type (larger models)",
+        "why": "Generalized from EU dimensions table and US selection table footnotes (FAA = UL Type 1/IP20, AAA = Open-Type/IP00); exact split not put on page."
+      },
+      {
+        "field": "spec_groups 'Environment and standards' Standards",
+        "text": "Combined list",
+        "why": "Union of EU brochure, US flyer and US brochure certifications."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles",
+        "why": "Grouping chosen by editor, mirrors V1000 file."
+      },
+      {
+        "field": "application_items",
+        "text": "8 items",
+        "why": "Merged from EU brochure 'For a wide range of applications' list and US flyer typical applications; Thai titles by editor."
+      },
+      {
+        "field": "symbols lost in PDF text extraction",
+        "text": "°, ±, ²",
+        "why": "pdftotext output replacement characters; restored by editor."
+      }
     ],
     "needs_manual_download": [
       {
         "file": "R1000 Technical Manual (SIEP C710656 09D), 11,728,128 bytes (>10 MB)",
         "url": "https://www.yaskawa.eu.com/_downloads/download_d5265"
+      },
+      {
+        "file": "BL.R1000.01 (Yaskawa America R1000 brochure, for 200 V class ratings)",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=BL.R1000.01&cmd=documents&openNewTab=true&documentName=BL.R1000.01.pdf",
+        "reason": "bot challenge page instead of PDF (comparison pass)"
       }
     ],
     "variants": {
       "model_code_pattern": "CIMR-R{region}{voltage}A{capacity}{enclosure}AA. Region: A (QSG nameplate example CIMR-RA2A0005FAA), C = Europe (CIMR-RC4A...), U = USA (CIMR-RU2A.../CIMR-RU4A...). Voltage: 2 = three-phase 200 V (2A03P5, 0005, 0007, 0010, 0014, 0017, 0020, 0028, 0035, 0053, 0073, 0105), 4 = three-phase 400 V (4A03P5, 0005, 0007, 0010, 0014, 0017, 0020, 0028, 0035, 0043, 0053, 0073, 0105, 0150, 0210, 0300). Enclosure: F = UL Type 1/IP20, A = Open-Type/IP00. Kits: EU R1KIT4{0003-0300}AA{A|B}AA (B = with IP20 reactor cover); US R1000-240-{5-150}HP and R1000-480-{5-500}HP.",
       "prefix_note": "model_prefixes left empty. The common prefix of all unit models in the documents is 'CIMR-R' (CIMR-RA/RC/RU), which does not end with '-'. The only '-'-ending prefix that covers them is 'CIMR-', which also matches every other Yaskawa drive (A1000, V1000, GA500, etc.) and would mis-link products. Recommend 'CIMR-R' if the house rule allows it. No R1000 products were found in the DB (read-only check: model LIKE 'CIMR-R%' for brand 2 returned 0 rows).",
       "other_prefixes_used_in_system": "Kit numbers R1KIT4..., R1000-240-/R1000-480-; reactors B15xxxxx, LR3 40-4/xx, URX/05P00620-xxxx; option cards SI-xx3; not separate series."
-    }
+    },
+    "review": [
+      {
+        "field": "comparison.models",
+        "text": "Kit 0003 ↔ CIMR-RC4A03P5FAA … kit 0300 ↔ CIMR-RC4A0300AAA",
+        "why": "Ratings table text layer is shifted one row (model number column vs data columns); pairing by order, consistent with the 'Max. regenerative power' selection table (kit 0003 = 3.5 kW).",
+        "source": "YEU_INV_R1000_EN_v4, Ratings / Part numbers"
+      },
+      {
+        "field": "comparison.models[].specs.kit",
+        "text": "R1KIT40003AA□AA",
+        "why": "□ = enclosure letter for the reactor (A: IP00, B: with IP20 cover), as in the model designation.",
+        "source": "YEU_INV_R1000_EN_v4, Model designation"
+      },
+      {
+        "field": "comparison.accessories EZZ020800B/C/D, DACT36126/36186/36662",
+        "text": "model ranges",
+        "why": "Options table text is in two scrambled columns; code-to-model-range pairing read by order.",
+        "source": "YEU_INV_R1000_EN_v4, Options"
+      },
+      {
+        "field": "comparison.models (200 V class)",
+        "text": "200 V class 2A03P5–2A0105 (spec_groups)",
+        "why": "EU brochure lists 400 V class only; 200 V models not in the table. Yaskawa America BL.R1000.01 could not be downloaded.",
+        "source": "YEU_INV_R1000_EN_v4"
+      }
+    ],
+    "comparison_sources": [
+      {
+        "label": "R1000 Regenerative Unit brochure (YEU_INV_R1000_EN_v4, 02/2025), Yaskawa Europe, Ratings / Part numbers and Options pages",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d2151"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Voltage class",
+        "label_th": "คลาสแรงดัน",
+        "value": "400 V class (three-phase)"
+      },
+      {
+        "label_en": "Rated voltage / frequency",
+        "label_th": "แรงดัน/ความถี่พิกัด",
+        "value": "380–480 VAC -15 to +10%, 50/60 Hz ±2%"
+      },
+      {
+        "label_en": "Control method",
+        "label_th": "วิธีควบคุม",
+        "value": "120° excitation method"
+      },
+      {
+        "label_en": "Input power factor",
+        "label_th": "Power factor อินพุต",
+        "value": "0.9 min. (at rated load)"
+      },
+      {
+        "label_en": "Overload protection",
+        "label_th": "การป้องกันโหลดเกิน",
+        "value": "30 s at approx. 150% of rated current"
+      },
+      {
+        "label_en": "Regenerative torque",
+        "label_th": "แรงบิดเบรกคืนพลังงาน",
+        "value": "150% for 30 s; 100% for 30 s at 25% ED; 80% continuous"
+      },
+      {
+        "label_en": "Package content",
+        "label_th": "ชุดแพ็กเกจประกอบด้วย",
+        "value": "R1000 unit, current suppression reactor (1%), optional IP20 cover for the reactor"
+      },
+      {
+        "label_en": "Protection design",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP00 open type enclosure, indoor use"
+      },
+      {
+        "label_en": "Standards",
+        "label_th": "มาตรฐาน",
+        "value": "UL508C, IEC 61800-5-1, IEC 61800-3, RoHS"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "-10 to +50 °C (IP00/open chassis)"
+      },
+      {
+        "label_en": "Storage temperature",
+        "label_th": "อุณหภูมิเก็บรักษา",
+        "value": "-20 to +60 °C"
+      },
+      {
+        "label_en": "Humidity",
+        "label_th": "ความชื้น",
+        "value": "95% RH or less (non-condensing)"
+      },
+      {
+        "label_en": "Altitude",
+        "label_th": "ความสูงติดตั้ง",
+        "value": "Up to 1,000 m without derating, max. 3,000 m with derating"
+      }
+    ],
+    "columns": [
+      {
+        "key": "kit",
+        "label_en": "Kit number",
+        "label_th": "รหัสชุดแพ็กเกจ",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "power",
+        "label_en": "Regenerative power, max.",
+        "label_th": "กำลังคืนพลังงานสูงสุด",
+        "unit": "kW",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Regen. power (kW)",
+        "short_label_th": "กำลังคืนพลังงาน (kW)"
+      },
+      {
+        "key": "motor",
+        "label_en": "Max. applicable motor",
+        "label_th": "มอเตอร์สูงสุดที่ใช้ได้",
+        "unit": "kW",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Max. motor (kW)",
+        "short_label_th": "มอเตอร์สูงสุด (kW)"
+      },
+      {
+        "key": "ac",
+        "label_en": "Rated current AC",
+        "label_th": "กระแสพิกัด AC",
+        "unit": "A",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "dc",
+        "label_en": "Rated current DC",
+        "label_th": "กระแสพิกัด DC",
+        "unit": "A",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "reactor",
+        "label_en": "Current suppression reactor",
+        "label_th": "รีแอคเตอร์จำกัดกระแส",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "CIMR-RC4A03P5FAA",
+        "specs": {
+          "kit": "R1KIT40003AA□AA",
+          "power": "3.5",
+          "motor": "3.7",
+          "ac": "5",
+          "dc": "7",
+          "reactor": "B1509105"
+        }
+      },
+      {
+        "model_code": "CIMR-RC4A0005FAA",
+        "specs": {
+          "kit": "R1KIT40005AA□AA",
+          "power": "5",
+          "motor": "5.5",
+          "ac": "8",
+          "dc": "11",
+          "reactor": "B1509105"
+        }
+      },
+      {
+        "model_code": "CIMR-RC4A0007FAA",
+        "specs": {
+          "kit": "R1KIT40007AA□AA",
+          "power": "7",
+          "motor": "7.5",
+          "ac": "11",
+          "dc": "15",
+          "reactor": "B1509106"
+        }
+      },
+      {
+        "model_code": "CIMR-RC4A0010FAA",
+        "specs": {
+          "kit": "R1KIT40010AA□AA",
+          "power": "10",
+          "motor": "11",
+          "ac": "16",
+          "dc": "22",
+          "reactor": "B1509107"
+        }
+      },
+      {
+        "model_code": "CIMR-RC4A0014FAA",
+        "specs": {
+          "kit": "R1KIT40014AA□AA",
+          "power": "14",
+          "motor": "15",
+          "ac": "22",
+          "dc": "30",
+          "reactor": "B1509108"
+        }
+      },
+      {
+        "model_code": "CIMR-RC4A0017FAA",
+        "specs": {
+          "kit": "R1KIT40017AA□AA",
+          "power": "17",
+          "motor": "18.5",
+          "ac": "27",
+          "dc": "36",
+          "reactor": "B1509108"
+        }
+      },
+      {
+        "model_code": "CIMR-RC4A0020FAA",
+        "specs": {
+          "kit": "R1KIT40020AA□AA",
+          "power": "20",
+          "motor": "22",
+          "ac": "32",
+          "dc": "43",
+          "reactor": "B1509109"
+        }
+      },
+      {
+        "model_code": "CIMR-RC4A0028FAA",
+        "specs": {
+          "kit": "R1KIT40028AA□AA",
+          "power": "28",
+          "motor": "30",
+          "ac": "43",
+          "dc": "58",
+          "reactor": "B1509110"
+        }
+      },
+      {
+        "model_code": "CIMR-RC4A0035AAA",
+        "specs": {
+          "kit": "R1KIT40035AA□AA",
+          "power": "35",
+          "motor": "37",
+          "ac": "54",
+          "dc": "73",
+          "reactor": "B1504118"
+        }
+      },
+      {
+        "model_code": "CIMR-RC4A0043AAA",
+        "specs": {
+          "kit": "R1KIT40043AA□AA",
+          "power": "43",
+          "motor": "45",
+          "ac": "66",
+          "dc": "89",
+          "reactor": "B1509111"
+        }
+      },
+      {
+        "model_code": "CIMR-RC4A0053AAA",
+        "specs": {
+          "kit": "R1KIT40053AA□AA",
+          "power": "53",
+          "motor": "55",
+          "ac": "81",
+          "dc": "109",
+          "reactor": "B1509112"
+        }
+      },
+      {
+        "model_code": "CIMR-RC4A0073AAA",
+        "specs": {
+          "kit": "R1KIT40073AA□AA",
+          "power": "73",
+          "motor": "75",
+          "ac": "110",
+          "dc": "149",
+          "reactor": "B1509113"
+        }
+      },
+      {
+        "model_code": "CIMR-RC4A0105AAA",
+        "specs": {
+          "kit": "R1KIT40105AA□AA",
+          "power": "105",
+          "motor": "110",
+          "ac": "161",
+          "dc": "217",
+          "reactor": "B1509114"
+        }
+      },
+      {
+        "model_code": "CIMR-RC4A0150AAA",
+        "specs": {
+          "kit": "R1KIT40150AA□AA",
+          "power": "150",
+          "motor": "160",
+          "ac": "237",
+          "dc": "320",
+          "reactor": "B1505002"
+        }
+      },
+      {
+        "model_code": "CIMR-RC4A0210AAA",
+        "specs": {
+          "kit": "R1KIT40210AA□AA",
+          "power": "210",
+          "motor": "220",
+          "ac": "326",
+          "dc": "440",
+          "reactor": "B1505008"
+        }
+      },
+      {
+        "model_code": "CIMR-RC4A0300AAA",
+        "specs": {
+          "kit": "R1KIT40300AA□AA",
+          "power": "300",
+          "motor": "315",
+          "ac": "466",
+          "dc": "629",
+          "reactor": "B1505011"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "IP20-Box31",
+        "category_en": "IP20 cover (optional)",
+        "category_th": "ฝาครอบ IP20 (ออปชัน)",
+        "description_en": "For current suppression reactor, kits R1KIT40003, R1KIT40005, R1KIT40007, R1KIT40010, R1KIT40014, R1KIT40017, R1KIT40020",
+        "description_th": "สำหรับรีแอคเตอร์จำกัดกระแส ชุด R1KIT40003, R1KIT40005, R1KIT40007, R1KIT40010, R1KIT40014, R1KIT40017, R1KIT40020"
+      },
+      {
+        "model_code": "IP20-Box32",
+        "category_en": "IP20 cover (optional)",
+        "category_th": "ฝาครอบ IP20 (ออปชัน)",
+        "description_en": "For current suppression reactor, kits R1KIT40028, R1KIT40035, R1KIT40043",
+        "description_th": "สำหรับรีแอคเตอร์จำกัดกระแส ชุด R1KIT40028, R1KIT40035, R1KIT40043"
+      },
+      {
+        "model_code": "IP20-Box33",
+        "category_en": "IP20 cover (optional)",
+        "category_th": "ฝาครอบ IP20 (ออปชัน)",
+        "description_en": "For current suppression reactor, kits R1KIT40053",
+        "description_th": "สำหรับรีแอคเตอร์จำกัดกระแส ชุด R1KIT40053"
+      },
+      {
+        "model_code": "IP20-Box35",
+        "category_en": "IP20 cover (optional)",
+        "category_th": "ฝาครอบ IP20 (ออปชัน)",
+        "description_en": "For current suppression reactor, kits R1KIT40073, R1KIT40105",
+        "description_th": "สำหรับรีแอคเตอร์จำกัดกระแส ชุด R1KIT40073, R1KIT40105"
+      },
+      {
+        "model_code": "IP20-Box39",
+        "category_en": "IP20 cover (optional)",
+        "category_th": "ฝาครอบ IP20 (ออปชัน)",
+        "description_en": "For current suppression reactor, kits R1KIT40150, R1KIT40210, R1KIT40300",
+        "description_th": "สำหรับรีแอคเตอร์จำกัดกระแส ชุด R1KIT40150, R1KIT40210, R1KIT40300"
+      },
+      {
+        "model_code": "AO-A3",
+        "category_en": "I/O option",
+        "category_th": "ออปชัน I/O",
+        "description_en": "Analog output card, 2 channels, -10 to +10 VDC (resolution 1/2048)",
+        "description_th": "การ์ดเอาต์พุตอนาล็อก 2 ช่อง -10 ถึง +10 VDC (ความละเอียด 1/2048)"
+      },
+      {
+        "model_code": "DO-A3",
+        "category_en": "I/O option",
+        "category_th": "ออปชัน I/O",
+        "description_en": "Digital output card: 6 photocoupler outputs (48 V, 50 mA or less), 2 relay contacts (250 VAC/30 VDC, 1 A max.)",
+        "description_th": "การ์ดเอาต์พุตดิจิทัล: photocoupler 6 จุด (48 V, ไม่เกิน 50 mA), รีเลย์ 2 จุด (250 VAC/30 VDC, สูงสุด 1 A)"
+      },
+      {
+        "model_code": "SI-C3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "CC-Link",
+        "description_th": "CC-Link"
+      },
+      {
+        "model_code": "SI-N3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "DeviceNet",
+        "description_th": "DeviceNet"
+      },
+      {
+        "model_code": "SI-ES3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "EtherCAT",
+        "description_th": "EtherCAT"
+      },
+      {
+        "model_code": "SI-EN3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "EtherNet/IP",
+        "description_th": "EtherNet/IP"
+      },
+      {
+        "model_code": "SI-EN3D",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "EtherNet/IP, dual port",
+        "description_th": "EtherNet/IP แบบ 2 พอร์ต"
+      },
+      {
+        "model_code": "SI-T3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "MECHATROLINK-II",
+        "description_th": "MECHATROLINK-II"
+      },
+      {
+        "model_code": "SI-EM3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "Modbus/TCP",
+        "description_th": "Modbus/TCP"
+      },
+      {
+        "model_code": "SI-EM3D",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "Modbus/TCP, dual port",
+        "description_th": "Modbus/TCP แบบ 2 พอร์ต"
+      },
+      {
+        "model_code": "SI-P3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "PROFIBUS-DP",
+        "description_th": "PROFIBUS-DP"
+      },
+      {
+        "model_code": "PS-A10LB",
+        "category_en": "Power supply",
+        "category_th": "แหล่งจ่ายไฟ",
+        "description_en": "24 V power supply for control circuit and option cards when main circuit power is off",
+        "description_th": "แหล่งจ่าย 24 V เลี้ยงวงจรควบคุมและการ์ดออปชันขณะตัดไฟวงจรหลัก"
+      },
+      {
+        "model_code": "PS-A10HB",
+        "category_en": "Power supply",
+        "category_th": "แหล่งจ่ายไฟ",
+        "description_en": "24 V power supply for control circuit and option cards when main circuit power is off",
+        "description_th": "แหล่งจ่าย 24 V เลี้ยงวงจรควบคุมและการ์ดออปชันขณะตัดไฟวงจรหลัก"
+      },
+      {
+        "model_code": "JVOP-181",
+        "category_en": "Copy unit",
+        "category_th": "ชุดคัดลอกพารามิเตอร์",
+        "description_en": "USB copy unit: parameter copy/backup and USB converter for PC tools",
+        "description_th": "ชุดคัดลอก/สำรองพารามิเตอร์ และตัวแปลง USB สำหรับซอฟต์แวร์บน PC"
+      },
+      {
+        "model_code": "JVOP-V11001",
+        "category_en": "Mounting frame",
+        "category_th": "เฟรมติดตั้ง",
+        "description_en": "IP65 mounting frame for the LCD operator on a cabinet wall or door",
+        "description_th": "เฟรม IP65 สำหรับติดตั้ง LCD operator ที่ผนังหรือประตูตู้"
+      },
+      {
+        "model_code": "EZZ020800B",
+        "category_en": "Mounting kit",
+        "category_th": "ชุดติดตั้ง",
+        "description_en": "Heatsink outside mounting kit, models 03P5 to 0007",
+        "description_th": "ชุดติดตั้งฮีตซิงก์นอกตู้ รุ่น 03P5 ถึง 0007"
+      },
+      {
+        "model_code": "EZZ020800C",
+        "category_en": "Mounting kit",
+        "category_th": "ชุดติดตั้ง",
+        "description_en": "Heatsink outside mounting kit, models 0010 to 0014",
+        "description_th": "ชุดติดตั้งฮีตซิงก์นอกตู้ รุ่น 0010 ถึง 0014"
+      },
+      {
+        "model_code": "EZZ020800D",
+        "category_en": "Mounting kit",
+        "category_th": "ชุดติดตั้ง",
+        "description_en": "Heatsink outside mounting kit, models 0017 to 0028",
+        "description_th": "ชุดติดตั้งฮีตซิงก์นอกตู้ รุ่น 0017 ถึง 0028"
+      },
+      {
+        "model_code": "DACT36126",
+        "category_en": "IP20/NEMA1 kit",
+        "category_th": "ชุด IP20/NEMA1",
+        "description_en": "Models 0035 to 0043",
+        "description_th": "รุ่น 0035 ถึง 0043"
+      },
+      {
+        "model_code": "DACT36186",
+        "category_en": "IP20/NEMA1 kit",
+        "category_th": "ชุด IP20/NEMA1",
+        "description_en": "Models 0053 to 0073",
+        "description_th": "รุ่น 0053 ถึง 0073"
+      },
+      {
+        "model_code": "DACT36662",
+        "category_en": "IP20/NEMA1 kit",
+        "category_th": "ชุด IP20/NEMA1",
+        "description_en": "Models 0105 to 0150",
+        "description_th": "รุ่น 0105 ถึง 0150"
+      }
+    ]
   }
 }

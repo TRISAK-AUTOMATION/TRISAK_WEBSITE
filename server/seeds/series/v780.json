@@ -316,6 +316,684 @@
   ],
   "is_new": false,
   "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Tag communications protocol",
+        "label_th": "โปรโตคอลสื่อสารกับ Tag",
+        "value": "ISO/IEC 18000-63:2013 (EPCglobal Class-1 Generation-2)"
+      },
+      {
+        "label_en": "Output power",
+        "label_th": "กำลังส่ง",
+        "value": "15 to 27 dBm (switchable in 1 dB increments)"
+      },
+      {
+        "label_en": "RSSI detection range",
+        "label_th": "ช่วงตรวจจับ RSSI",
+        "value": "Signal level: -35 to -61 dBm; noise level: -35 to -70 dBm (at end of antenna cable)"
+      },
+      {
+        "label_en": "Transmission speed, R/W to tag",
+        "label_th": "ความเร็วส่ง R/W ไป Tag",
+        "value": "40 kbps (fixed)"
+      },
+      {
+        "label_en": "Transmission speed, tag to R/W (high-speed mode)",
+        "label_th": "ความเร็วส่ง Tag ไป R/W (โหมดความเร็วสูง)",
+        "value": "80 kbps"
+      },
+      {
+        "label_en": "Communications method with RF tags",
+        "label_th": "วิธีสื่อสารกับ RF Tag",
+        "value": "Miller-modulated subcarrier"
+      },
+      {
+        "label_en": "Polarization",
+        "label_th": "โพลาไรเซชัน",
+        "value": "RHCP"
+      },
+      {
+        "label_en": "Multi-access",
+        "label_th": "อ่านหลาย Tag",
+        "value": "Up to 64 RF tags"
+      },
+      {
+        "label_en": "Dimensions",
+        "label_th": "ขนาด",
+        "value": "250 × 250 × 70 mm (D × H × W, excluding protruding parts and cables)"
+      },
+      {
+        "label_en": "Supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "24 VDC (-15% to +10%), Class 2"
+      },
+      {
+        "label_en": "Power consumption",
+        "label_th": "กำลังไฟที่ใช้",
+        "value": "10 W max."
+      },
+      {
+        "label_en": "Ethernet",
+        "label_th": "อีเทอร์เน็ต",
+        "value": "10BASE-T/100BASE-TX"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating: -10 to 55 °C; storage: -25 to 70 °C (no icing)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "Operating and storage: 25% to 85% (no condensation)"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "20 MΩ min. (at 500 VDC) between cable terminals and case"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันไฟฟ้า",
+        "value": "1,000 VAC, 50/60 Hz for 1 min between cable terminals and case"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "10 to 500 Hz, double amplitude 1.5 mm, 100 m/s², 10 sweeps in 3 axes, 11 min each"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "500 m/s², 3 times each in 6 directions (18 times)"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP54 (IEC 60529:2001)"
+      },
+      {
+        "label_en": "Materials",
+        "label_th": "วัสดุ",
+        "value": "Plastic case: PBT; metal case: die-cast aluminum (ADC12)"
+      },
+      {
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "value": "Approx. 3 kg"
+      },
+      {
+        "label_en": "Mounting",
+        "label_th": "การติดตั้ง",
+        "value": "Four M6 bolts"
+      }
+    ],
+    "columns": [
+      {
+        "key": "countries",
+        "label_en": "Applicable countries",
+        "label_th": "ประเทศที่ใช้ได้",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "host",
+        "label_en": "Host communications",
+        "label_th": "การสื่อสารกับโฮสต์",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "power",
+        "label_en": "Max. radiated power",
+        "label_th": "กำลังแผ่สูงสุด",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "channels",
+        "label_en": "Channels",
+        "label_th": "จำนวนช่อง",
+        "unit": "",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "freq",
+        "label_en": "Frequencies (channel centre)",
+        "label_th": "ความถี่ (กึ่งกลางช่อง)",
+        "unit": "MHz",
+        "tab": "",
+        "align": "left",
+        "short_label_en": "Frequencies (MHz)",
+        "short_label_th": "ความถี่ (MHz)"
+      },
+      {
+        "key": "method",
+        "label_en": "Frequency use",
+        "label_th": "วิธีใช้ความถี่",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "interval",
+        "label_en": "Channel interval",
+        "label_th": "ระยะห่างช่อง",
+        "unit": "kHz",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "speed",
+        "label_en": "Tag to R/W speed, standard mode",
+        "label_th": "ความเร็ว Tag ไป R/W โหมดมาตรฐาน",
+        "unit": "kbps",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Std. mode speed (kbps)",
+        "short_label_th": "ความเร็วโหมดปกติ (kbps)"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "V780-HMD68-ETN-JP",
+        "specs": {
+          "countries": "Japan",
+          "host": "Modbus/TCP base",
+          "power": "4 W e.i.r.p.",
+          "channels": "3",
+          "freq": "916.8 / 918.0 / 919.2",
+          "method": "License station",
+          "interval": "200",
+          "speed": "20"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-EIP-JP",
+        "specs": {
+          "countries": "Japan",
+          "host": "EtherNet/IP",
+          "power": "4 W e.i.r.p.",
+          "channels": "3",
+          "freq": "916.8 / 918.0 / 919.2",
+          "method": "License station",
+          "interval": "200",
+          "speed": "20"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-JP-S",
+        "specs": {
+          "countries": "Japan",
+          "host": "Slave (via master reader/writer)",
+          "power": "4 W e.i.r.p.",
+          "channels": "3",
+          "freq": "916.8 / 918.0 / 919.2",
+          "method": "License station",
+          "interval": "200",
+          "speed": "20"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-KR",
+        "specs": {
+          "countries": "Korea",
+          "host": "Modbus/TCP base",
+          "power": "4 W e.i.r.p.",
+          "channels": "6",
+          "freq": "917.3 / 917.9 / 918.5 / 919.1 / 919.7 / 920.3",
+          "method": "FHSS",
+          "interval": "200",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-EIP-KR",
+        "specs": {
+          "countries": "Korea",
+          "host": "EtherNet/IP",
+          "power": "4 W e.i.r.p.",
+          "channels": "6",
+          "freq": "917.3 / 917.9 / 918.5 / 919.1 / 919.7 / 920.3",
+          "method": "FHSS",
+          "interval": "200",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-KR-S",
+        "specs": {
+          "countries": "Korea",
+          "host": "Slave (via master reader/writer)",
+          "power": "4 W e.i.r.p.",
+          "channels": "6",
+          "freq": "917.3 / 917.9 / 918.5 / 919.1 / 919.7 / 920.3",
+          "method": "FHSS",
+          "interval": "200",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-CN",
+        "specs": {
+          "countries": "China",
+          "host": "Modbus/TCP base",
+          "power": "2 W e.r.p.",
+          "channels": "16",
+          "freq": "920.625–924.375",
+          "method": "FHSS",
+          "interval": "250",
+          "speed": "20"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-EIP-CN",
+        "specs": {
+          "countries": "China",
+          "host": "EtherNet/IP",
+          "power": "2 W e.r.p.",
+          "channels": "16",
+          "freq": "920.625–924.375",
+          "method": "FHSS",
+          "interval": "250",
+          "speed": "20"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-CN-S",
+        "specs": {
+          "countries": "China",
+          "host": "Slave (via master reader/writer)",
+          "power": "2 W e.r.p.",
+          "channels": "16",
+          "freq": "920.625–924.375",
+          "method": "FHSS",
+          "interval": "250",
+          "speed": "20"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-TW",
+        "specs": {
+          "countries": "Taiwan",
+          "host": "Modbus/TCP base",
+          "power": "4 W e.i.r.p. (indoor use only)",
+          "channels": "10",
+          "freq": "922.75–927.25",
+          "method": "FHSS",
+          "interval": "500",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-EIP-TW",
+        "specs": {
+          "countries": "Taiwan",
+          "host": "EtherNet/IP",
+          "power": "4 W e.i.r.p. (indoor use only)",
+          "channels": "10",
+          "freq": "922.75–927.25",
+          "method": "FHSS",
+          "interval": "500",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-TW-S",
+        "specs": {
+          "countries": "Taiwan",
+          "host": "Slave (via master reader/writer)",
+          "power": "4 W e.i.r.p. (indoor use only)",
+          "channels": "10",
+          "freq": "922.75–927.25",
+          "method": "FHSS",
+          "interval": "500",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-IN",
+        "specs": {
+          "countries": "India",
+          "host": "Modbus/TCP base",
+          "power": "2 W e.r.p.",
+          "channels": "3",
+          "freq": "865.7 / 866.3 / 866.9",
+          "method": "FHSS",
+          "interval": "200",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-EIP-IN",
+        "specs": {
+          "countries": "India",
+          "host": "EtherNet/IP",
+          "power": "2 W e.r.p.",
+          "channels": "3",
+          "freq": "865.7 / 866.3 / 866.9",
+          "method": "FHSS",
+          "interval": "200",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-IN-S",
+        "specs": {
+          "countries": "India",
+          "host": "Slave (via master reader/writer)",
+          "power": "2 W e.r.p.",
+          "channels": "3",
+          "freq": "865.7 / 866.3 / 866.9",
+          "method": "FHSS",
+          "interval": "200",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-ID",
+        "specs": {
+          "countries": "Indonesia",
+          "host": "Modbus/TCP base",
+          "power": "2 W e.r.p.",
+          "channels": "4",
+          "freq": "923.25 / 923.75 / 924.25 / 924.75",
+          "method": "FHSS",
+          "interval": "500",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-EIP-ID",
+        "specs": {
+          "countries": "Indonesia",
+          "host": "EtherNet/IP",
+          "power": "2 W e.r.p.",
+          "channels": "4",
+          "freq": "923.25 / 923.75 / 924.25 / 924.75",
+          "method": "FHSS",
+          "interval": "500",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-ID-S",
+        "specs": {
+          "countries": "Indonesia",
+          "host": "Slave (via master reader/writer)",
+          "power": "2 W e.r.p.",
+          "channels": "4",
+          "freq": "923.25 / 923.75 / 924.25 / 924.75",
+          "method": "FHSS",
+          "interval": "500",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-MY",
+        "specs": {
+          "countries": "Malaysia",
+          "host": "Modbus/TCP base",
+          "power": "2 W e.r.p.",
+          "channels": "8",
+          "freq": "919.25–922.75",
+          "method": "FHSS",
+          "interval": "500",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-EIP-MY",
+        "specs": {
+          "countries": "Malaysia",
+          "host": "EtherNet/IP",
+          "power": "2 W e.r.p.",
+          "channels": "8",
+          "freq": "919.25–922.75",
+          "method": "FHSS",
+          "interval": "500",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-MY-S",
+        "specs": {
+          "countries": "Malaysia",
+          "host": "Slave (via master reader/writer)",
+          "power": "2 W e.r.p.",
+          "channels": "8",
+          "freq": "919.25–922.75",
+          "method": "FHSS",
+          "interval": "500",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-SG",
+        "specs": {
+          "countries": "Singapore and Thailand",
+          "host": "Modbus/TCP base",
+          "power": "2 W e.r.p.",
+          "channels": "8",
+          "freq": "920.75–924.25",
+          "method": "FHSS",
+          "interval": "500",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-SG-S",
+        "specs": {
+          "countries": "Singapore and Thailand",
+          "host": "Slave (via master reader/writer)",
+          "power": "2 W e.r.p.",
+          "channels": "8",
+          "freq": "920.75–924.25",
+          "method": "FHSS",
+          "interval": "500",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-EU",
+        "specs": {
+          "countries": "Under RE directive (EU)",
+          "host": "Modbus/TCP base",
+          "power": "2 W e.r.p.",
+          "channels": "4",
+          "freq": "865.7 / 866.3 / 866.9 / 867.5",
+          "method": "FHSS",
+          "interval": "200",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-EIP-EU",
+        "specs": {
+          "countries": "Under RE directive (EU)",
+          "host": "EtherNet/IP",
+          "power": "2 W e.r.p.",
+          "channels": "4",
+          "freq": "865.7 / 866.3 / 866.9 / 867.5",
+          "method": "FHSS",
+          "interval": "200",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-EU-S",
+        "specs": {
+          "countries": "Under RE directive (EU)",
+          "host": "Slave (via master reader/writer)",
+          "power": "2 W e.r.p.",
+          "channels": "4",
+          "freq": "865.7 / 866.3 / 866.9 / 867.5",
+          "method": "FHSS",
+          "interval": "200",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-RU",
+        "specs": {
+          "countries": "Russia",
+          "host": "Modbus/TCP base",
+          "power": "2 W e.r.p.",
+          "channels": "3",
+          "freq": "866.3 / 866.9 / 867.5",
+          "method": "FHSS",
+          "interval": "200",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-EIP-RU",
+        "specs": {
+          "countries": "Russia",
+          "host": "EtherNet/IP",
+          "power": "2 W e.r.p.",
+          "channels": "3",
+          "freq": "866.3 / 866.9 / 867.5",
+          "method": "FHSS",
+          "interval": "200",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-RU-S",
+        "specs": {
+          "countries": "Russia",
+          "host": "Slave (via master reader/writer)",
+          "power": "2 W e.r.p.",
+          "channels": "3",
+          "freq": "866.3 / 866.9 / 867.5",
+          "method": "FHSS",
+          "interval": "200",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-US",
+        "specs": {
+          "countries": "United States and Canada",
+          "host": "Modbus/TCP base",
+          "power": "4 W e.i.r.p.",
+          "channels": "50",
+          "freq": "902.75–927.25",
+          "method": "FHSS",
+          "interval": "500",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-EIP-US",
+        "specs": {
+          "countries": "United States and Canada",
+          "host": "EtherNet/IP",
+          "power": "4 W e.i.r.p.",
+          "channels": "50",
+          "freq": "902.75–927.25",
+          "method": "FHSS",
+          "interval": "500",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-US-S",
+        "specs": {
+          "countries": "United States and Canada",
+          "host": "Slave (via master reader/writer)",
+          "power": "4 W e.i.r.p.",
+          "channels": "50",
+          "freq": "902.75–927.25",
+          "method": "FHSS",
+          "interval": "500",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-MX",
+        "specs": {
+          "countries": "Mexico",
+          "host": "Modbus/TCP base",
+          "power": "4 W e.i.r.p.",
+          "channels": "50",
+          "freq": "902.75–927.25",
+          "method": "FHSS",
+          "interval": "500",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-EIP-MX",
+        "specs": {
+          "countries": "Mexico",
+          "host": "EtherNet/IP",
+          "power": "4 W e.i.r.p.",
+          "channels": "50",
+          "freq": "902.75–927.25",
+          "method": "FHSS",
+          "interval": "500",
+          "speed": "31.25"
+        }
+      },
+      {
+        "model_code": "V780-HMD68-ETN-MX-S",
+        "specs": {
+          "countries": "Mexico",
+          "host": "Slave (via master reader/writer)",
+          "power": "4 W e.i.r.p.",
+          "channels": "50",
+          "freq": "902.75–927.25",
+          "method": "FHSS",
+          "interval": "500",
+          "speed": "31.25"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "V780-A-JIME-Z3BLI-10",
+        "category_en": "RF tag",
+        "category_th": "RF Tag",
+        "description_en": "UHF RF tag, 150 × 14 × 6 mm, 10 per package (made by Toppan Forms)",
+        "description_th": "RF Tag UHF 150 × 14 × 6 mm แพ็ก 10 ชิ้น (ผลิตโดย Toppan Forms)"
+      },
+      {
+        "model_code": "V780-A-TA-133-10",
+        "category_en": "Tag attachment",
+        "category_th": "ตัวยึด Tag",
+        "description_en": "RF tag attachment for metal surfaces, polycarbonate, 180 × 50 × 30 mm, 10 per package",
+        "description_th": "ตัวยึด RF Tag สำหรับผิวโลหะ โพลีคาร์บอเนต 180 × 50 × 30 mm แพ็ก 10 ชิ้น"
+      },
+      {
+        "model_code": "XS5W-T421-@ME-K",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Recommended Ethernet cable, M12 straight plug to RJ45, AWG22 2-pair, 0.5 to 10 m",
+        "description_th": "สาย Ethernet แนะนำ M12 หัวตรง–RJ45 AWG22 2 คู่ ยาว 0.5–10 m"
+      },
+      {
+        "model_code": "XS5F-D421-@80-F",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Recommended power cable, straight connector, fire-retardant robot cable, 1 to 10 m",
+        "description_th": "สายไฟเลี้ยงแนะนำ หัวตรง สายโรบอททนไฟ ยาว 1–10 m"
+      },
+      {
+        "model_code": "XS5F-D422-@80-F",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Recommended power cable, angled connector, fire-retardant robot cable, 1 to 10 m",
+        "description_th": "สายไฟเลี้ยงแนะนำ หัวงอ สายโรบอททนไฟ ยาว 1–10 m"
+      }
+    ]
+  },
   "_report": {
     "status": "partial",
     "source_files": [
@@ -414,6 +1092,42 @@
     "variants": {
       "included": "Standard reader/writers V780-HMD68-ETN-□□ (JP, KR, CN, TW, IN, ID, MY, SG, EU, RU, US, MX) and V780-HMD68-EIP-□□ (same minus SG); slave reader/writers V780-HMD68-ETN-□□-S; RF Tag V780-A-JIME-Z3BLI-10 and attachment V780-A-TA-133-10 (both made by Toppan Forms). All start with 'V780-'.",
       "other_prefixes_used_in_system": "Ethernet cables XS5W-T421-□ME-K; power cables XS5F-D421/D422-□80-F; switching hubs W4S1-03B/-05B/-05C. Not caught by 'V780-'. Prefix not changed."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "V780 Series UHF RFID System Datasheet (Q279I-E-02), p.1-7",
+        "url": "https://assets.omron.com/m/5ad31edae92bd141/original/V780-Series-UHF-RFID-System-Datasheet.pdf"
+      },
+      {
+        "label": "V780 RFID System Discontinuation Notice (EU models, April 1, 2026)",
+        "url": "https://files.omron.eu/downloads/latest/discontinuation_notice/en/20260401_v780_rfid_system_discontinuation_notice_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models V780-HMD68-EIP-EU / -ETN-EU / -ETN-EU-S",
+        "text": "Discontinued (no recommended replacement)",
+        "why": "Discontinuation notice dated April 1, 2026 covers the three EU models.",
+        "source": "V780 discontinuation notice p.1"
+      },
+      {
+        "field": "comparison.columns countries (EU)",
+        "text": "Under RE directive (EU)",
+        "why": "Datasheet cell reads \"Under RE direct\" (cut); \"(EU)\" added from the model code.",
+        "source": "V780 Series UHF RFID System Datasheet (Q279I-E-02) p.6"
+      },
+      {
+        "field": "comparison.columns host",
+        "text": "Modbus/TCP base / EtherNet/IP / Slave",
+        "why": "General spec table columns are -ETN-, -EIP-, -ETN--S; slave models communicate only via a master reader/writer (footnote *1).",
+        "source": "V780 Series UHF RFID System Datasheet (Q279I-E-02) p.3"
+      },
+      {
+        "field": "comparison.models SG",
+        "text": "No V780-HMD68-EIP-SG",
+        "why": "Singapore/Thailand table lists only -ETN-SG and -ETN-SG-S.",
+        "source": "V780 Series UHF RFID System Datasheet (Q279I-E-02) p.6"
+      }
+    ]
   }
 }

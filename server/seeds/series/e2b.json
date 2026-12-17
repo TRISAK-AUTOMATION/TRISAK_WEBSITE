@@ -1,0 +1,700 @@
+{
+  "slug": "e2b",
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Detectable object",
+        "label_th": "วัตถุที่ตรวจจับได้",
+        "value": "Ferrous metal (sensing distance decreases with non-ferrous metal)"
+      },
+      {
+        "label_en": "Differential travel",
+        "label_th": "ระยะต่างการทำงาน",
+        "value": "10% max. of sensing distance"
+      },
+      {
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "10–30 VDC (including 10% ripple (p-p))"
+      },
+      {
+        "label_en": "Current consumption",
+        "label_th": "กระแสสิ้นเปลือง",
+        "value": "10 mA max."
+      },
+      {
+        "label_en": "Output type",
+        "label_th": "ชนิดเอาต์พุต",
+        "value": "PNP open collector (-B) or NPN open collector (-C)"
+      },
+      {
+        "label_en": "Operation mode",
+        "label_th": "โหมดการทำงาน",
+        "value": "NO (-B1/-C1) or NC (-B2/-C2)"
+      },
+      {
+        "label_en": "Load current",
+        "label_th": "กระแสโหลด",
+        "value": "200 mA max. (30 VDC max.); M8 size at 60–70 °C: 100 mA max."
+      },
+      {
+        "label_en": "Residual voltage",
+        "label_th": "แรงดันตกค้าง",
+        "value": "2 V max. (load current 200 mA, cable 2 m)"
+      },
+      {
+        "label_en": "Indicator",
+        "label_th": "ไฟแสดงสถานะ",
+        "value": "Operation indicator (yellow LED)"
+      },
+      {
+        "label_en": "Protection circuits",
+        "label_th": "วงจรป้องกัน",
+        "value": "Output reverse polarity, power supply reverse polarity, surge suppressor, short-circuit protection"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating and storage: -25–70 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "Operating and storage: 35–95%"
+      },
+      {
+        "label_en": "Temperature influence",
+        "label_th": "ผลของอุณหภูมิ",
+        "value": "±10% max. of sensing distance at 23 °C within -10–55 °C; ±15% max. within -25–70 °C"
+      },
+      {
+        "label_en": "Voltage influence",
+        "label_th": "ผลของแรงดัน",
+        "value": "±1% max. of sensing distance at 24 VDC ±15%"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "50 MΩ min. (at 500 VDC)"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันไฟฟ้า",
+        "value": "1,000 VAC 50/60 Hz for 1 min"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "10–55 Hz, 1.5 mm double amplitude, 2 h each in X, Y and Z"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP67 (IEC 60529)"
+      },
+      {
+        "label_en": "Standards",
+        "label_th": "มาตรฐาน",
+        "value": "EMC (EN 60947-5-2)"
+      },
+      {
+        "label_en": "Body length",
+        "label_th": "ความยาวตัวเซนเซอร์",
+        "value": "Short (K) or long (L) body"
+      },
+      {
+        "label_en": "Connection method",
+        "label_th": "วิธีการต่อ",
+        "value": "Pre-wired PVC cable (2 m or 5 m) or connector"
+      },
+      {
+        "label_en": "Material",
+        "label_th": "วัสดุ",
+        "value": "Sensing surface: PBT; clamping nut: brass, nickel-plated; toothed washer: zinc-plated iron; cable: PVC"
+      }
+    ],
+    "columns": [
+      {
+        "key": "size",
+        "label_en": "Size",
+        "label_th": "ขนาด",
+        "unit": "",
+        "tab": "Sensing",
+        "align": "left"
+      },
+      {
+        "key": "shield",
+        "label_en": "Shielding",
+        "label_th": "ชนิดการติดตั้ง",
+        "unit": "",
+        "tab": "Sensing",
+        "align": "left"
+      },
+      {
+        "key": "dist_type",
+        "label_en": "Sensing distance type",
+        "label_th": "ชนิดระยะตรวจจับ",
+        "unit": "",
+        "tab": "Sensing",
+        "align": "left"
+      },
+      {
+        "key": "sn",
+        "label_en": "Sensing distance",
+        "label_th": "ระยะตรวจจับ",
+        "unit": "mm",
+        "tab": "Sensing",
+        "align": "right"
+      },
+      {
+        "key": "setting",
+        "label_en": "Setting distance",
+        "label_th": "ระยะตั้งใช้งาน",
+        "unit": "mm",
+        "tab": "Sensing",
+        "align": "right"
+      },
+      {
+        "key": "std_object",
+        "label_en": "Standard sensing object",
+        "label_th": "วัตถุมาตรฐาน",
+        "unit": "mm",
+        "tab": "Sensing",
+        "align": "left",
+        "short_label_en": "Std. object (mm)"
+      },
+      {
+        "key": "freq",
+        "label_en": "Response frequency",
+        "label_th": "ความถี่ตอบสนอง",
+        "unit": "Hz",
+        "tab": "Sensing",
+        "align": "right"
+      },
+      {
+        "key": "case",
+        "label_en": "Case material",
+        "label_th": "วัสดุตัวเรือน",
+        "unit": "",
+        "tab": "Mechanical",
+        "align": "left"
+      },
+      {
+        "key": "connector",
+        "label_en": "Connector",
+        "label_th": "คอนเนกเตอร์",
+        "unit": "",
+        "tab": "Mechanical",
+        "align": "left"
+      },
+      {
+        "key": "shock",
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "unit": "m/s²",
+        "tab": "Mechanical",
+        "align": "right"
+      },
+      {
+        "key": "w_ws",
+        "label_en": "Weight, pre-wired, short body",
+        "label_th": "น้ำหนัก แบบสาย ตัวสั้น",
+        "unit": "g",
+        "tab": "Mechanical",
+        "align": "right",
+        "short_label_en": "Pre-wired, short (g)"
+      },
+      {
+        "key": "w_wl",
+        "label_en": "Weight, pre-wired, long body",
+        "label_th": "น้ำหนัก แบบสาย ตัวยาว",
+        "unit": "g",
+        "tab": "Mechanical",
+        "align": "right",
+        "short_label_en": "Pre-wired, long (g)"
+      },
+      {
+        "key": "w_cs",
+        "label_en": "Weight, connector, short body",
+        "label_th": "น้ำหนัก คอนเนกเตอร์ ตัวสั้น",
+        "unit": "g",
+        "tab": "Mechanical",
+        "align": "right",
+        "short_label_en": "Connector, short (g)",
+        "short_label_th": "คอนเนกเตอร์ ตัวสั้น (g)"
+      },
+      {
+        "key": "w_cl",
+        "label_en": "Weight, connector, long body",
+        "label_th": "น้ำหนัก คอนเนกเตอร์ ตัวยาว",
+        "unit": "g",
+        "tab": "Mechanical",
+        "align": "right",
+        "short_label_en": "Connector, long (g)",
+        "short_label_th": "คอนเนกเตอร์ ตัวยาว (g)"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "E2B-S08□S01",
+        "specs": {
+          "size": "M8",
+          "shield": "Shielded",
+          "dist_type": "Single",
+          "sn": "1.5",
+          "setting": "0–1.2",
+          "std_object": "8 × 8 × 1",
+          "freq": "2,000",
+          "case": "Stainless steel",
+          "connector": "M8 3-pin",
+          "shock": "500",
+          "w_ws": "65",
+          "w_wl": "65",
+          "w_cs": "20",
+          "w_cl": "20"
+        }
+      },
+      {
+        "model_code": "E2B-S08□N02",
+        "specs": {
+          "size": "M8",
+          "shield": "Unshielded",
+          "dist_type": "Single",
+          "sn": "2",
+          "setting": "0–1.6",
+          "std_object": "8 × 8 × 1",
+          "freq": "1,000",
+          "case": "Stainless steel",
+          "connector": "M8 3-pin",
+          "shock": "500",
+          "w_ws": "65",
+          "w_wl": "65",
+          "w_cs": "20",
+          "w_cl": "20"
+        }
+      },
+      {
+        "model_code": "E2B-S08□S02",
+        "specs": {
+          "size": "M8",
+          "shield": "Shielded",
+          "dist_type": "Double",
+          "sn": "2",
+          "setting": "0–1.6",
+          "std_object": "8 × 8 × 1",
+          "freq": "1,500",
+          "case": "Stainless steel",
+          "connector": "M8 3-pin",
+          "shock": "500",
+          "w_ws": "65",
+          "w_wl": "65",
+          "w_cs": "20",
+          "w_cl": "20"
+        }
+      },
+      {
+        "model_code": "E2B-S08□N04",
+        "specs": {
+          "size": "M8",
+          "shield": "Unshielded",
+          "dist_type": "Double",
+          "sn": "4",
+          "setting": "0–3.2",
+          "std_object": "12 × 12 × 1",
+          "freq": "1,000",
+          "case": "Stainless steel",
+          "connector": "M8 3-pin",
+          "shock": "500",
+          "w_ws": "65",
+          "w_wl": "65",
+          "w_cs": "20",
+          "w_cl": "20"
+        }
+      },
+      {
+        "model_code": "E2B-M12□S02",
+        "specs": {
+          "size": "M12",
+          "shield": "Shielded",
+          "dist_type": "Single",
+          "sn": "2",
+          "setting": "0–1.6",
+          "std_object": "12 × 12 × 1",
+          "freq": "1,500",
+          "case": "Brass, nickel-plated",
+          "connector": "M12 4-pin",
+          "shock": "1,000",
+          "w_ws": "75",
+          "w_wl": "80",
+          "w_cs": "35",
+          "w_cl": "40"
+        }
+      },
+      {
+        "model_code": "E2B-M12□N05",
+        "specs": {
+          "size": "M12",
+          "shield": "Unshielded",
+          "dist_type": "Single",
+          "sn": "5",
+          "setting": "0–4",
+          "std_object": "15 × 15 × 1",
+          "freq": "800",
+          "case": "Brass, nickel-plated",
+          "connector": "M12 4-pin",
+          "shock": "1,000",
+          "w_ws": "75",
+          "w_wl": "80",
+          "w_cs": "35",
+          "w_cl": "40"
+        }
+      },
+      {
+        "model_code": "E2B-M12□S04",
+        "specs": {
+          "size": "M12",
+          "shield": "Shielded",
+          "dist_type": "Double",
+          "sn": "4",
+          "setting": "0–3.2",
+          "std_object": "12 × 12 × 1",
+          "freq": "1,000",
+          "case": "Brass, nickel-plated",
+          "connector": "M12 4-pin",
+          "shock": "1,000",
+          "w_ws": "75",
+          "w_wl": "80",
+          "w_cs": "35",
+          "w_cl": "40"
+        }
+      },
+      {
+        "model_code": "E2B-M12□N08",
+        "specs": {
+          "size": "M12",
+          "shield": "Unshielded",
+          "dist_type": "Double",
+          "sn": "8",
+          "setting": "0–6.4",
+          "std_object": "24 × 24 × 1",
+          "freq": "800",
+          "case": "Brass, nickel-plated",
+          "connector": "M12 4-pin",
+          "shock": "1,000",
+          "w_ws": "75",
+          "w_wl": "80",
+          "w_cs": "35",
+          "w_cl": "40"
+        }
+      },
+      {
+        "model_code": "E2B-M18□S05",
+        "specs": {
+          "size": "M18",
+          "shield": "Shielded",
+          "dist_type": "Single",
+          "sn": "5",
+          "setting": "0–4",
+          "std_object": "18 × 18 × 1",
+          "freq": "600",
+          "case": "Brass, nickel-plated",
+          "connector": "M12 4-pin",
+          "shock": "1,000",
+          "w_ws": "95",
+          "w_wl": "110",
+          "w_cs": "60",
+          "w_cl": "80"
+        }
+      },
+      {
+        "model_code": "E2B-M18□N10",
+        "specs": {
+          "size": "M18",
+          "shield": "Unshielded",
+          "dist_type": "Single",
+          "sn": "10",
+          "setting": "0–8",
+          "std_object": "30 × 30 × 1",
+          "freq": "400",
+          "case": "Brass, nickel-plated",
+          "connector": "M12 4-pin",
+          "shock": "1,000",
+          "w_ws": "95",
+          "w_wl": "110",
+          "w_cs": "60",
+          "w_cl": "80"
+        }
+      },
+      {
+        "model_code": "E2B-M18□S08",
+        "specs": {
+          "size": "M18",
+          "shield": "Shielded",
+          "dist_type": "Double",
+          "sn": "8",
+          "setting": "0–6.4",
+          "std_object": "24 × 24 × 1",
+          "freq": "500",
+          "case": "Brass, nickel-plated",
+          "connector": "M12 4-pin",
+          "shock": "1,000",
+          "w_ws": "95",
+          "w_wl": "110",
+          "w_cs": "60",
+          "w_cl": "80"
+        }
+      },
+      {
+        "model_code": "E2B-M18□N16",
+        "specs": {
+          "size": "M18",
+          "shield": "Unshielded",
+          "dist_type": "Double",
+          "sn": "16",
+          "setting": "0–12.8",
+          "std_object": "48 × 48 × 1",
+          "freq": "400",
+          "case": "Brass, nickel-plated",
+          "connector": "M12 4-pin",
+          "shock": "1,000",
+          "w_ws": "95",
+          "w_wl": "110",
+          "w_cs": "60",
+          "w_cl": "80"
+        }
+      },
+      {
+        "model_code": "E2B-M30□S10",
+        "specs": {
+          "size": "M30",
+          "shield": "Shielded",
+          "dist_type": "Single",
+          "sn": "10",
+          "setting": "0–8",
+          "std_object": "30 × 30 × 1",
+          "freq": "400",
+          "case": "Brass, nickel-plated",
+          "connector": "M12 4-pin",
+          "shock": "1,000",
+          "w_ws": "160",
+          "w_wl": "210",
+          "w_cs": "140",
+          "w_cl": "160"
+        }
+      },
+      {
+        "model_code": "E2B-M30□N20",
+        "specs": {
+          "size": "M30",
+          "shield": "Unshielded",
+          "dist_type": "Single",
+          "sn": "20",
+          "setting": "0–16",
+          "std_object": "60 × 60 × 1",
+          "freq": "100",
+          "case": "Brass, nickel-plated",
+          "connector": "M12 4-pin",
+          "shock": "1,000",
+          "w_ws": "160",
+          "w_wl": "210",
+          "w_cs": "140",
+          "w_cl": "160"
+        }
+      },
+      {
+        "model_code": "E2B-M30□S15",
+        "specs": {
+          "size": "M30",
+          "shield": "Shielded",
+          "dist_type": "Double",
+          "sn": "15",
+          "setting": "0–11.25",
+          "std_object": "45 × 45 × 1",
+          "freq": "250",
+          "case": "Brass, nickel-plated",
+          "connector": "M12 4-pin",
+          "shock": "1,000",
+          "w_ws": "160",
+          "w_wl": "210",
+          "w_cs": "140",
+          "w_cl": "160"
+        }
+      },
+      {
+        "model_code": "E2B-M30□N30",
+        "specs": {
+          "size": "M30",
+          "shield": "Unshielded",
+          "dist_type": "Double",
+          "sn": "30",
+          "setting": "0–22.5",
+          "std_object": "90 × 90 × 1",
+          "freq": "100",
+          "case": "Brass, nickel-plated",
+          "connector": "M12 4-pin",
+          "shock": "1,000",
+          "w_ws": "160",
+          "w_wl": "210",
+          "w_cs": "140",
+          "w_cl": "160"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "XS3F-M8PVC3S2M",
+        "category_en": "Sensor I/O connector cable",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M8 3-pin, PVC cable, straight, 2 m",
+        "description_th": "M8 3-pin, สาย PVC, หัวตรง, 2 m"
+      },
+      {
+        "model_code": "XS3F-M8PVC3S5M",
+        "category_en": "Sensor I/O connector cable",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M8 3-pin, PVC cable, straight, 5 m",
+        "description_th": "M8 3-pin, สาย PVC, หัวตรง, 5 m"
+      },
+      {
+        "model_code": "XS3F-M8PVC3A2M",
+        "category_en": "Sensor I/O connector cable",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M8 3-pin, PVC cable, right-angle, 2 m",
+        "description_th": "M8 3-pin, สาย PVC, หัวงอฉาก, 2 m"
+      },
+      {
+        "model_code": "XS3F-M8PVC3A5M",
+        "category_en": "Sensor I/O connector cable",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M8 3-pin, PVC cable, right-angle, 5 m",
+        "description_th": "M8 3-pin, สาย PVC, หัวงอฉาก, 5 m"
+      },
+      {
+        "model_code": "XS3F-M321-302-R",
+        "category_en": "Sensor I/O connector cable",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M8 3-pin, PVC robot cable, straight, 2 m",
+        "description_th": "M8 3-pin, สาย PVC แบบ Robot, หัวตรง, 2 m"
+      },
+      {
+        "model_code": "XS3F-M321-305-R",
+        "category_en": "Sensor I/O connector cable",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M8 3-pin, PVC robot cable, straight, 5 m",
+        "description_th": "M8 3-pin, สาย PVC แบบ Robot, หัวตรง, 5 m"
+      },
+      {
+        "model_code": "XS3F-M322-302-R",
+        "category_en": "Sensor I/O connector cable",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M8 3-pin, PVC robot cable, right-angle, 2 m",
+        "description_th": "M8 3-pin, สาย PVC แบบ Robot, หัวงอฉาก, 2 m"
+      },
+      {
+        "model_code": "XS3F-M322-305-R",
+        "category_en": "Sensor I/O connector cable",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M8 3-pin, PVC robot cable, right-angle, 5 m",
+        "description_th": "M8 3-pin, สาย PVC แบบ Robot, หัวงอฉาก, 5 m"
+      },
+      {
+        "model_code": "XS2F-M12PVC4S2M",
+        "category_en": "Sensor I/O connector cable",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M12 4-pin, PVC cable, straight, 2 m",
+        "description_th": "M12 4-pin, สาย PVC, หัวตรง, 2 m"
+      },
+      {
+        "model_code": "XS2F-M12PVC4S5M",
+        "category_en": "Sensor I/O connector cable",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M12 4-pin, PVC cable, straight, 5 m",
+        "description_th": "M12 4-pin, สาย PVC, หัวตรง, 5 m"
+      },
+      {
+        "model_code": "XS2F-M12PVC4A2M",
+        "category_en": "Sensor I/O connector cable",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M12 4-pin, PVC cable, right-angle, 2 m",
+        "description_th": "M12 4-pin, สาย PVC, หัวงอฉาก, 2 m"
+      },
+      {
+        "model_code": "XS2F-M12PVC4A5M",
+        "category_en": "Sensor I/O connector cable",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M12 4-pin, PVC cable, right-angle, 5 m",
+        "description_th": "M12 4-pin, สาย PVC, หัวงอฉาก, 5 m"
+      },
+      {
+        "model_code": "XS2F-D421-D80-F",
+        "category_en": "Sensor I/O connector cable",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M12 4-pin, PVC robot cable, straight, 2 m",
+        "description_th": "M12 4-pin, สาย PVC แบบ Robot, หัวตรง, 2 m"
+      },
+      {
+        "model_code": "XS2F-D421-G80-F",
+        "category_en": "Sensor I/O connector cable",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M12 4-pin, PVC robot cable, straight, 5 m",
+        "description_th": "M12 4-pin, สาย PVC แบบ Robot, หัวตรง, 5 m"
+      },
+      {
+        "model_code": "XS2F-D422-D80-F",
+        "category_en": "Sensor I/O connector cable",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M12 4-pin, PVC robot cable, right-angle, 2 m",
+        "description_th": "M12 4-pin, สาย PVC แบบ Robot, หัวงอฉาก, 2 m"
+      },
+      {
+        "model_code": "XS2F-D422-G80-F",
+        "category_en": "Sensor I/O connector cable",
+        "category_th": "สายคอนเนกเตอร์ I/O",
+        "description_en": "M12 4-pin, PVC robot cable, right-angle, 5 m",
+        "description_th": "M12 4-pin, สาย PVC แบบ Robot, หัวงอฉาก, 5 m"
+      }
+    ]
+  },
+  "_report": {
+    "comparison_sources": [
+      {
+        "label": "E2B Cylindrical Proximity Sensor datasheet (Omron Europe)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/d116_e2b_cylindrical_proximity_sensor_datasheet_en.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "comparison.models",
+        "text": "16 base models (size × shielded/unshielded × single/double distance)",
+        "why": "Catalog lists 372 models; rows collapse body length (K/L), output (B/C), NO/NC and cable/connector variants. □ = K (short) or L (long) body; suffix -WP-B1/-B2/-C1/-C2 (pre-wired) or -MC/-M1-B1... (connector).",
+        "source": "d116_e2b_cylindrical_proximity_sensor_datasheet_en.pdf p.2-3, 5"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models[].model_code",
+        "text": "E2B-S08□S01 …",
+        "why": "Family code with □ for body length (K/L); the datasheet ratings table prints it as E2B-S08@S01.",
+        "source": "d116_e2b_cylindrical_proximity_sensor_datasheet_en.pdf p.6-9"
+      },
+      {
+        "field": "comparison.common Load current",
+        "text": "M8 size at 60–70 °C: 100 mA max.",
+        "why": "From note 2 under the M8 ratings table; applies to M8 only.",
+        "source": "d116_e2b_cylindrical_proximity_sensor_datasheet_en.pdf p.6"
+      },
+      {
+        "field": "comparison.columns w_*",
+        "text": "Weight (packaged)",
+        "why": "Datasheet gives packaged weight per size and body length; pre-wired weight noted for WP cable type.",
+        "source": "d116_e2b_cylindrical_proximity_sensor_datasheet_en.pdf p.6-9"
+      },
+      {
+        "field": "_report",
+        "text": "E2B file created with comparison only",
+        "why": "No e2b.json existed; series content was inserted by e2a-e2b-insert.mjs (source there is an rs-online copy). Other fields not created.",
+        "source": "seeds/series/e2a-e2b-insert.mjs"
+      }
+    ]
+  }
+}

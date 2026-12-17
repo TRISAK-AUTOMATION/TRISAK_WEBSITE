@@ -452,6 +452,11 @@
         "field": "spec_groups grouping and labels",
         "text": "Group titles",
         "why": "Grouping chosen by editor."
+      },
+      {
+        "field": "comparison.models",
+        "text": "40 rows, model codes with □ for the output digit (0 = NPN, 5 = PNP)",
+        "why": "Catalog lists about 80 sensor codes (NPN and PNP of each); rows merged per NPN/PNP pair to stay under 60. FQ-CR1/CR2 code readers in the same catalog are a separate series and left out."
       }
     ],
     "needs_manual_download": [
@@ -467,6 +472,1281 @@
     "variants": {
       "included": "FQ2-S1/S2/S3/S4 sensors (NPN/PNP, color/monochrome -M, 760,000 px -08, 1.3 MP -13), FQ2-CH OCR sensors, Touch Finder FQ2-D30. All start with 'FQ2-'.",
       "other_prefixes_used_in_system": "FQ-CR1/FQ-CR2 code readers, FQ-SDU Sensor Data Units, FQ-WN/WD/WU/VP cables, FQ-XL/XF/XPM/XT/AC accessories, 3Z4S-LE lenses, W4S1-05D hub, HMC-SD SD cards. Not caught by 'FQ2-'. Prefix not changed."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "FQ2 Smart Camera catalog (Cat. No. Q193-E1-14)",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/q193_fq2_series_smart_camera_flyer_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models[].fov / distance",
+        "text": "e.g. narrow 7.5 × 4.7 – 13 × 8.2 mm at 38–57 mm",
+        "why": "Read from field-of-view figures 1-8 (drawings, not a table); values paired by figure position.",
+        "source": "q193_fq2_series_smart_camera_flyer_en.pdf (Cat. No. Q193-E1-14) p.20"
+      },
+      {
+        "field": "comparison.models[].weight",
+        "text": "Wide view (long and short distance): 150 g; C-mount: 160 g without base",
+        "why": "Datasheet says 'Wide View: approx. 150 g' without distinguishing long/short-distance types.",
+        "source": "q193_fq2_series_smart_camera_flyer_en.pdf (Cat. No. Q193-E1-14) p.23-26"
+      },
+      {
+        "field": "comparison.models FQ2-S3□-13 / -13M temp",
+        "text": "–",
+        "why": "Operating temperature for the C-mount column of the S1/S2/S3 table is not readable in pdftotext (S3 760k column says 0–40 °C).",
+        "source": "q193_fq2_series_smart_camera_flyer_en.pdf (Cat. No. Q193-E1-14) p.23"
+      },
+      {
+        "field": "comparison.models[].current",
+        "text": "Integrated: 2.4 A max.; C-mount: 0.3 A max.",
+        "why": "0.3 A appears in the C-mount column of the ratings table; interpreted as C-mount sensor current.",
+        "source": "q193_fq2_series_smart_camera_flyer_en.pdf (Cat. No. Q193-E1-14) p.23-24"
+      },
+      {
+        "field": "comparison.models FQ2-S1/S2 wide view (short-distance)",
+        "text": "FQ2-S1□100N, FQ2-S2□100N",
+        "why": "Ordering tables are column-scrambled; short-distance codes placed by model number pattern.",
+        "source": "q193_fq2_series_smart_camera_flyer_en.pdf (Cat. No. Q193-E1-14) p.19"
+      },
+      {
+        "field": "comparison.accessories cable families",
+        "text": "FQ-WN (Ethernet), FQ-WD (I/O), FQ-WU (data unit), FQ-VP1/VP2, XW2Z-□00S-V",
+        "why": "Cable table columns scrambled; pairing by order and system configuration diagram.",
+        "source": "q193_fq2_series_smart_camera_flyer_en.pdf (Cat. No. Q193-E1-14) p.21-22"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Output type",
+        "label_th": "ชนิดเอาต์พุต",
+        "value": "NPN: digit 0 in place of □ (e.g. FQ2-S10…); PNP: digit 5 (e.g. FQ2-S15…)"
+      },
+      {
+        "label_en": "Inspection items (inspection models)",
+        "label_th": "รายการตรวจ (รุ่นตรวจสอบ)",
+        "value": "Shape Search III, Shape Search II, Search, sensitive search, area, color data, edge position, edge pitch, edge width, labeling"
+      },
+      {
+        "label_en": "Position compensation",
+        "label_th": "การชดเชยตำแหน่ง",
+        "value": "360° model, edge position, linear correction"
+      },
+      {
+        "label_en": "Data logging (in sensor)",
+        "label_th": "การบันทึกข้อมูล (ในเซนเซอร์)",
+        "value": "1,000 measurement items, 20 images (more on SD card with Touch Finder)"
+      },
+      {
+        "label_en": "Measurement trigger",
+        "label_th": "ทริกเกอร์การวัด",
+        "value": "External trigger (single or continuous); communications trigger"
+      },
+      {
+        "label_en": "Input signals",
+        "label_th": "สัญญาณอินพุต",
+        "value": "7 signals: TRIG, IN0 to IN5"
+      },
+      {
+        "label_en": "Output signals",
+        "label_th": "สัญญาณเอาต์พุต",
+        "value": "3 signals: BUSY, OR, ERROR (reassignable)"
+      },
+      {
+        "label_en": "Ethernet",
+        "label_th": "Ethernet",
+        "value": "100BASE-TX/10BASE-T"
+      },
+      {
+        "label_en": "Communications",
+        "label_th": "การสื่อสาร",
+        "value": "Ethernet TCP/UDP no-protocol, FINS/TCP no-protocol, EtherNet/IP, PLC Link, PROFINET"
+      },
+      {
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "21.6–26.4 VDC (including ripple)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "Operating and storage: 35–85% (no condensation)"
+      },
+      {
+        "label_en": "Storage temperature",
+        "label_th": "อุณหภูมิเก็บรักษา",
+        "value": "-25–65 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "10–150 Hz, single amplitude 0.35 mm, X/Y/Z, 8 min each, 10 times"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "150 m/s², 3 times each in 6 directions"
+      },
+      {
+        "label_en": "Field of view tolerance",
+        "label_th": "ค่าคลาดเคลื่อนระยะมองเห็น",
+        "value": "±10% max. (integrated lens models)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "type",
+        "label_en": "Type",
+        "label_th": "ชนิด",
+        "unit": "",
+        "tab": "Image",
+        "align": "left"
+      },
+      {
+        "key": "optics",
+        "label_en": "Optics",
+        "label_th": "ชุดเลนส์",
+        "unit": "",
+        "tab": "Image",
+        "align": "left"
+      },
+      {
+        "key": "color",
+        "label_en": "Color/monochrome",
+        "label_th": "สี/ขาวดำ",
+        "unit": "",
+        "tab": "Image",
+        "align": "left"
+      },
+      {
+        "key": "element",
+        "label_en": "Image element",
+        "label_th": "เซนเซอร์ภาพ",
+        "unit": "",
+        "tab": "Image",
+        "align": "left"
+      },
+      {
+        "key": "pixels",
+        "label_en": "Processing resolution",
+        "label_th": "ความละเอียดประมวลผล",
+        "unit": "",
+        "tab": "Image",
+        "align": "right"
+      },
+      {
+        "key": "fov",
+        "label_en": "Field of view",
+        "label_th": "ระยะมองเห็น",
+        "unit": "mm",
+        "tab": "Image",
+        "align": "right"
+      },
+      {
+        "key": "distance",
+        "label_en": "Installation distance",
+        "label_th": "ระยะติดตั้ง",
+        "unit": "mm",
+        "tab": "Image",
+        "align": "right"
+      },
+      {
+        "key": "func",
+        "label_en": "Functions",
+        "label_th": "ฟังก์ชัน",
+        "unit": "",
+        "tab": "Functions",
+        "align": "left"
+      },
+      {
+        "key": "simul",
+        "label_en": "Simultaneous measurements",
+        "label_th": "จำนวนการวัดพร้อมกัน",
+        "unit": "",
+        "tab": "Functions",
+        "align": "right",
+        "short_label_en": "Simultaneous meas."
+      },
+      {
+        "key": "scenes",
+        "label_en": "Registered scenes",
+        "label_th": "จำนวนซีน",
+        "unit": "",
+        "tab": "Functions",
+        "align": "right"
+      },
+      {
+        "key": "io",
+        "label_en": "I/O expansion via FQ-SDU",
+        "label_th": "ขยาย I/O ผ่าน FQ-SDU",
+        "unit": "",
+        "tab": "Functions",
+        "align": "left"
+      },
+      {
+        "key": "current",
+        "label_en": "Current consumption, max.",
+        "label_th": "กระแสไฟสูงสุด",
+        "unit": "A",
+        "tab": "General",
+        "align": "right",
+        "short_label_en": "Current, max. (A)"
+      },
+      {
+        "key": "temp",
+        "label_en": "Operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "unit": "°C",
+        "tab": "General",
+        "align": "right"
+      },
+      {
+        "key": "ip",
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "unit": "",
+        "tab": "General",
+        "align": "left"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight, approx.",
+        "label_th": "น้ำหนักโดยประมาณ",
+        "unit": "g",
+        "tab": "General",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "FQ2-S1□010F",
+        "specs": {
+          "type": "Single-function",
+          "optics": "Narrow view",
+          "color": "Color",
+          "element": "1/3-inch CMOS",
+          "pixels": "752 × 480",
+          "fov": "7.5 × 4.7 – 13 × 8.2",
+          "distance": "38–57",
+          "func": "Inspection",
+          "simul": "1",
+          "scenes": "8",
+          "io": "No",
+          "current": "2.4",
+          "temp": "0–50",
+          "ip": "IP67",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-S1□050F",
+        "specs": {
+          "type": "Single-function",
+          "optics": "Standard view",
+          "color": "Color",
+          "element": "1/3-inch CMOS",
+          "pixels": "752 × 480",
+          "fov": "13 × 8.2 – 53 × 33",
+          "distance": "56–215",
+          "func": "Inspection",
+          "simul": "1",
+          "scenes": "8",
+          "io": "No",
+          "current": "2.4",
+          "temp": "0–50",
+          "ip": "IP67",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-S1□100F",
+        "specs": {
+          "type": "Single-function",
+          "optics": "Wide view (long-distance)",
+          "color": "Color",
+          "element": "1/3-inch CMOS",
+          "pixels": "752 × 480",
+          "fov": "53 × 33 – 240 × 153",
+          "distance": "220–970",
+          "func": "Inspection",
+          "simul": "1",
+          "scenes": "8",
+          "io": "No",
+          "current": "2.4",
+          "temp": "0–50",
+          "ip": "IP67",
+          "weight": "150"
+        }
+      },
+      {
+        "model_code": "FQ2-S1□100N",
+        "specs": {
+          "type": "Single-function",
+          "optics": "Wide view (short-distance)",
+          "color": "Color",
+          "element": "1/3-inch CMOS",
+          "pixels": "752 × 480",
+          "fov": "29 × 18 – 300 × 191",
+          "distance": "32–380",
+          "func": "Inspection",
+          "simul": "1",
+          "scenes": "8",
+          "io": "No",
+          "current": "2.4",
+          "temp": "0–50",
+          "ip": "IP67",
+          "weight": "150"
+        }
+      },
+      {
+        "model_code": "FQ2-S2□010F",
+        "specs": {
+          "type": "Standard",
+          "optics": "Narrow view",
+          "color": "Color",
+          "element": "1/3-inch CMOS",
+          "pixels": "752 × 480",
+          "fov": "7.5 × 4.7 – 13 × 8.2",
+          "distance": "38–57",
+          "func": "Inspection",
+          "simul": "32",
+          "scenes": "32",
+          "io": "No",
+          "current": "2.4",
+          "temp": "0–50",
+          "ip": "IP67",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-S2□050F",
+        "specs": {
+          "type": "Standard",
+          "optics": "Standard view",
+          "color": "Color",
+          "element": "1/3-inch CMOS",
+          "pixels": "752 × 480",
+          "fov": "13 × 8.2 – 53 × 33",
+          "distance": "56–215",
+          "func": "Inspection",
+          "simul": "32",
+          "scenes": "32",
+          "io": "No",
+          "current": "2.4",
+          "temp": "0–50",
+          "ip": "IP67",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-S2□100F",
+        "specs": {
+          "type": "Standard",
+          "optics": "Wide view (long-distance)",
+          "color": "Color",
+          "element": "1/3-inch CMOS",
+          "pixels": "752 × 480",
+          "fov": "53 × 33 – 240 × 153",
+          "distance": "220–970",
+          "func": "Inspection",
+          "simul": "32",
+          "scenes": "32",
+          "io": "No",
+          "current": "2.4",
+          "temp": "0–50",
+          "ip": "IP67",
+          "weight": "150"
+        }
+      },
+      {
+        "model_code": "FQ2-S2□100N",
+        "specs": {
+          "type": "Standard",
+          "optics": "Wide view (short-distance)",
+          "color": "Color",
+          "element": "1/3-inch CMOS",
+          "pixels": "752 × 480",
+          "fov": "29 × 18 – 300 × 191",
+          "distance": "32–380",
+          "func": "Inspection",
+          "simul": "32",
+          "scenes": "32",
+          "io": "No",
+          "current": "2.4",
+          "temp": "0–50",
+          "ip": "IP67",
+          "weight": "150"
+        }
+      },
+      {
+        "model_code": "FQ2-S3□010F-08",
+        "specs": {
+          "type": "High-resolution",
+          "optics": "Narrow view",
+          "color": "Color",
+          "element": "1/2-inch CMOS",
+          "pixels": "928 × 828",
+          "fov": "7.5 × 6.7 – 13 × 11.6",
+          "distance": "38–57",
+          "func": "Inspection",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-S3□050F-08",
+        "specs": {
+          "type": "High-resolution",
+          "optics": "Standard view",
+          "color": "Color",
+          "element": "1/2-inch CMOS",
+          "pixels": "928 × 828",
+          "fov": "13 × 11.6 – 53 × 47.3",
+          "distance": "56–215",
+          "func": "Inspection",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-S3□100F-08",
+        "specs": {
+          "type": "High-resolution",
+          "optics": "Wide view (long-distance)",
+          "color": "Color",
+          "element": "1/2-inch CMOS",
+          "pixels": "928 × 828",
+          "fov": "53 × 47.3 – 240 × 214",
+          "distance": "220–970",
+          "func": "Inspection",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "150"
+        }
+      },
+      {
+        "model_code": "FQ2-S3□100N-08",
+        "specs": {
+          "type": "High-resolution",
+          "optics": "Wide view (short-distance)",
+          "color": "Color",
+          "element": "1/2-inch CMOS",
+          "pixels": "928 × 828",
+          "fov": "29 × 25.9 – 300 × 268",
+          "distance": "32–380",
+          "func": "Inspection",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "150"
+        }
+      },
+      {
+        "model_code": "FQ2-S3□010F-08M",
+        "specs": {
+          "type": "High-resolution",
+          "optics": "Narrow view",
+          "color": "Monochrome",
+          "element": "1/2-inch CMOS",
+          "pixels": "928 × 828",
+          "fov": "7.5 × 6.7 – 13 × 11.6",
+          "distance": "38–57",
+          "func": "Inspection",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-S3□050F-08M",
+        "specs": {
+          "type": "High-resolution",
+          "optics": "Standard view",
+          "color": "Monochrome",
+          "element": "1/2-inch CMOS",
+          "pixels": "928 × 828",
+          "fov": "13 × 11.6 – 53 × 47.3",
+          "distance": "56–215",
+          "func": "Inspection",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-S3□100F-08M",
+        "specs": {
+          "type": "High-resolution",
+          "optics": "Wide view (long-distance)",
+          "color": "Monochrome",
+          "element": "1/2-inch CMOS",
+          "pixels": "928 × 828",
+          "fov": "53 × 47.3 – 240 × 214",
+          "distance": "220–970",
+          "func": "Inspection",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "150"
+        }
+      },
+      {
+        "model_code": "FQ2-S3□100N-08M",
+        "specs": {
+          "type": "High-resolution",
+          "optics": "Wide view (short-distance)",
+          "color": "Monochrome",
+          "element": "1/2-inch CMOS",
+          "pixels": "928 × 828",
+          "fov": "29 × 25.9 – 300 × 268",
+          "distance": "32–380",
+          "func": "Inspection",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "150"
+        }
+      },
+      {
+        "model_code": "FQ2-S3□-13",
+        "specs": {
+          "type": "High-resolution",
+          "optics": "C-mount",
+          "color": "Color",
+          "element": "1/2-inch CMOS",
+          "pixels": "1280 × 1024",
+          "fov": "–",
+          "distance": "–",
+          "func": "Inspection",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "0.3",
+          "temp": "–",
+          "ip": "IP40",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-S3□-13M",
+        "specs": {
+          "type": "High-resolution",
+          "optics": "C-mount",
+          "color": "Monochrome",
+          "element": "1/2-inch CMOS",
+          "pixels": "1280 × 1024",
+          "fov": "–",
+          "distance": "–",
+          "func": "Inspection",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "0.3",
+          "temp": "–",
+          "ip": "IP40",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-S4□010F",
+        "specs": {
+          "type": "Inspection/ID",
+          "optics": "Narrow view",
+          "color": "Color",
+          "element": "1/3-inch CMOS",
+          "pixels": "752 × 480",
+          "fov": "7.5 × 4.7 – 13 × 8.2",
+          "distance": "38–57",
+          "func": "Inspection, OCR, bar code, 2D code, 2D code (DPM)",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-S4□050F",
+        "specs": {
+          "type": "Inspection/ID",
+          "optics": "Standard view",
+          "color": "Color",
+          "element": "1/3-inch CMOS",
+          "pixels": "752 × 480",
+          "fov": "13 × 8.2 – 53 × 33",
+          "distance": "56–215",
+          "func": "Inspection, OCR, bar code, 2D code, 2D code (DPM)",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-S4□100F",
+        "specs": {
+          "type": "Inspection/ID",
+          "optics": "Wide view (long-distance)",
+          "color": "Color",
+          "element": "1/3-inch CMOS",
+          "pixels": "752 × 480",
+          "fov": "53 × 33 – 240 × 153",
+          "distance": "220–970",
+          "func": "Inspection, OCR, bar code, 2D code, 2D code (DPM)",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "150"
+        }
+      },
+      {
+        "model_code": "FQ2-S4□100N",
+        "specs": {
+          "type": "Inspection/ID",
+          "optics": "Wide view (short-distance)",
+          "color": "Color",
+          "element": "1/3-inch CMOS",
+          "pixels": "752 × 480",
+          "fov": "29 × 18 – 300 × 191",
+          "distance": "32–380",
+          "func": "Inspection, OCR, bar code, 2D code, 2D code (DPM)",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "150"
+        }
+      },
+      {
+        "model_code": "FQ2-S4□010F-M",
+        "specs": {
+          "type": "Inspection/ID",
+          "optics": "Narrow view",
+          "color": "Monochrome",
+          "element": "1/3-inch CMOS",
+          "pixels": "752 × 480",
+          "fov": "7.5 × 4.7 – 13 × 8.2",
+          "distance": "38–57",
+          "func": "Inspection, OCR, bar code, 2D code, 2D code (DPM)",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-S4□050F-M",
+        "specs": {
+          "type": "Inspection/ID",
+          "optics": "Standard view",
+          "color": "Monochrome",
+          "element": "1/3-inch CMOS",
+          "pixels": "752 × 480",
+          "fov": "13 × 8.2 – 53 × 33",
+          "distance": "56–215",
+          "func": "Inspection, OCR, bar code, 2D code, 2D code (DPM)",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-S4□100F-M",
+        "specs": {
+          "type": "Inspection/ID",
+          "optics": "Wide view (long-distance)",
+          "color": "Monochrome",
+          "element": "1/3-inch CMOS",
+          "pixels": "752 × 480",
+          "fov": "53 × 33 – 240 × 153",
+          "distance": "220–970",
+          "func": "Inspection, OCR, bar code, 2D code, 2D code (DPM)",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "150"
+        }
+      },
+      {
+        "model_code": "FQ2-S4□100N-M",
+        "specs": {
+          "type": "Inspection/ID",
+          "optics": "Wide view (short-distance)",
+          "color": "Monochrome",
+          "element": "1/3-inch CMOS",
+          "pixels": "752 × 480",
+          "fov": "29 × 18 – 300 × 191",
+          "distance": "32–380",
+          "func": "Inspection, OCR, bar code, 2D code, 2D code (DPM)",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "150"
+        }
+      },
+      {
+        "model_code": "FQ2-S4□010F-08",
+        "specs": {
+          "type": "Inspection/ID",
+          "optics": "Narrow view",
+          "color": "Color",
+          "element": "1/2-inch CMOS",
+          "pixels": "928 × 828",
+          "fov": "7.5 × 6.7 – 13 × 11.6",
+          "distance": "38–57",
+          "func": "Inspection, OCR, bar code, 2D code, 2D code (DPM)",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-S4□050F-08",
+        "specs": {
+          "type": "Inspection/ID",
+          "optics": "Standard view",
+          "color": "Color",
+          "element": "1/2-inch CMOS",
+          "pixels": "928 × 828",
+          "fov": "13 × 11.6 – 53 × 47.3",
+          "distance": "56–215",
+          "func": "Inspection, OCR, bar code, 2D code, 2D code (DPM)",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-S4□100F-08",
+        "specs": {
+          "type": "Inspection/ID",
+          "optics": "Wide view (long-distance)",
+          "color": "Color",
+          "element": "1/2-inch CMOS",
+          "pixels": "928 × 828",
+          "fov": "53 × 47.3 – 240 × 214",
+          "distance": "220–970",
+          "func": "Inspection, OCR, bar code, 2D code, 2D code (DPM)",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "150"
+        }
+      },
+      {
+        "model_code": "FQ2-S4□100N-08",
+        "specs": {
+          "type": "Inspection/ID",
+          "optics": "Wide view (short-distance)",
+          "color": "Color",
+          "element": "1/2-inch CMOS",
+          "pixels": "928 × 828",
+          "fov": "29 × 25.9 – 300 × 268",
+          "distance": "32–380",
+          "func": "Inspection, OCR, bar code, 2D code, 2D code (DPM)",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "150"
+        }
+      },
+      {
+        "model_code": "FQ2-S4□010F-08M",
+        "specs": {
+          "type": "Inspection/ID",
+          "optics": "Narrow view",
+          "color": "Monochrome",
+          "element": "1/2-inch CMOS",
+          "pixels": "928 × 828",
+          "fov": "7.5 × 6.7 – 13 × 11.6",
+          "distance": "38–57",
+          "func": "Inspection, OCR, bar code, 2D code, 2D code (DPM)",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-S4□050F-08M",
+        "specs": {
+          "type": "Inspection/ID",
+          "optics": "Standard view",
+          "color": "Monochrome",
+          "element": "1/2-inch CMOS",
+          "pixels": "928 × 828",
+          "fov": "13 × 11.6 – 53 × 47.3",
+          "distance": "56–215",
+          "func": "Inspection, OCR, bar code, 2D code, 2D code (DPM)",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-S4□100F-08M",
+        "specs": {
+          "type": "Inspection/ID",
+          "optics": "Wide view (long-distance)",
+          "color": "Monochrome",
+          "element": "1/2-inch CMOS",
+          "pixels": "928 × 828",
+          "fov": "53 × 47.3 – 240 × 214",
+          "distance": "220–970",
+          "func": "Inspection, OCR, bar code, 2D code, 2D code (DPM)",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "150"
+        }
+      },
+      {
+        "model_code": "FQ2-S4□100N-08M",
+        "specs": {
+          "type": "Inspection/ID",
+          "optics": "Wide view (short-distance)",
+          "color": "Monochrome",
+          "element": "1/2-inch CMOS",
+          "pixels": "928 × 828",
+          "fov": "29 × 25.9 – 300 × 268",
+          "distance": "32–380",
+          "func": "Inspection, OCR, bar code, 2D code, 2D code (DPM)",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "150"
+        }
+      },
+      {
+        "model_code": "FQ2-S4□-13",
+        "specs": {
+          "type": "Inspection/ID",
+          "optics": "C-mount",
+          "color": "Color",
+          "element": "1/2-inch CMOS",
+          "pixels": "1280 × 1024",
+          "fov": "–",
+          "distance": "–",
+          "func": "Inspection, OCR, bar code, 2D code, 2D code (DPM)",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "0.3",
+          "temp": "0–40",
+          "ip": "IP40",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-S4□-13M",
+        "specs": {
+          "type": "Inspection/ID",
+          "optics": "C-mount",
+          "color": "Monochrome",
+          "element": "1/2-inch CMOS",
+          "pixels": "1280 × 1024",
+          "fov": "–",
+          "distance": "–",
+          "func": "Inspection, OCR, bar code, 2D code, 2D code (DPM)",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "0.3",
+          "temp": "0–40",
+          "ip": "IP40",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-CH1□010F-M",
+        "specs": {
+          "type": "OCR",
+          "optics": "Narrow view",
+          "color": "Monochrome",
+          "element": "1/3-inch CMOS",
+          "pixels": "752 × 480",
+          "fov": "7.5 × 4.7 – 13 × 8.2",
+          "distance": "38–57",
+          "func": "OCR",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-CH1□050F-M",
+        "specs": {
+          "type": "OCR",
+          "optics": "Standard view",
+          "color": "Monochrome",
+          "element": "1/3-inch CMOS",
+          "pixels": "752 × 480",
+          "fov": "13 × 8.2 – 53 × 33",
+          "distance": "56–215",
+          "func": "OCR",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "160"
+        }
+      },
+      {
+        "model_code": "FQ2-CH1□100F-M",
+        "specs": {
+          "type": "OCR",
+          "optics": "Wide view (long-distance)",
+          "color": "Monochrome",
+          "element": "1/3-inch CMOS",
+          "pixels": "752 × 480",
+          "fov": "53 × 33 – 240 × 153",
+          "distance": "220–970",
+          "func": "OCR",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "150"
+        }
+      },
+      {
+        "model_code": "FQ2-CH1□100N-M",
+        "specs": {
+          "type": "OCR",
+          "optics": "Wide view (short-distance)",
+          "color": "Monochrome",
+          "element": "1/3-inch CMOS",
+          "pixels": "752 × 480",
+          "fov": "29 × 18 – 300 × 191",
+          "distance": "32–380",
+          "func": "OCR",
+          "simul": "32",
+          "scenes": "32",
+          "io": "Yes",
+          "current": "2.4",
+          "temp": "0–40",
+          "ip": "IP67",
+          "weight": "150"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "FQ2-D30",
+        "category_en": "Touch Finder",
+        "category_th": "Touch Finder",
+        "description_en": "Touch Finder, DC power supply",
+        "description_th": "Touch Finder ไฟ DC"
+      },
+      {
+        "model_code": "FQ-SDU10",
+        "category_en": "Sensor data unit",
+        "category_th": "หน่วยข้อมูลเซนเซอร์",
+        "description_en": "Parallel interface, NPN (FQ2-S3/S4/CH)",
+        "description_th": "อินเทอร์เฟซ Parallel, NPN (FQ2-S3/S4/CH)"
+      },
+      {
+        "model_code": "FQ-SDU15",
+        "category_en": "Sensor data unit",
+        "category_th": "หน่วยข้อมูลเซนเซอร์",
+        "description_en": "Parallel interface, PNP (FQ2-S3/S4/CH)",
+        "description_th": "อินเทอร์เฟซ Parallel, PNP (FQ2-S3/S4/CH)"
+      },
+      {
+        "model_code": "FQ-SDU20",
+        "category_en": "Sensor data unit",
+        "category_th": "หน่วยข้อมูลเซนเซอร์",
+        "description_en": "RS-232C interface, NPN (FQ2-S3/S4/CH)",
+        "description_th": "อินเทอร์เฟซ RS-232C, NPN (FQ2-S3/S4/CH)"
+      },
+      {
+        "model_code": "FQ-SDU25",
+        "category_en": "Sensor data unit",
+        "category_th": "หน่วยข้อมูลเซนเซอร์",
+        "description_en": "RS-232C interface, PNP (FQ2-S3/S4/CH)",
+        "description_th": "อินเทอร์เฟซ RS-232C, PNP (FQ2-S3/S4/CH)"
+      },
+      {
+        "model_code": "FQ-WN0□□",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "FQ Ethernet cable, robotic (sensor to Touch Finder or PC); 2, 5, 10, 20 m",
+        "description_th": "สาย Ethernet FQ แบบ robotic (เซนเซอร์–Touch Finder/PC); 2, 5, 10, 20 m"
+      },
+      {
+        "model_code": "FQ-WD0□□",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "I/O cable, robotic; 2, 5, 10, 20 m",
+        "description_th": "สาย I/O แบบ robotic; 2, 5, 10, 20 m"
+      },
+      {
+        "model_code": "FQ-WU0□□",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Sensor data unit cable, robotic; 2, 5, 10, 20 m",
+        "description_th": "สายหน่วยข้อมูลเซนเซอร์ แบบ robotic; 2, 5, 10, 20 m"
+      },
+      {
+        "model_code": "FQ-VP10□□",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Parallel cable for FQ-SDU1□; 2, 5, 10 m (2 cables for all signals)",
+        "description_th": "สาย Parallel สำหรับ FQ-SDU1□; 2, 5, 10 m (ใช้ 2 เส้นสำหรับทุกสัญญาณ)"
+      },
+      {
+        "model_code": "FQ-VP20□□",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Parallel cable for FQ-SDU2□; 2, 5, 10 m",
+        "description_th": "สาย Parallel สำหรับ FQ-SDU2□; 2, 5, 10 m"
+      },
+      {
+        "model_code": "XW2Z-□00S-V",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "RS-232C cable for FQ-SDU2□; 2 m (200), 5 m (500)",
+        "description_th": "สาย RS-232C สำหรับ FQ-SDU2□; 2 m (200), 5 m (500)"
+      },
+      {
+        "model_code": "FQ-XL",
+        "category_en": "Mounting",
+        "category_th": "อุปกรณ์ยึด",
+        "description_en": "Mounting bracket (included with integrated sensor)",
+        "description_th": "ขายึด (มาพร้อมเซนเซอร์แบบรวมเลนส์)"
+      },
+      {
+        "model_code": "FQ-XL2",
+        "category_en": "Mounting",
+        "category_th": "อุปกรณ์ยึด",
+        "description_en": "Mounting bracket for high-precision sensing",
+        "description_th": "ขายึดสำหรับงานตรวจความแม่นยำสูง"
+      },
+      {
+        "model_code": "FQ-XLC",
+        "category_en": "Mounting",
+        "category_th": "อุปกรณ์ยึด",
+        "description_en": "Mounting base for C-mount type (included with C-mount sensor)",
+        "description_th": "ฐานยึดสำหรับรุ่น C-mount (มาพร้อมเซนเซอร์ C-mount)"
+      },
+      {
+        "model_code": "FQ-XF1",
+        "category_en": "Filter",
+        "category_th": "ฟิลเตอร์",
+        "description_en": "Polarizing filter attachment",
+        "description_th": "ฟิลเตอร์โพลาไรซ์"
+      },
+      {
+        "model_code": "FQ-XF2",
+        "category_en": "Spare part",
+        "category_th": "อะไหล่",
+        "description_en": "Cover attachment (for replacement)",
+        "description_th": "ฝาครอบ (สำหรับเปลี่ยน)"
+      },
+      {
+        "model_code": "FQ-XPM",
+        "category_en": "Mounting",
+        "category_th": "อุปกรณ์ยึด",
+        "description_en": "Panel mounting adapter for Touch Finder",
+        "description_th": "อะแดปเตอร์ติดตั้ง Touch Finder บนแผง"
+      },
+      {
+        "model_code": "FQ-AC□",
+        "category_en": "Power supply",
+        "category_th": "แหล่งจ่ายไฟ",
+        "description_en": "AC adapter for Touch Finder (FQ-AC1 to AC4 by country plug)",
+        "description_th": "อะแดปเตอร์ AC สำหรับ Touch Finder (FQ-AC1 ถึง AC4 ตามปลั๊กแต่ละประเทศ)"
+      },
+      {
+        "model_code": "FQ-XT",
+        "category_en": "Touch pen",
+        "category_th": "ปากกาสัมผัส",
+        "description_en": "Touch pen for Touch Finder",
+        "description_th": "ปากกาสัมผัสสำหรับ Touch Finder"
+      },
+      {
+        "model_code": "HMC-SD291",
+        "category_en": "SD card",
+        "category_th": "การ์ด SD",
+        "description_en": "SD card, 2 GB",
+        "description_th": "การ์ด SD 2 GB"
+      },
+      {
+        "model_code": "HMC-SD492",
+        "category_en": "SD card",
+        "category_th": "การ์ด SD",
+        "description_en": "SD card, 4 GB",
+        "description_th": "การ์ด SD 4 GB"
+      },
+      {
+        "model_code": "W4S1-05D",
+        "category_en": "Switching hub",
+        "category_th": "สวิตชิงฮับ",
+        "description_en": "Industrial switching hub, 5 ports, 0.07 A",
+        "description_th": "สวิตชิงฮับอุตสาหกรรม 5 พอร์ต 0.07 A"
+      },
+      {
+        "model_code": "3Z4S-LE SV-0614H",
+        "category_en": "C-mount lens",
+        "category_th": "เลนส์ C-mount",
+        "description_en": "High-resolution, low-distortion lens, 6 mm, F1.4",
+        "description_th": "เลนส์ความละเอียดสูง ความบิดเบี้ยวต่ำ 6 mm, F1.4"
+      },
+      {
+        "model_code": "3Z4S-LE SV-0814H",
+        "category_en": "C-mount lens",
+        "category_th": "เลนส์ C-mount",
+        "description_en": "High-resolution, low-distortion lens, 8 mm, F1.4",
+        "description_th": "เลนส์ความละเอียดสูง ความบิดเบี้ยวต่ำ 8 mm, F1.4"
+      },
+      {
+        "model_code": "3Z4S-LE SV-1214H",
+        "category_en": "C-mount lens",
+        "category_th": "เลนส์ C-mount",
+        "description_en": "High-resolution, low-distortion lens, 12 mm, F1.4",
+        "description_th": "เลนส์ความละเอียดสูง ความบิดเบี้ยวต่ำ 12 mm, F1.4"
+      },
+      {
+        "model_code": "3Z4S-LE SV-1614H",
+        "category_en": "C-mount lens",
+        "category_th": "เลนส์ C-mount",
+        "description_en": "High-resolution, low-distortion lens, 16 mm, F1.4",
+        "description_th": "เลนส์ความละเอียดสูง ความบิดเบี้ยวต่ำ 16 mm, F1.4"
+      },
+      {
+        "model_code": "3Z4S-LE SV-2514H",
+        "category_en": "C-mount lens",
+        "category_th": "เลนส์ C-mount",
+        "description_en": "High-resolution, low-distortion lens, 25 mm, F1.4",
+        "description_th": "เลนส์ความละเอียดสูง ความบิดเบี้ยวต่ำ 25 mm, F1.4"
+      },
+      {
+        "model_code": "3Z4S-LE SV-3514H",
+        "category_en": "C-mount lens",
+        "category_th": "เลนส์ C-mount",
+        "description_en": "High-resolution, low-distortion lens, 35 mm, F1.4",
+        "description_th": "เลนส์ความละเอียดสูง ความบิดเบี้ยวต่ำ 35 mm, F1.4"
+      },
+      {
+        "model_code": "3Z4S-LE SV-5014H",
+        "category_en": "C-mount lens",
+        "category_th": "เลนส์ C-mount",
+        "description_en": "High-resolution, low-distortion lens, 50 mm, F1.4",
+        "description_th": "เลนส์ความละเอียดสูง ความบิดเบี้ยวต่ำ 50 mm, F1.4"
+      },
+      {
+        "model_code": "3Z4S-LE SV-7525H",
+        "category_en": "C-mount lens",
+        "category_th": "เลนส์ C-mount",
+        "description_en": "High-resolution, low-distortion lens, 75 mm, F2.5",
+        "description_th": "เลนส์ความละเอียดสูง ความบิดเบี้ยวต่ำ 75 mm, F2.5"
+      },
+      {
+        "model_code": "3Z4S-LE SV-10028H",
+        "category_en": "C-mount lens",
+        "category_th": "เลนส์ C-mount",
+        "description_en": "High-resolution, low-distortion lens, 100 mm, F2.8",
+        "description_th": "เลนส์ความละเอียดสูง ความบิดเบี้ยวต่ำ 100 mm, F2.8"
+      },
+      {
+        "model_code": "3Z4S-LE SV-EXR",
+        "category_en": "C-mount lens",
+        "category_th": "เลนส์ C-mount",
+        "description_en": "Extension tube set (40, 20, 10, 5, 2.0, 1.0, 0.5 mm)",
+        "description_th": "ชุดท่อต่อเลนส์ (40, 20, 10, 5, 2.0, 1.0, 0.5 mm)"
+      }
+    ]
   }
 }

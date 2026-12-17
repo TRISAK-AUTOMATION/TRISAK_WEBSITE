@@ -504,6 +504,569 @@
     "variants": {
       "included": "Amplifiers ZX-LDA11-N, ZX-LDA41-N; reflective heads ZX-LD40, ZX-LD100, ZX-LD300, ZX-LD40L, ZX-LD100L, ZX-LD300L, ZX-LD30V, ZX-LD30VL; through-beam heads ZX-LT001, ZX-LT005, ZX-LT010, ZX-LT030; Calculating Unit ZX-CAL2; Interface Unit ZX-SF11; Smart Monitor ZX-SW11; extension cables ZX-XC1A/XC4A/XC8A/XC9; side view attachments ZX-XF12/XF22. Older amplifiers ZX-LDA11/ZX-LDA41 (no -N) also named as applicable in head spec tables.",
       "prefix_warning": "'ZX-' also catches other ZX families: ZX-E (inductive displacement), ZX-T (contact), ZX-W and their amplifiers/accessories (family types not checked in documents). Successor-type models with 'ZX2-' are NOT caught. Prefix not changed per instructions; check overlap with any existing ZX-E/ZX-T series before applying."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "ZX-L-N User's Manual Z197-E1-04",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/z197_zx-l-n_users_manual_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models ZX-LT001..LT030",
+        "text": "detection distance, width, min. object, resolution",
+        "why": "Through-beam table (manual p.140) has merged cells. Read as: LT001 0–500 mm at ø1 mm and 500–2,000 mm at ø2.5 mm; LT005/LT010/LT030 0–500 mm. Resolution '4 µm (*3)' assumed for both LT005 and LT010. Check PDF.",
+        "source": "z197_zx-l-n_users_manual_en.pdf p.140 (PDF p.157)"
+      },
+      {
+        "field": "comparison.models ZX-LT001 res",
+        "text": "4 (0–500 mm)",
+        "why": "Datasheet gives '-' for the 500–2,000 mm range.",
+        "source": "z197_zx-l-n_users_manual_en.pdf p.140"
+      },
+      {
+        "field": "comparison.models ZX-LD30V/LD30VL",
+        "text": "no shock or dielectric values",
+        "why": "Special reflective heads page gives no shock resistance or dielectric strength; not compared.",
+        "source": "z197_zx-l-n_users_manual_en.pdf p.137"
+      },
+      {
+        "field": "comparison.models ZX-LD40 lin",
+        "text": "±0.2 (entire range)",
+        "why": "Manual prints 'Entire range' under LD40 and '32 to 48 mm' under LD40L.",
+        "source": "z197_zx-l-n_users_manual_en.pdf p.135"
+      },
+      {
+        "field": "comparison.common Light source",
+        "text": "Red semiconductor laser, 650 nm, 1 mW max.",
+        "why": "Through-beam heads: 'Visible semiconductor laser (650 nm, 1 mW max.)'; laser class differs (column).",
+        "source": "z197_zx-l-n_users_manual_en.pdf p.135, 137, 140"
+      },
+      {
+        "field": "comparison.models",
+        "text": "vibration/shock/dielectric not in comparison",
+        "why": "Not stated for every head (LD30V and LT pages omit some); left out instead of guessing.",
+        "source": "z197_zx-l-n_users_manual_en.pdf p.135-140"
+      },
+      {
+        "field": "comparison.accessories ZX-XF12/XF22",
+        "text": "Side-view attachment for through-beam sensor heads",
+        "why": "Manual shows them with ZX-LT001/LT005 dimension drawings; which head each fits not confirmed.",
+        "source": "z197_zx-l-n_users_manual_en.pdf p.138"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Applicable amplifier units",
+        "label_th": "แอมพลิฟายเออร์ที่ใช้ได้",
+        "value": "ZX-LDA11-N/41-N, ZX-LDA11/41"
+      },
+      {
+        "label_en": "Light source",
+        "label_th": "แหล่งกำเนิดแสง",
+        "value": "Red semiconductor laser, 650 nm, 1 mW max."
+      },
+      {
+        "label_en": "Operating ambient temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "0–50 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "Operating and storage: 35–85% (no condensation)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "type",
+        "label_en": "Sensing type",
+        "label_th": "ชนิดการตรวจจับ",
+        "unit": "",
+        "tab": "Optical",
+        "align": "left"
+      },
+      {
+        "key": "beam_type",
+        "label_en": "Beam",
+        "label_th": "ลำแสง",
+        "unit": "",
+        "tab": "Optical",
+        "align": "left"
+      },
+      {
+        "key": "center",
+        "label_en": "Measuring center distance",
+        "label_th": "ระยะกึ่งกลางการวัด",
+        "unit": "mm",
+        "tab": "Optical",
+        "align": "right",
+        "short_label_en": "Center distance (mm)",
+        "short_label_th": "ระยะกึ่งกลางวัด (mm)"
+      },
+      {
+        "key": "range",
+        "label_en": "Measuring range",
+        "label_th": "ช่วงการวัด",
+        "unit": "mm",
+        "tab": "Optical",
+        "align": "right"
+      },
+      {
+        "key": "dist",
+        "label_en": "Detection distance",
+        "label_th": "ระยะตรวจจับ",
+        "unit": "mm",
+        "tab": "Optical",
+        "align": "right"
+      },
+      {
+        "key": "width",
+        "label_en": "Detection width",
+        "label_th": "ความกว้างตรวจจับ",
+        "unit": "mm",
+        "tab": "Optical",
+        "align": "left"
+      },
+      {
+        "key": "beam",
+        "label_en": "Beam diameter",
+        "label_th": "ขนาดลำแสง",
+        "unit": "µm",
+        "tab": "Optical",
+        "align": "left"
+      },
+      {
+        "key": "cls",
+        "label_en": "Laser class",
+        "label_th": "คลาสเลเซอร์",
+        "unit": "",
+        "tab": "Optical",
+        "align": "left"
+      },
+      {
+        "key": "res",
+        "label_en": "Resolution",
+        "label_th": "ความละเอียด",
+        "unit": "µm",
+        "tab": "Performance",
+        "align": "right"
+      },
+      {
+        "key": "lin",
+        "label_en": "Linearity",
+        "label_th": "ความเป็นเชิงเส้น",
+        "unit": "% F.S.",
+        "tab": "Performance",
+        "align": "left"
+      },
+      {
+        "key": "tc",
+        "label_en": "Temperature characteristic",
+        "label_th": "คุณลักษณะอุณหภูมิ",
+        "unit": "% F.S./°C",
+        "tab": "Performance",
+        "align": "right",
+        "short_label_en": "Temp. char. (% F.S./°C)",
+        "short_label_th": "ผลอุณหภูมิ (% F.S./°C)"
+      },
+      {
+        "key": "minobj",
+        "label_en": "Minimum sensing object",
+        "label_th": "วัตถุเล็กสุดที่ตรวจได้",
+        "unit": "",
+        "tab": "Performance",
+        "align": "left"
+      },
+      {
+        "key": "ill",
+        "label_en": "Ambient illuminance",
+        "label_th": "ความสว่างแวดล้อม",
+        "unit": "lx",
+        "tab": "Performance",
+        "align": "right"
+      },
+      {
+        "key": "stor",
+        "label_en": "Storage temperature",
+        "label_th": "อุณหภูมิเก็บรักษา",
+        "unit": "",
+        "tab": "Mechanical",
+        "align": "left"
+      },
+      {
+        "key": "ip",
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "unit": "",
+        "tab": "Mechanical",
+        "align": "left"
+      },
+      {
+        "key": "mat",
+        "label_en": "Material",
+        "label_th": "วัสดุ",
+        "unit": "",
+        "tab": "Mechanical",
+        "align": "left"
+      },
+      {
+        "key": "w",
+        "label_en": "Weight (packed)",
+        "label_th": "น้ำหนัก (รวมบรรจุภัณฑ์)",
+        "unit": "g",
+        "tab": "Mechanical",
+        "align": "right",
+        "short_label_en": "Weight, packed (g)",
+        "short_label_th": "น้ำหนักรวมกล่อง (g)"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "ZX-LD30V",
+        "specs": {
+          "type": "Reflective",
+          "beam_type": "Spot",
+          "center": "30",
+          "range": "±2",
+          "dist": "–",
+          "width": "–",
+          "beam": "50",
+          "cls": "Class 2 (JIS)",
+          "res": "0.25",
+          "lin": "±0.2 (entire range)",
+          "tc": "±0.03",
+          "minobj": "–",
+          "ill": "3,000",
+          "stor": "-15–60 °C",
+          "ip": "IP40",
+          "mat": "Aluminum die-cast",
+          "w": "250"
+        }
+      },
+      {
+        "model_code": "ZX-LD30VL",
+        "specs": {
+          "type": "Reflective",
+          "beam_type": "Line",
+          "center": "30",
+          "range": "±2",
+          "dist": "–",
+          "width": "–",
+          "beam": "75 × 2,000",
+          "cls": "Class 2 (JIS)",
+          "res": "0.25",
+          "lin": "±0.2 (entire range)",
+          "tc": "±0.03",
+          "minobj": "–",
+          "ill": "3,000",
+          "stor": "-15–60 °C",
+          "ip": "IP40",
+          "mat": "Aluminum die-cast",
+          "w": "250"
+        }
+      },
+      {
+        "model_code": "ZX-LD40",
+        "specs": {
+          "type": "Reflective",
+          "beam_type": "Spot",
+          "center": "40",
+          "range": "±10",
+          "dist": "–",
+          "width": "–",
+          "beam": "50",
+          "cls": "Class 2 (JIS)",
+          "res": "2",
+          "lin": "±0.2 (entire range)",
+          "tc": "±0.03",
+          "minobj": "–",
+          "ill": "3,000",
+          "stor": "-15–60 °C",
+          "ip": "IP50",
+          "mat": "Case: PBT; cover: aluminum",
+          "w": "150"
+        }
+      },
+      {
+        "model_code": "ZX-LD40L",
+        "specs": {
+          "type": "Reflective",
+          "beam_type": "Line",
+          "center": "40",
+          "range": "±10",
+          "dist": "–",
+          "width": "–",
+          "beam": "75 × 2,000",
+          "cls": "Class 2 (JIS)",
+          "res": "2",
+          "lin": "±0.2 (32–48 mm)",
+          "tc": "±0.03",
+          "minobj": "–",
+          "ill": "3,000",
+          "stor": "-15–60 °C",
+          "ip": "IP50",
+          "mat": "Case: PBT; cover: aluminum",
+          "w": "150"
+        }
+      },
+      {
+        "model_code": "ZX-LD100",
+        "specs": {
+          "type": "Reflective",
+          "beam_type": "Spot",
+          "center": "100",
+          "range": "±40",
+          "dist": "–",
+          "width": "–",
+          "beam": "100",
+          "cls": "Class 2 (JIS)",
+          "res": "16",
+          "lin": "±0.2 (80–120 mm)",
+          "tc": "±0.03",
+          "minobj": "–",
+          "ill": "3,000",
+          "stor": "-15–60 °C",
+          "ip": "IP50",
+          "mat": "Case: PBT; cover: aluminum",
+          "w": "150"
+        }
+      },
+      {
+        "model_code": "ZX-LD100L",
+        "specs": {
+          "type": "Reflective",
+          "beam_type": "Line",
+          "center": "100",
+          "range": "±40",
+          "dist": "–",
+          "width": "–",
+          "beam": "150 × 2,000",
+          "cls": "Class 2 (JIS)",
+          "res": "16",
+          "lin": "±0.2 (80–120 mm)",
+          "tc": "±0.03",
+          "minobj": "–",
+          "ill": "3,000",
+          "stor": "-15–60 °C",
+          "ip": "IP50",
+          "mat": "Case: PBT; cover: aluminum",
+          "w": "150"
+        }
+      },
+      {
+        "model_code": "ZX-LD300",
+        "specs": {
+          "type": "Reflective",
+          "beam_type": "Spot",
+          "center": "300",
+          "range": "±200",
+          "dist": "–",
+          "width": "–",
+          "beam": "300",
+          "cls": "Class 2 (JIS)",
+          "res": "300",
+          "lin": "±2 (200–400 mm)",
+          "tc": "±0.1",
+          "minobj": "–",
+          "ill": "3,000",
+          "stor": "-15–60 °C",
+          "ip": "IP50",
+          "mat": "Case: PBT; cover: aluminum",
+          "w": "150"
+        }
+      },
+      {
+        "model_code": "ZX-LD300L",
+        "specs": {
+          "type": "Reflective",
+          "beam_type": "Line",
+          "center": "300",
+          "range": "±200",
+          "dist": "–",
+          "width": "–",
+          "beam": "450 × 2,000",
+          "cls": "Class 2 (JIS)",
+          "res": "300",
+          "lin": "±2 (200–400 mm)",
+          "tc": "±0.1",
+          "minobj": "–",
+          "ill": "3,000",
+          "stor": "-15–60 °C",
+          "ip": "IP50",
+          "mat": "Case: PBT; cover: aluminum",
+          "w": "150"
+        }
+      },
+      {
+        "model_code": "ZX-LT001",
+        "specs": {
+          "type": "Through-beam",
+          "beam_type": "–",
+          "center": "–",
+          "range": "–",
+          "dist": "0–500 (ø1 mm), 500–2,000 (ø2.5 mm)",
+          "width": "ø1 / ø2.5",
+          "beam": "–",
+          "cls": "Class 1 (JIS)",
+          "res": "4 (0–500 mm)",
+          "lin": "–",
+          "tc": "0.2 max.",
+          "minobj": "ø8 µm (0–500 mm), ø8–ø50 µm (500–2,000 mm), opaque",
+          "ill": "10,000",
+          "stor": "-25–70 °C",
+          "ip": "IP40",
+          "mat": "Case: polyetherimide; cover: polycarbonate; front filter: glass",
+          "w": "220"
+        }
+      },
+      {
+        "model_code": "ZX-LT005",
+        "specs": {
+          "type": "Through-beam",
+          "beam_type": "–",
+          "center": "–",
+          "range": "–",
+          "dist": "0–500",
+          "width": "5",
+          "beam": "–",
+          "cls": "Class 1 (JIS)",
+          "res": "4",
+          "lin": "–",
+          "tc": "0.2 max.",
+          "minobj": "ø0.05 mm opaque",
+          "ill": "10,000",
+          "stor": "-25–70 °C",
+          "ip": "IP40",
+          "mat": "Case: polyetherimide; cover: polycarbonate; front filter: glass",
+          "w": "220"
+        }
+      },
+      {
+        "model_code": "ZX-LT010",
+        "specs": {
+          "type": "Through-beam",
+          "beam_type": "–",
+          "center": "–",
+          "range": "–",
+          "dist": "0–500",
+          "width": "10",
+          "beam": "–",
+          "cls": "Class 1 (JIS)",
+          "res": "4",
+          "lin": "–",
+          "tc": "0.2 max.",
+          "minobj": "ø0.1 mm opaque",
+          "ill": "10,000",
+          "stor": "-25–70 °C",
+          "ip": "IP40",
+          "mat": "Case: polyetherimide; cover: polycarbonate; front filter: glass",
+          "w": "220"
+        }
+      },
+      {
+        "model_code": "ZX-LT030",
+        "specs": {
+          "type": "Through-beam",
+          "beam_type": "–",
+          "center": "–",
+          "range": "–",
+          "dist": "0–500",
+          "width": "30",
+          "beam": "–",
+          "cls": "Class 1 (JIS)",
+          "res": "12",
+          "lin": "–",
+          "tc": "0.3 max.",
+          "minobj": "ø0.3 mm opaque",
+          "ill": "10,000",
+          "stor": "-25–70 °C",
+          "ip": "IP40",
+          "mat": "Case and cover: zinc die-cast; front cover: glass",
+          "w": "450"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "ZX-LDA11-N",
+        "category_en": "Amplifier unit",
+        "category_th": "แอมพลิฟายเออร์",
+        "description_en": "NPN output",
+        "description_th": "เอาต์พุต NPN"
+      },
+      {
+        "model_code": "ZX-LDA41-N",
+        "category_en": "Amplifier unit",
+        "category_th": "แอมพลิฟายเออร์",
+        "description_en": "PNP output",
+        "description_th": "เอาต์พุต PNP"
+      },
+      {
+        "model_code": "ZX-CAL2",
+        "category_en": "Calculating unit",
+        "category_th": "หน่วยคำนวณ",
+        "description_en": "Connects amplifier units for calculations (A+B, A-B)",
+        "description_th": "ต่อแอมพลิฟายเออร์หลายตัวเพื่อคำนวณ (A+B, A-B)"
+      },
+      {
+        "model_code": "ZX-SF11",
+        "category_en": "Interface unit",
+        "category_th": "หน่วยอินเทอร์เฟซ",
+        "description_en": "Communication with a PC (Smart Monitor)",
+        "description_th": "สื่อสารกับคอมพิวเตอร์ (Smart Monitor)"
+      },
+      {
+        "model_code": "ZX-SW11",
+        "category_en": "Setup software",
+        "category_th": "ซอฟต์แวร์ตั้งค่า",
+        "description_en": "Smart Monitor software for PC",
+        "description_th": "ซอฟต์แวร์ Smart Monitor สำหรับ PC"
+      },
+      {
+        "model_code": "ZX-XC1A",
+        "category_en": "Extension cable",
+        "category_th": "สายต่อขยาย",
+        "description_en": "Sensor head extension cable, 1 m",
+        "description_th": "สายต่อขยายหัวเซนเซอร์ 1 m"
+      },
+      {
+        "model_code": "ZX-XC4A",
+        "category_en": "Extension cable",
+        "category_th": "สายต่อขยาย",
+        "description_en": "Sensor head extension cable, 4 m",
+        "description_th": "สายต่อขยายหัวเซนเซอร์ 4 m"
+      },
+      {
+        "model_code": "ZX-XC8A",
+        "category_en": "Extension cable",
+        "category_th": "สายต่อขยาย",
+        "description_en": "Sensor head extension cable, 8 m",
+        "description_th": "สายต่อขยายหัวเซนเซอร์ 8 m"
+      },
+      {
+        "model_code": "ZX-XC9",
+        "category_en": "Extension cable",
+        "category_th": "สายต่อขยาย",
+        "description_en": "Sensor head extension cable, 9 m",
+        "description_th": "สายต่อขยายหัวเซนเซอร์ 9 m"
+      },
+      {
+        "model_code": "ZX-XF12",
+        "category_en": "Side-view attachment",
+        "category_th": "อุปกรณ์มองด้านข้าง",
+        "description_en": "Side-view attachment for through-beam sensor heads",
+        "description_th": "อุปกรณ์เปลี่ยนทิศลำแสงด้านข้าง สำหรับหัวแบบลำแสงผ่าน"
+      },
+      {
+        "model_code": "ZX-XF22",
+        "category_en": "Side-view attachment",
+        "category_th": "อุปกรณ์มองด้านข้าง",
+        "description_en": "Side-view attachment for through-beam sensor heads",
+        "description_th": "อุปกรณ์เปลี่ยนทิศลำแสงด้านข้าง สำหรับหัวแบบลำแสงผ่าน"
+      }
+    ]
   }
 }

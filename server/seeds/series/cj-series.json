@@ -1,0 +1,6 @@
+{
+  "slug": "cj-series",
+  "_report": {
+    "comparison_skip": "No cj-series.json and no cj-series row in series-data.sql. _format-example-cj-series.json (DB id 10) describes CJ2M only, so a comparison would duplicate cj2m-series; copy cj2m-series.comparison if this row is kept."
+  }
+}

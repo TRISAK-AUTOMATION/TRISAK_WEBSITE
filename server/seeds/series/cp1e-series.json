@@ -149,9 +149,24 @@
   "_report": {
     "status": "partial",
     "source_files": [
-      { "file": "cp1e_brochure_en.pdf", "revision": "CD_EN_01 (undated, mentions 'CP1E-NA model available early 2010')", "url": "https://files.omron.eu/downloads/latest/brochure/en/cp1e_brochure_en.pdf", "pages_used": "all (4-page spread): Economical, Easy, Efficient, ordering tables" },
-      { "file": "w480_cp1e_cpu_unit_software_users_manual_en.pdf", "revision": "W480-E1-07, November 2014", "url": "https://files.omron.eu/downloads/latest/manual/en/w480_cp1e_cpu_unit_software_users_manual_en.pdf", "pages_used": "1-2 to 1-7, 6-1-2 (I/O allocation table), 8-1 (built-in functions), 14-5-4 (Serial PLC Links), Revision History" },
-      { "file": "p082_cp1_series_brochure_en.pdf", "revision": "P082-E1-10 (0425)", "url": "https://files.omron.eu/downloads/latest/brochure/en/p082_cp1_series_brochure_en.pdf", "pages_used": "overview tables (only to check whether CP1E is still listed; no values used)" }
+      {
+        "file": "cp1e_brochure_en.pdf",
+        "revision": "CD_EN_01 (undated, mentions 'CP1E-NA model available early 2010')",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/cp1e_brochure_en.pdf",
+        "pages_used": "all (4-page spread): Economical, Easy, Efficient, ordering tables"
+      },
+      {
+        "file": "w480_cp1e_cpu_unit_software_users_manual_en.pdf",
+        "revision": "W480-E1-07, November 2014",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/w480_cp1e_cpu_unit_software_users_manual_en.pdf",
+        "pages_used": "1-2 to 1-7, 6-1-2 (I/O allocation table), 8-1 (built-in functions), 14-5-4 (Serial PLC Links), Revision History"
+      },
+      {
+        "file": "p082_cp1_series_brochure_en.pdf",
+        "revision": "P082-E1-10 (0425)",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/p082_cp1_series_brochure_en.pdf",
+        "pages_used": "overview tables (only to check whether CP1E is still listed; no values used)"
+      }
     ],
     "empty_fields": [
       "highlights[].image",
@@ -161,30 +176,105 @@
       "ES/NS(1)-type model ordering list (brochure only lists original E/N/NA models)"
     ],
     "inferred": [
-      { "field": "tagline / tagline_th", "text": "Economic compact PLC for small and compact machines.", "why": "Built from brochure title 'The economic machine controller' and text 'automating small and compact machines'." },
-      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from W480 1-1-1 Overview of Features table and brochure." },
-      { "field": "key_specs '10 to 60 points'", "text": "10 to 60 points", "why": "Range derived by editor from W480 1-1-1 I/O points row (E10 ... N60/ES60)." },
-      { "field": "key_specs / spec_groups 'Max. Expansion Units 3'", "text": "3 units", "why": "W480: 3 Units maximum for CPU Units with 30/40/60 I/O points and NA20; not possible for 10/14/20 (except NA20). Key spec shows the max only." },
-      { "field": "spec_groups 'Output types', 'Power supply'", "text": "Relay / transistor sinking / sourcing; 100 to 240 VAC or 24 VDC", "why": "Read from brochure ordering tables (E-type listed with AC only in brochure; W480 1-3 lineup shows AC and DC for E/ES)." },
-      { "field": "spec_groups 'Timers / Counters 256 each'", "text": "256 each", "why": "From brochure (E-type and N-type boxes); not cross-checked against W479/P061." },
-      { "field": "spec_groups 'High-speed counters' / 'Serial ports'", "text": "Table values", "why": "W480 8-1 table columns are interleaved in text extraction; pairing of values to E(S) vs N/NA(S) read from column order and confirmed with brochure (N: 100 kHz × 2 + 10 kHz × 4; E: 10 kHz × 6)." },
-      { "field": "spec_groups 'Built-in analog I/O'", "text": "NA-type: 2 analog inputs, 1 analog output", "why": "From brochure ordering note '12 Digital + 2 Analog / 8 Digital + 1 Analog' for NA20 models." },
-      { "field": "spec_groups 'Option Board' list", "text": "CP1W-CIF01/CIF11/CIF12/CIF41/ADB21/DAB21V/MAB221", "why": "Combined from W480 1-3 table and brochure option-board list." },
-      { "field": "spec_groups symbols lost in PDF text extraction", "text": "×", "why": "pdftotext dropped × symbols; restored by editor." },
-      { "field": "spec_groups grouping and labels", "text": "Group titles", "why": "Grouping chosen by editor." },
-      { "field": "applications_en / application_items", "text": "Three application items", "why": "Taken from brochure text 'automating small and compact machines ... stand-alone machines or modules within a larger machine'." },
-      { "field": "catalog_url", "text": "CP1E brochure (files.omron.eu)", "why": "Official datasheet P061 could not be downloaded (403); brochure used instead. Replace with P061 once downloaded manually." }
+      {
+        "field": "tagline / tagline_th",
+        "text": "Economic compact PLC for small and compact machines.",
+        "why": "Built from brochure title 'The economic machine controller' and text 'automating small and compact machines'."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from W480 1-1-1 Overview of Features table and brochure."
+      },
+      {
+        "field": "key_specs '10 to 60 points'",
+        "text": "10 to 60 points",
+        "why": "Range derived by editor from W480 1-1-1 I/O points row (E10 ... N60/ES60)."
+      },
+      {
+        "field": "key_specs / spec_groups 'Max. Expansion Units 3'",
+        "text": "3 units",
+        "why": "W480: 3 Units maximum for CPU Units with 30/40/60 I/O points and NA20; not possible for 10/14/20 (except NA20). Key spec shows the max only."
+      },
+      {
+        "field": "spec_groups 'Output types', 'Power supply'",
+        "text": "Relay / transistor sinking / sourcing; 100 to 240 VAC or 24 VDC",
+        "why": "Read from brochure ordering tables (E-type listed with AC only in brochure; W480 1-3 lineup shows AC and DC for E/ES)."
+      },
+      {
+        "field": "spec_groups 'Timers / Counters 256 each'",
+        "text": "256 each",
+        "why": "From brochure (E-type and N-type boxes); not cross-checked against W479/P061."
+      },
+      {
+        "field": "spec_groups 'High-speed counters' / 'Serial ports'",
+        "text": "Table values",
+        "why": "W480 8-1 table columns are interleaved in text extraction; pairing of values to E(S) vs N/NA(S) read from column order and confirmed with brochure (N: 100 kHz × 2 + 10 kHz × 4; E: 10 kHz × 6)."
+      },
+      {
+        "field": "spec_groups 'Built-in analog I/O'",
+        "text": "NA-type: 2 analog inputs, 1 analog output",
+        "why": "From brochure ordering note '12 Digital + 2 Analog / 8 Digital + 1 Analog' for NA20 models."
+      },
+      {
+        "field": "spec_groups 'Option Board' list",
+        "text": "CP1W-CIF01/CIF11/CIF12/CIF41/ADB21/DAB21V/MAB221",
+        "why": "Combined from W480 1-3 table and brochure option-board list."
+      },
+      {
+        "field": "spec_groups symbols lost in PDF text extraction",
+        "text": "×",
+        "why": "pdftotext dropped × symbols; restored by editor."
+      },
+      {
+        "field": "spec_groups grouping and labels",
+        "text": "Group titles",
+        "why": "Grouping chosen by editor."
+      },
+      {
+        "field": "applications_en / application_items",
+        "text": "Three application items",
+        "why": "Taken from brochure text 'automating small and compact machines ... stand-alone machines or modules within a larger machine'."
+      },
+      {
+        "field": "catalog_url",
+        "text": "CP1E brochure (files.omron.eu)",
+        "why": "Official datasheet P061 could not be downloaded (403); brochure used instead. Replace with P061 once downloaded manually."
+      }
     ],
     "needs_manual_download": [
-      { "file": "cp1e_p061-e1_17_6_csm2118.pdf (CP1E datasheet P061, 403 for scripts)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/cp1e_p061-e1_17_6_csm2118.pdf" },
-      { "file": "w479_cp1e_cpu_unit_hardware_users_manual_en.pdf (CP1E Hardware User's Manual W479, 12.4 MB > 10 MB)", "url": "https://files.omron.eu/downloads/latest/manual/en/w479_cp1e_cpu_unit_hardware_users_manual_en.pdf" },
-      { "file": "ia.omron.com CP1E specification / lineup pages (403 for scripts)", "url": "https://www.ia.omron.com/products/family/2064/specification.html" },
-      { "file": "industrial.omron.eu CP1E product page (404)", "url": "https://industrial.omron.eu/en/products/cp1e" }
+      {
+        "file": "cp1e_p061-e1_17_6_csm2118.pdf (CP1E datasheet P061, 403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/cp1e_p061-e1_17_6_csm2118.pdf"
+      },
+      {
+        "file": "w479_cp1e_cpu_unit_hardware_users_manual_en.pdf (CP1E Hardware User's Manual W479, 12.4 MB > 10 MB)",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/w479_cp1e_cpu_unit_hardware_users_manual_en.pdf"
+      },
+      {
+        "file": "ia.omron.com CP1E specification / lineup pages (403 for scripts)",
+        "url": "https://www.ia.omron.com/products/family/2064/specification.html"
+      },
+      {
+        "file": "industrial.omron.eu CP1E product page (404)",
+        "url": "https://industrial.omron.eu/en/products/cp1e"
+      }
     ],
     "variants": {
       "included": "Brochure ordering tables: CP1E-E20DR-A, CP1E-E30DR-A, CP1E-E40DR-A, CP1E-N20DR-A, CP1E-N20DT-A, CP1E-N20DT1-A, CP1E-N20DR-D, CP1E-N20DT-D, CP1E-N20DT1-D, CP1E-N30DR-A/DT-A/DT1-A/DR-D/DT-D/DT1-D, CP1E-N40DR-A/DT-A/DT1-A/DR-D/DT-D/DT1-D, CP1E-NA20DR-A, CP1E-NA20DT-D, CP1E-NA20DT1-D. W480 also covers E10/14, N14/60, ES-type (E14/20/30/40/60S) and NS(1)-type (N30/40/60S/S1) CPU Units. All start with 'CP1E-'.",
       "excluded": "CP1W-/CPM1A- expansion units, option boards and CP1W-BAT01 have other prefixes and are not matched.",
       "discontinued": "No discontinuation notice found in the documents read. Note: CP1E is not listed in the current CP1 Series brochure P082-E1-10 (04/2025, lists CP2E/CP1L/CP1H only) and the industrial.omron.eu CP1E page returns 404. A search snippet of fa.omron.co.jp P061 mentions original (non-S) E/N types as no longer available to order, but this was not verified (PDF 403). Not marked discontinued; check P061."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "CP1E PLC brochure (CD_EN_01)",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/cp1e_brochure_en.pdf"
+      },
+      {
+        "label": "CP1E CPU Unit Software User's Manual (W480-E1-07)",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/w480_cp1e_cpu_unit_software_users_manual_en.pdf"
+      }
+    ],
+    "comparison_skip": "Per-model values (E/ES/N/NS/NS1/NA CPU Units by I/O points, power supply and output type) are only in the CP1E datasheet P061 (403 for scripts) and Hardware User's Manual W479 (12.4 MB > 10 MB), both already in needs_manual_download. The CP1E brochure (2009) lists only 6 early models, and W480 gives type-level values only."
   }
 }

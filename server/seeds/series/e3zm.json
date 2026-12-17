@@ -104,129 +104,1247 @@
       "title_en": "E3ZM through-beam / retro-reflective / diffuse-reflective",
       "title_th": "E3ZM แบบ Through-beam / Retro-reflective / Diffuse-reflective",
       "rows": [
-        { "value": "15 m (E3ZM-T61/T66/T81/T86); 0.8 m with built-in slits (E3ZM-T63/T68/T83/T88)", "label_en": "Sensing distance, through-beam", "label_th": "ระยะตรวจจับ แบบ Through-beam" },
-        { "value": "4 m [100 mm] (E39-R1S), 3 m [100 mm] (E39-R1)", "label_en": "Sensing distance, retro-reflective with MSR (E3ZM-R□)", "label_th": "ระยะตรวจจับ แบบ Retro-reflective พร้อม MSR (E3ZM-R□)" },
-        { "value": "1 m (white paper 300 × 300 mm)", "label_en": "Sensing distance, diffuse-reflective (E3ZM-D□)", "label_th": "ระยะตรวจจับ แบบ Diffuse-reflective (E3ZM-D□)" },
-        { "value": "Infrared LED (870 nm) / Red LED (660 nm) / Infrared LED (860 nm)", "label_en": "Light source (through-beam / retro-reflective / diffuse)", "label_th": "แหล่งกำเนิดแสง (Through-beam / Retro-reflective / Diffuse)" },
-        { "value": "Operate or reset: 1 ms max.", "label_en": "Response time", "label_th": "เวลาตอบสนอง" },
-        { "value": "10 to 30 VDC, including 10% ripple (p-p)", "label_en": "Power supply voltage", "label_th": "แรงดันไฟเลี้ยง" },
-        { "value": "Emitter, Receiver: 20 mA max. each; 25 mA max. (retro-reflective, diffuse)", "label_en": "Current consumption", "label_th": "กระแสที่ใช้" },
-        { "value": "NPN/PNP open collector, 30 VDC max., 100 mA max. (residual voltage 2 V max.), Light-ON/Dark-ON selectable", "label_en": "Control output", "label_th": "เอาต์พุตควบคุม" },
-        { "value": "IEC IP67, DIN 40050-9 IP69K", "label_en": "Degree of protection", "label_th": "ระดับการป้องกัน" },
-        { "value": "Operating: -25 to 55 °C, Storage: -40 to 70 °C", "label_en": "Ambient temperature", "label_th": "อุณหภูมิแวดล้อม" },
-        { "value": "Pre-wired cable (2 m), M8 4-pin connector", "label_en": "Connection method", "label_th": "การเชื่อมต่อ" },
-        { "value": "SUS316L", "label_en": "Case material", "label_th": "วัสดุตัวเรือน" }
+        {
+          "value": "15 m (E3ZM-T61/T66/T81/T86); 0.8 m with built-in slits (E3ZM-T63/T68/T83/T88)",
+          "label_en": "Sensing distance, through-beam",
+          "label_th": "ระยะตรวจจับ แบบ Through-beam"
+        },
+        {
+          "value": "4 m [100 mm] (E39-R1S), 3 m [100 mm] (E39-R1)",
+          "label_en": "Sensing distance, retro-reflective with MSR (E3ZM-R□)",
+          "label_th": "ระยะตรวจจับ แบบ Retro-reflective พร้อม MSR (E3ZM-R□)"
+        },
+        {
+          "value": "1 m (white paper 300 × 300 mm)",
+          "label_en": "Sensing distance, diffuse-reflective (E3ZM-D□)",
+          "label_th": "ระยะตรวจจับ แบบ Diffuse-reflective (E3ZM-D□)"
+        },
+        {
+          "value": "Infrared LED (870 nm) / Red LED (660 nm) / Infrared LED (860 nm)",
+          "label_en": "Light source (through-beam / retro-reflective / diffuse)",
+          "label_th": "แหล่งกำเนิดแสง (Through-beam / Retro-reflective / Diffuse)"
+        },
+        {
+          "value": "Operate or reset: 1 ms max.",
+          "label_en": "Response time",
+          "label_th": "เวลาตอบสนอง"
+        },
+        {
+          "value": "10 to 30 VDC, including 10% ripple (p-p)",
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "Emitter, Receiver: 20 mA max. each; 25 mA max. (retro-reflective, diffuse)",
+          "label_en": "Current consumption",
+          "label_th": "กระแสที่ใช้"
+        },
+        {
+          "value": "NPN/PNP open collector, 30 VDC max., 100 mA max. (residual voltage 2 V max.), Light-ON/Dark-ON selectable",
+          "label_en": "Control output",
+          "label_th": "เอาต์พุตควบคุม"
+        },
+        {
+          "value": "IEC IP67, DIN 40050-9 IP69K",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "Operating: -25 to 55 °C, Storage: -40 to 70 °C",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "Pre-wired cable (2 m), M8 4-pin connector",
+          "label_en": "Connection method",
+          "label_th": "การเชื่อมต่อ"
+        },
+        {
+          "value": "SUS316L",
+          "label_en": "Case material",
+          "label_th": "วัสดุตัวเรือน"
+        }
       ]
     },
     {
       "title_en": "E3ZM BGS reflective (E3ZM-LS□H)",
       "title_th": "E3ZM แบบ BGS reflective (E3ZM-LS□H)",
       "rows": [
-        { "value": "10 to 100 mm (LS61H/LS66H/LS81H/LS86H), 10 to 150 mm (LS62H/LS67H/LS82H/LS87H), 10 to 200 mm (LS64H/LS69H/LS84H/LS89H); white paper 100 × 100 mm", "label_en": "Sensing distance", "label_th": "ระยะตรวจจับ" },
-        { "value": "4 mm dia. at 100 mm / 12 mm dia. at 150 mm / 18 mm dia. at 200 mm", "label_en": "Spot diameter (typical)", "label_th": "ขนาดจุดแสง (ค่าทั่วไป)" },
-        { "value": "Red LED (650 nm) / Red LED (660 nm)", "label_en": "Light source", "label_th": "แหล่งกำเนิดแสง" },
-        { "value": "Operate or reset: 1 ms max.", "label_en": "Response time", "label_th": "เวลาตอบสนอง" },
-        { "value": "25 mA max.", "label_en": "Current consumption", "label_th": "กระแสที่ใช้" },
-        { "value": "IEC IP67, DIN 40050-9 IP69K", "label_en": "Degree of protection", "label_th": "ระดับการป้องกัน" },
-        { "value": "Operating: -25 to 55 °C, Storage: -40 to 70 °C", "label_en": "Ambient temperature", "label_th": "อุณหภูมิแวดล้อม" }
+        {
+          "value": "10 to 100 mm (LS61H/LS66H/LS81H/LS86H), 10 to 150 mm (LS62H/LS67H/LS82H/LS87H), 10 to 200 mm (LS64H/LS69H/LS84H/LS89H); white paper 100 × 100 mm",
+          "label_en": "Sensing distance",
+          "label_th": "ระยะตรวจจับ"
+        },
+        {
+          "value": "4 mm dia. at 100 mm / 12 mm dia. at 150 mm / 18 mm dia. at 200 mm",
+          "label_en": "Spot diameter (typical)",
+          "label_th": "ขนาดจุดแสง (ค่าทั่วไป)"
+        },
+        {
+          "value": "Red LED (650 nm) / Red LED (660 nm)",
+          "label_en": "Light source",
+          "label_th": "แหล่งกำเนิดแสง"
+        },
+        {
+          "value": "Operate or reset: 1 ms max.",
+          "label_en": "Response time",
+          "label_th": "เวลาตอบสนอง"
+        },
+        {
+          "value": "25 mA max.",
+          "label_en": "Current consumption",
+          "label_th": "กระแสที่ใช้"
+        },
+        {
+          "value": "IEC IP67, DIN 40050-9 IP69K",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "Operating: -25 to 55 °C, Storage: -40 to 70 °C",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        }
       ]
     },
     {
       "title_en": "E3ZM-C oil-resistant",
       "title_th": "E3ZM-C ทนน้ำมัน",
       "rows": [
-        { "value": "15 m (E3ZM-CT61/CT81), 20 m (E3ZM-CT62B/CT82B)", "label_en": "Sensing distance, through-beam", "label_th": "ระยะตรวจจับ แบบ Through-beam" },
-        { "value": "4 m [100 mm] (E39-R1S), 3 m [100 mm] (E39-R1)", "label_en": "Sensing distance, retro-reflective with MSR (E3ZM-CR□)", "label_th": "ระยะตรวจจับ แบบ Retro-reflective พร้อม MSR (E3ZM-CR□)" },
-        { "value": "1 m (white paper 300 × 300 mm)", "label_en": "Sensing distance, diffuse-reflective (E3ZM-CD□)", "label_th": "ระยะตรวจจับ แบบ Diffuse-reflective (E3ZM-CD□)" },
-        { "value": "10 to 100 mm (CL61H/CL81H), 10 to 150 mm (CL62H/CL82H), 10 to 200 mm (CL64H/CL84H)", "label_en": "Sensing distance, BGS (E3ZM-CL□H)", "label_th": "ระยะตรวจจับ แบบ BGS (E3ZM-CL□H)" },
-        { "value": "Infrared LED (870 nm), Orange LED (615 nm, CT□2B), Red LED (660 nm, CR□)", "label_en": "Light source", "label_th": "แหล่งกำเนิดแสง" },
-        { "value": "1 ms max.; 2 ms max. (E3ZM-CT□2B)", "label_en": "Response time", "label_th": "เวลาตอบสนอง" },
-        { "value": "10 to 30 VDC, including 10% ripple (p-p)", "label_en": "Power supply voltage", "label_th": "แรงดันไฟเลี้ยง" },
-        { "value": "IEC IP67 (oil resistance to OMRON in-house standard), DIN 40050-9 IP69K", "label_en": "Degree of protection", "label_th": "ระดับการป้องกัน" },
-        { "value": "Operating: -25 to 55 °C, Storage: -40 to 70 °C", "label_en": "Ambient temperature", "label_th": "อุณหภูมิแวดล้อม" },
-        { "value": "Pre-wired (2 m); -M1TJ: M12 twist-and-click pre-wired connector (0.3 m)", "label_en": "Connection method", "label_th": "การเชื่อมต่อ" },
-        { "value": "SUS316L housing, oil-resistant vinyl chloride cable", "label_en": "Materials", "label_th": "วัสดุ" }
+        {
+          "value": "15 m (E3ZM-CT61/CT81), 20 m (E3ZM-CT62B/CT82B)",
+          "label_en": "Sensing distance, through-beam",
+          "label_th": "ระยะตรวจจับ แบบ Through-beam"
+        },
+        {
+          "value": "4 m [100 mm] (E39-R1S), 3 m [100 mm] (E39-R1)",
+          "label_en": "Sensing distance, retro-reflective with MSR (E3ZM-CR□)",
+          "label_th": "ระยะตรวจจับ แบบ Retro-reflective พร้อม MSR (E3ZM-CR□)"
+        },
+        {
+          "value": "1 m (white paper 300 × 300 mm)",
+          "label_en": "Sensing distance, diffuse-reflective (E3ZM-CD□)",
+          "label_th": "ระยะตรวจจับ แบบ Diffuse-reflective (E3ZM-CD□)"
+        },
+        {
+          "value": "10 to 100 mm (CL61H/CL81H), 10 to 150 mm (CL62H/CL82H), 10 to 200 mm (CL64H/CL84H)",
+          "label_en": "Sensing distance, BGS (E3ZM-CL□H)",
+          "label_th": "ระยะตรวจจับ แบบ BGS (E3ZM-CL□H)"
+        },
+        {
+          "value": "Infrared LED (870 nm), Orange LED (615 nm, CT□2B), Red LED (660 nm, CR□)",
+          "label_en": "Light source",
+          "label_th": "แหล่งกำเนิดแสง"
+        },
+        {
+          "value": "1 ms max.; 2 ms max. (E3ZM-CT□2B)",
+          "label_en": "Response time",
+          "label_th": "เวลาตอบสนอง"
+        },
+        {
+          "value": "10 to 30 VDC, including 10% ripple (p-p)",
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "IEC IP67 (oil resistance to OMRON in-house standard), DIN 40050-9 IP69K",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "Operating: -25 to 55 °C, Storage: -40 to 70 °C",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "Pre-wired (2 m); -M1TJ: M12 twist-and-click pre-wired connector (0.3 m)",
+          "label_en": "Connection method",
+          "label_th": "การเชื่อมต่อ"
+        },
+        {
+          "value": "SUS316L housing, oil-resistant vinyl chloride cable",
+          "label_en": "Materials",
+          "label_th": "วัสดุ"
+        }
       ]
     },
     {
       "title_en": "E3ZM-B PET bottle detection",
       "title_th": "E3ZM-B ตรวจจับขวด PET",
       "rows": [
-        { "value": "Retro-reflective with P-opaquing and MSR functions", "label_en": "Sensing method", "label_th": "วิธีตรวจจับ" },
-        { "value": "100 to 500 mm (using E39-RP1)", "label_en": "Sensing distance", "label_th": "ระยะตรวจจับ" },
-        { "value": "500-ml transparent round PET bottle (65 mm dia.)", "label_en": "Standard sensing object", "label_th": "วัตถุตรวจจับมาตรฐาน" },
-        { "value": "Red LED (650 nm)", "label_en": "Light source", "label_th": "แหล่งกำเนิดแสง" },
-        { "value": "Operate or reset: 1 ms max.", "label_en": "Response time", "label_th": "เวลาตอบสนอง" },
-        { "value": "Teaching (E3ZM-B□1/B□6), one-turn adjuster (E3ZM-B□T)", "label_en": "Sensitivity adjustment", "label_th": "การปรับความไว" },
-        { "value": "10 to 30 VDC, including 10% ripple (p-p)", "label_en": "Power supply voltage", "label_th": "แรงดันไฟเลี้ยง" },
-        { "value": "Operating: -40 to 60 °C (teaching type, with E39-RP1), -25 to 55 °C (E3ZM-B□T); Storage: -40 to 70 °C", "label_en": "Ambient temperature", "label_th": "อุณหภูมิแวดล้อม" },
-        { "value": "IEC IP67, DIN 40050-9 IP69K", "label_en": "Degree of protection", "label_th": "ระดับการป้องกัน" },
-        { "value": "Pre-wired cable (2 m) or M8 4-pin connector; -C models include E39-RP1 reflector", "label_en": "Connection / accessories", "label_th": "การเชื่อมต่อ / อุปกรณ์เสริม" }
+        {
+          "value": "Retro-reflective with P-opaquing and MSR functions",
+          "label_en": "Sensing method",
+          "label_th": "วิธีตรวจจับ"
+        },
+        {
+          "value": "100 to 500 mm (using E39-RP1)",
+          "label_en": "Sensing distance",
+          "label_th": "ระยะตรวจจับ"
+        },
+        {
+          "value": "500-ml transparent round PET bottle (65 mm dia.)",
+          "label_en": "Standard sensing object",
+          "label_th": "วัตถุตรวจจับมาตรฐาน"
+        },
+        {
+          "value": "Red LED (650 nm)",
+          "label_en": "Light source",
+          "label_th": "แหล่งกำเนิดแสง"
+        },
+        {
+          "value": "Operate or reset: 1 ms max.",
+          "label_en": "Response time",
+          "label_th": "เวลาตอบสนอง"
+        },
+        {
+          "value": "Teaching (E3ZM-B□1/B□6), one-turn adjuster (E3ZM-B□T)",
+          "label_en": "Sensitivity adjustment",
+          "label_th": "การปรับความไว"
+        },
+        {
+          "value": "10 to 30 VDC, including 10% ripple (p-p)",
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "Operating: -40 to 60 °C (teaching type, with E39-RP1), -25 to 55 °C (E3ZM-B□T); Storage: -40 to 70 °C",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "IEC IP67, DIN 40050-9 IP69K",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "Pre-wired cable (2 m) or M8 4-pin connector; -C models include E39-RP1 reflector",
+          "label_en": "Connection / accessories",
+          "label_th": "การเชื่อมต่อ / อุปกรณ์เสริม"
+        }
       ]
     },
     {
       "title_en": "E3ZM-V color mark sensor",
       "title_th": "E3ZM-V เซนเซอร์มาร์คสี",
       "rows": [
-        { "value": "Diffuse reflective (mark detection)", "label_en": "Sensing method", "label_th": "วิธีตรวจจับ" },
-        { "value": "12 ± 2 mm", "label_en": "Sensing distance", "label_th": "ระยะตรวจจับ" },
-        { "value": "2 mm dia. max.", "label_en": "Spot diameter", "label_th": "ขนาดจุดแสง" },
-        { "value": "White LED (450 to 700 nm)", "label_en": "Light source", "label_th": "แหล่งกำเนิดแสง" },
-        { "value": "Operate or reset: 50 µs max.", "label_en": "Response time", "label_th": "เวลาตอบสนอง" },
-        { "value": "Teaching method (2-point or automatic)", "label_en": "Sensitivity adjustment", "label_th": "การปรับความไว" },
-        { "value": "10 to 30 VDC, including 10% ripple (p-p)", "label_en": "Power supply voltage", "label_th": "แรงดันไฟเลี้ยง" },
-        { "value": "Operating: -40 to 60 °C, Storage: -40 to 70 °C", "label_en": "Ambient temperature", "label_th": "อุณหภูมิแวดล้อม" },
-        { "value": "IEC 60529 IP67, DIN 40050-9 IP69K", "label_en": "Degree of protection", "label_th": "ระดับการป้องกัน" },
-        { "value": "Pre-wired cable (2 m) or M8 4-pin connector", "label_en": "Connection method", "label_th": "การเชื่อมต่อ" }
+        {
+          "value": "Diffuse reflective (mark detection)",
+          "label_en": "Sensing method",
+          "label_th": "วิธีตรวจจับ"
+        },
+        {
+          "value": "12 ± 2 mm",
+          "label_en": "Sensing distance",
+          "label_th": "ระยะตรวจจับ"
+        },
+        {
+          "value": "2 mm dia. max.",
+          "label_en": "Spot diameter",
+          "label_th": "ขนาดจุดแสง"
+        },
+        {
+          "value": "White LED (450 to 700 nm)",
+          "label_en": "Light source",
+          "label_th": "แหล่งกำเนิดแสง"
+        },
+        {
+          "value": "Operate or reset: 50 µs max.",
+          "label_en": "Response time",
+          "label_th": "เวลาตอบสนอง"
+        },
+        {
+          "value": "Teaching method (2-point or automatic)",
+          "label_en": "Sensitivity adjustment",
+          "label_th": "การปรับความไว"
+        },
+        {
+          "value": "10 to 30 VDC, including 10% ripple (p-p)",
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง"
+        },
+        {
+          "value": "Operating: -40 to 60 °C, Storage: -40 to 70 °C",
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม"
+        },
+        {
+          "value": "IEC 60529 IP67, DIN 40050-9 IP69K",
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "Pre-wired cable (2 m) or M8 4-pin connector",
+          "label_en": "Connection method",
+          "label_th": "การเชื่อมต่อ"
+        }
       ]
     }
   ],
   "applications_en": "Food processing and beverage filling\nAutomotive and machine tool industries\nPlastic (PET) bottle detection\nColor mark detection in packaging",
   "applications_th": "การแปรรูปอาหารและการบรรจุเครื่องดื่ม\nอุตสาหกรรมยานยนต์และเครื่องมือกล\nการตรวจจับขวดพลาสติก (PET)\nการตรวจจับมาร์คสีในงานบรรจุภัณฑ์",
   "application_items": [
-    { "image": "", "title_en": "Food processing and beverage filling", "title_th": "การแปรรูปอาหารและการบรรจุเครื่องดื่ม" },
-    { "image": "", "title_en": "Automotive and machine tool industries", "title_th": "อุตสาหกรรมยานยนต์และเครื่องมือกล" },
-    { "image": "", "title_en": "Plastic (PET) bottle detection", "title_th": "การตรวจจับขวดพลาสติก (PET)" },
-    { "image": "", "title_en": "Color mark detection in packaging", "title_th": "การตรวจจับมาร์คสีในงานบรรจุภัณฑ์" }
+    {
+      "image": "",
+      "title_en": "Food processing and beverage filling",
+      "title_th": "การแปรรูปอาหารและการบรรจุเครื่องดื่ม"
+    },
+    {
+      "image": "",
+      "title_en": "Automotive and machine tool industries",
+      "title_th": "อุตสาหกรรมยานยนต์และเครื่องมือกล"
+    },
+    {
+      "image": "",
+      "title_en": "Plastic (PET) bottle detection",
+      "title_th": "การตรวจจับขวดพลาสติก (PET)"
+    },
+    {
+      "image": "",
+      "title_en": "Color mark detection in packaging",
+      "title_th": "การตรวจจับมาร์คสีในงานบรรจุภัณฑ์"
+    }
   ],
   "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/e369_e3zm_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf",
   "model_prefixes": "E3ZM-",
   "sources": [
-    { "label": "e369_e3zm_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf (Cat. No. E369-E2-01-X)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/e369_e3zm_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf" },
-    { "label": "e3zm-c_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf (CSM_E3ZM-C_DS_E_5_1)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/e3zm-c_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf" },
-    { "label": "e385_e3zm-b_series_datasheet_en.pdf (CSM_E3ZM-B_DS_E_4_10, 2025.12)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/e385_e3zm-b_series_datasheet_en.pdf" },
-    { "label": "e389_e3zm-v_series_datasheet_en.pdf (Cat. No. E389-E1-03, CSM_6_3)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/e389_e3zm-v_series_datasheet_en.pdf" }
+    {
+      "label": "e369_e3zm_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf (Cat. No. E369-E2-01-X)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/e369_e3zm_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf"
+    },
+    {
+      "label": "e3zm-c_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf (CSM_E3ZM-C_DS_E_5_1)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/e3zm-c_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf"
+    },
+    {
+      "label": "e385_e3zm-b_series_datasheet_en.pdf (CSM_E3ZM-B_DS_E_4_10, 2025.12)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/e385_e3zm-b_series_datasheet_en.pdf"
+    },
+    {
+      "label": "e389_e3zm-v_series_datasheet_en.pdf (Cat. No. E389-E1-03, CSM_6_3)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/e389_e3zm-v_series_datasheet_en.pdf"
+    }
   ],
   "is_new": false,
   "is_legacy": false,
   "_report": {
     "status": "partial",
     "source_files": [
-      { "file": "e369_e3zm_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf", "revision": "Cat. No. E369-E2-01-X", "url": "https://files.omron.eu/downloads/latest/datasheet/en/e369_e3zm_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf", "pages_used": "A-1 to A-5" },
-      { "file": "e3zm-c_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf", "revision": "CSM_E3ZM-C_DS_E_5_1", "url": "https://files.omron.eu/downloads/latest/datasheet/en/e3zm-c_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf", "pages_used": "1-6" },
-      { "file": "e385_e3zm-b_series_datasheet_en.pdf", "revision": "CSM_E3ZM-B_DS_E_4_10 (2025.12)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/e385_e3zm-b_series_datasheet_en.pdf", "pages_used": "1-5" },
-      { "file": "e389_e3zm-v_series_datasheet_en.pdf", "revision": "Cat. No. E389-E1-03 (CSM_6_3)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/e389_e3zm-v_series_datasheet_en.pdf", "pages_used": "1-6" }
+      {
+        "file": "e369_e3zm_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf",
+        "revision": "Cat. No. E369-E2-01-X",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/e369_e3zm_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf",
+        "pages_used": "A-1 to A-5"
+      },
+      {
+        "file": "e3zm-c_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf",
+        "revision": "CSM_E3ZM-C_DS_E_5_1",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/e3zm-c_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf",
+        "pages_used": "1-6"
+      },
+      {
+        "file": "e385_e3zm-b_series_datasheet_en.pdf",
+        "revision": "CSM_E3ZM-B_DS_E_4_10 (2025.12)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/e385_e3zm-b_series_datasheet_en.pdf",
+        "pages_used": "1-5"
+      },
+      {
+        "file": "e389_e3zm-v_series_datasheet_en.pdf",
+        "revision": "Cat. No. E389-E1-03 (CSM_6_3)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/e389_e3zm-v_series_datasheet_en.pdf",
+        "pages_used": "1-6"
+      }
     ],
     "empty_fields": [
       "highlights[].image",
       "application_items[].image"
     ],
     "inferred": [
-      { "field": "description / description_th", "text": "Summary of the E3ZM family and its sub-families", "why": "Composed from facts in the four datasheets (housing, IP rating, Ecolab certification, sensing methods, sub-family purposes); not a single quoted sentence." },
-      { "field": "highlights[*].body_en", "text": "All highlight bodies", "why": "Condensed paraphrases of datasheet feature sections; figures copied verbatim." },
-      { "field": "key_specs[2]", "text": "20 m as max. sensing distance", "why": "Max across the family taken from E3ZM-C ratings (E3ZM-CT□2B); not stated as a family maximum." },
-      { "field": "applications_en / application_items", "text": "Food processing and beverage filling; Automotive and machine tool industries; Plastic (PET) bottle detection; Color mark detection in packaging", "why": "Derived from E3ZM-C 'Application Precaution' and title, E3ZM-B 'Applications: Detecting Plastic Bottles', and E3ZM-V 'Food and Packaging Industries'; wording shortened." },
-      { "field": "spec_groups", "text": "Rows merged per sub-family (e.g. current consumption, light source variants)", "why": "Multi-column datasheet tables combined into single values; per-model detail condensed." },
-      { "field": "spec_groups[0] light source", "text": "Through-beam IR 870 nm / retro red 660 nm / diffuse IR 860 nm", "why": "Column alignment in E369 table assumed: 870 nm for through-beam, 660 nm for retro-reflective, 860 nm for diffuse." }
+      {
+        "field": "description / description_th",
+        "text": "Summary of the E3ZM family and its sub-families",
+        "why": "Composed from facts in the four datasheets (housing, IP rating, Ecolab certification, sensing methods, sub-family purposes); not a single quoted sentence."
+      },
+      {
+        "field": "highlights[*].body_en",
+        "text": "All highlight bodies",
+        "why": "Condensed paraphrases of datasheet feature sections; figures copied verbatim."
+      },
+      {
+        "field": "key_specs[2]",
+        "text": "20 m as max. sensing distance",
+        "why": "Max across the family taken from E3ZM-C ratings (E3ZM-CT□2B); not stated as a family maximum."
+      },
+      {
+        "field": "applications_en / application_items",
+        "text": "Food processing and beverage filling; Automotive and machine tool industries; Plastic (PET) bottle detection; Color mark detection in packaging",
+        "why": "Derived from E3ZM-C 'Application Precaution' and title, E3ZM-B 'Applications: Detecting Plastic Bottles', and E3ZM-V 'Food and Packaging Industries'; wording shortened."
+      },
+      {
+        "field": "spec_groups",
+        "text": "Rows merged per sub-family (e.g. current consumption, light source variants)",
+        "why": "Multi-column datasheet tables combined into single values; per-model detail condensed."
+      },
+      {
+        "field": "spec_groups[0] light source",
+        "text": "Through-beam IR 870 nm / retro red 660 nm / diffuse IR 860 nm",
+        "why": "Column alignment in E369 table assumed: 870 nm for through-beam, 660 nm for retro-reflective, 860 nm for diffuse."
+      }
     ],
     "needs_manual_download": [
-      { "file": "e3zm_ds_e_6_1_csm2159.pdf (CSM_E3ZM_DS_E_6_1, newer revision of main E3ZM datasheet; 403)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/e3zm_ds_e_6_1_csm2159.pdf" },
-      { "file": "e3zm-c_ds_e_5_1_csm2161.pdf (403; same revision already used via files.omron.eu)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/e3zm-c_ds_e_5_1_csm2161.pdf" },
-      { "file": "e3zm-v_e389-e1_6_3_csm2113.pdf (403)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/e3zm-v_e389-e1_6_3_csm2113.pdf" }
+      {
+        "file": "e3zm_ds_e_6_1_csm2159.pdf (CSM_E3ZM_DS_E_6_1, newer revision of main E3ZM datasheet; 403)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/e3zm_ds_e_6_1_csm2159.pdf"
+      },
+      {
+        "file": "e3zm-c_ds_e_5_1_csm2161.pdf (403; same revision already used via files.omron.eu)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/e3zm-c_ds_e_5_1_csm2161.pdf"
+      },
+      {
+        "file": "e3zm-v_e389-e1_6_3_csm2113.pdf (403)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/e3zm-v_e389-e1_6_3_csm2113.pdf"
+      }
     ],
     "models_not_covered": [
       "E3ZM-CT63",
       "E3ZM-CT86"
+    ],
+    "comparison_sources": [
+      {
+        "label": "E3ZM datasheet, Cat. No. E369-E2-01-X",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/e369_e3zm_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf"
+      },
+      {
+        "label": "E3ZM-C datasheet, CSM_E3ZM-C_DS_E_5_1",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/e3zm-c_photoelectric_sensor,_compact,_stainless_steel_datasheet_en.pdf"
+      },
+      {
+        "label": "E3ZM-B datasheet, CSM_E3ZM-B_DS_E_4_10",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/e385_e3zm-b_series_datasheet_en.pdf"
+      },
+      {
+        "label": "E3ZM-V datasheet, Cat. No. E389-E1-03",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/e389_e3zm-v_series_datasheet_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models (E3ZM-T61/T63 current)",
+        "text": "40",
+        "why": "Datasheet states 'Emitter, Receiver: 20 mA max. each'; written as total 40 (E3ZM-C states 40 mA total the same way).",
+        "source": "E369 E3ZM datasheet p.A-3"
+      },
+      {
+        "field": "comparison.models (E3ZM-B61 current)",
+        "text": "15",
+        "why": "Datasheet gives 450 mW max. (current at 30 V supply: 15 mA max.).",
+        "source": "E3ZM-B datasheet, Ratings"
+      },
+      {
+        "field": "comparison.models (E3ZM-V61 current)",
+        "text": "25",
+        "why": "Datasheet gives 750 mW max. (current at 30 V supply: 25 mA max.).",
+        "source": "E3ZM-V datasheet, Ratings"
+      },
+      {
+        "field": "comparison.models (E3ZM-V61 response)",
+        "text": "0.05",
+        "why": "Datasheet 'Operate or reset: 50 s max.' – µ dropped by pdftotext, read as 50 µs = 0.05 ms. Check PDF.",
+        "source": "E3ZM-V datasheet, Ratings"
+      },
+      {
+        "field": "comparison.models (E3ZM-LS62H/LS64H, CL62H/CL64H light)",
+        "text": "Red LED (660 nm)",
+        "why": "Light source text spans the 150 mm and 200 mm columns; LS61H/CL61H is 650 nm.",
+        "source": "E3ZM and E3ZM-C datasheets, BGS ratings"
+      },
+      {
+        "field": "comparison.models (BGS sensitivity adjustment)",
+        "text": "–",
+        "why": "Ratings show '---' for BGS models (fixed distance).",
+        "source": "E369 E3ZM datasheet, BGS ratings"
+      },
+      {
+        "field": "comparison.models (retro-reflective distance)",
+        "text": "R61/CR61 4,000; B61 100–500",
+        "why": "R61/CR61 rated with E39-R1S (3 m with E39-R1, min. 100 mm); B61 rated with E39-RP1.",
+        "source": "E369 / E3ZM-C / E3ZM-B datasheets"
+      },
+      {
+        "field": "comparison.models (E3ZM-B61 vs B61T)",
+        "text": "B61 teaching, B61T one-turn adjuster",
+        "why": "Also differ in ambient temperature: B61 -40 to 60 °C, B61T -25 to 55 °C (not a column). -C suffix models (with special reflector) collapsed into the base row.",
+        "source": "E3ZM-B datasheet, Ratings"
+      },
+      {
+        "field": "comparison.models (E3ZM-V61 distance)",
+        "text": "12±2",
+        "why": "± garbled in pdftotext; read from context.",
+        "source": "E3ZM-V datasheet, Ordering/Ratings"
+      },
+      {
+        "field": "comparison.common (Degree of protection, Housing)",
+        "text": "IEC IP67, DIN 40050-9 IP69K; SUS316L",
+        "why": "E3ZM-V ratings table not checked line by line for these items; taken from its feature text (IP69K, SUS316L housing).",
+        "source": "E3ZM-V datasheet p.1"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "10 to 30 VDC, including 10% ripple (p-p)"
+      },
+      {
+        "label_en": "Control output",
+        "label_th": "เอาต์พุตควบคุม",
+        "value": "Open collector, load power supply 30 VDC max., load current 100 mA max. (residual voltage 2 V max.)"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IEC IP67, DIN 40050-9 IP69K"
+      },
+      {
+        "label_en": "Housing material",
+        "label_th": "วัสดุตัวเรือน",
+        "value": "SUS316L"
+      },
+      {
+        "label_en": "Connection method",
+        "label_th": "การเชื่อมต่อ",
+        "value": "Pre-wired cable (2 m / 5 m), M8 connector or M12 pre-wired connector (depends on model)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "method",
+        "label_en": "Sensing method",
+        "label_th": "วิธีตรวจจับ",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "output",
+        "label_en": "Output",
+        "label_th": "เอาต์พุต",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "distance",
+        "label_en": "Sensing distance",
+        "label_th": "ระยะตรวจจับ",
+        "unit": "mm",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "light",
+        "label_en": "Light source",
+        "label_th": "แหล่งกำเนิดแสง",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "current",
+        "label_en": "Current consumption",
+        "label_th": "กระแสไฟที่ใช้",
+        "unit": "mA",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "response",
+        "label_en": "Response time",
+        "label_th": "เวลาตอบสนอง",
+        "unit": "ms",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "adjust",
+        "label_en": "Sensitivity adjustment",
+        "label_th": "การปรับความไว",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "E3ZM-T61",
+        "base_model": "E3ZM-T61",
+        "specs": {
+          "output": "NPN",
+          "method": "Through-beam",
+          "distance": "15,000",
+          "light": "Infrared LED (870 nm)",
+          "current": "40",
+          "response": "1",
+          "adjust": "One-turn adjuster"
+        }
+      },
+      {
+        "model_code": "E3ZM-T81",
+        "base_model": "E3ZM-T61",
+        "specs": {
+          "output": "PNP",
+          "method": "Through-beam",
+          "distance": "15,000",
+          "light": "Infrared LED (870 nm)",
+          "current": "40",
+          "response": "1",
+          "adjust": "One-turn adjuster"
+        }
+      },
+      {
+        "model_code": "E3ZM-T63",
+        "base_model": "E3ZM-T63",
+        "specs": {
+          "output": "NPN",
+          "method": "Through-beam (built-in slits)",
+          "distance": "800",
+          "light": "Infrared LED (870 nm)",
+          "current": "40",
+          "response": "1",
+          "adjust": "One-turn adjuster"
+        }
+      },
+      {
+        "model_code": "E3ZM-T83",
+        "base_model": "E3ZM-T63",
+        "specs": {
+          "output": "PNP",
+          "method": "Through-beam (built-in slits)",
+          "distance": "800",
+          "light": "Infrared LED (870 nm)",
+          "current": "40",
+          "response": "1",
+          "adjust": "One-turn adjuster"
+        }
+      },
+      {
+        "model_code": "E3ZM-R61",
+        "base_model": "E3ZM-R61",
+        "specs": {
+          "output": "NPN",
+          "method": "Retro-reflective with MSR",
+          "distance": "4,000",
+          "light": "Red LED (660 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "One-turn adjuster"
+        }
+      },
+      {
+        "model_code": "E3ZM-R81",
+        "base_model": "E3ZM-R61",
+        "specs": {
+          "output": "PNP",
+          "method": "Retro-reflective with MSR",
+          "distance": "4,000",
+          "light": "Red LED (660 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "One-turn adjuster"
+        }
+      },
+      {
+        "model_code": "E3ZM-D62",
+        "base_model": "E3ZM-D62",
+        "specs": {
+          "output": "NPN",
+          "method": "Diffuse-reflective",
+          "distance": "1,000",
+          "light": "Infrared LED (860 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "One-turn adjuster"
+        }
+      },
+      {
+        "model_code": "E3ZM-D82",
+        "base_model": "E3ZM-D62",
+        "specs": {
+          "output": "PNP",
+          "method": "Diffuse-reflective",
+          "distance": "1,000",
+          "light": "Infrared LED (860 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "One-turn adjuster"
+        }
+      },
+      {
+        "model_code": "E3ZM-LS61H",
+        "base_model": "E3ZM-LS61H",
+        "specs": {
+          "output": "NPN",
+          "method": "BGS reflective",
+          "distance": "10–100",
+          "light": "Red LED (650 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "–"
+        }
+      },
+      {
+        "model_code": "E3ZM-LS81H",
+        "base_model": "E3ZM-LS61H",
+        "specs": {
+          "output": "PNP",
+          "method": "BGS reflective",
+          "distance": "10–100",
+          "light": "Red LED (650 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "–"
+        }
+      },
+      {
+        "model_code": "E3ZM-LS62H",
+        "base_model": "E3ZM-LS62H",
+        "specs": {
+          "output": "NPN",
+          "method": "BGS reflective",
+          "distance": "10–150",
+          "light": "Red LED (660 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "–"
+        }
+      },
+      {
+        "model_code": "E3ZM-LS82H",
+        "base_model": "E3ZM-LS62H",
+        "specs": {
+          "output": "PNP",
+          "method": "BGS reflective",
+          "distance": "10–150",
+          "light": "Red LED (660 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "–"
+        }
+      },
+      {
+        "model_code": "E3ZM-LS64H",
+        "base_model": "E3ZM-LS64H",
+        "specs": {
+          "output": "NPN",
+          "method": "BGS reflective",
+          "distance": "10–200",
+          "light": "Red LED (660 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "–"
+        }
+      },
+      {
+        "model_code": "E3ZM-LS84H",
+        "base_model": "E3ZM-LS64H",
+        "specs": {
+          "output": "PNP",
+          "method": "BGS reflective",
+          "distance": "10–200",
+          "light": "Red LED (660 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "–"
+        }
+      },
+      {
+        "model_code": "E3ZM-CT61",
+        "base_model": "E3ZM-CT61",
+        "specs": {
+          "output": "NPN",
+          "method": "Through-beam (oil-resistant)",
+          "distance": "15,000",
+          "light": "Infrared LED (870 nm)",
+          "current": "40",
+          "response": "1",
+          "adjust": "One-turn adjuster"
+        }
+      },
+      {
+        "model_code": "E3ZM-CT81",
+        "base_model": "E3ZM-CT61",
+        "specs": {
+          "output": "PNP",
+          "method": "Through-beam (oil-resistant)",
+          "distance": "15,000",
+          "light": "Infrared LED (870 nm)",
+          "current": "40",
+          "response": "1",
+          "adjust": "One-turn adjuster"
+        }
+      },
+      {
+        "model_code": "E3ZM-CT62B",
+        "base_model": "E3ZM-CT62B",
+        "specs": {
+          "output": "NPN",
+          "method": "Through-beam (oil-resistant)",
+          "distance": "20,000",
+          "light": "Orange LED (615 nm)",
+          "current": "40",
+          "response": "2",
+          "adjust": "One-turn adjuster"
+        }
+      },
+      {
+        "model_code": "E3ZM-CT82B",
+        "base_model": "E3ZM-CT62B",
+        "specs": {
+          "output": "PNP",
+          "method": "Through-beam (oil-resistant)",
+          "distance": "20,000",
+          "light": "Orange LED (615 nm)",
+          "current": "40",
+          "response": "2",
+          "adjust": "One-turn adjuster"
+        }
+      },
+      {
+        "model_code": "E3ZM-CR61",
+        "base_model": "E3ZM-CR61",
+        "specs": {
+          "output": "NPN",
+          "method": "Retro-reflective with MSR (oil-resistant)",
+          "distance": "4,000",
+          "light": "Red LED (660 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "One-turn adjuster"
+        }
+      },
+      {
+        "model_code": "E3ZM-CR81",
+        "base_model": "E3ZM-CR61",
+        "specs": {
+          "output": "PNP",
+          "method": "Retro-reflective with MSR (oil-resistant)",
+          "distance": "4,000",
+          "light": "Red LED (660 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "One-turn adjuster"
+        }
+      },
+      {
+        "model_code": "E3ZM-CD62",
+        "base_model": "E3ZM-CD62",
+        "specs": {
+          "output": "NPN",
+          "method": "Diffuse-reflective (oil-resistant)",
+          "distance": "1,000",
+          "light": "Infrared LED (870 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "One-turn adjuster"
+        }
+      },
+      {
+        "model_code": "E3ZM-CD82",
+        "base_model": "E3ZM-CD62",
+        "specs": {
+          "output": "PNP",
+          "method": "Diffuse-reflective (oil-resistant)",
+          "distance": "1,000",
+          "light": "Infrared LED (870 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "One-turn adjuster"
+        }
+      },
+      {
+        "model_code": "E3ZM-CL61H",
+        "base_model": "E3ZM-CL61H",
+        "specs": {
+          "output": "NPN",
+          "method": "BGS reflective (oil-resistant)",
+          "distance": "10–100",
+          "light": "Red LED (650 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "–"
+        }
+      },
+      {
+        "model_code": "E3ZM-CL81H",
+        "base_model": "E3ZM-CL61H",
+        "specs": {
+          "output": "PNP",
+          "method": "BGS reflective (oil-resistant)",
+          "distance": "10–100",
+          "light": "Red LED (650 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "–"
+        }
+      },
+      {
+        "model_code": "E3ZM-CL62H",
+        "base_model": "E3ZM-CL62H",
+        "specs": {
+          "output": "NPN",
+          "method": "BGS reflective (oil-resistant)",
+          "distance": "10–150",
+          "light": "Red LED (660 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "–"
+        }
+      },
+      {
+        "model_code": "E3ZM-CL82H",
+        "base_model": "E3ZM-CL62H",
+        "specs": {
+          "output": "PNP",
+          "method": "BGS reflective (oil-resistant)",
+          "distance": "10–150",
+          "light": "Red LED (660 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "–"
+        }
+      },
+      {
+        "model_code": "E3ZM-CL64H",
+        "base_model": "E3ZM-CL64H",
+        "specs": {
+          "output": "NPN",
+          "method": "BGS reflective (oil-resistant)",
+          "distance": "10–200",
+          "light": "Red LED (660 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "–"
+        }
+      },
+      {
+        "model_code": "E3ZM-CL84H",
+        "base_model": "E3ZM-CL64H",
+        "specs": {
+          "output": "PNP",
+          "method": "BGS reflective (oil-resistant)",
+          "distance": "10–200",
+          "light": "Red LED (660 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "–"
+        }
+      },
+      {
+        "model_code": "E3ZM-B61",
+        "base_model": "E3ZM-B61",
+        "specs": {
+          "output": "NPN",
+          "method": "Retro-reflective for PET bottles (P-opaquing, MSR)",
+          "distance": "100–500",
+          "light": "Red LED (650 nm)",
+          "current": "15",
+          "response": "1",
+          "adjust": "Teaching"
+        }
+      },
+      {
+        "model_code": "E3ZM-B81",
+        "base_model": "E3ZM-B61",
+        "specs": {
+          "output": "PNP",
+          "method": "Retro-reflective for PET bottles (P-opaquing, MSR)",
+          "distance": "100–500",
+          "light": "Red LED (650 nm)",
+          "current": "15",
+          "response": "1",
+          "adjust": "Teaching"
+        }
+      },
+      {
+        "model_code": "E3ZM-B61T",
+        "base_model": "E3ZM-B61T",
+        "specs": {
+          "output": "NPN",
+          "method": "Retro-reflective for PET bottles (P-opaquing, MSR)",
+          "distance": "100–500",
+          "light": "Red LED (650 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "One-turn adjuster"
+        }
+      },
+      {
+        "model_code": "E3ZM-B81T",
+        "base_model": "E3ZM-B61T",
+        "specs": {
+          "output": "PNP",
+          "method": "Retro-reflective for PET bottles (P-opaquing, MSR)",
+          "distance": "100–500",
+          "light": "Red LED (650 nm)",
+          "current": "25",
+          "response": "1",
+          "adjust": "One-turn adjuster"
+        }
+      },
+      {
+        "model_code": "E3ZM-V61",
+        "base_model": "E3ZM-V61",
+        "specs": {
+          "output": "NPN",
+          "method": "Mark sensor (diffuse-reflective)",
+          "distance": "12±2",
+          "light": "White LED (450 to 700 nm)",
+          "current": "25",
+          "response": "0.05",
+          "adjust": "Teaching"
+        }
+      },
+      {
+        "model_code": "E3ZM-V81",
+        "base_model": "E3ZM-V61",
+        "specs": {
+          "output": "PNP",
+          "method": "Mark sensor (diffuse-reflective)",
+          "distance": "12±2",
+          "light": "White LED (450 to 700 nm)",
+          "current": "25",
+          "response": "0.05",
+          "adjust": "Teaching"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "E39-R1",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Reflector for retro-reflective models",
+        "description_th": "แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective"
+      },
+      {
+        "model_code": "E39-R1S",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Reflector for retro-reflective models",
+        "description_th": "แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective"
+      },
+      {
+        "model_code": "E39-R2",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Reflector for retro-reflective models",
+        "description_th": "แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective"
+      },
+      {
+        "model_code": "E39-R9",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Reflector for retro-reflective models",
+        "description_th": "แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective"
+      },
+      {
+        "model_code": "E39-R10",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Reflector for retro-reflective models",
+        "description_th": "แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective"
+      },
+      {
+        "model_code": "E39-R1K",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Reflector for retro-reflective models",
+        "description_th": "แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective"
+      },
+      {
+        "model_code": "E39-R3",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Reflector for retro-reflective models",
+        "description_th": "แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective"
+      },
+      {
+        "model_code": "E39-RS1",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Tape reflector",
+        "description_th": "แผ่นสะท้อนแสงแบบเทป"
+      },
+      {
+        "model_code": "E39-RS2",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Tape reflector",
+        "description_th": "แผ่นสะท้อนแสงแบบเทป"
+      },
+      {
+        "model_code": "E39-RS3",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Tape reflector",
+        "description_th": "แผ่นสะท้อนแสงแบบเทป"
+      },
+      {
+        "model_code": "E39-RP1",
+        "category_en": "Reflector",
+        "category_th": "แผ่นสะท้อนแสง",
+        "description_en": "Reflector for E3ZM-B (rated distance 100 to 500 mm)",
+        "description_th": "แผ่นสะท้อนแสงสำหรับ E3ZM-B (ระยะ 100 ถึง 500 mm)"
+      },
+      {
+        "model_code": "E39-L153",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "E39-L104",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "E39-L43",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "E39-L142",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "E39-L44",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "E39-L98",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "E39-L150",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "E39-L151",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "E39-L144",
+        "category_en": "Mounting bracket",
+        "category_th": "ขายึด",
+        "description_en": "Mounting bracket / protective cover bracket (SUS304)",
+        "description_th": "ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)"
+      },
+      {
+        "model_code": "XS3F-M421-402-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M8 4-pin socket, Straight, 2 m, standard cable",
+        "description_th": "ซ็อกเก็ต M8 4 ขา, ตรง, 2 m, สายมาตรฐาน"
+      },
+      {
+        "model_code": "XS3F-M421-405-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M8 4-pin socket, Straight, 5 m, standard cable",
+        "description_th": "ซ็อกเก็ต M8 4 ขา, ตรง, 5 m, สายมาตรฐาน"
+      },
+      {
+        "model_code": "XS3F-M422-402-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M8 4-pin socket, L-shaped, 2 m, standard cable",
+        "description_th": "ซ็อกเก็ต M8 4 ขา, งอฉาก, 2 m, สายมาตรฐาน"
+      },
+      {
+        "model_code": "XS3F-M422-405-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M8 4-pin socket, L-shaped, 5 m, standard cable",
+        "description_th": "ซ็อกเก็ต M8 4 ขา, งอฉาก, 5 m, สายมาตรฐาน"
+      },
+      {
+        "model_code": "XS2F-D421-DC0-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M12 socket for -M1J models, straight, 2 m, 3-wire",
+        "description_th": "ซ็อกเก็ต M12 สำหรับรุ่น -M1J, ตรง, 2 m, 3 สาย"
+      },
+      {
+        "model_code": "XS2F-D421-GC0-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M12 socket for -M1J models, straight, 5 m, 3-wire",
+        "description_th": "ซ็อกเก็ต M12 สำหรับรุ่น -M1J, ตรง, 5 m, 3 สาย"
+      },
+      {
+        "model_code": "XS2F-D422-DC0-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M12 socket for -M1J models, L-shaped, 2 m, 3-wire",
+        "description_th": "ซ็อกเก็ต M12 สำหรับรุ่น -M1J, งอฉาก, 2 m, 3 สาย"
+      },
+      {
+        "model_code": "XS2F-D422-GC0-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M12 socket for -M1J models, L-shaped, 5 m, 3-wire",
+        "description_th": "ซ็อกเก็ต M12 สำหรับรุ่น -M1J, งอฉาก, 5 m, 3 สาย"
+      },
+      {
+        "model_code": "XS2F-D421-D80-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M12 socket for -M1J models, straight, 2 m, 4-wire",
+        "description_th": "ซ็อกเก็ต M12 สำหรับรุ่น -M1J, ตรง, 2 m, 4 สาย"
+      },
+      {
+        "model_code": "XS2F-D421-G80-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M12 socket for -M1J models, straight, 5 m, 4-wire",
+        "description_th": "ซ็อกเก็ต M12 สำหรับรุ่น -M1J, ตรง, 5 m, 4 สาย"
+      },
+      {
+        "model_code": "XS2F-D422-D80-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M12 socket for -M1J models, L-shaped, 2 m, 4-wire",
+        "description_th": "ซ็อกเก็ต M12 สำหรับรุ่น -M1J, งอฉาก, 2 m, 4 สาย"
+      },
+      {
+        "model_code": "XS2F-D422-G80-A",
+        "category_en": "Sensor I/O connector",
+        "category_th": "คอนเน็กเตอร์ I/O",
+        "description_en": "M12 socket for -M1J models, L-shaped, 5 m, 4-wire",
+        "description_th": "ซ็อกเก็ต M12 สำหรับรุ่น -M1J, งอฉาก, 5 m, 4 สาย"
+      }
     ]
   }
 }

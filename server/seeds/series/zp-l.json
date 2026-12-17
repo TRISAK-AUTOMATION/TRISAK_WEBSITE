@@ -7,24 +7,32 @@
   "description_th": "ZP-L คือเซนเซอร์วัดระยะด้วยเลเซอร์ (Laser Displacement Sensor) สำหรับงานหาตำแหน่งและวัดความสูง/ความหนาในช่วงประมาณ 10 µm ถึง 1 mm มี Dynamic Range กว้าง (สูงสุด 10 ล้านเท่า) จึงตรวจจับชิ้นงานได้ตั้งแต่ผิวดำมันวาวจนถึงโลหะด้วยการตั้งค่าเดียวกัน และวัดได้แม้ติดตั้งเอียงถึงประมาณ 85° หัวเซนเซอร์มีระยะอ้างอิง 25, 50, 100, 300 และ 600 mm แบบลำแสงเส้น (Line) หรือจุด (Spot) ทั้งเลเซอร์ Class 2 และ Class 1 ความละเอียดสูงสุด 0.5 µm แอมพลิฟายเออร์มีจอ OLED มีทั้งแบบ Master และ Slave (ต่อพ่วงได้สูงสุด 16 ตัว) และแบบรองรับ IO-Link ส่วนยูนิตสื่อสาร ZP-EIP (EtherNet/IP) และ ZP-RSA (RS-232C) ใช้เชื่อมต่อกับ PLC และ PC ซอฟต์แวร์ Wave Inspire ZP ใช้ได้ฟรี ดูกราฟค่าที่วัดได้ เปรียบเทียบและคืนค่าการตั้งค่า และคัดลอกการตั้งค่าไปยังยูนิตอื่นได้",
   "key_specs": [
     {
-      "value": "20 to 30 mm up to 200 to 1,000 mm (reference distance 25 / 50 / 100 / 300 / 600 mm)",
+      "value": "20–1,000 mm",
       "label_en": "Measurement distance",
-      "label_th": "ระยะการวัด"
+      "label_th": "ระยะการวัด",
+      "note_en": "Reference distance 25–600 mm",
+      "note_th": "ระยะอ้างอิง 25–600 mm"
     },
     {
-      "value": "0.5 µm (ZP-LS025L) to 14 µm (ZP-LS600)",
-      "label_en": "Resolution (repeatability)",
-      "label_th": "ความละเอียด (Repeatability)"
+      "value": "0.5–14 µm",
+      "label_en": "Resolution",
+      "label_th": "ความละเอียด",
+      "note_en": "Repeatability · ZP-LS025L to ZP-LS600",
+      "note_th": "Repeatability · ZP-LS025L ถึง ZP-LS600"
     },
     {
-      "value": "125 µs to 100 ms (switchable)",
+      "value": "0.125–100 ms",
       "label_en": "Measurement cycle",
-      "label_th": "รอบการวัด"
+      "label_th": "รอบการวัด",
+      "note_en": "Switchable",
+      "note_th": "ปรับเลือกได้"
     },
     {
-      "value": "IP67 (sensor head)",
+      "value": "IP67",
       "label_en": "Degree of protection",
-      "label_th": "ระดับการป้องกัน"
+      "label_th": "ระดับการป้องกัน",
+      "note_en": "Sensor head",
+      "note_th": "Sensor head"
     }
   ],
   "highlights": [
@@ -380,24 +388,707 @@
       "highlights[].image / application_items[].image"
     ],
     "inferred": [
-      { "field": "tagline / tagline_th", "text": "Compact laser displacement sensor with stable detection...", "why": "Built from datasheet p.1-3 and p.10." },
-      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from datasheet p.1-12, 18-22." },
-      { "field": "highlights", "text": "All 6 titles and bodies", "why": "Condensed from datasheet p.4-12; titles chosen by editor." },
-      { "field": "key_specs / spec_groups", "text": "Ranges such as 'Total area ±0.04% to ±0.2% F.S.', '0.5 µm to 14 µm', grouping and labels", "why": "Min/max picked by editor from per-model tables p.26-27; grouping chosen by editor." },
-      { "field": "units", "text": "µm, µs, °C, ±, Ω, m/s²", "why": "pdftotext output these as missing or '?' characters; restored by editor from context." },
-      { "field": "is_new", "text": "true", "why": "Datasheet p.1 says 'Our new ZP-L Series' and dates claims to November 2024; no explicit 'new product' flag." },
-      { "field": "application_items", "text": "10 titles", "why": "Taken from application examples p.2 and p.16-17; Thai by editor." }
+      {
+        "field": "tagline / tagline_th",
+        "text": "Compact laser displacement sensor with stable detection...",
+        "why": "Built from datasheet p.1-3 and p.10."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from datasheet p.1-12, 18-22."
+      },
+      {
+        "field": "highlights",
+        "text": "All 6 titles and bodies",
+        "why": "Condensed from datasheet p.4-12; titles chosen by editor."
+      },
+      {
+        "field": "key_specs / spec_groups",
+        "text": "Ranges such as 'Total area ±0.04% to ±0.2% F.S.', '0.5 µm to 14 µm', grouping and labels",
+        "why": "Min/max picked by editor from per-model tables p.26-27; grouping chosen by editor."
+      },
+      {
+        "field": "units",
+        "text": "µm, µs, °C, ±, Ω, m/s²",
+        "why": "pdftotext output these as missing or '?' characters; restored by editor from context."
+      },
+      {
+        "field": "is_new",
+        "text": "true",
+        "why": "Datasheet p.1 says 'Our new ZP-L Series' and dates claims to November 2024; no explicit 'new product' flag."
+      },
+      {
+        "field": "application_items",
+        "text": "10 titles",
+        "why": "Taken from application examples p.2 and p.16-17; Thai by editor."
+      }
     ],
     "needs_manual_download": [
-      { "file": "zp-l_q362-e1_3_1_csm1130069.pdf (ZP-L catalog, fa.omron.co.jp; 403 for scripts)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/zp-l_q362-e1_3_1_csm1130069.pdf?id=3932" },
-      { "file": "e3as-hl_e3as-hf_zp-l_e628-e1_2_2.pdf (selection guide; 403 for scripts)", "url": "https://www.ia.omron.com/data_pdf/cat/e3as-hl_e3as-hf_zp-l_e628-e1_2_2.pdf?id=3932" },
-      { "file": "zp-l_sdne-008_4_1.pdf (403 for scripts)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/zp-l_sdne-008_4_1.pdf" },
-      { "file": "ia.omron.com product family pages (403 for scripts)", "url": "https://www.ia.omron.com/products/family/3932/specification.html" }
+      {
+        "file": "zp-l_q362-e1_3_1_csm1130069.pdf (ZP-L catalog, fa.omron.co.jp; 403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/zp-l_q362-e1_3_1_csm1130069.pdf?id=3932"
+      },
+      {
+        "file": "e3as-hl_e3as-hf_zp-l_e628-e1_2_2.pdf (selection guide; 403 for scripts)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/e3as-hl_e3as-hf_zp-l_e628-e1_2_2.pdf?id=3932"
+      },
+      {
+        "file": "zp-l_sdne-008_4_1.pdf (403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/zp-l_sdne-008_4_1.pdf"
+      },
+      {
+        "file": "ia.omron.com product family pages (403 for scripts)",
+        "url": "https://www.ia.omron.com/products/family/3932/specification.html"
+      }
     ],
     "variants": {
       "included": "Sensor heads ZP-LS025L/S, ZP-LS050L/S, ZP-LS100L/S, ZP-LS300L/S, ZP-LS600L/S (+ 'C' Class 1 versions, e.g. ZP-LS025LC 2M; cable 2M / 0.2M); amplifiers ZP-L3000, ZP-L3010, ZP-L3050, ZP-L3060, ZP-L3500, ZP-L3510, ZP-L3550, ZP-L3560, ZP-L3590, ZP-L3930-IL3, ZP-L3931-IL3.",
       "prefix_check": "'ZP-L-' catches NONE of these: models continue directly after 'ZP-L' (ZP-LS..., ZP-L3...) with no hyphen. Prefix format not changed; needs user decision (e.g. 'ZP-LS' / 'ZP-L3').",
       "other_prefixes_used_in_system": "ZP-EIP, ZP-RSA communication units, ZP-XL1..6 brackets, XS3W-M42x extension cables, E39-L262/L263 posts, XS6W/XS5W Ethernet cables. Not caught by 'ZP-L-'."
     }
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Light source",
+        "label_th": "แหล่งกำเนิดแสง",
+        "value": "Red semiconductor laser, 660 nm"
+      },
+      {
+        "label_en": "Indicators",
+        "label_th": "ไฟแสดงสถานะ",
+        "value": "HIGH/PASS/LOW, out of range, error, setting mode (by color)"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating: -10 to 50 °C; storage: -15 to 70 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "Operating and storage: 35% to 85% RH (no condensation)"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันไฟฟ้า",
+        "value": "1,000 VAC 50/60 Hz for 1 min"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "20 MΩ min. (at 500 VDC)"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "10 to 500 Hz, double amplitude 1.5 mm, 120 min each in X, Y and Z"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "300 m/s², 3 times each in 6 directions"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP67 (IEC60529)"
+      },
+      {
+        "label_en": "Connection method",
+        "label_th": "วิธีการต่อ",
+        "value": "Pre-wired connector type, cable 2 m or 0.2 m"
+      },
+      {
+        "label_en": "Material",
+        "label_th": "วัสดุ",
+        "value": "Case and cover: PBT; optical window: glass; thread: SUS304; cable: PVC"
+      }
+    ],
+    "columns": [
+      {
+        "key": "beam",
+        "label_en": "Beam",
+        "label_th": "ลำแสง",
+        "unit": "",
+        "tab": "Optical",
+        "align": "left"
+      },
+      {
+        "key": "ref_distance",
+        "label_en": "Reference distance",
+        "label_th": "ระยะอ้างอิง",
+        "unit": "mm",
+        "tab": "Optical",
+        "align": "right"
+      },
+      {
+        "key": "range",
+        "label_en": "Measuring range",
+        "label_th": "ช่วงการวัด",
+        "unit": "mm",
+        "tab": "Optical",
+        "align": "right"
+      },
+      {
+        "key": "spot",
+        "label_en": "Spot diameter",
+        "label_th": "ขนาดจุดแสง",
+        "unit": "µm",
+        "tab": "Optical",
+        "align": "left"
+      },
+      {
+        "key": "laser_class",
+        "label_en": "Laser class",
+        "label_th": "คลาสเลเซอร์",
+        "unit": "",
+        "tab": "Optical",
+        "align": "left"
+      },
+      {
+        "key": "laser_power",
+        "label_en": "Laser power, max.",
+        "label_th": "กำลังเลเซอร์สูงสุด",
+        "unit": "mW",
+        "tab": "Optical",
+        "align": "right"
+      },
+      {
+        "key": "resolution",
+        "label_en": "Resolution",
+        "label_th": "ความละเอียด",
+        "unit": "µm",
+        "tab": "Performance",
+        "align": "right"
+      },
+      {
+        "key": "linearity_near",
+        "label_en": "Linearity, near side",
+        "label_th": "ความเป็นเชิงเส้น ด้านใกล้",
+        "unit": "% F.S.",
+        "tab": "Performance",
+        "align": "right",
+        "short_label_th": "เชิงเส้น ด้านใกล้ (% F.S.)"
+      },
+      {
+        "key": "linearity_total",
+        "label_en": "Linearity, total area",
+        "label_th": "ความเป็นเชิงเส้น ทั้งช่วง",
+        "unit": "% F.S.",
+        "tab": "Performance",
+        "align": "right",
+        "short_label_th": "เชิงเส้น ทั้งช่วง (% F.S.)"
+      },
+      {
+        "key": "temp",
+        "label_en": "Temperature characteristics",
+        "label_th": "คุณลักษณะอุณหภูมิ",
+        "unit": "% F.S./°C",
+        "tab": "Performance",
+        "align": "right",
+        "short_label_en": "Temp. char. (% F.S./°C)"
+      },
+      {
+        "key": "illuminance",
+        "label_en": "Ambient illuminance, max.",
+        "label_th": "ความสว่างแวดล้อมสูงสุด",
+        "unit": "lx",
+        "tab": "Performance",
+        "align": "right"
+      },
+      {
+        "key": "weight_2m",
+        "label_en": "Weight, 2 m cable",
+        "label_th": "น้ำหนัก สาย 2 m",
+        "unit": "g",
+        "tab": "Performance",
+        "align": "right"
+      },
+      {
+        "key": "weight_02m",
+        "label_en": "Weight, 0.2 m cable",
+        "label_th": "น้ำหนัก สาย 0.2 m",
+        "unit": "g",
+        "tab": "Performance",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "ZP-LS025L",
+        "base_model": "ZP-LS025",
+        "specs": {
+          "beam": "Line",
+          "ref_distance": "25",
+          "range": "20–30",
+          "spot": "50 × 1,000",
+          "laser_class": "Class 2",
+          "laser_power": "1",
+          "resolution": "0.5",
+          "linearity_near": "±0.05",
+          "linearity_total": "±0.08",
+          "temp": "0.01",
+          "illuminance": "10,000",
+          "weight_2m": "90",
+          "weight_02m": "45"
+        }
+      },
+      {
+        "model_code": "ZP-LS025LC",
+        "base_model": "ZP-LS025",
+        "specs": {
+          "beam": "Line",
+          "ref_distance": "25",
+          "range": "20–30",
+          "spot": "50 × 1,000",
+          "laser_class": "Class 1",
+          "laser_power": "0.376",
+          "resolution": "0.5",
+          "linearity_near": "±0.05",
+          "linearity_total": "±0.08",
+          "temp": "0.01",
+          "illuminance": "10,000",
+          "weight_2m": "90",
+          "weight_02m": "45"
+        }
+      },
+      {
+        "model_code": "ZP-LS025S",
+        "base_model": "ZP-LS025",
+        "specs": {
+          "beam": "Spot",
+          "ref_distance": "25",
+          "range": "20–30",
+          "spot": "Ø50",
+          "laser_class": "Class 2",
+          "laser_power": "1",
+          "resolution": "0.6",
+          "linearity_near": "±0.1",
+          "linearity_total": "±0.125",
+          "temp": "0.01",
+          "illuminance": "10,000",
+          "weight_2m": "90",
+          "weight_02m": "45"
+        }
+      },
+      {
+        "model_code": "ZP-LS025SC",
+        "base_model": "ZP-LS025",
+        "specs": {
+          "beam": "Spot",
+          "ref_distance": "25",
+          "range": "20–30",
+          "spot": "Ø50",
+          "laser_class": "Class 1",
+          "laser_power": "0.376",
+          "resolution": "0.6",
+          "linearity_near": "±0.1",
+          "linearity_total": "±0.125",
+          "temp": "0.01",
+          "illuminance": "10,000",
+          "weight_2m": "90",
+          "weight_02m": "45"
+        }
+      },
+      {
+        "model_code": "ZP-LS050L",
+        "base_model": "ZP-LS050",
+        "specs": {
+          "beam": "Line",
+          "ref_distance": "50",
+          "range": "40–60",
+          "spot": "70 × 1,600",
+          "laser_class": "Class 2",
+          "laser_power": "1",
+          "resolution": "0.7",
+          "linearity_near": "±0.03",
+          "linearity_total": "±0.04",
+          "temp": "0.01",
+          "illuminance": "10,000",
+          "weight_2m": "90",
+          "weight_02m": "45"
+        }
+      },
+      {
+        "model_code": "ZP-LS050LC",
+        "base_model": "ZP-LS050",
+        "specs": {
+          "beam": "Line",
+          "ref_distance": "50",
+          "range": "40–60",
+          "spot": "70 × 1,600",
+          "laser_class": "Class 1",
+          "laser_power": "0.376",
+          "resolution": "0.7",
+          "linearity_near": "±0.03",
+          "linearity_total": "±0.04",
+          "temp": "0.01",
+          "illuminance": "10,000",
+          "weight_2m": "90",
+          "weight_02m": "45"
+        }
+      },
+      {
+        "model_code": "ZP-LS050S",
+        "base_model": "ZP-LS050",
+        "specs": {
+          "beam": "Spot",
+          "ref_distance": "50",
+          "range": "40–60",
+          "spot": "Ø70",
+          "laser_class": "Class 2",
+          "laser_power": "1",
+          "resolution": "0.8",
+          "linearity_near": "±0.075",
+          "linearity_total": "±0.1",
+          "temp": "0.01",
+          "illuminance": "10,000",
+          "weight_2m": "90",
+          "weight_02m": "45"
+        }
+      },
+      {
+        "model_code": "ZP-LS050SC",
+        "base_model": "ZP-LS050",
+        "specs": {
+          "beam": "Spot",
+          "ref_distance": "50",
+          "range": "40–60",
+          "spot": "Ø70",
+          "laser_class": "Class 1",
+          "laser_power": "0.376",
+          "resolution": "0.8",
+          "linearity_near": "±0.075",
+          "linearity_total": "±0.1",
+          "temp": "0.01",
+          "illuminance": "10,000",
+          "weight_2m": "90",
+          "weight_02m": "45"
+        }
+      },
+      {
+        "model_code": "ZP-LS100L",
+        "base_model": "ZP-LS100",
+        "specs": {
+          "beam": "Line",
+          "ref_distance": "100",
+          "range": "65–135",
+          "spot": "130 × 2,900",
+          "laser_class": "Class 2",
+          "laser_power": "1",
+          "resolution": "1.2",
+          "linearity_near": "±0.025",
+          "linearity_total": "±0.065",
+          "temp": "0.01",
+          "illuminance": "10,000",
+          "weight_2m": "90",
+          "weight_02m": "45"
+        }
+      },
+      {
+        "model_code": "ZP-LS100LC",
+        "base_model": "ZP-LS100",
+        "specs": {
+          "beam": "Line",
+          "ref_distance": "100",
+          "range": "65–135",
+          "spot": "130 × 2,900",
+          "laser_class": "Class 1",
+          "laser_power": "0.376",
+          "resolution": "1.2",
+          "linearity_near": "±0.025",
+          "linearity_total": "±0.065",
+          "temp": "0.01",
+          "illuminance": "10,000",
+          "weight_2m": "90",
+          "weight_02m": "45"
+        }
+      },
+      {
+        "model_code": "ZP-LS100S",
+        "base_model": "ZP-LS100",
+        "specs": {
+          "beam": "Spot",
+          "ref_distance": "100",
+          "range": "65–135",
+          "spot": "Ø120",
+          "laser_class": "Class 2",
+          "laser_power": "1",
+          "resolution": "1.3",
+          "linearity_near": "±0.07",
+          "linearity_total": "±0.085",
+          "temp": "0.01",
+          "illuminance": "10,000",
+          "weight_2m": "90",
+          "weight_02m": "45"
+        }
+      },
+      {
+        "model_code": "ZP-LS100SC",
+        "base_model": "ZP-LS100",
+        "specs": {
+          "beam": "Spot",
+          "ref_distance": "100",
+          "range": "65–135",
+          "spot": "Ø120",
+          "laser_class": "Class 1",
+          "laser_power": "0.376",
+          "resolution": "1.3",
+          "linearity_near": "±0.07",
+          "linearity_total": "±0.085",
+          "temp": "0.01",
+          "illuminance": "10,000",
+          "weight_2m": "90",
+          "weight_02m": "45"
+        }
+      },
+      {
+        "model_code": "ZP-LS300L",
+        "base_model": "ZP-LS300",
+        "specs": {
+          "beam": "Line",
+          "ref_distance": "300",
+          "range": "150–450",
+          "spot": "340 × 2,800",
+          "laser_class": "Class 2",
+          "laser_power": "1",
+          "resolution": "4",
+          "linearity_near": "±0.03",
+          "linearity_total": "±0.1",
+          "temp": "0.01",
+          "illuminance": "5,000",
+          "weight_2m": "110",
+          "weight_02m": "70"
+        }
+      },
+      {
+        "model_code": "ZP-LS300LC",
+        "base_model": "ZP-LS300",
+        "specs": {
+          "beam": "Line",
+          "ref_distance": "300",
+          "range": "150–450",
+          "spot": "340 × 2,800",
+          "laser_class": "Class 1",
+          "laser_power": "0.376",
+          "resolution": "4",
+          "linearity_near": "±0.03",
+          "linearity_total": "±0.1",
+          "temp": "0.01",
+          "illuminance": "5,000",
+          "weight_2m": "110",
+          "weight_02m": "70"
+        }
+      },
+      {
+        "model_code": "ZP-LS300S",
+        "base_model": "ZP-LS300",
+        "specs": {
+          "beam": "Spot",
+          "ref_distance": "300",
+          "range": "150–450",
+          "spot": "Ø310",
+          "laser_class": "Class 2",
+          "laser_power": "1",
+          "resolution": "4",
+          "linearity_near": "±0.04",
+          "linearity_total": "±0.125",
+          "temp": "0.01",
+          "illuminance": "5,000",
+          "weight_2m": "110",
+          "weight_02m": "70"
+        }
+      },
+      {
+        "model_code": "ZP-LS300SC",
+        "base_model": "ZP-LS300",
+        "specs": {
+          "beam": "Spot",
+          "ref_distance": "300",
+          "range": "150–450",
+          "spot": "Ø310",
+          "laser_class": "Class 1",
+          "laser_power": "0.376",
+          "resolution": "4",
+          "linearity_near": "±0.04",
+          "linearity_total": "±0.125",
+          "temp": "0.01",
+          "illuminance": "5,000",
+          "weight_2m": "110",
+          "weight_02m": "70"
+        }
+      },
+      {
+        "model_code": "ZP-LS600L",
+        "base_model": "ZP-LS600",
+        "specs": {
+          "beam": "Line",
+          "ref_distance": "600",
+          "range": "200–1,000",
+          "spot": "670 × 5,800",
+          "laser_class": "Class 2",
+          "laser_power": "1",
+          "resolution": "14",
+          "linearity_near": "±0.06",
+          "linearity_total": "±0.15",
+          "temp": "0.02",
+          "illuminance": "5,000",
+          "weight_2m": "110",
+          "weight_02m": "70"
+        }
+      },
+      {
+        "model_code": "ZP-LS600LC",
+        "base_model": "ZP-LS600",
+        "specs": {
+          "beam": "Line",
+          "ref_distance": "600",
+          "range": "200–1,000",
+          "spot": "670 × 5,800",
+          "laser_class": "Class 1",
+          "laser_power": "0.376",
+          "resolution": "14",
+          "linearity_near": "±0.06",
+          "linearity_total": "±0.15",
+          "temp": "0.02",
+          "illuminance": "5,000",
+          "weight_2m": "110",
+          "weight_02m": "70"
+        }
+      },
+      {
+        "model_code": "ZP-LS600S",
+        "base_model": "ZP-LS600",
+        "specs": {
+          "beam": "Spot",
+          "ref_distance": "600",
+          "range": "200–1,000",
+          "spot": "Ø600",
+          "laser_class": "Class 2",
+          "laser_power": "1",
+          "resolution": "14",
+          "linearity_near": "±0.075",
+          "linearity_total": "±0.2",
+          "temp": "0.02",
+          "illuminance": "5,000",
+          "weight_2m": "110",
+          "weight_02m": "70"
+        }
+      },
+      {
+        "model_code": "ZP-LS600SC",
+        "base_model": "ZP-LS600",
+        "specs": {
+          "beam": "Spot",
+          "ref_distance": "600",
+          "range": "200–1,000",
+          "spot": "Ø600",
+          "laser_class": "Class 1",
+          "laser_power": "0.376",
+          "resolution": "14",
+          "linearity_near": "±0.075",
+          "linearity_total": "±0.2",
+          "temp": "0.02",
+          "illuminance": "5,000",
+          "weight_2m": "110",
+          "weight_02m": "70"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "ZP-L3000",
+        "category_en": "Master amplifier",
+        "category_th": "แอมพลิฟายเออร์ Master",
+        "description_en": "NPN, analog output",
+        "description_th": "NPN, มีเอาต์พุตอนาล็อก"
+      },
+      {
+        "model_code": "ZP-L3010",
+        "category_en": "Master amplifier",
+        "category_th": "แอมพลิฟายเออร์ Master",
+        "description_en": "NPN, no analog output",
+        "description_th": "NPN, ไม่มีเอาต์พุตอนาล็อก"
+      },
+      {
+        "model_code": "ZP-L3050",
+        "category_en": "Master amplifier",
+        "category_th": "แอมพลิฟายเออร์ Master",
+        "description_en": "PNP, analog output",
+        "description_th": "PNP, มีเอาต์พุตอนาล็อก"
+      },
+      {
+        "model_code": "ZP-L3060",
+        "category_en": "Master amplifier",
+        "category_th": "แอมพลิฟายเออร์ Master",
+        "description_en": "PNP, no analog output",
+        "description_th": "PNP, ไม่มีเอาต์พุตอนาล็อก"
+      },
+      {
+        "model_code": "ZP-L3500",
+        "category_en": "Slave amplifier",
+        "category_th": "แอมพลิฟายเออร์ Slave",
+        "description_en": "NPN, analog output",
+        "description_th": "NPN, มีเอาต์พุตอนาล็อก"
+      },
+      {
+        "model_code": "ZP-L3510",
+        "category_en": "Slave amplifier",
+        "category_th": "แอมพลิฟายเออร์ Slave",
+        "description_en": "NPN, no analog output",
+        "description_th": "NPN, ไม่มีเอาต์พุตอนาล็อก"
+      },
+      {
+        "model_code": "ZP-L3550",
+        "category_en": "Slave amplifier",
+        "category_th": "แอมพลิฟายเออร์ Slave",
+        "description_en": "PNP, analog output",
+        "description_th": "PNP, มีเอาต์พุตอนาล็อก"
+      },
+      {
+        "model_code": "ZP-L3560",
+        "category_en": "Slave amplifier",
+        "category_th": "แอมพลิฟายเออร์ Slave",
+        "description_en": "PNP, no analog output",
+        "description_th": "PNP, ไม่มีเอาต์พุตอนาล็อก"
+      },
+      {
+        "model_code": "ZP-L3590",
+        "category_en": "Slave amplifier",
+        "category_th": "แอมพลิฟายเออร์ Slave",
+        "description_en": "No input/output",
+        "description_th": "ไม่มีอินพุต/เอาต์พุต"
+      },
+      {
+        "model_code": "ZP-L3930-IL3",
+        "category_en": "IO-Link amplifier",
+        "category_th": "แอมพลิฟายเออร์ IO-Link",
+        "description_en": "NPN/PNP switchable, discrete wire cable",
+        "description_th": "สลับ NPN/PNP ได้, สายแยกเส้น"
+      },
+      {
+        "model_code": "ZP-L3931-IL3",
+        "category_en": "IO-Link amplifier",
+        "category_th": "แอมพลิฟายเออร์ IO-Link",
+        "description_en": "NPN/PNP switchable, M12 connector cable",
+        "description_th": "สลับ NPN/PNP ได้, สายคอนเนกเตอร์ M12"
+      },
+      {
+        "model_code": "ZP-EIP",
+        "category_en": "Communication unit",
+        "category_th": "ยูนิตสื่อสาร",
+        "description_en": "EtherNet/IP, no-protocol (TCP)",
+        "description_th": "EtherNet/IP, no-protocol (TCP)"
+      },
+      {
+        "model_code": "ZP-RSA",
+        "category_en": "Communication unit",
+        "category_th": "ยูนิตสื่อสาร",
+        "description_en": "RS-232C",
+        "description_th": "RS-232C"
+      }
+    ]
   }
 }

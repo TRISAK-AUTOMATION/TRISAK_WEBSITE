@@ -219,15 +219,51 @@
   "applications_en": "",
   "applications_th": "",
   "application_items": [
-    { "image": "", "title_en": "Motor test benches", "title_th": "แท่นทดสอบมอเตอร์" },
-    { "image": "", "title_en": "Robots", "title_th": "หุ่นยนต์" },
-    { "image": "", "title_en": "Cranes and hoists", "title_th": "เครน และรอก" },
-    { "image": "", "title_en": "Winders", "title_th": "เครื่องม้วน" },
-    { "image": "", "title_en": "Elevators", "title_th": "ลิฟต์" },
-    { "image": "", "title_en": "Escalators", "title_th": "บันไดเลื่อน" },
-    { "image": "", "title_en": "Centrifugal separators", "title_th": "เครื่องแยกแบบหมุนเหวี่ยง" },
-    { "image": "", "title_en": "Presses", "title_th": "เครื่องเพรส" },
-    { "image": "", "title_en": "Downhill conveyors", "title_th": "สายพานลำเลียงขาลง" }
+    {
+      "image": "",
+      "title_en": "Motor test benches",
+      "title_th": "แท่นทดสอบมอเตอร์"
+    },
+    {
+      "image": "",
+      "title_en": "Robots",
+      "title_th": "หุ่นยนต์"
+    },
+    {
+      "image": "",
+      "title_en": "Cranes and hoists",
+      "title_th": "เครน และรอก"
+    },
+    {
+      "image": "",
+      "title_en": "Winders",
+      "title_th": "เครื่องม้วน"
+    },
+    {
+      "image": "",
+      "title_en": "Elevators",
+      "title_th": "ลิฟต์"
+    },
+    {
+      "image": "",
+      "title_en": "Escalators",
+      "title_th": "บันไดเลื่อน"
+    },
+    {
+      "image": "",
+      "title_en": "Centrifugal separators",
+      "title_th": "เครื่องแยกแบบหมุนเหวี่ยง"
+    },
+    {
+      "image": "",
+      "title_en": "Presses",
+      "title_th": "เครื่องเพรส"
+    },
+    {
+      "image": "",
+      "title_en": "Downhill conveyors",
+      "title_th": "สายพานลำเลียงขาลง"
+    }
   ],
   "catalog_url": "https://www.yaskawa.eu.com/_downloads/download_d2109",
   "model_prefixes": "D1000-",
@@ -296,22 +332,714 @@
       "Dimensions/weights not put on page (per-model tables only)"
     ],
     "inferred": [
-      { "field": "tagline / tagline_th", "text": "Whole tagline", "why": "Built from EU brochure intro (low-harmonics active front end, energy back to grid, <5% THD) and kW range from spec table." },
-      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from EU brochure intro, package and specification pages, and US brochure features." },
-      { "field": "highlights", "text": "All 6 titles and bodies", "why": "Condensed from EU brochure feature blocks (Energy efficient, Clean power, Location independent, Cool operation, Easy to handle package, Ready for global use) and configuration page; IEEE 519 from US brochure." },
-      { "field": "spec_groups 'Max. applicable motor capacity' and 'Rated output current (DC)'", "text": "3.7 to 110 kW / 3.7 to 560 kW; 15 to 394 A / 8 to 955 A", "why": "Min/max ranges taken from per-model spec table columns." },
-      { "field": "spec_groups 'Carrier frequency' and 'Vibration'", "text": "4 or 6 kHz depending on model; vibration summary", "why": "Per-model values condensed; carrier per-model column alignment unclear in text extraction." },
-      { "field": "spec_groups 'Other options'", "text": "24 V power supply, USB copy unit, LCD operator, mounting frame, heatsink outside mounting kit, DriveWizard Plus", "why": "Option names from EU brochure options table; model codes omitted due to misaligned extraction." },
-      { "field": "application_items", "text": "Thai titles", "why": "Translated; 'Downhill conveyors' from US flyer, others from EU brochure applications page." },
-      { "field": "key_specs 'Input current harmonics'", "text": "Less than 5% THD, power factor 0.99 min.", "why": "Combined from brochure intro (THD) and spec table (power factor)." }
+      {
+        "field": "tagline / tagline_th",
+        "text": "Whole tagline",
+        "why": "Built from EU brochure intro (low-harmonics active front end, energy back to grid, <5% THD) and kW range from spec table."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from EU brochure intro, package and specification pages, and US brochure features."
+      },
+      {
+        "field": "highlights",
+        "text": "All 6 titles and bodies",
+        "why": "Condensed from EU brochure feature blocks (Energy efficient, Clean power, Location independent, Cool operation, Easy to handle package, Ready for global use) and configuration page; IEEE 519 from US brochure."
+      },
+      {
+        "field": "spec_groups 'Max. applicable motor capacity' and 'Rated output current (DC)'",
+        "text": "3.7 to 110 kW / 3.7 to 560 kW; 15 to 394 A / 8 to 955 A",
+        "why": "Min/max ranges taken from per-model spec table columns."
+      },
+      {
+        "field": "spec_groups 'Carrier frequency' and 'Vibration'",
+        "text": "4 or 6 kHz depending on model; vibration summary",
+        "why": "Per-model values condensed; carrier per-model column alignment unclear in text extraction."
+      },
+      {
+        "field": "spec_groups 'Other options'",
+        "text": "24 V power supply, USB copy unit, LCD operator, mounting frame, heatsink outside mounting kit, DriveWizard Plus",
+        "why": "Option names from EU brochure options table; model codes omitted due to misaligned extraction."
+      },
+      {
+        "field": "application_items",
+        "text": "Thai titles",
+        "why": "Translated; 'Downhill conveyors' from US flyer, others from EU brochure applications page."
+      },
+      {
+        "field": "key_specs 'Input current harmonics'",
+        "text": "Less than 5% THD, power factor 0.99 min.",
+        "why": "Combined from brochure intro (THD) and spec table (power factor)."
+      },
+      {
+        "field": "comparison",
+        "text": "200 V class kit codes D1KIT2xxxxABAAA",
+        "why": "EU brochure only; Yaskawa America brochure BL.D1000.01 could not be downloaded (bot challenge)."
+      }
     ],
     "needs_manual_download": [
       {
         "file": "TOEPC71065607.pdf (D1000 Technical Manual, TOEP C710656 07)",
         "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=TOEPC71065607&cmd=documents&openNewTab=true&documentName=TOEPC71065607.pdf",
         "reason": "22.7 MB, over 10 MB limit; not read"
+      },
+      {
+        "file": "BL.D1000.01 (Yaskawa America D1000 brochure)",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=BL.D1000.01&cmd=documents&openNewTab=true&documentName=BL.D1000.01.pdf",
+        "reason": "bot challenge page instead of PDF (comparison pass)"
       }
     ],
-    "variants": "200 V class units CIMR-DC2A0005/0010/0020/0030/0050/0065/0090/0130 (EU) = CIMR-DU2A... (US); 400 V class CIMR-DC4A0005/0010/0020/0030/0040/0060/0100/0130/0185/0270/0370/0630. Kits: EU D1KIT2xxxxABAAA / D1KIT4xxxxA..AB; US D1000-240-5HP to 150HP, D1000-480-5HP to 750HP."
+    "variants": "200 V class units CIMR-DC2A0005/0010/0020/0030/0050/0065/0090/0130 (EU) = CIMR-DU2A... (US); 400 V class CIMR-DC4A0005/0010/0020/0030/0040/0060/0100/0130/0185/0270/0370/0630. Kits: EU D1KIT2xxxxABAAA / D1KIT4xxxxA..AB; US D1000-240-5HP to 150HP, D1000-480-5HP to 750HP.",
+    "review": [
+      {
+        "field": "comparison.models[].specs.in_a / out_a",
+        "text": "Output current DC 15…955 A; input current AC 12…1,040 A",
+        "why": "Specifications table rows are mis-aligned in the text layer (row labels shifted); assigned the 'Rated Output Current DC' and 'Rated Input Current AC' rows by order. Check against the PDF.",
+        "source": "YEU_INV_D1000_EN_v7, Specifications page"
+      },
+      {
+        "field": "comparison.common Carrier frequency",
+        "text": "6 / 4 / 6 / 4 / 2 kHz (per model groups)",
+        "why": "Carrier frequency row cannot be mapped to models from the text layer; left out of the table (spec_groups says 4 or 6 kHz, PDF row also shows 2).",
+        "source": "YEU_INV_D1000_EN_v7, Specifications page"
+      },
+      {
+        "field": "comparison.models[].specs.kit (400 V)",
+        "text": "D1KIT40005A□□AB … D1KIT40630A□AAB",
+        "why": "□ = selectable letters in the catalog (EMC filter A/B, LCL filter IP A/B); written as in the order table.",
+        "source": "YEU_INV_D1000_EN_v7, Data 400–480 VAC table"
+      },
+      {
+        "field": "comparison.models[].model_code",
+        "text": "CIMR-DC2A0005BAA vs CIMR-DC2A0030AAA",
+        "why": "Suffix B for 0005–0020, A from 0030 as printed; meaning of the suffix letter not stated.",
+        "source": "YEU_INV_D1000_EN_v7, Data tables"
+      },
+      {
+        "field": "comparison.accessories EZZ020800□ / PS-A10LB / PS-A10HB",
+        "text": "Options list",
+        "why": "Options table text is scrambled; code-to-description pairing follows the R1000 brochure options table that has the same layout. LB/HB difference not stated.",
+        "source": "YEU_INV_D1000_EN_v7, Options; YEU_INV_R1000_EN_v4, Options"
+      }
+    ],
+    "comparison_sources": [
+      {
+        "label": "D1000 Regenerative Converter Unit brochure (YEU_INV_D1000_EN_v7), Yaskawa Europe, Technical data / Specifications / Dimensions pages",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d2109"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Input voltage",
+        "label_th": "แรงดันไฟเข้า",
+        "value": "200 V class: three-phase 200–240 VAC; 400 V class: three-phase 380–480 VAC; -15% to +10%, 50/60 Hz ±2%"
+      },
+      {
+        "label_en": "Input power factor",
+        "label_th": "Power factor อินพุต",
+        "value": "0.99 min. (rated operation)"
+      },
+      {
+        "label_en": "Overload capability",
+        "label_th": "พิกัดโหลดเกิน",
+        "value": "Operation stops after 60 s at 150% of rated output current"
+      },
+      {
+        "label_en": "Output voltage accuracy",
+        "label_th": "ความแม่นยำแรงดันเอาต์พุต",
+        "value": "±5%"
+      },
+      {
+        "label_en": "Power supply frequency fault",
+        "label_th": "ความถี่ไฟเข้าผิดปกติ",
+        "value": "Operation stops for a deviation of ±6 Hz or more from the rated input frequency"
+      },
+      {
+        "label_en": "Package content",
+        "label_th": "ชุดแพ็กเกจประกอบด้วย",
+        "value": "D1000 unit, input reactor(s), harmonic filter module or kit; EMC filter optional"
+      },
+      {
+        "label_en": "Protection design",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP00/IP20 open type enclosure, indoor use"
+      },
+      {
+        "label_en": "Standards",
+        "label_th": "มาตรฐาน",
+        "value": "D1000 unit: UL508C, IEC 61800-5-1, IEC 61800-3, RoHS; LCL filter: EN 61558-2-20, RoHS (not UL-certified)"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "-10 to +50 °C (IP00/open chassis)"
+      },
+      {
+        "label_en": "Storage temperature",
+        "label_th": "อุณหภูมิเก็บรักษา",
+        "value": "-20 to +60 °C"
+      },
+      {
+        "label_en": "Humidity",
+        "label_th": "ความชื้น",
+        "value": "95% RH or less (non-condensing)"
+      },
+      {
+        "label_en": "Altitude",
+        "label_th": "ความสูงติดตั้ง",
+        "value": "Up to 1,000 m (output derating required above 1,000 m, max. 3,000 m)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "vclass",
+        "label_en": "Voltage class",
+        "label_th": "คลาสแรงดัน",
+        "unit": "",
+        "tab": "Ratings",
+        "align": "left"
+      },
+      {
+        "key": "kit",
+        "label_en": "Kit order number",
+        "label_th": "รหัสสั่งชุดแพ็กเกจ",
+        "unit": "",
+        "tab": "Package",
+        "align": "left"
+      },
+      {
+        "key": "motor",
+        "label_en": "Max. applicable motor",
+        "label_th": "มอเตอร์สูงสุดที่ใช้ได้",
+        "unit": "kW",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "Max. motor (kW)",
+        "short_label_th": "มอเตอร์สูงสุด (kW)"
+      },
+      {
+        "key": "out_kw",
+        "label_en": "Rated output capacity",
+        "label_th": "พิกัดกำลังเอาต์พุต",
+        "unit": "kW",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "Rated output (kW)"
+      },
+      {
+        "key": "out_a",
+        "label_en": "Rated output current DC",
+        "label_th": "กระแสเอาต์พุตพิกัด DC",
+        "unit": "A",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "Output current DC (A)",
+        "short_label_th": "กระแสเอาต์พุต DC (A)"
+      },
+      {
+        "key": "in_a",
+        "label_en": "Rated input current AC",
+        "label_th": "กระแสอินพุตพิกัด AC",
+        "unit": "A",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "Input current AC (A)",
+        "short_label_th": "กระแสอินพุต AC (A)"
+      },
+      {
+        "key": "out_v",
+        "label_en": "Rated output voltage",
+        "label_th": "แรงดันเอาต์พุตพิกัด",
+        "unit": "VDC",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_th": "แรงดันเอาต์พุต (VDC)"
+      },
+      {
+        "key": "reactor",
+        "label_en": "AC input reactor",
+        "label_th": "AC input reactor",
+        "unit": "",
+        "tab": "Package",
+        "align": "left"
+      },
+      {
+        "key": "hfilter",
+        "label_en": "Harmonic filter",
+        "label_th": "ฟิลเตอร์ฮาร์มอนิก",
+        "unit": "",
+        "tab": "Package",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "CIMR-DC2A0005BAA",
+        "specs": {
+          "vclass": "200 V",
+          "kit": "D1KIT20005ABAAA",
+          "motor": "3.7",
+          "out_kw": "5",
+          "out_a": "15",
+          "in_a": "12",
+          "out_v": "330",
+          "reactor": "100-106-071",
+          "hfilter": "EUJ710800.KM"
+        }
+      },
+      {
+        "model_code": "CIMR-DC2A0010BAA",
+        "specs": {
+          "vclass": "200 V",
+          "kit": "D1KIT20010ABAAA",
+          "motor": "7.5",
+          "out_kw": "10",
+          "out_a": "30",
+          "in_a": "29",
+          "out_v": "330",
+          "reactor": "100-106-072",
+          "hfilter": "EUJ710810.KM"
+        }
+      },
+      {
+        "model_code": "CIMR-DC2A0020BAA",
+        "specs": {
+          "vclass": "200 V",
+          "kit": "D1KIT20020ABAAA",
+          "motor": "15",
+          "out_kw": "20",
+          "out_a": "61",
+          "in_a": "57",
+          "out_v": "330",
+          "reactor": "100-106-073",
+          "hfilter": "EUJ710820.KM"
+        }
+      },
+      {
+        "model_code": "CIMR-DC2A0030AAA",
+        "specs": {
+          "vclass": "200 V",
+          "kit": "D1KIT20030ABAAA",
+          "motor": "22",
+          "out_kw": "30",
+          "out_a": "90",
+          "in_a": "83",
+          "out_v": "330",
+          "reactor": "100-106-074",
+          "hfilter": "EUJ710830.KM"
+        }
+      },
+      {
+        "model_code": "CIMR-DC2A0050AAA",
+        "specs": {
+          "vclass": "200 V",
+          "kit": "D1KIT20050ABAAA",
+          "motor": "37",
+          "out_kw": "50",
+          "out_a": "152",
+          "in_a": "140",
+          "out_v": "330",
+          "reactor": "100-106-075",
+          "hfilter": "EUJ710840.KM"
+        }
+      },
+      {
+        "model_code": "CIMR-DC2A0065AAA",
+        "specs": {
+          "vclass": "200 V",
+          "kit": "D1KIT20065ABAAA",
+          "motor": "55",
+          "out_kw": "65",
+          "out_a": "197",
+          "in_a": "200",
+          "out_v": "330",
+          "reactor": "100-106-076",
+          "hfilter": "EUJ710850.KM"
+        }
+      },
+      {
+        "model_code": "CIMR-DC2A0090AAA",
+        "specs": {
+          "vclass": "200 V",
+          "kit": "D1KIT20090ABAAA",
+          "motor": "75",
+          "out_kw": "90",
+          "out_a": "273",
+          "in_a": "270",
+          "out_v": "330",
+          "reactor": "100-106-077",
+          "hfilter": "EUJ710860.KM"
+        }
+      },
+      {
+        "model_code": "CIMR-DC2A0130AAA",
+        "specs": {
+          "vclass": "200 V",
+          "kit": "D1KIT20130ABAAA",
+          "motor": "110",
+          "out_kw": "130",
+          "out_a": "394",
+          "in_a": "400",
+          "out_v": "330",
+          "reactor": "100-106-078",
+          "hfilter": "EUJ710871.KM"
+        }
+      },
+      {
+        "model_code": "CIMR-DC4A0005BAA",
+        "specs": {
+          "vclass": "400 V",
+          "kit": "D1KIT40005A□□AB",
+          "motor": "3.7",
+          "out_kw": "5",
+          "out_a": "8",
+          "in_a": "8",
+          "out_v": "660",
+          "reactor": "–",
+          "hfilter": "B84143G0008R176"
+        }
+      },
+      {
+        "model_code": "CIMR-DC4A0010BAA",
+        "specs": {
+          "vclass": "400 V",
+          "kit": "D1KIT40010A□□AB",
+          "motor": "7.5",
+          "out_kw": "10",
+          "out_a": "15",
+          "in_a": "16",
+          "out_v": "660",
+          "reactor": "–",
+          "hfilter": "B84143G0016R176"
+        }
+      },
+      {
+        "model_code": "CIMR-DC4A0020BAA",
+        "specs": {
+          "vclass": "400 V",
+          "kit": "D1KIT40020A□□AB",
+          "motor": "15",
+          "out_kw": "20",
+          "out_a": "30",
+          "in_a": "30",
+          "out_v": "660",
+          "reactor": "–",
+          "hfilter": "B84143G0030R176"
+        }
+      },
+      {
+        "model_code": "CIMR-DC4A0030AAA",
+        "specs": {
+          "vclass": "400 V",
+          "kit": "D1KIT40030A□□AB",
+          "motor": "22",
+          "out_kw": "30",
+          "out_a": "45",
+          "in_a": "43",
+          "out_v": "660",
+          "reactor": "–",
+          "hfilter": "B84143G0043R176"
+        }
+      },
+      {
+        "model_code": "CIMR-DC4A0040AAA",
+        "specs": {
+          "vclass": "400 V",
+          "kit": "D1KIT40040A□□AB",
+          "motor": "30",
+          "out_kw": "40",
+          "out_a": "61",
+          "in_a": "58",
+          "out_v": "660",
+          "reactor": "–",
+          "hfilter": "B84143G0058R176"
+        }
+      },
+      {
+        "model_code": "CIMR-DC4A0060AAA",
+        "specs": {
+          "vclass": "400 V",
+          "kit": "D1KIT40060A□AAB",
+          "motor": "45",
+          "out_kw": "60",
+          "out_a": "91",
+          "in_a": "86",
+          "out_v": "660",
+          "reactor": "–",
+          "hfilter": "B84143G0086R176"
+        }
+      },
+      {
+        "model_code": "CIMR-DC4A0100AAA",
+        "specs": {
+          "vclass": "400 V",
+          "kit": "D1KIT40100A□AAB",
+          "motor": "75",
+          "out_kw": "100",
+          "out_a": "152",
+          "in_a": "145",
+          "out_v": "660",
+          "reactor": "–",
+          "hfilter": "B84143G0145R176"
+        }
+      },
+      {
+        "model_code": "CIMR-DC4A0130AAA",
+        "specs": {
+          "vclass": "400 V",
+          "kit": "D1KIT40130A□AAB",
+          "motor": "110",
+          "out_kw": "130",
+          "out_a": "197",
+          "in_a": "210",
+          "out_v": "660",
+          "reactor": "–",
+          "hfilter": "B84143G0210S176"
+        }
+      },
+      {
+        "model_code": "CIMR-DC4A0185AAA",
+        "specs": {
+          "vclass": "400 V",
+          "kit": "D1KIT40185A□AAB",
+          "motor": "160",
+          "out_kw": "185",
+          "out_a": "280",
+          "in_a": "300",
+          "out_v": "660",
+          "reactor": "–",
+          "hfilter": "B84143G0300S176"
+        }
+      },
+      {
+        "model_code": "CIMR-DC4A0270AAA",
+        "specs": {
+          "vclass": "400 V",
+          "kit": "D1KIT40270A□AAB",
+          "motor": "220",
+          "out_kw": "270",
+          "out_a": "409",
+          "in_a": "410",
+          "out_v": "660",
+          "reactor": "–",
+          "hfilter": "B84143G0410S176"
+        }
+      },
+      {
+        "model_code": "CIMR-DC4A0370AAA",
+        "specs": {
+          "vclass": "400 V",
+          "kit": "D1KIT40370A□AAB",
+          "motor": "315",
+          "out_kw": "370",
+          "out_a": "561",
+          "in_a": "560",
+          "out_v": "660",
+          "reactor": "–",
+          "hfilter": "B84143G0560S176"
+        }
+      },
+      {
+        "model_code": "CIMR-DC4A0630AAA",
+        "specs": {
+          "vclass": "400 V",
+          "kit": "D1KIT40630A□AAB",
+          "motor": "560",
+          "out_kw": "630",
+          "out_a": "955",
+          "in_a": "1,040",
+          "out_v": "660",
+          "reactor": "–",
+          "hfilter": "B84143G1140S176"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "B84143A0020R106",
+        "category_en": "EMC filter (optional)",
+        "category_th": "ฟิลเตอร์ EMC (ออปชัน)",
+        "description_en": "400 V class, for CIMR-DC4A0005, CIMR-DC4A0010",
+        "description_th": "รุ่น 400 V สำหรับ CIMR-DC4A0005, CIMR-DC4A0010"
+      },
+      {
+        "model_code": "B84143A0035R106",
+        "category_en": "EMC filter (optional)",
+        "category_th": "ฟิลเตอร์ EMC (ออปชัน)",
+        "description_en": "400 V class, for CIMR-DC4A0020",
+        "description_th": "รุ่น 400 V สำหรับ CIMR-DC4A0020"
+      },
+      {
+        "model_code": "B84143A0065R106",
+        "category_en": "EMC filter (optional)",
+        "category_th": "ฟิลเตอร์ EMC (ออปชัน)",
+        "description_en": "400 V class, for CIMR-DC4A0030, CIMR-DC4A0040",
+        "description_th": "รุ่น 400 V สำหรับ CIMR-DC4A0030, CIMR-DC4A0040"
+      },
+      {
+        "model_code": "B84143B0180S080",
+        "category_en": "EMC filter (optional)",
+        "category_th": "ฟิลเตอร์ EMC (ออปชัน)",
+        "description_en": "400 V class, for CIMR-DC4A0060, CIMR-DC4A0100",
+        "description_th": "รุ่น 400 V สำหรับ CIMR-DC4A0060, CIMR-DC4A0100"
+      },
+      {
+        "model_code": "B84143B0400S080",
+        "category_en": "EMC filter (optional)",
+        "category_th": "ฟิลเตอร์ EMC (ออปชัน)",
+        "description_en": "400 V class, for CIMR-DC4A0130, CIMR-DC4A0185",
+        "description_th": "รุ่น 400 V สำหรับ CIMR-DC4A0130, CIMR-DC4A0185"
+      },
+      {
+        "model_code": "B84143B1000S080",
+        "category_en": "EMC filter (optional)",
+        "category_th": "ฟิลเตอร์ EMC (ออปชัน)",
+        "description_en": "400 V class, for CIMR-DC4A0270, CIMR-DC4A0370",
+        "description_th": "รุ่น 400 V สำหรับ CIMR-DC4A0270, CIMR-DC4A0370"
+      },
+      {
+        "model_code": "B84143B1600S080",
+        "category_en": "EMC filter (optional)",
+        "category_th": "ฟิลเตอร์ EMC (ออปชัน)",
+        "description_en": "400 V class, for CIMR-DC4A0630",
+        "description_th": "รุ่น 400 V สำหรับ CIMR-DC4A0630"
+      },
+      {
+        "model_code": "B84143Q0008R176",
+        "category_en": "IP20 cover (optional)",
+        "category_th": "ฝาครอบ IP20 (ออปชัน)",
+        "description_en": "For LCL filter, 400 V class, CIMR-DC4A0005",
+        "description_th": "สำหรับ LCL filter รุ่น 400 V CIMR-DC4A0005"
+      },
+      {
+        "model_code": "B84143Q0016R176",
+        "category_en": "IP20 cover (optional)",
+        "category_th": "ฝาครอบ IP20 (ออปชัน)",
+        "description_en": "For LCL filter, 400 V class, CIMR-DC4A0010, CIMR-DC4A0020",
+        "description_th": "สำหรับ LCL filter รุ่น 400 V CIMR-DC4A0010, CIMR-DC4A0020"
+      },
+      {
+        "model_code": "B84143Q0043R176",
+        "category_en": "IP20 cover (optional)",
+        "category_th": "ฝาครอบ IP20 (ออปชัน)",
+        "description_en": "For LCL filter, 400 V class, CIMR-DC4A0030, CIMR-DC4A0040",
+        "description_th": "สำหรับ LCL filter รุ่น 400 V CIMR-DC4A0030, CIMR-DC4A0040"
+      },
+      {
+        "model_code": "AO-A3",
+        "category_en": "I/O option",
+        "category_th": "ออปชัน I/O",
+        "description_en": "Analog output card, 2 channels, -10 to +10 VDC (resolution 1/2048)",
+        "description_th": "การ์ดเอาต์พุตอนาล็อก 2 ช่อง -10 ถึง +10 VDC (ความละเอียด 1/2048)"
+      },
+      {
+        "model_code": "DO-A3",
+        "category_en": "I/O option",
+        "category_th": "ออปชัน I/O",
+        "description_en": "Digital output card: 6 photocoupler outputs (48 V, 50 mA or less), 2 relay contacts (250 VAC/30 VDC, 1 A max.)",
+        "description_th": "การ์ดเอาต์พุตดิจิทัล: photocoupler 6 จุด (48 V, ไม่เกิน 50 mA), รีเลย์ 2 จุด (250 VAC/30 VDC, สูงสุด 1 A)"
+      },
+      {
+        "model_code": "SI-C3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "CC-Link",
+        "description_th": "CC-Link"
+      },
+      {
+        "model_code": "SI-N3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "DeviceNet",
+        "description_th": "DeviceNet"
+      },
+      {
+        "model_code": "SI-ES3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "EtherCAT",
+        "description_th": "EtherCAT"
+      },
+      {
+        "model_code": "SI-EN3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "EtherNet/IP",
+        "description_th": "EtherNet/IP"
+      },
+      {
+        "model_code": "SI-EN3D",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "EtherNet/IP, dual port",
+        "description_th": "EtherNet/IP แบบ 2 พอร์ต"
+      },
+      {
+        "model_code": "SI-T3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "MECHATROLINK-II",
+        "description_th": "MECHATROLINK-II"
+      },
+      {
+        "model_code": "SI-EM3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "Modbus/TCP",
+        "description_th": "Modbus/TCP"
+      },
+      {
+        "model_code": "SI-EM3D",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "Modbus/TCP, dual port",
+        "description_th": "Modbus/TCP แบบ 2 พอร์ต"
+      },
+      {
+        "model_code": "SI-P3",
+        "category_en": "Communication option",
+        "category_th": "ออปชันสื่อสาร",
+        "description_en": "PROFIBUS-DP",
+        "description_th": "PROFIBUS-DP"
+      },
+      {
+        "model_code": "PS-A10LB",
+        "category_en": "Power supply",
+        "category_th": "แหล่งจ่ายไฟ",
+        "description_en": "24 V power supply for control circuit and option cards when main circuit power is off",
+        "description_th": "แหล่งจ่าย 24 V เลี้ยงวงจรควบคุมและการ์ดออปชันขณะตัดไฟวงจรหลัก"
+      },
+      {
+        "model_code": "PS-A10HB",
+        "category_en": "Power supply",
+        "category_th": "แหล่งจ่ายไฟ",
+        "description_en": "24 V power supply for control circuit and option cards when main circuit power is off",
+        "description_th": "แหล่งจ่าย 24 V เลี้ยงวงจรควบคุมและการ์ดออปชันขณะตัดไฟวงจรหลัก"
+      },
+      {
+        "model_code": "JVOP-181",
+        "category_en": "Copy unit",
+        "category_th": "ชุดคัดลอกพารามิเตอร์",
+        "description_en": "USB copy unit: parameter copy/backup and USB converter for PC tools",
+        "description_th": "ชุดคัดลอก/สำรองพารามิเตอร์ และตัวแปลง USB สำหรับซอฟต์แวร์บน PC"
+      },
+      {
+        "model_code": "JVOP-V11001",
+        "category_en": "Mounting frame",
+        "category_th": "เฟรมติดตั้ง",
+        "description_en": "IP65 mounting frame for the LCD operator on a cabinet wall or door",
+        "description_th": "เฟรม IP65 สำหรับติดตั้ง LCD operator ที่ผนังหรือประตูตู้"
+      },
+      {
+        "model_code": "EZZ020800□",
+        "category_en": "Mounting kit",
+        "category_th": "ชุดติดตั้ง",
+        "description_en": "Heatsink outside mounting kit (suffix per model)",
+        "description_th": "ชุดติดตั้งฮีตซิงก์นอกตู้ (ตัวท้ายตามรุ่น)"
+      }
+    ]
   }
 }

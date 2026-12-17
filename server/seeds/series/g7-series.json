@@ -419,6 +419,11 @@
         "file": "SG.G7.01 (G7 Specification Guide)",
         "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SG.G7.01&cmd=documents&openNewTab=true&documentName=SG.G7.01.pdf",
         "why": "Download returned an HTML page instead of a PDF; not needed for core content."
+      },
+      {
+        "file": "DT.G7.01 / CA.G7.01",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=DT.G7.01&cmd=documents&openNewTab=true&documentName=DT.G7.01.pdf",
+        "reason": "bot challenge page instead of PDF (comparison pass); needed for per-model ratings table"
       }
     ],
     "missing": [
@@ -430,6 +435,7 @@
       "model_code_pattern": "CIMR-G7U{voltage}{capacity}{enclosure}, e.g. CIMR-G7U20P41B, CIMR-G7U40P41B (DT.G7.01, manual Table 1.1). Voltage: 2 = 200-240 V, 4 = 380-480 V. 200 V class 20P4 to 2110, 400 V class 40P4 to 4300 (42 models).",
       "prefix_note": "model_prefixes null per task: no G7 products in DB.",
       "other_docs_seen": "TM.G7.02, TM.G7.11, TM.G7SW.064/117 (software manuals), PL.G7.02 (transition guide GPD515/G5 to G7), SG.G7.10 not downloaded."
-    }
+    },
+    "comparison_skip": "No per-model datasheet could be downloaded: yaskawa.com returns a bot-challenge page; no Yaskawa EU equivalent document."
   }
 }

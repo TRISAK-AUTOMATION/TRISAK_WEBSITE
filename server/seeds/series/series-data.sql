@@ -1,4 +1,4 @@
--- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77 exported 2026-12-15T02:23:44.815Z
+-- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77 exported 2026-12-17T01:34:36.729Z
 
 BEGIN;
 
@@ -22,7 +22,7 @@ HMI บน PC หรือจอขนาดใหญ่ด้วย Soft-NA', '
 ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
 
 INSERT INTO series (id, brand_id, category_id, name, slug, tagline, description, image_url, is_new, sort_order, is_active, updated_at, tagline_th, description_th, key_specs, highlights, spec_groups, applications_en, applications_th, catalog_url, is_legacy, replaced_by_id, model_prefixes, sources, application_items)
-VALUES (9, 1, 66, 'NX Series', 'nx-series', 'Machine automation controllers that run logic, motion and networks in one.', 'The NX family controls a machine''s sequence, its servo axes and its networks from one controller, programmed in Sysmac Studio. The compact NX1P2 adds EtherCAT motion, built-in I/O and NX Unit expansion to small and mid-size machines, and the range scales up to high-end NX controllers for complete lines.', '/uploads/1795059404774-656900217.webp', true, 0, true, '2026-12-14T10:44:57.448Z', 'ตัวควบคุมเครื่องจักรที่รวมลอจิก โมชัน และเครือข่ายไว้ในตัวเดียว', 'ตระกูล NX ควบคุมทั้งลำดับการทำงาน แกนเซอร์โว และเครือข่ายของเครื่องจักรด้วยตัวควบคุมเดียว เขียนโปรแกรมด้วย Sysmac Studio รุ่นคอมแพค NX1P2 มีโมชันผ่าน EtherCAT, I/O ในตัว และต่อขยาย NX Unit ได้ เหมาะกับเครื่องจักรขนาดเล็กถึงกลาง และมีรุ่นสูงขึ้นไปสำหรับทั้งไลน์การผลิต', '[{"value":"8 axes","note_en":"NX1P2","note_th":"NX1P2","label_en":"EtherCAT control","label_th":"ควบคุมผ่าน EtherCAT"},{"value":"4 axes","note_en":"NX1P2","note_th":"NX1P2","label_en":"Synchronized motion","label_th":"โมชันแบบซิงโครไนซ์"},{"value":"8 units","note_en":"NX1P2","note_th":"NX1P2","label_en":"NX Unit expansion","label_th":"ต่อขยาย NX Unit"},{"value":"EtherCAT + EtherNet/IP","label_en":"Built-in ports","label_th":"พอร์ตในตัว"}]'::jsonb, '[{"icon":"circuit-motor","image":"/images/solutions/drive-motion.webp","body_en":"Sequence control plus four synchronized axes with cams","body_th":"ควบคุมซีเควนซ์พร้อมแกนซิงโครไนซ์ 4 แกนและแคม","note_en":"NX1P2 only","note_th":"เฉพาะ NX1P2","title_en":"Logic and motion","title_th":"ลอจิกและโมชัน"},{"icon":"network","image":"/images/solutions/smart-factory.webp","body_en":"Drives, inverters and remote I/O on one cable","body_th":"ต่อไดรฟ์ อินเวอร์เตอร์ และ remote I/O บนสายเดียว","note_en":"","note_th":"","title_en":"EtherCAT built in","title_th":"EtherCAT ในตัว"},{"icon":"stack-2","image":"","body_en":"Add up to eight units to the CPU","body_th":"เพิ่มได้สูงสุด 8 ยูนิตบน CPU","note_en":"NX1P2 only","note_th":"เฉพาะ NX1P2","title_en":"NX Unit expansion","title_th":"ขยาย NX Unit"},{"icon":"puzzle","image":"","body_en":"Up to two boards for serial or analog I/O","body_th":"เพิ่มบอร์ดได้ 2 ชุดสำหรับ serial หรือ analog I/O","note_en":"NX1P2 only","note_th":"เฉพาะ NX1P2","title_en":"Option boards","title_th":"บอร์ดเสริม"},{"icon":"code","image":"","body_en":"Programs logic, motion and networks in one tool","body_th":"เขียนโปรแกรมลอจิก โมชัน และเครือข่ายในเครื่องมือเดียว","note_en":"","note_th":"","title_en":"Sysmac Studio","title_th":"Sysmac Studio"}]'::jsonb, '[{"rows":[{"value":"Up to 8 (by model)","label_en":"EtherCAT controlled axes","label_th":"แกนที่ควบคุมผ่าน EtherCAT"},{"value":"Up to 4 (by model)","label_en":"Synchronized axes","label_th":"แกนแบบซิงโครไนซ์"},{"value":"Electronic cams, interpolation","label_en":"Functions","label_th":"ฟังก์ชัน"}],"title_en":"Motion (NX1P2)","title_th":"โมชัน (NX1P2)"},{"rows":[{"value":"Master, Class B, 100BASE-TX","label_en":"EtherCAT","label_th":"EtherCAT"},{"value":"EtherNet/IP","label_en":"Plant network","label_th":"เครือข่ายโรงงาน"}],"title_en":"Communication","title_th":"การสื่อสาร"},{"rows":[{"value":"Up to 8","label_en":"NX Units","label_th":"NX Unit"},{"value":"Up to 2 (serial / analog I/O)","label_en":"Option boards","label_th":"Option board"}],"title_en":"Expansion (NX1P2)","title_th":"การขยาย (NX1P2)"},{"rows":[{"value":"Sysmac Studio","label_en":"Programming","label_th":"การเขียนโปรแกรม"}],"title_en":"Software","title_th":"ซอฟต์แวร์"}]'::jsonb, 'Packaging machines
+VALUES (9, 1, 66, 'NX Series', 'nx-series', 'Machine automation controllers that run logic, motion and networks in one.', 'The NX family controls a machine''s sequence, its servo axes and its networks from one controller, programmed in Sysmac Studio. The compact NX1P2 adds EtherCAT motion, built-in I/O and NX Unit expansion to small and mid-size machines, and the range scales up to high-end NX controllers for complete lines.', '/uploads/1795059404774-656900217.webp', true, 0, true, '2026-12-14T10:44:57.448Z', 'ตัวควบคุมเครื่องจักรที่รวมลอจิก โมชัน และเครือข่ายไว้ในตัวเดียว', 'ตระกูล NX ควบคุมทั้งลำดับการทำงาน แกนเซอร์โว และเครือข่ายของเครื่องจักรด้วยตัวควบคุมเดียว เขียนโปรแกรมด้วย Sysmac Studio รุ่นคอมแพค NX1P2 มีโมชันผ่าน EtherCAT, I/O ในตัว และต่อขยาย NX Unit ได้ เหมาะกับเครื่องจักรขนาดเล็กถึงกลาง และมีรุ่นสูงขึ้นไปสำหรับทั้งไลน์การผลิต', '[{"value":"8 axes","note_en":"NX1P2","note_th":"NX1P2","label_en":"EtherCAT control","label_th":"ควบคุมผ่าน EtherCAT"},{"value":"4 axes","note_en":"NX1P2","note_th":"NX1P2","label_en":"Synchronized motion","label_th":"โมชันแบบซิงโครไนซ์"},{"value":"8 units","note_en":"NX1P2","note_th":"NX1P2","label_en":"NX Unit expansion","label_th":"ต่อขยาย NX Unit"},{"value":"EtherCAT","note_en":"Plus EtherNet/IP","note_th":"และ EtherNet/IP","label_en":"Built-in ports","label_th":"พอร์ตในตัว"}]'::jsonb, '[{"icon":"circuit-motor","image":"/images/solutions/drive-motion.webp","body_en":"Sequence control plus four synchronized axes with cams","body_th":"ควบคุมซีเควนซ์พร้อมแกนซิงโครไนซ์ 4 แกนและแคม","note_en":"NX1P2 only","note_th":"เฉพาะ NX1P2","title_en":"Logic and motion","title_th":"ลอจิกและโมชัน"},{"icon":"network","image":"/images/solutions/smart-factory.webp","body_en":"Drives, inverters and remote I/O on one cable","body_th":"ต่อไดรฟ์ อินเวอร์เตอร์ และ remote I/O บนสายเดียว","note_en":"","note_th":"","title_en":"EtherCAT built in","title_th":"EtherCAT ในตัว"},{"icon":"stack-2","image":"","body_en":"Add up to eight units to the CPU","body_th":"เพิ่มได้สูงสุด 8 ยูนิตบน CPU","note_en":"NX1P2 only","note_th":"เฉพาะ NX1P2","title_en":"NX Unit expansion","title_th":"ขยาย NX Unit"},{"icon":"puzzle","image":"","body_en":"Up to two boards for serial or analog I/O","body_th":"เพิ่มบอร์ดได้ 2 ชุดสำหรับ serial หรือ analog I/O","note_en":"NX1P2 only","note_th":"เฉพาะ NX1P2","title_en":"Option boards","title_th":"บอร์ดเสริม"},{"icon":"code","image":"","body_en":"Programs logic, motion and networks in one tool","body_th":"เขียนโปรแกรมลอจิก โมชัน และเครือข่ายในเครื่องมือเดียว","note_en":"","note_th":"","title_en":"Sysmac Studio","title_th":"Sysmac Studio"}]'::jsonb, '[{"rows":[{"value":"Up to 8 (by model)","label_en":"EtherCAT controlled axes","label_th":"แกนที่ควบคุมผ่าน EtherCAT"},{"value":"Up to 4 (by model)","label_en":"Synchronized axes","label_th":"แกนแบบซิงโครไนซ์"},{"value":"Electronic cams, interpolation","label_en":"Functions","label_th":"ฟังก์ชัน"}],"title_en":"Motion (NX1P2)","title_th":"โมชัน (NX1P2)"},{"rows":[{"value":"Master, Class B, 100BASE-TX","label_en":"EtherCAT","label_th":"EtherCAT"},{"value":"EtherNet/IP","label_en":"Plant network","label_th":"เครือข่ายโรงงาน"}],"title_en":"Communication","title_th":"การสื่อสาร"},{"rows":[{"value":"Up to 8","label_en":"NX Units","label_th":"NX Unit"},{"value":"Up to 2 (serial / analog I/O)","label_en":"Option boards","label_th":"Option board"}],"title_en":"Expansion (NX1P2)","title_th":"การขยาย (NX1P2)"},{"rows":[{"value":"Sysmac Studio","label_en":"Programming","label_th":"การเขียนโปรแกรม"}],"title_en":"Software","title_th":"ซอฟต์แวร์"}]'::jsonb, 'Packaging machines
 Assembly and pick-and-place
 Conveyors and material handling', 'เครื่องบรรจุภัณฑ์
 เครื่องประกอบและหยิบวาง
@@ -84,7 +84,7 @@ Detecting workpieces of any color', 'สายพานลำเลียงแ�
 ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
 
 INSERT INTO series (id, brand_id, category_id, name, slug, tagline, description, image_url, is_new, sort_order, is_active, updated_at, tagline_th, description_th, key_specs, highlights, spec_groups, applications_en, applications_th, catalog_url, is_legacy, replaced_by_id, model_prefixes, sources, application_items)
-VALUES (20, 1, 60, 'CJ3M Series', 'cj3m-series', 'Next-generation CJ PLC with built-in security, larger capacity and CPU-only upgrade from CJ2M.', 'CJ3M is the latest CPU of the CJ Series. It runs existing CJ2M programs and I/O Units, doubles the system size to 5,120 I/O points over seven expansion racks, and adds encrypted communications and user authentication. Five models with built-in EtherNet/IP and five without cover program capacities from 5K to 100K steps.', '/uploads/1796289476246-1317413419.jpg', true, 1, true, '2026-12-14T10:44:57.448Z', 'PLC ตระกูล CJ รุ่นใหม่ มีระบบความปลอดภัยในตัว ความจุมากขึ้น อัปเกรดจาก CJ2M ได้แค่เปลี่ยน CPU', 'CJ3M คือ CPU รุ่นล่าสุดของ CJ Series ใช้โปรแกรมและ I/O Unit ของ CJ2M เดิมได้ ขยายระบบได้เป็นสองเท่าถึง 5,120 จุด บนแร็คขยาย 7 ชุด และเพิ่มการสื่อสารแบบเข้ารหัสกับการยืนยันตัวตนผู้ใช้ มีให้เลือก 5 รุ่นที่มี EtherNet/IP ในตัว และ 5 รุ่นที่ไม่มี ความจุโปรแกรมตั้งแต่ 5K ถึง 100K สเต็ป', '[{"value":"5,120","note_en":"","note_th":"","label_en":"Max. I/O points","label_th":"จำนวน I/O สูงสุด"},{"value":"80 units","note_en":"7 expansion racks","note_th":"แร็คขยาย 7 ชุด","label_en":"Max. I/O units","label_th":"จำนวนยูนิตสูงสุด"},{"value":"100K steps","note_en":"CJ3M-CPU35 / CPU15","note_th":"CJ3M-CPU35 / CPU15","label_en":"Max. program capacity","label_th":"ความจุโปรแกรมสูงสุด"},{"value":"0.04 µs","label_en":"LD instruction execution time","label_th":"เวลาประมวลผลคำสั่ง LD"}]'::jsonb, '[{"icon":"cpu-2","image":"","body_en":"Runs existing CJ2M programs, memory maps and I/O Units","body_th":"ใช้โปรแกรม แผนผังหน่วยความจำ และ I/O Unit ของ CJ2M เดิมได้","note_en":"","note_th":"","title_en":"CPU-only upgrade","title_th":"อัปเกรดแค่ CPU"},{"icon":"shield-lock","image":"","body_en":"Encrypted communications and role-based user authentication","body_th":"สื่อสารแบบเข้ารหัสและยืนยันตัวผู้ใช้ตามบทบาท","note_en":"","note_th":"","title_en":"Built-in security","title_th":"ความปลอดภัยในตัว"},{"icon":"filter","image":"","body_en":"Filters IP packets and controls which ports are open","body_th":"กรอง IP packet และควบคุมการเปิดปิดพอร์ต","note_en":"","note_th":"","title_en":"Network access control","title_th":"ควบคุมการเข้าถึงเครือข่าย"},{"icon":"stack","image":"","body_en":"Twice CJ2M I/O: 5,120 points over seven racks","body_th":"I/O มากกว่า CJ2M สองเท่า 5,120 จุด บน 7 แร็ค","note_en":"","note_th":"","title_en":"Larger systems","title_th":"รองรับระบบใหญ่ขึ้น"},{"icon":"file-code","image":"","body_en":"Up to 100K steps of program","body_th":"โปรแกรมได้สูงสุด 100K steps","note_en":"CJ3M-CPU35 and CPU15","note_th":"รุ่น CJ3M-CPU35 และ CPU15","title_en":"Program capacity","title_th":"ความจุโปรแกรม"},{"icon":"network","image":"","body_en":"12,000 pps bandwidth with Modbus/TCP and socket communications","body_th":"แบนด์วิดท์ 12,000 pps พร้อม Modbus/TCP และ socket","note_en":"","note_th":"","title_en":"Faster communications","title_th":"สื่อสารเร็วขึ้น"},{"icon":"battery","image":"","body_en":"No backup battery to manage","body_th":"ไม่มีแบตเตอรี่สำรองให้ดูแล","note_en":"A battery is needed only for the clock during long power cuts","note_th":"ใช้แบตเตอรี่เฉพาะนาฬิกาเมื่อไฟดับนาน","title_en":"Battery-free","title_th":"ไม่ต้องใช้แบตเตอรี่"},{"icon":"usb","image":"","body_en":"Type-C USB port and SD card slot replace older interfaces","body_th":"ช่อง USB Type-C และ SD card แทนพอร์ตเดิม","note_en":"","note_th":"","title_en":"Standard interfaces","title_th":"พอร์ตมาตรฐาน"}]'::jsonb, '[{"rows":[{"value":"5,120 points","label_en":"Max. I/O points","label_th":"I/O สูงสุด"},{"value":"80 Basic / 80 Special I/O Units, up to 7 expansion racks","label_en":"Max. I/O units","label_th":"ยูนิตสูงสุด"},{"value":"5K / 10K / 20K / 50K / 100K steps","label_en":"Program capacity","label_th":"ความจุโปรแกรม"},{"value":"64K or 352K words (DM 32K, EM 32K words × 1 to 10 banks)","label_en":"Data memory","label_th":"หน่วยความจำข้อมูล"},{"value":"0.04 µs","label_en":"LD instruction execution time","label_th":"เวลาประมวลผลคำสั่ง LD"}],"title_en":"Capacity","title_th":"ความจุ"},{"rows":[{"value":"Up to 15 (CPU3□) / 16 (CPU1□)","label_en":"CPU Bus Units","label_th":"CPU Bus Unit"},{"value":"Positioning up to 4 axes","label_en":"Pulse I/O","label_th":"Pulse I/O"}],"title_en":"Units","title_th":"ยูนิต"},{"rows":[{"value":"EtherNet/IP, 1 port (CJ3M-CPU3□)","label_en":"Built-in port","label_th":"พอร์ตในตัว"},{"value":"Modbus/TCP, socket communications","label_en":"Ethernet functions","label_th":"ฟังก์ชัน Ethernet"},{"value":"12,000 pps","label_en":"Communications bandwidth","label_th":"แบนด์วิดท์สื่อสาร"},{"value":"USB 2.0 Type-C, SD card","label_en":"Interfaces","label_th":"อินเทอร์เฟซ"}],"title_en":"Communication","title_th":"การสื่อสาร"},{"rows":[{"value":"CX-Programmer (CX-One)","label_en":"Software","label_th":"ซอฟต์แวร์"},{"value":"Ladder, ST, SFC","label_en":"Languages","label_th":"ภาษา"}],"title_en":"Programming","title_th":"การเขียนโปรแกรม"}]'::jsonb, 'General machines
+VALUES (20, 1, 60, 'CJ3M Series', 'cj3m-series', 'Next-generation CJ PLC with built-in security, larger capacity and CPU-only upgrade from CJ2M.', 'CJ3M is the latest CPU of the CJ Series. It runs existing CJ2M programs and I/O Units, doubles the system size to 5,120 I/O points over seven expansion racks, and adds encrypted communications and user authentication. Five models with built-in EtherNet/IP and five without cover program capacities from 5K to 100K steps.', '/uploads/1796289476246-1317413419.jpg', true, 1, true, '2026-12-14T10:44:57.448Z', 'PLC ตระกูล CJ รุ่นใหม่ มีระบบความปลอดภัยในตัว ความจุมากขึ้น อัปเกรดจาก CJ2M ได้แค่เปลี่ยน CPU', 'CJ3M คือ CPU รุ่นล่าสุดของ CJ Series ใช้โปรแกรมและ I/O Unit ของ CJ2M เดิมได้ ขยายระบบได้เป็นสองเท่าถึง 5,120 จุด บนแร็คขยาย 7 ชุด และเพิ่มการสื่อสารแบบเข้ารหัสกับการยืนยันตัวตนผู้ใช้ มีให้เลือก 5 รุ่นที่มี EtherNet/IP ในตัว และ 5 รุ่นที่ไม่มี ความจุโปรแกรมตั้งแต่ 5K ถึง 100K สเต็ป', '[{"value":"5,120","note_en":"","note_th":"","label_en":"Max. I/O points","label_th":"จำนวน I/O สูงสุด"},{"value":"80 units","note_en":"7 expansion racks","note_th":"แร็คขยาย 7 ชุด","label_en":"Max. I/O units","label_th":"จำนวนยูนิตสูงสุด"},{"value":"100K steps","note_en":"CJ3M-CPU35 / CPU15","note_th":"CJ3M-CPU35 / CPU15","label_en":"Max. program capacity","label_th":"ความจุโปรแกรมสูงสุด"},{"value":"0.04 µs","label_en":"LD instruction time","label_th":"เวลาประมวลผลคำสั่ง LD"}]'::jsonb, '[{"icon":"cpu-2","image":"","body_en":"Runs existing CJ2M programs, memory maps and I/O Units","body_th":"ใช้โปรแกรม แผนผังหน่วยความจำ และ I/O Unit ของ CJ2M เดิมได้","note_en":"","note_th":"","title_en":"CPU-only upgrade","title_th":"อัปเกรดแค่ CPU"},{"icon":"shield-lock","image":"","body_en":"Encrypted communications and role-based user authentication","body_th":"สื่อสารแบบเข้ารหัสและยืนยันตัวผู้ใช้ตามบทบาท","note_en":"","note_th":"","title_en":"Built-in security","title_th":"ความปลอดภัยในตัว"},{"icon":"filter","image":"","body_en":"Filters IP packets and controls which ports are open","body_th":"กรอง IP packet และควบคุมการเปิดปิดพอร์ต","note_en":"","note_th":"","title_en":"Network access control","title_th":"ควบคุมการเข้าถึงเครือข่าย"},{"icon":"stack","image":"","body_en":"Twice CJ2M I/O: 5,120 points over seven racks","body_th":"I/O มากกว่า CJ2M สองเท่า 5,120 จุด บน 7 แร็ค","note_en":"","note_th":"","title_en":"Larger systems","title_th":"รองรับระบบใหญ่ขึ้น"},{"icon":"file-code","image":"","body_en":"Up to 100K steps of program","body_th":"โปรแกรมได้สูงสุด 100K steps","note_en":"CJ3M-CPU35 and CPU15","note_th":"รุ่น CJ3M-CPU35 และ CPU15","title_en":"Program capacity","title_th":"ความจุโปรแกรม"},{"icon":"network","image":"","body_en":"12,000 pps bandwidth with Modbus/TCP and socket communications","body_th":"แบนด์วิดท์ 12,000 pps พร้อม Modbus/TCP และ socket","note_en":"","note_th":"","title_en":"Faster communications","title_th":"สื่อสารเร็วขึ้น"},{"icon":"battery","image":"","body_en":"No backup battery to manage","body_th":"ไม่มีแบตเตอรี่สำรองให้ดูแล","note_en":"A battery is needed only for the clock during long power cuts","note_th":"ใช้แบตเตอรี่เฉพาะนาฬิกาเมื่อไฟดับนาน","title_en":"Battery-free","title_th":"ไม่ต้องใช้แบตเตอรี่"},{"icon":"usb","image":"","body_en":"Type-C USB port and SD card slot replace older interfaces","body_th":"ช่อง USB Type-C และ SD card แทนพอร์ตเดิม","note_en":"","note_th":"","title_en":"Standard interfaces","title_th":"พอร์ตมาตรฐาน"}]'::jsonb, '[{"rows":[{"value":"5,120 points","label_en":"Max. I/O points","label_th":"I/O สูงสุด"},{"value":"80 Basic / 80 Special I/O Units, up to 7 expansion racks","label_en":"Max. I/O units","label_th":"ยูนิตสูงสุด"},{"value":"5K / 10K / 20K / 50K / 100K steps","label_en":"Program capacity","label_th":"ความจุโปรแกรม"},{"value":"64K or 352K words (DM 32K, EM 32K words × 1 to 10 banks)","label_en":"Data memory","label_th":"หน่วยความจำข้อมูล"},{"value":"0.04 µs","label_en":"LD instruction execution time","label_th":"เวลาประมวลผลคำสั่ง LD"}],"title_en":"Capacity","title_th":"ความจุ"},{"rows":[{"value":"Up to 15 (CPU3□) / 16 (CPU1□)","label_en":"CPU Bus Units","label_th":"CPU Bus Unit"},{"value":"Positioning up to 4 axes","label_en":"Pulse I/O","label_th":"Pulse I/O"}],"title_en":"Units","title_th":"ยูนิต"},{"rows":[{"value":"EtherNet/IP, 1 port (CJ3M-CPU3□)","label_en":"Built-in port","label_th":"พอร์ตในตัว"},{"value":"Modbus/TCP, socket communications","label_en":"Ethernet functions","label_th":"ฟังก์ชัน Ethernet"},{"value":"12,000 pps","label_en":"Communications bandwidth","label_th":"แบนด์วิดท์สื่อสาร"},{"value":"USB 2.0 Type-C, SD card","label_en":"Interfaces","label_th":"อินเทอร์เฟซ"}],"title_en":"Communication","title_th":"การสื่อสาร"},{"rows":[{"value":"CX-Programmer (CX-One)","label_en":"Software","label_th":"ซอฟต์แวร์"},{"value":"Ladder, ST, SFC","label_en":"Languages","label_th":"ภาษา"}],"title_en":"Programming","title_th":"การเขียนโปรแกรม"}]'::jsonb, 'General machines
 Large-scale lines and line expansion
 CJ2M / CS1 replacement
 Simple positioning (up to 4 axes)', 'เครื่องจักรทั่วไป
@@ -226,7 +226,7 @@ VALUES (41, 1, 56, 'ZX2', 'zx2', 'CMOS laser displacement sensor for stable meas
 ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
 
 INSERT INTO series (id, brand_id, category_id, name, slug, tagline, description, image_url, is_new, sort_order, is_active, updated_at, tagline_th, description_th, key_specs, highlights, spec_groups, applications_en, applications_th, catalog_url, is_legacy, replaced_by_id, model_prefixes, sources, application_items)
-VALUES (42, 1, 56, 'ZP-L', 'zp-l', 'Compact laser displacement sensor with stable detection across materials, an OLED amplifier display and free support software.', 'ZP-L is a laser displacement sensor for positioning and height/thickness measurement of around 10 µm to 1 mm. A wide dynamic range (up to x10 million) lets the same settings detect workpieces from black polished surfaces to metal, and measurement is possible at angles up to approx. 85°. Sensor heads cover reference distances of 25, 50, 100, 300 and 600 mm with line or spot beams, in Class 2 or Class 1 laser versions, with resolution down to 0.5 µm. Amplifier units with OLED display come as master and slave units (up to 16 units connected) or IO-Link compatible units, and the ZP-EIP (EtherNet/IP) and ZP-RSA (RS-232C) communication units connect to PLCs and PCs. The free support software Wave Inspire ZP lets you monitor measurement waveforms, compare and restore settings and copy settings to other units.', '/uploads/1796374010074-1131387482.jpg', true, 0, true, '2026-12-14T10:44:57.448Z', 'เซนเซอร์วัดระยะด้วยเลเซอร์ขนาดกะทัดรัด ตรวจจับได้เสถียรกับวัสดุหลากหลาย แอมพลิฟายเออร์จอ OLED และซอฟต์แวร์ช่วยตั้งค่าใช้ฟรี', 'ZP-L คือเซนเซอร์วัดระยะด้วยเลเซอร์ (Laser Displacement Sensor) สำหรับงานหาตำแหน่งและวัดความสูง/ความหนาในช่วงประมาณ 10 µm ถึง 1 mm มี Dynamic Range กว้าง (สูงสุด 10 ล้านเท่า) จึงตรวจจับชิ้นงานได้ตั้งแต่ผิวดำมันวาวจนถึงโลหะด้วยการตั้งค่าเดียวกัน และวัดได้แม้ติดตั้งเอียงถึงประมาณ 85° หัวเซนเซอร์มีระยะอ้างอิง 25, 50, 100, 300 และ 600 mm แบบลำแสงเส้น (Line) หรือจุด (Spot) ทั้งเลเซอร์ Class 2 และ Class 1 ความละเอียดสูงสุด 0.5 µm แอมพลิฟายเออร์มีจอ OLED มีทั้งแบบ Master และ Slave (ต่อพ่วงได้สูงสุด 16 ตัว) และแบบรองรับ IO-Link ส่วนยูนิตสื่อสาร ZP-EIP (EtherNet/IP) และ ZP-RSA (RS-232C) ใช้เชื่อมต่อกับ PLC และ PC ซอฟต์แวร์ Wave Inspire ZP ใช้ได้ฟรี ดูกราฟค่าที่วัดได้ เปรียบเทียบและคืนค่าการตั้งค่า และคัดลอกการตั้งค่าไปยังยูนิตอื่นได้', '[{"value":"20 to 30 mm up to 200 to 1,000 mm (reference distance 25 / 50 / 100 / 300 / 600 mm)","label_en":"Measurement distance","label_th":"ระยะการวัด"},{"value":"0.5 µm (ZP-LS025L) to 14 µm (ZP-LS600)","label_en":"Resolution (repeatability)","label_th":"ความละเอียด (Repeatability)"},{"value":"125 µs to 100 ms (switchable)","label_en":"Measurement cycle","label_th":"รอบการวัด"},{"value":"IP67","note_en":"Sensor head","note_th":"Sensor head","label_en":"Degree of protection","label_th":"ระดับการป้องกัน"}]'::jsonb, '[{"icon":"contrast","image":"","body_en":"Detects black to metal surfaces with one setting","body_th":"ตรวจจับได้ตั้งแต่ผิวดำถึงโลหะด้วยค่าเดียว","note_en":"","note_th":"","title_en":"Wide dynamic range","title_th":"Dynamic range กว้าง"},{"icon":"rotate-clockwise","image":"","body_en":"Measures at angles up to approx. 85°","body_th":"วัดได้ที่มุมเอียงถึงประมาณ 85°","note_en":"","note_th":"","title_en":"Angled mounting","title_th":"ติดตั้งแบบเอียง"},{"icon":"target","image":"","body_en":"0.5 µm static resolution, low unit variation","body_th":"ความละเอียด 0.5 µm ความแปรปรวนระหว่างตัวต่ำ","note_en":"Representative values","note_th":"ค่าตัวแทน","title_en":"High accuracy","title_th":"ความแม่นยำสูง"},{"icon":"device-desktop","image":"","body_en":"Clear menus and error guidance in four languages","body_th":"เมนูชัดเจนและแจ้งข้อผิดพลาด 4 ภาษา","note_en":"","note_th":"","title_en":"OLED display","title_th":"จอ OLED"},{"icon":"chart-line","image":"","body_en":"Views waveforms and I/O without loggers or PLCs","body_th":"ดูกราฟคลื่นและ I/O โดยไม่ต้องใช้ logger หรือ PLC","note_en":"Requires the ZP-EIP communication unit","note_th":"ต้องใช้ ZP-EIP communication unit","title_en":"Wave Inspire ZP","title_th":"Wave Inspire ZP"},{"icon":"minimize","image":"","body_en":"28 mm high and about 37 g","body_th":"สูง 28 mm หนักประมาณ 37 g","note_en":"ZP-LS025/-LS050/-LS100 heads","note_th":"หัววัด ZP-LS025/-LS050/-LS100","title_en":"Compact sensor head","title_th":"หัววัดขนาดเล็ก"},{"icon":"plug-connected","image":"","body_en":"Up to 16 units share power from the master","body_th":"ต่อได้ถึง 16 ยูนิต รับไฟจาก master","note_en":"","note_th":"","title_en":"Slave units","title_th":"Slave units"},{"icon":"apps","image":"","body_en":"IO-Link amplifiers and Class 1 laser heads available","body_th":"มี amplifier IO-Link และหัววัดเลเซอร์ Class 1","note_en":"","note_th":"","title_en":"More options","title_th":"ตัวเลือกเพิ่มเติม"}]'::jsonb, '[{"rows":[{"value":"ZP-LS025, ZP-LS050, ZP-LS100, ZP-LS300, ZP-LS600 (diffuse-reflective; L = line beam, S = spot beam; suffix C = Class 1 laser; cable 2 m or 0.2 m)","label_en":"Sensor heads","label_th":"หัวเซนเซอร์"},{"value":"Master: ZP-L3000/-L3010 (NPN), ZP-L3050/-L3060 (PNP); Slave: ZP-L3500/-L3510 (NPN), ZP-L3550/-L3560 (PNP), ZP-L3590 (no I/O)","label_en":"Amplifier units","label_th":"แอมพลิฟายเออร์"},{"value":"ZP-L3930-IL3 (discrete wire cable), ZP-L3931-IL3 (M12 connector cable)","label_en":"IO-Link compatible amplifier units","label_th":"แอมพลิฟายเออร์รองรับ IO-Link"},{"value":"ZP-EIP (EtherNet/IP, no-protocol TCP), ZP-RSA (RS-232C)","label_en":"Communication units","label_th":"ยูนิตสื่อสาร"}],"title_en":"Lineup","title_th":"รุ่นในซีรีส์"},{"rows":[{"value":"25 mm: 20 to 30 mm; 50 mm: 40 to 60 mm; 100 mm: 65 to 135 mm; 300 mm: 150 to 450 mm; 600 mm: 200 to 1,000 mm","label_en":"Reference distance: measurement distance","label_th":"ระยะอ้างอิง: ระยะการวัด"},{"value":"Red semiconductor laser, 660 nm","label_en":"Light source","label_th":"แหล่งกำเนิดแสง"},{"value":"ZP-LS□L/S: Class 2, 1 mW max.; ZP-LS□LC/SC: Class 1, 0.376 mW max. (JIS/IEC/EN/FDA/GB)","label_en":"Laser class / power","label_th":"คลาสเลเซอร์ / กำลัง"},{"value":"LS025L 0.5 µm, LS025S 0.6 µm, LS050L 0.7 µm, LS050S 0.8 µm, LS100L 1.2 µm, LS100S 1.3 µm, LS300 4 µm, LS600 14 µm","label_en":"Resolution (repeatability)","label_th":"ความละเอียด (Repeatability)"},{"value":"Total area: ±0.04% F.S. (LS050L) to ±0.2% F.S. (LS600S); near side: ±0.025% F.S. (LS100L) to ±0.075% F.S. (LS050S/LS600S)","label_en":"Linearity","label_th":"ความเป็นเชิงเส้น"},{"value":"0.01% F.S./°C (ZP-LS025 to LS300), 0.02% F.S./°C (ZP-LS600)","label_en":"Temperature characteristics","label_th":"คุณลักษณะอุณหภูมิ"},{"value":"Incandescent lamp: 10,000 lx max. (LS025 to LS100), 5,000 lx max. (LS300/LS600)","label_en":"Ambient illuminance","label_th":"ความสว่างแวดล้อม"},{"value":"IP67 (IEC60529)","label_en":"Degree of protection","label_th":"ระดับการป้องกัน"},{"value":"LS025 to LS100: approx. 90 g (2 m cable), approx. 45 g (0.2 m); LS300/LS600: approx. 110 g (2 m), approx. 70 g (0.2 m)","label_en":"Weight","label_th":"น้ำหนัก"}],"title_en":"Sensor head","title_th":"หัวเซนเซอร์"},{"rows":[{"value":"125 µs/250 µs/500 µs/1 ms/2 ms/4 ms/20 ms/50 ms/100 ms switchable","label_en":"Measurement cycle","label_th":"รอบการวัด"},{"value":"4 to 20 mA (max. load resistance 350 Ω) or ±5 V, 1 to 5 V, 0 to 5 V (output impedance 100 Ω) (ZP-L3000/-L3050/-L3500/-L3550)","label_en":"Analog output","label_th":"เอาต์พุตอนาล็อก"},{"value":"HIGH/PASS/LOW/Error, open collector 30 VDC, 50 mA max., residual voltage 2 V max., N.O./N.C. switchable","label_en":"Control output","label_th":"เอาต์พุตควบคุม"},{"value":"Zero reset, Laser OFF, Timing, Reset, BANK","label_en":"External input","label_th":"อินพุตภายนอก"},{"value":"16 (1 master unit + 15 slave units); IO-Link units: 1","label_en":"Max. number of connected units","label_th":"จำนวนยูนิตที่ต่อพ่วงได้สูงสุด"},{"value":"OLED display; judgment indicators HIGH/PASS/LOW; status indicators LASER, ZERO, ENABLE","label_en":"Display","label_th":"การแสดงผล"},{"value":"10 to 30 VDC including 10% ripple (p-p); slave units supplied by master unit","label_en":"Power supply voltage","label_th":"แรงดันไฟเลี้ยง"},{"value":"2,300 mW max. (with analog output), 2,000 mW max. (without analog output), including sensor head","label_en":"Power consumption","label_th":"กำลังไฟที่ใช้"},{"value":"IP40 (IEC60529)","label_en":"Degree of protection","label_th":"ระดับการป้องกัน"}],"title_en":"Amplifier unit","title_th":"แอมพลิฟายเออร์"},{"rows":[{"value":"Ver.1.1, COM3 230.4 kbps, min. cycle time 1.1 ms, Smart Sensor profile (SSP3.2), PD 6 bytes / OD 2 bytes","label_en":"IO-Link (ZP-L39□□-IL3)","label_th":"IO-Link (ZP-L39□□-IL3)"},{"value":"EtherNet/IP (implicit Class 1, explicit Class 3/UCMM), 100BASE-TX/10BASE-T, RPI 1 to 10,000 ms, up to 16 amplifier units","label_en":"ZP-EIP","label_th":"ZP-EIP"},{"value":"RS-232C (terminal block), 2,400 to 115,200 bps, ASCII; not compatible with Wave Inspire ZP","label_en":"ZP-RSA","label_th":"ZP-RSA"}],"title_en":"IO-Link and communication","title_th":"IO-Link และการสื่อสาร"},{"rows":[{"value":"Operating: -10 to 50 °C; Storage: -15 to 70 °C (with no icing or condensation)","label_en":"Ambient temperature","label_th":"อุณหภูมิแวดล้อม"},{"value":"Operating and storage: 35% to 85% RH (with no condensation)","label_en":"Ambient humidity","label_th":"ความชื้นแวดล้อม"},{"value":"Sensor head: 10 to 500 Hz, double amplitude 1.5 mm; amplifier: 10 to 150 Hz, double amplitude 0.7 mm","label_en":"Vibration resistance","label_th":"ทนการสั่นสะเทือน"},{"value":"300 m/s², 3 times each in 6 directions","label_en":"Shock resistance","label_th":"ทนแรงกระแทก"}],"title_en":"Environment","title_th":"สภาพแวดล้อม"}]'::jsonb, NULL, NULL, 'https://files.omron.eu/downloads/latest/datasheet/en/q362_zp-l_laser_displacement_sensor_datasheet_en.pdf', false, NULL, 'ZP-L-', '[{"url":"https://files.omron.eu/downloads/latest/datasheet/en/q362_zp-l_laser_displacement_sensor_datasheet_en.pdf","label":"ZP-L Laser Displacement Sensor datasheet (Cat. No. Q362-E1-07)"},{"url":"https://industrial.omron.eu/en/products/zp-l","label":"ZP-L product page (Omron Europe)"}]'::jsonb, '[{"image":"","title_en":"Measuring component heights","title_th":"วัดความสูงของชิ้นส่วน"},{"image":"","title_en":"Detecting material remaining on roll","title_th":"ตรวจวัสดุที่เหลือบนม้วน"},{"image":"","title_en":"Checking for doubled-up boards","title_th":"ตรวจแผ่นบอร์ดซ้อนกัน"},{"image":"","title_en":"Nozzle height control","title_th":"ควบคุมความสูงของหัวฉีด"},{"image":"","title_en":"Robot hand positioning","title_th":"หาตำแหน่งมือหุ่นยนต์"},{"image":"","title_en":"Flatness measurement/inspection","title_th":"วัดและตรวจความเรียบ"},{"image":"","title_en":"Tire eccentricity inspection","title_th":"ตรวจการเยื้องศูนย์ของยาง"},{"image":"","title_en":"Press stroke management","title_th":"ควบคุมระยะชักของเครื่องปั๊ม"},{"image":"","title_en":"Counting number of trays","title_th":"นับจำนวนถาด"},{"image":"","title_en":"Detecting joints in welding","title_th":"ตรวจรอยต่อในงานเชื่อม"}]'::jsonb)
+VALUES (42, 1, 56, 'ZP-L', 'zp-l', 'Compact laser displacement sensor with stable detection across materials, an OLED amplifier display and free support software.', 'ZP-L is a laser displacement sensor for positioning and height/thickness measurement of around 10 µm to 1 mm. A wide dynamic range (up to x10 million) lets the same settings detect workpieces from black polished surfaces to metal, and measurement is possible at angles up to approx. 85°. Sensor heads cover reference distances of 25, 50, 100, 300 and 600 mm with line or spot beams, in Class 2 or Class 1 laser versions, with resolution down to 0.5 µm. Amplifier units with OLED display come as master and slave units (up to 16 units connected) or IO-Link compatible units, and the ZP-EIP (EtherNet/IP) and ZP-RSA (RS-232C) communication units connect to PLCs and PCs. The free support software Wave Inspire ZP lets you monitor measurement waveforms, compare and restore settings and copy settings to other units.', '/uploads/1796374010074-1131387482.jpg', true, 0, true, '2026-12-14T10:44:57.448Z', 'เซนเซอร์วัดระยะด้วยเลเซอร์ขนาดกะทัดรัด ตรวจจับได้เสถียรกับวัสดุหลากหลาย แอมพลิฟายเออร์จอ OLED และซอฟต์แวร์ช่วยตั้งค่าใช้ฟรี', 'ZP-L คือเซนเซอร์วัดระยะด้วยเลเซอร์ (Laser Displacement Sensor) สำหรับงานหาตำแหน่งและวัดความสูง/ความหนาในช่วงประมาณ 10 µm ถึง 1 mm มี Dynamic Range กว้าง (สูงสุด 10 ล้านเท่า) จึงตรวจจับชิ้นงานได้ตั้งแต่ผิวดำมันวาวจนถึงโลหะด้วยการตั้งค่าเดียวกัน และวัดได้แม้ติดตั้งเอียงถึงประมาณ 85° หัวเซนเซอร์มีระยะอ้างอิง 25, 50, 100, 300 และ 600 mm แบบลำแสงเส้น (Line) หรือจุด (Spot) ทั้งเลเซอร์ Class 2 และ Class 1 ความละเอียดสูงสุด 0.5 µm แอมพลิฟายเออร์มีจอ OLED มีทั้งแบบ Master และ Slave (ต่อพ่วงได้สูงสุด 16 ตัว) และแบบรองรับ IO-Link ส่วนยูนิตสื่อสาร ZP-EIP (EtherNet/IP) และ ZP-RSA (RS-232C) ใช้เชื่อมต่อกับ PLC และ PC ซอฟต์แวร์ Wave Inspire ZP ใช้ได้ฟรี ดูกราฟค่าที่วัดได้ เปรียบเทียบและคืนค่าการตั้งค่า และคัดลอกการตั้งค่าไปยังยูนิตอื่นได้', '[{"value":"20–1,000 mm","note_en":"Reference distance 25–600 mm","note_th":"ระยะอ้างอิง 25–600 mm","label_en":"Measurement distance","label_th":"ระยะการวัด"},{"value":"0.5–14 µm","note_en":"Repeatability · ZP-LS025L to ZP-LS600","note_th":"Repeatability · ZP-LS025L ถึง ZP-LS600","label_en":"Resolution","label_th":"ความละเอียด"},{"value":"0.125–100 ms","note_en":"Switchable","note_th":"ปรับเลือกได้","label_en":"Measurement cycle","label_th":"รอบการวัด"},{"value":"IP67","note_en":"Sensor head","note_th":"Sensor head","label_en":"Degree of protection","label_th":"ระดับการป้องกัน"}]'::jsonb, '[{"icon":"contrast","image":"","body_en":"Detects black to metal surfaces with one setting","body_th":"ตรวจจับได้ตั้งแต่ผิวดำถึงโลหะด้วยค่าเดียว","note_en":"","note_th":"","title_en":"Wide dynamic range","title_th":"Dynamic range กว้าง"},{"icon":"rotate-clockwise","image":"","body_en":"Measures at angles up to approx. 85°","body_th":"วัดได้ที่มุมเอียงถึงประมาณ 85°","note_en":"","note_th":"","title_en":"Angled mounting","title_th":"ติดตั้งแบบเอียง"},{"icon":"target","image":"","body_en":"0.5 µm static resolution, low unit variation","body_th":"ความละเอียด 0.5 µm ความแปรปรวนระหว่างตัวต่ำ","note_en":"Representative values","note_th":"ค่าตัวแทน","title_en":"High accuracy","title_th":"ความแม่นยำสูง"},{"icon":"device-desktop","image":"","body_en":"Clear menus and error guidance in four languages","body_th":"เมนูชัดเจนและแจ้งข้อผิดพลาด 4 ภาษา","note_en":"","note_th":"","title_en":"OLED display","title_th":"จอ OLED"},{"icon":"chart-line","image":"","body_en":"Views waveforms and I/O without loggers or PLCs","body_th":"ดูกราฟคลื่นและ I/O โดยไม่ต้องใช้ logger หรือ PLC","note_en":"Requires the ZP-EIP communication unit","note_th":"ต้องใช้ ZP-EIP communication unit","title_en":"Wave Inspire ZP","title_th":"Wave Inspire ZP"},{"icon":"minimize","image":"","body_en":"28 mm high and about 37 g","body_th":"สูง 28 mm หนักประมาณ 37 g","note_en":"ZP-LS025/-LS050/-LS100 heads","note_th":"หัววัด ZP-LS025/-LS050/-LS100","title_en":"Compact sensor head","title_th":"หัววัดขนาดเล็ก"},{"icon":"plug-connected","image":"","body_en":"Up to 16 units share power from the master","body_th":"ต่อได้ถึง 16 ยูนิต รับไฟจาก master","note_en":"","note_th":"","title_en":"Slave units","title_th":"Slave units"},{"icon":"apps","image":"","body_en":"IO-Link amplifiers and Class 1 laser heads available","body_th":"มี amplifier IO-Link และหัววัดเลเซอร์ Class 1","note_en":"","note_th":"","title_en":"More options","title_th":"ตัวเลือกเพิ่มเติม"}]'::jsonb, '[{"rows":[{"value":"ZP-LS025, ZP-LS050, ZP-LS100, ZP-LS300, ZP-LS600 (diffuse-reflective; L = line beam, S = spot beam; suffix C = Class 1 laser; cable 2 m or 0.2 m)","label_en":"Sensor heads","label_th":"หัวเซนเซอร์"},{"value":"Master: ZP-L3000/-L3010 (NPN), ZP-L3050/-L3060 (PNP); Slave: ZP-L3500/-L3510 (NPN), ZP-L3550/-L3560 (PNP), ZP-L3590 (no I/O)","label_en":"Amplifier units","label_th":"แอมพลิฟายเออร์"},{"value":"ZP-L3930-IL3 (discrete wire cable), ZP-L3931-IL3 (M12 connector cable)","label_en":"IO-Link compatible amplifier units","label_th":"แอมพลิฟายเออร์รองรับ IO-Link"},{"value":"ZP-EIP (EtherNet/IP, no-protocol TCP), ZP-RSA (RS-232C)","label_en":"Communication units","label_th":"ยูนิตสื่อสาร"}],"title_en":"Lineup","title_th":"รุ่นในซีรีส์"},{"rows":[{"value":"25 mm: 20 to 30 mm; 50 mm: 40 to 60 mm; 100 mm: 65 to 135 mm; 300 mm: 150 to 450 mm; 600 mm: 200 to 1,000 mm","label_en":"Reference distance: measurement distance","label_th":"ระยะอ้างอิง: ระยะการวัด"},{"value":"Red semiconductor laser, 660 nm","label_en":"Light source","label_th":"แหล่งกำเนิดแสง"},{"value":"ZP-LS□L/S: Class 2, 1 mW max.; ZP-LS□LC/SC: Class 1, 0.376 mW max. (JIS/IEC/EN/FDA/GB)","label_en":"Laser class / power","label_th":"คลาสเลเซอร์ / กำลัง"},{"value":"LS025L 0.5 µm, LS025S 0.6 µm, LS050L 0.7 µm, LS050S 0.8 µm, LS100L 1.2 µm, LS100S 1.3 µm, LS300 4 µm, LS600 14 µm","label_en":"Resolution (repeatability)","label_th":"ความละเอียด (Repeatability)"},{"value":"Total area: ±0.04% F.S. (LS050L) to ±0.2% F.S. (LS600S); near side: ±0.025% F.S. (LS100L) to ±0.075% F.S. (LS050S/LS600S)","label_en":"Linearity","label_th":"ความเป็นเชิงเส้น"},{"value":"0.01% F.S./°C (ZP-LS025 to LS300), 0.02% F.S./°C (ZP-LS600)","label_en":"Temperature characteristics","label_th":"คุณลักษณะอุณหภูมิ"},{"value":"Incandescent lamp: 10,000 lx max. (LS025 to LS100), 5,000 lx max. (LS300/LS600)","label_en":"Ambient illuminance","label_th":"ความสว่างแวดล้อม"},{"value":"IP67 (IEC60529)","label_en":"Degree of protection","label_th":"ระดับการป้องกัน"},{"value":"LS025 to LS100: approx. 90 g (2 m cable), approx. 45 g (0.2 m); LS300/LS600: approx. 110 g (2 m), approx. 70 g (0.2 m)","label_en":"Weight","label_th":"น้ำหนัก"}],"title_en":"Sensor head","title_th":"หัวเซนเซอร์"},{"rows":[{"value":"125 µs/250 µs/500 µs/1 ms/2 ms/4 ms/20 ms/50 ms/100 ms switchable","label_en":"Measurement cycle","label_th":"รอบการวัด"},{"value":"4 to 20 mA (max. load resistance 350 Ω) or ±5 V, 1 to 5 V, 0 to 5 V (output impedance 100 Ω) (ZP-L3000/-L3050/-L3500/-L3550)","label_en":"Analog output","label_th":"เอาต์พุตอนาล็อก"},{"value":"HIGH/PASS/LOW/Error, open collector 30 VDC, 50 mA max., residual voltage 2 V max., N.O./N.C. switchable","label_en":"Control output","label_th":"เอาต์พุตควบคุม"},{"value":"Zero reset, Laser OFF, Timing, Reset, BANK","label_en":"External input","label_th":"อินพุตภายนอก"},{"value":"16 (1 master unit + 15 slave units); IO-Link units: 1","label_en":"Max. number of connected units","label_th":"จำนวนยูนิตที่ต่อพ่วงได้สูงสุด"},{"value":"OLED display; judgment indicators HIGH/PASS/LOW; status indicators LASER, ZERO, ENABLE","label_en":"Display","label_th":"การแสดงผล"},{"value":"10 to 30 VDC including 10% ripple (p-p); slave units supplied by master unit","label_en":"Power supply voltage","label_th":"แรงดันไฟเลี้ยง"},{"value":"2,300 mW max. (with analog output), 2,000 mW max. (without analog output), including sensor head","label_en":"Power consumption","label_th":"กำลังไฟที่ใช้"},{"value":"IP40 (IEC60529)","label_en":"Degree of protection","label_th":"ระดับการป้องกัน"}],"title_en":"Amplifier unit","title_th":"แอมพลิฟายเออร์"},{"rows":[{"value":"Ver.1.1, COM3 230.4 kbps, min. cycle time 1.1 ms, Smart Sensor profile (SSP3.2), PD 6 bytes / OD 2 bytes","label_en":"IO-Link (ZP-L39□□-IL3)","label_th":"IO-Link (ZP-L39□□-IL3)"},{"value":"EtherNet/IP (implicit Class 1, explicit Class 3/UCMM), 100BASE-TX/10BASE-T, RPI 1 to 10,000 ms, up to 16 amplifier units","label_en":"ZP-EIP","label_th":"ZP-EIP"},{"value":"RS-232C (terminal block), 2,400 to 115,200 bps, ASCII; not compatible with Wave Inspire ZP","label_en":"ZP-RSA","label_th":"ZP-RSA"}],"title_en":"IO-Link and communication","title_th":"IO-Link และการสื่อสาร"},{"rows":[{"value":"Operating: -10 to 50 °C; Storage: -15 to 70 °C (with no icing or condensation)","label_en":"Ambient temperature","label_th":"อุณหภูมิแวดล้อม"},{"value":"Operating and storage: 35% to 85% RH (with no condensation)","label_en":"Ambient humidity","label_th":"ความชื้นแวดล้อม"},{"value":"Sensor head: 10 to 500 Hz, double amplitude 1.5 mm; amplifier: 10 to 150 Hz, double amplitude 0.7 mm","label_en":"Vibration resistance","label_th":"ทนการสั่นสะเทือน"},{"value":"300 m/s², 3 times each in 6 directions","label_en":"Shock resistance","label_th":"ทนแรงกระแทก"}],"title_en":"Environment","title_th":"สภาพแวดล้อม"}]'::jsonb, NULL, NULL, 'https://files.omron.eu/downloads/latest/datasheet/en/q362_zp-l_laser_displacement_sensor_datasheet_en.pdf', false, NULL, 'ZP-L-', '[{"url":"https://files.omron.eu/downloads/latest/datasheet/en/q362_zp-l_laser_displacement_sensor_datasheet_en.pdf","label":"ZP-L Laser Displacement Sensor datasheet (Cat. No. Q362-E1-07)"},{"url":"https://industrial.omron.eu/en/products/zp-l","label":"ZP-L product page (Omron Europe)"}]'::jsonb, '[{"image":"","title_en":"Measuring component heights","title_th":"วัดความสูงของชิ้นส่วน"},{"image":"","title_en":"Detecting material remaining on roll","title_th":"ตรวจวัสดุที่เหลือบนม้วน"},{"image":"","title_en":"Checking for doubled-up boards","title_th":"ตรวจแผ่นบอร์ดซ้อนกัน"},{"image":"","title_en":"Nozzle height control","title_th":"ควบคุมความสูงของหัวฉีด"},{"image":"","title_en":"Robot hand positioning","title_th":"หาตำแหน่งมือหุ่นยนต์"},{"image":"","title_en":"Flatness measurement/inspection","title_th":"วัดและตรวจความเรียบ"},{"image":"","title_en":"Tire eccentricity inspection","title_th":"ตรวจการเยื้องศูนย์ของยาง"},{"image":"","title_en":"Press stroke management","title_th":"ควบคุมระยะชักของเครื่องปั๊ม"},{"image":"","title_en":"Counting number of trays","title_th":"นับจำนวนถาด"},{"image":"","title_en":"Detecting joints in welding","title_th":"ตรวจรอยต่อในงานเชื่อม"}]'::jsonb)
 ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
 
 INSERT INTO series (id, brand_id, category_id, name, slug, tagline, description, image_url, is_new, sort_order, is_active, updated_at, tagline_th, description_th, key_specs, highlights, spec_groups, applications_en, applications_th, catalog_url, is_legacy, replaced_by_id, model_prefixes, sources, application_items)
@@ -461,7 +461,7 @@ VALUES (76, 1, 53, 'VHV5-F', 'vhv5', 'AI-powered autofocus multi-code reader and
 ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
 
 INSERT INTO series (id, brand_id, category_id, name, slug, tagline, description, image_url, is_new, sort_order, is_active, updated_at, tagline_th, description_th, key_specs, highlights, spec_groups, applications_en, applications_th, catalog_url, is_legacy, replaced_by_id, model_prefixes, sources, application_items)
-VALUES (77, 1, 54, 'FH Series AI Defect Inspection', 'fh-ai', 'New AI feature makes the toughest defect inspection effortless for everyone', 'AI Defect Inspection adds a new AI defect detection algorithm and self-learning AI to the FH Series vision system. The algorithm ignores non-defective variations in shape, color and gloss and complex backgrounds such as weld marks and shadows, and detects only real defects, which greatly reduces overdetection. The self-learning AI automatically selects the best images for learning and builds the AI model, so configuration takes three steps: prepare images, mark the defects (annotation) and click [Start learning]. The same sample images always give the same learning result. AI processing can be combined with rule-based processing in the same flow chart inspection flow, for example to measure the area of an extracted defect for a quantitative OK/NG judgment. The feature is used by adding the AI Defect Inspection license (FH-UMLIC-08, perpetual license) to an FH controller such as the FH-5552, which connects 2, 4 or 8 cameras depending on the model.', NULL, true, 0, true, '2026-12-14T11:03:17.662Z', 'ฟีเจอร์ AI ใหม่ ทำให้งานตรวจตำหนิที่ยากที่สุดเป็นเรื่องง่ายสำหรับทุกคน', 'AI Defect Inspection เพิ่มอัลกอริทึมตรวจจับตำหนิด้วย AI แบบใหม่และ AI แบบเรียนรู้ด้วยตัวเอง (self-learning AI) ให้กับระบบ Vision รุ่น FH Series อัลกอริทึมจะไม่สนใจความแตกต่างของรูปร่าง สี ความเงา และพื้นหลังที่ซับซ้อน เช่น รอยเชื่อมและเงา ซึ่งไม่ใช่ตำหนิ แล้วตรวจจับเฉพาะตำหนิจริง จึงลดการตรวจจับเกิน (overdetection) ได้มาก self-learning AI จะเลือกภาพที่เหมาะสมที่สุดมาเรียนรู้และสร้าง AI model ให้เองอัตโนมัติ การตั้งค่าจึงมีเพียง 3 ขั้นตอน: เตรียมภาพ ทำเครื่องหมายตำหนิ (annotation) และกดปุ่ม [Start learning] ภาพตัวอย่างชุดเดิมจะให้ผลการเรียนรู้เหมือนเดิมทุกครั้ง การประมวลผลด้วย AI ใช้ร่วมกับการประมวลผลแบบ rule-based ใน inspection flow แบบ flow chart เดียวกันได้ เช่น วัดพื้นที่ของตำหนิที่ AI แยกออกมาเพื่อตัดสิน OK/NG เป็นตัวเลข การใช้งานทำได้โดยเพิ่ม license ของ AI Defect Inspection (FH-UMLIC-08 แบบ perpetual license) ลงใน FH controller เช่น FH-5552 ซึ่งต่อกล้องได้ 2, 4 หรือ 8 ตัวตามรุ่น', '[{"value":"AI Defect Inspection (self-learning AI)","label_en":"AI function","label_th":"ฟังก์ชัน AI"},{"value":"FH-UMLIC-08, perpetual license","label_en":"License","label_th":"License"},{"value":"FH-5552 Series (Intel Core i7, 8 cores)","label_en":"Controller","label_th":"Controller"},{"value":"2, 4 or 8","note_en":"FH-5552 / FH-5552-10 / FH-5552-20","note_th":"FH-5552 / FH-5552-10 / FH-5552-20","label_en":"Connectable cameras","label_th":"จำนวนกล้องที่ต่อได้"},{"value":"32 GB RAM, 128 GB ROM","label_en":"Memory, storage","label_th":"หน่วยความจำ"},{"value":"EtherNet/IP, PROFINET, EtherCAT, Non-procedure (TCP/UDP)","label_en":"Communication","label_th":"การสื่อสาร"},{"value":"20.4 to 26.4 VDC","label_en":"Power-supply voltage","label_th":"แรงดันไฟเลี้ยง"}]'::jsonb, '[{"icon":"brain","image":"","body_en":"Selects learning images and builds the model automatically","body_th":"เลือกภาพเรียนรู้และสร้าง model ให้เองอัตโนมัติ","note_en":"","note_th":"","title_en":"Self-learning AI","title_th":"AI เรียนรู้เอง"},{"icon":"filter","image":"","body_en":"Ignores shape, color, gloss and background variations","body_th":"ไม่สนใจความต่างของรูปร่าง สี ความเงา และพื้นหลัง","note_en":"","note_th":"","title_en":"Less overdetection","title_th":"ลด overdetection"},{"icon":"checklist","image":"","body_en":"Prepare images, mark defects, then start learning","body_th":"เตรียมภาพ ทำเครื่องหมายตำหนิ แล้วเริ่มเรียนรู้","note_en":"Setting time varies with learning conditions","note_th":"เวลาตั้งค่าขึ้นกับเงื่อนไขการเรียนรู้","title_en":"Three-step setup","title_th":"ตั้งค่า 3 ขั้นตอน"},{"icon":"repeat","image":"","body_en":"Same sample images always give the same result","body_th":"ภาพตัวอย่างชุดเดิมให้ผลเหมือนเดิมทุกครั้ง","note_en":"","note_th":"","title_en":"Reproducible learning","title_th":"ผลเรียนรู้ซ้ำได้"},{"icon":"git-merge","image":"","body_en":"Mix AI and rule-based tools in one inspection flow","body_th":"ใช้ AI และเครื่องมือ rule-based ใน flow เดียวกัน","note_en":"","note_th":"","title_en":"AI plus rules","title_th":"AI ร่วมกับ rule-based"},{"icon":"chart-bar","image":"","body_en":"Measures extracted defect area for explainable OK/NG","body_th":"วัดพื้นที่ตำหนิที่แยกได้ เพื่ออธิบายผล OK/NG","note_en":"","note_th":"","title_en":"Quantitative judgment","title_th":"ตัดสินเป็นตัวเลข"},{"icon":"certificate","image":"","body_en":"Add FH-UMLIC-08 to an FH controller, no renewals","body_th":"เพิ่ม FH-UMLIC-08 ลงใน FH controller ไม่ต้องต่ออายุ","note_en":"","note_th":"","title_en":"Perpetual license","title_th":"Perpetual license"},{"icon":"camera","image":"","body_en":"Connect 2, 4 or 8 cameras per controller","body_th":"ต่อกล้องได้ 2, 4 หรือ 8 ตัวต่อ controller","note_en":"Depends on controller model: FH-5552, FH-5552-10, FH-5552-20","note_th":"ขึ้นกับรุ่น controller: FH-5552, FH-5552-10, FH-5552-20","title_en":"Multi-camera input","title_th":"ต่อกล้องได้หลายตัว"}]'::jsonb, '[{"rows":[{"value":"New AI defect detection algorithm and self-learning AI","label_en":"AI function","label_th":"ฟังก์ชัน AI"},{"value":"FH-UMLIC-08 (Licence for AI Defect Inspection)","label_en":"License model","label_th":"รุ่น license"},{"value":"Perpetual license (no annual budgeting or contract renewals)","label_en":"License type","label_th":"ประเภท license"},{"value":"Added to an FH controller (FH Vision Sensor Controller FH-5552)","label_en":"Platform","label_th":"แพลตฟอร์ม"},{"value":"STEP 1: Prepare images (non-defective / defective); STEP 2: Annotation; STEP 3: Learning ([Start learning])","label_en":"Configuration","label_th":"การตั้งค่า"},{"value":"100% (always the same results for the same dataset)","label_en":"Learning reproducibility","label_th":"ความสามารถในการทำซ้ำของผลเรียนรู้"},{"value":"AI and rule-based processing in the same flow chart inspection flow","label_en":"Inspection flow","label_th":"Inspection flow"}],"title_en":"AI Defect Inspection","title_th":"AI Defect Inspection"},{"rows":[{"value":"FH-5552 (2 cameras), FH-5552-10 (4 cameras), FH-5552-20 (8 cameras); NPN/PNP","label_en":"Models","label_th":"รุ่น"},{"value":"Intel Core i7 processor, 8 cores (new generation)","label_en":"CPU","label_th":"CPU"},{"value":"32 GB RAM, 128 GB ROM","label_en":"Memory, storage","label_th":"หน่วยความจำ"},{"value":"All FH-S series and FZ-S series cameras; OMRON I/F","label_en":"Supported cameras","label_th":"กล้องที่รองรับ"},{"value":"Standard, Double Speed Multi-input, Non-stop adjustment mode, Multi-line random-trigger mode (max. 8 lines); parallel processing","label_en":"Operation modes","label_th":"โหมดการทำงาน"},{"value":"128","label_en":"Number of scenes","label_th":"จำนวน scene"},{"value":"AI Scratch Detect Filter (requires FH-UMAI1), AI FineMatching","label_en":"Other AI functions","label_th":"ฟังก์ชัน AI อื่น"},{"value":"Flow editing; USB mouse, touch panel (FH-MT12)","label_en":"Setup and operation","label_th":"การตั้งค่าและการใช้งาน"},{"value":"Japanese, English, Simplified Chinese, Traditional Chinese, Korean, German, French, Spanish, Italian, Vietnamese, Polish","label_en":"Language","label_th":"ภาษา"}],"title_en":"Controller (FH-5552 Series)","title_th":"Controller (FH-5552 Series)"},{"rows":[{"value":"1000BASE-T × 2; Non-procedure (TCP/UDP)","label_en":"Ethernet","label_th":"Ethernet"},{"value":"Yes (Target/Ethernet port)","label_en":"EtherNet/IP","label_th":"EtherNet/IP"},{"value":"Yes (Slave/Ethernet port), Conformance class A","label_en":"PROFINET","label_th":"PROFINET"},{"value":"Yes (slave)","label_en":"EtherCAT","label_th":"EtherCAT"},{"value":"RS-232C × 1","label_en":"Serial communication","label_th":"การสื่อสารแบบ Serial"},{"value":"NPN/PNP (common); 12 inputs/31 outputs to 19 inputs/34 outputs depending on operation mode","label_en":"Parallel I/O","label_th":"Parallel I/O"},{"value":"RS-422A line driver level, phase A/B/Z 1 MHz, input voltage 5 V ±5%","label_en":"Encoder interface","label_th":"อินเทอร์เฟซ Encoder"},{"value":"DVI-I output (Analog RGB & DVI-D single link) × 1","label_en":"Monitor interface","label_th":"อินเทอร์เฟซจอภาพ"},{"value":"USB3.0 host × 2, USB2.0 host × 4 (bus power 5 V/0.5 A per port)","label_en":"USB I/F","label_th":"USB I/F"},{"value":"SDHC × 1","label_en":"SD card I/F","label_th":"ช่องการ์ด SD"}],"title_en":"Interface","title_th":"อินเทอร์เฟซ"},{"rows":[{"value":"20.4 to 26.4 VDC","label_en":"Power-supply voltage","label_th":"แรงดันไฟเลี้ยง"},{"value":"FH-5552: 4.5 A max.; FH-5552-10: 5.5 A max.; FH-5552-20: 7.3 A max. (5.6 / 7.7 / 12.2 A max. with specified cameras or lighting controllers)","label_en":"Current consumption","label_th":"กระแสไฟสิ้นเปลือง"},{"value":"Yes","label_en":"Built-in fan","label_th":"พัดลมในตัว"},{"value":"Type D grounding (100 Ω or less grounding resistance)","label_en":"Grounding","label_th":"การต่อสายดิน"},{"value":"190 × 115 × 182.5 mm (height includes the feet)","label_en":"Dimensions","label_th":"ขนาด"},{"value":"FH-5552: Approx. 3.4 kg; FH-5552-10/-20: Approx. 3.6 kg","label_en":"Weight","label_th":"น้ำหนัก"},{"value":"IEC60529 IP20","label_en":"Degree of protection","label_th":"ระดับการป้องกัน"},{"value":"Cover: zinc-plated steel plate; Side plate: aluminum (A6063)","label_en":"Case material","label_th":"วัสดุตัวเครื่อง"}],"title_en":"Electrical and mechanical","title_th":"ไฟฟ้าและโครงสร้าง"},{"rows":[{"value":"Operating: 0 to +45 °C; Storage: -20 to +65 °C (with no icing or condensation)","label_en":"Ambient temperature range","label_th":"อุณหภูมิแวดล้อม"},{"value":"Operating and storage: 35 to 85 %RH (with no condensation)","label_en":"Ambient humidity range","label_th":"ความชื้นแวดล้อม"},{"value":"No corrosive gases","label_en":"Ambient atmosphere","label_th":"บรรยากาศแวดล้อม"},{"value":"10 to 150 Hz, half amplitude 0.1 mm, 15 m/s², sweep time 8 min/count, 10 sweeps, 3 directions","label_en":"Vibration tolerance","label_th":"ทนการสั่นสะเทือน"},{"value":"150 m/s², up/down, front/behind, left/right","label_en":"Shock resistance","label_th":"ทนแรงกระแทก"}],"title_en":"Environment","title_th":"สภาพแวดล้อม"}]'::jsonb, 'Automotive parts, electronic components, foods and pharmaceuticals', 'ชิ้นส่วนยานยนต์ ชิ้นส่วนอิเล็กทรอนิกส์ อาหารและยา', 'https://files.omron.eu/downloads/latest/brochure/en/q363_vision_system_fh_series_ai_defect_inspection_brochure_en.pdf', false, NULL, NULL, '[{"url":"https://files.omron.eu/downloads/latest/brochure/en/q363_vision_system_fh_series_ai_defect_inspection_brochure_en.pdf","label":"Vision System FH Series AI Defect Inspection Brochure (Q363-E1-01)"},{"url":"https://assets.omron.com/asset/2b1ff9c7-ba7a-4507-a78c-fe2b5dfc8ec9/FH-Series-Product-Brochure.pdf","label":"FH Series Product Brochure (FH-5552 ratings and specifications)"}]'::jsonb, '[{"image":"","title_en":"Inspection for coil winding defects","title_th":"ตรวจตำหนิการพันขดลวด"},{"image":"","title_en":"Inspection for welding spatter on stators","title_th":"ตรวจสะเก็ดงานเชื่อมบน stator"},{"image":"","title_en":"Inspection of stator powder coating","title_th":"ตรวจการเคลือบผงบน stator"},{"image":"","title_en":"Inspection for scratches on motor cores","title_th":"ตรวจรอยขีดข่วนบนแกนมอเตอร์"},{"image":"","title_en":"Inspection for scratches/dents on cylindrical batteries","title_th":"ตรวจรอยขีดข่วน/รอยบุบบนแบตเตอรี่ทรงกระบอก"},{"image":"","title_en":"Inspection of laminated battery tab welding","title_th":"ตรวจการเชื่อม tab ของแบตเตอรี่แบบ laminated"},{"image":"","title_en":"Inspection for scratches/dents on condensers","title_th":"ตรวจรอยขีดข่วน/รอยบุบบน condenser"},{"image":"","title_en":"Inspection for solder splatter on PCBs","title_th":"ตรวจสะเก็ดตะกั่วบน PCB"},{"image":"","title_en":"Inspection for soldering defects","title_th":"ตรวจตำหนิการบัดกรี"},{"image":"","title_en":"Inspection for contaminants after wire bonding","title_th":"ตรวจสิ่งปนเปื้อนหลัง wire bonding"},{"image":"","title_en":"Inspection for package sealing defects","title_th":"ตรวจตำหนิการซีลบรรจุภัณฑ์"},{"image":"","title_en":"Inspection for chips on glass bottle finishes","title_th":"ตรวจรอยบิ่นที่ปากขวดแก้ว"},{"image":"","title_en":"Inspection for burns/chips on biscuits","title_th":"ตรวจรอยไหม้/รอยบิ่นบนบิสกิต"},{"image":"","title_en":"Inspection for scratches on vial caps","title_th":"ตรวจรอยขีดข่วนบนฝา vial"}]'::jsonb)
+VALUES (77, 1, 54, 'FH Series AI Defect Inspection', 'fh-ai', 'New AI feature makes the toughest defect inspection effortless for everyone', 'AI Defect Inspection adds a new AI defect detection algorithm and self-learning AI to the FH Series vision system. The algorithm ignores non-defective variations in shape, color and gloss and complex backgrounds such as weld marks and shadows, and detects only real defects, which greatly reduces overdetection. The self-learning AI automatically selects the best images for learning and builds the AI model, so configuration takes three steps: prepare images, mark the defects (annotation) and click [Start learning]. The same sample images always give the same learning result. AI processing can be combined with rule-based processing in the same flow chart inspection flow, for example to measure the area of an extracted defect for a quantitative OK/NG judgment. The feature is used by adding the AI Defect Inspection license (FH-UMLIC-08, perpetual license) to an FH controller such as the FH-5552, which connects 2, 4 or 8 cameras depending on the model.', NULL, true, 0, true, '2026-12-14T11:03:17.662Z', 'ฟีเจอร์ AI ใหม่ ทำให้งานตรวจตำหนิที่ยากที่สุดเป็นเรื่องง่ายสำหรับทุกคน', 'AI Defect Inspection เพิ่มอัลกอริทึมตรวจจับตำหนิด้วย AI แบบใหม่และ AI แบบเรียนรู้ด้วยตัวเอง (self-learning AI) ให้กับระบบ Vision รุ่น FH Series อัลกอริทึมจะไม่สนใจความแตกต่างของรูปร่าง สี ความเงา และพื้นหลังที่ซับซ้อน เช่น รอยเชื่อมและเงา ซึ่งไม่ใช่ตำหนิ แล้วตรวจจับเฉพาะตำหนิจริง จึงลดการตรวจจับเกิน (overdetection) ได้มาก self-learning AI จะเลือกภาพที่เหมาะสมที่สุดมาเรียนรู้และสร้าง AI model ให้เองอัตโนมัติ การตั้งค่าจึงมีเพียง 3 ขั้นตอน: เตรียมภาพ ทำเครื่องหมายตำหนิ (annotation) และกดปุ่ม [Start learning] ภาพตัวอย่างชุดเดิมจะให้ผลการเรียนรู้เหมือนเดิมทุกครั้ง การประมวลผลด้วย AI ใช้ร่วมกับการประมวลผลแบบ rule-based ใน inspection flow แบบ flow chart เดียวกันได้ เช่น วัดพื้นที่ของตำหนิที่ AI แยกออกมาเพื่อตัดสิน OK/NG เป็นตัวเลข การใช้งานทำได้โดยเพิ่ม license ของ AI Defect Inspection (FH-UMLIC-08 แบบ perpetual license) ลงใน FH controller เช่น FH-5552 ซึ่งต่อกล้องได้ 2, 4 หรือ 8 ตัวตามรุ่น', '[{"value":"On-device AI","note_en":"Self-learning · AI + rule-based","note_th":"Self-learning · AI + rule-based","label_en":"AI function","label_th":"ฟังก์ชัน AI"},{"value":"Perpetual","note_en":"FH-UMLIC-08 · no subscription","note_th":"FH-UMLIC-08 · ไม่ต้องต่ออายุ","label_en":"License","label_th":"ไลเซนส์"},{"value":"Core i7","note_en":"FH-5552 Series","note_th":"FH-5552 Series","label_en":"Controller","label_th":"คอนโทรลเลอร์"},{"value":"2, 4 or 8","note_en":"FH-5552 / -10 / -20","note_th":"FH-5552 / -10 / -20","label_en":"Connectable cameras","label_th":"จำนวนกล้องที่ต่อได้"}]'::jsonb, '[{"icon":"brain","image":"","body_en":"Selects learning images and builds the model automatically","body_th":"เลือกภาพเรียนรู้และสร้าง model ให้เองอัตโนมัติ","note_en":"","note_th":"","title_en":"Self-learning AI","title_th":"AI เรียนรู้เอง"},{"icon":"filter","image":"","body_en":"Ignores shape, color, gloss and background variations","body_th":"ไม่สนใจความต่างของรูปร่าง สี ความเงา และพื้นหลัง","note_en":"","note_th":"","title_en":"Less overdetection","title_th":"ลด overdetection"},{"icon":"checklist","image":"","body_en":"Prepare images, mark defects, then start learning","body_th":"เตรียมภาพ ทำเครื่องหมายตำหนิ แล้วเริ่มเรียนรู้","note_en":"Setting time varies with learning conditions","note_th":"เวลาตั้งค่าขึ้นกับเงื่อนไขการเรียนรู้","title_en":"Three-step setup","title_th":"ตั้งค่า 3 ขั้นตอน"},{"icon":"repeat","image":"","body_en":"Same sample images always give the same result","body_th":"ภาพตัวอย่างชุดเดิมให้ผลเหมือนเดิมทุกครั้ง","note_en":"","note_th":"","title_en":"Reproducible learning","title_th":"ผลเรียนรู้ซ้ำได้"},{"icon":"git-merge","image":"","body_en":"Mix AI and rule-based tools in one inspection flow","body_th":"ใช้ AI และเครื่องมือ rule-based ใน flow เดียวกัน","note_en":"","note_th":"","title_en":"AI plus rules","title_th":"AI ร่วมกับ rule-based"},{"icon":"chart-bar","image":"","body_en":"Measures extracted defect area for explainable OK/NG","body_th":"วัดพื้นที่ตำหนิที่แยกได้ เพื่ออธิบายผล OK/NG","note_en":"","note_th":"","title_en":"Quantitative judgment","title_th":"ตัดสินเป็นตัวเลข"},{"icon":"certificate","image":"","body_en":"Add FH-UMLIC-08 to an FH controller, no renewals","body_th":"เพิ่ม FH-UMLIC-08 ลงใน FH controller ไม่ต้องต่ออายุ","note_en":"","note_th":"","title_en":"Perpetual license","title_th":"Perpetual license"},{"icon":"camera","image":"","body_en":"Connect 2, 4 or 8 cameras per controller","body_th":"ต่อกล้องได้ 2, 4 หรือ 8 ตัวต่อ controller","note_en":"Depends on controller model: FH-5552, FH-5552-10, FH-5552-20","note_th":"ขึ้นกับรุ่น controller: FH-5552, FH-5552-10, FH-5552-20","title_en":"Multi-camera input","title_th":"ต่อกล้องได้หลายตัว"}]'::jsonb, '[{"rows":[{"value":"New AI defect detection algorithm and self-learning AI","label_en":"AI function","label_th":"ฟังก์ชัน AI"},{"value":"FH-UMLIC-08 (Licence for AI Defect Inspection)","label_en":"License model","label_th":"รุ่น license"},{"value":"Perpetual license (no annual budgeting or contract renewals)","label_en":"License type","label_th":"ประเภท license"},{"value":"Added to an FH controller (FH Vision Sensor Controller FH-5552)","label_en":"Platform","label_th":"แพลตฟอร์ม"},{"value":"STEP 1: Prepare images (non-defective / defective); STEP 2: Annotation; STEP 3: Learning ([Start learning])","label_en":"Configuration","label_th":"การตั้งค่า"},{"value":"100% (always the same results for the same dataset)","label_en":"Learning reproducibility","label_th":"ความสามารถในการทำซ้ำของผลเรียนรู้"},{"value":"AI and rule-based processing in the same flow chart inspection flow","label_en":"Inspection flow","label_th":"Inspection flow"}],"title_en":"AI Defect Inspection","title_th":"AI Defect Inspection"},{"rows":[{"value":"FH-5552 (2 cameras), FH-5552-10 (4 cameras), FH-5552-20 (8 cameras); NPN/PNP","label_en":"Models","label_th":"รุ่น"},{"value":"Intel Core i7 processor, 8 cores (new generation)","label_en":"CPU","label_th":"CPU"},{"value":"32 GB RAM, 128 GB ROM","label_en":"Memory, storage","label_th":"หน่วยความจำ"},{"value":"All FH-S series and FZ-S series cameras; OMRON I/F","label_en":"Supported cameras","label_th":"กล้องที่รองรับ"},{"value":"Standard, Double Speed Multi-input, Non-stop adjustment mode, Multi-line random-trigger mode (max. 8 lines); parallel processing","label_en":"Operation modes","label_th":"โหมดการทำงาน"},{"value":"128","label_en":"Number of scenes","label_th":"จำนวน scene"},{"value":"AI Scratch Detect Filter (requires FH-UMAI1), AI FineMatching","label_en":"Other AI functions","label_th":"ฟังก์ชัน AI อื่น"},{"value":"Flow editing; USB mouse, touch panel (FH-MT12)","label_en":"Setup and operation","label_th":"การตั้งค่าและการใช้งาน"},{"value":"Japanese, English, Simplified Chinese, Traditional Chinese, Korean, German, French, Spanish, Italian, Vietnamese, Polish","label_en":"Language","label_th":"ภาษา"}],"title_en":"Controller (FH-5552 Series)","title_th":"Controller (FH-5552 Series)"},{"rows":[{"value":"1000BASE-T × 2; Non-procedure (TCP/UDP)","label_en":"Ethernet","label_th":"Ethernet"},{"value":"Yes (Target/Ethernet port)","label_en":"EtherNet/IP","label_th":"EtherNet/IP"},{"value":"Yes (Slave/Ethernet port), Conformance class A","label_en":"PROFINET","label_th":"PROFINET"},{"value":"Yes (slave)","label_en":"EtherCAT","label_th":"EtherCAT"},{"value":"RS-232C × 1","label_en":"Serial communication","label_th":"การสื่อสารแบบ Serial"},{"value":"NPN/PNP (common); 12 inputs/31 outputs to 19 inputs/34 outputs depending on operation mode","label_en":"Parallel I/O","label_th":"Parallel I/O"},{"value":"RS-422A line driver level, phase A/B/Z 1 MHz, input voltage 5 V ±5%","label_en":"Encoder interface","label_th":"อินเทอร์เฟซ Encoder"},{"value":"DVI-I output (Analog RGB & DVI-D single link) × 1","label_en":"Monitor interface","label_th":"อินเทอร์เฟซจอภาพ"},{"value":"USB3.0 host × 2, USB2.0 host × 4 (bus power 5 V/0.5 A per port)","label_en":"USB I/F","label_th":"USB I/F"},{"value":"SDHC × 1","label_en":"SD card I/F","label_th":"ช่องการ์ด SD"}],"title_en":"Interface","title_th":"อินเทอร์เฟซ"},{"rows":[{"value":"20.4 to 26.4 VDC","label_en":"Power-supply voltage","label_th":"แรงดันไฟเลี้ยง"},{"value":"FH-5552: 4.5 A max.; FH-5552-10: 5.5 A max.; FH-5552-20: 7.3 A max. (5.6 / 7.7 / 12.2 A max. with specified cameras or lighting controllers)","label_en":"Current consumption","label_th":"กระแสไฟสิ้นเปลือง"},{"value":"Yes","label_en":"Built-in fan","label_th":"พัดลมในตัว"},{"value":"Type D grounding (100 Ω or less grounding resistance)","label_en":"Grounding","label_th":"การต่อสายดิน"},{"value":"190 × 115 × 182.5 mm (height includes the feet)","label_en":"Dimensions","label_th":"ขนาด"},{"value":"FH-5552: Approx. 3.4 kg; FH-5552-10/-20: Approx. 3.6 kg","label_en":"Weight","label_th":"น้ำหนัก"},{"value":"IEC60529 IP20","label_en":"Degree of protection","label_th":"ระดับการป้องกัน"},{"value":"Cover: zinc-plated steel plate; Side plate: aluminum (A6063)","label_en":"Case material","label_th":"วัสดุตัวเครื่อง"}],"title_en":"Electrical and mechanical","title_th":"ไฟฟ้าและโครงสร้าง"},{"rows":[{"value":"Operating: 0 to +45 °C; Storage: -20 to +65 °C (with no icing or condensation)","label_en":"Ambient temperature range","label_th":"อุณหภูมิแวดล้อม"},{"value":"Operating and storage: 35 to 85 %RH (with no condensation)","label_en":"Ambient humidity range","label_th":"ความชื้นแวดล้อม"},{"value":"No corrosive gases","label_en":"Ambient atmosphere","label_th":"บรรยากาศแวดล้อม"},{"value":"10 to 150 Hz, half amplitude 0.1 mm, 15 m/s², sweep time 8 min/count, 10 sweeps, 3 directions","label_en":"Vibration tolerance","label_th":"ทนการสั่นสะเทือน"},{"value":"150 m/s², up/down, front/behind, left/right","label_en":"Shock resistance","label_th":"ทนแรงกระแทก"}],"title_en":"Environment","title_th":"สภาพแวดล้อม"}]'::jsonb, 'Automotive parts, electronic components, foods and pharmaceuticals', 'ชิ้นส่วนยานยนต์ ชิ้นส่วนอิเล็กทรอนิกส์ อาหารและยา', 'https://files.omron.eu/downloads/latest/brochure/en/q363_vision_system_fh_series_ai_defect_inspection_brochure_en.pdf', false, NULL, NULL, '[{"url":"https://files.omron.eu/downloads/latest/brochure/en/q363_vision_system_fh_series_ai_defect_inspection_brochure_en.pdf","label":"Vision System FH Series AI Defect Inspection Brochure (Q363-E1-01)"},{"url":"https://assets.omron.com/asset/2b1ff9c7-ba7a-4507-a78c-fe2b5dfc8ec9/FH-Series-Product-Brochure.pdf","label":"FH Series Product Brochure (FH-5552 ratings and specifications)"}]'::jsonb, '[{"image":"","title_en":"Inspection for coil winding defects","title_th":"ตรวจตำหนิการพันขดลวด"},{"image":"","title_en":"Inspection for welding spatter on stators","title_th":"ตรวจสะเก็ดงานเชื่อมบน stator"},{"image":"","title_en":"Inspection of stator powder coating","title_th":"ตรวจการเคลือบผงบน stator"},{"image":"","title_en":"Inspection for scratches on motor cores","title_th":"ตรวจรอยขีดข่วนบนแกนมอเตอร์"},{"image":"","title_en":"Inspection for scratches/dents on cylindrical batteries","title_th":"ตรวจรอยขีดข่วน/รอยบุบบนแบตเตอรี่ทรงกระบอก"},{"image":"","title_en":"Inspection of laminated battery tab welding","title_th":"ตรวจการเชื่อม tab ของแบตเตอรี่แบบ laminated"},{"image":"","title_en":"Inspection for scratches/dents on condensers","title_th":"ตรวจรอยขีดข่วน/รอยบุบบน condenser"},{"image":"","title_en":"Inspection for solder splatter on PCBs","title_th":"ตรวจสะเก็ดตะกั่วบน PCB"},{"image":"","title_en":"Inspection for soldering defects","title_th":"ตรวจตำหนิการบัดกรี"},{"image":"","title_en":"Inspection for contaminants after wire bonding","title_th":"ตรวจสิ่งปนเปื้อนหลัง wire bonding"},{"image":"","title_en":"Inspection for package sealing defects","title_th":"ตรวจตำหนิการซีลบรรจุภัณฑ์"},{"image":"","title_en":"Inspection for chips on glass bottle finishes","title_th":"ตรวจรอยบิ่นที่ปากขวดแก้ว"},{"image":"","title_en":"Inspection for burns/chips on biscuits","title_th":"ตรวจรอยไหม้/รอยบิ่นบนบิสกิต"},{"image":"","title_en":"Inspection for scratches on vial caps","title_th":"ตรวจรอยขีดข่วนบนฝา vial"}]'::jsonb)
 ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
 
 SELECT setval(pg_get_serial_sequence('series', 'id'), GREATEST((SELECT max(id) FROM series), 1));
@@ -489,5 +489,6517 @@ UPDATE products SET series_id = 42 WHERE id IN (1861) AND series_id IS NULL;
 UPDATE products SET series_id = 76 WHERE id IN (1862) AND series_id IS NULL;
 
 UPDATE products SET series_id = 77 WHERE id IN (1859) AND series_id IS NULL;
+
+DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (7, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '12 to 24 VDC ±10%, ripple (p-p) 10% max.', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (7, 'Control output', 'เอาต์พุตควบคุม', 'Open collector, load power supply 26.4 VDC max., load current 100 mA max.; Light-ON/Dark-ON selectable', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (7, 'Sensitivity adjustment', 'การปรับความไว', 'One-turn adjuster', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (7, 'Ambient illumination', 'แสงรบกวนภายนอก', 'Incandescent lamp: 3,000 lx max.; sunlight: 10,000 lx max.', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (7, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating: -25 to 55 °C (some connector models down to -40 °C); storage: -40 to 70 °C (no icing or condensation)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (7, 'Degree of protection', 'ระดับการป้องกัน', 'IP67 (IEC)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (7, 'Connection method', 'การเชื่อมต่อ', 'Pre-wired cable (2 m) or M8 connector; oil-resistant models: pre-wired cable (2 m) or M8 pre-wired connector', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (7, 'Case material', 'วัสดุตัวเรือน', 'PBT (polybutylene terephthalate)', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (7, 'Indicators', 'ไฟแสดงสถานะ', 'Operation (orange), stability (green); through-beam emitter: power (red)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (8, 'Display', 'จอแสดงผล', 'TFT LCD, 16,770,000 colors (24 bit full color)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (8, 'Backlight', 'แบ็คไลท์', 'LED, life 50,000 hours min., 200 brightness levels', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (8, 'Touch panel', 'ทัชพาเนล', 'Analog resistive membrane, 1,000,000 operations', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (8, 'Function keys', 'ปุ่มฟังก์ชัน', '3 (capacitance inputs)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (8, 'User data capacity', 'ความจุข้อมูลผู้ใช้', '256 MB', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (8, 'Ethernet ports', 'พอร์ต Ethernet', '2 ports, 10BASE-T/100BASE-TX/1000BASE-T', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (8, 'USB ports', 'พอร์ต USB', '2 × USB 2.0 Type-A, 1 × USB 2.0 Type-B', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (8, 'Serial port', 'พอร์ตอนุกรม', '1 × RS-232C, D-Sub 9-pin, 15 m max.', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (8, 'SD Memory Card slot', 'ช่อง SD Memory Card', '1 slot, SD/SDHC', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (8, 'Rated supply voltage', 'แรงดันไฟเลี้ยง', '24 VDC (19.2–28.8 VDC)', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (8, 'Ambient operating temperature', 'อุณหภูมิใช้งาน', '0–50 °C', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (8, 'Ambient operating humidity', 'ความชื้นใช้งาน', '10–90% (no condensation)', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (8, 'Degree of protection', 'ระดับการป้องกัน', 'IP65, UL Type 4X (front panel)', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (8, 'Panel thickness', 'ความหนาแผง', '1.6–6.0 mm', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (9, 'Number of connectable NX Units', 'จำนวน NX Unit ที่ต่อได้', '63 Units max.', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (9, 'PDO data sizes', 'ขนาดข้อมูล PDO', 'Input 1,024 bytes max.; output 1,024 bytes max.', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (9, 'I/O jitter', 'I/O jitter', 'Inputs 1 µs max.; outputs 1 µs max.', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (9, 'Unit power supply', 'ไฟเลี้ยงยูนิต', '24 VDC (20.4–28.8 VDC)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (9, 'NX Unit power supply capacity', 'กำลังไฟเลี้ยง NX Unit', '10 W max. (efficiency 70%)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (9, 'I/O power supply voltage', 'แรงดันไฟ I/O', '5–24 VDC (4.5–28.8 VDC)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (9, 'Communications connector', 'คอนเนคเตอร์สื่อสาร', 'RJ45 × 2 (shielded), EtherCAT IN/OUT', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (9, 'Dimensions (W × H × D)', 'ขนาด (กว้าง × สูง × ลึก)', '46 × 100 × 71 mm', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (9, 'Weight', 'น้ำหนัก', '170 g max.', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (13, 'Display', 'จอแสดงผล', 'TFT LCD, 65,536 colors', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (13, 'Backlight', 'แบ็คไลท์', 'LED, 50,000 hours at 25 °C', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (13, 'Touch panel', 'ทัชพาเนล', 'Analog resistive membrane, 1024 × 1024, 1 million operations', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (13, 'Internal memory', 'หน่วยความจำภายใน', '128 MB (including system area)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (13, 'USB slave', 'USB slave', 'USB 2.0 full speed, Type-B, 5 m', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (13, 'Line voltage', 'แรงดันไฟเลี้ยง', '20.4–27.6 VDC (24 VDC ±15%)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (13, 'Battery lifetime', 'อายุแบตเตอรี่', '5 years at 25 °C', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (13, 'Enclosure rating', 'ระดับการป้องกัน', 'IP65, front operation part', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (13, 'Ambient operating temperature', 'อุณหภูมิใช้งาน', '0–50 °C', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (13, 'Ambient operating humidity', 'ความชื้นใช้งาน', '10–90% RH (no condensation)', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (13, 'Standards', 'มาตรฐาน', 'EC Directives, KC, cUL508', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (15, 'Sensing method', 'วิธีตรวจจับ', 'Triangulation', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (15, 'Light source', 'แหล่งกำเนิดแสง', 'Red laser, 660 nm, Class 1 (IEC/EN 60825-1:2014)', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (15, 'Connection', 'การต่อสาย', 'Pre-wired 2 m, M8 connector, M12 pre-wired Smartclick connector (0.3 m)', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (15, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '10–30 VDC (including 10% ripple (p-p)), Class 2', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (15, 'Current consumption', 'กระแสที่ใช้', '100 mA max.', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (15, 'Response time', 'เวลาตอบสนอง', '1.5 ms / 10 ms / 50 ms selectable', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (15, 'Threshold setting', 'การตั้งค่า threshold', 'Teaching, manual operation, IO-Link', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (15, 'Mutual interference prevention', 'ป้องกันการรบกวนกัน', '4 units max.', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (15, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating: -10 to 50 °C; storage: -25 to 70 °C (no icing or condensation)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (15, 'Degree of protection', 'ระดับการป้องกัน', 'IP67, IP67G, IP69K', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (15, 'Case material', 'วัสดุตัวเรือน', 'Stainless steel SUS316L', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (16, 'Encoder', 'Encoder', '26-bit absolute (U) or 26-bit batteryless absolute (W); 400 V models also 26-bit compact batteryless absolute (H)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (16, 'Time rating', 'ลักษณะการใช้งาน', 'Continuous', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (16, 'Insulation resistance', 'ความต้านทานฉนวน', '500 VDC, 10 MΩ min.', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (16, 'Ambient temperature', 'อุณหภูมิแวดล้อม', '0 to 40 °C (40 to 60 °C with derating)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (16, 'Ambient humidity', 'ความชื้นแวดล้อม', '20% to 80% RH (no condensation)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (16, 'Vibration class', 'คลาสการสั่นสะเทือน', 'V15', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (16, 'Enclosure', 'โครงสร้างป้องกัน', 'Totally enclosed, self-cooled, IP67', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (16, 'Vibration resistance', 'ทนการสั่นสะเทือน', '49 m/s²', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (16, 'Compatible SERVOPACKs', 'SERVOPACK ที่ใช้ร่วมกัน', 'Σ-X SGDXS (single-axis); SGDXW (dual-axis) and SGDXT (triple-axis) for 200 V models', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (18, 'Housing', 'ตัวเรือน', 'M18 cylindrical, straight, plastic (ABS case, PMMA lens, POM nut)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (18, 'Connection', 'การต่อสาย', 'Pre-wired 2 m (model …1@ 2M) or M12 4-pin connector (model …2@)', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (18, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '10–30 VDC (ripple 10% (p-p) max.)', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (18, 'Control output', 'เอาต์พุตควบคุม', 'Open collector, load current 100 mA max. (residual voltage 3 V max.), load voltage 30 VDC max.', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (18, 'Operation mode', 'โหมดการทำงาน', 'Light-ON/Dark-ON selectable by wiring', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (18, 'Response time', 'เวลาตอบสนอง', '0.5 ms', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (18, 'Ambient illumination', 'แสงรบกวนภายนอก', 'Incandescent lamp: 3,000 lx max.; sunlight: 10,000 lx max.', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (18, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Pre-wired: -25 to 55 °C; M12 connector: -40 to 55 °C; storage: -40 to 70 °C (no icing or condensation)', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (18, 'Ambient humidity', 'ความชื้นแวดล้อม', 'Operating: 35–85%; storage: 35–95% (no condensation)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (18, 'Protection circuits', 'วงจรป้องกัน', 'Power supply reverse polarity, output short-circuit, output reverse polarity', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (18, 'Vibration resistance', 'ทนการสั่นสะเทือน', '10–55 Hz, 1.5 mm double amplitude, 2 h each in X, Y, Z', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (18, 'Shock resistance', 'ทนแรงกระแทก', '500 m/s², 3 times each in X, Y, Z', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (18, 'Degree of protection', 'ระดับการป้องกัน', 'IP67 (IEC), IP69K (DIN 40050-9)', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (19, 'Housing', 'ตัวเรือน', 'Rectangular, horizontal or vertical type; PBT case', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (19, 'Connection', 'การต่อสาย', 'Pre-wired or connector (connector types without self-diagnostic functions only)', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (19, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '10–30 VDC, ripple 10% max.', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (19, 'Control output', 'เอาต์พุตควบคุม', 'Open collector, 30 VDC, 100 mA max. (residual voltage 1 V max.)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (19, 'Operation mode', 'โหมดการทำงาน', 'Light-ON/Dark-ON switchable', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (19, 'Response time', 'เวลาตอบสนอง', '0.5 ms max.', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (19, 'Sensitivity adjustment', 'การปรับความไว', 'Two-turn (endless) adjuster with indicator', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (19, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating: -25 to 55 °C; storage: -40 to 70 °C (no icing)', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (19, 'Degree of protection', 'ระดับการป้องกัน', 'IP67 (IEC), NEMA 4X', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (21, 'Light source', 'แหล่งกำเนิดแสง', 'Red 4-element LED, 625 nm', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (21, 'Response time (HS / Stnd / GIGA)', 'เวลาตอบสนอง (HS / Stnd / GIGA)', '250 µs / 1 ms / 16 ms', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (21, 'Mutual interference prevention', 'ป้องกันการรบกวนกัน', 'Up to 10 units (optical communications sync; disabled in SHS mode)', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (21, 'Auto power control (APC)', 'ควบคุมกำลังแสงอัตโนมัติ (APC)', 'Always ON', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (21, 'Functions', 'ฟังก์ชัน', 'Power tuning, differential detection, DPC, timer (OFF-delay, ON-delay, one-shot), zero reset, resetting settings, Eco mode', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (21, 'Insulation resistance', 'ความต้านทานฉนวน', '20 MΩ min. (at 500 VDC)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (21, 'Dielectric strength', 'ความทนแรงดันไฟฟ้า', '1,000 VAC, 50/60 Hz, 1 min', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (21, 'Cover material', 'วัสดุฝาครอบ', 'Polycarbonate (PC)', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (22, 'Control output', 'เอาต์พุตควบคุม', 'Open collector, 30 VDC max.; load current 100 mA max. (1 to 3 units), 20 mA max. (4 to 30 units)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (22, 'Response time (HS / Stnd / GIGA)', 'เวลาตอบสนอง (HS / Stnd / GIGA)', '250 µs / 1 ms / 16 ms', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (22, 'Sensitivity adjustment', 'การปรับความไว', 'Smart Tuning (2-point, full auto, position, maximum sensitivity, power, percentage tuning) or manual', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (22, 'Ambient illumination', 'แสงรบกวนสูงสุด', 'Incandescent lamp: 20,000 lx max.; sunlight: 30,000 lx max.', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (22, 'Storage temperature', 'อุณหภูมิจัดเก็บ', '–30–70 °C (no icing or condensation)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (22, 'Ambient humidity', 'ความชื้นแวดล้อม', '35–85% (no condensation)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (22, 'Insulation resistance', 'ความต้านทานฉนวน', '20 MΩ min. (at 500 VDC)', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (22, 'Dielectric strength', 'ความทนแรงดันไฟฟ้า', '1,000 VAC, 50/60 Hz, 1 min', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (22, 'Vibration resistance', 'ทนการสั่นสะเทือน', '10–55 Hz, 1.5 mm double amplitude, 2 h each in X, Y, Z', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (22, 'Shock resistance', 'ทนแรงกระแทก', '500 m/s², 3 times each in X, Y, Z', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (22, 'Materials', 'วัสดุ', 'Case and cover: polycarbonate (PC)', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Detectable object', 'วัตถุที่ตรวจจับได้', 'Ferrous metal (sensing distance decreases with non-ferrous metal)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Differential travel', 'ระยะต่างการทำงาน', '10% max. of sensing distance', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '10–30 VDC (including 10% ripple (p-p))', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Current consumption', 'กระแสสิ้นเปลือง', '10 mA max.', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Output type', 'ชนิดเอาต์พุต', 'PNP open collector (-B) or NPN open collector (-C)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Operation mode', 'โหมดการทำงาน', 'NO (-B1/-C1) or NC (-B2/-C2)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Load current', 'กระแสโหลด', '200 mA max. (30 VDC max.); M8 size at 60–70 °C: 100 mA max.', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Residual voltage', 'แรงดันตกค้าง', '2 V max. (load current 200 mA, cable 2 m)', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Indicator', 'ไฟแสดงสถานะ', 'Operation indicator (yellow LED)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Protection circuits', 'วงจรป้องกัน', 'Output reverse polarity, power supply reverse polarity, surge suppressor, short-circuit protection', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating and storage: -25–70 °C (no icing or condensation)', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Ambient humidity', 'ความชื้นแวดล้อม', 'Operating and storage: 35–95%', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Temperature influence', 'ผลของอุณหภูมิ', '±10% max. of sensing distance at 23 °C within -10–55 °C; ±15% max. within -25–70 °C', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Voltage influence', 'ผลของแรงดัน', '±1% max. of sensing distance at 24 VDC ±15%', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Insulation resistance', 'ความต้านทานฉนวน', '50 MΩ min. (at 500 VDC)', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Dielectric strength', 'ความทนแรงดันไฟฟ้า', '1,000 VAC 50/60 Hz for 1 min', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Vibration resistance', 'ทนการสั่นสะเทือน', '10–55 Hz, 1.5 mm double amplitude, 2 h each in X, Y and Z', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Degree of protection', 'ระดับการป้องกัน', 'IP67 (IEC 60529)', 17);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Standards', 'มาตรฐาน', 'EMC (EN 60947-5-2)', 18);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Body length', 'ความยาวตัวเซนเซอร์', 'Short (K) or long (L) body', 19);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Connection method', 'วิธีการต่อ', 'Pre-wired PVC cable (2 m or 5 m) or connector', 20);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (25, 'Material', 'วัสดุ', 'Sensing surface: PBT; clamping nut: brass, nickel-plated; toothed washer: zinc-plated iron; cable: PVC', 21);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (26, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '10 to 30 VDC, including 10% ripple (p-p)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (26, 'Control output', 'เอาต์พุตควบคุม', 'Open collector, load power supply 30 VDC max., load current 100 mA max. (residual voltage 2 V max.)', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (26, 'Degree of protection', 'ระดับการป้องกัน', 'IEC IP67, DIN 40050-9 IP69K', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (26, 'Housing material', 'วัสดุตัวเรือน', 'SUS316L', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (26, 'Connection method', 'การเชื่อมต่อ', 'Pre-wired cable (2 m / 5 m), M8 connector or M12 pre-wired connector (depends on model)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (27, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '12 to 24 VDC ±10%, ripple (p-p) 10% max.', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (27, 'Control output', 'เอาต์พุตควบคุม', 'Open collector, output power supply 26.4 VDC max., output current 100 mA max. (residual voltage 2 V max.)', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (27, 'Response time', 'เวลาตอบสนอง', 'Operate or reset: 1 ms max.', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (27, 'Sensitivity adjustment', 'การปรับความไว', 'None', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (27, 'Degree of protection', 'ระดับการป้องกัน', 'IP67 (IEC 60529), IP67G (JIS C 0920 Annex 1)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (27, 'Connection method', 'การเชื่อมต่อ', 'Pre-wired cable (2 m / 5 m) or M12 Smartclick pre-wired connector (0.3 m)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (27, 'Housing material', 'วัสดุตัวเรือน', 'SUS316L', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (27, 'Cable material', 'วัสดุสายไฟ', 'Fluororesin', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (29, 'Sensing method', 'หลักการตรวจจับ', 'Capacitive, unshielded, adjustable sensitivity', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (29, 'Detectable object', 'วัตถุที่ตรวจจับได้', 'Conductors and dielectrics', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (29, 'Standard sensing object', 'วัตถุมาตรฐาน', 'Grounded metal plate 50 × 50 × 1 mm', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (29, 'Differential travel', 'ระยะต่างการทำงาน', '15% max. of sensing distance (when adjusted to rated distance ±10% with standard sensing object)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (29, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating and storage: -25–70 °C (no icing or condensation)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (29, 'Ambient humidity', 'ความชื้นแวดล้อม', 'Operating and storage: 35–95% (no condensation)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (29, 'Temperature influence', 'ผลของอุณหภูมิ', '±15% max. of sensing distance at 23 °C within -10–55 °C; ±25% max. within -25–70 °C', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (29, 'Insulation resistance', 'ความต้านทานฉนวน', '50 MΩ min. (at 500 VDC)', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (29, 'Vibration resistance', 'ทนการสั่นสะเทือน', 'Destruction: 10–55 Hz, 1.5 mm double amplitude, 2 h each in X, Y and Z', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (29, 'Shock resistance', 'ทนแรงกระแทก', 'Destruction: 500 m/s², 10 times each in X, Y and Z', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (29, 'Connection method', 'วิธีการต่อ', 'Pre-wired, 2 m cable', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (31, 'Frequency', 'ความถี่', '134.2 kHz', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (31, 'Radiated magnetic field strength', 'ความแรงสนามแม่เหล็กที่แผ่ออก', 'Max. 35 dBµA/m at 10 m', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (31, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '24 VDC (+10%, -15%)', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (31, 'Host interface', 'อินเทอร์เฟซโฮสต์', 'RS-232C (host or V700-L22 CIDRW controller), RS-485 (multidrop); not at the same time', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (31, 'Indicators', 'ไฟแสดงสถานะ', 'RUN, COMM, NORM, ERROR', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (31, 'Degree of protection', 'ระดับการป้องกัน', 'IP20 (IEC 60529:2001)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (31, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating: 0 to 40 °C; storage: -15 to 65 °C (no icing)', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (31, 'Ambient humidity', 'ความชื้นแวดล้อม', 'Operating and storage: 35% to 85% (no condensation)', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (31, 'Insulation resistance', 'ความต้านทานฉนวน', '20 MΩ min. (100 VDC megger) between power supply terminal and frame ground terminal', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (31, 'Dielectric strength', 'ความทนแรงดันไฟฟ้า', '1,000 VAC, 50/60 Hz for 1 min, leakage current 5 mA max.', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (31, 'Vibration resistance', 'ทนการสั่นสะเทือน', '10 to 150 Hz, 0.20 mm double amplitude, max. 15 m/s², 10 sweeps of 8 min in 3 directions', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (31, 'Shock resistance', 'ทนแรงกระแทก', '150 m/s², 3 times each in 6 directions', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (31, 'Ground', 'การต่อลงดิน', '100 Ω or less', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (31, 'Case material', 'วัสดุตัวเครื่อง', 'PC/ABS resin', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (31, 'Dimensions', 'ขนาด', '80 × 185 × 43 mm (W × H × D, excluding protruding parts)', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (31, 'Weight', 'น้ำหนัก', 'Approx. 250 g', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (31, 'Mounting', 'การติดตั้ง', 'Four M4 screws (1.2 N·m)', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (32, 'Ambient operating humidity', 'ความชื้นขณะใช้งาน', '35% to 95% (no condensation)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (32, 'Insulation resistance', 'ความต้านทานฉนวน', '20 MΩ min. (at 500 VDC) between cable terminals and case', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (32, 'Dielectric strength', 'ความทนแรงดันไฟฟ้า', '1,000 VAC (50/60 Hz) for 1 min between cable terminals and case, leakage current 5 mA max.', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (32, 'Degree of protection', 'ระดับการป้องกัน', 'IP67 (IEC 60529); antenna oil resistance to OMRON in-house standard (former JEM1030, equivalent to IP67g). Connector: IP67/IP65 on -W (waterproof connector), not waterproof on -R and HS51', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (32, 'Connection', 'การต่อ', 'Detachable amplifier unit type: connects to V680-HA63A/HA63B amplifier unit', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (33, 'Frequency / standard', 'ความถี่ / มาตรฐาน', '13.56 MHz, ISO/IEC 18000-3 (ISO 15693)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (33, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '24 VDC (-15% to +10%)', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (33, 'Current consumption', 'กระแสสิ้นเปลือง', '0.2 A max.', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (33, 'Host interface', 'อินเทอร์เฟซโฮสต์', 'Ethernet 10BASE-T/100BASE-TX', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (33, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating: -10 to 55 °C; storage: -25 to 70 °C (no icing)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (33, 'Ambient humidity', 'ความชื้นแวดล้อม', 'Operating and storage: 25% to 85% (no condensation)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (33, 'Insulation resistance', 'ความต้านทานฉนวน', '20 MΩ min. (at 500 VDC) between cable terminals and case', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (33, 'Dielectric strength', 'ความทนแรงดันไฟฟ้า', '1,000 VAC, 50/60 Hz for 1 min between cable terminals and case', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (33, 'Vibration resistance', 'ทนการสั่นสะเทือน', '10 to 500 Hz, 1.5 mm double amplitude, 100 m/s², 10 sweeps in 3 axes, 11 min each', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (33, 'Shock resistance', 'ทนแรงกระแทก', '500 m/s², 3 times each in 6 directions (18 times)', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (33, 'Degree of protection', 'ระดับการป้องกัน', 'IP67 (IEC 60529:2001); oil resistance equivalent to IP67F (JIS C 0920:2003, Appendix 1)', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (33, 'Materials', 'วัสดุ', 'Case: PBT resin; filling: urethane resin', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Tag communications protocol', 'โปรโตคอลสื่อสารกับ Tag', 'ISO/IEC 18000-63:2013 (EPCglobal Class-1 Generation-2)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Output power', 'กำลังส่ง', '15 to 27 dBm (switchable in 1 dB increments)', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'RSSI detection range', 'ช่วงตรวจจับ RSSI', 'Signal level: -35 to -61 dBm; noise level: -35 to -70 dBm (at end of antenna cable)', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Transmission speed, R/W to tag', 'ความเร็วส่ง R/W ไป Tag', '40 kbps (fixed)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Transmission speed, tag to R/W (high-speed mode)', 'ความเร็วส่ง Tag ไป R/W (โหมดความเร็วสูง)', '80 kbps', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Communications method with RF tags', 'วิธีสื่อสารกับ RF Tag', 'Miller-modulated subcarrier', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Polarization', 'โพลาไรเซชัน', 'RHCP', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Multi-access', 'อ่านหลาย Tag', 'Up to 64 RF tags', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Dimensions', 'ขนาด', '250 × 250 × 70 mm (D × H × W, excluding protruding parts and cables)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Supply voltage', 'แรงดันไฟเลี้ยง', '24 VDC (-15% to +10%), Class 2', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Power consumption', 'กำลังไฟที่ใช้', '10 W max.', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Ethernet', 'อีเทอร์เน็ต', '10BASE-T/100BASE-TX', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating: -10 to 55 °C; storage: -25 to 70 °C (no icing)', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Ambient humidity', 'ความชื้นแวดล้อม', 'Operating and storage: 25% to 85% (no condensation)', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Insulation resistance', 'ความต้านทานฉนวน', '20 MΩ min. (at 500 VDC) between cable terminals and case', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Dielectric strength', 'ความทนแรงดันไฟฟ้า', '1,000 VAC, 50/60 Hz for 1 min between cable terminals and case', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Vibration resistance', 'ทนการสั่นสะเทือน', '10 to 500 Hz, double amplitude 1.5 mm, 100 m/s², 10 sweeps in 3 axes, 11 min each', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Shock resistance', 'ทนแรงกระแทก', '500 m/s², 3 times each in 6 directions (18 times)', 17);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Degree of protection', 'ระดับการป้องกัน', 'IP54 (IEC 60529:2001)', 18);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Materials', 'วัสดุ', 'Plastic case: PBT; metal case: die-cast aluminum (ADC12)', 19);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Weight', 'น้ำหนัก', 'Approx. 3 kg', 20);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (34, 'Mounting', 'การติดตั้ง', 'Four M6 bolts', 21);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (35, 'Lens mounting', 'การติดตั้งเลนส์', 'C mount; or FHV lens module (autofocus) in all-in-one models', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (35, 'Number of scenes', 'จำนวนซีน', '128 (up to 1,024 with scene group conversion tool)', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (35, 'UI operation', 'การใช้งาน UI', 'Remote Operation Tool; flow editing', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (35, 'Serial', 'อนุกรม', 'RS-232C × 1', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (35, 'Ethernet', 'Ethernet', '1000BASE-T × 1, no-protocol (TCP/UDP)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (35, 'Industrial networks', 'เครือข่ายอุตสาหกรรม', 'EtherNet/IP (target), PROFINET (slave, conformance class A)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (35, 'Parallel I/O', 'Parallel I/O', 'NPN/PNP common; 4 inputs, 5 outputs', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (35, 'SD card interface', 'ช่องการ์ด SD', 'microSD (SDHC) × 1', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (35, 'Supply voltage', 'แรงดันไฟเลี้ยง', '21.6–26.4 VDC (24.0–26.4 VDC with 20 m I/O cable)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (35, 'Current consumption', 'กระแสไฟ', 'With lighting module: 4.2 A or less; without: 0.60 A', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (35, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating: 0–40 °C; storage: -25–65 °C (no icing or condensation)', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (35, 'Ambient humidity', 'ความชื้นแวดล้อม', 'Operating and storage: 35–85% RH (no condensation)', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (35, 'Vibration tolerance', 'ทนการสั่นสะเทือน', '10–150 Hz, half amplitude 0.35 mm (0.15 mm with FHV-LEM-S lens module), X/Y/Z, 8 min/count, 10 counts', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (35, 'Shock resistance', 'ทนแรงกระแทก', '150 m/s², 6 directions, 3 times each', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (35, 'Dimensions', 'ขนาด', '110 × 68.5 × 55.5 mm (H × W × D)', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (35, 'Weight', 'น้ำหนัก', 'Approx. 670 g', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (35, 'Degree of protection', 'ระดับการป้องกัน', 'IP67 with lighting module or waterproof hood; otherwise IP40 (IEC 60529)', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (35, 'Case material', 'วัสดุตัวเครื่อง', 'Aluminum die-cast (ADC12)', 17);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Image element', 'เซนเซอร์ภาพ', '1/2.9-inch equivalent CMOS, color', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Effective pixels', 'จำนวนพิกเซล', '1440 × 1080 (H × V), 1.6 million pixels', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Pixel size', 'ขนาดพิกเซล', '3.45 × 3.45 µm', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Shutter system', 'ระบบชัตเตอร์', 'Global shutter', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Frame rate', 'อัตราเฟรม', '224 fps (image acquisition time 4.5 ms)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Lens', 'เลนส์', 'Standard lens module (autofocus)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Light color', 'สีของแสง', 'White; LED risk group 2', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Minimum inspectable size', 'ขนาดเล็กสุดที่ตรวจได้', '180 × 180 pixels (e.g. 8 mm at 50 mm Y field of view)', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Ethernet', 'Ethernet', '1000BASE-T, no-protocol (TCP)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Industrial networks', 'เครือข่ายอุตสาหกรรม', 'EtherNet/IP (target), PROFINET (slave, conformance class A)', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Parallel I/O', 'Parallel I/O', 'NPN/PNP common; high-speed input 1, general input 3, high-speed output 1, general output 4', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'SD card interface', 'ช่องการ์ด SD', 'microSD (SDHC)', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Supply voltage', 'แรงดันไฟเลี้ยง', '21.6–26.4 VDC (24.0–26.4 VDC with 20 m I/O cable)', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Current consumption', 'กระแสไฟ', '4.2 A or less', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating: 0–40 °C; storage: -25–65 °C (no icing or condensation)', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Ambient humidity', 'ความชื้นแวดล้อม', 'Operating and storage: 35–85% RH (no condensation)', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Vibration tolerance', 'ทนการสั่นสะเทือน', '10–150 Hz, half amplitude 0.15 mm, X/Y/Z, 8 min/count, 10 counts', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Shock resistance', 'ทนแรงกระแทก', '150 m/s², 6 directions, 3 times each', 17);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Dimensions', 'ขนาด', '113.5 × 91.0 × 103.4 mm (H × W × D)', 18);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Weight', 'น้ำหนัก', 'Approx. 990 g', 19);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Degree of protection', 'ระดับการป้องกัน', 'IP67 (IEC 60529); IP40 with connector cap removed', 20);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'Case material', 'วัสดุตัวเครื่อง', 'Housing: aluminum die-cast (ADC12); imaging part: polycarbonate', 21);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (36, 'UI operation', 'การใช้งาน UI', 'Remote Operation Tool', 22);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (37, 'Output type', 'ชนิดเอาต์พุต', 'NPN: digit 0 in place of □ (e.g. FQ2-S10…); PNP: digit 5 (e.g. FQ2-S15…)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (37, 'Inspection items (inspection models)', 'รายการตรวจ (รุ่นตรวจสอบ)', 'Shape Search III, Shape Search II, Search, sensitive search, area, color data, edge position, edge pitch, edge width, labeling', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (37, 'Position compensation', 'การชดเชยตำแหน่ง', '360° model, edge position, linear correction', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (37, 'Data logging (in sensor)', 'การบันทึกข้อมูล (ในเซนเซอร์)', '1,000 measurement items, 20 images (more on SD card with Touch Finder)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (37, 'Measurement trigger', 'ทริกเกอร์การวัด', 'External trigger (single or continuous); communications trigger', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (37, 'Input signals', 'สัญญาณอินพุต', '7 signals: TRIG, IN0 to IN5', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (37, 'Output signals', 'สัญญาณเอาต์พุต', '3 signals: BUSY, OR, ERROR (reassignable)', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (37, 'Ethernet', 'Ethernet', '100BASE-TX/10BASE-T', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (37, 'Communications', 'การสื่อสาร', 'Ethernet TCP/UDP no-protocol, FINS/TCP no-protocol, EtherNet/IP, PLC Link, PROFINET', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (37, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '21.6–26.4 VDC (including ripple)', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (37, 'Ambient humidity', 'ความชื้นแวดล้อม', 'Operating and storage: 35–85% (no condensation)', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (37, 'Storage temperature', 'อุณหภูมิเก็บรักษา', '-25–65 °C (no icing or condensation)', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (37, 'Vibration resistance', 'ทนการสั่นสะเทือน', '10–150 Hz, single amplitude 0.35 mm, X/Y/Z, 8 min each, 10 times', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (37, 'Shock resistance', 'ทนแรงกระแทก', '150 m/s², 3 times each in 6 directions', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (37, 'Field of view tolerance', 'ค่าคลาดเคลื่อนระยะมองเห็น', '±10% max. (integrated lens models)', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (38, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '20.4–26.4 VDC (including ripple)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (38, 'Resolution', 'ความละเอียด', '468 × 432 (H × V) max.', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (38, 'Sensing area', 'พื้นที่ตรวจจับ', 'Full screen', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (38, 'Bank selection', 'การเลือกแบงก์', '8 banks', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (38, 'Output signals', 'สัญญาณเอาต์พุต', 'Control output (OUTPUT), enable output (ENABLE), error output (ERROR)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (38, 'Input signals', 'สัญญาณอินพุต', 'Measurement trigger (TRIG), bank selection (BANK1 to BANK3), teaching (TEACH)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (38, 'Sensor head interface', 'อินเทอร์เฟซหัวเซนเซอร์', 'Digital interface', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (38, 'Image display', 'จอแสดงภาพ', '1.8-inch TFT LCD (557 × 234 dots)', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (38, 'Other functions', 'ฟังก์ชันอื่น', 'Output ON for OK or NG, ON/OFF delay, one-shot output, ECO mode', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (38, 'Degree of protection', 'ระดับการป้องกัน', 'IP20 (IEC 60529)', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (39, 'Processing resolution', 'ความละเอียดการประมวลผล', '464 × 464 (H × V) with ZFX-SR□/SC□ cameras; 608 × 464 (H × V) with ZFX-S/SC cameras', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (39, 'LCD monitor', 'จอ LCD', '3.5-inch TFT color LCD (320 × 240 pixels)', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (39, 'Parallel I/O', 'Parallel I/O', '12 inputs (RESET, DSA, DI0 to 8, TRIG), 22 outputs (OR, ERROR, RUN, ENABLE, GATE, STGOUT0, DO0 to 15)', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (39, 'Serial interface', 'อินเทอร์เฟซอนุกรม', 'USB 2.0 × 1 (full speed, mini-B); RS-232C or RS-422 × 1, max. 115,200 bps (not at the same time)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (39, 'Ethernet', 'Ethernet', '100BASE-TX/10BASE-T × 1', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (39, 'Monitor output', 'เอาต์พุตจอภาพ', 'Analog RGB × 1 (VGA 640 × 480)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (39, 'Memory card', 'การ์ดหน่วยความจำ', 'SD card slot × 1', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (39, 'Operation', 'การใช้งาน', 'Touch panel, keys, console connection', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (39, 'Registered banks', 'จำนวนแบงก์', '32', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (39, 'Edge inspection', 'การตรวจขอบ', 'Position, width, count', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (39, 'Brightness/color inspection', 'การตรวจความสว่าง/สี', 'Brightness, hue', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (39, 'Code reading (-CD models)', 'การอ่านรหัส (รุ่น -CD)', 'Bar code (JAN/EAN/UPC, Code 39, Codabar (NW-7), ITF, Code 93, Code 128, GS1-128, GS1 DataBar, Pharmacode); 2D code (Data Matrix ECC200, QR Code, MicroQR Code, PDF417, MicroPDF417, MaxiCode, Aztec Code, Codablock)', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (39, 'Position correction', 'การชดเชยตำแหน่ง', '1 model search, 2 model search, position, area', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (39, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '21.6–26.4 VDC (including ripple)', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (39, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating: 0–50 °C; storage: -15–60 °C (no icing or condensation)', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (39, 'Ambient humidity', 'ความชื้นแวดล้อม', 'Operating and storage: 35–85% (no condensation)', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (39, 'Degree of protection', 'ระดับการป้องกัน', 'IP20 (IEC 60529)', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (39, 'Vibration resistance', 'ทนการสั่นสะเทือน', '10–150 Hz, single amplitude 0.35 mm, 50 m/s², 10 times for 8 min', 17);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (39, 'Shock resistance', 'ทนแรงกระแทก', '150 m/s², 3 times each in 6 directions', 18);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (40, 'Applicable amplifier units', 'แอมพลิฟายเออร์ที่ใช้ได้', 'ZX-LDA11-N/41-N, ZX-LDA11/41', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (40, 'Light source', 'แหล่งกำเนิดแสง', 'Red semiconductor laser, 650 nm, 1 mW max.', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (40, 'Operating ambient temperature', 'อุณหภูมิใช้งาน', '0–50 °C (no icing or condensation)', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (40, 'Ambient humidity', 'ความชื้นแวดล้อม', 'Operating and storage: 35–85% (no condensation)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (41, 'Light source', 'แหล่งกำเนิดแสง', 'Visible semiconductor laser, 660 nm', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (41, 'Laser class', 'คลาสเลเซอร์', 'Class 1 (JIS, IEC/EN, FDA, GB/T)', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (41, 'Ambient illuminance', 'ความสว่างแวดล้อม', 'Incandescent lamp: 10,000 lx max. (receiving side)', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (41, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating: 0–50 °C; storage: -15–70 °C (no icing or condensation)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (41, 'Ambient humidity', 'ความชื้นแวดล้อม', 'Operating and storage: 35–85% (no condensation)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (41, 'Dielectric strength', 'ความทนแรงดันไฟฟ้า', '1,000 VAC 50/60 Hz for 1 min', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (41, 'Vibration resistance', 'ทนการสั่นสะเทือน', 'Destruction: 10–150 Hz, 0.7 mm double amplitude, 80 min each in X, Y and Z', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (41, 'Shock resistance', 'ทนแรงกระแทก', 'Destruction: 300 m/s², 3 times each in 6 directions', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (41, 'Degree of protection', 'ระดับการป้องกัน', 'IP67 (IEC 60529)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (41, 'Connection method', 'วิธีการต่อ', 'Connector, robot cable 0.5 m', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (41, 'Weight', 'น้ำหนัก', 'Approx. 160 g packed (sensor head approx. 75 g)', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (41, 'Material', 'วัสดุ', 'Case and cover: PBT; optical window: glass; internal thread: brass; cable: PVC', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (42, 'Light source', 'แหล่งกำเนิดแสง', 'Red semiconductor laser, 660 nm', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (42, 'Indicators', 'ไฟแสดงสถานะ', 'HIGH/PASS/LOW, out of range, error, setting mode (by color)', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (42, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating: -10 to 50 °C; storage: -15 to 70 °C (no icing or condensation)', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (42, 'Ambient humidity', 'ความชื้นแวดล้อม', 'Operating and storage: 35% to 85% RH (no condensation)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (42, 'Dielectric strength', 'ความทนแรงดันไฟฟ้า', '1,000 VAC 50/60 Hz for 1 min', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (42, 'Insulation resistance', 'ความต้านทานฉนวน', '20 MΩ min. (at 500 VDC)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (42, 'Vibration resistance', 'ทนการสั่นสะเทือน', '10 to 500 Hz, double amplitude 1.5 mm, 120 min each in X, Y and Z', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (42, 'Shock resistance', 'ทนแรงกระแทก', '300 m/s², 3 times each in 6 directions', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (42, 'Degree of protection', 'ระดับการป้องกัน', 'IP67 (IEC60529)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (42, 'Connection method', 'วิธีการต่อ', 'Pre-wired connector type, cable 2 m or 0.2 m', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (42, 'Material', 'วัสดุ', 'Case and cover: PBT; optical window: glass; thread: SUS304; cable: PVC', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (43, 'Linearity (height direction)', 'ความเป็นเชิงเส้น (แนวสูง)', '±0.1% F.S.', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (43, 'Light source', 'แหล่งกำเนิดแสง', 'Visible semiconductor laser', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (43, 'Indicators', 'ไฟแสดงสถานะ', 'STANDBY (green), LD_ON (green)', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (43, 'Ambient illuminance', 'ความสว่างแวดล้อม', '7,000 lx max. on the receiving face (incandescent lamp)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (43, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating: 0–50 °C; storage: -15–60 °C (no icing or condensation)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (43, 'Ambient humidity', 'ความชื้นแวดล้อม', 'Operating and storage: 35–85% (no condensation)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (43, 'Vibration resistance', 'ทนการสั่นสะเทือน', 'Destruction: 10–150 Hz, 0.35 mm single amplitude, 80 min each in X, Y and Z', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (43, 'Shock resistance', 'ทนแรงกระแทก', 'Destruction: 150 m/s², 3 times each in 6 directions', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (43, 'Material', 'วัสดุ', 'Case: aluminum die-cast; front cover: glass; cable: heat-resistant PVC; connector: zinc alloy or brass', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (43, 'Cable length', 'ความยาวสาย', '0.5 m or 2 m (flexible cable)', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (43, 'Minimum bending radius', 'รัศมีดัดโค้งต่ำสุด', '68 mm', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (45, 'Input type', 'ชนิดอินพุต', 'DC inputs', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (45, 'Instructions', 'จำนวนคำสั่ง', 'Approx. 220', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (45, 'Instruction execution time', 'เวลาประมวลผลคำสั่ง', 'LD 0.23 µs, MOV 1.76 µs', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (45, 'Program language', 'ภาษาโปรแกรม', 'Ladder diagram; function blocks in ladder or ST', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (45, 'Ambient operating temperature', 'อุณหภูมิใช้งาน', '-20–60 °C', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (45, 'Ambient humidity', 'ความชื้นแวดล้อม', '10–90%', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (45, 'Ambient storage temperature', 'อุณหภูมิจัดเก็บ', '-20–75 °C (excluding battery)', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (45, 'Terminal block', 'เทอร์มินัล', 'Fixed (not removable), M3 screws', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (45, 'Applicable standards', 'มาตรฐาน', 'EC Directives, KC, UL', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (46, 'Control method', 'วิธีการควบคุม', 'Stored program; cyclic scan and immediate processing', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (46, 'Programming languages', 'ภาษาโปรแกรม', 'Ladder, SFC, ST, mnemonics', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (46, 'Ladder instructions', 'จำนวนคำสั่งแลดเดอร์', 'Approx. 400', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (46, 'Number of tasks', 'จำนวน Task', '288 (cyclic tasks: 32, interrupt tasks: 256)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (46, 'Built-in communication ports', 'พอร์ตสื่อสารในตัว', 'Peripheral port and RS-232C port', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (46, 'Unit connection / mounting', 'การต่อยูนิต / การติดตั้ง', 'No backplane, Units connected directly; DIN track mounting', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (46, 'Memory Card', 'Memory Card', 'Supported (HMC-EF series flash memory)', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (46, 'Ambient operating temperature', 'อุณหภูมิใช้งาน', '0–55 °C', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (46, 'Ambient operating humidity', 'ความชื้นใช้งาน', '10–90% RH (no condensation)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (46, 'Ambient storage temperature', 'อุณหภูมิจัดเก็บ', '-20–70 °C (excluding battery)', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (46, 'Connector (provided)', 'คอนเนกเตอร์ที่ให้มา', 'RS-232C connector (plug XM2A-0901, hood XM2S-0911-E)', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (47, 'I/O capacity', 'จำนวน I/O สูงสุด', '2,560 points', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (47, 'Instruction execution time', 'เวลาประมวลผลคำสั่ง', 'Basic instructions: 0.04 µs min.; special instructions: 0.06 µs min.', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (47, 'DM Area', 'พื้นที่ DM', '32 Kwords', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (47, 'Timers / counters', 'ไทเมอร์ / เคาน์เตอร์', '4,096 each', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (47, 'Max. connectable Units', 'จำนวนยูนิตสูงสุด', '10 per rack, 40 per PLC', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (47, 'Max. Expansion Racks', 'แร็กขยายสูงสุด', '3', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (47, 'Pulse I/O Modules', 'Pulse I/O Module', '2 max. (CPU unit version 2.0 or later)', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (47, 'Peripheral port', 'พอร์ต Peripheral', 'USB 2.0 B-type', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (47, 'Battery', 'แบตเตอรี่', 'CJ1W-BAT01', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (48, 'Control method', 'วิธีการควบคุม', 'Stored program; cyclic scan and immediate processing', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (48, 'Programming languages', 'ภาษาโปรแกรม', 'Ladder, SFC, ST, mnemonics', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (48, 'Instruction length', 'ความยาวคำสั่ง', '1–7 steps per instruction', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (48, 'DM Area', 'พื้นที่ DM', '32 Kwords', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (48, 'Built-in communication ports', 'พอร์ตสื่อสารในตัว', 'Peripheral port and RS-232C port', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (48, 'Memory Card', 'Memory Card', 'Supported (HMC-EF series flash memory)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (49, 'Program capacity', 'ความจุโปรแกรม', '1.5 MB', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (49, 'Memory for variables', 'หน่วยความจำตัวแปร', '32 KB retained during power interruptions or 2 MB not retained', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (49, 'Single-axis position control axes', 'แกน single-axis position control', '4', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (49, 'LD instruction execution time', 'เวลาคำสั่ง LD', '3.3 ns', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (49, 'EtherCAT slaves, max.', 'EtherCAT slave สูงสุด', '16', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (49, 'NX Units connectable', 'NX Unit ที่ต่อได้', '8 max.', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (49, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '24 VDC (20.4–28.8 VDC)', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (49, 'Ambient operating temperature', 'อุณหภูมิใช้งาน', '0–55 °C', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (49, 'Ambient operating humidity', 'ความชื้นใช้งาน', '10–95% (no condensation)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (50, 'Program capacity', 'ความจุโปรแกรม', '5 MB', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (50, 'Memory for variables', 'หน่วยความจำตัวแปร', '1.5 MB retained during power interruption; 32 MB not retained', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (50, 'Single-axis position control axes', 'แกน single-axis position control', '4', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (50, 'LD instruction execution time', 'เวลาคำสั่ง LD', '3.3 ns', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (50, 'EtherCAT slaves, max.', 'EtherCAT slave สูงสุด', '64', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (50, 'Built-in EtherNet/IP ports', 'พอร์ต EtherNet/IP ในตัว', '2 ports, 10BASE-T/100BASE-TX', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (50, 'NX Unit power supply', 'ไฟเลี้ยง NX Unit', '10 W max.', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (50, 'Unit power consumption', 'การกินไฟของยูนิต', '5.80 W max. (including SD Memory Card)', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (50, 'Dimensions (W × H × D)', 'ขนาด (กว้าง × สูง × ลึก)', '72 × 100 × 90 mm', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (50, 'Weight', 'น้ำหนัก', '390 g max. (including End Cover)', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (50, 'Ambient operating temperature', 'อุณหภูมิใช้งาน', '0–55 °C', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (50, 'Ambient operating humidity', 'ความชื้นใช้งาน', '10–95% (no condensation)', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (50, 'Applicable standards', 'มาตรฐาน', 'cULus, EU, UKCA, RCM, KC, NK, LR', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (51, 'I/O capacity', 'ความจุ I/O', '2,560 points / 40 Units (3 Expansion Racks)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (51, 'Dimensions (H × D × W)', 'ขนาด (สูง × ลึก × กว้าง)', '90 × 90 × 90 mm', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (51, 'Weight', 'น้ำหนัก', '550 g (including the End Cover)', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (51, 'Current consumption', 'การกินกระแส', '5 VDC, 1.90 A (including SD Memory Card and End Cover)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (51, 'Built-in EtherCAT port', 'พอร์ต EtherCAT ในตัว', '100BASE-TX, 100 Mbps; line, daisy chain, branching and ring', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (51, 'Built-in EtherNet/IP port', 'พอร์ต EtherNet/IP ในตัว', '1 port, 10BASE-T/100BASE-TX', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (51, 'Ambient operating temperature', 'อุณหภูมิใช้งาน', '0–55 °C', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (51, 'Ambient operating humidity', 'ความชื้นใช้งาน', '10–90% (no condensation)', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (51, 'Ambient storage temperature', 'อุณหภูมิจัดเก็บ', '-20–75 °C (excluding battery)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (51, 'Battery', 'แบตเตอรี่', 'CJ1W-BAT01, life 5 years at 25 °C', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (51, 'Applicable standards', 'มาตรฐาน', 'cULus, EU, UKCA, RCM, KC, NK, LR', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (52, 'Operating system', 'ระบบปฏิบัติการ', 'Windows 10 IoT Enterprise 2019 LTSC - 64 bit', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (52, 'CPU', 'ซีพียู', 'Intel Core i5-7440EQ', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (52, 'LD instruction execution time', 'เวลาคำสั่ง LD', '0.33 ns', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (52, 'Program capacity', 'ความจุโปรแกรม', '40 MB', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (52, 'EtherCAT slaves, max.', 'EtherCAT slave สูงสุด', '192', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (53, 'Power supply', 'แหล่งจ่ายไฟ', '+5 VDC supplied from PCI bus', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (53, 'SDRAM', 'SDRAM', '16 MB', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (53, 'SRAM', 'SRAM', '256 kB: M registers, S registers, trace memory, alarm history (battery backup)', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (53, 'Transmission speed', 'ความเร็วการสื่อสาร', '4 Mbps (MECHATROLINK-I) or 10 Mbps (MECHATROLINK-II)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (53, 'Built-in I/O', 'I/O ในตัว', '5 inputs (1 also interrupt input), 24 VDC, 4.1 mA, sink/source; 4 outputs, 24 VDC, 100 mA, open-collector sink', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (53, 'Low-speed scan setting', 'การตั้งเวลา low-speed scan', '2–300 ms', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (53, 'Dimensions', 'ขนาด', '106.68 × 174.63 mm (W × D), PCI half-size', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (53, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating: 0–55 °C; storage: -25–85 °C', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (53, 'Ambient humidity', 'ความชื้นแวดล้อม', '30%–95% RH (no condensation)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (53, 'Conformity standards', 'มาตรฐาน', 'EN 55011, EN 61000-6-2, EN 61000-6-4 (Group 1, Class A)', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (55, 'Rack configuration', 'การประกอบแร็ก', 'Up to 4 racks via EXIOIF module', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (55, 'Model suffix', 'รหัสต่อท้าย', 'Available with and without -E (CPU-03 and CPU-04: -E only)', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (55, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating: 0–55 °C; storage: -25–85 °C', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (55, 'Ambient humidity', 'ความชื้นแวดล้อม', 'Operating: 30%–95% RH; storage: 5%–95% RH (no condensation)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (55, 'Shock resistance', 'ทนแรงกระแทก', 'Peak acceleration 147 m/s², 11 ms, twice in each direction', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (55, 'Noise resistance', 'ความทนทานต่อสัญญาณรบกวน', 'EN 61000-6-2, EN 61000-6-4, EN 55011 (Group 1, Class A)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (55, 'Cooling method', 'วิธีระบายความร้อน', 'Natural cooling', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (57, 'Motion network (CPU modules and boards)', 'เครือข่าย Motion (CPU และบอร์ด)', 'MECHATROLINK-III, 1 circuit, 2 ports', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (57, 'DRAM (CPU modules and boards)', 'DRAM (CPU และบอร์ด)', '256 MB', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (57, 'USB (CPU modules and boards)', 'USB (CPU และบอร์ด)', 'USB 2.0, 1 port, for USB storage', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (57, 'Low-speed scan setting (MP3300)', 'การตั้งเวลา low-speed scan (MP3300)', '2.0–300.0 ms (0.5 ms units)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (57, 'Ambient temperature (MP3300)', 'อุณหภูมิแวดล้อม (MP3300)', 'Operating: 0–60 °C (forced cooling above 55 °C); storage: -25–85 °C', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (57, 'Ambient humidity (MP3300)', 'ความชื้นแวดล้อม (MP3300)', '10%–95% RH (no condensation)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (57, 'Noise resistance (MP3300)', 'ความทนทานต่อสัญญาณรบกวน (MP3300)', 'EN 55011 (Group 1, Class A), EN 61000-6-2, EN 61000-6-4', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (58, 'Operating system', 'ระบบปฏิบัติการ', 'Windows 11 IoT Enterprise 2024 LTSC - 64 bit', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (59, 'Operating system', 'ระบบปฏิบัติการ', 'Windows 11 IoT Enterprise 2024 LTSC - 64 bit', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (59, 'Display', 'จอแสดงผล', 'Wide, 24 bit full color', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (59, 'Touchscreen', 'ทัชสกรีน', 'Projected capacitive touch', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (59, 'Frame type', 'ประเภทเฟรม', 'Panel mounted', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (60, 'Control method', 'วิธีควบคุม', 'Phase-to-phase sinusoidal modulation PWM (V/f)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (60, 'Output frequency range', 'ช่วงความถี่เอาต์พุต', '0.5–400 Hz', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (60, 'Max. output frequency', 'ความถี่เอาต์พุตสูงสุด', '400 Hz', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (60, 'Allowable voltage fluctuation', 'ช่วงแรงดันที่ยอมให้', '-15% to +10%', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (60, 'Allowable frequency fluctuation', 'ช่วงความถี่ที่ยอมให้', '5%', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (60, 'Overload capability', 'ความสามารถรับโหลดเกิน', '150% of rated output current for 1 min', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (60, 'Frequency setting', 'การตั้งความถี่', '0 to 10 VDC (10 kΩ), 4 to 20 mA (250 Ω), frequency setting volume, RS-485 Modbus', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (60, 'Analog inputs', 'อินพุตอนาล็อก', '2 inputs: 0 to 10 V (20 kΩ), 4 to 20 mA (250 Ω)', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (60, 'Accel/decel time', 'เวลาเร่ง/ลดความเร็ว', '0.01 to 3,000 s (line/curve selection), 2nd accel/decel setting', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (60, 'Motor overload protection', 'ป้องกันมอเตอร์โหลดเกิน', 'Electronic thermal overload relay and PTC thermistor input', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (60, 'Instantaneous overcurrent', 'กระแสเกินขณะหนึ่ง', '180% of rated current', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (60, 'Degree of protection', 'ระดับการป้องกัน', 'IP20', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (60, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating: -10 to 50 °C (carrier frequency and output current must be reduced above 40 °C); storage: -20 to 65 °C', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (60, 'Ambient humidity', 'ความชื้นแวดล้อม', '90% RH or less (no condensation)', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (60, 'Installation', 'สถานที่ติดตั้ง', 'Indoor (no corrosive gas, dust, etc.), max. 1,000 m altitude', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (60, 'Vibration', 'การสั่นสะเทือน', '5.9 m/s² (0.6 G), 10 to 55 Hz', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (61, 'Control method', 'วิธีควบคุม', 'Phase-to-phase sinusoidal PWM (sensorless vector control, V/f)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (61, 'Output frequency range', 'ช่วงความถี่เอาต์พุต', '0.10–590.00 Hz', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (61, 'Max. output frequency (rating table)', 'ความถี่เอาต์พุตสูงสุด (ตารางพิกัด)', '400 Hz', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (61, 'Max. output voltage', 'แรงดันเอาต์พุตสูงสุด', 'Proportional to input voltage', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (61, 'Allowable voltage fluctuation', 'ช่วงแรงดันที่ยอมให้', '-15% to +10%', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (61, 'Allowable frequency fluctuation', 'ช่วงความถี่ที่ยอมให้', '5%', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (61, 'Starting torque', 'แรงบิดขณะออกตัว', '200% at 0.5 Hz', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (61, 'Overload capability', 'ความสามารถรับโหลดเกิน', 'Heavy duty (CT): 150% for 1 min; normal duty (VT): 120% for 1 min', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (61, 'Frequency setting', 'การตั้งความถี่', '0 to 10 VDC (10 kΩ), 4 to 20 mA (100 Ω), RS-485 Modbus, network options', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (61, 'Pulse train input', 'อินพุตพัลส์', '0 to 24 V, up to 32 kHz', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (61, 'Accel/decel time', 'เวลาเร่ง/ลดความเร็ว', '0.01 to 3,600.0 s (line/curve selection), 2nd accel/decel setting', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (61, 'Instantaneous overcurrent', 'กระแสเกินขณะหนึ่ง', '200% of rated current', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (61, 'Degree of protection', 'ระดับการป้องกัน', 'IP20', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (61, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating: -10 to 50 °C (carrier frequency and output current must be reduced above 40 °C); storage: -20 to 65 °C', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (61, 'Ambient humidity', 'ความชื้นแวดล้อม', '90% RH or less (no condensation)', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (61, 'Installation', 'สถานที่ติดตั้ง', 'Indoor (no corrosive gas, dust, etc.), max. 1,000 m altitude', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (61, 'Vibration', 'การสั่นสะเทือน', '5.9 m/s² (0.6 G), 10 to 55 Hz', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (62, 'Output frequency range', 'ช่วงความถี่เอาต์พุต', '0.00–590.00 Hz', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (62, 'Overload current rating', 'พิกัดกระแสโหลดเกิน', 'ND: 150% 60 s / 200% 3 s; LD: 120% 60 s / 150% 3 s; VLD: 110% 60 s / 120% 3 s', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (62, 'Control power supply', 'ไฟเลี้ยงวงจรควบคุม', 'Single-phase, same voltage range as main circuit', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (62, 'Accel/decel time', 'เวลาเร่ง/ลดความเร็ว', '0.00 to 3,600.00 s (linear, S, U, reverse U, EL-S)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (62, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'ND: -10 to 50 °C; LD: -10 to 45 °C; VLD: -10 to 40 °C; storage: -20 to 65 °C', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (62, 'Humidity', 'ความชื้น', '20–90% RH (no condensation)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (62, 'Use location', 'สถานที่ใช้งาน', '1,000 m altitude or lower (no corrosive gas, oil mist or dust)', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (62, 'Smoothing capacitor life', 'อายุตัวเก็บประจุ', '10 years', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (63, 'Control method', 'วิธีควบคุม', 'Phase-to-phase sinusoidal PWM (sensorless vector control, closed-loop vector with motor feedback, V/f)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (63, 'Output frequency range', 'ช่วงความถี่เอาต์พุต', '0.10–400.00 Hz', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (63, 'Max. output voltage', 'แรงดันเอาต์พุตสูงสุด', 'Proportional to input voltage', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (63, 'Allowable voltage fluctuation', 'ช่วงแรงดันที่ยอมให้', '-15% to +10%', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (63, 'Allowable frequency fluctuation', 'ช่วงความถี่ที่ยอมให้', '5%', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (63, 'Overload capability', 'ความสามารถรับโหลดเกิน', 'CT: 150% for 60 s, 200% for 3 s; VT: 120% for 60 s', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (63, 'Starting torque', 'แรงบิดขณะออกตัว', '150% at 0.3 Hz (sensorless vector control); 200% at 0 Hz (sensorless vector at 0 Hz, motor one size smaller)', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (63, 'Frequency setting', 'การตั้งความถี่', '0 to 10 VDC (10 kΩ), -10 to 10 VDC (10 kΩ), 4 to 20 mA (100 Ω), RS-485 Modbus, network options', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (63, 'Accel/decel time', 'เวลาเร่ง/ลดความเร็ว', '0.01 to 3,600.0 s (line/curve selection)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (63, 'Instantaneous overcurrent', 'กระแสเกินขณะหนึ่ง', '200% of rated current for 3 s', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (63, 'Cooling method', 'การระบายความร้อน', 'Forced air cooling', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (63, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating: -10 to 50 °C; storage: -20 to 65 °C', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (63, 'Ambient humidity', 'ความชื้นแวดล้อม', '90% RH or less (no condensation)', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (63, 'Installation', 'สถานที่ติดตั้ง', 'Indoor (no corrosive gas, dust, etc.), max. 1,000 m altitude', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (64, 'Control method', 'วิธีควบคุม', 'V/f control', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (64, 'Output frequency range', 'ช่วงความถี่เอาต์พุต', '0.01–400 Hz', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (64, 'Max. output voltage', 'แรงดันเอาต์พุตสูงสุด', '200 V class: three-phase 200–240 V; 400 V class: three-phase 380–480 V (proportional to input voltage)', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (64, 'Rated input voltage', 'แรงดันอินพุต', 'Single-phase 200–240 V, three-phase 200–240 V or three-phase 380–480 V, +10%/-15%, 50/60 Hz ±5%', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (64, 'Overload capacity', 'ความสามารถรับโหลดเกิน', 'ND: 120% for 60 s; HD: 150% for 60 s', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (64, 'Carrier frequency for ND current', 'ความถี่พาหะของกระแส ND', '2 kHz (Swing PWM); higher carrier frequency requires current derating', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (64, 'Starting torque', 'แรงบิดขณะเริ่มหมุน', '150% / 3 Hz', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (64, 'Speed control range', 'ช่วงควบคุมความเร็ว', '1:20', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (64, 'Braking transistor', 'ทรานซิสเตอร์เบรก', 'Built-in (braking resistor optional)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (64, 'Enclosure', 'ระดับการป้องกัน', 'IP20; B = standard fin, J = finless (cold plate)', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (64, 'Height', 'ความสูง', '128 mm (all models)', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (64, 'Ambient temperature', 'อุณหภูมิแวดล้อม', '-10 to +50 °C (IP20 open chassis); storage -20 to +60 °C', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (64, 'Humidity', 'ความชื้น', '95% RH or less (no condensation)', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (64, 'Altitude', 'ระดับความสูง', 'Max. 1,000 m (derate 1% per 100 m above 1,000 m, max. 3,000 m)', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (64, 'Standards', 'มาตรฐาน', 'CE, UL, cUL, RoHS', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (65, 'Control methods', 'วิธีควบคุม', 'Open loop vector control (current vector), V/f control, PM open loop vector control (SPM and IPM motors)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (65, 'Output frequency range', 'ช่วงความถี่เอาต์พุต', '0.01–400 Hz', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (65, 'Max. output voltage', 'แรงดันเอาต์พุตสูงสุด', '200 V class: three-phase 200–240 V; 400 V class: three-phase 380–480 V (proportional to input voltage)', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (65, 'Rated input voltage', 'แรงดันอินพุต', 'Single-phase 200–240 V, three-phase 200–240 V or three-phase 380–480 V, +10%/-15%, 50/60 Hz ±5%', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (65, 'Overload capacity', 'ความสามารถรับโหลดเกิน', 'ND: 120% for 60 s; HD: 150% for 60 s', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (65, 'Carrier frequency', 'ความถี่พาหะ', 'User-adjustable 2–15 kHz; ND current at 2 kHz (Swing PWM), derating required at higher carrier frequency', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (65, 'Starting torque', 'แรงบิดขณะเริ่มหมุน', '200% / 0.5 Hz (open loop vector, HD, 3.7 kW or less); 50% / 6 Hz (PM open loop vector)', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (65, 'Speed control range', 'ช่วงควบคุมความเร็ว', '1:100 (open loop vector), 1:40 (V/f), 1:10 (PM open loop vector)', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (65, 'Braking transistor', 'ทรานซิสเตอร์เบรก', 'Built-in (braking resistor optional, approx. 125% torque at 10% ED)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (65, 'Enclosure', 'ระดับการป้องกัน', 'B: IP20 open chassis; F: IP20/NEMA Type 1; J: IP20 finless (cold plate); H: IP66 with built-in filter', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (65, 'Ambient temperature', 'อุณหภูมิแวดล้อม', '-10 to +50 °C (open chassis), -10 to +40 °C (NEMA Type 1); storage -20 to +60 °C', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (65, 'Humidity', 'ความชื้น', '95% RH or less (no condensation)', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (65, 'Altitude', 'ระดับความสูง', '1,000 m without derating (1% per 100 m above 1,000 m, max. 3,000 m)', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (65, 'Vibration', 'การสั่นสะเทือน', '10–20 Hz: 9.8 m/s²; 20–55 Hz: 5.9 m/s²', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (65, 'Standards', 'มาตรฐาน', 'CE, UL, cUL, RoHS', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (66, 'Rated input voltage', 'แรงดันไฟเข้าพิกัด', '200 to 240 VAC, -15 to +10 %; 380 to 480 VAC, -15 to +10 %', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (66, 'Overload capacity', 'ความสามารถรับโหลดเกิน', 'HD: 150 %/1 min; ND: 110 %/1 min', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (66, 'Output frequency', 'ความถี่เอาต์พุต', '0–590 Hz; up to 1,000 Hz (PM motor) and 2,000 Hz (IM motor) optional', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (66, 'Carrier frequency', 'ความถี่พาหะ', '8 kHz (HD) or 2 kHz (ND); max. 15 kHz', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (66, 'Braking transistor', 'ทรานซิสเตอร์เบรก', 'Integrated', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (66, 'Control inputs', 'อินพุตควบคุม', '7 digital, 2 analog (1 V/I, 1 V), 1 pulse', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (66, 'Control outputs', 'เอาต์พุตควบคุม', '1 relay, 2 photocoupler, 1 pulse, 1 analog', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (66, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'IP20: -10 to +50 °C (+60 °C with derating); UL Type 1: -10 to +40 °C (+50 °C with derating); finless: -10 to +35 °C (+60 °C with derating)', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (66, 'Storage temperature', 'อุณหภูมิจัดเก็บ', '-20 to +70 °C', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (66, 'Humidity', 'ความชื้น', '95 % RH or less (non-condensing)', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (66, 'Altitude', 'ความสูงติดตั้ง', 'Up to 1,000 m without derating, up to 4,000 m with derating', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (66, 'Protection design', 'ระดับการป้องกัน', 'IP20 standard, UL Type 1 kit (optional)', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (66, 'Functional safety', 'ความปลอดภัยเชิงฟังก์ชัน', 'STO, IEC/EN 61508 SIL3, PL e', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (66, 'Standards', 'มาตรฐาน', 'CE, UL, cUL, REACH, RoHS', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (66, 'Model code', 'รหัสรุ่น', 'CIPR-GA50C + voltage class + rated current code + EMC filter (A: none, E: built-in) + enclosure (B: IP20 standard, J: IP20 finless) + environment (A: standard, P: rugged) + application (A: standard, C: high frequency)', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (67, 'Rated input voltage', 'แรงดันไฟเข้าพิกัด', '200 V class: 200 to 240 VAC, 400 V class: 380 to 480 VAC, -15 to +10 %, 50/60 Hz ±5 %', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (67, 'Overload capacity', 'ความสามารถรับโหลดเกิน', 'HD: 150 %/1 min; ND: 110 %/1 min', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (67, 'Output frequency', 'ความถี่เอาต์พุต', '0–590 Hz', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (67, 'Carrier frequency', 'ความถี่พาหะ', '8 kHz (HD) or 2 kHz (ND); max. 15 kHz', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (67, 'Control inputs', 'อินพุตควบคุม', '8 digital, 3 analog (current/voltage), 1 pulse (HTL, max. 32 kHz)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (67, 'Control outputs', 'เอาต์พุตควบคุม', '4 digital, 2 analog (current/voltage), 1 pulse (HTL, max. 32 kHz), 24 VDC for sensors (max. 150 mA)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (67, 'Ambient temperature', 'อุณหภูมิแวดล้อม', '-10 to +50 °C (IP20), -10 to +40 °C (NEMA 1), up to +60 °C with derating', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (67, 'Storage temperature', 'อุณหภูมิจัดเก็บ', '-20 to +70 °C', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (67, 'Humidity', 'ความชื้น', '95 % RH or less (non-condensing)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (67, 'Altitude', 'ความสูงติดตั้ง', 'Up to 1,000 m without derating, up to 4,000 m with derating', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (67, 'Functional safety', 'ความปลอดภัยเชิงฟังก์ชัน', 'STO per IEC 61800-5-2, SIL3 (IEC/EN 61508), PL e Cat. 3 (ISO/EN 13849-1)', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (67, 'Standards', 'มาตรฐาน', 'CE, UL, cUL, EAC, RoHS', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (67, 'Catalog code', 'รหัสสินค้า', 'GA70C + voltage class + rated current code + enclosure (A: IP00, B: IP20, W: NEMA Type 12) + EMC filter (A: none, B: C3 built-in) + environment (A: standard, M: moisture & dust)', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (68, 'Input voltage', 'แรงดันอินพุต', '240 V class: 200 V -15% to 240 V +10%; 480 V class: 380 V -15% to 480 V +10%; 600 V class: 480 V -10% to 600 V +10%; 50/60 Hz ±5%', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (68, 'Overload capacity', 'ความสามารถรับโหลดเกิน', 'HD: 150% for 60 s; ND: 110% for 60 s', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (68, 'Output frequency', 'ความถี่เอาต์พุต', '0–590 Hz', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (68, 'Control methods', 'วิธีควบคุม', 'Open and closed loop current vector, open and closed loop V/f', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (68, 'Motor types', 'ชนิดมอเตอร์', 'Induction, surface PM, interior PM, synchronous reluctance', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (68, 'Enclosure', 'ระดับการป้องกัน', 'ABM: protected chassis IP20 (NEMA 1 kit available); AWM: flange (Type 12 backside); AAM (4810–4H12): IP00', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (68, 'Variants', 'รุ่นย่อย', 'Flange models GA80U…AWM have the same ratings as …ABM; 480 V 12-pulse models T103AAM–T720AAM have the same ratings as 4103ABM–4720ABM; 4810AAM–4H12AAM can be set for 6- or 12-pulse input', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (68, 'Ambient temperature', 'อุณหภูมิแวดล้อม', '-10 to +50 °C (IP20 and flange), -10 to +40 °C (with NEMA 1 kit), up to +60 °C with derating; -40 to +70 °C short-term during transport', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (68, 'Humidity', 'ความชื้น', '95% RH or less (no condensation)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (68, 'Altitude', 'ระดับความสูง', 'Up to 1,000 m without derating, up to 4,000 m with derating', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (68, 'Vibration, 10–20 Hz', 'การสั่นสะเทือน 10–20 Hz', '9.8 m/s² (1 G)', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (68, 'Functional safety', 'ความปลอดภัยเชิงหน้าที่', 'Safe Torque Off, SIL3 (IEC 62061), PLe (ISO 13849-1)', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (68, 'Certifications', 'การรับรอง', 'UL, CSA, CE, RCM, RoHS, SEMI-F47, IEEE1668', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (68, 'Standard I/O', 'I/O มาตรฐาน', '8 digital inputs (24 VDC), 3 analog inputs, 1 pulse input, 2 STO inputs, 1 fault relay, 3 relay outputs, 2 analog outputs, 1 pulse output', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (68, 'Communication', 'การสื่อสาร', 'Standard: Modbus RTU (RS-485, 115 kbps); optional: EtherNet/IP, DeviceNet, Modbus TCP/IP, PROFINET, PROFIBUS-DP', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (69, 'Rated current basis, ND', 'เงื่อนไขกระแสพิกัด ND', 'Max. carrier frequency 2 kHz; rated current drops if carrier frequency is raised', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (69, 'Motor power basis', 'เงื่อนไขกำลังมอเตอร์', '4-pole YASKAWA motor, 60 Hz, 200 V or 400 V', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (69, 'Model code', 'รหัสรุ่น', 'CIMR-AC + voltage (2: 3-phase 200–240 VAC, 4: 3-phase 380–480 VAC) + A + rated current code + enclosure (A: IP00, F: NEMA Type 1, T: IP54 wall mount, W: IP54 ready) + A + A', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (73, 'Input voltage', 'แรงดันไฟเข้า', '200 V class: three-phase 200–240 VAC; 400 V class: three-phase 380–480 VAC; 50/60 Hz, -15% to +10%', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (73, 'Allowable frequency fluctuation', 'ความถี่ไฟเข้าที่ยอมให้เปลี่ยนแปลง', '±3% (frequency fluctuation rate 1 Hz/100 ms or less)', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (73, 'Allowable phase voltage unbalance', 'แรงดันเฟสไม่สมดุลที่ยอมได้', '2% or less', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (73, 'Harmonic current distortion', 'ความเพี้ยนฮาร์มอนิกของกระแส', '5% or less (IEEE 519 compliant)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (73, 'Input power factor', 'Power factor อินพุต', '0.98 or more (during rated operation)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (73, 'Overload tolerance', 'พิกัดโหลดเกิน', 'HD: 150% of rated output current for 60 s; ND: 120% of rated output current for 60 s', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (73, 'Max. output frequency', 'ความถี่เอาต์พุตสูงสุด', '400 Hz (user adjustable)', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (73, 'Max. output voltage', 'แรงดันเอาต์พุตสูงสุด', 'Proportional to input voltage', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (73, 'Braking torque', 'แรงบิดเบรก', 'Same value as overload tolerance (power regeneration built in)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (73, 'Enclosure', 'ตัวถัง', 'IP00', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (73, 'Model code specification letter', 'ตัวอักษรสเปกในรหัสรุ่น', 'A: standard; E: EMC filter built-in (up to 414 A)', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (73, 'Ambient temperature', 'อุณหภูมิแวดล้อม', '-10 to +50 °C (IP00); -10 to +40 °C (IP20/UL Type 1)', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (73, 'Storage temperature', 'อุณหภูมิเก็บรักษา', '-20 to +60 °C', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (73, 'Humidity', 'ความชื้น', '95% RH or less (non-condensing)', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (73, 'Altitude', 'ความสูงติดตั้ง', 'Max. 1,000 m (max. 3,000 m with output current and voltage derating)', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (73, 'Standards', 'มาตรฐาน', 'UL508C, IEC/EN 61800-3, IEC/EN 61800-5-1, EN ISO 13849-1 Cat.3 PLe, IEC/EN 61508 SIL3; marine (BV, NK, Lloyd''s, DNV-GL, KR, ABS)', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (74, 'Input voltage', 'แรงดันไฟเข้า', '200 V class: three-phase 200–240 VAC; 400 V class: three-phase 380–480 VAC; -15% to +10%, 50/60 Hz ±2%', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (74, 'Input power factor', 'Power factor อินพุต', '0.99 min. (rated operation)', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (74, 'Overload capability', 'พิกัดโหลดเกิน', 'Operation stops after 60 s at 150% of rated output current', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (74, 'Output voltage accuracy', 'ความแม่นยำแรงดันเอาต์พุต', '±5%', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (74, 'Power supply frequency fault', 'ความถี่ไฟเข้าผิดปกติ', 'Operation stops for a deviation of ±6 Hz or more from the rated input frequency', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (74, 'Package content', 'ชุดแพ็กเกจประกอบด้วย', 'D1000 unit, input reactor(s), harmonic filter module or kit; EMC filter optional', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (74, 'Protection design', 'ระดับการป้องกัน', 'IP00/IP20 open type enclosure, indoor use', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (74, 'Standards', 'มาตรฐาน', 'D1000 unit: UL508C, IEC 61800-5-1, IEC 61800-3, RoHS; LCL filter: EN 61558-2-20, RoHS (not UL-certified)', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (74, 'Ambient temperature', 'อุณหภูมิแวดล้อม', '-10 to +50 °C (IP00/open chassis)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (74, 'Storage temperature', 'อุณหภูมิเก็บรักษา', '-20 to +60 °C', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (74, 'Humidity', 'ความชื้น', '95% RH or less (non-condensing)', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (74, 'Altitude', 'ความสูงติดตั้ง', 'Up to 1,000 m (output derating required above 1,000 m, max. 3,000 m)', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (75, 'Voltage class', 'คลาสแรงดัน', '400 V class (three-phase)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (75, 'Rated voltage / frequency', 'แรงดัน/ความถี่พิกัด', '380–480 VAC -15 to +10%, 50/60 Hz ±2%', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (75, 'Control method', 'วิธีควบคุม', '120° excitation method', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (75, 'Input power factor', 'Power factor อินพุต', '0.9 min. (at rated load)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (75, 'Overload protection', 'การป้องกันโหลดเกิน', '30 s at approx. 150% of rated current', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (75, 'Regenerative torque', 'แรงบิดเบรกคืนพลังงาน', '150% for 30 s; 100% for 30 s at 25% ED; 80% continuous', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (75, 'Package content', 'ชุดแพ็กเกจประกอบด้วย', 'R1000 unit, current suppression reactor (1%), optional IP20 cover for the reactor', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (75, 'Protection design', 'ระดับการป้องกัน', 'IP00 open type enclosure, indoor use', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (75, 'Standards', 'มาตรฐาน', 'UL508C, IEC 61800-5-1, IEC 61800-3, RoHS', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (75, 'Ambient temperature', 'อุณหภูมิแวดล้อม', '-10 to +50 °C (IP00/open chassis)', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (75, 'Storage temperature', 'อุณหภูมิเก็บรักษา', '-20 to +60 °C', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (75, 'Humidity', 'ความชื้น', '95% RH or less (non-condensing)', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (75, 'Altitude', 'ความสูงติดตั้ง', 'Up to 1,000 m without derating, max. 3,000 m with derating', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, 'Image sensor', 'เซนเซอร์ภาพ', 'Monochrome CMOS, global shutter', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, 'Focus', 'โฟกัส', 'Liquid lens autofocus', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, 'Illumination', 'ไฟส่องสว่าง', '8 high-power LEDs: white (6,500 K) or red (625 nm)', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, 'Targeting optics', 'ไฟเล็งเป้า', 'Two green parallel LED spots', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, '1D symbologies', 'รหัส 1D', 'Code 39, Code 128, BC412, Interleaved 2 of 5, UPC/EAN, Codabar, Code 93, Pharmacode, PLANET, POSTNET, Japanese Post, Australian Post, Royal Mail, Intelligent Mail, KIX', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, '2D symbologies', 'รหัส 2D', 'Data Matrix (ECC 0-200), QR Code, Micro QR Code, Aztec Code, DotCode', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, 'Stacked symbologies', 'รหัสแบบซ้อน', 'PDF417, MicroPDF417, GS1 DataBar (composite and stacked)', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, 'ISO code quality', 'การตรวจคุณภาพรหัส ISO', 'Without verification license: validation only; with verification license: calibrated verification to ISO 15416:2016, ISO 15415:2011, ISO 29158:2020', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, 'Reading angle', 'มุมการอ่าน', 'Pitch ±30°, skew ±30°, tilt ±180°', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, 'Trigger', 'ทริกเกอร์', 'External (edge or level), serial (Ethernet, RS-232C), PLC', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, 'Digital I/O', 'Digital I/O', '3 inputs (IN1 trigger), 3 configurable outputs; optoisolated', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, 'Connectivity', 'การเชื่อมต่อ', 'RS-232C, Ethernet TCP/IP, EtherNet/IP, PROFINET; 1000BASE-T', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, 'Power supply', 'แหล่งจ่ายไฟ', 'PoE (IEEE 802.3at) or 24 VDC ±10%', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, 'Current consumption', 'กระแสไฟ', 'PoE+ 50–57 VDC: 0.6 A max.; 24 VDC: 2.1 A max.; external light port: 1.5 A max.', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating: 0–45 °C; storage: -25–65 °C (no icing or condensation)', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, 'Ambient humidity', 'ความชื้นแวดล้อม', 'Operating and storage: 25–85%', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, 'Degree of protection', 'ระดับการป้องกัน', 'IP65, IP67 (IEC 60529), IP69K (ISO 20653)', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, 'Dimensions', 'ขนาด', '57.5 × 50.5 × 75 mm (W × D × H); 89 mm high with connectors', 17);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, 'Weight', 'น้ำหนัก', '372 g (main body)', 18);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, 'Materials', 'วัสดุ', 'Case: aluminum, black anodized; window: acrylic', 19);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (76, 'Software', 'ซอฟต์แวร์', 'WebLink', 20);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'AI Defect Inspection', 'AI Defect Inspection', 'Added to the controller with a perpetual license (see accessories)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'CPU', 'CPU', 'Intel Core i7 processor, 8 cores (new generation)', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'Memory, storage', 'หน่วยความจำ, พื้นที่เก็บข้อมูล', 'RAM 32 GB, ROM 128 GB', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'Other AI functions', 'ฟังก์ชัน AI อื่น', 'AI Scratch Detect Filter, AI FineMatching', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'Parallel I/O', 'Parallel I/O', 'NPN/PNP (common)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'Operation modes', 'โหมดการทำงาน', 'Standard, double speed multi-input, non-stop adjustment, multi-line random-trigger (max. 8 lines), parallel processing', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'Supported cameras', 'กล้องที่รองรับ', 'All FH-S series and FZ-S series cameras (OMRON I/F)', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'Number of scenes', 'จำนวนซีน', '128', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'Ethernet', 'Ethernet', '1000BASE-T × 2, no-protocol (TCP/UDP)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'Industrial networks', 'เครือข่ายอุตสาหกรรม', 'EtherNet/IP (target), PROFINET (slave, conformance class A), EtherCAT (slave)', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'Serial communication', 'การสื่อสารอนุกรม', 'RS-232C × 1', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'Monitor interface', 'อินเทอร์เฟซจอภาพ', 'DVI-I output (analog RGB and DVI-D single link) × 1', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'USB interface', 'อินเทอร์เฟซ USB', 'USB 3.0 host × 2, USB 2.0 host × 4 (bus power 5 V/0.5 A per port)', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'SD card interface', 'ช่องการ์ด SD', 'SDHC × 1', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '20.4–26.4 VDC', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'Built-in fan', 'พัดลมในตัว', 'Yes', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating: 0–45 °C; storage: -20–65 °C (no icing or condensation)', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'Ambient humidity', 'ความชื้นแวดล้อม', 'Operating and storage: 35–85% RH (no condensation)', 17);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'Vibration tolerance', 'ทนการสั่นสะเทือน', '10–150 Hz, half amplitude 0.1 mm, 15 m/s², 8 min/count, 10 counts, 3 directions', 18);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'Shock resistance', 'ทนแรงกระแทก', '150 m/s², up/down, front/behind, left/right', 19);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'Dimensions', 'ขนาด', '190 × 115 × 182.5 mm (height including feet)', 20);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'Degree of protection', 'ระดับการป้องกัน', 'IP20 (IEC 60529)', 21);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (77, 'Case material', 'วัสดุตัวเครื่อง', 'Cover: zinc-plated steel; side plate: aluminum (A6063)', 22);
+
+DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77);
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (7, 'method', 'Sensing method', 'วิธีตรวจจับ', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (7, 'output', 'Output', 'เอาต์พุต', '', '', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (7, 'distance', 'Sensing distance', 'ระยะตรวจจับ', 'mm', '', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (7, 'light', 'Light source', 'แหล่งกำเนิดแสง', '', '', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (7, 'response', 'Response time', 'เวลาตอบสนอง', 'ms', '', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (7, 'current', 'Current consumption', 'กระแสไฟที่ใช้', 'mA', '', 5, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (8, 'size', 'Screen size', 'ขนาดหน้าจอ', 'inch', '', 0, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (8, 'res', 'Resolution', 'ความละเอียด', 'dots', '', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (8, 'area', 'Effective display area', 'พื้นที่แสดงผล', 'mm', '', 2, 'Display area (mm)', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (8, 'frame', 'Frame color', 'สีเฟรม', '', '', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (8, 'power', 'Power consumption, max.', 'การกินไฟสูงสุด', 'W', '', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (8, 'dims', 'Dimensions (W × H × D)', 'ขนาด (กว้าง × สูง × ลึก)', 'mm', '', 5, '', 'ขนาด กxสxล (mm)', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (8, 'cutout', 'Panel cutout (H × V)', 'ช่องเจาะแผง (นอน × ตั้ง)', 'mm', '', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (8, 'weight', 'Weight, max.', 'น้ำหนักสูงสุด', 'kg', '', 7, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (9, 'cycle', 'Communications cycle (DC)', 'รอบสื่อสาร (DC mode)', 'µs', '', 0, 'Comm. cycle, DC (µs)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (9, 'io_current', 'I/O power supply current, max.', 'กระแสไฟ I/O สูงสุด', 'A', '', 1, 'I/O supply current (A)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (9, 'power', 'NX Unit power consumption', 'การกินไฟ NX Unit', 'W', '', 2, 'Power consumption (W)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (9, 'task_prio', 'Task period prioritized refreshing', 'Task period prioritized refreshing', '', '', 3, 'Task-period refreshing', 'Task-period refreshing', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (13, 'size', 'Screen size', 'ขนาดหน้าจอ', 'inch', '', 0, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (13, 'res', 'Resolution', 'ความละเอียด', 'dots', '', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (13, 'usb_host', 'USB host', 'USB host', '', '', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (13, 'ethernet', 'Ethernet', 'Ethernet', '', '', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (13, 'dims', 'Dimensions (H × W × D)', 'ขนาด (สูง × กว้าง × ลึก)', 'mm', '', 4, '', 'ขนาด สxกxล (mm)', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (13, 'weight', 'Weight, max.', 'น้ำหนักสูงสุด', 'g', '', 5, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (13, 'power', 'Power consumption', 'การกินไฟ', 'W', '', 6, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (15, 'beam', 'Beam', 'ลำแสง', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (15, 'output', 'Output', 'เอาต์พุต', '', '', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (15, 'distance', 'Sensing distance', 'ระยะตรวจจับ', 'mm', '', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (15, 'spot', 'Spot size', 'ขนาดจุดแสง', 'mm', '', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (15, 'display', 'Display minimum unit', 'หน่วยแสดงผลต่ำสุด', 'mm', '', 4, '', 'หน่วยแสดงผลต่ำสุด (mm)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (15, 'inc', 'Ambient light, incandescent', 'แสงรบกวน หลอดไส้', 'lx', '', 5, 'Incandescent light (lx)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (15, 'sun', 'Ambient light, sunlight', 'แสงรบกวน แสงแดด', 'lx', '', 6, 'Sunlight (lx)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (16, 'voltage', 'Power supply voltage', 'แรงดันไฟเลี้ยง', 'VAC', 'Ratings', 0, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (16, 'output', 'Rated output', 'กำลังพิกัด', 'W', 'Ratings', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (16, 'torque', 'Rated torque', 'แรงบิดพิกัด', 'Nm', 'Ratings', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (16, 'peak_torque', 'Instantaneous peak torque', 'แรงบิดสูงสุดชั่วขณะ', 'Nm', 'Ratings', 3, 'Peak torque (Nm)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (16, 'rated_speed', 'Rated speed', 'ความเร็วพิกัด', 'min-1', 'Ratings', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (16, 'max_speed', 'Max. speed', 'ความเร็วสูงสุด', 'min-1', 'Ratings', 5, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (16, 'current', 'Rated current', 'กระแสพิกัด', 'Arms', 'Electrical & mechanical', 6, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (16, 'max_current', 'Instantaneous max. current', 'กระแสสูงสุดชั่วขณะ', 'Arms', 'Electrical & mechanical', 7, 'Max. current (Arms)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (16, 'inertia', 'Rotor moment of inertia, without brake', 'โมเมนต์ความเฉื่อยโรเตอร์ ไม่มีเบรก', '×10⁻⁴ kg·m²', 'Electrical & mechanical', 8, 'Rotor inertia (×10⁻⁴ kg·m²)', 'ความเฉื่อย (×10⁻⁴ kg·m²)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (16, 'mass', 'Mass, without brake', 'น้ำหนัก ไม่มีเบรก', 'kg', 'Electrical & mechanical', 9, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (18, 'method', 'Sensing method', 'วิธีตรวจจับ', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (18, 'output', 'Output', 'เอาต์พุต', '', '', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (18, 'distance', 'Sensing distance', 'ระยะตรวจจับ', '', '', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (18, 'light', 'Light source', 'แหล่งกำเนิดแสง', '', '', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (18, 'spot', 'Spot diameter', 'ขนาดจุดแสง', 'mm', '', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (18, 'object', 'Standard sensing object', 'วัตถุตรวจจับมาตรฐาน', '', '', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (18, 'current', 'Current consumption', 'กระแสที่ใช้', 'mA', '', 6, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (19, 'method', 'Sensing method', 'วิธีตรวจจับ', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (19, 'output', 'Output', 'เอาต์พุต', '', '', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (19, 'distance', 'Sensing distance', 'ระยะตรวจจับ', '', '', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (19, 'light', 'Light source', 'แหล่งกำเนิดแสง', '', '', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (19, 'diag', 'Timer and self-diagnostic functions', 'ไทเมอร์และฟังก์ชันวินิจฉัยตัวเอง', '', '', 4, 'Timer / self-diagnosis', 'ไทเมอร์/วินิจฉัยตัวเอง', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (21, 'connection', 'Connection', 'การต่อสาย', '', 'Electrical', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (21, 'output', 'Output', 'เอาต์พุต', '', 'Electrical', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (21, 'supply', 'Power supply', 'แหล่งจ่ายไฟ', '', 'Electrical', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (21, 'shs', 'Response time (SHS)', 'เวลาตอบสนอง (SHS)', 'µs', 'Electrical', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (21, 'power', 'Power consumption (normal mode)', 'กำลังไฟ (โหมดปกติ)', 'mW', 'Electrical', 4, 'Power, normal (mW)', 'กำลังไฟ โหมดปกติ (mW)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (21, 'units', 'Max. connectable units', 'ต่อพ่วงได้สูงสุด', '', 'Electrical', 5, 'Max. connectable units', 'ต่อพ่วงได้สูงสุด (ตัว)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (21, 'ip', 'Degree of protection', 'ระดับการป้องกัน', '', 'Mechanical', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (21, 'weight', 'Weight (unit only)', 'น้ำหนัก (ตัวเครื่อง)', 'g', 'Mechanical', 7, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (21, 'case', 'Case material', 'วัสดุตัวเครื่อง', '', 'Mechanical', 8, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (22, 'type', 'Type', 'ประเภท', '', 'General', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (22, 'connection', 'Connection', 'การต่อสาย', '', 'General', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (22, 'output', 'Output', 'เอาต์พุต', '', 'General', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (22, 'outputs', 'Control outputs', 'จำนวนเอาต์พุต', '', 'General', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (22, 'inputs', 'External inputs', 'จำนวนอินพุตภายนอก', '', 'General', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (22, 'light', 'Light source', 'แหล่งกำเนิดแสง', '', 'Performance', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (22, 'shs', 'Response time (SHS)', 'เวลาตอบสนอง (SHS)', 'µs', 'Performance', 6, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (22, 'power', 'Power consumption, 24 VDC', 'กำลังไฟที่ 24 VDC', 'mW', 'Performance', 7, 'Power at 24 VDC (mW)', 'กำลังไฟ 24 VDC (mW)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (22, 'weight', 'Weight (sensor only)', 'น้ำหนัก (ตัวเครื่อง)', 'g', 'Performance', 8, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (22, 'temp', 'Operating temperature (1–2 units)', 'อุณหภูมิใช้งาน (1–2 ตัว)', '°C', 'Performance', 9, 'Oper. temp, 1–2 units (°C)', 'อุณหภูมิใช้งาน 1–2 ตัว (°C)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (25, 'size', 'Size', 'ขนาด', '', 'Sensing', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (25, 'shield', 'Shielding', 'ชนิดการติดตั้ง', '', 'Sensing', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (25, 'dist_type', 'Sensing distance type', 'ชนิดระยะตรวจจับ', '', 'Sensing', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (25, 'sn', 'Sensing distance', 'ระยะตรวจจับ', 'mm', 'Sensing', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (25, 'setting', 'Setting distance', 'ระยะตั้งใช้งาน', 'mm', 'Sensing', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (25, 'std_object', 'Standard sensing object', 'วัตถุมาตรฐาน', 'mm', 'Sensing', 5, 'Std. object (mm)', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (25, 'freq', 'Response frequency', 'ความถี่ตอบสนอง', 'Hz', 'Sensing', 6, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (25, 'case', 'Case material', 'วัสดุตัวเรือน', '', 'Mechanical', 7, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (25, 'connector', 'Connector', 'คอนเนกเตอร์', '', 'Mechanical', 8, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (25, 'shock', 'Shock resistance', 'ทนแรงกระแทก', 'm/s²', 'Mechanical', 9, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (25, 'w_ws', 'Weight, pre-wired, short body', 'น้ำหนัก แบบสาย ตัวสั้น', 'g', 'Mechanical', 10, 'Pre-wired, short (g)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (25, 'w_wl', 'Weight, pre-wired, long body', 'น้ำหนัก แบบสาย ตัวยาว', 'g', 'Mechanical', 11, 'Pre-wired, long (g)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (25, 'w_cs', 'Weight, connector, short body', 'น้ำหนัก คอนเนกเตอร์ ตัวสั้น', 'g', 'Mechanical', 12, 'Connector, short (g)', 'คอนเนกเตอร์ ตัวสั้น (g)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (25, 'w_cl', 'Weight, connector, long body', 'น้ำหนัก คอนเนกเตอร์ ตัวยาว', 'g', 'Mechanical', 13, 'Connector, long (g)', 'คอนเนกเตอร์ ตัวยาว (g)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (26, 'method', 'Sensing method', 'วิธีตรวจจับ', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (26, 'output', 'Output', 'เอาต์พุต', '', '', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (26, 'distance', 'Sensing distance', 'ระยะตรวจจับ', 'mm', '', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (26, 'light', 'Light source', 'แหล่งกำเนิดแสง', '', '', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (26, 'current', 'Current consumption', 'กระแสไฟที่ใช้', 'mA', '', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (26, 'response', 'Response time', 'เวลาตอบสนอง', 'ms', '', 5, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (26, 'adjust', 'Sensitivity adjustment', 'การปรับความไว', '', '', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (27, 'method', 'Sensing method', 'วิธีตรวจจับ', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (27, 'output', 'Output', 'เอาต์พุต', '', '', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (27, 'mode', 'Operation mode', 'โหมดการทำงาน', '', '', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (27, 'distance', 'Sensing distance', 'ระยะตรวจจับ', 'mm', '', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (27, 'light', 'Light source', 'แหล่งกำเนิดแสง', '', '', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (27, 'current', 'Current consumption', 'กระแสไฟที่ใช้', 'mA', '', 5, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (29, 'kind', 'Type', 'ประเภท', '', 'General', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (29, 'sn', 'Sensing distance', 'ระยะตรวจจับ', 'mm', 'General', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (29, 'adj', 'Adjustable range', 'ช่วงปรับตั้ง', 'mm', 'General', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (29, 'mode', 'Operation mode', 'โหมดการทำงาน', '', 'General', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (29, 'ind', 'Indicator', 'ไฟแสดงสถานะ', '', 'General', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (29, 'ip', 'Degree of protection', 'ระดับการป้องกัน', '', 'General', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (29, 'case', 'Case material', 'วัสดุตัวเรือน', '', 'General', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (29, 'weight', 'Weight (packed)', 'น้ำหนัก (รวมบรรจุภัณฑ์)', 'g', 'General', 7, 'Weight, packed (g)', 'น้ำหนักรวมกล่อง (g)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (29, 'out', 'Output configuration', 'รูปแบบเอาต์พุต', '', 'Electrical', 8, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (29, 'sup', 'Power supply voltage', 'แรงดันไฟเลี้ยง', '', 'Electrical', 9, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (29, 'cur', 'Current consumption', 'กระแสสิ้นเปลือง', 'mA', 'Electrical', 10, 'Current cons. (mA)', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (29, 'leak', 'Leakage current', 'กระแสรั่ว', 'mA', 'Electrical', 11, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (29, 'load', 'Load current', 'กระแสโหลด', 'mA', 'Electrical', 12, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (29, 'resid', 'Residual voltage', 'แรงดันตกค้าง', 'V', 'Electrical', 13, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (29, 'freq', 'Response frequency', 'ความถี่ตอบสนอง', 'Hz', 'Electrical', 14, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (29, 'diel', 'Dielectric strength', 'ความทนแรงดันไฟฟ้า', 'VAC', 'Electrical', 15, '', 'ทนแรงดัน (VAC)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (31, 'head', 'CIDRW head', 'หัวอ่าน CIDRW', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (31, 'current', 'Current consumption, max.', 'กระแสสิ้นเปลืองสูงสุด', 'mA', '', 1, '', 'กระแสสิ้นเปลืองสูงสุด (mA)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (32, 'shape', 'Shape', 'รูปทรง', '', 'General', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (32, 'size', 'Dimensions', 'ขนาด', 'mm', 'General', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (32, 'cable', 'Cable / connector', 'สาย / คอนเนกเตอร์', '', 'General', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (32, 'length', 'Cable length', 'ความยาวสาย', 'm', 'General', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (32, 'material', 'Materials', 'วัสดุ', '', 'General', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (32, 'weight', 'Weight, approx.', 'น้ำหนักโดยประมาณ', 'g', 'General', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (32, 't_op', 'Operating temperature', 'อุณหภูมิใช้งาน', '°C', 'Environment', 6, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (32, 't_st', 'Storage temperature', 'อุณหภูมิเก็บรักษา', '°C', 'Environment', 7, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (32, 'vib', 'Vibration resistance', 'ทนการสั่นสะเทือน', '', 'Environment', 8, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (32, 'shock', 'Shock resistance (X, Y, Z, 3 times each)', 'ทนแรงกระแทก (แกน X, Y, Z แกนละ 3 ครั้ง)', 'm/s²', 'Environment', 9, 'Shock (m/s²)', 'ทนแรงกระแทก (m/s²)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (33, 'size', 'Dimensions (W × H × D)', 'ขนาด (กว้าง × สูง × ลึก)', 'mm', '', 0, '', 'ขนาด กxสxล (mm)', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (33, 'network', 'Network', 'เครือข่าย', '', '', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (33, 'mass', 'Mass, approx.', 'น้ำหนักโดยประมาณ', 'g', '', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (33, 'cable', 'Host / power connection', 'การต่อโฮสต์ / ไฟเลี้ยง', '', '', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (33, 'mounting', 'Installation', 'การติดตั้ง', '', '', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (34, 'countries', 'Applicable countries', 'ประเทศที่ใช้ได้', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (34, 'host', 'Host communications', 'การสื่อสารกับโฮสต์', '', '', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (34, 'power', 'Max. radiated power', 'กำลังแผ่สูงสุด', '', '', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (34, 'channels', 'Channels', 'จำนวนช่อง', '', '', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (34, 'freq', 'Frequencies (channel centre)', 'ความถี่ (กึ่งกลางช่อง)', 'MHz', '', 4, 'Frequencies (MHz)', 'ความถี่ (MHz)', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (34, 'method', 'Frequency use', 'วิธีใช้ความถี่', '', '', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (34, 'interval', 'Channel interval', 'ระยะห่างช่อง', 'kHz', '', 6, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (34, 'speed', 'Tag to R/W speed, standard mode', 'ความเร็ว Tag ไป R/W โหมดมาตรฐาน', 'kbps', '', 7, 'Std. mode speed (kbps)', 'ความเร็วโหมดปกติ (kbps)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (35, 'color', 'Color/monochrome', 'สี/ขาวดำ', '', 'Imaging', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (35, 'pixels', 'Effective pixels, H × V', 'พิกเซลใช้งาน H × V', '', 'Imaging', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (35, 'element', 'CMOS image element', 'เซนเซอร์ภาพ CMOS', '', 'Imaging', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (35, 'pixel', 'Pixel size', 'ขนาดพิกเซล', 'µm', 'Imaging', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (35, 'shutter', 'Shutter system', 'ระบบชัตเตอร์', '', 'Imaging', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (35, 'speed', 'Shutter speed', 'ความเร็วชัตเตอร์', 'µs', 'Imaging', 5, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (35, 'fps', 'Frame rate', 'อัตราเฟรม', 'fps', 'Imaging', 6, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (35, 'acq', 'Image acquisition time', 'เวลารับภาพ', 'ms', 'Imaging', 7, 'Acquisition time (ms)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (35, 'captured', 'Captured images, max.', 'จำนวนภาพที่จับได้สูงสุด', '', 'Memory', 8, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (35, 'logging', 'Logging images, max.', 'จำนวนภาพที่บันทึกได้สูงสุด', '', 'Memory', 9, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (36, 'focal', 'Lens focal length', 'ความยาวโฟกัสเลนส์', 'mm', '', 0, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (36, 'distance', 'Installation distance', 'ระยะติดตั้งกล้อง', 'mm', '', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (36, 'fov', 'Field of view (X × Y)', 'ระยะมองเห็น (X × Y)', 'mm', '', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (37, 'type', 'Type', 'ชนิด', '', 'Image', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (37, 'optics', 'Optics', 'ชุดเลนส์', '', 'Image', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (37, 'color', 'Color/monochrome', 'สี/ขาวดำ', '', 'Image', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (37, 'element', 'Image element', 'เซนเซอร์ภาพ', '', 'Image', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (37, 'pixels', 'Processing resolution', 'ความละเอียดประมวลผล', '', 'Image', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (37, 'fov', 'Field of view', 'ระยะมองเห็น', 'mm', 'Image', 5, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (37, 'distance', 'Installation distance', 'ระยะติดตั้ง', 'mm', 'Image', 6, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (37, 'func', 'Functions', 'ฟังก์ชัน', '', 'Functions', 7, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (37, 'simul', 'Simultaneous measurements', 'จำนวนการวัดพร้อมกัน', '', 'Functions', 8, 'Simultaneous meas.', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (37, 'scenes', 'Registered scenes', 'จำนวนซีน', '', 'Functions', 9, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (37, 'io', 'I/O expansion via FQ-SDU', 'ขยาย I/O ผ่าน FQ-SDU', '', 'Functions', 10, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (37, 'current', 'Current consumption, max.', 'กระแสไฟสูงสุด', 'A', 'General', 11, 'Current, max. (A)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (37, 'temp', 'Operating temperature', 'อุณหภูมิใช้งาน', '°C', 'General', 12, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (37, 'ip', 'Degree of protection', 'ระดับการป้องกัน', '', 'General', 13, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (37, 'weight', 'Weight, approx.', 'น้ำหนักโดยประมาณ', 'g', 'General', 14, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (38, 'image', 'Image type', 'ชนิดภาพ', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (38, 'function', 'Function type', 'ชนิดฟังก์ชัน', '', '', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (38, 'output', 'Output', 'เอาต์พุต', '', '', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (38, 'inspection', 'Inspection items', 'รายการตรวจ', '', '', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (38, 'serial', 'Serial I/O', 'พอร์ตอนุกรม', '', '', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (38, 'current', 'Current consumption, max.', 'กระแสไฟสูงสุด', 'mA', '', 5, 'Current, max. (mA)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (39, 'cameras', 'Connectable cameras', 'จำนวนกล้องที่ต่อได้', '', 'Hardware', 0, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (39, 'circuit', 'Output circuit', 'วงจรเอาต์พุต', '', 'Hardware', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (39, 'code', 'Code reading', 'อ่านรหัส', '', 'Hardware', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (39, 'memory', 'Image memory, max.', 'หน่วยความจำภาพสูงสุด', 'images', 'Hardware', 3, '', 'บันทึกภาพสูงสุด (images)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (39, 'current', 'Current consumption, max.', 'กระแสไฟสูงสุด', 'A', 'Hardware', 4, 'Current, max. (A)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (39, 'setup', 'Setup items per bank', 'รายการตั้งค่าต่อแบงก์', '', 'Functions', 5, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (39, 'shape', 'Shape inspection', 'การตรวจรูปร่าง', '', 'Functions', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (39, 'size', 'Size inspection', 'การตรวจขนาด', '', 'Functions', 7, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (39, 'app', 'Application inspection', 'การตรวจตามงาน', '', 'Functions', 8, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (40, 'type', 'Sensing type', 'ชนิดการตรวจจับ', '', 'Optical', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (40, 'beam_type', 'Beam', 'ลำแสง', '', 'Optical', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (40, 'center', 'Measuring center distance', 'ระยะกึ่งกลางการวัด', 'mm', 'Optical', 2, 'Center distance (mm)', 'ระยะกึ่งกลางวัด (mm)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (40, 'range', 'Measuring range', 'ช่วงการวัด', 'mm', 'Optical', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (40, 'dist', 'Detection distance', 'ระยะตรวจจับ', 'mm', 'Optical', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (40, 'width', 'Detection width', 'ความกว้างตรวจจับ', 'mm', 'Optical', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (40, 'beam', 'Beam diameter', 'ขนาดลำแสง', 'µm', 'Optical', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (40, 'cls', 'Laser class', 'คลาสเลเซอร์', '', 'Optical', 7, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (40, 'res', 'Resolution', 'ความละเอียด', 'µm', 'Performance', 8, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (40, 'lin', 'Linearity', 'ความเป็นเชิงเส้น', '% F.S.', 'Performance', 9, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (40, 'tc', 'Temperature characteristic', 'คุณลักษณะอุณหภูมิ', '% F.S./°C', 'Performance', 10, 'Temp. char. (% F.S./°C)', 'ผลอุณหภูมิ (% F.S./°C)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (40, 'minobj', 'Minimum sensing object', 'วัตถุเล็กสุดที่ตรวจได้', '', 'Performance', 11, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (40, 'ill', 'Ambient illuminance', 'ความสว่างแวดล้อม', 'lx', 'Performance', 12, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (40, 'stor', 'Storage temperature', 'อุณหภูมิเก็บรักษา', '', 'Mechanical', 13, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (40, 'ip', 'Degree of protection', 'ระดับการป้องกัน', '', 'Mechanical', 14, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (40, 'mat', 'Material', 'วัสดุ', '', 'Mechanical', 15, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (40, 'w', 'Weight (packed)', 'น้ำหนัก (รวมบรรจุภัณฑ์)', 'g', 'Mechanical', 16, 'Weight, packed (g)', 'น้ำหนักรวมกล่อง (g)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (41, 'sys', 'Optical system', 'ระบบออปติก', '', 'Optical', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (41, 'bt', 'Beam shape', 'รูปร่างลำแสง', '', 'Optical', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (41, 'center', 'Measurement center', 'ระยะกึ่งกลางการวัด', 'mm', 'Optical', 2, '', 'ระยะกึ่งกลางวัด (mm)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (41, 'range', 'Measurement range', 'ช่วงการวัด', 'mm', 'Optical', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (41, 'size', 'Beam size', 'ขนาดลำแสง', 'µm', 'Optical', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (41, 'res', 'Resolution', 'ความละเอียด', 'µm', 'Performance', 5, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (41, 'lin', 'Linearity', 'ความเป็นเชิงเส้น', '% F.S.', 'Performance', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (41, 'tc', 'Temperature characteristic', 'คุณลักษณะอุณหภูมิ', '% F.S./°C', 'Performance', 7, 'Temp. char. (% F.S./°C)', 'ผลอุณหภูมิ (% F.S./°C)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (41, 'pow', 'Laser output', 'กำลังเลเซอร์', 'mW', 'Optical', 8, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (42, 'beam', 'Beam', 'ลำแสง', '', 'Optical', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (42, 'ref_distance', 'Reference distance', 'ระยะอ้างอิง', 'mm', 'Optical', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (42, 'range', 'Measuring range', 'ช่วงการวัด', 'mm', 'Optical', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (42, 'spot', 'Spot diameter', 'ขนาดจุดแสง', 'µm', 'Optical', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (42, 'laser_class', 'Laser class', 'คลาสเลเซอร์', '', 'Optical', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (42, 'laser_power', 'Laser power, max.', 'กำลังเลเซอร์สูงสุด', 'mW', 'Optical', 5, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (42, 'resolution', 'Resolution', 'ความละเอียด', 'µm', 'Performance', 6, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (42, 'linearity_near', 'Linearity, near side', 'ความเป็นเชิงเส้น ด้านใกล้', '% F.S.', 'Performance', 7, '', 'เชิงเส้น ด้านใกล้ (% F.S.)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (42, 'linearity_total', 'Linearity, total area', 'ความเป็นเชิงเส้น ทั้งช่วง', '% F.S.', 'Performance', 8, '', 'เชิงเส้น ทั้งช่วง (% F.S.)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (42, 'temp', 'Temperature characteristics', 'คุณลักษณะอุณหภูมิ', '% F.S./°C', 'Performance', 9, 'Temp. char. (% F.S./°C)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (42, 'illuminance', 'Ambient illuminance, max.', 'ความสว่างแวดล้อมสูงสุด', 'lx', 'Performance', 10, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (42, 'weight_2m', 'Weight, 2 m cable', 'น้ำหนัก สาย 2 m', 'g', 'Performance', 11, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (42, 'weight_02m', 'Weight, 0.2 m cable', 'น้ำหนัก สาย 0.2 m', 'g', 'Performance', 12, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (43, 'sys', 'Optical system', 'ระบบออปติก', '', 'Optical', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (43, 'rd', 'Range, diffuse reflective', 'ช่วงวัด แบบสะท้อนกระจาย', 'mm', 'Optical', 1, 'Range, diffuse (mm)', 'ช่วงวัด สะท้อนกระจาย (mm)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (43, 'rr', 'Range, regular reflective', 'ช่วงวัด แบบสะท้อนตรง', 'mm', 'Optical', 2, 'Range, regular (mm)', 'ช่วงวัด สะท้อนตรง (mm)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (43, 'wid', 'Measuring width', 'ความกว้างการวัด', 'mm', 'Optical', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (43, 'beam', 'Beam shape', 'รูปร่างลำแสง', '', 'Optical', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (43, 'wl', 'Wavelength', 'ความยาวคลื่น', 'nm', 'Optical', 5, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (43, 'pow', 'Laser output', 'กำลังเลเซอร์', '', 'Optical', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (43, 'cls', 'Laser class', 'คลาสเลเซอร์', '', 'Optical', 7, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (43, 'rh', 'Resolution, height', 'ความละเอียด แนวสูง', 'µm', 'Performance', 8, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (43, 'rw', 'Resolution, width', 'ความละเอียด แนวกว้าง', 'µm', 'Performance', 9, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (43, 'tc', 'Temperature characteristic', 'คุณลักษณะอุณหภูมิ', '% F.S./°C', 'Performance', 10, 'Temp. char. (% F.S./°C)', 'ผลอุณหภูมิ (% F.S./°C)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (43, 'obj', 'Measurement object', 'ชิ้นงานที่วัดได้', '', 'Performance', 11, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (43, 'ip', 'Degree of protection', 'ระดับการป้องกัน', '', 'Mechanical', 12, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (43, 'w', 'Weight', 'น้ำหนัก', 'g', 'Mechanical', 13, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (45, 'type', 'Unit type', 'ประเภทยูนิต', '', 'Configuration', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (45, 'inputs', 'Built-in inputs', 'อินพุตในตัว', 'points', 'Configuration', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (45, 'outputs', 'Built-in outputs', 'เอาต์พุตในตัว', 'points', 'Configuration', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (45, 'output_type', 'Output type', 'ชนิดเอาต์พุต', '', 'Configuration', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (45, 'power', 'Power supply', 'แหล่งจ่ายไฟ', '', 'Configuration', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (45, 'max_io', 'Max. I/O with expansion', 'I/O สูงสุดเมื่อขยาย', 'points', 'Configuration', 5, 'Max. I/O (points)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (45, 'expansion', 'Expansion Units, max.', 'ยูนิตขยายสูงสุด', '', 'Configuration', 6, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (45, 'pulse', 'Pulse outputs at 100 kHz', 'เอาต์พุตพัลส์ 100 kHz', '', 'Configuration', 7, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (45, 'program', 'Program capacity', 'ความจุโปรแกรม', 'Ksteps', 'CPU and communication', 8, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (45, 'data_mem', 'Data memory', 'หน่วยความจำข้อมูล', 'Kwords', 'CPU and communication', 9, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (45, 'overhead', 'Overhead time', 'เวลา Overhead', 'ms', 'CPU and communication', 10, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (45, 'ethernet', 'Built-in Ethernet ports', 'พอร์ต Ethernet ในตัว', '', 'CPU and communication', 11, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (45, 'rs232c', 'Built-in RS-232C', 'RS-232C ในตัว', '', 'CPU and communication', 12, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (45, 'rs485', 'Built-in RS-485', 'RS-485 ในตัว', '', 'CPU and communication', 13, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (45, 'usb', 'Peripheral USB port', 'พอร์ต USB', '', 'CPU and communication', 14, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (45, 'option', 'Serial Option Boards, max.', 'Serial Option Board สูงสุด', '', 'CPU and communication', 15, 'Option Boards, max.', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (46, 'io', 'I/O capacity', 'จำนวน I/O สูงสุด', 'points', '', 0, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (46, 'program', 'Program capacity', 'ความจุโปรแกรม', 'Ksteps', '', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (46, 'data_mem', 'Data memory (DM + EM)', 'หน่วยความจำข้อมูล (DM + EM)', 'Kwords', '', 2, 'Data memory (Kwords)', 'หน่วยความจำข้อมูล (Kwords)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (46, 'exp_racks', 'Expansion Racks, max.', 'แร็กขยายสูงสุด', '', '', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (46, 'ld_time', 'Basic instruction time, min.', 'เวลาคำสั่งพื้นฐาน ต่ำสุด', 'µs', '', 4, 'Basic instr. time (µs)', 'เวลาคำสั่งพื้นฐาน (µs)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (46, 'builtin_io', 'Built-in I/O', 'I/O ในตัว', '', '', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (46, 'current', 'Current consumption at 5 VDC', 'กระแสไฟที่ 5 VDC', 'A', '', 6, 'Current at 5 VDC (A)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (46, 'width', 'Unit width', 'ความกว้างยูนิต', 'mm', '', 7, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (47, 'program', 'Program capacity', 'ความจุโปรแกรม', 'Ksteps', '', 0, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (47, 'data_mem', 'Data memory (DM + EM)', 'หน่วยความจำข้อมูล (DM + EM)', 'Kwords', '', 1, 'Data memory (Kwords)', 'หน่วยความจำข้อมูล (Kwords)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (47, 'ethernet', 'Built-in EtherNet/IP port', 'พอร์ต EtherNet/IP ในตัว', '', '', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (47, 'serial', 'Serial port', 'พอร์ตอนุกรม', '', '', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (47, 'overhead', 'Overhead time (normal mode)', 'เวลา Overhead (โหมดปกติ)', 'µs', '', 4, 'Overhead time (µs)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (47, 'current', 'Current consumption at 5 VDC', 'กระแสไฟที่ 5 VDC', 'A', '', 5, 'Current at 5 VDC (A)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (47, 'weight', 'Weight, max.', 'น้ำหนักสูงสุด', 'g', '', 6, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (47, 'width', 'Unit width', 'ความกว้างยูนิต', 'mm', '', 7, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (48, 'system', 'CPU type', 'ประเภท CPU', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (48, 'io', 'I/O capacity', 'จำนวน I/O สูงสุด', 'points', '', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (48, 'program', 'Program capacity', 'ความจุโปรแกรม', 'Ksteps', '', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (48, 'data_mem', 'Data memory (DM + EM)', 'หน่วยความจำข้อมูล (DM + EM)', 'Kwords', '', 3, 'Data memory (Kwords)', 'หน่วยความจำข้อมูล (Kwords)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (48, 'exp_racks', 'Expansion Racks, max.', 'แร็กขยายสูงสุด', '', '', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (48, 'ld_time', 'Basic instruction time, min.', 'เวลาคำสั่งพื้นฐาน ต่ำสุด', 'µs', '', 5, 'Basic instr. time (µs)', 'เวลาคำสั่งพื้นฐาน (µs)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (48, 'instructions', 'Ladder instructions', 'จำนวนคำสั่งแลดเดอร์', '', '', 6, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (48, 'current', 'Current consumption at 5 VDC', 'กระแสไฟที่ 5 VDC', 'A', '', 7, 'Current at 5 VDC (A)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (49, 'real_axes', 'Used real axes, max.', 'แกนจริงที่ใช้ได้สูงสุด', '', 'Performance', 0, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (49, 'motion_axes', 'Motion control axes', 'แกน motion control', '', 'Performance', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (49, 'io', 'Built-in I/O points', 'จุด I/O ในตัว', '', 'Performance', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (49, 'inputs', 'Inputs', 'อินพุต', '', 'Performance', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (49, 'outputs', 'Outputs', 'เอาต์พุต', '', 'Performance', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (49, 'out_type', 'Output type', 'ชนิดเอาต์พุต', '', 'Performance', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (49, 'dims', 'Dimensions (W × H × D)', 'ขนาด (กว้าง × สูง × ลึก)', 'mm', 'Physical', 6, '', 'ขนาด กxสxล (mm)', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (49, 'weight', 'Weight', 'น้ำหนัก', 'g', 'Physical', 7, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (49, 'power', 'Unit power consumption', 'การกินไฟของยูนิต', 'W', 'Physical', 8, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (50, 'type', 'CPU Unit type', 'ประเภท CPU Unit', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (50, 'real_axes', 'Used real axes, max.', 'แกนจริงที่ใช้ได้สูงสุด', '', '', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (50, 'motion_axes', 'Motion control axes', 'แกน motion control', '', '', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (51, 'type', 'CPU Unit type', 'ประเภท CPU Unit', '', 'Performance', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (51, 'axes', 'Motion axes', 'จำนวนแกน motion', '', 'Performance', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (51, 'program', 'Program capacity', 'ความจุโปรแกรม', 'MB', 'Performance', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (51, 'var_retain', 'Variables, retained', 'ตัวแปรแบบ retain', 'MB', 'Performance', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (51, 'var_noretain', 'Variables, not retained', 'ตัวแปรแบบไม่ retain', 'MB', 'Performance', 4, 'Variables, non-ret. (MB)', 'ตัวแปรไม่ retain (MB)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (51, 'ld', 'LD instruction time', 'เวลาคำสั่ง LD', 'ns', 'Performance', 5, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (51, 'slaves', 'EtherCAT slaves, max.', 'EtherCAT slave สูงสุด', '', 'Performance', 6, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (51, 'nx_units', 'NX Units on system, max.', 'NX Unit ในระบบสูงสุด', '', 'Performance', 7, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (51, 'cnc', 'CNC axes', 'จำนวนแกน CNC', '', 'Functions', 8, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (51, 'db', 'Database connection', 'เชื่อมต่อฐานข้อมูล', '', 'Functions', 9, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (51, 'secs', 'SECS/GEM communication', 'สื่อสาร SECS/GEM', '', 'Functions', 10, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (51, 'robots', 'Controlled robots', 'จำนวนหุ่นยนต์ที่ควบคุม', '', 'Functions', 11, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (51, 'omron_robots', 'Controlled OMRON robots', 'หุ่นยนต์ OMRON ที่ควบคุม', '', 'Functions', 12, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (52, 'type', 'Model type', 'ประเภทเครื่อง', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (52, 'axes', 'Motion axes', 'จำนวนแกน motion', '', '', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (52, 'display', 'Display size', 'ขนาดหน้าจอ', 'inch', '', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (52, 'ram', 'RAM (non-ECC)', 'RAM (non-ECC)', 'GB', '', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (52, 'storage', 'Storage', 'หน่วยเก็บข้อมูล', '', '', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (52, 'pcie', 'PCIe slot', 'สล็อต PCIe', '', '', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (52, 'iface', 'Interface option', 'อินเทอร์เฟซเสริม', '', '', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (53, 'current', 'Current consumption, max.', 'กระแสที่ใช้สูงสุด', 'A', '', 0, 'Current, max. (A)', 'กระแสสูงสุด (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (53, 'flash', 'Flash memory', 'หน่วยความจำ Flash', 'MB', '', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (53, 'user_area', 'User area', 'พื้นที่ผู้ใช้', 'MB', '', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (53, 'ml_channels', 'Motion network channels', 'จำนวนช่อง Motion network', '', '', 3, '', 'ช่อง Motion network', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (53, 'stations', 'Connectable stations, max.', 'จำนวนสถานีสูงสุด', '', '', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (53, 'axes', 'Servo axes, max.', 'จำนวนแกนเซอร์โวสูงสุด', '', '', 5, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (53, 'hs_scan', 'High-speed scan setting', 'การตั้งเวลา high-speed scan', 'ms', '', 6, 'High-speed scan (ms)', 'High-speed scan (ms)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (53, 'mass', 'Approx. mass', 'น้ำหนักโดยประมาณ', 'g', '', 7, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (55, 'type', 'Module', 'โมดูล', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (55, 'ports', 'Built-in ports', 'พอร์ตในตัว', '', '', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (55, 'voltage', 'Input voltage', 'แรงดันไฟเข้า', '', '', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (55, 'current', 'Current consumption, max.', 'กระแสที่ใช้สูงสุด', 'A', '', 3, 'Current, max. (A)', 'กระแสสูงสุด (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (55, 'slots', 'Slots', 'จำนวนช่อง', '', '', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (55, 'dims', 'Dimensions (W × H × D)', 'ขนาด (ก × ส × ล)', 'mm', '', 5, 'W × H × D (mm)', 'ก × ส × ล (mm)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (55, 'mass', 'Approx. mass', 'น้ำหนักโดยประมาณ', 'g', '', 6, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (57, 'type', 'Type', 'ประเภท', '', 'CPU', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (57, 'axes', 'Built-in controlled axes', 'จำนวนแกนในตัว', '', 'CPU', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (57, 'user_mem', 'User memory', 'หน่วยความจำผู้ใช้', 'MB', 'CPU', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (57, 'flash', 'Flash memory', 'หน่วยความจำ Flash', 'MB', 'CPU', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (57, 'sram', 'SRAM', 'SRAM', 'MB', 'CPU', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (57, 'hs_scan', 'High-speed scan, min.', 'High-speed scan ต่ำสุด', 'ms', 'CPU', 5, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (57, 'voltage', 'Input voltage', 'แรงดันไฟเข้า', '', 'Hardware', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (57, 'in_current', 'Input current, max.', 'กระแสไฟเข้าสูงสุด', 'A', 'Hardware', 7, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (57, 'out_current', 'Rated output current', 'กระแสเอาต์พุตพิกัด', 'A', 'Hardware', 8, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (57, 'slots', 'Option slots', 'ช่อง Optional Module', '', 'Hardware', 9, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (57, 'dims', 'Dimensions', 'ขนาด', 'mm', 'Hardware', 10, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (57, 'mass', 'Approx. mass', 'น้ำหนักโดยประมาณ', 'g', 'Hardware', 11, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (58, 'cpu', 'CPU', 'ซีพียู', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (58, 'cores', 'Cores / threads', 'คอร์ / เธรด', '', '', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (58, 'cooling', 'Cooling', 'การระบายความร้อน', '', '', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (58, 'ram', 'RAM', 'RAM', 'GB', '', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (58, 'storage', 'Storage', 'หน่วยเก็บข้อมูล', '', '', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (58, 'iface', 'Interface option', 'อินเทอร์เฟซเสริม', '', '', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (58, 'pcie', 'PCIe slot', 'สล็อต PCIe', '', '', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (59, 'display', 'Display size', 'ขนาดหน้าจอ', 'inch', '', 0, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (59, 'res', 'Resolution', 'ความละเอียด', 'pixels', '', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (59, 'cpu', 'CPU', 'ซีพียู', '', '', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (59, 'ram', 'RAM (non-ECC)', 'RAM (non-ECC)', 'GB', '', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (59, 'storage', 'Storage', 'หน่วยเก็บข้อมูล', '', '', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (59, 'iface', 'Interface option', 'อินเทอร์เฟซเสริม', '', '', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (60, 'supply', 'Input power supply', 'แหล่งจ่ายไฟอินพุต', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (60, 'motor_kw', 'Applicable motor capacity', 'ขนาดมอเตอร์ที่ใช้ได้', 'kW', '', 1, 'Motor capacity (kW)', 'ขนาดมอเตอร์ (kW)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (60, 'kva_low', 'Inverter capacity, 200 V / 380 V', 'พิกัดอินเวอร์เตอร์ ที่ 200 V / 380 V', 'kVA', '', 2, 'Capacity 200/380 V (kVA)', 'พิกัด 200/380 V (kVA)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (60, 'kva_high', 'Inverter capacity, 240 V / 480 V', 'พิกัดอินเวอร์เตอร์ ที่ 240 V / 480 V', 'kVA', '', 3, 'Capacity 240/480 V (kVA)', 'พิกัด 240/480 V (kVA)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (60, 'out_current', 'Rated output current', 'กระแสเอาต์พุตพิกัด', 'A', '', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (60, 'in_current', 'Rated input current', 'กระแสอินพุตพิกัด', 'A', '', 5, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (60, 'vout', 'Max. output voltage', 'แรงดันเอาต์พุตสูงสุด', 'V', '', 6, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (60, 'emc', 'Built-in EMC filter', 'EMC filter ในตัว', '', '', 7, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (61, 'supply', 'Input power supply', 'แหล่งจ่ายไฟอินพุต', '', 'Ratings', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (61, 'kw_ct', 'Motor capacity, CT', 'ขนาดมอเตอร์ CT', 'kW', 'Ratings', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (61, 'kw_vt', 'Motor capacity, VT', 'ขนาดมอเตอร์ VT', 'kW', 'Ratings', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (61, 'out_ct', 'Rated output current, CT', 'กระแสเอาต์พุตพิกัด CT', 'A', 'Ratings', 3, 'Output current CT (A)', 'กระแสเอาต์พุต CT (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (61, 'out_vt', 'Rated output current, VT', 'กระแสเอาต์พุตพิกัด VT', 'A', 'Ratings', 4, 'Output current VT (A)', 'กระแสเอาต์พุต VT (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (61, 'in_ct', 'Rated input current, CT', 'กระแสอินพุตพิกัด CT', 'A', 'Power supply', 5, 'Input current CT (A)', 'กระแสอินพุต CT (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (61, 'in_vt', 'Rated input current, VT', 'กระแสอินพุตพิกัด VT', 'A', 'Power supply', 6, 'Input current VT (A)', 'กระแสอินพุต VT (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (61, 'kva_l_ct', 'Drive capacity at 200 / 380 V, CT', 'พิกัดไดรฟ์ที่ 200 / 380 V CT', 'kVA', 'Power supply', 7, 'kVA 200/380 V, CT', 'kVA 200/380 V, CT', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (61, 'kva_l_vt', 'Drive capacity at 200 / 380 V, VT', 'พิกัดไดรฟ์ที่ 200 / 380 V VT', 'kVA', 'Power supply', 8, 'kVA 200/380 V, VT', 'kVA 200/380 V, VT', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (61, 'kva_h_ct', 'Drive capacity at 240 / 480 V, CT', 'พิกัดไดรฟ์ที่ 240 / 480 V CT', 'kVA', 'Power supply', 9, 'kVA 240/480 V, CT', 'kVA 240/480 V, CT', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (61, 'kva_h_vt', 'Drive capacity at 240 / 480 V, VT', 'พิกัดไดรฟ์ที่ 240 / 480 V VT', 'kVA', 'Power supply', 10, 'kVA 240/480 V, VT', 'kVA 240/480 V, VT', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'supply', 'Main circuit power supply', 'แหล่งจ่ายไฟวงจรหลัก', '', 'Ratings', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'kw_nd', 'Motor capacity, ND', 'ขนาดมอเตอร์ ND', 'kW', 'Ratings', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'kw_ld', 'Motor capacity, LD', 'ขนาดมอเตอร์ LD', 'kW', 'Ratings', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'kw_vld', 'Motor capacity, VLD', 'ขนาดมอเตอร์ VLD', 'kW', 'Ratings', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'out_nd', 'Rated output current, ND', 'กระแสเอาต์พุตพิกัด ND', 'A', 'Ratings', 4, 'Output current ND (A)', 'กระแสเอาต์พุต ND (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'out_ld', 'Rated output current, LD', 'กระแสเอาต์พุตพิกัด LD', 'A', 'Ratings', 5, 'Output current LD (A)', 'กระแสเอาต์พุต LD (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'out_vld', 'Rated output current, VLD', 'กระแสเอาต์พุตพิกัด VLD', 'A', 'Ratings', 6, 'Output current VLD (A)', 'กระแสเอาต์พุต VLD (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'ip', 'Protection class', 'ระดับการป้องกัน', '', 'Ratings', 7, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'in_nd', 'Rated input current, ND', 'กระแสอินพุตพิกัด ND', 'A', 'Power supply', 8, 'Input current ND (A)', 'กระแสอินพุต ND (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'in_ld', 'Rated input current, LD', 'กระแสอินพุตพิกัด LD', 'A', 'Power supply', 9, 'Input current LD (A)', 'กระแสอินพุต LD (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'in_vld', 'Rated input current, VLD', 'กระแสอินพุตพิกัด VLD', 'A', 'Power supply', 10, 'Input current VLD (A)', 'กระแสอินพุต VLD (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'cap_nd', 'Power supply equipment capacity, ND', 'ขนาดแหล่งจ่ายไฟ ND', 'kVA', 'Power supply', 11, 'Supply capacity ND (kVA)', 'ขนาดแหล่งจ่าย ND (kVA)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'cap_ld', 'Power supply equipment capacity, LD', 'ขนาดแหล่งจ่ายไฟ LD', 'kVA', 'Power supply', 12, 'Supply capacity LD (kVA)', 'ขนาดแหล่งจ่าย LD (kVA)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'cap_vld', 'Power supply equipment capacity, VLD', 'ขนาดแหล่งจ่ายไฟ VLD', 'kVA', 'Power supply', 13, 'Supply capacity VLD (kVA)', 'ขนาดแหล่งจ่าย VLD (kVA)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'braking', 'Regenerative braking', 'การเบรกแบบรีเจนเนอเรทีฟ', '', 'Mechanical', 14, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'rmin', 'Min. connectable resistance', 'ค่าความต้านทานต่ำสุดที่ต่อได้', 'Ω', 'Mechanical', 15, 'Min. resistance (Ω)', 'ความต้านทานต่ำสุด (Ω)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'h', 'Height', 'ความสูง', 'mm', 'Mechanical', 16, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'wd', 'Width', 'ความกว้าง', 'mm', 'Mechanical', 17, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'd', 'Depth', 'ความลึก', 'mm', 'Mechanical', 18, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'mass', 'Approximate mass', 'น้ำหนักโดยประมาณ', 'kg', 'Mechanical', 19, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (62, 'vib', 'Vibration, 10–55 Hz', 'การสั่นสะเทือน 10–55 Hz', 'm/s²', 'Mechanical', 20, '', 'สั่นสะเทือน 10–55 Hz (m/s²)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (63, 'supply', 'Input power supply', 'แหล่งจ่ายไฟอินพุต', '', 'Ratings', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (63, 'kw_ct', 'Motor capacity, CT', 'ขนาดมอเตอร์ CT', 'kW', 'Ratings', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (63, 'kw_vt', 'Motor capacity, VT', 'ขนาดมอเตอร์ VT', 'kW', 'Ratings', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (63, 'out_ct', 'Rated output current, CT', 'กระแสเอาต์พุตพิกัด CT', 'A', 'Ratings', 3, 'Output current CT (A)', 'กระแสเอาต์พุต CT (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (63, 'out_vt', 'Rated output current, VT', 'กระแสเอาต์พุตพิกัด VT', 'A', 'Ratings', 4, 'Output current VT (A)', 'กระแสเอาต์พุต VT (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (63, 'ip', 'Degree of protection', 'ระดับการป้องกัน', '', 'Ratings', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (63, 'vib', 'Vibration, 10–55 Hz', 'การสั่นสะเทือน 10–55 Hz', 'm/s²', 'Ratings', 6, '', 'สั่นสะเทือน 10–55 Hz (m/s²)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (63, 'kva_l_ct', 'Inverter capacity at 200 / 400 V, CT', 'พิกัดอินเวอร์เตอร์ที่ 200 / 400 V CT', 'kVA', 'Capacity & braking', 7, 'kVA 200/400 V, CT', 'kVA 200/400 V, CT', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (63, 'kva_l_vt', 'Inverter capacity at 200 / 400 V, VT', 'พิกัดอินเวอร์เตอร์ที่ 200 / 400 V VT', 'kVA', 'Capacity & braking', 8, 'kVA 200/400 V, VT', 'kVA 200/400 V, VT', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (63, 'kva_h_ct', 'Inverter capacity at 240 / 480 V, CT', 'พิกัดอินเวอร์เตอร์ที่ 240 / 480 V CT', 'kVA', 'Capacity & braking', 9, 'kVA 240/480 V, CT', 'kVA 240/480 V, CT', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (63, 'kva_h_vt', 'Inverter capacity at 240 / 480 V, VT', 'พิกัดอินเวอร์เตอร์ที่ 240 / 480 V VT', 'kVA', 'Capacity & braking', 10, 'kVA 240/480 V, VT', 'kVA 240/480 V, VT', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (63, 'braking', 'Regenerative braking', 'การเบรกแบบรีเจนเนอเรทีฟ', '', 'Capacity & braking', 11, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (63, 'rmin', 'Min. connectable resistance', 'ค่าความต้านทานต่ำสุดที่ต่อได้', 'Ω', 'Capacity & braking', 12, 'Min. resistance (Ω)', 'ความต้านทานต่ำสุด (Ω)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (64, 'supply', 'Power supply', 'แหล่งจ่ายไฟ', '', 'Ratings', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (64, 'nd_kw', 'Motor output, ND', 'กำลังมอเตอร์ ND', 'kW', 'Ratings', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (64, 'hd_kw', 'Motor output, HD', 'กำลังมอเตอร์ HD', 'kW', 'Ratings', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (64, 'nd_a', 'Rated output current, ND', 'กระแสเอาต์พุต ND', 'A', 'Ratings', 3, 'Output current, ND (A)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (64, 'hd_a', 'Rated output current, HD', 'กระแสเอาต์พุต HD', 'A', 'Ratings', 4, 'Output current, HD (A)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (64, 'hd_fc', 'Carrier freq. for HD current', 'ความถี่พาหะของกระแส HD', 'kHz', 'Ratings', 5, 'HD carrier freq. (kHz)', 'ความถี่พาหะ HD (kHz)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (64, 'nd_kva', 'Rated output capacity, ND', 'พิกัดกำลังเอาต์พุต ND', 'kVA', 'Ratings', 6, 'Output capacity, ND (kVA)', 'กำลังเอาต์พุต ND (kVA)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (64, 'hd_kva', 'Rated output capacity, HD', 'พิกัดกำลังเอาต์พุต HD', 'kVA', 'Ratings', 7, 'Output capacity, HD (kVA)', 'กำลังเอาต์พุต HD (kVA)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (64, 'in_nd', 'Input current, ND', 'กระแสอินพุต ND', 'A', 'Input & mechanical', 8, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (64, 'in_hd', 'Input current, HD', 'กระแสอินพุต HD', 'A', 'Input & mechanical', 9, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (64, 'w', 'Width', 'ความกว้าง', 'mm', 'Input & mechanical', 10, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (64, 'd', 'Depth', 'ความลึก', 'mm', 'Input & mechanical', 11, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (64, 'wB', 'Weight, standard fin (B)', 'น้ำหนัก รุ่นครีบมาตรฐาน (B)', 'kg', 'Input & mechanical', 12, 'Weight, std fin B (kg)', 'น้ำหนัก รุ่น B (kg)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (64, 'wJ', 'Weight, finless (J)', 'น้ำหนัก รุ่นไม่มีครีบ (J)', 'kg', 'Input & mechanical', 13, '', 'น้ำหนัก รุ่น J (kg)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (64, 'cool', 'Cooling', 'การระบายความร้อน', '', 'Input & mechanical', 14, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (65, 'supply', 'Power supply', 'แหล่งจ่ายไฟ', '', 'Ratings', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (65, 'nd_kw', 'Motor output, ND', 'กำลังมอเตอร์ ND', 'kW', 'Ratings', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (65, 'hd_kw', 'Motor output, HD', 'กำลังมอเตอร์ HD', 'kW', 'Ratings', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (65, 'nd_a', 'Rated output current, ND', 'กระแสเอาต์พุต ND', 'A', 'Ratings', 3, 'Output current, ND (A)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (65, 'hd_a', 'Rated output current, HD', 'กระแสเอาต์พุต HD', 'A', 'Ratings', 4, 'Output current, HD (A)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (65, 'hd_fc', 'Carrier freq. for HD current', 'ความถี่พาหะของกระแส HD', 'kHz', 'Ratings', 5, 'HD carrier freq. (kHz)', 'ความถี่พาหะ HD (kHz)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (65, 'nd_kva', 'Rated output capacity, ND', 'พิกัดกำลังเอาต์พุต ND', 'kVA', 'Ratings', 6, 'Output capacity, ND (kVA)', 'กำลังเอาต์พุต ND (kVA)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (65, 'hd_kva', 'Rated output capacity, HD', 'พิกัดกำลังเอาต์พุต HD', 'kVA', 'Ratings', 7, 'Output capacity, HD (kVA)', 'กำลังเอาต์พุต HD (kVA)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (65, 'in_nd', 'Input current, ND', 'กระแสอินพุต ND', 'A', 'Input & weight', 8, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (65, 'in_hd', 'Input current, HD', 'กระแสอินพุต HD', 'A', 'Input & weight', 9, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (65, 'wB', 'Weight, IP20 open chassis (B)', 'น้ำหนัก IP20 แบบเปิด (B)', 'kg', 'Input & weight', 10, 'Weight, IP20 B (kg)', 'น้ำหนัก รุ่น B (kg)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (65, 'wF', 'Weight, IP20/NEMA Type 1 (F)', 'น้ำหนัก IP20/NEMA 1 (F)', 'kg', 'Input & weight', 11, 'Weight, NEMA 1 F (kg)', 'น้ำหนัก รุ่น F (kg)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (65, 'wJ', 'Weight, finless (J)', 'น้ำหนัก รุ่นไม่มีครีบ (J)', 'kg', 'Input & weight', 12, '', 'น้ำหนัก รุ่น J (kg)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (65, 'wH', 'Weight, IP66 (H)', 'น้ำหนัก IP66 (H)', 'kg', 'Input & weight', 13, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (66, 'voltage', 'Power supply', 'แหล่งจ่ายไฟ', '', 'Ratings', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (66, 'kw_hd', 'Max. motor power, HD', 'กำลังมอเตอร์สูงสุด HD', 'kW', 'Ratings', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (66, 'kw_nd', 'Max. motor power, ND', 'กำลังมอเตอร์สูงสุด ND', 'kW', 'Ratings', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (66, 'a_hd', 'Rated output current, HD', 'กระแสเอาต์พุตพิกัด HD', 'A', 'Ratings', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (66, 'a_nd', 'Rated output current, ND', 'กระแสเอาต์พุตพิกัด ND', 'A', 'Ratings', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (66, 'w', 'Width', 'ความกว้าง', 'mm', 'Mechanical', 5, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (66, 'h', 'Height', 'ความสูง', 'mm', 'Mechanical', 6, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (66, 'd_no', 'Depth, no EMC filter', 'ความลึก ไม่มีฟิลเตอร์ EMC', 'mm', 'Mechanical', 7, '', 'ลึก ไม่มี EMC (mm)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (66, 'd_emc', 'Depth, with EMC filter', 'ความลึก มีฟิลเตอร์ EMC', 'mm', 'Mechanical', 8, '', 'ลึก มี EMC (mm)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (66, 'wt_no', 'Weight, no EMC filter', 'น้ำหนัก ไม่มีฟิลเตอร์ EMC', 'kg', 'Mechanical', 9, '', 'น้ำหนัก ไม่มี EMC (kg)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (66, 'wt_emc', 'Weight, with EMC filter', 'น้ำหนัก มีฟิลเตอร์ EMC', 'kg', 'Mechanical', 10, '', 'น้ำหนัก มี EMC (kg)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (66, 'd_fin', 'Depth, finless type', 'ความลึก แบบไม่มีครีบ', 'mm', 'Mechanical', 11, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (66, 'wt_fin', 'Weight, finless type', 'น้ำหนัก แบบไม่มีครีบ', 'kg', 'Mechanical', 12, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (67, 'voltage', 'Voltage class', 'คลาสแรงดัน', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (67, 'kw_hd', 'Max. motor power, HD', 'กำลังมอเตอร์สูงสุด HD', 'kW', '', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (67, 'kw_nd', 'Max. motor power, ND', 'กำลังมอเตอร์สูงสุด ND', 'kW', '', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (67, 'a_hd', 'Rated output current, HD', 'กระแสเอาต์พุตพิกัด HD', 'A', '', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (67, 'a_nd', 'Rated output current, ND', 'กระแสเอาต์พุตพิกัด ND', 'A', '', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (67, 'dcl', 'DC link choke', 'DC link choke', '', '', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (67, 'brk', 'Braking transistor', 'ทรานซิสเตอร์เบรก', '', '', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (67, 'encl', 'Enclosure', 'ตัวถัง', '', '', 7, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (68, 'volt', 'Voltage class', 'ระดับแรงดัน', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (68, 'nd_hp', 'Motor output, ND', 'กำลังมอเตอร์ ND', 'HP', '', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (68, 'nd_a', 'Rated output current, ND', 'กระแสเอาต์พุต ND', 'A', '', 2, 'Output current, ND (A)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (68, 'hd_hp', 'Motor output, HD', 'กำลังมอเตอร์ HD', 'HP', '', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (68, 'hd_a', 'Rated output current, HD', 'กระแสเอาต์พุต HD', 'A', '', 4, 'Output current, HD (A)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (68, 'brake', 'Braking transistor', 'ทรานซิสเตอร์เบรก', '', '', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (68, 'vib', 'Vibration, 20–55 Hz', 'การสั่นสะเทือน 20–55 Hz', 'm/s²', '', 6, '', 'สั่นสะเทือน 20–55 Hz (m/s²)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (69, 'voltage', 'Voltage class', 'คลาสแรงดัน', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (69, 'kw_hd', 'Max. motor power, HD', 'กำลังมอเตอร์สูงสุด HD', 'kW', '', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (69, 'kw_nd', 'Max. motor power, ND', 'กำลังมอเตอร์สูงสุด ND', 'kW', '', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (69, 'a_hd', 'Rated output current, HD', 'กระแสเอาต์พุตพิกัด HD', 'A', '', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (69, 'a_nd', 'Rated output current, ND', 'กระแสเอาต์พุตพิกัด ND', 'A', '', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (69, 'fc_hd', 'Carrier freq. basis, HD', 'ความถี่พาหะอ้างอิง HD', 'kHz', '', 5, '', 'ความถี่พาหะ HD (kHz)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (69, 'encl', 'Standard enclosure', 'ตัวถังมาตรฐาน', '', '', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (73, 'vclass', 'Voltage class', 'คลาสแรงดัน', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (73, 'out', 'Rated output current (ND)', 'กระแสเอาต์พุตพิกัด (ND)', 'A', '', 1, 'Output current ND (A)', 'กระแสเอาต์พุต ND (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (73, 'in', 'Input current (ND)', 'กระแสอินพุต (ND)', 'A', '', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (73, 'kva', 'Rated input capacity (ND)', 'พิกัดกำลังอินพุต (ND)', 'kVA', '', 3, 'Input capacity ND (kVA)', 'กำลังอินพุต ND (kVA)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (73, 'carrier', 'Carrier frequency, default', 'ความถี่พาหะ ค่าเริ่มต้น', 'kHz', '', 4, 'Carrier freq. (kHz)', 'ความถี่พาหะ (kHz)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (73, 'carrier_max', 'Carrier frequency, adjustable up to', 'ความถี่พาหะ ปรับได้สูงสุด', 'kHz', '', 5, 'Carrier max. (kHz)', 'พาหะสูงสุด (kHz)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (73, 'emc', 'EMC filter', 'ฟิลเตอร์ EMC', '', '', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (73, 'lc', 'LC filter', 'ฟิลเตอร์ LC', '', '', 7, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (74, 'vclass', 'Voltage class', 'คลาสแรงดัน', '', 'Ratings', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (74, 'kit', 'Kit order number', 'รหัสสั่งชุดแพ็กเกจ', '', 'Package', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (74, 'motor', 'Max. applicable motor', 'มอเตอร์สูงสุดที่ใช้ได้', 'kW', 'Ratings', 2, 'Max. motor (kW)', 'มอเตอร์สูงสุด (kW)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (74, 'out_kw', 'Rated output capacity', 'พิกัดกำลังเอาต์พุต', 'kW', 'Ratings', 3, 'Rated output (kW)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (74, 'out_a', 'Rated output current DC', 'กระแสเอาต์พุตพิกัด DC', 'A', 'Ratings', 4, 'Output current DC (A)', 'กระแสเอาต์พุต DC (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (74, 'in_a', 'Rated input current AC', 'กระแสอินพุตพิกัด AC', 'A', 'Ratings', 5, 'Input current AC (A)', 'กระแสอินพุต AC (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (74, 'out_v', 'Rated output voltage', 'แรงดันเอาต์พุตพิกัด', 'VDC', 'Ratings', 6, '', 'แรงดันเอาต์พุต (VDC)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (74, 'reactor', 'AC input reactor', 'AC input reactor', '', 'Package', 7, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (74, 'hfilter', 'Harmonic filter', 'ฟิลเตอร์ฮาร์มอนิก', '', 'Package', 8, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (75, 'kit', 'Kit number', 'รหัสชุดแพ็กเกจ', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (75, 'power', 'Regenerative power, max.', 'กำลังคืนพลังงานสูงสุด', 'kW', '', 1, 'Regen. power (kW)', 'กำลังคืนพลังงาน (kW)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (75, 'motor', 'Max. applicable motor', 'มอเตอร์สูงสุดที่ใช้ได้', 'kW', '', 2, 'Max. motor (kW)', 'มอเตอร์สูงสุด (kW)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (75, 'ac', 'Rated current AC', 'กระแสพิกัด AC', 'A', '', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (75, 'dc', 'Rated current DC', 'กระแสพิกัด DC', 'A', '', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (75, 'reactor', 'Current suppression reactor', 'รีแอคเตอร์จำกัดกระแส', '', '', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (76, 'lens', 'Lens', 'เลนส์', '', 'Optics', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (76, 'focal', 'Focal length', 'ความยาวโฟกัส', 'mm', 'Optics', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (76, 'focus', 'Focus range', 'ช่วงโฟกัส', 'mm', 'Optics', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (76, 'light', 'Light color', 'สีของแสง', '', 'Optics', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (76, 'function', 'Function', 'ฟังก์ชัน', '', 'Optics', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (76, 'mp', 'Resolution', 'ความละเอียด', 'MP', 'Image sensor', 5, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (76, 'pixels', 'Pixels, H × V', 'จำนวนพิกเซล H × V', '', 'Image sensor', 6, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (76, 'pixel', 'Pixel size', 'ขนาดพิกเซล', 'µm', 'Image sensor', 7, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (76, 'fps', 'Frame rate', 'อัตราเฟรม', 'fps', 'Image sensor', 8, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (76, 'exposure', 'Exposure', 'เวลารับแสง', 'µs', 'Image sensor', 9, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (77, 'cameras', 'Connectable cameras', 'จำนวนกล้องที่ต่อได้', '', '', 0, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (77, 'cur_load', 'Current, with camera/lighting load', 'กระแสไฟ เมื่อต่อกล้อง/ไฟส่องที่ระบุ', 'A', '', 1, 'Current, loaded (A)', 'กระแส มีโหลด (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (77, 'cur_other', 'Current, other cases', 'กระแสไฟ กรณีอื่น', 'A', '', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (77, 'weight', 'Weight, approx.', 'น้ำหนักโดยประมาณ', 'kg', '', 3, '', '', 'right');
+
+DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77);
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-T61', '{"light":"Infrared LED (870 nm)","method":"Through-beam","output":"NPN","current":"35","distance":"15,000","response":"1"}'::jsonb, 0, 'E3Z-T61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-T81', '{"light":"Infrared LED (870 nm)","method":"Through-beam","output":"PNP","current":"35","distance":"15,000","response":"1"}'::jsonb, 1, 'E3Z-T61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-T61A', '{"light":"Red LED (660 nm)","method":"Through-beam","output":"NPN","current":"35","distance":"10,000","response":"1"}'::jsonb, 2, 'E3Z-T61A');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-T81A', '{"light":"Red LED (660 nm)","method":"Through-beam","output":"PNP","current":"35","distance":"10,000","response":"1"}'::jsonb, 3, 'E3Z-T61A');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-T62', '{"light":"Infrared LED (870 nm)","method":"Through-beam","output":"NPN","current":"35","distance":"30,000","response":"2"}'::jsonb, 4, 'E3Z-T62');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-T82', '{"light":"Infrared LED (870 nm)","method":"Through-beam","output":"PNP","current":"35","distance":"30,000","response":"2"}'::jsonb, 5, 'E3Z-T62');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-R61', '{"light":"Red LED (660 nm)","method":"Retro-reflective with MSR","output":"NPN","current":"30","distance":"4,000","response":"1"}'::jsonb, 6, 'E3Z-R61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-R81', '{"light":"Red LED (660 nm)","method":"Retro-reflective with MSR","output":"PNP","current":"30","distance":"4,000","response":"1"}'::jsonb, 7, 'E3Z-R61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-B61', '{"light":"Red LED (660 nm)","method":"Retro-reflective for clear plastic bottles","output":"NPN","current":"30","distance":"500","response":"1"}'::jsonb, 8, 'E3Z-B61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-B81', '{"light":"Red LED (660 nm)","method":"Retro-reflective for clear plastic bottles","output":"PNP","current":"30","distance":"500","response":"1"}'::jsonb, 9, 'E3Z-B61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-B62', '{"light":"Red LED (660 nm)","method":"Retro-reflective for clear plastic bottles","output":"NPN","current":"30","distance":"2,000","response":"1"}'::jsonb, 10, 'E3Z-B62');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-B82', '{"light":"Red LED (660 nm)","method":"Retro-reflective for clear plastic bottles","output":"PNP","current":"30","distance":"2,000","response":"1"}'::jsonb, 11, 'E3Z-B62');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-D61', '{"light":"Infrared LED (870 nm)","method":"Diffuse-reflective","output":"NPN","current":"30","distance":"100","response":"1"}'::jsonb, 12, 'E3Z-D61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-D81', '{"light":"Infrared LED (870 nm)","method":"Diffuse-reflective","output":"PNP","current":"30","distance":"100","response":"1"}'::jsonb, 13, 'E3Z-D61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-D62', '{"light":"Infrared LED (870 nm)","method":"Diffuse-reflective","output":"NPN","current":"30","distance":"1,000","response":"1"}'::jsonb, 14, 'E3Z-D62');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-D82', '{"light":"Infrared LED (870 nm)","method":"Diffuse-reflective","output":"PNP","current":"30","distance":"1,000","response":"1"}'::jsonb, 15, 'E3Z-D62');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-L61', '{"light":"Red LED (650 nm)","method":"Diffuse-reflective (narrow beam)","output":"NPN","current":"30","distance":"90±30","response":"1"}'::jsonb, 16, 'E3Z-L61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-L81', '{"light":"Red LED (650 nm)","method":"Diffuse-reflective (narrow beam)","output":"PNP","current":"30","distance":"90±30","response":"1"}'::jsonb, 17, 'E3Z-L61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-L63', '{"light":"Red LED (660 nm)","method":"Limited-reflective for transparent glass","output":"NPN","current":"30","distance":"30±20","response":"1"}'::jsonb, 18, 'E3Z-L63');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-L83', '{"light":"Red LED (660 nm)","method":"Limited-reflective for transparent glass","output":"PNP","current":"30","distance":"30±20","response":"1"}'::jsonb, 19, 'E3Z-L63');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-T61K', '{"light":"Infrared LED (870 nm)","method":"Through-beam (oil-resistant)","output":"NPN","current":"35","distance":"15,000","response":"1"}'::jsonb, 20, 'E3Z-T61K');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-T81K', '{"light":"Infrared LED (870 nm)","method":"Through-beam (oil-resistant)","output":"PNP","current":"35","distance":"15,000","response":"1"}'::jsonb, 21, 'E3Z-T61K');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-R61K', '{"light":"Red LED (660 nm)","method":"Retro-reflective with MSR (oil-resistant)","output":"NPN","current":"30","distance":"3,000","response":"1"}'::jsonb, 22, 'E3Z-R61K');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-R81K', '{"light":"Red LED (660 nm)","method":"Retro-reflective with MSR (oil-resistant)","output":"PNP","current":"30","distance":"3,000","response":"1"}'::jsonb, 23, 'E3Z-R61K');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-D61K', '{"light":"Infrared LED (860 nm)","method":"Diffuse-reflective (oil-resistant)","output":"NPN","current":"30","distance":"100","response":"1"}'::jsonb, 24, 'E3Z-D61K');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-D81K', '{"light":"Infrared LED (860 nm)","method":"Diffuse-reflective (oil-resistant)","output":"PNP","current":"30","distance":"100","response":"1"}'::jsonb, 25, 'E3Z-D61K');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-D62K', '{"light":"Infrared LED (860 nm)","method":"Diffuse-reflective (oil-resistant)","output":"NPN","current":"30","distance":"1,000","response":"1"}'::jsonb, 26, 'E3Z-D62K');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-D82K', '{"light":"Infrared LED (860 nm)","method":"Diffuse-reflective (oil-resistant)","output":"PNP","current":"30","distance":"1,000","response":"1"}'::jsonb, 27, 'E3Z-D62K');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (8, 'NA5-7W001B-V2', '{"res":"800 × 480","area":"152 × 91","dims":"220 × 160 × 69","size":"7.0","frame":"Black","power":"19","cutout":"197 × 141","weight":"1.0"}'::jsonb, 0, 'NA5-7W001-V2');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (8, 'NA5-7W001S-V2', '{"res":"800 × 480","area":"152 × 91","dims":"220 × 160 × 69","size":"7.0","frame":"Silver","power":"19","cutout":"197 × 141","weight":"1.0"}'::jsonb, 1, 'NA5-7W001-V2');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (8, 'NA5-9W001B-V2', '{"res":"800 × 480","area":"197 × 118","dims":"283 × 185 × 69","size":"9.0","frame":"Black","power":"23","cutout":"261 × 166","weight":"1.3"}'::jsonb, 2, 'NA5-9W001-V2');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (8, 'NA5-9W001S-V2', '{"res":"800 × 480","area":"197 × 118","dims":"283 × 185 × 69","size":"9.0","frame":"Silver","power":"23","cutout":"261 × 166","weight":"1.3"}'::jsonb, 3, 'NA5-9W001-V2');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (8, 'NA5-12W101B-V2', '{"res":"1,280 × 800","area":"261 × 163","dims":"333 × 240 × 69","size":"12.1","frame":"Black","power":"28","cutout":"310 × 221","weight":"1.9"}'::jsonb, 4, 'NA5-12W101-V2');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (8, 'NA5-12W101S-V2', '{"res":"1,280 × 800","area":"261 × 163","dims":"333 × 240 × 69","size":"12.1","frame":"Silver","power":"28","cutout":"310 × 221","weight":"1.9"}'::jsonb, 5, 'NA5-12W101-V2');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (8, 'NA5-15W101B-V2', '{"res":"1,280 × 800","area":"331 × 207","dims":"414 × 287 × 69","size":"15.4","frame":"Black","power":"29","cutout":"392 × 268","weight":"2.6"}'::jsonb, 6, 'NA5-15W101-V2');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (8, 'NA5-15W101S-V2', '{"res":"1,280 × 800","area":"331 × 207","dims":"414 × 287 × 69","size":"15.4","frame":"Silver","power":"29","cutout":"392 × 268","weight":"2.6"}'::jsonb, 7, 'NA5-15W101-V2');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (9, 'NX-ECC201', '{"cycle":"250–4,000","power":"1.45","task_prio":"No","io_current":"4"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (9, 'NX-ECC202', '{"cycle":"250–4,000","power":"1.45","task_prio":"No","io_current":"10"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (9, 'NX-ECC203', '{"cycle":"125–10,000","power":"1.25","task_prio":"Yes","io_current":"10"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (13, 'NB3Q-TW00B', '{"res":"320 × 240","dims":"103.8 × 129.8 × 52.8","size":"3.5","power":"5","weight":"300","ethernet":"No","usb_host":"No"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (13, 'NB3Q-TW01B', '{"res":"320 × 240","dims":"103.8 × 129.8 × 52.8","size":"3.5","power":"9","weight":"305","ethernet":"10/100BASE-T","usb_host":"Yes"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (13, 'NB5Q-TW00B', '{"res":"320 × 234","dims":"142 × 184 × 46","size":"5.6","power":"6","weight":"620","ethernet":"No","usb_host":"No"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (13, 'NB5Q-TW01B', '{"res":"320 × 234","dims":"142 × 184 × 46","size":"5.6","power":"10","weight":"627","ethernet":"10/100BASE-T","usb_host":"Yes"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (13, 'NB7W-TW00B', '{"res":"800 × 480","dims":"148 × 202 × 46","size":"7","power":"7","weight":"710","ethernet":"No","usb_host":"No"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (13, 'NB7W-TW01B', '{"res":"800 × 480","dims":"148 × 202 × 46","size":"7","power":"11","weight":"715","ethernet":"10/100BASE-T","usb_host":"Yes"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (13, 'NB10W-TW01B', '{"res":"800 × 480","dims":"210.8 × 268.8 × 54.0","size":"10.1","power":"14","weight":"1,525","ethernet":"10/100BASE-T","usb_host":"Yes"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (15, 'E3AS-HL500MN', '{"inc":"20,000","sun":"25,000","beam":"Spot","spot":"2.5 × 1.5 (at 500 mm)","output":"NPN","display":"1","distance":"35–500"}'::jsonb, 0, 'E3AS-HL500M');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (15, 'E3AS-HL500MT', '{"inc":"20,000","sun":"25,000","beam":"Spot","spot":"2.5 × 1.5 (at 500 mm)","output":"PNP / IO-Link COM3","display":"1","distance":"35–500"}'::jsonb, 1, 'E3AS-HL500M');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (15, 'E3AS-HL500LMN', '{"inc":"20,000","sun":"25,000","beam":"Line","spot":"18 × 1.5 (at 500 mm)","output":"NPN","display":"1","distance":"35–500"}'::jsonb, 2, 'E3AS-HL500LM');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (15, 'E3AS-HL500LMT', '{"inc":"20,000","sun":"25,000","beam":"Line","spot":"18 × 1.5 (at 500 mm)","output":"PNP / IO-Link COM3","display":"1","distance":"35–500"}'::jsonb, 3, 'E3AS-HL500LM');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (15, 'E3AS-HL150MN', '{"inc":"8,000","sun":"16,000","beam":"Spot","spot":"2.5 × 1.3 (at 150 mm)","output":"NPN","display":"0.1","distance":"35–150"}'::jsonb, 4, 'E3AS-HL150M');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (15, 'E3AS-HL150MT', '{"inc":"8,000","sun":"16,000","beam":"Spot","spot":"2.5 × 1.3 (at 150 mm)","output":"PNP / IO-Link COM3","display":"0.1","distance":"35–150"}'::jsonb, 5, 'E3AS-HL150M');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (15, 'E3AS-HL150LMN', '{"inc":"8,000","sun":"16,000","beam":"Line","spot":"8 × 1.3 (at 150 mm)","output":"NPN","display":"0.1","distance":"35–150"}'::jsonb, 6, 'E3AS-HL150LM');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (15, 'E3AS-HL150LMT', '{"inc":"8,000","sun":"16,000","beam":"Line","spot":"8 × 1.3 (at 150 mm)","output":"PNP / IO-Link COM3","display":"0.1","distance":"35–150"}'::jsonb, 7, 'E3AS-HL150LM');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXA-A5A', '{"mass":"0.3","output":"50","torque":"0.159","current":"0.57","inertia":"0.0220","voltage":"200","max_speed":"7,000","max_current":"2.1","peak_torque":"0.557","rated_speed":"3,000"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXA-01A', '{"mass":"0.4","output":"100","torque":"0.318","current":"0.89","inertia":"0.0340","voltage":"200","max_speed":"7,000","max_current":"3.2","peak_torque":"1.11","rated_speed":"3,000"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXA-C2A', '{"mass":"0.5","output":"150","torque":"0.477","current":"1.5","inertia":"0.0461","voltage":"200","max_speed":"7,000","max_current":"5.6","peak_torque":"1.67","rated_speed":"3,000"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXA-02A', '{"mass":"0.8","output":"200","torque":"0.637","current":"1.5","inertia":"0.139","voltage":"200","max_speed":"7,000","max_current":"5.9","peak_torque":"2.23","rated_speed":"3,000"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXA-04A', '{"mass":"1.2","output":"400","torque":"1.27","current":"2.4","inertia":"0.216","voltage":"200","max_speed":"7,000","max_current":"9.3","peak_torque":"4.46","rated_speed":"3,000"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXA-06A', '{"mass":"1.6","output":"600","torque":"1.91","current":"4.5","inertia":"0.315","voltage":"200","max_speed":"7,000","max_current":"16.9","peak_torque":"6.69","rated_speed":"3,000"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXA-08A', '{"mass":"2.3","output":"750","torque":"2.39","current":"4.4","inertia":"0.773","voltage":"200","max_speed":"7,000","max_current":"16.8","peak_torque":"8.36","rated_speed":"3,000"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXA-10A', '{"mass":"3.1","output":"1,000","torque":"3.18","current":"6.4","inertia":"0.969","voltage":"200","max_speed":"7,000","max_current":"23.2","peak_torque":"11.1","rated_speed":"3,000"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXA-15A', '{"mass":"4.6","output":"1,500","torque":"4.90","current":"9.3","inertia":"2.00","voltage":"200","max_speed":"7,000","max_current":"28","peak_torque":"14.7","rated_speed":"3,000"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXA-15D', '{"mass":"4.6","output":"1,500","torque":"4.90","current":"4.5","inertia":"2.00","voltage":"400","max_speed":"6,000","max_current":"14","peak_torque":"14.7","rated_speed":"3,000"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXA-20D', '{"mass":"5.4","output":"2,000","torque":"6.36","current":"5.9","inertia":"2.47","voltage":"400","max_speed":"6,000","max_current":"20","peak_torque":"19.1","rated_speed":"3,000"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXA-25D', '{"mass":"6.8","output":"2,500","torque":"7.96","current":"7.4","inertia":"3.19","voltage":"400","max_speed":"6,000","max_current":"25","peak_torque":"23.9","rated_speed":"3,000"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXA-30D', '{"mass":"10.5","output":"3,000","torque":"9.80","current":"8.9","inertia":"7.00","voltage":"400","max_speed":"6,000","max_current":"28","peak_torque":"29.4","rated_speed":"3,000"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXA-40D', '{"mass":"13.5","output":"4,000","torque":"12.6","current":"12.5","inertia":"9.60","voltage":"400","max_speed":"6,000","max_current":"39","peak_torque":"37.8","rated_speed":"3,000"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXA-50D', '{"mass":"16.5","output":"5,000","torque":"15.8","current":"13.8","inertia":"12.3","voltage":"400","max_speed":"6,000","max_current":"42","peak_torque":"47.6","rated_speed":"3,000"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXG-03A', '{"mass":"2.6","output":"300","torque":"1.96","current":"2.8","inertia":"2.48","voltage":"200","max_speed":"4,000","max_current":"8.0","peak_torque":"5.88","rated_speed":"1,500"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXG-05A', '{"mass":"3.2","output":"450","torque":"2.86","current":"3.8","inertia":"3.33","voltage":"200","max_speed":"4,000","max_current":"11","peak_torque":"8.92","rated_speed":"1,500"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXG-05D', '{"mass":"3.2","output":"450","torque":"2.86","current":"1.9","inertia":"3.33","voltage":"400","max_speed":"4,000","max_current":"5.5","peak_torque":"8.92","rated_speed":"1,500"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXG-09A', '{"mass":"5.5","output":"850","torque":"5.39","current":"6.9","inertia":"13.9","voltage":"200","max_speed":"4,000","max_current":"17","peak_torque":"14.2","rated_speed":"1,500"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXG-09D', '{"mass":"5.5","output":"850","torque":"5.39","current":"3.5","inertia":"13.9","voltage":"400","max_speed":"4,000","max_current":"8.5","peak_torque":"14.2","rated_speed":"1,500"}'::jsonb, 19, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXG-13A', '{"mass":"7.1","output":"1,300","torque":"8.34","current":"10.7","inertia":"19.9","voltage":"200","max_speed":"4,000","max_current":"28","peak_torque":"23.3","rated_speed":"1,500"}'::jsonb, 20, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXG-13D', '{"mass":"7.1","output":"1,300","torque":"8.34","current":"5.4","inertia":"19.9","voltage":"400","max_speed":"4,000","max_current":"14","peak_torque":"23.3","rated_speed":"1,500"}'::jsonb, 21, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXG-20D', '{"mass":"8.6","output":"1,800","torque":"11.5","current":"8.4","inertia":"26.0","voltage":"400","max_speed":"4,000","max_current":"21","peak_torque":"28.7","rated_speed":"1,500"}'::jsonb, 22, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXG-30D', '{"mass":"13.5","output":"2,900","torque":"18.6","current":"11.9","inertia":"46.0","voltage":"400","max_speed":"4,000","max_current":"28","peak_torque":"45.1","rated_speed":"1,500"}'::jsonb, 23, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXG-44D', '{"mass":"17.5","output":"4,400","torque":"28.4","current":"16.0","inertia":"67.5","voltage":"400","max_speed":"4,000","max_current":"41","peak_torque":"71.6","rated_speed":"1,500"}'::jsonb, 24, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXG-55D', '{"mass":"21.5","output":"5,500","torque":"35.0","current":"18.6","inertia":"89.0","voltage":"400","max_speed":"4,000","max_current":"55","peak_torque":"102","rated_speed":"1,500"}'::jsonb, 25, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXG-75D', '{"mass":"29.5","output":"7,500","torque":"48.0","current":"25.7","inertia":"125","voltage":"400","max_speed":"4,000","max_current":"63","peak_torque":"119","rated_speed":"1,500"}'::jsonb, 26, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXG-1AD', '{"mass":"57","output":"11,000","torque":"70.0","current":"28.1","inertia":"242","voltage":"400","max_speed":"3,000","max_current":"70","peak_torque":"175","rated_speed":"1,500"}'::jsonb, 27, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXG-1ED', '{"mass":"67","output":"15,000","torque":"95.4","current":"37.0","inertia":"303","voltage":"400","max_speed":"3,000","max_current":"85","peak_torque":"224","rated_speed":"1,500"}'::jsonb, 28, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXJ-A5A', '{"mass":"0.3","output":"50","torque":"0.159","current":"0.55","inertia":"0.0421","voltage":"200","max_speed":"7,000","max_current":"2.0","peak_torque":"0.557","rated_speed":"3,000"}'::jsonb, 29, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXJ-01A', '{"mass":"0.4","output":"100","torque":"0.318","current":"0.85","inertia":"0.0669","voltage":"200","max_speed":"7,000","max_current":"3.1","peak_torque":"1.11","rated_speed":"3,000"}'::jsonb, 30, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXJ-C2A', '{"mass":"0.5","output":"150","torque":"0.477","current":"1.6","inertia":"0.0946","voltage":"200","max_speed":"7,000","max_current":"5.7","peak_torque":"1.67","rated_speed":"3,000"}'::jsonb, 31, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXJ-02A', '{"mass":"0.8","output":"200","torque":"0.637","current":"1.6","inertia":"0.263","voltage":"200","max_speed":"7,000","max_current":"5.8","peak_torque":"2.23","rated_speed":"3,000"}'::jsonb, 32, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXJ-04A', '{"mass":"1.1","output":"400","torque":"1.27","current":"2.5","inertia":"0.486","voltage":"200","max_speed":"7,000","max_current":"9.3","peak_torque":"4.46","rated_speed":"3,000"}'::jsonb, 33, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXJ-06A', '{"mass":"1.6","output":"600","torque":"1.91","current":"4.2","inertia":"0.800","voltage":"200","max_speed":"7,000","max_current":"15.3","peak_torque":"6.69","rated_speed":"3,000"}'::jsonb, 34, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (16, 'SGMXJ-08A', '{"mass":"2.2","output":"750","torque":"2.39","current":"4.4","inertia":"1.59","voltage":"200","max_speed":"7,000","max_current":"16.9","peak_torque":"8.36","rated_speed":"3,000"}'::jsonb, 35, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-TN11', '{"spot":"–","light":"Red LED, 624 nm","method":"Through-beam","object":"Opaque: 7 mm dia. min.","output":"NPN","current":"40","distance":"20 m"}'::jsonb, 0, 'E3FA-T@11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-TP11', '{"spot":"–","light":"Red LED, 624 nm","method":"Through-beam","object":"Opaque: 7 mm dia. min.","output":"PNP","current":"40","distance":"20 m"}'::jsonb, 1, 'E3FA-T@11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-TN12', '{"spot":"–","light":"Infrared LED, 850 nm","method":"Through-beam","object":"Opaque: 7 mm dia. min.","output":"NPN","current":"40","distance":"15 m"}'::jsonb, 2, 'E3FA-T@12');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-TP12', '{"spot":"–","light":"Infrared LED, 850 nm","method":"Through-beam","object":"Opaque: 7 mm dia. min.","output":"PNP","current":"40","distance":"15 m"}'::jsonb, 3, 'E3FA-T@12');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-RN11', '{"spot":"–","light":"Red LED, 624 nm","method":"Retro-reflective (MSR)","object":"Opaque: 75 mm dia. min.","output":"NPN","current":"25","distance":"0.1–4 m (with E39-R1S)"}'::jsonb, 4, 'E3FA-R@11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-RP11', '{"spot":"–","light":"Red LED, 624 nm","method":"Retro-reflective (MSR)","object":"Opaque: 75 mm dia. min.","output":"PNP","current":"25","distance":"0.1–4 m (with E39-R1S)"}'::jsonb, 5, 'E3FA-R@11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-RN12', '{"spot":"–","light":"Red LED, 624 nm","method":"Coaxial retro-reflective (MSR)","object":"Opaque: 75 mm dia. min.","output":"NPN","current":"25","distance":"0–500 mm (with E39-R1S)"}'::jsonb, 6, 'E3FA-R@12');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-RP12', '{"spot":"–","light":"Red LED, 624 nm","method":"Coaxial retro-reflective (MSR)","object":"Opaque: 75 mm dia. min.","output":"PNP","current":"25","distance":"0–500 mm (with E39-R1S)"}'::jsonb, 7, 'E3FA-R@12');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-DN11', '{"spot":"40 × 45","light":"Red LED, 624 nm","method":"Diffuse-reflective","object":"White paper 300 × 300 mm","output":"NPN","current":"25","distance":"100 mm"}'::jsonb, 8, 'E3FA-D@11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-DP11', '{"spot":"40 × 45","light":"Red LED, 624 nm","method":"Diffuse-reflective","object":"White paper 300 × 300 mm","output":"PNP","current":"25","distance":"100 mm"}'::jsonb, 9, 'E3FA-D@11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-DN12', '{"spot":"40 × 50","light":"Red LED, 624 nm","method":"Diffuse-reflective","object":"White paper 300 × 300 mm","output":"NPN","current":"25","distance":"300 mm"}'::jsonb, 10, 'E3FA-D@12');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-DP12', '{"spot":"40 × 50","light":"Red LED, 624 nm","method":"Diffuse-reflective","object":"White paper 300 × 300 mm","output":"PNP","current":"25","distance":"300 mm"}'::jsonb, 11, 'E3FA-D@12');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-DN13', '{"spot":"120 × 150","light":"Red LED, 624 nm","method":"Diffuse-reflective","object":"White paper 300 × 300 mm","output":"NPN","current":"25","distance":"1 m"}'::jsonb, 12, 'E3FA-D@13');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-DP13', '{"spot":"120 × 150","light":"Red LED, 624 nm","method":"Diffuse-reflective","object":"White paper 300 × 300 mm","output":"PNP","current":"25","distance":"1 m"}'::jsonb, 13, 'E3FA-D@13');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-DN14', '{"spot":"40 × 45","light":"Infrared LED, 850 nm","method":"Diffuse-reflective","object":"White paper 300 × 300 mm","output":"NPN","current":"25","distance":"100 mm"}'::jsonb, 14, 'E3FA-D@14');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-DP14', '{"spot":"40 × 45","light":"Infrared LED, 850 nm","method":"Diffuse-reflective","object":"White paper 300 × 300 mm","output":"PNP","current":"25","distance":"100 mm"}'::jsonb, 15, 'E3FA-D@14');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-DN15', '{"spot":"40 × 50","light":"Infrared LED, 850 nm","method":"Diffuse-reflective","object":"White paper 300 × 300 mm","output":"NPN","current":"25","distance":"300 mm"}'::jsonb, 16, 'E3FA-D@15');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-DP15', '{"spot":"40 × 50","light":"Infrared LED, 850 nm","method":"Diffuse-reflective","object":"White paper 300 × 300 mm","output":"PNP","current":"25","distance":"300 mm"}'::jsonb, 17, 'E3FA-D@15');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-DN16', '{"spot":"120 × 150","light":"Infrared LED, 850 nm","method":"Diffuse-reflective","object":"White paper 300 × 300 mm","output":"NPN","current":"25","distance":"1 m"}'::jsonb, 18, 'E3FA-D@16');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-DP16', '{"spot":"120 × 150","light":"Infrared LED, 850 nm","method":"Diffuse-reflective","object":"White paper 300 × 300 mm","output":"PNP","current":"25","distance":"1 m"}'::jsonb, 19, 'E3FA-D@16');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-LN11', '{"spot":"10 × 10","light":"Red LED, 624 nm","method":"BGS (background suppression)","object":"White paper 300 × 300 mm","output":"NPN","current":"25","distance":"100 mm"}'::jsonb, 20, 'E3FA-L@11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-LP11', '{"spot":"10 × 10","light":"Red LED, 624 nm","method":"BGS (background suppression)","object":"White paper 300 × 300 mm","output":"PNP","current":"25","distance":"100 mm"}'::jsonb, 21, 'E3FA-L@11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-LN12', '{"spot":"10 × 15","light":"Red LED, 624 nm","method":"BGS (background suppression)","object":"White paper 300 × 300 mm","output":"NPN","current":"25","distance":"200 mm"}'::jsonb, 22, 'E3FA-L@12');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-LP12', '{"spot":"10 × 15","light":"Red LED, 624 nm","method":"BGS (background suppression)","object":"White paper 300 × 300 mm","output":"PNP","current":"25","distance":"200 mm"}'::jsonb, 23, 'E3FA-L@12');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-VN11', '{"spot":"10 × 10","light":"Red LED, 624 nm","method":"Limited distance reflective","object":"Glass (t = 1.0 mm) 150 × 150 mm","output":"NPN","current":"25","distance":"10–50 mm"}'::jsonb, 24, 'E3FA-V@11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-VP11', '{"spot":"10 × 10","light":"Red LED, 624 nm","method":"Limited distance reflective","object":"Glass (t = 1.0 mm) 150 × 150 mm","output":"PNP","current":"25","distance":"10–50 mm"}'::jsonb, 25, 'E3FA-V@11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-BN11', '{"spot":"–","light":"Red LED, 624 nm","method":"Transparent object (P-opaquing)","object":"Glass (t = 1.0 mm) 150 × 150 mm","output":"NPN","current":"25","distance":"100–500 mm (with E39-RP1)"}'::jsonb, 26, 'E3FA-B@11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-BP11', '{"spot":"–","light":"Red LED, 624 nm","method":"Transparent object (P-opaquing)","object":"Glass (t = 1.0 mm) 150 × 150 mm","output":"PNP","current":"25","distance":"100–500 mm (with E39-RP1)"}'::jsonb, 27, 'E3FA-B@11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-BN12', '{"spot":"–","light":"Red LED, 624 nm","method":"Transparent object (P-opaquing)","object":"Glass (t = 1.0 mm) 150 × 150 mm","output":"NPN","current":"25","distance":"0.1–2 m (with E39-RP1)"}'::jsonb, 28, 'E3FA-B@12');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (18, 'E3FA-BP12', '{"spot":"–","light":"Red LED, 624 nm","method":"Transparent object (P-opaquing)","object":"Glass (t = 1.0 mm) 150 × 150 mm","output":"PNP","current":"25","distance":"0.1–2 m (with E39-RP1)"}'::jsonb, 29, 'E3FA-B@12');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (19, 'E3S-AT11', '{"diag":"No","light":"Red, 700 nm","method":"Through-beam","output":"NPN","distance":"7 m"}'::jsonb, 0, 'E3S-AT11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (19, 'E3S-AT31', '{"diag":"No","light":"Red, 700 nm","method":"Through-beam","output":"PNP","distance":"7 m"}'::jsonb, 1, 'E3S-AT11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (19, 'E3S-AT21', '{"diag":"Yes","light":"Red, 700 nm","method":"Through-beam","output":"NPN","distance":"7 m"}'::jsonb, 2, 'E3S-AT21');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (19, 'E3S-AT41', '{"diag":"Yes","light":"Red, 700 nm","method":"Through-beam","output":"PNP","distance":"7 m"}'::jsonb, 3, 'E3S-AT21');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (19, 'E3S-AR11', '{"diag":"No","light":"Red, 700 nm","method":"Retro-reflective (polarized)","output":"NPN","distance":"0.1–2 m"}'::jsonb, 4, 'E3S-AR11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (19, 'E3S-AR31', '{"diag":"No","light":"Red, 700 nm","method":"Retro-reflective (polarized)","output":"PNP","distance":"0.1–2 m"}'::jsonb, 5, 'E3S-AR11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (19, 'E3S-AR21', '{"diag":"Yes","light":"Red, 700 nm","method":"Retro-reflective (polarized)","output":"NPN","distance":"0.1–2 m"}'::jsonb, 6, 'E3S-AR21');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (19, 'E3S-AR41', '{"diag":"Yes","light":"Red, 700 nm","method":"Retro-reflective (polarized)","output":"PNP","distance":"0.1–2 m"}'::jsonb, 7, 'E3S-AR21');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (19, 'E3S-AD13', '{"diag":"No","light":"Infrared, 880 nm","method":"Diffuse-reflective","output":"NPN","distance":"10 cm"}'::jsonb, 8, 'E3S-AD13');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (19, 'E3S-AD33', '{"diag":"No","light":"Infrared, 880 nm","method":"Diffuse-reflective","output":"PNP","distance":"10 cm"}'::jsonb, 9, 'E3S-AD13');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (19, 'E3S-AD23', '{"diag":"Yes","light":"Infrared, 880 nm","method":"Diffuse-reflective","output":"NPN","distance":"10 cm"}'::jsonb, 10, 'E3S-AD23');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (19, 'E3S-AD43', '{"diag":"Yes","light":"Infrared, 880 nm","method":"Diffuse-reflective","output":"PNP","distance":"10 cm"}'::jsonb, 11, 'E3S-AD23');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (19, 'E3S-AD11', '{"diag":"No","light":"Red, 700 nm","method":"Diffuse-reflective","output":"NPN","distance":"20 cm"}'::jsonb, 12, 'E3S-AD11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (19, 'E3S-AD31', '{"diag":"No","light":"Red, 700 nm","method":"Diffuse-reflective","output":"PNP","distance":"20 cm"}'::jsonb, 13, 'E3S-AD11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (19, 'E3S-AD21', '{"diag":"Yes","light":"Red, 700 nm","method":"Diffuse-reflective","output":"NPN","distance":"20 cm"}'::jsonb, 14, 'E3S-AD21');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (19, 'E3S-AD41', '{"diag":"Yes","light":"Red, 700 nm","method":"Diffuse-reflective","output":"PNP","distance":"20 cm"}'::jsonb, 15, 'E3S-AD21');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (19, 'E3S-AD12', '{"diag":"No","light":"Infrared, 880 nm","method":"Diffuse-reflective","output":"NPN","distance":"70 cm"}'::jsonb, 16, 'E3S-AD12');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (19, 'E3S-AD32', '{"diag":"No","light":"Infrared, 880 nm","method":"Diffuse-reflective","output":"PNP","distance":"70 cm"}'::jsonb, 17, 'E3S-AD12');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (19, 'E3S-AD22', '{"diag":"Yes","light":"Infrared, 880 nm","method":"Diffuse-reflective","output":"NPN","distance":"70 cm"}'::jsonb, 18, 'E3S-AD22');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (19, 'E3S-AD42', '{"diag":"Yes","light":"Infrared, 880 nm","method":"Diffuse-reflective","output":"PNP","distance":"70 cm"}'::jsonb, 19, 'E3S-AD22');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (21, 'E3X-HD11', '{"ip":"IP50","shs":"50","case":"Polycarbonate (PC)","power":"720","units":"16","output":"NPN","supply":"12–24 VDC ±10%","weight":"65","connection":"Pre-wired (2 m)"}'::jsonb, 0, 'E3X-HD11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (21, 'E3X-HD41', '{"ip":"IP50","shs":"55","case":"Polycarbonate (PC)","power":"720","units":"16","output":"PNP","supply":"12–24 VDC ±10%","weight":"65","connection":"Pre-wired (2 m)"}'::jsonb, 1, 'E3X-HD11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (21, 'E3X-HD6', '{"ip":"IP50","shs":"50","case":"Polycarbonate (PC)","power":"720","units":"16","output":"NPN","supply":"12–24 VDC ±10%","weight":"20","connection":"Wire-saving connector"}'::jsonb, 2, 'E3X-HD6');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (21, 'E3X-HD8', '{"ip":"IP50","shs":"55","case":"Polycarbonate (PC)","power":"720","units":"16","output":"PNP","supply":"12–24 VDC ±10%","weight":"20","connection":"Wire-saving connector"}'::jsonb, 3, 'E3X-HD6');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (21, 'E3X-HD14', '{"ip":"IP50","shs":"50","case":"Polycarbonate (PC)","power":"720","units":"16","output":"NPN","supply":"12–24 VDC ±10%","weight":"25","connection":"M8 connector"}'::jsonb, 4, 'E3X-HD14');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (21, 'E3X-HD44', '{"ip":"IP50","shs":"55","case":"Polycarbonate (PC)","power":"720","units":"16","output":"PNP","supply":"12–24 VDC ±10%","weight":"25","connection":"M8 connector"}'::jsonb, 5, 'E3X-HD14');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (21, 'E3X-HD0', '{"ip":"–","shs":"–","case":"Heat-resistant ABS (connector: PBT)","power":"–","units":"16 (E3X-CRT), 30 (E3X-ECT)","output":"–","supply":"Via Sensor Communications Unit","weight":"25","connection":"Connector for Sensor Communications Unit"}'::jsonb, 6, 'E3X-HD0');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA11', '{"shs":"30","temp":"–25–55","type":"Standard","light":"Red 4-element LED, 625 nm","power":"840","inputs":"–","output":"NPN","weight":"75","outputs":"1","connection":"Pre-wired (2 m)"}'::jsonb, 0, 'E3NX-FA11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA41', '{"shs":"30","temp":"–25–55","type":"Standard","light":"Red 4-element LED, 625 nm","power":"840","inputs":"–","output":"PNP","weight":"75","outputs":"1","connection":"Pre-wired (2 m)"}'::jsonb, 1, 'E3NX-FA11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA11-5', '{"shs":"30","temp":"–25–55","type":"Standard","light":"Red 4-element LED, 625 nm","power":"840","inputs":"–","output":"NPN","weight":"75","outputs":"1","connection":"Pre-wired (2 m)"}'::jsonb, 2, 'E3NX-FA11-5');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA6', '{"shs":"30","temp":"–25–55","type":"Standard","light":"Red 4-element LED, 625 nm","power":"840","inputs":"–","output":"NPN","weight":"20","outputs":"1","connection":"Wire-saving connector"}'::jsonb, 3, 'E3NX-FA6');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA8', '{"shs":"30","temp":"–25–55","type":"Standard","light":"Red 4-element LED, 625 nm","power":"840","inputs":"–","output":"PNP","weight":"20","outputs":"1","connection":"Wire-saving connector"}'::jsonb, 4, 'E3NX-FA6');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA21', '{"shs":"32","temp":"–25–55","type":"Advanced","light":"Red 4-element LED, 625 nm","power":"920","inputs":"1","output":"NPN","weight":"75","outputs":"2","connection":"Pre-wired (2 m)"}'::jsonb, 5, 'E3NX-FA21');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA51', '{"shs":"32","temp":"–25–55","type":"Advanced","light":"Red 4-element LED, 625 nm","power":"920","inputs":"1","output":"PNP","weight":"75","outputs":"2","connection":"Pre-wired (2 m)"}'::jsonb, 6, 'E3NX-FA21');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA7', '{"shs":"30","temp":"–25–55","type":"Advanced","light":"Red 4-element LED, 625 nm","power":"920","inputs":"1","output":"NPN","weight":"20","outputs":"1","connection":"Wire-saving connector"}'::jsonb, 7, 'E3NX-FA7');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA9', '{"shs":"30","temp":"–25–55","type":"Advanced","light":"Red 4-element LED, 625 nm","power":"920","inputs":"1","output":"PNP","weight":"20","outputs":"1","connection":"Wire-saving connector"}'::jsonb, 8, 'E3NX-FA7');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA7TW', '{"shs":"32","temp":"–25–55","type":"Advanced","light":"Red 4-element LED, 625 nm","power":"920","inputs":"–","output":"NPN","weight":"20","outputs":"2","connection":"Wire-saving connector"}'::jsonb, 9, 'E3NX-FA7TW');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA9TW', '{"shs":"32","temp":"–25–55","type":"Advanced","light":"Red 4-element LED, 625 nm","power":"920","inputs":"–","output":"PNP","weight":"20","outputs":"2","connection":"Wire-saving connector"}'::jsonb, 10, 'E3NX-FA7TW');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA24', '{"shs":"30","temp":"–25–55","type":"Advanced","light":"Red 4-element LED, 625 nm","power":"920","inputs":"1","output":"NPN","weight":"25","outputs":"1","connection":"M8 connector"}'::jsonb, 11, 'E3NX-FA24');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA54', '{"shs":"30","temp":"–25–55","type":"Advanced","light":"Red 4-element LED, 625 nm","power":"920","inputs":"1","output":"PNP","weight":"25","outputs":"1","connection":"M8 connector"}'::jsonb, 12, 'E3NX-FA24');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA54TW', '{"shs":"32","temp":"–25–55","type":"Advanced","light":"Red 4-element LED, 625 nm","power":"920","inputs":"–","output":"PNP","weight":"25","outputs":"2","connection":"M8 connector"}'::jsonb, 13, 'E3NX-FA54TW');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA51-IL3', '{"shs":"50","temp":"–25–55","type":"IO-Link","light":"Red 4-element LED, 625 nm","power":"780","inputs":"1","output":"PNP","weight":"75","outputs":"2","connection":"Pre-wired (2 m)"}'::jsonb, 14, 'E3NX-FA51-IL3');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA54-IL3', '{"shs":"50","temp":"–25–55","type":"IO-Link","light":"Red 4-element LED, 625 nm","power":"780","inputs":"1","output":"PNP","weight":"25","outputs":"2","connection":"M8 connector"}'::jsonb, 15, 'E3NX-FA54-IL3');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FAH11', '{"shs":"30","temp":"–25–55","type":"Infrared","light":"Infrared LED, 870 nm","power":"1,080","inputs":"–","output":"NPN","weight":"75","outputs":"1","connection":"Pre-wired (2 m)"}'::jsonb, 16, 'E3NX-FAH11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FAH41', '{"shs":"30","temp":"–25–55","type":"Infrared","light":"Infrared LED, 870 nm","power":"1,080","inputs":"–","output":"PNP","weight":"75","outputs":"1","connection":"Pre-wired (2 m)"}'::jsonb, 17, 'E3NX-FAH11');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FAH6', '{"shs":"30","temp":"–25–55","type":"Infrared","light":"Infrared LED, 870 nm","power":"1,080","inputs":"–","output":"NPN","weight":"20","outputs":"1","connection":"Wire-saving connector"}'::jsonb, 18, 'E3NX-FAH6');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FAH8', '{"shs":"30","temp":"–25–55","type":"Infrared","light":"Infrared LED, 870 nm","power":"1,080","inputs":"–","output":"PNP","weight":"20","outputs":"1","connection":"Wire-saving connector"}'::jsonb, 19, 'E3NX-FAH6');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA11AN', '{"shs":"80","temp":"–25–55","type":"Analog output","light":"Red 4-element LED, 625 nm","power":"960","inputs":"–","output":"NPN","weight":"75","outputs":"2","connection":"Pre-wired (2 m)"}'::jsonb, 20, 'E3NX-FA11AN');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA41AN', '{"shs":"80","temp":"–25–55","type":"Analog output","light":"Red 4-element LED, 625 nm","power":"960","inputs":"–","output":"PNP","weight":"75","outputs":"2","connection":"Pre-wired (2 m)"}'::jsonb, 21, 'E3NX-FA11AN');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA10', '{"shs":"32","temp":"0–55","type":"Sensor Communications Unit","light":"Red 4-element LED, 625 nm","power":"920","inputs":"–","output":"NPN","weight":"45","outputs":"1","connection":"Pre-wired (2 m) + connector for Sensor Communications Unit"}'::jsonb, 22, 'E3NX-FA10');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA40', '{"shs":"32","temp":"0–55","type":"Sensor Communications Unit","light":"Red 4-element LED, 625 nm","power":"920","inputs":"–","output":"PNP","weight":"45","outputs":"1","connection":"Pre-wired (2 m) + connector for Sensor Communications Unit"}'::jsonb, 23, 'E3NX-FA10');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FA0', '{"shs":"32","temp":"0–55","type":"Sensor Communications Unit","light":"Red 4-element LED, 625 nm","power":"920","inputs":"–","output":"–","weight":"25","outputs":"–","connection":"Connector for Sensor Communications Unit"}'::jsonb, 24, 'E3NX-FA0');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (22, 'E3NX-FAH0', '{"shs":"–","temp":"0–55","type":"Sensor Communications Unit","light":"Infrared LED, 870 nm","power":"1,080","inputs":"–","output":"–","weight":"25","outputs":"–","connection":"Connector for Sensor Communications Unit"}'::jsonb, 25, 'E3NX-FAH0');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (25, 'E2B-S08□S01', '{"sn":"1.5","case":"Stainless steel","freq":"2,000","size":"M8","w_cl":"20","w_cs":"20","w_wl":"65","w_ws":"65","shock":"500","shield":"Shielded","setting":"0–1.2","connector":"M8 3-pin","dist_type":"Single","std_object":"8 × 8 × 1"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (25, 'E2B-S08□N02', '{"sn":"2","case":"Stainless steel","freq":"1,000","size":"M8","w_cl":"20","w_cs":"20","w_wl":"65","w_ws":"65","shock":"500","shield":"Unshielded","setting":"0–1.6","connector":"M8 3-pin","dist_type":"Single","std_object":"8 × 8 × 1"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (25, 'E2B-S08□S02', '{"sn":"2","case":"Stainless steel","freq":"1,500","size":"M8","w_cl":"20","w_cs":"20","w_wl":"65","w_ws":"65","shock":"500","shield":"Shielded","setting":"0–1.6","connector":"M8 3-pin","dist_type":"Double","std_object":"8 × 8 × 1"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (25, 'E2B-S08□N04', '{"sn":"4","case":"Stainless steel","freq":"1,000","size":"M8","w_cl":"20","w_cs":"20","w_wl":"65","w_ws":"65","shock":"500","shield":"Unshielded","setting":"0–3.2","connector":"M8 3-pin","dist_type":"Double","std_object":"12 × 12 × 1"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (25, 'E2B-M12□S02', '{"sn":"2","case":"Brass, nickel-plated","freq":"1,500","size":"M12","w_cl":"40","w_cs":"35","w_wl":"80","w_ws":"75","shock":"1,000","shield":"Shielded","setting":"0–1.6","connector":"M12 4-pin","dist_type":"Single","std_object":"12 × 12 × 1"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (25, 'E2B-M12□N05', '{"sn":"5","case":"Brass, nickel-plated","freq":"800","size":"M12","w_cl":"40","w_cs":"35","w_wl":"80","w_ws":"75","shock":"1,000","shield":"Unshielded","setting":"0–4","connector":"M12 4-pin","dist_type":"Single","std_object":"15 × 15 × 1"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (25, 'E2B-M12□S04', '{"sn":"4","case":"Brass, nickel-plated","freq":"1,000","size":"M12","w_cl":"40","w_cs":"35","w_wl":"80","w_ws":"75","shock":"1,000","shield":"Shielded","setting":"0–3.2","connector":"M12 4-pin","dist_type":"Double","std_object":"12 × 12 × 1"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (25, 'E2B-M12□N08', '{"sn":"8","case":"Brass, nickel-plated","freq":"800","size":"M12","w_cl":"40","w_cs":"35","w_wl":"80","w_ws":"75","shock":"1,000","shield":"Unshielded","setting":"0–6.4","connector":"M12 4-pin","dist_type":"Double","std_object":"24 × 24 × 1"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (25, 'E2B-M18□S05', '{"sn":"5","case":"Brass, nickel-plated","freq":"600","size":"M18","w_cl":"80","w_cs":"60","w_wl":"110","w_ws":"95","shock":"1,000","shield":"Shielded","setting":"0–4","connector":"M12 4-pin","dist_type":"Single","std_object":"18 × 18 × 1"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (25, 'E2B-M18□N10', '{"sn":"10","case":"Brass, nickel-plated","freq":"400","size":"M18","w_cl":"80","w_cs":"60","w_wl":"110","w_ws":"95","shock":"1,000","shield":"Unshielded","setting":"0–8","connector":"M12 4-pin","dist_type":"Single","std_object":"30 × 30 × 1"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (25, 'E2B-M18□S08', '{"sn":"8","case":"Brass, nickel-plated","freq":"500","size":"M18","w_cl":"80","w_cs":"60","w_wl":"110","w_ws":"95","shock":"1,000","shield":"Shielded","setting":"0–6.4","connector":"M12 4-pin","dist_type":"Double","std_object":"24 × 24 × 1"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (25, 'E2B-M18□N16', '{"sn":"16","case":"Brass, nickel-plated","freq":"400","size":"M18","w_cl":"80","w_cs":"60","w_wl":"110","w_ws":"95","shock":"1,000","shield":"Unshielded","setting":"0–12.8","connector":"M12 4-pin","dist_type":"Double","std_object":"48 × 48 × 1"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (25, 'E2B-M30□S10', '{"sn":"10","case":"Brass, nickel-plated","freq":"400","size":"M30","w_cl":"160","w_cs":"140","w_wl":"210","w_ws":"160","shock":"1,000","shield":"Shielded","setting":"0–8","connector":"M12 4-pin","dist_type":"Single","std_object":"30 × 30 × 1"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (25, 'E2B-M30□N20', '{"sn":"20","case":"Brass, nickel-plated","freq":"100","size":"M30","w_cl":"160","w_cs":"140","w_wl":"210","w_ws":"160","shock":"1,000","shield":"Unshielded","setting":"0–16","connector":"M12 4-pin","dist_type":"Single","std_object":"60 × 60 × 1"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (25, 'E2B-M30□S15', '{"sn":"15","case":"Brass, nickel-plated","freq":"250","size":"M30","w_cl":"160","w_cs":"140","w_wl":"210","w_ws":"160","shock":"1,000","shield":"Shielded","setting":"0–11.25","connector":"M12 4-pin","dist_type":"Double","std_object":"45 × 45 × 1"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (25, 'E2B-M30□N30', '{"sn":"30","case":"Brass, nickel-plated","freq":"100","size":"M30","w_cl":"160","w_cs":"140","w_wl":"210","w_ws":"160","shock":"1,000","shield":"Unshielded","setting":"0–22.5","connector":"M12 4-pin","dist_type":"Double","std_object":"90 × 90 × 1"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-T61', '{"light":"Infrared LED (870 nm)","adjust":"One-turn adjuster","method":"Through-beam","output":"NPN","current":"40","distance":"15,000","response":"1"}'::jsonb, 0, 'E3ZM-T61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-T81', '{"light":"Infrared LED (870 nm)","adjust":"One-turn adjuster","method":"Through-beam","output":"PNP","current":"40","distance":"15,000","response":"1"}'::jsonb, 1, 'E3ZM-T61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-T63', '{"light":"Infrared LED (870 nm)","adjust":"One-turn adjuster","method":"Through-beam (built-in slits)","output":"NPN","current":"40","distance":"800","response":"1"}'::jsonb, 2, 'E3ZM-T63');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-T83', '{"light":"Infrared LED (870 nm)","adjust":"One-turn adjuster","method":"Through-beam (built-in slits)","output":"PNP","current":"40","distance":"800","response":"1"}'::jsonb, 3, 'E3ZM-T63');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-R61', '{"light":"Red LED (660 nm)","adjust":"One-turn adjuster","method":"Retro-reflective with MSR","output":"NPN","current":"25","distance":"4,000","response":"1"}'::jsonb, 4, 'E3ZM-R61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-R81', '{"light":"Red LED (660 nm)","adjust":"One-turn adjuster","method":"Retro-reflective with MSR","output":"PNP","current":"25","distance":"4,000","response":"1"}'::jsonb, 5, 'E3ZM-R61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-D62', '{"light":"Infrared LED (860 nm)","adjust":"One-turn adjuster","method":"Diffuse-reflective","output":"NPN","current":"25","distance":"1,000","response":"1"}'::jsonb, 6, 'E3ZM-D62');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-D82', '{"light":"Infrared LED (860 nm)","adjust":"One-turn adjuster","method":"Diffuse-reflective","output":"PNP","current":"25","distance":"1,000","response":"1"}'::jsonb, 7, 'E3ZM-D62');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-LS61H', '{"light":"Red LED (650 nm)","adjust":"–","method":"BGS reflective","output":"NPN","current":"25","distance":"10–100","response":"1"}'::jsonb, 8, 'E3ZM-LS61H');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-LS81H', '{"light":"Red LED (650 nm)","adjust":"–","method":"BGS reflective","output":"PNP","current":"25","distance":"10–100","response":"1"}'::jsonb, 9, 'E3ZM-LS61H');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-LS62H', '{"light":"Red LED (660 nm)","adjust":"–","method":"BGS reflective","output":"NPN","current":"25","distance":"10–150","response":"1"}'::jsonb, 10, 'E3ZM-LS62H');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-LS82H', '{"light":"Red LED (660 nm)","adjust":"–","method":"BGS reflective","output":"PNP","current":"25","distance":"10–150","response":"1"}'::jsonb, 11, 'E3ZM-LS62H');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-LS64H', '{"light":"Red LED (660 nm)","adjust":"–","method":"BGS reflective","output":"NPN","current":"25","distance":"10–200","response":"1"}'::jsonb, 12, 'E3ZM-LS64H');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-LS84H', '{"light":"Red LED (660 nm)","adjust":"–","method":"BGS reflective","output":"PNP","current":"25","distance":"10–200","response":"1"}'::jsonb, 13, 'E3ZM-LS64H');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-CT61', '{"light":"Infrared LED (870 nm)","adjust":"One-turn adjuster","method":"Through-beam (oil-resistant)","output":"NPN","current":"40","distance":"15,000","response":"1"}'::jsonb, 14, 'E3ZM-CT61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-CT81', '{"light":"Infrared LED (870 nm)","adjust":"One-turn adjuster","method":"Through-beam (oil-resistant)","output":"PNP","current":"40","distance":"15,000","response":"1"}'::jsonb, 15, 'E3ZM-CT61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-CT62B', '{"light":"Orange LED (615 nm)","adjust":"One-turn adjuster","method":"Through-beam (oil-resistant)","output":"NPN","current":"40","distance":"20,000","response":"2"}'::jsonb, 16, 'E3ZM-CT62B');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-CT82B', '{"light":"Orange LED (615 nm)","adjust":"One-turn adjuster","method":"Through-beam (oil-resistant)","output":"PNP","current":"40","distance":"20,000","response":"2"}'::jsonb, 17, 'E3ZM-CT62B');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-CR61', '{"light":"Red LED (660 nm)","adjust":"One-turn adjuster","method":"Retro-reflective with MSR (oil-resistant)","output":"NPN","current":"25","distance":"4,000","response":"1"}'::jsonb, 18, 'E3ZM-CR61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-CR81', '{"light":"Red LED (660 nm)","adjust":"One-turn adjuster","method":"Retro-reflective with MSR (oil-resistant)","output":"PNP","current":"25","distance":"4,000","response":"1"}'::jsonb, 19, 'E3ZM-CR61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-CD62', '{"light":"Infrared LED (870 nm)","adjust":"One-turn adjuster","method":"Diffuse-reflective (oil-resistant)","output":"NPN","current":"25","distance":"1,000","response":"1"}'::jsonb, 20, 'E3ZM-CD62');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-CD82', '{"light":"Infrared LED (870 nm)","adjust":"One-turn adjuster","method":"Diffuse-reflective (oil-resistant)","output":"PNP","current":"25","distance":"1,000","response":"1"}'::jsonb, 21, 'E3ZM-CD62');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-CL61H', '{"light":"Red LED (650 nm)","adjust":"–","method":"BGS reflective (oil-resistant)","output":"NPN","current":"25","distance":"10–100","response":"1"}'::jsonb, 22, 'E3ZM-CL61H');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-CL81H', '{"light":"Red LED (650 nm)","adjust":"–","method":"BGS reflective (oil-resistant)","output":"PNP","current":"25","distance":"10–100","response":"1"}'::jsonb, 23, 'E3ZM-CL61H');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-CL62H', '{"light":"Red LED (660 nm)","adjust":"–","method":"BGS reflective (oil-resistant)","output":"NPN","current":"25","distance":"10–150","response":"1"}'::jsonb, 24, 'E3ZM-CL62H');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-CL82H', '{"light":"Red LED (660 nm)","adjust":"–","method":"BGS reflective (oil-resistant)","output":"PNP","current":"25","distance":"10–150","response":"1"}'::jsonb, 25, 'E3ZM-CL62H');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-CL64H', '{"light":"Red LED (660 nm)","adjust":"–","method":"BGS reflective (oil-resistant)","output":"NPN","current":"25","distance":"10–200","response":"1"}'::jsonb, 26, 'E3ZM-CL64H');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-CL84H', '{"light":"Red LED (660 nm)","adjust":"–","method":"BGS reflective (oil-resistant)","output":"PNP","current":"25","distance":"10–200","response":"1"}'::jsonb, 27, 'E3ZM-CL64H');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-B61', '{"light":"Red LED (650 nm)","adjust":"Teaching","method":"Retro-reflective for PET bottles (P-opaquing, MSR)","output":"NPN","current":"15","distance":"100–500","response":"1"}'::jsonb, 28, 'E3ZM-B61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-B81', '{"light":"Red LED (650 nm)","adjust":"Teaching","method":"Retro-reflective for PET bottles (P-opaquing, MSR)","output":"PNP","current":"15","distance":"100–500","response":"1"}'::jsonb, 29, 'E3ZM-B61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-B61T', '{"light":"Red LED (650 nm)","adjust":"One-turn adjuster","method":"Retro-reflective for PET bottles (P-opaquing, MSR)","output":"NPN","current":"25","distance":"100–500","response":"1"}'::jsonb, 30, 'E3ZM-B61T');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-B81T', '{"light":"Red LED (650 nm)","adjust":"One-turn adjuster","method":"Retro-reflective for PET bottles (P-opaquing, MSR)","output":"PNP","current":"25","distance":"100–500","response":"1"}'::jsonb, 31, 'E3ZM-B61T');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-V61', '{"light":"White LED (450 to 700 nm)","adjust":"Teaching","method":"Mark sensor (diffuse-reflective)","output":"NPN","current":"25","distance":"12±2","response":"0.05"}'::jsonb, 32, 'E3ZM-V61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (26, 'E3ZM-V81', '{"light":"White LED (450 to 700 nm)","adjust":"Teaching","method":"Mark sensor (diffuse-reflective)","output":"PNP","current":"25","distance":"12±2","response":"0.05"}'::jsonb, 33, 'E3ZM-V61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (27, 'E3ZR-CT61L', '{"mode":"Light-ON","light":"Red LED (624 nm)","method":"Through-beam","output":"NPN","current":"35","distance":"30,000"}'::jsonb, 0, 'E3ZR-CT61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (27, 'E3ZR-CT61D', '{"mode":"Dark-ON","light":"Red LED (624 nm)","method":"Through-beam","output":"NPN","current":"35","distance":"30,000"}'::jsonb, 1, 'E3ZR-CT61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (27, 'E3ZR-CT81L', '{"mode":"Light-ON","light":"Red LED (624 nm)","method":"Through-beam","output":"PNP","current":"35","distance":"30,000"}'::jsonb, 2, 'E3ZR-CT81');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (27, 'E3ZR-CT81D', '{"mode":"Dark-ON","light":"Red LED (624 nm)","method":"Through-beam","output":"PNP","current":"35","distance":"30,000"}'::jsonb, 3, 'E3ZR-CT81');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (27, 'E3ZR-CR61L', '{"mode":"Light-ON","light":"Red LED (660 nm)","method":"Retro-reflective with MSR","output":"NPN","current":"30","distance":"2,500"}'::jsonb, 4, 'E3ZR-CR61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (27, 'E3ZR-CR61D', '{"mode":"Dark-ON","light":"Red LED (660 nm)","method":"Retro-reflective with MSR","output":"NPN","current":"30","distance":"2,500"}'::jsonb, 5, 'E3ZR-CR61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (27, 'E3ZR-CR81L', '{"mode":"Light-ON","light":"Red LED (660 nm)","method":"Retro-reflective with MSR","output":"PNP","current":"30","distance":"2,500"}'::jsonb, 6, 'E3ZR-CR81');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (27, 'E3ZR-CR81D', '{"mode":"Dark-ON","light":"Red LED (660 nm)","method":"Retro-reflective with MSR","output":"PNP","current":"30","distance":"2,500"}'::jsonb, 7, 'E3ZR-CR81');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (27, 'E3ZR-CD61L', '{"mode":"Light-ON","light":"Red LED (624 nm)","method":"Diffuse-reflective","output":"NPN","current":"30","distance":"500"}'::jsonb, 8, 'E3ZR-CD61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (27, 'E3ZR-CD61D', '{"mode":"Dark-ON","light":"Red LED (624 nm)","method":"Diffuse-reflective","output":"NPN","current":"30","distance":"500"}'::jsonb, 9, 'E3ZR-CD61');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (27, 'E3ZR-CD81L', '{"mode":"Light-ON","light":"Red LED (624 nm)","method":"Diffuse-reflective","output":"PNP","current":"30","distance":"500"}'::jsonb, 10, 'E3ZR-CD81');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (27, 'E3ZR-CD81D', '{"mode":"Dark-ON","light":"Red LED (624 nm)","method":"Diffuse-reflective","output":"PNP","current":"30","distance":"500"}'::jsonb, 11, 'E3ZR-CD81');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (29, 'E2K-C25ME1', '{"ip":"IP66","sn":"25","adj":"3–25","cur":"10 (12 VDC), 16 (24 VDC)","ind":"Detection indicator (red)","out":"DC 3-wire, NPN","sup":"12–24 VDC (10–30 VDC)","case":"Heat-resistant ABS","diel":"1,000","freq":"70","kind":"Standard","leak":"–","load":"200 max.","mode":"NO","resid":"2 max. (200 mA, 2 m cable)","weight":"200"}'::jsonb, 0, 'E2K-C25ME');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (29, 'E2K-C25ME2', '{"ip":"IP66","sn":"25","adj":"3–25","cur":"10 (12 VDC), 16 (24 VDC)","ind":"Detection indicator (red)","out":"DC 3-wire, NPN","sup":"12–24 VDC (10–30 VDC)","case":"Heat-resistant ABS","diel":"1,000","freq":"70","kind":"Standard","leak":"–","load":"200 max.","mode":"NC","resid":"2 max. (200 mA, 2 m cable)","weight":"200"}'::jsonb, 1, 'E2K-C25ME');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (29, 'E2K-C25MF1', '{"ip":"IP66","sn":"25","adj":"3–25","cur":"10 (12 VDC), 16 (24 VDC)","ind":"Detection indicator (red)","out":"DC 3-wire, PNP","sup":"12–24 VDC (10–30 VDC)","case":"Heat-resistant ABS","diel":"1,000","freq":"70","kind":"Standard","leak":"–","load":"200 max.","mode":"NO","resid":"2 max. (200 mA, 2 m cable)","weight":"200"}'::jsonb, 2, 'E2K-C25MF');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (29, 'E2K-C25MF2', '{"ip":"IP66","sn":"25","adj":"3–25","cur":"10 (12 VDC), 16 (24 VDC)","ind":"Detection indicator (red)","out":"DC 3-wire, PNP","sup":"12–24 VDC (10–30 VDC)","case":"Heat-resistant ABS","diel":"1,000","freq":"70","kind":"Standard","leak":"–","load":"200 max.","mode":"NC","resid":"2 max. (200 mA, 2 m cable)","weight":"200"}'::jsonb, 3, 'E2K-C25MF');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (29, 'E2K-C25MY1', '{"ip":"IP66","sn":"25","adj":"3–25","cur":"–","ind":"Operation indicator (red)","out":"AC 2-wire","sup":"100–220 VAC (90–250 VAC), 50/60 Hz","case":"Heat-resistant ABS","diel":"1,500","freq":"10","kind":"Standard","leak":"1 (100 VAC), 2 (200 VAC)","load":"5–200","mode":"NO","resid":"See engineering data","weight":"200"}'::jsonb, 4, 'E2K-C25MY');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (29, 'E2K-C25MY2', '{"ip":"IP66","sn":"25","adj":"3–25","cur":"–","ind":"Operation indicator (red)","out":"AC 2-wire","sup":"100–220 VAC (90–250 VAC), 50/60 Hz","case":"Heat-resistant ABS","diel":"1,500","freq":"10","kind":"Standard","leak":"1 (100 VAC), 2 (200 VAC)","load":"5–200","mode":"NC","resid":"See engineering data","weight":"200"}'::jsonb, 5, 'E2K-C25MY');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (29, 'E2K-C20MC1', '{"ip":"IP65","sn":"20","adj":"3–20","cur":"13 (24 VDC)","ind":"Operation indicator (yellow)","out":"DC 3-wire, NPN","sup":"12–24 VDC (10–30 VDC)","case":"PBT","diel":"1,000","freq":"40","kind":"Noise-resistant","leak":"–","load":"250 max.","mode":"NO","resid":"2.5 max. (250 mA, 2 m cable)","weight":"240"}'::jsonb, 6, 'E2K-C20MC');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (29, 'E2K-C20MC2', '{"ip":"IP65","sn":"20","adj":"3–20","cur":"13 (24 VDC)","ind":"Operation indicator (yellow)","out":"DC 3-wire, NPN","sup":"12–24 VDC (10–30 VDC)","case":"PBT","diel":"1,000","freq":"40","kind":"Noise-resistant","leak":"–","load":"250 max.","mode":"NC","resid":"2.5 max. (250 mA, 2 m cable)","weight":"240"}'::jsonb, 7, 'E2K-C20MC');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (29, 'E2K-C20MT1', '{"ip":"IP65","sn":"20","adj":"3–20","cur":"–","ind":"Operation indicator (yellow)","out":"AC/DC 2-wire","sup":"24–240 VAC (20–250 VAC) 50/60 Hz or 24–240 VDC (20–250 VDC)","case":"PBT","diel":"1,500","freq":"25 (AC), 40 (DC)","kind":"Noise-resistant","leak":"1.5 (24 VDC), 1.7 (110 VAC), 2.5 (250 VAC)","load":"5–200","mode":"NO","resid":"10 max. (AC), 8 max. (DC)","weight":"240"}'::jsonb, 8, 'E2K-C20MT');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (29, 'E2K-C20MT2', '{"ip":"IP65","sn":"20","adj":"3–20","cur":"–","ind":"Operation indicator (yellow)","out":"AC/DC 2-wire","sup":"24–240 VAC (20–250 VAC) 50/60 Hz or 24–240 VDC (20–250 VDC)","case":"PBT","diel":"1,500","freq":"25 (AC), 40 (DC)","kind":"Noise-resistant","leak":"1.5 (24 VDC), 1.7 (110 VAC), 2.5 (250 VAC)","load":"5–200","mode":"NC","resid":"10 max. (AC), 8 max. (DC)","weight":"240"}'::jsonb, 9, 'E2K-C20MT');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (31, 'V640-HAM11-V4', '{"head":"V640-HS61","current":"150"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (31, 'V640-HAM11-L-V2', '{"head":"V640-HS62","current":"400"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (32, 'V680-HS51', '{"vib":"10–2,000 Hz, 1.5 mm double amplitude, 150 m/s², 10 sweeps in X, Y, Z, 15 min each","size":"M12 × 35","t_op":"-10 to 60","t_st":"-25 to 75","cable":"Standard cable, non-waterproof connector","shape":"Cylindrical","shock":"1,000","length":"2","weight":"55 (with 2 m cable)","material":"ABS, brass, epoxy resin filling"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (32, 'V680-HS52', '{"vib":"10–500 Hz, 1.5 mm double amplitude, 100 m/s², 10 sweeps in X, Y, Z, 8 min each","size":"M22 × 65","t_op":"-10 to 60","t_st":"-25 to 75","cable":"-W: standard cable, waterproof connector; -R: flexible cable, non-waterproof connector","shape":"Cylindrical","shock":"500","length":"2 or 12.5","weight":"850 (with 12.5 m cable)","material":"ABS, brass, epoxy resin filling"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (32, 'V680-HS63', '{"vib":"10–500 Hz, 1.5 mm double amplitude, 100 m/s², 10 sweeps in X, Y, Z, 11 min each","size":"40 × 53 × 23","t_op":"-10 to 60","t_st":"-25 to 75","cable":"-W: standard cable, waterproof connector; -R: flexible cable, non-waterproof connector","shape":"Square","shock":"500","length":"2 or 12.5","weight":"850 (with 12.5 m cable)","material":"ABS, epoxy resin filling"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (32, 'V680-HS65', '{"vib":"10–500 Hz, 1.5 mm double amplitude, 100 m/s², 10 sweeps in X, Y, Z, 11 min each","size":"100 × 100 × 30","t_op":"-25 to 70","t_st":"-40 to 85","cable":"-W: standard cable, waterproof connector; -R: flexible cable, non-waterproof connector","shape":"Square","shock":"500","length":"2 or 12.5","weight":"1,100 (with 12.5 m cable)","material":"ABS, epoxy resin filling"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (33, 'V680S-HMD63-EIP', '{"mass":"240","size":"50 × 50 × 30","cable":"Attached 0.5 m cable with two M12 connectors (not removable)","network":"EtherNet/IP","mounting":"Two M4 screws"}'::jsonb, 0, 'V680S-HMD63');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (33, 'V680S-HMD63-PNT', '{"mass":"240","size":"50 × 50 × 30","cable":"Attached 0.5 m cable with two M12 connectors (not removable)","network":"PROFINET","mounting":"Two M4 screws"}'::jsonb, 1, 'V680S-HMD63');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (33, 'V680S-HMD63-ETN', '{"mass":"120","size":"50 × 50 × 30","cable":"Special connector (V680S-A4@/A5@ cables)","network":"Modbus TCP","mounting":"Two M4 screws"}'::jsonb, 2, 'V680S-HMD63');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (33, 'V680S-HMD64-EIP', '{"mass":"390","size":"75 × 75 × 40","cable":"Attached 0.5 m cable with two M12 connectors (not removable)","network":"EtherNet/IP","mounting":"Four M4 screws"}'::jsonb, 3, 'V680S-HMD64');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (33, 'V680S-HMD64-PNT', '{"mass":"390","size":"75 × 75 × 40","cable":"Attached 0.5 m cable with two M12 connectors (not removable)","network":"PROFINET","mounting":"Four M4 screws"}'::jsonb, 4, 'V680S-HMD64');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (33, 'V680S-HMD64-ETN', '{"mass":"270","size":"75 × 75 × 40","cable":"Special connector (V680S-A4@/A5@ cables)","network":"Modbus TCP","mounting":"Four M4 screws"}'::jsonb, 5, 'V680S-HMD64');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (33, 'V680S-HMD66-EIP', '{"mass":"760","size":"120 × 120 × 40","cable":"Attached 0.5 m cable with two M12 connectors (not removable)","network":"EtherNet/IP","mounting":"Four M4 screws"}'::jsonb, 6, 'V680S-HMD66');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (33, 'V680S-HMD66-PNT', '{"mass":"760","size":"120 × 120 × 40","cable":"Attached 0.5 m cable with two M12 connectors (not removable)","network":"PROFINET","mounting":"Four M4 screws"}'::jsonb, 7, 'V680S-HMD66');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (33, 'V680S-HMD66-ETN', '{"mass":"640","size":"120 × 120 × 40","cable":"Special connector (V680S-A4@/A5@ cables)","network":"Modbus TCP","mounting":"Four M4 screws"}'::jsonb, 8, 'V680S-HMD66');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-JP', '{"freq":"916.8 / 918.0 / 919.2","host":"Modbus/TCP base","power":"4 W e.i.r.p.","speed":"20","method":"License station","channels":"3","interval":"200","countries":"Japan"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-EIP-JP', '{"freq":"916.8 / 918.0 / 919.2","host":"EtherNet/IP","power":"4 W e.i.r.p.","speed":"20","method":"License station","channels":"3","interval":"200","countries":"Japan"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-JP-S', '{"freq":"916.8 / 918.0 / 919.2","host":"Slave (via master reader/writer)","power":"4 W e.i.r.p.","speed":"20","method":"License station","channels":"3","interval":"200","countries":"Japan"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-KR', '{"freq":"917.3 / 917.9 / 918.5 / 919.1 / 919.7 / 920.3","host":"Modbus/TCP base","power":"4 W e.i.r.p.","speed":"31.25","method":"FHSS","channels":"6","interval":"200","countries":"Korea"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-EIP-KR', '{"freq":"917.3 / 917.9 / 918.5 / 919.1 / 919.7 / 920.3","host":"EtherNet/IP","power":"4 W e.i.r.p.","speed":"31.25","method":"FHSS","channels":"6","interval":"200","countries":"Korea"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-KR-S', '{"freq":"917.3 / 917.9 / 918.5 / 919.1 / 919.7 / 920.3","host":"Slave (via master reader/writer)","power":"4 W e.i.r.p.","speed":"31.25","method":"FHSS","channels":"6","interval":"200","countries":"Korea"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-CN', '{"freq":"920.625–924.375","host":"Modbus/TCP base","power":"2 W e.r.p.","speed":"20","method":"FHSS","channels":"16","interval":"250","countries":"China"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-EIP-CN', '{"freq":"920.625–924.375","host":"EtherNet/IP","power":"2 W e.r.p.","speed":"20","method":"FHSS","channels":"16","interval":"250","countries":"China"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-CN-S', '{"freq":"920.625–924.375","host":"Slave (via master reader/writer)","power":"2 W e.r.p.","speed":"20","method":"FHSS","channels":"16","interval":"250","countries":"China"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-TW', '{"freq":"922.75–927.25","host":"Modbus/TCP base","power":"4 W e.i.r.p. (indoor use only)","speed":"31.25","method":"FHSS","channels":"10","interval":"500","countries":"Taiwan"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-EIP-TW', '{"freq":"922.75–927.25","host":"EtherNet/IP","power":"4 W e.i.r.p. (indoor use only)","speed":"31.25","method":"FHSS","channels":"10","interval":"500","countries":"Taiwan"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-TW-S', '{"freq":"922.75–927.25","host":"Slave (via master reader/writer)","power":"4 W e.i.r.p. (indoor use only)","speed":"31.25","method":"FHSS","channels":"10","interval":"500","countries":"Taiwan"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-IN', '{"freq":"865.7 / 866.3 / 866.9","host":"Modbus/TCP base","power":"2 W e.r.p.","speed":"31.25","method":"FHSS","channels":"3","interval":"200","countries":"India"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-EIP-IN', '{"freq":"865.7 / 866.3 / 866.9","host":"EtherNet/IP","power":"2 W e.r.p.","speed":"31.25","method":"FHSS","channels":"3","interval":"200","countries":"India"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-IN-S', '{"freq":"865.7 / 866.3 / 866.9","host":"Slave (via master reader/writer)","power":"2 W e.r.p.","speed":"31.25","method":"FHSS","channels":"3","interval":"200","countries":"India"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-ID', '{"freq":"923.25 / 923.75 / 924.25 / 924.75","host":"Modbus/TCP base","power":"2 W e.r.p.","speed":"31.25","method":"FHSS","channels":"4","interval":"500","countries":"Indonesia"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-EIP-ID', '{"freq":"923.25 / 923.75 / 924.25 / 924.75","host":"EtherNet/IP","power":"2 W e.r.p.","speed":"31.25","method":"FHSS","channels":"4","interval":"500","countries":"Indonesia"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-ID-S', '{"freq":"923.25 / 923.75 / 924.25 / 924.75","host":"Slave (via master reader/writer)","power":"2 W e.r.p.","speed":"31.25","method":"FHSS","channels":"4","interval":"500","countries":"Indonesia"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-MY', '{"freq":"919.25–922.75","host":"Modbus/TCP base","power":"2 W e.r.p.","speed":"31.25","method":"FHSS","channels":"8","interval":"500","countries":"Malaysia"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-EIP-MY', '{"freq":"919.25–922.75","host":"EtherNet/IP","power":"2 W e.r.p.","speed":"31.25","method":"FHSS","channels":"8","interval":"500","countries":"Malaysia"}'::jsonb, 19, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-MY-S', '{"freq":"919.25–922.75","host":"Slave (via master reader/writer)","power":"2 W e.r.p.","speed":"31.25","method":"FHSS","channels":"8","interval":"500","countries":"Malaysia"}'::jsonb, 20, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-SG', '{"freq":"920.75–924.25","host":"Modbus/TCP base","power":"2 W e.r.p.","speed":"31.25","method":"FHSS","channels":"8","interval":"500","countries":"Singapore and Thailand"}'::jsonb, 21, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-SG-S', '{"freq":"920.75–924.25","host":"Slave (via master reader/writer)","power":"2 W e.r.p.","speed":"31.25","method":"FHSS","channels":"8","interval":"500","countries":"Singapore and Thailand"}'::jsonb, 22, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-EU', '{"freq":"865.7 / 866.3 / 866.9 / 867.5","host":"Modbus/TCP base","power":"2 W e.r.p.","speed":"31.25","method":"FHSS","channels":"4","interval":"200","countries":"Under RE directive (EU)"}'::jsonb, 23, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-EIP-EU', '{"freq":"865.7 / 866.3 / 866.9 / 867.5","host":"EtherNet/IP","power":"2 W e.r.p.","speed":"31.25","method":"FHSS","channels":"4","interval":"200","countries":"Under RE directive (EU)"}'::jsonb, 24, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-EU-S', '{"freq":"865.7 / 866.3 / 866.9 / 867.5","host":"Slave (via master reader/writer)","power":"2 W e.r.p.","speed":"31.25","method":"FHSS","channels":"4","interval":"200","countries":"Under RE directive (EU)"}'::jsonb, 25, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-RU', '{"freq":"866.3 / 866.9 / 867.5","host":"Modbus/TCP base","power":"2 W e.r.p.","speed":"31.25","method":"FHSS","channels":"3","interval":"200","countries":"Russia"}'::jsonb, 26, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-EIP-RU', '{"freq":"866.3 / 866.9 / 867.5","host":"EtherNet/IP","power":"2 W e.r.p.","speed":"31.25","method":"FHSS","channels":"3","interval":"200","countries":"Russia"}'::jsonb, 27, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-RU-S', '{"freq":"866.3 / 866.9 / 867.5","host":"Slave (via master reader/writer)","power":"2 W e.r.p.","speed":"31.25","method":"FHSS","channels":"3","interval":"200","countries":"Russia"}'::jsonb, 28, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-US', '{"freq":"902.75–927.25","host":"Modbus/TCP base","power":"4 W e.i.r.p.","speed":"31.25","method":"FHSS","channels":"50","interval":"500","countries":"United States and Canada"}'::jsonb, 29, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-EIP-US', '{"freq":"902.75–927.25","host":"EtherNet/IP","power":"4 W e.i.r.p.","speed":"31.25","method":"FHSS","channels":"50","interval":"500","countries":"United States and Canada"}'::jsonb, 30, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-US-S', '{"freq":"902.75–927.25","host":"Slave (via master reader/writer)","power":"4 W e.i.r.p.","speed":"31.25","method":"FHSS","channels":"50","interval":"500","countries":"United States and Canada"}'::jsonb, 31, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-MX', '{"freq":"902.75–927.25","host":"Modbus/TCP base","power":"4 W e.i.r.p.","speed":"31.25","method":"FHSS","channels":"50","interval":"500","countries":"Mexico"}'::jsonb, 32, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-EIP-MX', '{"freq":"902.75–927.25","host":"EtherNet/IP","power":"4 W e.i.r.p.","speed":"31.25","method":"FHSS","channels":"50","interval":"500","countries":"Mexico"}'::jsonb, 33, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (34, 'V780-HMD68-ETN-MX-S', '{"freq":"902.75–927.25","host":"Slave (via master reader/writer)","power":"4 W e.i.r.p.","speed":"31.25","method":"FHSS","channels":"50","interval":"500","countries":"Mexico"}'::jsonb, 34, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7X-C004-C', '{"acq":"2.3","fps":"430","color":"Color","pixel":"6.9 × 6.9","speed":"1–100,000","pixels":"720 × 540","element":"1/2.9-inch eq.","logging":"645","shutter":"Global","captured":"256"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7X-M004-C', '{"acq":"2.3","fps":"430","color":"Monochrome","pixel":"6.9 × 6.9","speed":"1–100,000","pixels":"720 × 540","element":"1/2.9-inch eq.","logging":"645","shutter":"Global","captured":"256"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7X-C016-C', '{"acq":"4.5","fps":"224","color":"Color","pixel":"3.45 × 3.45","speed":"1–100,000","pixels":"1440 × 1080","element":"1/2.9-inch eq.","logging":"161","shutter":"Global","captured":"64"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7X-M016-C', '{"acq":"4.5","fps":"224","color":"Monochrome","pixel":"3.45 × 3.45","speed":"1–100,000","pixels":"1440 × 1080","element":"1/2.9-inch eq.","logging":"161","shutter":"Global","captured":"64"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7X-C032-C', '{"acq":"18.0","fps":"55","color":"Color","pixel":"3.45 × 3.45","speed":"1–100,000","pixels":"2048 × 1536","element":"1/1.8-inch eq.","logging":"79","shutter":"Global","captured":"36"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7X-M032-C', '{"acq":"18.0","fps":"55","color":"Monochrome","pixel":"3.45 × 3.45","speed":"1–100,000","pixels":"2048 × 1536","element":"1/1.8-inch eq.","logging":"79","shutter":"Global","captured":"36"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7X-C050-C', '{"acq":"28.0","fps":"35","color":"Color","pixel":"3.45 × 3.45","speed":"1–100,000","pixels":"2448 × 2048","element":"2/3-inch eq.","logging":"50","shutter":"Global","captured":"25"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7X-M050-C', '{"acq":"28.0","fps":"35","color":"Monochrome","pixel":"3.45 × 3.45","speed":"1–100,000","pixels":"2448 × 2048","element":"2/3-inch eq.","logging":"50","shutter":"Global","captured":"25"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7X-C063R-C', '{"acq":"16.7","fps":"59","color":"Color","pixel":"2.4 × 2.4","speed":"55–100,000","pixels":"3072 × 2048","element":"1/1.8-inch eq.","logging":"39","shutter":"Rolling (global reset mode)","captured":"19"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7X-M063R-C', '{"acq":"16.7","fps":"59","color":"Monochrome","pixel":"2.4 × 2.4","speed":"55–100,000","pixels":"3072 × 2048","element":"1/1.8-inch eq.","logging":"39","shutter":"Rolling (global reset mode)","captured":"19"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7X-C120R-C', '{"acq":"25.0","fps":"19","color":"Color","pixel":"1.85 × 1.85","speed":"84–100,000","pixels":"4000 × 3000","element":"1/1.7-inch eq.","logging":"19","shutter":"Rolling (global reset mode)","captured":"10"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7X-M120R-C', '{"acq":"25.0","fps":"19","color":"Monochrome","pixel":"1.85 × 1.85","speed":"84–100,000","pixels":"4000 × 3000","element":"1/1.7-inch eq.","logging":"19","shutter":"Rolling (global reset mode)","captured":"10"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7H-C004-C', '{"acq":"2.3","fps":"430","color":"Color","pixel":"6.9 × 6.9","speed":"1–100,000","pixels":"720 × 540","element":"1/2.9-inch eq.","logging":"214","shutter":"Global","captured":"256"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7H-M004-C', '{"acq":"2.3","fps":"430","color":"Monochrome","pixel":"6.9 × 6.9","speed":"1–100,000","pixels":"720 × 540","element":"1/2.9-inch eq.","logging":"214","shutter":"Global","captured":"256"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7H-C016-C', '{"acq":"4.5","fps":"224","color":"Color","pixel":"3.45 × 3.45","speed":"1–100,000","pixels":"1440 × 1080","element":"1/2.9-inch eq.","logging":"52","shutter":"Global","captured":"64"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7H-M016-C', '{"acq":"4.5","fps":"224","color":"Monochrome","pixel":"3.45 × 3.45","speed":"1–100,000","pixels":"1440 × 1080","element":"1/2.9-inch eq.","logging":"52","shutter":"Global","captured":"64"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7H-C032-C', '{"acq":"18.0","fps":"55","color":"Color","pixel":"3.45 × 3.45","speed":"1–100,000","pixels":"2048 × 1536","element":"1/1.8-inch eq.","logging":"25","shutter":"Global","captured":"36"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7H-M032-C', '{"acq":"18.0","fps":"55","color":"Monochrome","pixel":"3.45 × 3.45","speed":"1–100,000","pixels":"2048 × 1536","element":"1/1.8-inch eq.","logging":"25","shutter":"Global","captured":"36"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7H-C050-C', '{"acq":"28.0","fps":"35","color":"Color","pixel":"3.45 × 3.45","speed":"1–100,000","pixels":"2448 × 2048","element":"2/3-inch eq.","logging":"15","shutter":"Global","captured":"25"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7H-M050-C', '{"acq":"28.0","fps":"35","color":"Monochrome","pixel":"3.45 × 3.45","speed":"1–100,000","pixels":"2448 × 2048","element":"2/3-inch eq.","logging":"15","shutter":"Global","captured":"25"}'::jsonb, 19, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7H-C063R-C', '{"acq":"16.7","fps":"59","color":"Color","pixel":"2.4 × 2.4","speed":"55–100,000","pixels":"3072 × 2048","element":"1/1.8-inch eq.","logging":"12","shutter":"Rolling (global reset mode)","captured":"19"}'::jsonb, 20, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7H-M063R-C', '{"acq":"16.7","fps":"59","color":"Monochrome","pixel":"2.4 × 2.4","speed":"55–100,000","pixels":"3072 × 2048","element":"1/1.8-inch eq.","logging":"12","shutter":"Rolling (global reset mode)","captured":"19"}'::jsonb, 21, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7H-C120R-C', '{"acq":"25.0","fps":"19","color":"Color","pixel":"1.85 × 1.85","speed":"84–100,000","pixels":"4000 × 3000","element":"1/1.7-inch eq.","logging":"5","shutter":"Rolling (global reset mode)","captured":"10"}'::jsonb, 22, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (35, 'FHV7H-M120R-C', '{"acq":"25.0","fps":"19","color":"Monochrome","pixel":"1.85 × 1.85","speed":"84–100,000","pixels":"4000 × 3000","element":"1/1.7-inch eq.","logging":"5","shutter":"Rolling (global reset mode)","captured":"10"}'::jsonb, 23, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (36, 'FHV7X-C016-S06-W-01', '{"fov":"39 × 29 – 845 × 624","focal":"6","distance":"59–1,000"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (36, 'FHV7X-C016-S09-W-01', '{"fov":"23.5 × 17.5 – 543 × 407","focal":"9","distance":"60–1,000"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (36, 'FHV7X-C016-S12-W-01', '{"fov":"16.5 × 12.5 – 407 × 305","focal":"12","distance":"60–1,000"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (36, 'FHV7X-C016-S16-W-01', '{"fov":"27 × 20 – 614 × 460","focal":"16","distance":"110–2,000"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (36, 'FHV7X-C016-S25-W-01', '{"fov":"30 × 23 – 390 × 290","focal":"25","distance":"188–2,000"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S1□010F', '{"io":"No","ip":"IP67","fov":"7.5 × 4.7 – 13 × 8.2","func":"Inspection","temp":"0–50","type":"Single-function","color":"Color","simul":"1","optics":"Narrow view","pixels":"752 × 480","scenes":"8","weight":"160","current":"2.4","element":"1/3-inch CMOS","distance":"38–57"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S1□050F', '{"io":"No","ip":"IP67","fov":"13 × 8.2 – 53 × 33","func":"Inspection","temp":"0–50","type":"Single-function","color":"Color","simul":"1","optics":"Standard view","pixels":"752 × 480","scenes":"8","weight":"160","current":"2.4","element":"1/3-inch CMOS","distance":"56–215"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S1□100F', '{"io":"No","ip":"IP67","fov":"53 × 33 – 240 × 153","func":"Inspection","temp":"0–50","type":"Single-function","color":"Color","simul":"1","optics":"Wide view (long-distance)","pixels":"752 × 480","scenes":"8","weight":"150","current":"2.4","element":"1/3-inch CMOS","distance":"220–970"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S1□100N', '{"io":"No","ip":"IP67","fov":"29 × 18 – 300 × 191","func":"Inspection","temp":"0–50","type":"Single-function","color":"Color","simul":"1","optics":"Wide view (short-distance)","pixels":"752 × 480","scenes":"8","weight":"150","current":"2.4","element":"1/3-inch CMOS","distance":"32–380"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S2□010F', '{"io":"No","ip":"IP67","fov":"7.5 × 4.7 – 13 × 8.2","func":"Inspection","temp":"0–50","type":"Standard","color":"Color","simul":"32","optics":"Narrow view","pixels":"752 × 480","scenes":"32","weight":"160","current":"2.4","element":"1/3-inch CMOS","distance":"38–57"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S2□050F', '{"io":"No","ip":"IP67","fov":"13 × 8.2 – 53 × 33","func":"Inspection","temp":"0–50","type":"Standard","color":"Color","simul":"32","optics":"Standard view","pixels":"752 × 480","scenes":"32","weight":"160","current":"2.4","element":"1/3-inch CMOS","distance":"56–215"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S2□100F', '{"io":"No","ip":"IP67","fov":"53 × 33 – 240 × 153","func":"Inspection","temp":"0–50","type":"Standard","color":"Color","simul":"32","optics":"Wide view (long-distance)","pixels":"752 × 480","scenes":"32","weight":"150","current":"2.4","element":"1/3-inch CMOS","distance":"220–970"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S2□100N', '{"io":"No","ip":"IP67","fov":"29 × 18 – 300 × 191","func":"Inspection","temp":"0–50","type":"Standard","color":"Color","simul":"32","optics":"Wide view (short-distance)","pixels":"752 × 480","scenes":"32","weight":"150","current":"2.4","element":"1/3-inch CMOS","distance":"32–380"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S3□010F-08', '{"io":"Yes","ip":"IP67","fov":"7.5 × 6.7 – 13 × 11.6","func":"Inspection","temp":"0–40","type":"High-resolution","color":"Color","simul":"32","optics":"Narrow view","pixels":"928 × 828","scenes":"32","weight":"160","current":"2.4","element":"1/2-inch CMOS","distance":"38–57"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S3□050F-08', '{"io":"Yes","ip":"IP67","fov":"13 × 11.6 – 53 × 47.3","func":"Inspection","temp":"0–40","type":"High-resolution","color":"Color","simul":"32","optics":"Standard view","pixels":"928 × 828","scenes":"32","weight":"160","current":"2.4","element":"1/2-inch CMOS","distance":"56–215"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S3□100F-08', '{"io":"Yes","ip":"IP67","fov":"53 × 47.3 – 240 × 214","func":"Inspection","temp":"0–40","type":"High-resolution","color":"Color","simul":"32","optics":"Wide view (long-distance)","pixels":"928 × 828","scenes":"32","weight":"150","current":"2.4","element":"1/2-inch CMOS","distance":"220–970"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S3□100N-08', '{"io":"Yes","ip":"IP67","fov":"29 × 25.9 – 300 × 268","func":"Inspection","temp":"0–40","type":"High-resolution","color":"Color","simul":"32","optics":"Wide view (short-distance)","pixels":"928 × 828","scenes":"32","weight":"150","current":"2.4","element":"1/2-inch CMOS","distance":"32–380"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S3□010F-08M', '{"io":"Yes","ip":"IP67","fov":"7.5 × 6.7 – 13 × 11.6","func":"Inspection","temp":"0–40","type":"High-resolution","color":"Monochrome","simul":"32","optics":"Narrow view","pixels":"928 × 828","scenes":"32","weight":"160","current":"2.4","element":"1/2-inch CMOS","distance":"38–57"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S3□050F-08M', '{"io":"Yes","ip":"IP67","fov":"13 × 11.6 – 53 × 47.3","func":"Inspection","temp":"0–40","type":"High-resolution","color":"Monochrome","simul":"32","optics":"Standard view","pixels":"928 × 828","scenes":"32","weight":"160","current":"2.4","element":"1/2-inch CMOS","distance":"56–215"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S3□100F-08M', '{"io":"Yes","ip":"IP67","fov":"53 × 47.3 – 240 × 214","func":"Inspection","temp":"0–40","type":"High-resolution","color":"Monochrome","simul":"32","optics":"Wide view (long-distance)","pixels":"928 × 828","scenes":"32","weight":"150","current":"2.4","element":"1/2-inch CMOS","distance":"220–970"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S3□100N-08M', '{"io":"Yes","ip":"IP67","fov":"29 × 25.9 – 300 × 268","func":"Inspection","temp":"0–40","type":"High-resolution","color":"Monochrome","simul":"32","optics":"Wide view (short-distance)","pixels":"928 × 828","scenes":"32","weight":"150","current":"2.4","element":"1/2-inch CMOS","distance":"32–380"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S3□-13', '{"io":"Yes","ip":"IP40","fov":"–","func":"Inspection","temp":"–","type":"High-resolution","color":"Color","simul":"32","optics":"C-mount","pixels":"1280 × 1024","scenes":"32","weight":"160","current":"0.3","element":"1/2-inch CMOS","distance":"–"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S3□-13M', '{"io":"Yes","ip":"IP40","fov":"–","func":"Inspection","temp":"–","type":"High-resolution","color":"Monochrome","simul":"32","optics":"C-mount","pixels":"1280 × 1024","scenes":"32","weight":"160","current":"0.3","element":"1/2-inch CMOS","distance":"–"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S4□010F', '{"io":"Yes","ip":"IP67","fov":"7.5 × 4.7 – 13 × 8.2","func":"Inspection, OCR, bar code, 2D code, 2D code (DPM)","temp":"0–40","type":"Inspection/ID","color":"Color","simul":"32","optics":"Narrow view","pixels":"752 × 480","scenes":"32","weight":"160","current":"2.4","element":"1/3-inch CMOS","distance":"38–57"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S4□050F', '{"io":"Yes","ip":"IP67","fov":"13 × 8.2 – 53 × 33","func":"Inspection, OCR, bar code, 2D code, 2D code (DPM)","temp":"0–40","type":"Inspection/ID","color":"Color","simul":"32","optics":"Standard view","pixels":"752 × 480","scenes":"32","weight":"160","current":"2.4","element":"1/3-inch CMOS","distance":"56–215"}'::jsonb, 19, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S4□100F', '{"io":"Yes","ip":"IP67","fov":"53 × 33 – 240 × 153","func":"Inspection, OCR, bar code, 2D code, 2D code (DPM)","temp":"0–40","type":"Inspection/ID","color":"Color","simul":"32","optics":"Wide view (long-distance)","pixels":"752 × 480","scenes":"32","weight":"150","current":"2.4","element":"1/3-inch CMOS","distance":"220–970"}'::jsonb, 20, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S4□100N', '{"io":"Yes","ip":"IP67","fov":"29 × 18 – 300 × 191","func":"Inspection, OCR, bar code, 2D code, 2D code (DPM)","temp":"0–40","type":"Inspection/ID","color":"Color","simul":"32","optics":"Wide view (short-distance)","pixels":"752 × 480","scenes":"32","weight":"150","current":"2.4","element":"1/3-inch CMOS","distance":"32–380"}'::jsonb, 21, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S4□010F-M', '{"io":"Yes","ip":"IP67","fov":"7.5 × 4.7 – 13 × 8.2","func":"Inspection, OCR, bar code, 2D code, 2D code (DPM)","temp":"0–40","type":"Inspection/ID","color":"Monochrome","simul":"32","optics":"Narrow view","pixels":"752 × 480","scenes":"32","weight":"160","current":"2.4","element":"1/3-inch CMOS","distance":"38–57"}'::jsonb, 22, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S4□050F-M', '{"io":"Yes","ip":"IP67","fov":"13 × 8.2 – 53 × 33","func":"Inspection, OCR, bar code, 2D code, 2D code (DPM)","temp":"0–40","type":"Inspection/ID","color":"Monochrome","simul":"32","optics":"Standard view","pixels":"752 × 480","scenes":"32","weight":"160","current":"2.4","element":"1/3-inch CMOS","distance":"56–215"}'::jsonb, 23, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S4□100F-M', '{"io":"Yes","ip":"IP67","fov":"53 × 33 – 240 × 153","func":"Inspection, OCR, bar code, 2D code, 2D code (DPM)","temp":"0–40","type":"Inspection/ID","color":"Monochrome","simul":"32","optics":"Wide view (long-distance)","pixels":"752 × 480","scenes":"32","weight":"150","current":"2.4","element":"1/3-inch CMOS","distance":"220–970"}'::jsonb, 24, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S4□100N-M', '{"io":"Yes","ip":"IP67","fov":"29 × 18 – 300 × 191","func":"Inspection, OCR, bar code, 2D code, 2D code (DPM)","temp":"0–40","type":"Inspection/ID","color":"Monochrome","simul":"32","optics":"Wide view (short-distance)","pixels":"752 × 480","scenes":"32","weight":"150","current":"2.4","element":"1/3-inch CMOS","distance":"32–380"}'::jsonb, 25, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S4□010F-08', '{"io":"Yes","ip":"IP67","fov":"7.5 × 6.7 – 13 × 11.6","func":"Inspection, OCR, bar code, 2D code, 2D code (DPM)","temp":"0–40","type":"Inspection/ID","color":"Color","simul":"32","optics":"Narrow view","pixels":"928 × 828","scenes":"32","weight":"160","current":"2.4","element":"1/2-inch CMOS","distance":"38–57"}'::jsonb, 26, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S4□050F-08', '{"io":"Yes","ip":"IP67","fov":"13 × 11.6 – 53 × 47.3","func":"Inspection, OCR, bar code, 2D code, 2D code (DPM)","temp":"0–40","type":"Inspection/ID","color":"Color","simul":"32","optics":"Standard view","pixels":"928 × 828","scenes":"32","weight":"160","current":"2.4","element":"1/2-inch CMOS","distance":"56–215"}'::jsonb, 27, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S4□100F-08', '{"io":"Yes","ip":"IP67","fov":"53 × 47.3 – 240 × 214","func":"Inspection, OCR, bar code, 2D code, 2D code (DPM)","temp":"0–40","type":"Inspection/ID","color":"Color","simul":"32","optics":"Wide view (long-distance)","pixels":"928 × 828","scenes":"32","weight":"150","current":"2.4","element":"1/2-inch CMOS","distance":"220–970"}'::jsonb, 28, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S4□100N-08', '{"io":"Yes","ip":"IP67","fov":"29 × 25.9 – 300 × 268","func":"Inspection, OCR, bar code, 2D code, 2D code (DPM)","temp":"0–40","type":"Inspection/ID","color":"Color","simul":"32","optics":"Wide view (short-distance)","pixels":"928 × 828","scenes":"32","weight":"150","current":"2.4","element":"1/2-inch CMOS","distance":"32–380"}'::jsonb, 29, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S4□010F-08M', '{"io":"Yes","ip":"IP67","fov":"7.5 × 6.7 – 13 × 11.6","func":"Inspection, OCR, bar code, 2D code, 2D code (DPM)","temp":"0–40","type":"Inspection/ID","color":"Monochrome","simul":"32","optics":"Narrow view","pixels":"928 × 828","scenes":"32","weight":"160","current":"2.4","element":"1/2-inch CMOS","distance":"38–57"}'::jsonb, 30, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S4□050F-08M', '{"io":"Yes","ip":"IP67","fov":"13 × 11.6 – 53 × 47.3","func":"Inspection, OCR, bar code, 2D code, 2D code (DPM)","temp":"0–40","type":"Inspection/ID","color":"Monochrome","simul":"32","optics":"Standard view","pixels":"928 × 828","scenes":"32","weight":"160","current":"2.4","element":"1/2-inch CMOS","distance":"56–215"}'::jsonb, 31, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S4□100F-08M', '{"io":"Yes","ip":"IP67","fov":"53 × 47.3 – 240 × 214","func":"Inspection, OCR, bar code, 2D code, 2D code (DPM)","temp":"0–40","type":"Inspection/ID","color":"Monochrome","simul":"32","optics":"Wide view (long-distance)","pixels":"928 × 828","scenes":"32","weight":"150","current":"2.4","element":"1/2-inch CMOS","distance":"220–970"}'::jsonb, 32, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S4□100N-08M', '{"io":"Yes","ip":"IP67","fov":"29 × 25.9 – 300 × 268","func":"Inspection, OCR, bar code, 2D code, 2D code (DPM)","temp":"0–40","type":"Inspection/ID","color":"Monochrome","simul":"32","optics":"Wide view (short-distance)","pixels":"928 × 828","scenes":"32","weight":"150","current":"2.4","element":"1/2-inch CMOS","distance":"32–380"}'::jsonb, 33, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S4□-13', '{"io":"Yes","ip":"IP40","fov":"–","func":"Inspection, OCR, bar code, 2D code, 2D code (DPM)","temp":"0–40","type":"Inspection/ID","color":"Color","simul":"32","optics":"C-mount","pixels":"1280 × 1024","scenes":"32","weight":"160","current":"0.3","element":"1/2-inch CMOS","distance":"–"}'::jsonb, 34, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-S4□-13M', '{"io":"Yes","ip":"IP40","fov":"–","func":"Inspection, OCR, bar code, 2D code, 2D code (DPM)","temp":"0–40","type":"Inspection/ID","color":"Monochrome","simul":"32","optics":"C-mount","pixels":"1280 × 1024","scenes":"32","weight":"160","current":"0.3","element":"1/2-inch CMOS","distance":"–"}'::jsonb, 35, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-CH1□010F-M', '{"io":"Yes","ip":"IP67","fov":"7.5 × 4.7 – 13 × 8.2","func":"OCR","temp":"0–40","type":"OCR","color":"Monochrome","simul":"32","optics":"Narrow view","pixels":"752 × 480","scenes":"32","weight":"160","current":"2.4","element":"1/3-inch CMOS","distance":"38–57"}'::jsonb, 36, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-CH1□050F-M', '{"io":"Yes","ip":"IP67","fov":"13 × 8.2 – 53 × 33","func":"OCR","temp":"0–40","type":"OCR","color":"Monochrome","simul":"32","optics":"Standard view","pixels":"752 × 480","scenes":"32","weight":"160","current":"2.4","element":"1/3-inch CMOS","distance":"56–215"}'::jsonb, 37, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-CH1□100F-M', '{"io":"Yes","ip":"IP67","fov":"53 × 33 – 240 × 153","func":"OCR","temp":"0–40","type":"OCR","color":"Monochrome","simul":"32","optics":"Wide view (long-distance)","pixels":"752 × 480","scenes":"32","weight":"150","current":"2.4","element":"1/3-inch CMOS","distance":"220–970"}'::jsonb, 38, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (37, 'FQ2-CH1□100N-M', '{"io":"Yes","ip":"IP67","fov":"29 × 18 – 300 × 191","func":"OCR","temp":"0–40","type":"OCR","color":"Monochrome","simul":"32","optics":"Wide view (short-distance)","pixels":"752 × 480","scenes":"32","weight":"150","current":"2.4","element":"1/3-inch CMOS","distance":"32–380"}'::jsonb, 39, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (38, 'ZFV-A10', '{"image":"Monochrome","output":"NPN","serial":"–","current":"600","function":"Single-function","inspection":"Pattern, brightness"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (38, 'ZFV-A15', '{"image":"Monochrome","output":"PNP","serial":"–","current":"600","function":"Single-function","inspection":"Pattern, brightness"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (38, 'ZFV-A20', '{"image":"Monochrome","output":"NPN","serial":"–","current":"600","function":"Standard","inspection":"Pattern, brightness, area, width, position, count, characters"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (38, 'ZFV-A25', '{"image":"Monochrome","output":"PNP","serial":"–","current":"600","function":"Standard","inspection":"Pattern, brightness, area, width, position, count, characters"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (38, 'ZFV-CA40', '{"image":"Color","output":"NPN","serial":"USB 2.0, RS-232C","current":"800","function":"–","inspection":"Pattern, brightness, area, width, position, count, hue"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (38, 'ZFV-CA45', '{"image":"Color","output":"PNP","serial":"USB 2.0, RS-232C","current":"800","function":"–","inspection":"Pattern, brightness, area, width, position, count, hue"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (39, 'ZFX-C10', '{"app":"Defects","code":"No","size":"Area","setup":"32","shape":"Pattern, sensitive search","memory":"100","cameras":"1","circuit":"NPN","current":"1.0"}'::jsonb, 0, 'ZFX-C10');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (39, 'ZFX-C10-CD', '{"app":"Defects","code":"Yes","size":"Area","setup":"32","shape":"Pattern, sensitive search","memory":"100","cameras":"1","circuit":"NPN","current":"1.0"}'::jsonb, 1, 'ZFX-C10');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (39, 'ZFX-C15', '{"app":"Defects","code":"No","size":"Area","setup":"32","shape":"Pattern, sensitive search","memory":"100","cameras":"1","circuit":"PNP","current":"1.0"}'::jsonb, 2, 'ZFX-C15');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (39, 'ZFX-C15-CD', '{"app":"Defects","code":"Yes","size":"Area","setup":"32","shape":"Pattern, sensitive search","memory":"100","cameras":"1","circuit":"PNP","current":"1.0"}'::jsonb, 3, 'ZFX-C15');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (39, 'ZFX-C20', '{"app":"Defects, grouping","code":"No","size":"Area, labeling","setup":"128","shape":"Pattern, sensitive, graphic, flexible search","memory":"100 (50 with 2 cameras)","cameras":"2","circuit":"NPN","current":"1.5"}'::jsonb, 4, 'ZFX-C20');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (39, 'ZFX-C20-CD', '{"app":"Defects, grouping","code":"Yes","size":"Area, labeling","setup":"128","shape":"Pattern, sensitive, graphic, flexible search","memory":"100 (50 with 2 cameras)","cameras":"2","circuit":"NPN","current":"1.5"}'::jsonb, 5, 'ZFX-C20');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (39, 'ZFX-C25', '{"app":"Defects, grouping","code":"No","size":"Area, labeling","setup":"128","shape":"Pattern, sensitive, graphic, flexible search","memory":"100 (50 with 2 cameras)","cameras":"2","circuit":"PNP","current":"1.5"}'::jsonb, 6, 'ZFX-C25');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (39, 'ZFX-C25-CD', '{"app":"Defects, grouping","code":"Yes","size":"Area, labeling","setup":"128","shape":"Pattern, sensitive, graphic, flexible search","memory":"100 (50 with 2 cameras)","cameras":"2","circuit":"PNP","current":"1.5"}'::jsonb, 7, 'ZFX-C25');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (40, 'ZX-LD30V', '{"w":"250","ip":"IP40","tc":"±0.03","cls":"Class 2 (JIS)","ill":"3,000","lin":"±0.2 (entire range)","mat":"Aluminum die-cast","res":"0.25","beam":"50","dist":"–","stor":"-15–60 °C","type":"Reflective","range":"±2","width":"–","center":"30","minobj":"–","beam_type":"Spot"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (40, 'ZX-LD30VL', '{"w":"250","ip":"IP40","tc":"±0.03","cls":"Class 2 (JIS)","ill":"3,000","lin":"±0.2 (entire range)","mat":"Aluminum die-cast","res":"0.25","beam":"75 × 2,000","dist":"–","stor":"-15–60 °C","type":"Reflective","range":"±2","width":"–","center":"30","minobj":"–","beam_type":"Line"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (40, 'ZX-LD40', '{"w":"150","ip":"IP50","tc":"±0.03","cls":"Class 2 (JIS)","ill":"3,000","lin":"±0.2 (entire range)","mat":"Case: PBT; cover: aluminum","res":"2","beam":"50","dist":"–","stor":"-15–60 °C","type":"Reflective","range":"±10","width":"–","center":"40","minobj":"–","beam_type":"Spot"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (40, 'ZX-LD40L', '{"w":"150","ip":"IP50","tc":"±0.03","cls":"Class 2 (JIS)","ill":"3,000","lin":"±0.2 (32–48 mm)","mat":"Case: PBT; cover: aluminum","res":"2","beam":"75 × 2,000","dist":"–","stor":"-15–60 °C","type":"Reflective","range":"±10","width":"–","center":"40","minobj":"–","beam_type":"Line"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (40, 'ZX-LD100', '{"w":"150","ip":"IP50","tc":"±0.03","cls":"Class 2 (JIS)","ill":"3,000","lin":"±0.2 (80–120 mm)","mat":"Case: PBT; cover: aluminum","res":"16","beam":"100","dist":"–","stor":"-15–60 °C","type":"Reflective","range":"±40","width":"–","center":"100","minobj":"–","beam_type":"Spot"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (40, 'ZX-LD100L', '{"w":"150","ip":"IP50","tc":"±0.03","cls":"Class 2 (JIS)","ill":"3,000","lin":"±0.2 (80–120 mm)","mat":"Case: PBT; cover: aluminum","res":"16","beam":"150 × 2,000","dist":"–","stor":"-15–60 °C","type":"Reflective","range":"±40","width":"–","center":"100","minobj":"–","beam_type":"Line"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (40, 'ZX-LD300', '{"w":"150","ip":"IP50","tc":"±0.1","cls":"Class 2 (JIS)","ill":"3,000","lin":"±2 (200–400 mm)","mat":"Case: PBT; cover: aluminum","res":"300","beam":"300","dist":"–","stor":"-15–60 °C","type":"Reflective","range":"±200","width":"–","center":"300","minobj":"–","beam_type":"Spot"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (40, 'ZX-LD300L', '{"w":"150","ip":"IP50","tc":"±0.1","cls":"Class 2 (JIS)","ill":"3,000","lin":"±2 (200–400 mm)","mat":"Case: PBT; cover: aluminum","res":"300","beam":"450 × 2,000","dist":"–","stor":"-15–60 °C","type":"Reflective","range":"±200","width":"–","center":"300","minobj":"–","beam_type":"Line"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (40, 'ZX-LT001', '{"w":"220","ip":"IP40","tc":"0.2 max.","cls":"Class 1 (JIS)","ill":"10,000","lin":"–","mat":"Case: polyetherimide; cover: polycarbonate; front filter: glass","res":"4 (0–500 mm)","beam":"–","dist":"0–500 (ø1 mm), 500–2,000 (ø2.5 mm)","stor":"-25–70 °C","type":"Through-beam","range":"–","width":"ø1 / ø2.5","center":"–","minobj":"ø8 µm (0–500 mm), ø8–ø50 µm (500–2,000 mm), opaque","beam_type":"–"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (40, 'ZX-LT005', '{"w":"220","ip":"IP40","tc":"0.2 max.","cls":"Class 1 (JIS)","ill":"10,000","lin":"–","mat":"Case: polyetherimide; cover: polycarbonate; front filter: glass","res":"4","beam":"–","dist":"0–500","stor":"-25–70 °C","type":"Through-beam","range":"–","width":"5","center":"–","minobj":"ø0.05 mm opaque","beam_type":"–"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (40, 'ZX-LT010', '{"w":"220","ip":"IP40","tc":"0.2 max.","cls":"Class 1 (JIS)","ill":"10,000","lin":"–","mat":"Case: polyetherimide; cover: polycarbonate; front filter: glass","res":"4","beam":"–","dist":"0–500","stor":"-25–70 °C","type":"Through-beam","range":"–","width":"10","center":"–","minobj":"ø0.1 mm opaque","beam_type":"–"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (40, 'ZX-LT030', '{"w":"450","ip":"IP40","tc":"0.3 max.","cls":"Class 1 (JIS)","ill":"10,000","lin":"–","mat":"Case and cover: zinc die-cast; front cover: glass","res":"12","beam":"–","dist":"0–500","stor":"-25–70 °C","type":"Through-beam","range":"–","width":"30","center":"–","minobj":"ø0.3 mm opaque","beam_type":"–"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (41, 'ZX2-LD50V', '{"bt":"Spot","tc":"0.06","lin":"±0.3 (entire range)","pow":"0.24 max.","res":"1.5","sys":"Regular reflective","size":"ø60","range":"±5","center":"48"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (41, 'ZX2-LD50', '{"bt":"Spot","tc":"0.02","lin":"±0.1 (40–50 mm)","pow":"1 max.","res":"1.5","sys":"Diffuse reflective","size":"ø60","range":"±10","center":"50"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (41, 'ZX2-LD50L', '{"bt":"Line","tc":"0.02","lin":"±0.05 (40–50 mm)","pow":"1 max.","res":"1.5","sys":"Diffuse reflective","size":"60 × 2,600","range":"±10","center":"50"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (41, 'ZX2-LD100', '{"bt":"Spot","tc":"0.02","lin":"±0.1 (65–100 mm)","pow":"1 max.","res":"5","sys":"Diffuse reflective","size":"ø110","range":"±35","center":"100"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (41, 'ZX2-LD100L', '{"bt":"Line","tc":"0.02","lin":"±0.05 (65–100 mm)","pow":"1 max.","res":"5","sys":"Diffuse reflective","size":"110 × 2,700","range":"±35","center":"100"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (42, 'ZP-LS025L', '{"beam":"Line","spot":"50 × 1,000","temp":"0.01","range":"20–30","weight_2m":"90","resolution":"0.5","weight_02m":"45","illuminance":"10,000","laser_class":"Class 2","laser_power":"1","ref_distance":"25","linearity_near":"±0.05","linearity_total":"±0.08"}'::jsonb, 0, 'ZP-LS025');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (42, 'ZP-LS025LC', '{"beam":"Line","spot":"50 × 1,000","temp":"0.01","range":"20–30","weight_2m":"90","resolution":"0.5","weight_02m":"45","illuminance":"10,000","laser_class":"Class 1","laser_power":"0.376","ref_distance":"25","linearity_near":"±0.05","linearity_total":"±0.08"}'::jsonb, 1, 'ZP-LS025');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (42, 'ZP-LS025S', '{"beam":"Spot","spot":"Ø50","temp":"0.01","range":"20–30","weight_2m":"90","resolution":"0.6","weight_02m":"45","illuminance":"10,000","laser_class":"Class 2","laser_power":"1","ref_distance":"25","linearity_near":"±0.1","linearity_total":"±0.125"}'::jsonb, 2, 'ZP-LS025');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (42, 'ZP-LS025SC', '{"beam":"Spot","spot":"Ø50","temp":"0.01","range":"20–30","weight_2m":"90","resolution":"0.6","weight_02m":"45","illuminance":"10,000","laser_class":"Class 1","laser_power":"0.376","ref_distance":"25","linearity_near":"±0.1","linearity_total":"±0.125"}'::jsonb, 3, 'ZP-LS025');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (42, 'ZP-LS050L', '{"beam":"Line","spot":"70 × 1,600","temp":"0.01","range":"40–60","weight_2m":"90","resolution":"0.7","weight_02m":"45","illuminance":"10,000","laser_class":"Class 2","laser_power":"1","ref_distance":"50","linearity_near":"±0.03","linearity_total":"±0.04"}'::jsonb, 4, 'ZP-LS050');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (42, 'ZP-LS050LC', '{"beam":"Line","spot":"70 × 1,600","temp":"0.01","range":"40–60","weight_2m":"90","resolution":"0.7","weight_02m":"45","illuminance":"10,000","laser_class":"Class 1","laser_power":"0.376","ref_distance":"50","linearity_near":"±0.03","linearity_total":"±0.04"}'::jsonb, 5, 'ZP-LS050');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (42, 'ZP-LS050S', '{"beam":"Spot","spot":"Ø70","temp":"0.01","range":"40–60","weight_2m":"90","resolution":"0.8","weight_02m":"45","illuminance":"10,000","laser_class":"Class 2","laser_power":"1","ref_distance":"50","linearity_near":"±0.075","linearity_total":"±0.1"}'::jsonb, 6, 'ZP-LS050');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (42, 'ZP-LS050SC', '{"beam":"Spot","spot":"Ø70","temp":"0.01","range":"40–60","weight_2m":"90","resolution":"0.8","weight_02m":"45","illuminance":"10,000","laser_class":"Class 1","laser_power":"0.376","ref_distance":"50","linearity_near":"±0.075","linearity_total":"±0.1"}'::jsonb, 7, 'ZP-LS050');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (42, 'ZP-LS100L', '{"beam":"Line","spot":"130 × 2,900","temp":"0.01","range":"65–135","weight_2m":"90","resolution":"1.2","weight_02m":"45","illuminance":"10,000","laser_class":"Class 2","laser_power":"1","ref_distance":"100","linearity_near":"±0.025","linearity_total":"±0.065"}'::jsonb, 8, 'ZP-LS100');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (42, 'ZP-LS100LC', '{"beam":"Line","spot":"130 × 2,900","temp":"0.01","range":"65–135","weight_2m":"90","resolution":"1.2","weight_02m":"45","illuminance":"10,000","laser_class":"Class 1","laser_power":"0.376","ref_distance":"100","linearity_near":"±0.025","linearity_total":"±0.065"}'::jsonb, 9, 'ZP-LS100');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (42, 'ZP-LS100S', '{"beam":"Spot","spot":"Ø120","temp":"0.01","range":"65–135","weight_2m":"90","resolution":"1.3","weight_02m":"45","illuminance":"10,000","laser_class":"Class 2","laser_power":"1","ref_distance":"100","linearity_near":"±0.07","linearity_total":"±0.085"}'::jsonb, 10, 'ZP-LS100');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (42, 'ZP-LS100SC', '{"beam":"Spot","spot":"Ø120","temp":"0.01","range":"65–135","weight_2m":"90","resolution":"1.3","weight_02m":"45","illuminance":"10,000","laser_class":"Class 1","laser_power":"0.376","ref_distance":"100","linearity_near":"±0.07","linearity_total":"±0.085"}'::jsonb, 11, 'ZP-LS100');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (42, 'ZP-LS300L', '{"beam":"Line","spot":"340 × 2,800","temp":"0.01","range":"150–450","weight_2m":"110","resolution":"4","weight_02m":"70","illuminance":"5,000","laser_class":"Class 2","laser_power":"1","ref_distance":"300","linearity_near":"±0.03","linearity_total":"±0.1"}'::jsonb, 12, 'ZP-LS300');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (42, 'ZP-LS300LC', '{"beam":"Line","spot":"340 × 2,800","temp":"0.01","range":"150–450","weight_2m":"110","resolution":"4","weight_02m":"70","illuminance":"5,000","laser_class":"Class 1","laser_power":"0.376","ref_distance":"300","linearity_near":"±0.03","linearity_total":"±0.1"}'::jsonb, 13, 'ZP-LS300');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (42, 'ZP-LS300S', '{"beam":"Spot","spot":"Ø310","temp":"0.01","range":"150–450","weight_2m":"110","resolution":"4","weight_02m":"70","illuminance":"5,000","laser_class":"Class 2","laser_power":"1","ref_distance":"300","linearity_near":"±0.04","linearity_total":"±0.125"}'::jsonb, 14, 'ZP-LS300');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (42, 'ZP-LS300SC', '{"beam":"Spot","spot":"Ø310","temp":"0.01","range":"150–450","weight_2m":"110","resolution":"4","weight_02m":"70","illuminance":"5,000","laser_class":"Class 1","laser_power":"0.376","ref_distance":"300","linearity_near":"±0.04","linearity_total":"±0.125"}'::jsonb, 15, 'ZP-LS300');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (42, 'ZP-LS600L', '{"beam":"Line","spot":"670 × 5,800","temp":"0.02","range":"200–1,000","weight_2m":"110","resolution":"14","weight_02m":"70","illuminance":"5,000","laser_class":"Class 2","laser_power":"1","ref_distance":"600","linearity_near":"±0.06","linearity_total":"±0.15"}'::jsonb, 16, 'ZP-LS600');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (42, 'ZP-LS600LC', '{"beam":"Line","spot":"670 × 5,800","temp":"0.02","range":"200–1,000","weight_2m":"110","resolution":"14","weight_02m":"70","illuminance":"5,000","laser_class":"Class 1","laser_power":"0.376","ref_distance":"600","linearity_near":"±0.06","linearity_total":"±0.15"}'::jsonb, 17, 'ZP-LS600');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (42, 'ZP-LS600S', '{"beam":"Spot","spot":"Ø600","temp":"0.02","range":"200–1,000","weight_2m":"110","resolution":"14","weight_02m":"70","illuminance":"5,000","laser_class":"Class 2","laser_power":"1","ref_distance":"600","linearity_near":"±0.075","linearity_total":"±0.2"}'::jsonb, 18, 'ZP-LS600');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (42, 'ZP-LS600SC', '{"beam":"Spot","spot":"Ø600","temp":"0.02","range":"200–1,000","weight_2m":"110","resolution":"14","weight_02m":"70","illuminance":"5,000","laser_class":"Class 1","laser_power":"0.376","ref_distance":"600","linearity_near":"±0.075","linearity_total":"±0.2"}'::jsonb, 19, 'ZP-LS600');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (43, 'ZG2-WDS3VT', '{"w":"300","ip":"IP67","rd":"10.6 ±0.4","rh":"0.25","rr":"22.3 ±0.5","rw":"5","tc":"0.08","wl":"650","cls":"Class 2 (JIS, IEC/EN, FDA, GB/T)","obj":"Non-transparent and transparent objects","pow":"1 mW max.","sys":"Regular and diffuse reflective","wid":"3 (typical)","beam":"25 µm × 4 mm (typical)"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (43, 'ZG2-WDS8T', '{"w":"500","ip":"IP66","rd":"50 ±3","rh":"1","rr":"44 ±2","rw":"13","tc":"0.03","wl":"658","cls":"Class 2 (JIS, IEC/EN, GB/T); Class 3B (FDA)","obj":"Non-transparent and transparent objects","pow":"5 mW max. (1 mW max. exposure)","sys":"Regular and diffuse reflective","wid":"8 (typical)","beam":"30 µm × 24 mm (typical)"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (43, 'ZG2-WDS22', '{"w":"500","ip":"IP66","rd":"100 ±12","rh":"2.5","rr":"94 ±10","rw":"35","tc":"0.02","wl":"658","cls":"Class 2 (JIS, IEC/EN, GB/T); Class 3B (FDA)","obj":"Non-transparent and transparent objects","pow":"5 mW max. (1 mW max. exposure)","sys":"Regular and diffuse reflective","wid":"22 (typical)","beam":"60 µm × 45 mm (typical)"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (43, 'ZG2-WDS70', '{"w":"650","ip":"IP66","rd":"210 ±48","rh":"6","rr":"–","rw":"111","tc":"0.02","wl":"658","cls":"Class 2 (JIS, IEC/EN, GB/T); Class 3B (FDA)","obj":"Non-transparent objects","pow":"5 mW max. (1 mW max. exposure)","sys":"Diffuse reflective","wid":"70 (typical)","beam":"120 µm × 75 mm (typical)"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-E14DR-A', '{"usb":"Yes (USB 2.0 B-type)","type":"Essential (E)","power":"100–240 VAC","pulse":"–","rs485":"No","inputs":"8","max_io":"14","option":"0","rs232c":"Yes","outputs":"6","program":"4","data_mem":"4","ethernet":"0","overhead":"0.1","expansion":"0","output_type":"Relay"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-E20DR-A', '{"usb":"Yes (USB 2.0 B-type)","type":"Essential (E)","power":"100–240 VAC","pulse":"–","rs485":"No","inputs":"12","max_io":"20","option":"0","rs232c":"Yes","outputs":"8","program":"4","data_mem":"4","ethernet":"0","overhead":"0.1","expansion":"0","output_type":"Relay"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-E30DR-A', '{"usb":"Yes (USB 2.0 B-type)","type":"Essential (E)","power":"100–240 VAC","pulse":"–","rs485":"No","inputs":"18","max_io":"150","option":"0","rs232c":"Yes","outputs":"12","program":"4","data_mem":"4","ethernet":"0","overhead":"0.1","expansion":"3","output_type":"Relay"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-E40DR-A', '{"usb":"Yes (USB 2.0 B-type)","type":"Essential (E)","power":"100–240 VAC","pulse":"–","rs485":"No","inputs":"24","max_io":"160","option":"0","rs232c":"Yes","outputs":"16","program":"4","data_mem":"4","ethernet":"0","overhead":"0.1","expansion":"3","output_type":"Relay"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-E60DR-A', '{"usb":"Yes (USB 2.0 B-type)","type":"Essential (E)","power":"100–240 VAC","pulse":"–","rs485":"No","inputs":"36","max_io":"180","option":"0","rs232c":"Yes","outputs":"24","program":"4","data_mem":"4","ethernet":"0","overhead":"0.1","expansion":"3","output_type":"Relay"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-S30DR-A', '{"usb":"Yes (USB 2.0 B-type)","type":"Standard (S)","power":"100–240 VAC","pulse":"–","rs485":"Yes (not isolated)","inputs":"18","max_io":"150","option":"0","rs232c":"Yes","outputs":"12","program":"8","data_mem":"8","ethernet":"0","overhead":"0.15","expansion":"3","output_type":"Relay"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-S30DT-D', '{"usb":"Yes (USB 2.0 B-type)","type":"Standard (S)","power":"24 VDC","pulse":"2","rs485":"Yes (not isolated)","inputs":"18","max_io":"150","option":"0","rs232c":"Yes","outputs":"12","program":"8","data_mem":"8","ethernet":"0","overhead":"0.15","expansion":"3","output_type":"Transistor (sinking)"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-S30DT1-D', '{"usb":"Yes (USB 2.0 B-type)","type":"Standard (S)","power":"24 VDC","pulse":"2","rs485":"Yes (not isolated)","inputs":"18","max_io":"150","option":"0","rs232c":"Yes","outputs":"12","program":"8","data_mem":"8","ethernet":"0","overhead":"0.15","expansion":"3","output_type":"Transistor (sourcing)"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-S40DR-A', '{"usb":"Yes (USB 2.0 B-type)","type":"Standard (S)","power":"100–240 VAC","pulse":"–","rs485":"Yes (not isolated)","inputs":"24","max_io":"160","option":"0","rs232c":"Yes","outputs":"16","program":"8","data_mem":"8","ethernet":"0","overhead":"0.15","expansion":"3","output_type":"Relay"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-S40DT-D', '{"usb":"Yes (USB 2.0 B-type)","type":"Standard (S)","power":"24 VDC","pulse":"2","rs485":"Yes (not isolated)","inputs":"24","max_io":"160","option":"0","rs232c":"Yes","outputs":"16","program":"8","data_mem":"8","ethernet":"0","overhead":"0.15","expansion":"3","output_type":"Transistor (sinking)"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-S40DT1-D', '{"usb":"Yes (USB 2.0 B-type)","type":"Standard (S)","power":"24 VDC","pulse":"2","rs485":"Yes (not isolated)","inputs":"24","max_io":"160","option":"0","rs232c":"Yes","outputs":"16","program":"8","data_mem":"8","ethernet":"0","overhead":"0.15","expansion":"3","output_type":"Transistor (sourcing)"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-S60DR-A', '{"usb":"Yes (USB 2.0 B-type)","type":"Standard (S)","power":"100–240 VAC","pulse":"–","rs485":"Yes (not isolated)","inputs":"36","max_io":"180","option":"0","rs232c":"Yes","outputs":"24","program":"8","data_mem":"8","ethernet":"0","overhead":"0.15","expansion":"3","output_type":"Relay"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-S60DT-D', '{"usb":"Yes (USB 2.0 B-type)","type":"Standard (S)","power":"24 VDC","pulse":"2","rs485":"Yes (not isolated)","inputs":"36","max_io":"180","option":"0","rs232c":"Yes","outputs":"24","program":"8","data_mem":"8","ethernet":"0","overhead":"0.15","expansion":"3","output_type":"Transistor (sinking)"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-S60DT1-D', '{"usb":"Yes (USB 2.0 B-type)","type":"Standard (S)","power":"24 VDC","pulse":"2","rs485":"Yes (not isolated)","inputs":"36","max_io":"180","option":"0","rs232c":"Yes","outputs":"24","program":"8","data_mem":"8","ethernet":"0","overhead":"0.15","expansion":"3","output_type":"Transistor (sourcing)"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N14DR-A', '{"usb":"No","type":"Network (N)","power":"100–240 VAC","pulse":"–","rs485":"No","inputs":"8","max_io":"14","option":"1","rs232c":"No","outputs":"6","program":"10","data_mem":"16","ethernet":"1","overhead":"0.2","expansion":"0","output_type":"Relay"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N14DT-A', '{"usb":"No","type":"Network (N)","power":"100–240 VAC","pulse":"2","rs485":"No","inputs":"8","max_io":"14","option":"1","rs232c":"No","outputs":"6","program":"10","data_mem":"16","ethernet":"1","overhead":"0.2","expansion":"0","output_type":"Transistor (sinking)"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N14DR-D', '{"usb":"No","type":"Network (N)","power":"24 VDC","pulse":"–","rs485":"No","inputs":"8","max_io":"14","option":"1","rs232c":"No","outputs":"6","program":"10","data_mem":"16","ethernet":"1","overhead":"0.2","expansion":"0","output_type":"Relay"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N14DT-D', '{"usb":"No","type":"Network (N)","power":"24 VDC","pulse":"2","rs485":"No","inputs":"8","max_io":"14","option":"1","rs232c":"No","outputs":"6","program":"10","data_mem":"16","ethernet":"1","overhead":"0.2","expansion":"0","output_type":"Transistor (sinking)"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N14DT1-D', '{"usb":"No","type":"Network (N)","power":"24 VDC","pulse":"2","rs485":"No","inputs":"8","max_io":"14","option":"1","rs232c":"No","outputs":"6","program":"10","data_mem":"16","ethernet":"1","overhead":"0.2","expansion":"0","output_type":"Transistor (sourcing)"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N20DR-A', '{"usb":"No","type":"Network (N)","power":"100–240 VAC","pulse":"–","rs485":"No","inputs":"12","max_io":"20","option":"1","rs232c":"No","outputs":"8","program":"10","data_mem":"16","ethernet":"1","overhead":"0.2","expansion":"0","output_type":"Relay"}'::jsonb, 19, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N20DT-A', '{"usb":"No","type":"Network (N)","power":"100–240 VAC","pulse":"2","rs485":"No","inputs":"12","max_io":"20","option":"1","rs232c":"No","outputs":"8","program":"10","data_mem":"16","ethernet":"1","overhead":"0.2","expansion":"0","output_type":"Transistor (sinking)"}'::jsonb, 20, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N20DR-D', '{"usb":"No","type":"Network (N)","power":"24 VDC","pulse":"–","rs485":"No","inputs":"12","max_io":"20","option":"1","rs232c":"No","outputs":"8","program":"10","data_mem":"16","ethernet":"1","overhead":"0.2","expansion":"0","output_type":"Relay"}'::jsonb, 21, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N20DT-D', '{"usb":"No","type":"Network (N)","power":"24 VDC","pulse":"2","rs485":"No","inputs":"12","max_io":"20","option":"1","rs232c":"No","outputs":"8","program":"10","data_mem":"16","ethernet":"1","overhead":"0.2","expansion":"0","output_type":"Transistor (sinking)"}'::jsonb, 22, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N20DT1-D', '{"usb":"No","type":"Network (N)","power":"24 VDC","pulse":"2","rs485":"No","inputs":"12","max_io":"20","option":"1","rs232c":"No","outputs":"8","program":"10","data_mem":"16","ethernet":"1","overhead":"0.2","expansion":"0","output_type":"Transistor (sourcing)"}'::jsonb, 23, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N30DR-A', '{"usb":"No","type":"Network (N)","power":"100–240 VAC","pulse":"–","rs485":"No","inputs":"18","max_io":"150","option":"2","rs232c":"No","outputs":"12","program":"10","data_mem":"16","ethernet":"2","overhead":"0.2","expansion":"3","output_type":"Relay"}'::jsonb, 24, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N30DT-A', '{"usb":"No","type":"Network (N)","power":"100–240 VAC","pulse":"4","rs485":"No","inputs":"18","max_io":"150","option":"2","rs232c":"No","outputs":"12","program":"10","data_mem":"16","ethernet":"2","overhead":"0.2","expansion":"3","output_type":"Transistor (sinking)"}'::jsonb, 25, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N30DR-D', '{"usb":"No","type":"Network (N)","power":"24 VDC","pulse":"–","rs485":"No","inputs":"18","max_io":"150","option":"2","rs232c":"No","outputs":"12","program":"10","data_mem":"16","ethernet":"2","overhead":"0.2","expansion":"3","output_type":"Relay"}'::jsonb, 26, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N30DT-D', '{"usb":"No","type":"Network (N)","power":"24 VDC","pulse":"4","rs485":"No","inputs":"18","max_io":"150","option":"2","rs232c":"No","outputs":"12","program":"10","data_mem":"16","ethernet":"2","overhead":"0.2","expansion":"3","output_type":"Transistor (sinking)"}'::jsonb, 27, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N30DT1-D', '{"usb":"No","type":"Network (N)","power":"24 VDC","pulse":"4","rs485":"No","inputs":"18","max_io":"150","option":"2","rs232c":"No","outputs":"12","program":"10","data_mem":"16","ethernet":"2","overhead":"0.2","expansion":"3","output_type":"Transistor (sourcing)"}'::jsonb, 28, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N40DR-A', '{"usb":"No","type":"Network (N)","power":"100–240 VAC","pulse":"–","rs485":"No","inputs":"24","max_io":"160","option":"2","rs232c":"No","outputs":"16","program":"10","data_mem":"16","ethernet":"2","overhead":"0.2","expansion":"3","output_type":"Relay"}'::jsonb, 29, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N40DT-A', '{"usb":"No","type":"Network (N)","power":"100–240 VAC","pulse":"4","rs485":"No","inputs":"24","max_io":"160","option":"2","rs232c":"No","outputs":"16","program":"10","data_mem":"16","ethernet":"2","overhead":"0.2","expansion":"3","output_type":"Transistor (sinking)"}'::jsonb, 30, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N40DR-D', '{"usb":"No","type":"Network (N)","power":"24 VDC","pulse":"–","rs485":"No","inputs":"24","max_io":"160","option":"2","rs232c":"No","outputs":"16","program":"10","data_mem":"16","ethernet":"2","overhead":"0.2","expansion":"3","output_type":"Relay"}'::jsonb, 31, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N40DT-D', '{"usb":"No","type":"Network (N)","power":"24 VDC","pulse":"4","rs485":"No","inputs":"24","max_io":"160","option":"2","rs232c":"No","outputs":"16","program":"10","data_mem":"16","ethernet":"2","overhead":"0.2","expansion":"3","output_type":"Transistor (sinking)"}'::jsonb, 32, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N40DT1-D', '{"usb":"No","type":"Network (N)","power":"24 VDC","pulse":"4","rs485":"No","inputs":"24","max_io":"160","option":"2","rs232c":"No","outputs":"16","program":"10","data_mem":"16","ethernet":"2","overhead":"0.2","expansion":"3","output_type":"Transistor (sourcing)"}'::jsonb, 33, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N60DR-A', '{"usb":"No","type":"Network (N)","power":"100–240 VAC","pulse":"–","rs485":"No","inputs":"36","max_io":"180","option":"2","rs232c":"No","outputs":"24","program":"10","data_mem":"16","ethernet":"2","overhead":"0.2","expansion":"3","output_type":"Relay"}'::jsonb, 34, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N60DT-A', '{"usb":"No","type":"Network (N)","power":"100–240 VAC","pulse":"4","rs485":"No","inputs":"36","max_io":"180","option":"2","rs232c":"No","outputs":"24","program":"10","data_mem":"16","ethernet":"2","overhead":"0.2","expansion":"3","output_type":"Transistor (sinking)"}'::jsonb, 35, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N60DR-D', '{"usb":"No","type":"Network (N)","power":"24 VDC","pulse":"–","rs485":"No","inputs":"36","max_io":"180","option":"2","rs232c":"No","outputs":"24","program":"10","data_mem":"16","ethernet":"2","overhead":"0.2","expansion":"3","output_type":"Relay"}'::jsonb, 36, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N60DT-D', '{"usb":"No","type":"Network (N)","power":"24 VDC","pulse":"4","rs485":"No","inputs":"36","max_io":"180","option":"2","rs232c":"No","outputs":"24","program":"10","data_mem":"16","ethernet":"2","overhead":"0.2","expansion":"3","output_type":"Transistor (sinking)"}'::jsonb, 37, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (45, 'CP2E-N60DT1-D', '{"usb":"No","type":"Network (N)","power":"24 VDC","pulse":"4","rs485":"No","inputs":"36","max_io":"180","option":"2","rs232c":"No","outputs":"24","program":"10","data_mem":"16","ethernet":"2","overhead":"0.2","expansion":"3","output_type":"Transistor (sourcing)"}'::jsonb, 38, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (46, 'CJ1M-CPU11', '{"io":"160","width":"31","current":"0.58","ld_time":"0.1","program":"5","data_mem":"32","exp_racks":"0","builtin_io":"–"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (46, 'CJ1M-CPU12', '{"io":"320","width":"31","current":"0.58","ld_time":"0.1","program":"10","data_mem":"32","exp_racks":"0","builtin_io":"–"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (46, 'CJ1M-CPU13', '{"io":"640","width":"31","current":"0.58","ld_time":"0.1","program":"20","data_mem":"32","exp_racks":"1","builtin_io":"–"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (46, 'CJ1M-CPU21', '{"io":"160","width":"49","current":"0.64","ld_time":"0.1","program":"5","data_mem":"32","exp_racks":"0","builtin_io":"10 inputs, 6 outputs (2 pulse outputs at 100 kHz, 1 PWM output)"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (46, 'CJ1M-CPU22', '{"io":"320","width":"49","current":"0.64","ld_time":"0.1","program":"10","data_mem":"32","exp_racks":"0","builtin_io":"10 inputs, 6 outputs (2 pulse outputs at 100 kHz, 2 PWM outputs)"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (46, 'CJ1M-CPU23', '{"io":"640","width":"49","current":"0.64","ld_time":"0.1","program":"20","data_mem":"32","exp_racks":"1","builtin_io":"10 inputs, 6 outputs (2 pulse outputs at 100 kHz, 2 PWM outputs)"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (46, 'CJ1G-CPU44', '{"io":"1,280","width":"62","current":"0.91","ld_time":"0.08","program":"30","data_mem":"64","exp_racks":"3","builtin_io":"–"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (46, 'CJ1G-CPU45', '{"io":"1,280","width":"62","current":"0.91","ld_time":"0.08","program":"60","data_mem":"128","exp_racks":"3","builtin_io":"–"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (46, 'CJ1G-CPU42H', '{"io":"960","width":"62","current":"0.91","ld_time":"0.04","program":"10","data_mem":"64","exp_racks":"2","builtin_io":"–"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (46, 'CJ1G-CPU43H', '{"io":"960","width":"62","current":"0.91","ld_time":"0.04","program":"20","data_mem":"64","exp_racks":"2","builtin_io":"–"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (46, 'CJ1G-CPU44H', '{"io":"1,280","width":"62","current":"0.91","ld_time":"0.04","program":"30","data_mem":"64","exp_racks":"3","builtin_io":"–"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (46, 'CJ1G-CPU45H', '{"io":"1,280","width":"62","current":"0.91","ld_time":"0.04","program":"60","data_mem":"128","exp_racks":"3","builtin_io":"–"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (46, 'CJ1H-CPU65H', '{"io":"2,560","width":"62","current":"0.99","ld_time":"0.02","program":"60","data_mem":"128","exp_racks":"3","builtin_io":"–"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (46, 'CJ1H-CPU66H', '{"io":"2,560","width":"62","current":"0.99","ld_time":"0.02","program":"120","data_mem":"256","exp_racks":"3","builtin_io":"–"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (46, 'CJ1H-CPU67H', '{"io":"2,560","width":"62","current":"0.99","ld_time":"0.02","program":"250","data_mem":"448","exp_racks":"3","builtin_io":"–"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (46, 'CJ1H-CPU64H-R', '{"io":"2,560","width":"62","current":"0.99","ld_time":"0.016","program":"30","data_mem":"64","exp_racks":"3","builtin_io":"–"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (46, 'CJ1H-CPU65H-R', '{"io":"2,560","width":"62","current":"0.99","ld_time":"0.016","program":"60","data_mem":"128","exp_racks":"3","builtin_io":"–"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (46, 'CJ1H-CPU66H-R', '{"io":"2,560","width":"62","current":"0.99","ld_time":"0.016","program":"120","data_mem":"256","exp_racks":"3","builtin_io":"–"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (46, 'CJ1H-CPU67H-R', '{"io":"2,560","width":"62","current":"0.99","ld_time":"0.016","program":"250","data_mem":"448","exp_racks":"3","builtin_io":"–"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (47, 'CJ2M-CPU11', '{"width":"31","serial":"RS-232C (built-in)","weight":"130","current":"0.5","program":"5","data_mem":"64","ethernet":"No","overhead":"160"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (47, 'CJ2M-CPU12', '{"width":"31","serial":"RS-232C (built-in)","weight":"130","current":"0.5","program":"10","data_mem":"64","ethernet":"No","overhead":"160"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (47, 'CJ2M-CPU13', '{"width":"31","serial":"RS-232C (built-in)","weight":"130","current":"0.5","program":"20","data_mem":"64","ethernet":"No","overhead":"160"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (47, 'CJ2M-CPU14', '{"width":"31","serial":"RS-232C (built-in)","weight":"130","current":"0.5","program":"30","data_mem":"160","ethernet":"No","overhead":"160"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (47, 'CJ2M-CPU15', '{"width":"31","serial":"RS-232C (built-in)","weight":"130","current":"0.5","program":"60","data_mem":"160","ethernet":"No","overhead":"160"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (47, 'CJ2M-CPU31', '{"width":"62","serial":"Via Serial Option Board","weight":"190","current":"0.7","program":"5","data_mem":"64","ethernet":"Yes","overhead":"270"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (47, 'CJ2M-CPU32', '{"width":"62","serial":"Via Serial Option Board","weight":"190","current":"0.7","program":"10","data_mem":"64","ethernet":"Yes","overhead":"270"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (47, 'CJ2M-CPU33', '{"width":"62","serial":"Via Serial Option Board","weight":"190","current":"0.7","program":"20","data_mem":"64","ethernet":"Yes","overhead":"270"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (47, 'CJ2M-CPU34', '{"width":"62","serial":"Via Serial Option Board","weight":"190","current":"0.7","program":"30","data_mem":"160","ethernet":"Yes","overhead":"270"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (47, 'CJ2M-CPU35', '{"width":"62","serial":"Via Serial Option Board","weight":"190","current":"0.7","program":"60","data_mem":"160","ethernet":"Yes","overhead":"270"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (48, 'CS1G-CPU42H', '{"io":"960","system":"CS1-H","current":"0.78","ld_time":"0.04","program":"10","data_mem":"64","exp_racks":"2","instructions":"Approx. 400"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (48, 'CS1G-CPU43H', '{"io":"960","system":"CS1-H","current":"0.78","ld_time":"0.04","program":"20","data_mem":"64","exp_racks":"2","instructions":"Approx. 400"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (48, 'CS1G-CPU44H', '{"io":"1,280","system":"CS1-H","current":"0.78","ld_time":"0.04","program":"30","data_mem":"64","exp_racks":"3","instructions":"Approx. 400"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (48, 'CS1G-CPU45H', '{"io":"5,120","system":"CS1-H","current":"0.78","ld_time":"0.04","program":"60","data_mem":"128","exp_racks":"7","instructions":"Approx. 400"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (48, 'CS1H-CPU63H', '{"io":"5,120","system":"CS1-H","current":"0.82","ld_time":"0.02","program":"20","data_mem":"64","exp_racks":"7","instructions":"Approx. 400"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (48, 'CS1H-CPU64H', '{"io":"5,120","system":"CS1-H","current":"0.82","ld_time":"0.02","program":"30","data_mem":"64","exp_racks":"7","instructions":"Approx. 400"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (48, 'CS1H-CPU65H', '{"io":"5,120","system":"CS1-H","current":"0.82","ld_time":"0.02","program":"60","data_mem":"128","exp_racks":"7","instructions":"Approx. 400"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (48, 'CS1H-CPU66H', '{"io":"5,120","system":"CS1-H","current":"0.82","ld_time":"0.02","program":"120","data_mem":"256","exp_racks":"7","instructions":"Approx. 400"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (48, 'CS1H-CPU67H', '{"io":"5,120","system":"CS1-H","current":"0.82","ld_time":"0.02","program":"250","data_mem":"448","exp_racks":"7","instructions":"Approx. 400"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (48, 'CS1D-CPU65H', '{"io":"5,120","system":"CS1D Duplex CPU","current":"0.82","ld_time":"0.02","program":"60","data_mem":"128","exp_racks":"7","instructions":"Approx. 440"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (48, 'CS1D-CPU67H', '{"io":"5,120","system":"CS1D Duplex CPU","current":"0.82","ld_time":"0.02","program":"250","data_mem":"448","exp_racks":"7","instructions":"Approx. 440"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (48, 'CS1D-CPU67HA', '{"io":"5,120","system":"CS1D Duplex CPU","current":"0.82","ld_time":"0.02","program":"250","data_mem":"448","exp_racks":"7","instructions":"Approx. 440"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (48, 'CS1D-CPU68HA', '{"io":"5,120","system":"CS1D Duplex CPU","current":"0.82","ld_time":"0.02","program":"400","data_mem":"832","exp_racks":"7","instructions":"Approx. 440"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (48, 'CS1D-CPU42S', '{"io":"960","system":"CS1D Single CPU","current":"–","ld_time":"0.02","program":"10","data_mem":"64","exp_racks":"2","instructions":"Approx. 470"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (48, 'CS1D-CPU44S', '{"io":"1,280","system":"CS1D Single CPU","current":"–","ld_time":"0.02","program":"30","data_mem":"64","exp_racks":"3","instructions":"Approx. 470"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (48, 'CS1D-CPU44SA', '{"io":"1,280","system":"CS1D Single CPU","current":"0.82","ld_time":"0.02","program":"30","data_mem":"64","exp_racks":"3","instructions":"Approx. 470"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (48, 'CS1D-CPU65S', '{"io":"5,120","system":"CS1D Single CPU","current":"0.82","ld_time":"0.02","program":"60","data_mem":"128","exp_racks":"7","instructions":"Approx. 470"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (48, 'CS1D-CPU67S', '{"io":"5,120","system":"CS1D Single CPU","current":"0.82","ld_time":"0.02","program":"250","data_mem":"448","exp_racks":"7","instructions":"Approx. 470"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (48, 'CS1D-CPU67SA', '{"io":"5,120","system":"CS1D Single CPU","current":"0.82","ld_time":"0.02","program":"250","data_mem":"448","exp_racks":"7","instructions":"Approx. 470"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (49, 'NX1P2-9024DT', '{"io":"24","dims":"130 × 100 × 71","power":"6.70","inputs":"14","weight":"590","outputs":"10","out_type":"NPN transistor","real_axes":"4","motion_axes":"0"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (49, 'NX1P2-9024DT1', '{"io":"24","dims":"130 × 100 × 71","power":"6.40","inputs":"14","weight":"590","outputs":"10","out_type":"PNP transistor","real_axes":"4","motion_axes":"0"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (49, 'NX1P2-1040DT', '{"io":"40","dims":"154 × 100 × 71","power":"7.05","inputs":"24","weight":"650","outputs":"16","out_type":"NPN transistor","real_axes":"6","motion_axes":"2"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (49, 'NX1P2-1040DT1', '{"io":"40","dims":"154 × 100 × 71","power":"6.85","inputs":"24","weight":"660","outputs":"16","out_type":"PNP transistor","real_axes":"6","motion_axes":"2"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (49, 'NX1P2-1140DT', '{"io":"40","dims":"154 × 100 × 71","power":"7.05","inputs":"24","weight":"650","outputs":"16","out_type":"NPN transistor","real_axes":"8","motion_axes":"4"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (49, 'NX1P2-1140DT1', '{"io":"40","dims":"154 × 100 × 71","power":"6.85","inputs":"24","weight":"660","outputs":"16","out_type":"PNP transistor","real_axes":"8","motion_axes":"4"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (50, 'NX102-9000', '{"type":"Standard","real_axes":"4","motion_axes":"0"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (50, 'NX102-1000', '{"type":"Standard","real_axes":"6","motion_axes":"2"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (50, 'NX102-1100', '{"type":"Standard","real_axes":"8","motion_axes":"4"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (50, 'NX102-1200', '{"type":"Standard","real_axes":"12","motion_axes":"8"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (50, 'NX102-9020', '{"type":"Database Connection","real_axes":"4","motion_axes":"0"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (50, 'NX102-1020', '{"type":"Database Connection","real_axes":"6","motion_axes":"2"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (50, 'NX102-1120', '{"type":"Database Connection","real_axes":"8","motion_axes":"4"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (50, 'NX102-1220', '{"type":"Database Connection","real_axes":"12","motion_axes":"8"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ501-1500', '{"db":"–","ld":"1.1","cnc":"–","axes":"64","secs":"–","type":"Standard (OPC UA)","robots":"–","slaves":"192","program":"20","nx_units":"4,096","var_retain":"2","omron_robots":"–","var_noretain":"4"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ501-1400', '{"db":"–","ld":"1.1","cnc":"–","axes":"32","secs":"–","type":"Standard (OPC UA)","robots":"–","slaves":"192","program":"20","nx_units":"4,096","var_retain":"2","omron_robots":"–","var_noretain":"4"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ501-1300', '{"db":"–","ld":"1.1","cnc":"–","axes":"16","secs":"–","type":"Standard (OPC UA)","robots":"–","slaves":"192","program":"20","nx_units":"4,096","var_retain":"2","omron_robots":"–","var_noretain":"4"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ301-1200', '{"db":"–","ld":"1.6","cnc":"–","axes":"8","secs":"–","type":"Standard","robots":"–","slaves":"192","program":"5","nx_units":"4,096","var_retain":"0.5","omron_robots":"–","var_noretain":"2"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ301-1100', '{"db":"–","ld":"1.6","cnc":"–","axes":"4","secs":"–","type":"Standard","robots":"–","slaves":"192","program":"5","nx_units":"4,096","var_retain":"0.5","omron_robots":"–","var_noretain":"2"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ101-1000', '{"db":"–","ld":"3.0","cnc":"–","axes":"2","secs":"–","type":"Standard","robots":"–","slaves":"64","program":"3","nx_units":"400","var_retain":"0.5","omron_robots":"–","var_noretain":"2"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ101-9000', '{"db":"–","ld":"3.0","cnc":"–","axes":"0","secs":"–","type":"Standard","robots":"–","slaves":"64","program":"3","nx_units":"400","var_retain":"0.5","omron_robots":"–","var_noretain":"2"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ501-1520', '{"db":"Yes","ld":"1.1","cnc":"0","axes":"64","secs":"No","type":"Database Connection","robots":"–","slaves":"192","program":"20","nx_units":"4,096","var_retain":"2","omron_robots":"–","var_noretain":"4"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ501-1420', '{"db":"Yes","ld":"1.1","cnc":"0","axes":"32","secs":"No","type":"Database Connection","robots":"–","slaves":"192","program":"20","nx_units":"4,096","var_retain":"2","omron_robots":"–","var_noretain":"4"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ501-1320', '{"db":"Yes","ld":"1.1","cnc":"0","axes":"16","secs":"No","type":"Database Connection","robots":"–","slaves":"192","program":"20","nx_units":"4,096","var_retain":"2","omron_robots":"–","var_noretain":"4"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ101-1020', '{"db":"Yes","ld":"3.0","cnc":"0","axes":"2","secs":"No","type":"Database Connection","robots":"–","slaves":"64","program":"3","nx_units":"400","var_retain":"0.5","omron_robots":"–","var_noretain":"2"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ101-9020', '{"db":"Yes","ld":"3.0","cnc":"0","axes":"0","secs":"No","type":"Database Connection","robots":"–","slaves":"64","program":"3","nx_units":"400","var_retain":"0.5","omron_robots":"–","var_noretain":"2"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ501-1340', '{"db":"No","ld":"1.1","cnc":"–","axes":"16","secs":"Yes","type":"SECS/GEM","robots":"–","slaves":"192","program":"20","nx_units":"4,096","var_retain":"2","omron_robots":"–","var_noretain":"4"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ501-4500', '{"db":"No","ld":"1.1","cnc":"–","axes":"64","secs":"–","type":"Robotics","robots":"8 max.","slaves":"192","program":"20","nx_units":"4,096","var_retain":"2","omron_robots":"–","var_noretain":"4"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ501-4400', '{"db":"No","ld":"1.1","cnc":"–","axes":"32","secs":"–","type":"Robotics","robots":"8 max.","slaves":"192","program":"20","nx_units":"4,096","var_retain":"2","omron_robots":"–","var_noretain":"4"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ501-4300', '{"db":"No","ld":"1.1","cnc":"–","axes":"16","secs":"–","type":"Robotics","robots":"8 max.","slaves":"192","program":"20","nx_units":"4,096","var_retain":"2","omron_robots":"–","var_noretain":"4"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ501-4310', '{"db":"No","ld":"1.1","cnc":"–","axes":"16","secs":"–","type":"Robotics","robots":"1","slaves":"192","program":"20","nx_units":"4,096","var_retain":"2","omron_robots":"–","var_noretain":"4"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ501-4320', '{"db":"Yes","ld":"1.1","cnc":"–","axes":"16","secs":"–","type":"Robotics","robots":"8 max.","slaves":"192","program":"20","nx_units":"4,096","var_retain":"2","omron_robots":"–","var_noretain":"4"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ501-R500', '{"db":"No","ld":"1.1","cnc":"–","axes":"64","secs":"–","type":"Robot Integrated","robots":"8 max.","slaves":"192","program":"20","nx_units":"4,096","var_retain":"2","omron_robots":"8 max.","var_noretain":"4"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ501-R520', '{"db":"Yes","ld":"1.1","cnc":"–","axes":"64","secs":"–","type":"Robot Integrated","robots":"8 max.","slaves":"192","program":"20","nx_units":"4,096","var_retain":"2","omron_robots":"8 max.","var_noretain":"4"}'::jsonb, 19, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ501-R400', '{"db":"No","ld":"1.1","cnc":"–","axes":"32","secs":"–","type":"Robot Integrated","robots":"8 max.","slaves":"192","program":"20","nx_units":"4,096","var_retain":"2","omron_robots":"8 max.","var_noretain":"4"}'::jsonb, 20, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ501-R420', '{"db":"Yes","ld":"1.1","cnc":"–","axes":"32","secs":"–","type":"Robot Integrated","robots":"8 max.","slaves":"192","program":"20","nx_units":"4,096","var_retain":"2","omron_robots":"8 max.","var_noretain":"4"}'::jsonb, 21, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ501-R300', '{"db":"No","ld":"1.1","cnc":"–","axes":"16","secs":"–","type":"Robot Integrated","robots":"8 max.","slaves":"192","program":"20","nx_units":"4,096","var_retain":"2","omron_robots":"8 max.","var_noretain":"4"}'::jsonb, 22, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ501-R320', '{"db":"Yes","ld":"1.1","cnc":"–","axes":"16","secs":"–","type":"Robot Integrated","robots":"8 max.","slaves":"192","program":"20","nx_units":"4,096","var_retain":"2","omron_robots":"8 max.","var_noretain":"4"}'::jsonb, 23, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (51, 'NJ501-5300', '{"db":"No","ld":"1.1","cnc":"16","axes":"16","secs":"–","type":"NC Integrated","robots":"–","slaves":"192","program":"20","nx_units":"4,096","var_retain":"2","omron_robots":"–","var_noretain":"4"}'::jsonb, 24, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (52, 'NY512-1300-1XX445K1X', '{"ram":"32","axes":"16","pcie":"1 slot","type":"Industrial Box PC","iface":"RS-232C","display":"–","storage":"128 GB SSD MLC"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (52, 'NY512-1300-0XX44370X', '{"ram":"8","axes":"16","pcie":"None","type":"Industrial Box PC","iface":"None","display":"–","storage":"256 GB CFast MLC"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (52, 'NY512-1400-1XX445K1X', '{"ram":"32","axes":"32","pcie":"1 slot","type":"Industrial Box PC","iface":"RS-232C","display":"–","storage":"128 GB SSD MLC"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (52, 'NY512-1400-0XX44370X', '{"ram":"8","axes":"32","pcie":"None","type":"Industrial Box PC","iface":"None","display":"–","storage":"256 GB CFast MLC"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (52, 'NY512-1500-1XX445K1X', '{"ram":"32","axes":"64","pcie":"1 slot","type":"Industrial Box PC","iface":"RS-232C","display":"–","storage":"128 GB SSD MLC"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (52, 'NY512-1500-0XX44370X', '{"ram":"8","axes":"64","pcie":"None","type":"Industrial Box PC","iface":"None","display":"–","storage":"256 GB CFast MLC"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (52, 'NY532-1300-011445700', '{"ram":"32","axes":"16","pcie":"None","type":"Industrial Panel PC","iface":"None","display":"12.1","storage":"256 GB CFast MLC"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (52, 'NY532-1300-011443600', '{"ram":"8","axes":"16","pcie":"None","type":"Industrial Panel PC","iface":"None","display":"12.1","storage":"128 GB CFast MLC"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (52, 'NY532-1400-011445700', '{"ram":"32","axes":"32","pcie":"None","type":"Industrial Panel PC","iface":"None","display":"12.1","storage":"256 GB CFast MLC"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (52, 'NY532-1400-011443600', '{"ram":"8","axes":"32","pcie":"None","type":"Industrial Panel PC","iface":"None","display":"12.1","storage":"128 GB CFast MLC"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (52, 'NY532-1500-011445700', '{"ram":"32","axes":"64","pcie":"None","type":"Industrial Panel PC","iface":"None","display":"12.1","storage":"256 GB CFast MLC"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (52, 'NY532-1500-011443600', '{"ram":"8","axes":"64","pcie":"None","type":"Industrial Panel PC","iface":"None","display":"12.1","storage":"128 GB CFast MLC"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (53, 'JAPMC-MC2100-E', '{"axes":"16","mass":"140","flash":"8","current":"0.5","hs_scan":"1–32","stations":"21","user_area":"5.5","ml_channels":"1"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (53, 'JAPMC-MC2102-E', '{"axes":"16","mass":"140","flash":"16","current":"0.5","hs_scan":"0.5–32","stations":"21","user_area":"11.5","ml_channels":"1"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (53, 'JAPMC-MC2140-E', '{"axes":"32","mass":"210","flash":"8","current":"1.0","hs_scan":"0.5–32","stations":"42","user_area":"5.5","ml_channels":"2"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (53, 'JAPMC-MC2142-E', '{"axes":"32","mass":"210","flash":"16","current":"1.0","hs_scan":"0.5–32","stations":"42","user_area":"11.5","ml_channels":"2"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (55, 'JEPMC-BU2200-E', '{"dims":"240 × 130 × 108","mass":"665","type":"Base unit MBU-01","ports":"–","slots":"9","current":"1.5","voltage":"85–132 / 198–276 VAC"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (55, 'JEPMC-BU2210-E', '{"dims":"240 × 130 × 108","mass":"520","type":"Base unit MBU-02","ports":"–","slots":"9","current":"3.0","voltage":"24 VDC ±20%"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (55, 'JEPMC-BU2220-E', '{"dims":"120 × 130 × 108","mass":"500","type":"Base unit MBU-03","ports":"–","slots":"4","current":"1.0","voltage":"24 VDC ±20%"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (55, 'JAPMC-CP2200-E', '{"dims":"–","mass":"–","type":"CPU module CPU-01","ports":"–","slots":"–","current":"–","voltage":"–"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (55, 'JAPMC-CP2210-E', '{"dims":"–","mass":"–","type":"CPU module CPU-02","ports":"USB, CF card slot","slots":"–","current":"–","voltage":"–"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (55, 'JAPMC-CP2220-E', '{"dims":"–","mass":"–","type":"CPU module CPU-03","ports":"Ethernet, CF card slot","slots":"–","current":"–","voltage":"–"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (55, 'JAPMC-CP2230-E', '{"dims":"–","mass":"–","type":"CPU module CPU-04","ports":"Ethernet","slots":"–","current":"–","voltage":"–"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (57, 'JAPMC-MC3100-1-E', '{"axes":"16","dims":"111.15 × 167.65 (W × D)","mass":"250","sram":"–","type":"MP3100 PCIe board","flash":"–","slots":"–","hs_scan":"0.125","voltage":"–","user_mem":"15","in_current":"–","out_current":"–"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (57, 'JAPMC-MC3100-2-E', '{"axes":"32","dims":"111.15 × 167.65 (W × D)","mass":"250","sram":"–","type":"MP3100 PCIe board","flash":"–","slots":"–","hs_scan":"0.125","voltage":"–","user_mem":"31","in_current":"–","out_current":"–"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (57, 'JAPMC-CP3301-1-E', '{"axes":"16","dims":"–","mass":"200","sram":"4","type":"MP3300 CPU-301","flash":"24","slots":"–","hs_scan":"0.25","voltage":"–","user_mem":"15","in_current":"–","out_current":"–"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (57, 'JAPMC-CP3301-2-E', '{"axes":"32","dims":"–","mass":"200","sram":"8","type":"MP3300 CPU-301","flash":"40","slots":"–","hs_scan":"0.25","voltage":"–","user_mem":"31","in_current":"–","out_current":"–"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (57, 'JAPMC-CP3302-1-E', '{"axes":"16","dims":"–","mass":"300","sram":"4","type":"MP3300 CPU-302","flash":"24","slots":"–","hs_scan":"0.125","voltage":"–","user_mem":"15","in_current":"–","out_current":"–"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (57, 'JAPMC-CP3302-2-E', '{"axes":"32","dims":"–","mass":"300","sram":"8","type":"MP3300 CPU-302","flash":"40","slots":"–","hs_scan":"0.125","voltage":"–","user_mem":"31","in_current":"–","out_current":"–"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (57, 'JEPMC-BU3301-E', '{"axes":"–","dims":"240 × 130 × 108","mass":"700","sram":"–","type":"MP3300 base unit MBU-301","flash":"–","slots":"8","hs_scan":"–","voltage":"100/200 VAC","user_mem":"–","in_current":"1.2/0.8","out_current":"9.0"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (57, 'JEPMC-BU3302-E', '{"axes":"–","dims":"240 × 130 × 108","mass":"700","sram":"–","type":"MP3300 base unit MBU-302","flash":"–","slots":"8","hs_scan":"–","voltage":"24 VDC","user_mem":"–","in_current":"3.1","out_current":"9.0"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (57, 'JEPMC-BU3303-E', '{"axes":"–","dims":"120 × 130 × 108","mass":"500","sram":"–","type":"MP3300 base unit MBU-303","flash":"–","slots":"3","hs_scan":"–","voltage":"24 VDC","user_mem":"–","in_current":"1.7","out_current":"4.5"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (57, 'JEPMC-BU3304-E', '{"axes":"–","dims":"64 × 130 × 108","mass":"400","sram":"–","type":"MP3300 base unit MBU-304","flash":"–","slots":"1","hs_scan":"–","voltage":"24 VDC","user_mem":"–","in_current":"1.0","out_current":"2.5"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (58, 'NYB3A-30610', '{"cpu":"Intel Atom x5-E3940","ram":"8","pcie":"None","cores":"–","iface":"None","cooling":"Fanless","storage":"128 GB CFast 3DTLC"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (58, 'NYB3A-30626', '{"cpu":"Intel Atom x5-E3940","ram":"8","pcie":"None","cores":"–","iface":"NY Monitor Link","cooling":"Fanless","storage":"256 GB CFast 3DTLC"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (58, 'NYB13-30611', '{"cpu":"Intel Core i3-1115GRE","ram":"8","pcie":"None","cores":"2 / 4","iface":"RS-232C","cooling":"Fanless","storage":"128 GB CFast 3DTLC"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (58, 'NYB13-30626', '{"cpu":"Intel Core i3-1115GRE","ram":"8","pcie":"None","cores":"2 / 4","iface":"NY Monitor Link","cooling":"Fanless","storage":"256 GB CFast 3DTLC"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (58, 'NYB65-30610', '{"cpu":"Intel Core i5-1145GRE","ram":"8","pcie":"None","cores":"4 / 8","iface":"None","cooling":"Fanless","storage":"128 GB CFast 3DTLC"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (58, 'NYB65-316G6', '{"cpu":"Intel Core i5-1145GRE","ram":"8","pcie":"None","cores":"4 / 8","iface":"NY Monitor Link","cooling":"Fanless","storage":"256 GB CFast 3DTLC"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (58, 'NYB55-416G6', '{"cpu":"Intel Core i5-1145GRE","ram":"16","pcie":"Yes","cores":"4 / 8","iface":"NY Monitor Link","cooling":"Active (fan)","storage":"256 GB SSD 3DTLC"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (58, 'NYB37-416G6', '{"cpu":"Intel Core i7-1185GRE","ram":"16","pcie":"Yes","cores":"4 / 8","iface":"NY Monitor Link","cooling":"Active (fan)","storage":"256 GB SSD 3DTLC"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (58, 'NYB2E-416H6', '{"cpu":"Intel Xeon W-11865MRE","ram":"16","pcie":"Yes","cores":"8 / 16","iface":"NY Monitor Link","cooling":"Active (fan)","storage":"512 GB SSD 3DTLC"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (59, 'NYP65-40620-12WC1000', '{"cpu":"Intel Core i5-1145GRE (fanless)","ram":"16","res":"1,280 × 800","iface":"None","display":"12.1","storage":"256 GB CFast 3DTLC"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (59, 'NYP65-30616-12WC1000', '{"cpu":"Intel Core i5-1145GRE (fanless)","ram":"8","res":"1,280 × 800","iface":"NY Monitor Link","display":"12.1","storage":"128 GB CFast 3DTLC"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (59, 'NYP13-40620-12WC1000', '{"cpu":"Intel Core i3-1115GRE","ram":"16","res":"1,280 × 800","iface":"None","display":"12.1","storage":"256 GB CFast 3DTLC"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (59, 'NYP13-30616-12WC1000', '{"cpu":"Intel Core i3-1115GRE","ram":"8","res":"1,280 × 800","iface":"NY Monitor Link","display":"12.1","storage":"128 GB CFast 3DTLC"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (59, 'NYP3A-40626-12WC1000', '{"cpu":"Intel Atom x5-E3940","ram":"16","res":"1,280 × 800","iface":"NY Monitor Link","display":"12.1","storage":"256 GB CFast 3DTLC"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (59, 'NYP3A-30616-12WC1000', '{"cpu":"Intel Atom x5-E3940","ram":"8","res":"1,280 × 800","iface":"NY Monitor Link","display":"12.1","storage":"128 GB CFast 3DTLC"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (59, 'NYP65-40626-15WC1000', '{"cpu":"Intel Core i5-1145GRE (fanless)","ram":"16","res":"1,280 × 800","iface":"NY Monitor Link","display":"15.4","storage":"256 GB CFast 3DTLC"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (59, 'NYP65-30610-15WC1000', '{"cpu":"Intel Core i5-1145GRE (fanless)","ram":"8","res":"1,280 × 800","iface":"None","display":"15.4","storage":"128 GB CFast 3DTLC"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (59, 'NYP13-40626-15WC1000', '{"cpu":"Intel Core i3-1115GRE","ram":"16","res":"1,280 × 800","iface":"NY Monitor Link","display":"15.4","storage":"256 GB CFast 3DTLC"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (59, 'NYP13-30610-15WC1000', '{"cpu":"Intel Core i3-1115GRE","ram":"8","res":"1,280 × 800","iface":"None","display":"15.4","storage":"128 GB CFast 3DTLC"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (59, 'NYP3A-40626-15WC1000', '{"cpu":"Intel Atom x5-E3940","ram":"16","res":"1,280 × 800","iface":"NY Monitor Link","display":"15.4","storage":"256 GB CFast 3DTLC"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (59, 'NYP3A-30610-15WC1000', '{"cpu":"Intel Atom x5-E3940","ram":"8","res":"1,280 × 800","iface":"None","display":"15.4","storage":"128 GB CFast 3DTLC"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (59, 'NYP37-60620-19WC1000', '{"cpu":"Intel Core i7-1185GRE","ram":"64","res":"1,920 × 1,080","iface":"None","display":"18.5","storage":"256 GB CFast 3DTLC"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (59, 'NYP37-40610-19WC1000', '{"cpu":"Intel Core i7-1185GRE","ram":"16","res":"1,920 × 1,080","iface":"None","display":"18.5","storage":"128 GB CFast 3DTLC"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (59, 'NYP65-40626-19WC1000', '{"cpu":"Intel Core i5-1145GRE (fanless)","ram":"16","res":"1,920 × 1,080","iface":"NY Monitor Link","display":"18.5","storage":"256 GB CFast 3DTLC"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (59, 'NYP65-30610-19WC1000', '{"cpu":"Intel Core i5-1145GRE (fanless)","ram":"8","res":"1,920 × 1,080","iface":"None","display":"18.5","storage":"128 GB CFast 3DTLC"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (59, 'NYP13-40626-19WC1000', '{"cpu":"Intel Core i3-1115GRE","ram":"16","res":"1,920 × 1,080","iface":"NY Monitor Link","display":"18.5","storage":"256 GB CFast 3DTLC"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (59, 'NYP13-30610-19WC1000', '{"cpu":"Intel Core i3-1115GRE","ram":"8","res":"1,920 × 1,080","iface":"None","display":"18.5","storage":"128 GB CFast 3DTLC"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (60, '3G3JX-AB002-EF', '{"emc":"C1","vout":"0–240","supply":"1-phase 200–240 V, 50/60 Hz","kva_low":"0.4","kva_high":"0.5","motor_kw":"0.2","in_current":"3.1","out_current":"1.4"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (60, '3G3JX-AB004-EF', '{"emc":"C1","vout":"0–240","supply":"1-phase 200–240 V, 50/60 Hz","kva_low":"0.9","kva_high":"1.0","motor_kw":"0.4","in_current":"5.8","out_current":"2.6"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (60, '3G3JX-AB007-EF', '{"emc":"C1","vout":"0–240","supply":"1-phase 200–240 V, 50/60 Hz","kva_low":"1.3","kva_high":"1.6","motor_kw":"0.75","in_current":"9.0","out_current":"4.0"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (60, '3G3JX-AB015-EF', '{"emc":"C1","vout":"0–240","supply":"1-phase 200–240 V, 50/60 Hz","kva_low":"2.4","kva_high":"2.9","motor_kw":"1.5","in_current":"16.0","out_current":"7.1"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (60, '3G3JX-AB022-EF', '{"emc":"C1","vout":"0–240","supply":"1-phase 200–240 V, 50/60 Hz","kva_low":"3.4","kva_high":"4.1","motor_kw":"2.2","in_current":"22.5","out_current":"10.0"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (60, '3G3JX-A2002-E', '{"emc":"–","vout":"0–240","supply":"3-phase 200–240 V, 50/60 Hz","kva_low":"0.4","kva_high":"0.5","motor_kw":"0.2","in_current":"1.8","out_current":"1.4"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (60, '3G3JX-A2004-E', '{"emc":"–","vout":"0–240","supply":"3-phase 200–240 V, 50/60 Hz","kva_low":"0.9","kva_high":"1.0","motor_kw":"0.4","in_current":"3.4","out_current":"2.6"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (60, '3G3JX-A2007-E', '{"emc":"–","vout":"0–240","supply":"3-phase 200–240 V, 50/60 Hz","kva_low":"1.3","kva_high":"1.6","motor_kw":"0.75","in_current":"5.2","out_current":"4.0"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (60, '3G3JX-A2015-E', '{"emc":"–","vout":"0–240","supply":"3-phase 200–240 V, 50/60 Hz","kva_low":"2.4","kva_high":"2.9","motor_kw":"1.5","in_current":"9.3","out_current":"7.1"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (60, '3G3JX-A2022-E', '{"emc":"–","vout":"0–240","supply":"3-phase 200–240 V, 50/60 Hz","kva_low":"3.4","kva_high":"4.1","motor_kw":"2.2","in_current":"13.0","out_current":"10.0"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (60, '3G3JX-A2037-E', '{"emc":"–","vout":"0–240","supply":"3-phase 200–240 V, 50/60 Hz","kva_low":"5.5","kva_high":"6.6","motor_kw":"3.7","in_current":"20.0","out_current":"15.9"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (60, '3G3JX-A2055-E', '{"emc":"–","vout":"0–240","supply":"3-phase 200–240 V, 50/60 Hz","kva_low":"8.3","kva_high":"9.9","motor_kw":"5.5","in_current":"30.0","out_current":"24.0"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (60, '3G3JX-A2075-E', '{"emc":"–","vout":"0–240","supply":"3-phase 200–240 V, 50/60 Hz","kva_low":"11.0","kva_high":"13.3","motor_kw":"7.5","in_current":"40.0","out_current":"32.0"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (60, '3G3JX-A4004-EF', '{"emc":"C2","vout":"0–480","supply":"3-phase 380–480 V, 50/60 Hz","kva_low":"0.9","kva_high":"1.2","motor_kw":"0.4","in_current":"2.0","out_current":"1.5"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (60, '3G3JX-A4007-EF', '{"emc":"C2","vout":"0–480","supply":"3-phase 380–480 V, 50/60 Hz","kva_low":"1.6","kva_high":"2.0","motor_kw":"0.75","in_current":"3.3","out_current":"2.5"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (60, '3G3JX-A4015-EF', '{"emc":"C2","vout":"0–480","supply":"3-phase 380–480 V, 50/60 Hz","kva_low":"2.5","kva_high":"3.1","motor_kw":"1.5","in_current":"5.0","out_current":"3.8"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (60, '3G3JX-A4022-EF', '{"emc":"C2","vout":"0–480","supply":"3-phase 380–480 V, 50/60 Hz","kva_low":"3.6","kva_high":"4.5","motor_kw":"2.2","in_current":"7.0","out_current":"5.5"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (60, '3G3JX-A4040-EF', '{"emc":"C2","vout":"0–480","supply":"3-phase 380–480 V, 50/60 Hz","kva_low":"5.6","kva_high":"7.1","motor_kw":"4.0","in_current":"11.0","out_current":"8.6"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (60, '3G3JX-A4055-EF', '{"emc":"C2","vout":"0–480","supply":"3-phase 380–480 V, 50/60 Hz","kva_low":"8.5","kva_high":"10.8","motor_kw":"5.5","in_current":"16.5","out_current":"13.0"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (60, '3G3JX-A4075-EF', '{"emc":"C2","vout":"0–480","supply":"3-phase 380–480 V, 50/60 Hz","kva_low":"10.5","kva_high":"13.3","motor_kw":"7.5","in_current":"20.0","out_current":"16.0"}'::jsonb, 19, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-AB001-EV2', '{"in_ct":"1.3","in_vt":"2.0","kw_ct":"0.1","kw_vt":"0.2","out_ct":"1.0","out_vt":"1.2","supply":"1-phase 200–240 V, 50/60 Hz","kva_h_ct":"0.3","kva_h_vt":"0.4","kva_l_ct":"0.2","kva_l_vt":"0.4"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-AB002-EV2', '{"in_ct":"3.0","in_vt":"3.6","kw_ct":"0.2","kw_vt":"0.4","out_ct":"1.6","out_vt":"1.9","supply":"1-phase 200–240 V, 50/60 Hz","kva_h_ct":"0.6","kva_h_vt":"0.7","kva_l_ct":"0.5","kva_l_vt":"0.6"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-AB004-EV2', '{"in_ct":"6.3","in_vt":"7.3","kw_ct":"0.4","kw_vt":"0.55","out_ct":"3.0","out_vt":"3.5","supply":"1-phase 200–240 V, 50/60 Hz","kva_h_ct":"1.2","kva_h_vt":"1.4","kva_l_ct":"1.0","kva_l_vt":"1.2"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-AB007-EV2', '{"in_ct":"11.5","in_vt":"13.8","kw_ct":"0.75","kw_vt":"1.1","out_ct":"5.0","out_vt":"6.0","supply":"1-phase 200–240 V, 50/60 Hz","kva_h_ct":"2.0","kva_h_vt":"2.4","kva_l_ct":"1.7","kva_l_vt":"2.0"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-AB015-EV2', '{"in_ct":"16.8","in_vt":"20.2","kw_ct":"1.5","kw_vt":"2.2","out_ct":"8.0","out_vt":"9.6","supply":"1-phase 200–240 V, 50/60 Hz","kva_h_ct":"3.3","kva_h_vt":"3.9","kva_l_ct":"2.7","kva_l_vt":"3.3"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-AB022-EV2', '{"in_ct":"22.0","in_vt":"24.0","kw_ct":"2.2","kw_vt":"3.0","out_ct":"11.0","out_vt":"12.0","supply":"1-phase 200–240 V, 50/60 Hz","kva_h_ct":"4.5","kva_h_vt":"4.9","kva_l_ct":"3.8","kva_l_vt":"4.1"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A2001-EV2', '{"in_ct":"1.0","in_vt":"1.2","kw_ct":"0.1","kw_vt":"0.2","out_ct":"1.0","out_vt":"1.2","supply":"3-phase 200–240 V, 50/60 Hz","kva_h_ct":"0.3","kva_h_vt":"0.4","kva_l_ct":"0.2","kva_l_vt":"0.4"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A2002-EV2', '{"in_ct":"1.6","in_vt":"1.9","kw_ct":"0.2","kw_vt":"0.4","out_ct":"1.6","out_vt":"1.9","supply":"3-phase 200–240 V, 50/60 Hz","kva_h_ct":"0.6","kva_h_vt":"0.7","kva_l_ct":"0.5","kva_l_vt":"0.6"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A2004-EV2', '{"in_ct":"3.3","in_vt":"3.9","kw_ct":"0.4","kw_vt":"0.55","out_ct":"3.0","out_vt":"3.5","supply":"3-phase 200–240 V, 50/60 Hz","kva_h_ct":"1.2","kva_h_vt":"1.4","kva_l_ct":"1.0","kva_l_vt":"1.2"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A2007-EV2', '{"in_ct":"6.0","in_vt":"7.2","kw_ct":"0.75","kw_vt":"1.1","out_ct":"5.0","out_vt":"6.0","supply":"3-phase 200–240 V, 50/60 Hz","kva_h_ct":"2.0","kva_h_vt":"2.4","kva_l_ct":"1.7","kva_l_vt":"2.0"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A2015-EV2', '{"in_ct":"9.0","in_vt":"10.8","kw_ct":"1.5","kw_vt":"2.2","out_ct":"8.0","out_vt":"9.6","supply":"3-phase 200–240 V, 50/60 Hz","kva_h_ct":"3.3","kva_h_vt":"3.9","kva_l_ct":"2.7","kva_l_vt":"3.3"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A2022-EV2', '{"in_ct":"12.7","in_vt":"13.9","kw_ct":"2.2","kw_vt":"3.0","out_ct":"11.0","out_vt":"12.0","supply":"3-phase 200–240 V, 50/60 Hz","kva_h_ct":"4.5","kva_h_vt":"4.9","kva_l_ct":"3.8","kva_l_vt":"4.1"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A2037-EV2', '{"in_ct":"20.5","in_vt":"23.0","kw_ct":"3.7","kw_vt":"5.5","out_ct":"17.5","out_vt":"19.6","supply":"3-phase 200–240 V, 50/60 Hz","kva_h_ct":"7.2","kva_h_vt":"8.1","kva_l_ct":"6.0","kva_l_vt":"6.7"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A2055-EV2', '{"in_ct":"30.8","in_vt":"37.0","kw_ct":"5.5","kw_vt":"7.5","out_ct":"25.0","out_vt":"30.0","supply":"3-phase 200–240 V, 50/60 Hz","kva_h_ct":"10.3","kva_h_vt":"12.4","kva_l_ct":"8.6","kva_l_vt":"10.3"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A2075-EV2', '{"in_ct":"39.6","in_vt":"48.0","kw_ct":"7.5","kw_vt":"11","out_ct":"33.0","out_vt":"40.0","supply":"3-phase 200–240 V, 50/60 Hz","kva_h_ct":"13.7","kva_h_vt":"16.6","kva_l_ct":"11.4","kva_l_vt":"13.8"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A2110-EV2', '{"in_ct":"57.1","in_vt":"68.0","kw_ct":"11","kw_vt":"15","out_ct":"47.0","out_vt":"56.0","supply":"3-phase 200–240 V, 50/60 Hz","kva_h_ct":"19.5","kva_h_vt":"23.2","kva_l_ct":"16.2","kva_l_vt":"19.3"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A2150-EV2', '{"in_ct":"62.6","in_vt":"72.0","kw_ct":"15","kw_vt":"18.5","out_ct":"60.0","out_vt":"69.0","supply":"3-phase 200–240 V, 50/60 Hz","kva_h_ct":"24.9","kva_h_vt":"28.6","kva_l_ct":"20.7","kva_l_vt":"23.9"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A4004-EV2', '{"in_ct":"1.8","in_vt":"2.1","kw_ct":"0.4","kw_vt":"0.75","out_ct":"1.8","out_vt":"2.1","supply":"3-phase 380–480 V, 50/60 Hz","kva_h_ct":"1.4","kva_h_vt":"1.7","kva_l_ct":"1.1","kva_l_vt":"1.3"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A4007-EV2', '{"in_ct":"3.6","in_vt":"4.3","kw_ct":"0.75","kw_vt":"1.5","out_ct":"3.4","out_vt":"4.1","supply":"3-phase 380–480 V, 50/60 Hz","kva_h_ct":"2.8","kva_h_vt":"3.4","kva_l_ct":"2.2","kva_l_vt":"2.6"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A4015-EV2', '{"in_ct":"5.2","in_vt":"5.9","kw_ct":"1.5","kw_vt":"2.2","out_ct":"4.8","out_vt":"5.4","supply":"3-phase 380–480 V, 50/60 Hz","kva_h_ct":"3.9","kva_h_vt":"4.4","kva_l_ct":"3.1","kva_l_vt":"3.5"}'::jsonb, 19, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A4022-EV2', '{"in_ct":"6.5","in_vt":"8.1","kw_ct":"2.2","kw_vt":"3.0","out_ct":"5.5","out_vt":"6.9","supply":"3-phase 380–480 V, 50/60 Hz","kva_h_ct":"4.5","kva_h_vt":"5.7","kva_l_ct":"3.6","kva_l_vt":"4.5"}'::jsonb, 20, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A4030-EV2', '{"in_ct":"7.7","in_vt":"9.4","kw_ct":"3.0","kw_vt":"4.0","out_ct":"7.2","out_vt":"8.8","supply":"3-phase 380–480 V, 50/60 Hz","kva_h_ct":"5.9","kva_h_vt":"7.3","kva_l_ct":"4.7","kva_l_vt":"5.7"}'::jsonb, 21, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A4040-EV2', '{"in_ct":"11.0","in_vt":"13.3","kw_ct":"4.0","kw_vt":"5.5","out_ct":"9.2","out_vt":"11.1","supply":"3-phase 380–480 V, 50/60 Hz","kva_h_ct":"7.6","kva_h_vt":"9.2","kva_l_ct":"6.0","kva_l_vt":"7.3"}'::jsonb, 22, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A4055-EV2', '{"in_ct":"16.9","in_vt":"20.0","kw_ct":"5.5","kw_vt":"7.5","out_ct":"14.8","out_vt":"17.5","supply":"3-phase 380–480 V, 50/60 Hz","kva_h_ct":"12.3","kva_h_vt":"14.5","kva_l_ct":"9.7","kva_l_vt":"11.5"}'::jsonb, 23, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A4075-EV2', '{"in_ct":"18.8","in_vt":"24.0","kw_ct":"7.5","kw_vt":"11","out_ct":"18.0","out_vt":"23.0","supply":"3-phase 380–480 V, 50/60 Hz","kva_h_ct":"14.9","kva_h_vt":"19.1","kva_l_ct":"11.8","kva_l_vt":"15.1"}'::jsonb, 24, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A4110-EV2', '{"in_ct":"29.4","in_vt":"38.0","kw_ct":"11","kw_vt":"15","out_ct":"24.0","out_vt":"31.0","supply":"3-phase 380–480 V, 50/60 Hz","kva_h_ct":"19.9","kva_h_vt":"25.7","kva_l_ct":"15.7","kva_l_vt":"20.4"}'::jsonb, 25, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (61, '3G3MX2-A4150-EV2', '{"in_ct":"35.9","in_vt":"44.0","kw_ct":"15","kw_vt":"18.5","out_ct":"31.0","out_vt":"38.0","supply":"3-phase 380–480 V, 50/60 Hz","kva_h_ct":"25.7","kva_h_vt":"31.5","kva_l_ct":"20.4","kva_l_vt":"25.0"}'::jsonb, 26, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A2004', '{"d":"140","h":"255","ip":"IP20","wd":"150","vib":"5.9","mass":"3","rmin":"50","in_ld":"4.4","in_nd":"3.8","kw_ld":"0.75","kw_nd":"0.4","cap_ld":"1.7","cap_nd":"1.5","in_vld":"5.2","kw_vld":"0.75","out_ld":"3.7","out_nd":"3.2","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"2.0","out_vld":"4.4"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A2007', '{"d":"140","h":"255","ip":"IP20","wd":"150","vib":"5.9","mass":"3","rmin":"50","in_ld":"7.5","in_nd":"6.0","kw_ld":"1.5","kw_nd":"0.75","cap_ld":"2.9","cap_nd":"2.3","in_vld":"9.5","kw_vld":"1.5","out_ld":"6.3","out_nd":"5.0","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"3.6","out_vld":"8.0"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A2015', '{"d":"140","h":"255","ip":"IP20","wd":"150","vib":"5.9","mass":"3","rmin":"35","in_ld":"11.2","in_nd":"9.5","kw_ld":"2.2","kw_nd":"1.5","cap_ld":"4.3","cap_nd":"3.6","in_vld":"12.4","kw_vld":"2.2","out_ld":"9.4","out_nd":"8.0","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"4.7","out_vld":"10.4"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A2022', '{"d":"140","h":"255","ip":"IP20","wd":"150","vib":"5.9","mass":"3","rmin":"35","in_ld":"14.3","in_nd":"13.1","kw_ld":"3.7","kw_nd":"2.2","cap_ld":"5.4","cap_nd":"5.0","in_vld":"18.6","kw_vld":"3.7","out_ld":"12.0","out_nd":"11.0","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"7.1","out_vld":"15.6"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A2037', '{"d":"140","h":"255","ip":"IP20","wd":"150","vib":"5.9","mass":"3","rmin":"35","in_ld":"23.3","in_nd":"20.8","kw_ld":"5.5","kw_nd":"3.7","cap_ld":"8.9","cap_nd":"7.9","in_vld":"27.1","kw_vld":"5.5","out_ld":"19.6","out_nd":"17.5","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"10.3","out_vld":"22.8"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A2055', '{"d":"170","h":"260","ip":"IP20","wd":"210","vib":"5.9","mass":"6","rmin":"16","in_ld":"35.7","in_nd":"29.8","kw_ld":"7.5","kw_nd":"5.5","cap_ld":"13.6","cap_nd":"11.3","in_vld":"39.3","kw_vld":"7.5","out_ld":"30.0","out_nd":"25.0","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"15.0","out_vld":"33.0"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A2075', '{"d":"170","h":"260","ip":"IP20","wd":"210","vib":"5.9","mass":"6","rmin":"10","in_ld":"47.6","in_nd":"38.1","kw_ld":"11","kw_nd":"7.5","cap_ld":"18.1","cap_nd":"14.5","in_vld":"54.8","kw_vld":"11","out_ld":"40.0","out_nd":"32.0","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"20.9","out_vld":"46.0"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A2110', '{"d":"170","h":"260","ip":"IP20","wd":"210","vib":"5.9","mass":"6","rmin":"10","in_ld":"66.7","in_nd":"54.8","kw_ld":"15","kw_nd":"11","cap_ld":"25.4","cap_nd":"20.9","in_vld":"71.4","kw_vld":"15","out_ld":"56.0","out_nd":"46.0","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"27.2","out_vld":"60.0"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A2150', '{"d":"190","h":"390","ip":"IP20","wd":"245","vib":"5.9","mass":"10","rmin":"7.5","in_ld":"86.9","in_nd":"76.2","kw_ld":"18.5","kw_nd":"15","cap_ld":"33.1","cap_nd":"29.0","in_vld":"95.2","kw_vld":"18.5","out_ld":"73.0","out_nd":"64.0","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"36.3","out_vld":"80.0"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A2185', '{"d":"190","h":"390","ip":"IP20","wd":"245","vib":"5.9","mass":"10","rmin":"7.5","in_ld":"101.2","in_nd":"90.5","kw_ld":"22","kw_nd":"18.5","cap_ld":"38.6","cap_nd":"34.5","in_vld":"110.7","kw_vld":"22","out_ld":"85.0","out_nd":"76.0","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"42.2","out_vld":"93.0"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A2220', '{"d":"190","h":"390","ip":"IP20","wd":"245","vib":"5.9","mass":"10","rmin":"5","in_ld":"134.5","in_nd":"113.1","kw_ld":"30","kw_nd":"22","cap_ld":"51.3","cap_nd":"43.1","in_vld":"147.6","kw_vld":"30","out_ld":"113","out_nd":"95.0","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"56.3","out_vld":"124"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A2300', '{"d":"195","h":"540","ip":"IP20","wd":"300","vib":"2.94","mass":"22","rmin":"–","in_ld":"166.7","in_nd":"145.2","kw_ld":"37","kw_nd":"30","cap_ld":"63.5","cap_nd":"55.3","in_vld":"182.1","kw_vld":"37","out_ld":"140","out_nd":"122","supply":"3-phase 200–240 V, 50/60 Hz","braking":"External regenerative braking unit","cap_vld":"69.4","out_vld":"153"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A2370', '{"d":"250","h":"550","ip":"IP20","wd":"390","vib":"2.94","mass":"33","rmin":"–","in_ld":"201.2","in_nd":"173.8","kw_ld":"45","kw_nd":"37","cap_ld":"76.7","cap_nd":"66.2","in_vld":"220.2","kw_vld":"45","out_ld":"169","out_nd":"146","supply":"3-phase 200–240 V, 50/60 Hz","braking":"External regenerative braking unit","cap_vld":"83.9","out_vld":"185"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A2450', '{"d":"250","h":"550","ip":"IP20","wd":"390","vib":"2.94","mass":"33","rmin":"–","in_ld":"250.0","in_nd":"216.7","kw_ld":"55","kw_nd":"45","cap_ld":"95.3","cap_nd":"82.6","in_vld":"272.6","kw_vld":"55","out_ld":"210","out_nd":"182","supply":"3-phase 200–240 V, 50/60 Hz","braking":"External regenerative braking unit","cap_vld":"103.9","out_vld":"229"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A2550', '{"d":"250","h":"700","ip":"IP20","wd":"480","vib":"2.94","mass":"47","rmin":"–","in_ld":"321.4","in_nd":"261.9","kw_ld":"75","kw_nd":"55","cap_ld":"122.5","cap_nd":"99.8","in_vld":"351.2","kw_vld":"75","out_ld":"270","out_nd":"220","supply":"3-phase 200–240 V, 50/60 Hz","braking":"External regenerative braking unit","cap_vld":"133.8","out_vld":"295"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A4007', '{"d":"140","h":"255","ip":"IP20","wd":"150","vib":"5.9","mass":"3","rmin":"100","in_ld":"3.7","in_nd":"3.0","kw_ld":"1.5","kw_nd":"0.75","cap_ld":"2.8","cap_nd":"2.3","in_vld":"4.9","kw_vld":"1.5","out_ld":"3.1","out_nd":"2.5","supply":"3-phase 380–500 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"3.7","out_vld":"4.1"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A4015', '{"d":"140","h":"255","ip":"IP20","wd":"150","vib":"5.9","mass":"3","rmin":"100","in_ld":"5.7","in_nd":"4.8","kw_ld":"2.2","kw_nd":"1.5","cap_ld":"4.4","cap_nd":"3.6","in_vld":"6.4","kw_vld":"2.2","out_ld":"4.8","out_nd":"4.0","supply":"3-phase 380–500 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"4.9","out_vld":"5.4"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A4022', '{"d":"140","h":"255","ip":"IP20","wd":"150","vib":"5.9","mass":"3","rmin":"100","in_ld":"8.0","in_nd":"6.5","kw_ld":"3.7","kw_nd":"2.2","cap_ld":"6.1","cap_nd":"5.0","in_vld":"9.9","kw_vld":"3.7","out_ld":"6.7","out_nd":"5.5","supply":"3-phase 380–500 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"7.5","out_vld":"8.3"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A4037', '{"d":"140","h":"255","ip":"IP20","wd":"150","vib":"5.9","mass":"3","rmin":"70","in_ld":"13.2","in_nd":"11.0","kw_ld":"5.5","kw_nd":"3.7","cap_ld":"10.1","cap_nd":"8.3","in_vld":"15.0","kw_vld":"5.5","out_ld":"11.1","out_nd":"9.2","supply":"3-phase 380–500 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"11.4","out_vld":"12.6"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A4055', '{"d":"170","h":"260","ip":"IP20","wd":"210","vib":"5.9","mass":"6","rmin":"70","in_ld":"19.0","in_nd":"17.6","kw_ld":"7.5","kw_nd":"5.5","cap_ld":"14.5","cap_nd":"13.4","in_vld":"20.8","kw_vld":"7.5","out_ld":"16.0","out_nd":"14.8","supply":"3-phase 380–500 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"15.9","out_vld":"17.5"}'::jsonb, 19, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A4075', '{"d":"170","h":"260","ip":"IP20","wd":"210","vib":"5.9","mass":"6","rmin":"35","in_ld":"26.2","in_nd":"22.6","kw_ld":"11","kw_nd":"7.5","cap_ld":"20.0","cap_nd":"17.2","in_vld":"29.8","kw_vld":"11","out_ld":"22.0","out_nd":"19.0","supply":"3-phase 380–500 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"22.7","out_vld":"25.0"}'::jsonb, 20, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A4110', '{"d":"170","h":"260","ip":"IP20","wd":"210","vib":"5.9","mass":"6","rmin":"35","in_ld":"34.5","in_nd":"29.8","kw_ld":"15","kw_nd":"11","cap_ld":"26.3","cap_nd":"22.7","in_vld":"36.9","kw_vld":"15","out_ld":"29.0","out_nd":"25.0","supply":"3-phase 380–500 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"28.1","out_vld":"31.0"}'::jsonb, 21, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A4150', '{"d":"190","h":"390","ip":"IP20","wd":"245","vib":"5.9","mass":"8.5","rmin":"24","in_ld":"44.0","in_nd":"38.1","kw_ld":"18.5","kw_nd":"15","cap_ld":"33.6","cap_nd":"29.0","in_vld":"47.6","kw_vld":"18.5","out_ld":"37.0","out_nd":"32.0","supply":"3-phase 380–500 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"36.3","out_vld":"40.0"}'::jsonb, 22, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A4185', '{"d":"190","h":"390","ip":"IP20","wd":"245","vib":"5.9","mass":"8.5","rmin":"24","in_ld":"51.2","in_nd":"46.4","kw_ld":"22","kw_nd":"18.5","cap_ld":"39.0","cap_nd":"35.4","in_vld":"56.0","kw_vld":"22","out_ld":"43.0","out_nd":"39.0","supply":"3-phase 380–500 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"42.6","out_vld":"47.0"}'::jsonb, 23, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A4220', '{"d":"190","h":"390","ip":"IP20","wd":"245","vib":"5.9","mass":"8.5","rmin":"20","in_ld":"67.9","in_nd":"57.1","kw_ld":"30","kw_nd":"22","cap_ld":"51.7","cap_nd":"43.5","in_vld":"73.8","kw_vld":"30","out_ld":"57.0","out_nd":"48.0","supply":"3-phase 380–500 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"56.3","out_vld":"62.0"}'::jsonb, 24, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A4300', '{"d":"195","h":"540","ip":"IP20","wd":"300","vib":"2.94","mass":"22","rmin":"15","in_ld":"83.3","in_nd":"72.6","kw_ld":"37","kw_nd":"30","cap_ld":"63.5","cap_nd":"55.3","in_vld":"91.7","kw_vld":"37","out_ld":"70.0","out_nd":"61.0","supply":"3-phase 380–500 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"69.9","out_vld":"77.0"}'::jsonb, 25, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A4370', '{"d":"250","h":"550","ip":"IP20","wd":"390","vib":"2.94","mass":"31","rmin":"15","in_ld":"101.2","in_nd":"89.3","kw_ld":"45","kw_nd":"37","cap_ld":"77.1","cap_nd":"68.0","in_vld":"110.7","kw_vld":"45","out_ld":"85.0","out_nd":"75.0","supply":"3-phase 380–500 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"84.4","out_vld":"93.0"}'::jsonb, 26, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A4450', '{"d":"250","h":"550","ip":"IP20","wd":"390","vib":"2.94","mass":"31","rmin":"10","in_ld":"125.0","in_nd":"108.3","kw_ld":"55","kw_nd":"45","cap_ld":"95.3","cap_nd":"82.6","in_vld":"138.1","kw_vld":"55","out_ld":"105","out_nd":"91.0","supply":"3-phase 380–500 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"105.2","out_vld":"116"}'::jsonb, 27, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-A4550', '{"d":"250","h":"550","ip":"IP20","wd":"390","vib":"2.94","mass":"31","rmin":"10","in_ld":"160.7","in_nd":"133.3","kw_ld":"75","kw_nd":"55","cap_ld":"122.5","cap_nd":"101.6","in_vld":"175.0","kw_vld":"75","out_ld":"135","out_nd":"112","supply":"3-phase 380–500 V, 50/60 Hz","braking":"Built-in BRD circuit (external resistor)","cap_vld":"133.4","out_vld":"147"}'::jsonb, 28, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-B4750', '{"d":"270","h":"700","ip":"IP00","wd":"390","vib":"2.94","mass":"41","rmin":"–","in_ld":"190.5","in_nd":"178.6","kw_ld":"90","kw_nd":"75","cap_ld":"145.2","cap_nd":"136.1","in_vld":"209.5","kw_vld":"90","out_ld":"160","out_nd":"150","supply":"3-phase 380–500 V, 50/60 Hz","braking":"External regenerative braking unit","cap_vld":"159.7","out_vld":"176"}'::jsonb, 29, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-B4900', '{"d":"270","h":"700","ip":"IP00","wd":"390","vib":"2.94","mass":"41","rmin":"–","in_ld":"232.1","in_nd":"214.3","kw_ld":"110","kw_nd":"90","cap_ld":"176.9","cap_nd":"163.3","in_vld":"253.6","kw_vld":"110","out_ld":"195","out_nd":"180","supply":"3-phase 380–500 V, 50/60 Hz","braking":"External regenerative braking unit","cap_vld":"193.2","out_vld":"213"}'::jsonb, 30, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-B411K', '{"d":"270","h":"740","ip":"IP00","wd":"480","vib":"2.94","mass":"53","rmin":"–","in_ld":"273.8","in_nd":"258.3","kw_ld":"132","kw_nd":"110","cap_ld":"208.7","cap_nd":"196.9","in_vld":"300.0","kw_vld":"132","out_ld":"230","out_nd":"217","supply":"3-phase 380–500 V, 50/60 Hz","braking":"External regenerative braking unit","cap_vld":"228.6","out_vld":"252"}'::jsonb, 31, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (62, '3G3RX2-B413K', '{"d":"270","h":"740","ip":"IP00","wd":"480","vib":"2.94","mass":"53","rmin":"–","in_ld":"345.2","in_nd":"309.5","kw_ld":"160","kw_nd":"132","cap_ld":"263.1","cap_nd":"235.9","in_vld":"376.2","kw_vld":"160","out_ld":"290","out_nd":"260","supply":"3-phase 380–500 V, 50/60 Hz","braking":"External regenerative braking unit","cap_vld":"286.7","out_vld":"316"}'::jsonb, 32, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A2004-E1F', '{"ip":"IP20","vib":"5.9","rmin":"50","kw_ct":"0.4","kw_vt":"0.75","out_ct":"3.0","out_vt":"3.7","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"1.2","kva_h_vt":"1.5","kva_l_ct":"1.0","kva_l_vt":"1.3"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A2007-E1F', '{"ip":"IP20","vib":"5.9","rmin":"50","kw_ct":"0.75","kw_vt":"1.5","out_ct":"5.0","out_vt":"6.3","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"2.0","kva_h_vt":"2.6","kva_l_ct":"1.7","kva_l_vt":"2.1"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A2015-E1F', '{"ip":"IP20","vib":"5.9","rmin":"35","kw_ct":"1.5","kw_vt":"2.2","out_ct":"7.5","out_vt":"9.4","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"3.1","kva_h_vt":"3.9","kva_l_ct":"2.5","kva_l_vt":"3.2"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A2022-E1F', '{"ip":"IP20","vib":"5.9","rmin":"35","kw_ct":"2.2","kw_vt":"3.7","out_ct":"10.5","out_vt":"12","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"4.3","kva_h_vt":"5.0","kva_l_ct":"3.6","kva_l_vt":"4.1"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A2037-E1F', '{"ip":"IP20","vib":"5.9","rmin":"35","kw_ct":"3.7","kw_vt":"5.5","out_ct":"16.5","out_vt":"19.6","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"6.8","kva_h_vt":"8.1","kva_l_ct":"5.7","kva_l_vt":"6.7"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A2055-E1F', '{"ip":"IP20","vib":"5.9","rmin":"16","kw_ct":"5.5","kw_vt":"7.5","out_ct":"24","out_vt":"30","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"9.9","kva_h_vt":"12.4","kva_l_ct":"8.3","kva_l_vt":"10.4"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A2075-E1F', '{"ip":"IP20","vib":"5.9","rmin":"10","kw_ct":"7.5","kw_vt":"11","out_ct":"32","out_vt":"44","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"13.3","kva_h_vt":"18.2","kva_l_ct":"11.0","kva_l_vt":"15.2"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A2110-E1F', '{"ip":"IP20","vib":"5.9","rmin":"10","kw_ct":"11","kw_vt":"15","out_ct":"46","out_vt":"58","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"19.1","kva_h_vt":"24.1","kva_l_ct":"15.9","kva_l_vt":"20.0"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A2150-E1F', '{"ip":"IP20","vib":"5.9","rmin":"7.5","kw_ct":"15","kw_vt":"18.5","out_ct":"64","out_vt":"73","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"26.6","kva_h_vt":"31.5","kva_l_ct":"22.1","kva_l_vt":"26.3"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A2185-E1F', '{"ip":"IP20","vib":"5.9","rmin":"7.5","kw_ct":"18.5","kw_vt":"22","out_ct":"76","out_vt":"85","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"31.5","kva_h_vt":"35.3","kva_l_ct":"26.3","kva_l_vt":"29.4"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A2220-E1F', '{"ip":"IP20","vib":"5.9","rmin":"5","kw_ct":"22","kw_vt":"30","out_ct":"95","out_vt":"113","supply":"3-phase 200–240 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"39.4","kva_h_vt":"46.9","kva_l_ct":"32.9","kva_l_vt":"39.1"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A2300-E1F', '{"ip":"IP20","vib":"2.94","rmin":"–","kw_ct":"30","kw_vt":"37","out_ct":"121","out_vt":"140","supply":"3-phase 200–240 V, 50/60 Hz","braking":"External regenerative braking unit","kva_h_ct":"50.2","kva_h_vt":"59.4","kva_l_ct":"41.9","kva_l_vt":"49.5"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A2370-E1F', '{"ip":"IP20","vib":"2.94","rmin":"–","kw_ct":"37","kw_vt":"45","out_ct":"145","out_vt":"169","supply":"3-phase 200–240 V, 50/60 Hz","braking":"External regenerative braking unit","kva_h_ct":"60.2","kva_h_vt":"71.0","kva_l_ct":"50.2","kva_l_vt":"59.2"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A2450-E1F', '{"ip":"IP20","vib":"2.94","rmin":"–","kw_ct":"45","kw_vt":"55","out_ct":"182","out_vt":"210","supply":"3-phase 200–240 V, 50/60 Hz","braking":"External regenerative braking unit","kva_h_ct":"75.6","kva_h_vt":"87.2","kva_l_ct":"63.0","kva_l_vt":"72.7"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A2550-E1F', '{"ip":"IP20","vib":"2.94","rmin":"–","kw_ct":"55","kw_vt":"75","out_ct":"220","out_vt":"270","supply":"3-phase 200–240 V, 50/60 Hz","braking":"External regenerative braking unit","kva_h_ct":"91.4","kva_h_vt":"112.2","kva_l_ct":"76.2","kva_l_vt":"93.5"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A4004-E1F', '{"ip":"IP20","vib":"5.9","rmin":"100","kw_ct":"0.4","kw_vt":"0.75","out_ct":"1.5","out_vt":"1.9","supply":"3-phase 380–480 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"1.2","kva_h_vt":"1.5","kva_l_ct":"1.0","kva_l_vt":"1.3"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A4007-E1F', '{"ip":"IP20","vib":"5.9","rmin":"100","kw_ct":"0.75","kw_vt":"1.5","out_ct":"2.5","out_vt":"3.1","supply":"3-phase 380–480 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"2.0","kva_h_vt":"2.5","kva_l_ct":"1.7","kva_l_vt":"2.1"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A4015-E1F', '{"ip":"IP20","vib":"5.9","rmin":"100","kw_ct":"1.5","kw_vt":"2.2","out_ct":"3.8","out_vt":"4.8","supply":"3-phase 380–480 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"3.1","kva_h_vt":"4.0","kva_l_ct":"2.5","kva_l_vt":"3.3"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A4022-E1F', '{"ip":"IP20","vib":"5.9","rmin":"100","kw_ct":"2.2","kw_vt":"4.0","out_ct":"5.3","out_vt":"6.7","supply":"3-phase 380–480 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"4.3","kva_h_vt":"5.5","kva_l_ct":"3.6","kva_l_vt":"4.6"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A4040-E1F', '{"ip":"IP20","vib":"5.9","rmin":"70","kw_ct":"4.0","kw_vt":"5.5","out_ct":"9.0","out_vt":"11.1","supply":"3-phase 380–480 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"7.4","kva_h_vt":"9.2","kva_l_ct":"6.2","kva_l_vt":"7.7"}'::jsonb, 19, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A4055-E1F', '{"ip":"IP20","vib":"5.9","rmin":"70","kw_ct":"5.5","kw_vt":"7.5","out_ct":"14","out_vt":"16","supply":"3-phase 380–480 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"11.6","kva_h_vt":"13.3","kva_l_ct":"9.7","kva_l_vt":"11.0"}'::jsonb, 20, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A4075-E1F', '{"ip":"IP20","vib":"5.9","rmin":"35","kw_ct":"7.5","kw_vt":"11","out_ct":"19","out_vt":"22","supply":"3-phase 380–480 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"15.8","kva_h_vt":"18.2","kva_l_ct":"13.1","kva_l_vt":"15.2"}'::jsonb, 21, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A4110-E1F', '{"ip":"IP20","vib":"5.9","rmin":"35","kw_ct":"11","kw_vt":"15","out_ct":"25","out_vt":"29","supply":"3-phase 380–480 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"20.7","kva_h_vt":"24.1","kva_l_ct":"17.3","kva_l_vt":"20.9"}'::jsonb, 22, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A4150-E1F', '{"ip":"IP20","vib":"5.9","rmin":"24","kw_ct":"15","kw_vt":"18.5","out_ct":"32","out_vt":"37","supply":"3-phase 380–480 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"26.6","kva_h_vt":"30.7","kva_l_ct":"22.1","kva_l_vt":"25.6"}'::jsonb, 23, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A4185-E1F', '{"ip":"IP20","vib":"5.9","rmin":"24","kw_ct":"18.5","kw_vt":"22","out_ct":"38","out_vt":"43","supply":"3-phase 380–480 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"31.5","kva_h_vt":"36.5","kva_l_ct":"26.3","kva_l_vt":"30.4"}'::jsonb, 24, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A4220-E1F', '{"ip":"IP20","vib":"5.9","rmin":"20","kw_ct":"22","kw_vt":"30","out_ct":"48","out_vt":"57","supply":"3-phase 380–480 V, 50/60 Hz","braking":"Internal BRD circuit (external resistor)","kva_h_ct":"39.9","kva_h_vt":"47.3","kva_l_ct":"33.2","kva_l_vt":"39.4"}'::jsonb, 25, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A4300-E1F', '{"ip":"IP20","vib":"2.94","rmin":"–","kw_ct":"30","kw_vt":"37","out_ct":"58","out_vt":"70","supply":"3-phase 380–480 V, 50/60 Hz","braking":"External regenerative braking unit","kva_h_ct":"48.2","kva_h_vt":"58.1","kva_l_ct":"40.1","kva_l_vt":"48.4"}'::jsonb, 26, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A4370-E1F', '{"ip":"IP20","vib":"2.94","rmin":"–","kw_ct":"37","kw_vt":"45","out_ct":"75","out_vt":"85","supply":"3-phase 380–480 V, 50/60 Hz","braking":"External regenerative braking unit","kva_h_ct":"62.3","kva_h_vt":"70.6","kva_l_ct":"51.9","kva_l_vt":"58.8"}'::jsonb, 27, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A4450-E1F', '{"ip":"IP20","vib":"2.94","rmin":"–","kw_ct":"45","kw_vt":"55","out_ct":"91","out_vt":"105","supply":"3-phase 380–480 V, 50/60 Hz","braking":"External regenerative braking unit","kva_h_ct":"75.6","kva_h_vt":"87.2","kva_l_ct":"63.0","kva_l_vt":"72.7"}'::jsonb, 28, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-A4550-E1F', '{"ip":"IP20","vib":"2.94","rmin":"–","kw_ct":"55","kw_vt":"75","out_ct":"112","out_vt":"135","supply":"3-phase 380–480 V, 50/60 Hz","braking":"External regenerative braking unit","kva_h_ct":"93.1","kva_h_vt":"112.2","kva_l_ct":"77.6","kva_l_vt":"93.5"}'::jsonb, 29, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-B4750-E1F', '{"ip":"IP00","vib":"2.94","rmin":"–","kw_ct":"75","kw_vt":"90","out_ct":"149","out_vt":"160","supply":"3-phase 380–480 V, 50/60 Hz","braking":"External regenerative braking unit","kva_h_ct":"123.8","kva_h_vt":"133","kva_l_ct":"103.2","kva_l_vt":"110.8"}'::jsonb, 30, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-B4900-E1F', '{"ip":"IP00","vib":"2.94","rmin":"–","kw_ct":"90","kw_vt":"110","out_ct":"176","out_vt":"195","supply":"3-phase 380–480 V, 50/60 Hz","braking":"External regenerative braking unit","kva_h_ct":"146.3","kva_h_vt":"162.1","kva_l_ct":"121.9","kva_l_vt":"135"}'::jsonb, 31, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-B411K-E1F', '{"ip":"IP00","vib":"2.94","rmin":"–","kw_ct":"110","kw_vt":"132","out_ct":"217","out_vt":"230","supply":"3-phase 380–480 V, 50/60 Hz","braking":"External regenerative braking unit","kva_h_ct":"180.4","kva_h_vt":"191.2","kva_l_ct":"150.3","kva_l_vt":"159.3"}'::jsonb, 32, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (63, '3G3RX-B413K-E1F', '{"ip":"IP00","vib":"2.94","rmin":"–","kw_ct":"132","kw_vt":"160","out_ct":"260","out_vt":"290","supply":"3-phase 380–480 V, 50/60 Hz","braking":"External regenerative braking unit","kva_h_ct":"216.1","kva_h_vt":"241.1","kva_l_ct":"180.1","kva_l_vt":"200.9"}'::jsonb, 33, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (64, 'CIMR-JCBA0001', '{"d":"76","w":"68","wB":"0.6","wJ":"0.6","cool":"Self-cooled","hd_a":"0.8","nd_a":"1.2","hd_fc":"10","hd_kw":"0.1","in_hd":"1.4","in_nd":"2.0","nd_kw":"0.2","hd_kva":"0.3","nd_kva":"0.5","supply":"Single-phase 200 V"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (64, 'CIMR-JCBA0002', '{"d":"76","w":"68","wB":"0.6","wJ":"0.6","cool":"Self-cooled","hd_a":"1.6","nd_a":"1.9","hd_fc":"10","hd_kw":"0.2","in_hd":"2.8","in_nd":"3.6","nd_kw":"0.4","hd_kva":"0.6","nd_kva":"0.7","supply":"Single-phase 200 V"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (64, 'CIMR-JCBA0003', '{"d":"118","w":"68","wB":"1.0","wJ":"0.8","cool":"Self-cooled","hd_a":"3.0","nd_a":"3.3","hd_fc":"10","hd_kw":"0.4","in_hd":"5.5","in_nd":"7.3","nd_kw":"0.75","hd_kva":"1.1","nd_kva":"1.3","supply":"Single-phase 200 V"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (64, 'CIMR-JCBA0006', '{"d":"137.5","w":"108","wB":"1.7","wJ":"0.6","cool":"Self-cooled","hd_a":"5.0","nd_a":"6.0","hd_fc":"10","hd_kw":"0.75","in_hd":"11.0","in_nd":"13.8","nd_kw":"1.1","hd_kva":"1.9","nd_kva":"2.3","supply":"Single-phase 200 V"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (64, 'CIMR-JCBA0010', '{"d":"154","w":"108","wB":"1.8","wJ":"0.6","cool":"Fan cooled","hd_a":"8.0","nd_a":"9.6","hd_fc":"8","hd_kw":"1.5","in_hd":"14.1","in_nd":"20.2","nd_kw":"2.2","hd_kva":"3.0","nd_kva":"3.7","supply":"Single-phase 200 V"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (64, 'CIMR-JC2A0001', '{"d":"76","w":"68","wB":"0.6","wJ":"0.6","cool":"Self-cooled","hd_a":"0.8","nd_a":"1.2","hd_fc":"10","hd_kw":"0.1","in_hd":"0.7","in_nd":"1.1","nd_kw":"0.2","hd_kva":"0.3","nd_kva":"0.5","supply":"Three-phase 200 V"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (64, 'CIMR-JC2A0002', '{"d":"76","w":"68","wB":"0.6","wJ":"0.6","cool":"Self-cooled","hd_a":"1.6","nd_a":"1.9","hd_fc":"10","hd_kw":"0.2","in_hd":"1.5","in_nd":"1.9","nd_kw":"0.4","hd_kva":"0.6","nd_kva":"0.7","supply":"Three-phase 200 V"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (64, 'CIMR-JC2A0004', '{"d":"108","w":"68","wB":"0.9","wJ":"0.7","cool":"Self-cooled","hd_a":"3.0","nd_a":"3.5","hd_fc":"10","hd_kw":"0.4","in_hd":"2.9","in_nd":"3.9","nd_kw":"0.75","hd_kva":"1.1","nd_kva":"1.3","supply":"Three-phase 200 V"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (64, 'CIMR-JC2A0006', '{"d":"128","w":"68","wB":"1.1","wJ":"0.7","cool":"Fan cooled","hd_a":"5.0","nd_a":"6.0","hd_fc":"10","hd_kw":"0.75","in_hd":"5.8","in_nd":"7.3","nd_kw":"1.1","hd_kva":"1.9","nd_kva":"2.3","supply":"Three-phase 200 V"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (64, 'CIMR-JC2A0010', '{"d":"129","w":"108","wB":"1.7","wJ":"1.0","cool":"Fan cooled","hd_a":"8.0","nd_a":"9.6","hd_fc":"8","hd_kw":"1.5","in_hd":"7.5","in_nd":"10.8","nd_kw":"2.2","hd_kva":"3.0","nd_kva":"3.7","supply":"Three-phase 200 V"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (64, 'CIMR-JC2A0012', '{"d":"137.5","w":"108","wB":"1.7","wJ":"1.0","cool":"Fan cooled","hd_a":"11.0","nd_a":"12.0","hd_fc":"8","hd_kw":"2.2","in_hd":"11.0","in_nd":"13.9","nd_kw":"3.0","hd_kva":"4.2","nd_kva":"4.6","supply":"Three-phase 200 V"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (64, 'CIMR-JC2A0020', '{"d":"143","w":"140","wB":"2.4","wJ":"1.3","cool":"Fan cooled","hd_a":"17.5","nd_a":"19.6","hd_fc":"8","hd_kw":"4.0","in_hd":"18.9","in_nd":"24.0","nd_kw":"5.5","hd_kva":"6.7","nd_kva":"7.5","supply":"Three-phase 200 V"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (64, 'CIMR-JC4A0001', '{"d":"81","w":"108","wB":"1.0","wJ":"0.9","cool":"Self-cooled","hd_a":"1.2","nd_a":"1.2","hd_fc":"8","hd_kw":"0.2","in_hd":"1.2","in_nd":"1.2","nd_kw":"0.4","hd_kva":"0.9","nd_kva":"0.9","supply":"Three-phase 400 V"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (64, 'CIMR-JC4A0002', '{"d":"99","w":"108","wB":"1.2","wJ":"0.9","cool":"Self-cooled","hd_a":"1.8","nd_a":"2.1","hd_fc":"8","hd_kw":"0.4","in_hd":"1.8","in_nd":"2.1","nd_kw":"0.75","hd_kva":"1.4","nd_kva":"1.6","supply":"Three-phase 400 V"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (64, 'CIMR-JC4A0004', '{"d":"137.5","w":"108","wB":"1.7","wJ":"1.0","cool":"Self-cooled","hd_a":"3.4","nd_a":"4.1","hd_fc":"8","hd_kw":"0.75","in_hd":"3.2","in_nd":"4.3","nd_kw":"1.5","hd_kva":"2.6","nd_kva":"3.1","supply":"Three-phase 400 V"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (64, 'CIMR-JC4A0005', '{"d":"154","w":"108","wB":"1.7","wJ":"1.0","cool":"Fan cooled","hd_a":"4.8","nd_a":"5.4","hd_fc":"8","hd_kw":"1.5","in_hd":"4.4","in_nd":"5.9","nd_kw":"2.2","hd_kva":"3.7","nd_kva":"4.1","supply":"Three-phase 400 V"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (64, 'CIMR-JC4A0007', '{"d":"154","w":"108","wB":"1.7","wJ":"1.1","cool":"Fan cooled","hd_a":"5.5","nd_a":"6.9","hd_fc":"8","hd_kw":"2.2","in_hd":"6.0","in_nd":"8.1","nd_kw":"3.0","hd_kva":"4.2","nd_kva":"5.3","supply":"Three-phase 400 V"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (64, 'CIMR-JC4A0009', '{"d":"154","w":"108","wB":"1.7","wJ":"1.1","cool":"Fan cooled","hd_a":"7.2","nd_a":"8.8","hd_fc":"8","hd_kw":"3.0","in_hd":"8.2","in_nd":"9.4","nd_kw":"3.7","hd_kva":"5.5","nd_kva":"6.7","supply":"Three-phase 400 V"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (64, 'CIMR-JC4A0011', '{"d":"143","w":"140","wB":"2.4","wJ":"1.3","cool":"Fan cooled","hd_a":"9.2","nd_a":"11.1","hd_fc":"8","hd_kw":"3.7","in_hd":"10.4","in_nd":"14.0","nd_kw":"5.5","hd_kva":"7.0","nd_kva":"8.5","supply":"Three-phase 400 V"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VCBA0001', '{"wB":"0.6","wF":"0.8","wH":"4.9","wJ":"0.6","hd_a":"0.8","nd_a":"1.2","hd_fc":"10","hd_kw":"0.1","in_hd":"1.4","in_nd":"2.0","nd_kw":"0.18","hd_kva":"0.3","nd_kva":"0.5","supply":"Single-phase 200 V"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VCBA0002', '{"wB":"0.6","wF":"0.8","wH":"4.9","wJ":"0.6","hd_a":"1.6","nd_a":"1.9","hd_fc":"10","hd_kw":"0.18","in_hd":"2.8","in_nd":"3.6","nd_kw":"0.37","hd_kva":"0.6","nd_kva":"0.7","supply":"Single-phase 200 V"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VCBA0003', '{"wB":"1.0","wF":"1.2","wH":"5.1","wJ":"0.8","hd_a":"3.0","nd_a":"3.3","hd_fc":"10","hd_kw":"0.55","in_hd":"5.5","in_nd":"7.3","nd_kw":"0.75","hd_kva":"1.1","nd_kva":"1.3","supply":"Single-phase 200 V"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VCBA0006', '{"wB":"1.7","wF":"1.9","wH":"5.7","wJ":"1.1","hd_a":"5.0","nd_a":"6.0","hd_fc":"10","hd_kw":"0.75","in_hd":"11.0","in_nd":"13.8","nd_kw":"1.1","hd_kva":"1.9","nd_kva":"2.3","supply":"Single-phase 200 V"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VCBA0010', '{"wB":"1.8","wF":"2.0","wH":"5.8","wJ":"1.1","hd_a":"8.0","nd_a":"9.6","hd_fc":"8","hd_kw":"1.5","in_hd":"14.1","in_nd":"20.2","nd_kw":"2.2","hd_kva":"3.0","nd_kva":"3.7","supply":"Single-phase 200 V"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VCBA0012', '{"wB":"2.4","wF":"2.6","wH":"6.1","wJ":"1.4","hd_a":"11.0","nd_a":"12.0","hd_fc":"8","hd_kw":"2.2","in_hd":"20.6","in_nd":"24.0","nd_kw":"3.0","hd_kva":"4.2","nd_kva":"4.6","supply":"Single-phase 200 V"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VCBA0018', '{"wB":"3.0","wF":"3.3","wH":"–","wJ":"–","hd_a":"17.5","nd_a":"–","hd_fc":"8","hd_kw":"4.0","in_hd":"35.0","in_nd":"–","nd_kw":"–","hd_kva":"6.7","nd_kva":"–","supply":"Single-phase 200 V"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC2A0001', '{"wB":"0.6","wF":"0.8","wH":"–","wJ":"0.6","hd_a":"0.8","nd_a":"1.2","hd_fc":"10","hd_kw":"0.1","in_hd":"0.7","in_nd":"1.1","nd_kw":"0.18","hd_kva":"0.3","nd_kva":"0.5","supply":"Three-phase 200 V"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC2A0002', '{"wB":"0.6","wF":"0.8","wH":"–","wJ":"0.6","hd_a":"1.6","nd_a":"1.9","hd_fc":"10","hd_kw":"0.2","in_hd":"1.5","in_nd":"1.9","nd_kw":"0.37","hd_kva":"0.6","nd_kva":"0.7","supply":"Three-phase 200 V"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC2A0004', '{"wB":"1.0","wF":"1.1","wH":"–","wJ":"0.7","hd_a":"3.0","nd_a":"3.5","hd_fc":"10","hd_kw":"0.4","in_hd":"2.9","in_nd":"3.9","nd_kw":"0.75","hd_kva":"1.1","nd_kva":"1.3","supply":"Three-phase 200 V"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC2A0006', '{"wB":"1.1","wF":"1.3","wH":"–","wJ":"0.7","hd_a":"5.0","nd_a":"6.0","hd_fc":"10","hd_kw":"0.75","in_hd":"5.8","in_nd":"7.3","nd_kw":"1.1","hd_kva":"1.9","nd_kva":"2.3","supply":"Three-phase 200 V"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC2A0010', '{"wB":"1.7","wF":"1.9","wH":"–","wJ":"1.0","hd_a":"8.0","nd_a":"9.6","hd_fc":"8","hd_kw":"1.5","in_hd":"7.5","in_nd":"10.8","nd_kw":"2.2","hd_kva":"3.0","nd_kva":"3.7","supply":"Three-phase 200 V"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC2A0012', '{"wB":"1.7","wF":"1.9","wH":"–","wJ":"1.0","hd_a":"11.0","nd_a":"12.0","hd_fc":"8","hd_kw":"2.2","in_hd":"11.0","in_nd":"13.9","nd_kw":"3.0","hd_kva":"4.2","nd_kva":"4.6","supply":"Three-phase 200 V"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC2A0020', '{"wB":"2.4","wF":"2.6","wH":"–","wJ":"1.3","hd_a":"17.5","nd_a":"19.6","hd_fc":"8","hd_kw":"4.0","in_hd":"18.9","in_nd":"24.0","nd_kw":"5.5","hd_kva":"6.7","nd_kva":"7.5","supply":"Three-phase 200 V"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC2A0030', '{"wB":"–","wF":"3.8","wH":"–","wJ":"3.2","hd_a":"25.0","nd_a":"30.0","hd_fc":"8","hd_kw":"5.5","in_hd":"24.0","in_nd":"37.0","nd_kw":"7.5","hd_kva":"9.5","nd_kva":"11.4","supply":"Three-phase 200 V"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC2A0040', '{"wB":"–","wF":"3.8","wH":"–","wJ":"3.2","hd_a":"33.0","nd_a":"40.0","hd_fc":"8","hd_kw":"7.5","in_hd":"37.0","in_nd":"52.0","nd_kw":"11.0","hd_kva":"12.6","nd_kva":"15.2","supply":"Three-phase 200 V"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC2A0056', '{"wB":"–","wF":"5.5","wH":"–","wJ":"4.6","hd_a":"47.0","nd_a":"56.0","hd_fc":"8","hd_kw":"11.0","in_hd":"52.0","in_nd":"68.0","nd_kw":"15.0","hd_kva":"17.9","nd_kva":"21.3","supply":"Three-phase 200 V"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC2A0069', '{"wB":"–","wF":"9.2","wH":"–","wJ":"7.0","hd_a":"60.0","nd_a":"69.0","hd_fc":"8","hd_kw":"15.0","in_hd":"68.0","in_nd":"80.0","nd_kw":"18.5","hd_kva":"22.9","nd_kva":"26.3","supply":"Three-phase 200 V"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC4A0001', '{"wB":"1.0","wF":"1.2","wH":"5.2","wJ":"0.9","hd_a":"1.2","nd_a":"1.2","hd_fc":"8","hd_kw":"0.37","in_hd":"1.2","in_nd":"1.2","nd_kw":"0.37","hd_kva":"0.9","nd_kva":"0.9","supply":"Three-phase 400 V"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC4A0002', '{"wB":"1.2","wF":"1.4","wH":"5.2","wJ":"0.9","hd_a":"1.8","nd_a":"2.1","hd_fc":"8","hd_kw":"0.55","in_hd":"1.8","in_nd":"2.1","nd_kw":"0.75","hd_kva":"1.4","nd_kva":"1.6","supply":"Three-phase 400 V"}'::jsonb, 19, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC4A0004', '{"wB":"1.7","wF":"1.9","wH":"5.3","wJ":"1.0","hd_a":"3.4","nd_a":"4.1","hd_fc":"8","hd_kw":"1.1","in_hd":"3.2","in_nd":"4.3","nd_kw":"1.5","hd_kva":"2.6","nd_kva":"3.1","supply":"Three-phase 400 V"}'::jsonb, 20, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC4A0005', '{"wB":"1.7","wF":"1.9","wH":"5.3","wJ":"1.0","hd_a":"4.8","nd_a":"5.4","hd_fc":"8","hd_kw":"1.5","in_hd":"4.4","in_nd":"5.9","nd_kw":"2.2","hd_kva":"3.7","nd_kva":"4.1","supply":"Three-phase 400 V"}'::jsonb, 21, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC4A0007', '{"wB":"1.7","wF":"1.9","wH":"5.7","wJ":"1.1","hd_a":"5.5","nd_a":"6.9","hd_fc":"8","hd_kw":"2.2","in_hd":"6.0","in_nd":"8.1","nd_kw":"3.0","hd_kva":"4.2","nd_kva":"5.3","supply":"Three-phase 400 V"}'::jsonb, 22, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC4A0009', '{"wB":"1.7","wF":"1.9","wH":"5.7","wJ":"1.1","hd_a":"7.2","nd_a":"8.8","hd_fc":"8","hd_kw":"3.0","in_hd":"8.2","in_nd":"9.4","nd_kw":"4.0","hd_kva":"5.5","nd_kva":"6.7","supply":"Three-phase 400 V"}'::jsonb, 23, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC4A0011', '{"wB":"2.4","wF":"2.6","wH":"6.0","wJ":"1.3","hd_a":"9.2","nd_a":"11.1","hd_fc":"8","hd_kw":"4.0","in_hd":"10.4","in_nd":"14.0","nd_kw":"5.5","hd_kva":"7.0","nd_kva":"8.5","supply":"Three-phase 400 V"}'::jsonb, 24, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC4A0018', '{"wB":"–","wF":"3.8","wH":"19.8","wJ":"3.1","hd_a":"14.8","nd_a":"17.5","hd_fc":"8","hd_kw":"5.5","in_hd":"15.0","in_nd":"20.0","nd_kw":"7.5","hd_kva":"11.3","nd_kva":"13.3","supply":"Three-phase 400 V"}'::jsonb, 25, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC4A0023', '{"wB":"–","wF":"3.8","wH":"19.9","wJ":"3.2","hd_a":"18.0","nd_a":"23.0","hd_fc":"8","hd_kw":"7.5","in_hd":"20.0","in_nd":"24.0","nd_kw":"11.0","hd_kva":"13.7","nd_kva":"17.5","supply":"Three-phase 400 V"}'::jsonb, 26, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC4A0031', '{"wB":"–","wF":"5.2","wH":"21.0","wJ":"4.3","hd_a":"24.0","nd_a":"31.0","hd_fc":"8","hd_kw":"11.0","in_hd":"29.0","in_nd":"38.0","nd_kw":"15.0","hd_kva":"18.3","nd_kva":"23.6","supply":"Three-phase 400 V"}'::jsonb, 27, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (65, 'CIMR-VC4A0038', '{"wB":"–","wF":"5.5","wH":"21.3","wJ":"4.6","hd_a":"31.0","nd_a":"38.0","hd_fc":"8","hd_kw":"15.0","in_hd":"39.0","in_nd":"44.0","nd_kw":"18.5","hd_kva":"23.6","nd_kva":"29.0","supply":"Three-phase 400 V"}'::jsonb, 28, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50CB001', '{"h":"128","w":"68","a_hd":"0.8","a_nd":"1.2","d_no":"76","d_emc":"116","d_fin":"71","kw_hd":"0.1","kw_nd":"0.18","wt_no":"0.5","wt_emc":"0.7","wt_fin":"0.6","voltage":"200 V, 1-phase"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50CB002', '{"h":"128","w":"68","a_hd":"1.6","a_nd":"1.9","d_no":"76","d_emc":"116","d_fin":"71","kw_hd":"0.25","kw_nd":"0.37","wt_no":"0.5","wt_emc":"0.7","wt_fin":"0.6","voltage":"200 V, 1-phase"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50CB004', '{"h":"128","w":"68","a_hd":"3","a_nd":"3.5","d_no":"118","d_emc":"158","d_fin":"81","kw_hd":"0.55","kw_nd":"0.75","wt_no":"0.8","wt_emc":"1","wt_fin":"0.6","voltage":"200 V, 1-phase"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50CB006', '{"h":"128","w":"108","a_hd":"5","a_nd":"6","d_no":"137.5","d_emc":"182.5","d_fin":"81","kw_hd":"1.1","kw_nd":"1.1","wt_no":"1.5","wt_emc":"1.8","wt_fin":"0.9","voltage":"200 V, 1-phase"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50CB010', '{"h":"128","w":"108","a_hd":"8","a_nd":"9.6","d_no":"154","d_emc":"199","d_fin":"92.5","kw_hd":"1.5","kw_nd":"2.2","wt_no":"1.5","wt_emc":"1.8","wt_fin":"1","voltage":"200 V, 1-phase"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50CB012', '{"h":"128","w":"140","a_hd":"11","a_nd":"12.2","d_no":"163","d_emc":"203","d_fin":"98","kw_hd":"2.2","kw_nd":"3.0","wt_no":"2.1","wt_emc":"2.7","wt_fin":"1.2","voltage":"200 V, 1-phase"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50CB018', '{"h":"128","w":"170","a_hd":"17.6","a_nd":"–","d_no":"180","d_emc":"–","d_fin":"–","kw_hd":"4.0","kw_nd":"–","wt_no":"2.9","wt_emc":"–","wt_fin":"–","voltage":"200 V, 1-phase"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C2001', '{"h":"128","w":"68","a_hd":"0.8","a_nd":"1.2","d_no":"76","d_emc":"116","d_fin":"71","kw_hd":"0.1","kw_nd":"0.18","wt_no":"0.5","wt_emc":"0.6","wt_fin":"0.6","voltage":"200 V, 3-phase"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C2002', '{"h":"128","w":"68","a_hd":"1.6","a_nd":"1.9","d_no":"76","d_emc":"116","d_fin":"71","kw_hd":"0.25","kw_nd":"0.37","wt_no":"0.5","wt_emc":"0.6","wt_fin":"0.6","voltage":"200 V, 3-phase"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C2004', '{"h":"128","w":"68","a_hd":"3","a_nd":"3.5","d_no":"108","d_emc":"148","d_fin":"71","kw_hd":"0.55","kw_nd":"0.75","wt_no":"0.8","wt_emc":"0.9","wt_fin":"0.6","voltage":"200 V, 3-phase"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C2006', '{"h":"128","w":"68","a_hd":"5","a_nd":"6","d_no":"128","d_emc":"168","d_fin":"71","kw_hd":"1.1","kw_nd":"1.1","wt_no":"0.9","wt_emc":"1.1","wt_fin":"0.6","voltage":"200 V, 3-phase"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C2008', '{"h":"128","w":"108","a_hd":"6.9","a_nd":"8","d_no":"129","d_emc":"174","d_fin":"72.5","kw_hd":"1.1","kw_nd":"1.5","wt_no":"1.5","wt_emc":"1.6","wt_fin":"0.8","voltage":"200 V, 3-phase"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C2010', '{"h":"128","w":"108","a_hd":"8","a_nd":"9.6","d_no":"129","d_emc":"174","d_fin":"72.5","kw_hd":"1.5","kw_nd":"2.2","wt_no":"1.5","wt_emc":"1.6","wt_fin":"0.8","voltage":"200 V, 3-phase"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C2012', '{"h":"128","w":"108","a_hd":"11","a_nd":"12.2","d_no":"137.5","d_emc":"182.5","d_fin":"81","kw_hd":"2.2","kw_nd":"3.0","wt_no":"1.5","wt_emc":"1.6","wt_fin":"0.9","voltage":"200 V, 3-phase"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C2018', '{"h":"128","w":"140","a_hd":"14","a_nd":"17.5","d_no":"143","d_emc":"193","d_fin":"78","kw_hd":"3.0","kw_nd":"3.7","wt_no":"2","wt_emc":"2.4","wt_fin":"1.2","voltage":"200 V, 3-phase"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C2021', '{"h":"128","w":"140","a_hd":"17.6","a_nd":"21","d_no":"143","d_emc":"193","d_fin":"78","kw_hd":"4.0","kw_nd":"5.5","wt_no":"2","wt_emc":"2.4","wt_fin":"1.2","voltage":"200 V, 3-phase"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C2030', '{"h":"260","w":"140","a_hd":"25","a_nd":"30","d_no":"140","d_emc":"196","d_fin":"145","kw_hd":"5.5","kw_nd":"7.5","wt_no":"3.4","wt_emc":"3.9","wt_fin":"2.9","voltage":"200 V, 3-phase"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C2042', '{"h":"260","w":"140","a_hd":"33","a_nd":"42","d_no":"140","d_emc":"196","d_fin":"145","kw_hd":"7.5","kw_nd":"11","wt_no":"3.6","wt_emc":"4.1","wt_fin":"3.1","voltage":"200 V, 3-phase"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C2056', '{"h":"300","w":"180","a_hd":"47","a_nd":"56","d_no":"143","d_emc":"196","d_fin":"147","kw_hd":"11","kw_nd":"15","wt_no":"5.5","wt_emc":"6","wt_fin":"4.5","voltage":"200 V, 3-phase"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C2070', '{"h":"350","w":"220","a_hd":"60","a_nd":"70","d_no":"187","d_emc":"216","d_fin":"152","kw_hd":"15","kw_nd":"18.5","wt_no":"7.5","wt_emc":"8.5","wt_fin":"6.0","voltage":"200 V, 3-phase"}'::jsonb, 19, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C2082', '{"h":"350","w":"220","a_hd":"75","a_nd":"82","d_no":"187","d_emc":"216","d_fin":"–","kw_hd":"18.5","kw_nd":"22","wt_no":"8","wt_emc":"9","wt_fin":"–","voltage":"200 V, 3-phase"}'::jsonb, 20, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C4001', '{"h":"128","w":"108","a_hd":"1.2","a_nd":"1.2","d_no":"81","d_emc":"126","d_fin":"75","kw_hd":"0.37","kw_nd":"0.37","wt_no":"0.8","wt_emc":"1.4","wt_fin":"0.8","voltage":"400 V, 3-phase"}'::jsonb, 21, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C4002', '{"h":"128","w":"108","a_hd":"1.8","a_nd":"2.1","d_no":"99","d_emc":"144","d_fin":"75","kw_hd":"0.55","kw_nd":"0.75","wt_no":"0.9","wt_emc":"1.5","wt_fin":"0.8","voltage":"400 V, 3-phase"}'::jsonb, 22, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C4004', '{"h":"128","w":"108","a_hd":"3.4","a_nd":"4.1","d_no":"137.5","d_emc":"182.5","d_fin":"83.5","kw_hd":"1.1","kw_nd":"1.5","wt_no":"1.5","wt_emc":"1.9","wt_fin":"0.9","voltage":"400 V, 3-phase"}'::jsonb, 23, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C4005', '{"h":"128","w":"108","a_hd":"4.8","a_nd":"5.4","d_no":"137.5","d_emc":"182.5","d_fin":"83.5","kw_hd":"1.5","kw_nd":"2.2","wt_no":"1.5","wt_emc":"1.9","wt_fin":"1.0","voltage":"400 V, 3-phase"}'::jsonb, 24, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C4007', '{"h":"128","w":"108","a_hd":"5.6","a_nd":"7.1","d_no":"154","d_emc":"199","d_fin":"100","kw_hd":"2.2","kw_nd":"3.0","wt_no":"1.5","wt_emc":"1.9","wt_fin":"1.0","voltage":"400 V, 3-phase"}'::jsonb, 25, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C4009', '{"h":"128","w":"108","a_hd":"7.3","a_nd":"8.9","d_no":"154","d_emc":"199","d_fin":"100","kw_hd":"3.0","kw_nd":"4.0","wt_no":"1.5","wt_emc":"1.9","wt_fin":"1.0","voltage":"400 V, 3-phase"}'::jsonb, 26, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C4012', '{"h":"128","w":"140","a_hd":"9.2","a_nd":"11.9","d_no":"143","d_emc":"193","d_fin":"78","kw_hd":"4.0","kw_nd":"5.5","wt_no":"2","wt_emc":"2.6","wt_fin":"1.2","voltage":"400 V, 3-phase"}'::jsonb, 27, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C4018', '{"h":"260","w":"140","a_hd":"14.8","a_nd":"17.5","d_no":"140","d_emc":"196","d_fin":"145","kw_hd":"5.5","kw_nd":"7.5","wt_no":"3","wt_emc":"3.9","wt_fin":"2.6","voltage":"400 V, 3-phase"}'::jsonb, 28, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C4023', '{"h":"260","w":"140","a_hd":"18","a_nd":"23.4","d_no":"140","d_emc":"196","d_fin":"145","kw_hd":"7.5","kw_nd":"11","wt_no":"3.2","wt_emc":"3.9","wt_fin":"2.8","voltage":"400 V, 3-phase"}'::jsonb, 29, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C4031', '{"h":"300","w":"180","a_hd":"24","a_nd":"31","d_no":"143","d_emc":"196","d_fin":"147","kw_hd":"11","kw_nd":"15","wt_no":"4.6","wt_emc":"5.5","wt_fin":"4.1","voltage":"400 V, 3-phase"}'::jsonb, 30, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C4038', '{"h":"300","w":"180","a_hd":"31","a_nd":"38","d_no":"143","d_emc":"196","d_fin":"147","kw_hd":"15","kw_nd":"18.5","wt_no":"4.8","wt_emc":"5.5","wt_fin":"4.3","voltage":"400 V, 3-phase"}'::jsonb, 31, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C4044', '{"h":"350","w":"190","a_hd":"39","a_nd":"44","d_no":"204","d_emc":"251","d_fin":"–","kw_hd":"18.5","kw_nd":"22","wt_no":"6.5","wt_emc":"8","wt_fin":"–","voltage":"400 V, 3-phase"}'::jsonb, 32, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (66, 'GA50C4060', '{"h":"350","w":"190","a_hd":"45","a_nd":"60","d_no":"204","d_emc":"251","d_fin":"–","kw_hd":"22","kw_nd":"30","wt_no":"6.5","wt_emc":"8.5","wt_fin":"–","voltage":"400 V, 3-phase"}'::jsonb, 33, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C2004BBA', '{"brk":"Built-in","dcl":"No","a_hd":"3.2","a_nd":"3.5","encl":"IP20","kw_hd":"0.55","kw_nd":"0.75","voltage":"200 V, 3-phase"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C2006BBA', '{"brk":"Built-in","dcl":"No","a_hd":"5.0","a_nd":"6.0","encl":"IP20","kw_hd":"0.75","kw_nd":"1.1","voltage":"200 V, 3-phase"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C2010BBA', '{"brk":"Built-in","dcl":"No","a_hd":"8.0","a_nd":"9.6","encl":"IP20","kw_hd":"1.5","kw_nd":"2.2","voltage":"200 V, 3-phase"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C2012BBA', '{"brk":"Built-in","dcl":"No","a_hd":"11","a_nd":"12.2","encl":"IP20","kw_hd":"2.2","kw_nd":"3.0","voltage":"200 V, 3-phase"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C2021BBA', '{"brk":"Built-in","dcl":"No","a_hd":"17.5","a_nd":"21","encl":"IP20","kw_hd":"4.0","kw_nd":"5.5","voltage":"200 V, 3-phase"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C2030BBA', '{"brk":"Built-in","dcl":"No","a_hd":"25","a_nd":"30","encl":"IP20","kw_hd":"5.5","kw_nd":"7.5","voltage":"200 V, 3-phase"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C2042BBA', '{"brk":"Built-in","dcl":"No","a_hd":"33","a_nd":"42","encl":"IP20","kw_hd":"7.5","kw_nd":"11","voltage":"200 V, 3-phase"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C2056BBA', '{"brk":"Built-in","dcl":"No","a_hd":"47","a_nd":"56","encl":"IP20","kw_hd":"11","kw_nd":"15","voltage":"200 V, 3-phase"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C2070BBA', '{"brk":"Built-in","dcl":"No","a_hd":"60","a_nd":"70","encl":"IP20","kw_hd":"15","kw_nd":"18.5","voltage":"200 V, 3-phase"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C2082BBA', '{"brk":"Built-in","dcl":"No","a_hd":"75","a_nd":"82","encl":"IP20","kw_hd":"18.5","kw_nd":"22","voltage":"200 V, 3-phase"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C2110BBA', '{"brk":"Built-in","dcl":"Built-in","a_hd":"88","a_nd":"110","encl":"IP20","kw_hd":"22","kw_nd":"30","voltage":"200 V, 3-phase"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C2138BBA', '{"brk":"Built-in","dcl":"Built-in","a_hd":"115","a_nd":"138","encl":"IP20","kw_hd":"30","kw_nd":"37","voltage":"200 V, 3-phase"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C2169BBA', '{"brk":"Built-in","dcl":"Built-in","a_hd":"145","a_nd":"169","encl":"IP20","kw_hd":"37","kw_nd":"45","voltage":"200 V, 3-phase"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C2211BBA', '{"brk":"Built-in","dcl":"Built-in","a_hd":"180","a_nd":"211","encl":"IP20","kw_hd":"45","kw_nd":"55","voltage":"200 V, 3-phase"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C2257BBA', '{"brk":"Built-in","dcl":"Built-in","a_hd":"215","a_nd":"257","encl":"IP20","kw_hd":"55","kw_nd":"75","voltage":"200 V, 3-phase"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C2313BBA', '{"brk":"Built-in","dcl":"Built-in","a_hd":"283","a_nd":"313","encl":"IP20","kw_hd":"75","kw_nd":"90","voltage":"200 V, 3-phase"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C2360BBA', '{"brk":"No","dcl":"Built-in","a_hd":"346","a_nd":"360","encl":"IP20","kw_hd":"90","kw_nd":"110","voltage":"200 V, 3-phase"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C2415BBA', '{"brk":"No","dcl":"Built-in","a_hd":"415","a_nd":"–","encl":"IP20","kw_hd":"110","kw_nd":"–","voltage":"200 V, 3-phase"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4002BBA', '{"brk":"Built-in","dcl":"No","a_hd":"1.8","a_nd":"2.1","encl":"IP20","kw_hd":"0.55","kw_nd":"0.75","voltage":"400 V, 3-phase"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4004BBA', '{"brk":"Built-in","dcl":"No","a_hd":"3.4","a_nd":"4.1","encl":"IP20","kw_hd":"0.75","kw_nd":"1.5","voltage":"400 V, 3-phase"}'::jsonb, 19, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4005BBA', '{"brk":"Built-in","dcl":"No","a_hd":"4.8","a_nd":"5.4","encl":"IP20","kw_hd":"1.5","kw_nd":"2.2","voltage":"400 V, 3-phase"}'::jsonb, 20, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4007BBA', '{"brk":"Built-in","dcl":"No","a_hd":"5.5","a_nd":"7.1","encl":"IP20","kw_hd":"2.2","kw_nd":"3.0","voltage":"400 V, 3-phase"}'::jsonb, 21, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4009BBA', '{"brk":"Built-in","dcl":"No","a_hd":"7.2","a_nd":"8.9","encl":"IP20","kw_hd":"3.0","kw_nd":"3.7","voltage":"400 V, 3-phase"}'::jsonb, 22, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4012BBA', '{"brk":"Built-in","dcl":"No","a_hd":"9.2","a_nd":"11.9","encl":"IP20","kw_hd":"3.7","kw_nd":"5.5","voltage":"400 V, 3-phase"}'::jsonb, 23, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4018BBA', '{"brk":"Built-in","dcl":"No","a_hd":"14.8","a_nd":"17.5","encl":"IP20","kw_hd":"5.5","kw_nd":"7.5","voltage":"400 V, 3-phase"}'::jsonb, 24, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4023BBA', '{"brk":"Built-in","dcl":"No","a_hd":"18","a_nd":"23.4","encl":"IP20","kw_hd":"7.5","kw_nd":"11","voltage":"400 V, 3-phase"}'::jsonb, 25, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4031BBA', '{"brk":"Built-in","dcl":"No","a_hd":"24","a_nd":"31","encl":"IP20","kw_hd":"11","kw_nd":"15","voltage":"400 V, 3-phase"}'::jsonb, 26, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4038BBA', '{"brk":"Built-in","dcl":"No","a_hd":"31","a_nd":"38","encl":"IP20","kw_hd":"15","kw_nd":"18.5","voltage":"400 V, 3-phase"}'::jsonb, 27, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4044BBA', '{"brk":"Built-in","dcl":"No","a_hd":"39","a_nd":"44","encl":"IP20","kw_hd":"18.5","kw_nd":"22","voltage":"400 V, 3-phase"}'::jsonb, 28, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4060BBA', '{"brk":"Built-in","dcl":"Built-in","a_hd":"45","a_nd":"59.6","encl":"IP20","kw_hd":"22","kw_nd":"30","voltage":"400 V, 3-phase"}'::jsonb, 29, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4075BBA', '{"brk":"Built-in","dcl":"Built-in","a_hd":"60","a_nd":"74.9","encl":"IP20","kw_hd":"30","kw_nd":"37","voltage":"400 V, 3-phase"}'::jsonb, 30, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4089BBA', '{"brk":"Built-in","dcl":"Built-in","a_hd":"75","a_nd":"89.2","encl":"IP20","kw_hd":"37","kw_nd":"45","voltage":"400 V, 3-phase"}'::jsonb, 31, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4103BBA', '{"brk":"Built-in","dcl":"Built-in","a_hd":"91","a_nd":"103","encl":"IP20","kw_hd":"45","kw_nd":"55","voltage":"400 V, 3-phase"}'::jsonb, 32, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4140BBA', '{"brk":"Built-in","dcl":"Built-in","a_hd":"112","a_nd":"140","encl":"IP20","kw_hd":"55","kw_nd":"75","voltage":"400 V, 3-phase"}'::jsonb, 33, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4168BBA', '{"brk":"Built-in","dcl":"Built-in","a_hd":"150","a_nd":"168","encl":"IP20","kw_hd":"75","kw_nd":"90","voltage":"400 V, 3-phase"}'::jsonb, 34, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4208BBA', '{"brk":"No","dcl":"Built-in","a_hd":"180","a_nd":"208","encl":"IP20","kw_hd":"90","kw_nd":"110","voltage":"400 V, 3-phase"}'::jsonb, 35, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4250BBA', '{"brk":"No","dcl":"Built-in","a_hd":"216","a_nd":"250","encl":"IP20","kw_hd":"110","kw_nd":"132","voltage":"400 V, 3-phase"}'::jsonb, 36, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4296BBA', '{"brk":"No","dcl":"Built-in","a_hd":"260","a_nd":"296","encl":"IP20","kw_hd":"132","kw_nd":"160","voltage":"400 V, 3-phase"}'::jsonb, 37, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4371BBA', '{"brk":"No","dcl":"Built-in","a_hd":"304","a_nd":"371","encl":"IP20","kw_hd":"160","kw_nd":"200","voltage":"400 V, 3-phase"}'::jsonb, 38, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4389BBA', '{"brk":"No","dcl":"Built-in","a_hd":"371","a_nd":"389","encl":"IP20","kw_hd":"200","kw_nd":"220","voltage":"400 V, 3-phase"}'::jsonb, 39, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4453BBA', '{"brk":"No","dcl":"Built-in","a_hd":"414","a_nd":"453","encl":"IP20","kw_hd":"220","kw_nd":"250","voltage":"400 V, 3-phase"}'::jsonb, 40, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4568BBA', '{"brk":"No","dcl":"Built-in","a_hd":"453","a_nd":"568","encl":"IP20","kw_hd":"250","kw_nd":"315","voltage":"400 V, 3-phase"}'::jsonb, 41, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4675BBA', '{"brk":"No","dcl":"Built-in","a_hd":"605","a_nd":"675","encl":"IP20","kw_hd":"315","kw_nd":"355","voltage":"400 V, 3-phase"}'::jsonb, 42, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4810AAM', '{"brk":"No","dcl":"No","a_hd":"720","a_nd":"810","encl":"IP00","kw_hd":"400","kw_nd":"450","voltage":"400 V, 3-phase"}'::jsonb, 43, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4930AAM', '{"brk":"No","dcl":"No","a_hd":"810","a_nd":"930","encl":"IP00","kw_hd":"450","kw_nd":"500","voltage":"400 V, 3-phase"}'::jsonb, 44, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4H11AAM', '{"brk":"No","dcl":"No","a_hd":"930","a_nd":"1090","encl":"IP00","kw_hd":"500","kw_nd":"560","voltage":"400 V, 3-phase"}'::jsonb, 45, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (67, 'GA70C4H12AAM', '{"brk":"No","dcl":"No","a_hd":"1090","a_nd":"1200","encl":"IP00","kw_hd":"560","kw_nd":"630","voltage":"400 V, 3-phase"}'::jsonb, 46, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U2004ABM', '{"vib":"5.9","hd_a":"3.5","nd_a":"4.2","volt":"240 V","brake":"Built-in","hd_hp":"0.75","nd_hp":"1"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U2006ABM', '{"vib":"5.9","hd_a":"5","nd_a":"6","volt":"240 V","brake":"Built-in","hd_hp":"1","nd_hp":"1.5"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U2008ABM', '{"vib":"5.9","hd_a":"6.9","nd_a":"8","volt":"240 V","brake":"Built-in","hd_hp":"1.5","nd_hp":"2"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U2010ABM', '{"vib":"5.9","hd_a":"8","nd_a":"9.6","volt":"240 V","brake":"Built-in","hd_hp":"2","nd_hp":"3"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U2012ABM', '{"vib":"5.9","hd_a":"11","nd_a":"12.2","volt":"240 V","brake":"Built-in","hd_hp":"3","nd_hp":"4"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U2018ABM', '{"vib":"5.9","hd_a":"14","nd_a":"17.5","volt":"240 V","brake":"Built-in","hd_hp":"4","nd_hp":"5"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U2021ABM', '{"vib":"5.9","hd_a":"17.5","nd_a":"–","volt":"240 V","brake":"Built-in","hd_hp":"5","nd_hp":"7.5"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U2030ABM', '{"vib":"5.9","hd_a":"25","nd_a":"30","volt":"240 V","brake":"Built-in","hd_hp":"7.5","nd_hp":"10"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U2042ABM', '{"vib":"5.9","hd_a":"33","nd_a":"42","volt":"240 V","brake":"Built-in","hd_hp":"10","nd_hp":"15"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U2056ABM', '{"vib":"5.9","hd_a":"47","nd_a":"56","volt":"240 V","brake":"Built-in","hd_hp":"15","nd_hp":"20"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U2070ABM', '{"vib":"5.9","hd_a":"60","nd_a":"70","volt":"240 V","brake":"Built-in","hd_hp":"20","nd_hp":"25"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U2082ABM', '{"vib":"5.9","hd_a":"75","nd_a":"82","volt":"240 V","brake":"Built-in","hd_hp":"25","nd_hp":"30"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U2110ABM', '{"vib":"5.9","hd_a":"88","nd_a":"110","volt":"240 V","brake":"Built-in","hd_hp":"30","nd_hp":"40"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U2138ABM', '{"vib":"5.9","hd_a":"115","nd_a":"138","volt":"240 V","brake":"Built-in","hd_hp":"40","nd_hp":"50"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U2169ABM', '{"vib":"5.9","hd_a":"145","nd_a":"169","volt":"240 V","brake":"External (CDBR module)","hd_hp":"50","nd_hp":"60"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U2211ABM', '{"vib":"5.9","hd_a":"180","nd_a":"211","volt":"240 V","brake":"External (CDBR module)","hd_hp":"60","nd_hp":"75"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U2257ABM', '{"vib":"2.0","hd_a":"215","nd_a":"257","volt":"240 V","brake":"External (CDBR module)","hd_hp":"75","nd_hp":"100"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U2313ABM', '{"vib":"2.0","hd_a":"283","nd_a":"313","volt":"240 V","brake":"External (CDBR module)","hd_hp":"100","nd_hp":"125"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U2360ABM', '{"vib":"2.0","hd_a":"346","nd_a":"360","volt":"240 V","brake":"External (CDBR module)","hd_hp":"125","nd_hp":"150"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U2415ABM', '{"vib":"2.0","hd_a":"415","nd_a":"415","volt":"240 V","brake":"External (CDBR module)","hd_hp":"150","nd_hp":"150"}'::jsonb, 19, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4002ABM', '{"vib":"5.9","hd_a":"1.8","nd_a":"2.1","volt":"480 V","brake":"Built-in","hd_hp":"0.75","nd_hp":"1"}'::jsonb, 20, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4004ABM', '{"vib":"5.9","hd_a":"3.4","nd_a":"4.1","volt":"480 V","brake":"Built-in","hd_hp":"1.5","nd_hp":"2"}'::jsonb, 21, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4005ABM', '{"vib":"5.9","hd_a":"4.8","nd_a":"5.4","volt":"480 V","brake":"Built-in","hd_hp":"2","nd_hp":"3"}'::jsonb, 22, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4007ABM', '{"vib":"5.9","hd_a":"5.5","nd_a":"7.1","volt":"480 V","brake":"Built-in","hd_hp":"3","nd_hp":"4"}'::jsonb, 23, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4009ABM', '{"vib":"5.9","hd_a":"7.2","nd_a":"8.9","volt":"480 V","brake":"Built-in","hd_hp":"4","nd_hp":"5"}'::jsonb, 24, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4012ABM', '{"vib":"5.9","hd_a":"9.2","nd_a":"11.9","volt":"480 V","brake":"Built-in","hd_hp":"5","nd_hp":"7.5"}'::jsonb, 25, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4018ABM', '{"vib":"5.9","hd_a":"14.8","nd_a":"17.5","volt":"480 V","brake":"Built-in","hd_hp":"7.5","nd_hp":"10"}'::jsonb, 26, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4023ABM', '{"vib":"5.9","hd_a":"18","nd_a":"23.4","volt":"480 V","brake":"Built-in","hd_hp":"10","nd_hp":"15"}'::jsonb, 27, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4031ABM', '{"vib":"5.9","hd_a":"24","nd_a":"31","volt":"480 V","brake":"Built-in","hd_hp":"15","nd_hp":"20"}'::jsonb, 28, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4038ABM', '{"vib":"5.9","hd_a":"31","nd_a":"38","volt":"480 V","brake":"Built-in","hd_hp":"20","nd_hp":"25"}'::jsonb, 29, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4044ABM', '{"vib":"5.9","hd_a":"39","nd_a":"44","volt":"480 V","brake":"Built-in","hd_hp":"25","nd_hp":"30"}'::jsonb, 30, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4060ABM', '{"vib":"5.9","hd_a":"45","nd_a":"59.6","volt":"480 V","brake":"Built-in","hd_hp":"30","nd_hp":"40"}'::jsonb, 31, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4075ABM', '{"vib":"5.9","hd_a":"60","nd_a":"74.9","volt":"480 V","brake":"Built-in","hd_hp":"40","nd_hp":"50"}'::jsonb, 32, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4089ABM', '{"vib":"5.9","hd_a":"75","nd_a":"89.2","volt":"480 V","brake":"Built-in","hd_hp":"50","nd_hp":"60"}'::jsonb, 33, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4103ABM', '{"vib":"5.9","hd_a":"91","nd_a":"103","volt":"480 V","brake":"Built-in","hd_hp":"60","nd_hp":"75"}'::jsonb, 34, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4140ABM', '{"vib":"5.9","hd_a":"112","nd_a":"140","volt":"480 V","brake":"Built-in","hd_hp":"75","nd_hp":"100"}'::jsonb, 35, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4168ABM', '{"vib":"5.9","hd_a":"150","nd_a":"168","volt":"480 V","brake":"Built-in","hd_hp":"100","nd_hp":"125"}'::jsonb, 36, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4208ABM', '{"vib":"2.0","hd_a":"180","nd_a":"208","volt":"480 V","brake":"External (CDBR module)","hd_hp":"125","nd_hp":"150"}'::jsonb, 37, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4250ABM', '{"vib":"2.0","hd_a":"216","nd_a":"250","volt":"480 V","brake":"External (CDBR module)","hd_hp":"150","nd_hp":"200"}'::jsonb, 38, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4302ABM', '{"vib":"2.0","hd_a":"260","nd_a":"302","volt":"480 V","brake":"External (CDBR module)","hd_hp":"200","nd_hp":"250"}'::jsonb, 39, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4371ABM', '{"vib":"2.0","hd_a":"304","nd_a":"371","volt":"480 V","brake":"External (CDBR module)","hd_hp":"250","nd_hp":"300"}'::jsonb, 40, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4414ABM', '{"vib":"2.0","hd_a":"371","nd_a":"414","volt":"480 V","brake":"External (CDBR module)","hd_hp":"300","nd_hp":"350"}'::jsonb, 41, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4477ABM', '{"vib":"2.0","hd_a":"414","nd_a":"477","volt":"480 V","brake":"External (CDBR module)","hd_hp":"350","nd_hp":"400"}'::jsonb, 42, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4568ABM', '{"vib":"2.0","hd_a":"477","nd_a":"568","volt":"480 V","brake":"External (CDBR module)","hd_hp":"400","nd_hp":"450"}'::jsonb, 43, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4605ABM', '{"vib":"2.0","hd_a":"605","nd_a":"675","volt":"480 V","brake":"External (CDBR module)","hd_hp":"450","nd_hp":"500"}'::jsonb, 44, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4720ABM', '{"vib":"2.0","hd_a":"605","nd_a":"720","volt":"480 V","brake":"External (CDBR module)","hd_hp":"500","nd_hp":"600"}'::jsonb, 45, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4810AAM', '{"vib":"2.0","hd_a":"720","nd_a":"810","volt":"480 V","brake":"External (CDBR module)","hd_hp":"600","nd_hp":"700"}'::jsonb, 46, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4930AAM', '{"vib":"2.0","hd_a":"810","nd_a":"930","volt":"480 V","brake":"External (CDBR module)","hd_hp":"700","nd_hp":"800"}'::jsonb, 47, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4H11AAM', '{"vib":"2.0","hd_a":"930","nd_a":"1090","volt":"480 V","brake":"External (CDBR module)","hd_hp":"800","nd_hp":"900"}'::jsonb, 48, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U4H12AAM', '{"vib":"2.0","hd_a":"1090","nd_a":"1200","volt":"480 V","brake":"External (CDBR module)","hd_hp":"900","nd_hp":"1000"}'::jsonb, 49, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5002ABM', '{"vib":"5.9","hd_a":"1.3","nd_a":"1.7","volt":"600 V","brake":"Built-in","hd_hp":"0.75","nd_hp":"1"}'::jsonb, 50, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5003ABM', '{"vib":"5.9","hd_a":"2.4","nd_a":"2.7","volt":"600 V","brake":"Built-in","hd_hp":"1.5","nd_hp":"2"}'::jsonb, 51, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5004ABM', '{"vib":"5.9","hd_a":"2.7","nd_a":"3.9","volt":"600 V","brake":"Built-in","hd_hp":"2","nd_hp":"3"}'::jsonb, 52, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5006ABM', '{"vib":"5.9","hd_a":"3.9","nd_a":"6.1","volt":"600 V","brake":"Built-in","hd_hp":"3","nd_hp":"5"}'::jsonb, 53, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5009ABM', '{"vib":"5.9","hd_a":"6.1","nd_a":"9","volt":"600 V","brake":"Built-in","hd_hp":"5","nd_hp":"7.5"}'::jsonb, 54, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5011ABM', '{"vib":"5.9","hd_a":"9","nd_a":"11","volt":"600 V","brake":"Built-in","hd_hp":"7.5","nd_hp":"10"}'::jsonb, 55, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5017ABM', '{"vib":"5.9","hd_a":"11","nd_a":"17","volt":"600 V","brake":"Built-in","hd_hp":"10","nd_hp":"15"}'::jsonb, 56, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5022ABM', '{"vib":"5.9","hd_a":"17","nd_a":"22","volt":"600 V","brake":"Built-in","hd_hp":"15","nd_hp":"20"}'::jsonb, 57, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5027ABM', '{"vib":"5.9","hd_a":"22","nd_a":"27","volt":"600 V","brake":"Built-in","hd_hp":"20","nd_hp":"25"}'::jsonb, 58, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5032ABM', '{"vib":"5.9","hd_a":"27","nd_a":"32","volt":"600 V","brake":"Built-in","hd_hp":"25","nd_hp":"30"}'::jsonb, 59, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5041ABM', '{"vib":"5.9","hd_a":"32","nd_a":"41","volt":"600 V","brake":"Built-in","hd_hp":"30","nd_hp":"40"}'::jsonb, 60, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5052ABM', '{"vib":"5.9","hd_a":"41","nd_a":"52","volt":"600 V","brake":"Built-in","hd_hp":"40","nd_hp":"50"}'::jsonb, 61, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5062ABM', '{"vib":"5.9","hd_a":"52","nd_a":"62","volt":"600 V","brake":"Built-in","hd_hp":"50","nd_hp":"60"}'::jsonb, 62, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5077ABM', '{"vib":"5.9","hd_a":"62","nd_a":"77","volt":"600 V","brake":"Built-in","hd_hp":"60","nd_hp":"75"}'::jsonb, 63, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5099ABM', '{"vib":"5.9","hd_a":"77","nd_a":"99","volt":"600 V","brake":"Built-in","hd_hp":"75","nd_hp":"100"}'::jsonb, 64, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5125ABM', '{"vib":"2.0","hd_a":"99","nd_a":"125","volt":"600 V","brake":"External (CDBR module)","hd_hp":"100","nd_hp":"125"}'::jsonb, 65, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5144ABM', '{"vib":"2.0","hd_a":"125","nd_a":"144","volt":"600 V","brake":"External (CDBR module)","hd_hp":"125","nd_hp":"150"}'::jsonb, 66, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5192ABM', '{"vib":"2.0","hd_a":"172","nd_a":"192","volt":"600 V","brake":"External (CDBR module)","hd_hp":"150","nd_hp":"200"}'::jsonb, 67, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5242ABM', '{"vib":"2.0","hd_a":"192","nd_a":"242","volt":"600 V","brake":"External (CDBR module)","hd_hp":"200","nd_hp":"250"}'::jsonb, 68, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5289ABM', '{"vib":"2.0","hd_a":"242","nd_a":"289","volt":"600 V","brake":"External (CDBR module)","hd_hp":"250","nd_hp":"300"}'::jsonb, 69, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5382ABM', '{"vib":"2.0","hd_a":"336","nd_a":"382","volt":"600 V","brake":"External (CDBR module)","hd_hp":"350","nd_hp":"400"}'::jsonb, 70, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5412ABM', '{"vib":"2.0","hd_a":"382","nd_a":"412","volt":"600 V","brake":"External (CDBR module)","hd_hp":"400","nd_hp":"450"}'::jsonb, 71, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (68, 'GA80U5472ABM', '{"vib":"2.0","hd_a":"412","nd_a":"472","volt":"600 V","brake":"External (CDBR module)","hd_hp":"450","nd_hp":"500"}'::jsonb, 72, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC2A0004', '{"a_hd":"3.2","a_nd":"3.5","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"0.4","kw_nd":"0.75","voltage":"200 V, 3-phase"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC2A0006', '{"a_hd":"5","a_nd":"6","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"0.75","kw_nd":"1.1","voltage":"200 V, 3-phase"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC2A0010', '{"a_hd":"8","a_nd":"9.6","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"1.5","kw_nd":"2.2","voltage":"200 V, 3-phase"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC2A0012', '{"a_hd":"11","a_nd":"12","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"2.2","kw_nd":"3","voltage":"200 V, 3-phase"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC2A0021', '{"a_hd":"17.5","a_nd":"21","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"4.0","kw_nd":"5.5","voltage":"200 V, 3-phase"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC2A0030', '{"a_hd":"25","a_nd":"30","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"5.5","kw_nd":"7.5","voltage":"200 V, 3-phase"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC2A0040', '{"a_hd":"33","a_nd":"40","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"7.5","kw_nd":"11","voltage":"200 V, 3-phase"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC2A0056', '{"a_hd":"47","a_nd":"56","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"11","kw_nd":"15","voltage":"200 V, 3-phase"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC2A0069', '{"a_hd":"60","a_nd":"69","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"15","kw_nd":"18.5","voltage":"200 V, 3-phase"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC2A0081', '{"a_hd":"75","a_nd":"81","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"18.5","kw_nd":"22","voltage":"200 V, 3-phase"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC2A0110', '{"a_hd":"85","a_nd":"110","encl":"IP00","fc_hd":"8","kw_hd":"22","kw_nd":"30","voltage":"200 V, 3-phase"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC2A0138', '{"a_hd":"115","a_nd":"138","encl":"IP00","fc_hd":"8","kw_hd":"30","kw_nd":"37","voltage":"200 V, 3-phase"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC2A0169', '{"a_hd":"145","a_nd":"169","encl":"IP00","fc_hd":"5","kw_hd":"37","kw_nd":"45","voltage":"200 V, 3-phase"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC2A0211', '{"a_hd":"180","a_nd":"211","encl":"IP00","fc_hd":"5","kw_hd":"45","kw_nd":"55","voltage":"200 V, 3-phase"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC2A0250', '{"a_hd":"215","a_nd":"250","encl":"IP00","fc_hd":"5","kw_hd":"55","kw_nd":"75","voltage":"200 V, 3-phase"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC2A0312', '{"a_hd":"283","a_nd":"312","encl":"IP00","fc_hd":"5","kw_hd":"75","kw_nd":"90","voltage":"200 V, 3-phase"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC2A0360', '{"a_hd":"346","a_nd":"360","encl":"IP00","fc_hd":"5","kw_hd":"90","kw_nd":"110","voltage":"200 V, 3-phase"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC2A0415', '{"a_hd":"415","a_nd":"415","encl":"IP00","fc_hd":"2","kw_hd":"110","kw_nd":"110","voltage":"200 V, 3-phase"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0002', '{"a_hd":"1.8","a_nd":"2.1","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"0.4","kw_nd":"0.75","voltage":"400 V, 3-phase"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0004', '{"a_hd":"3.4","a_nd":"4.1","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"0.75","kw_nd":"1.5","voltage":"400 V, 3-phase"}'::jsonb, 19, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0005', '{"a_hd":"4.8","a_nd":"5.4","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"1.5","kw_nd":"2.2","voltage":"400 V, 3-phase"}'::jsonb, 20, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0007', '{"a_hd":"5.5","a_nd":"6.9","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"2.2","kw_nd":"3","voltage":"400 V, 3-phase"}'::jsonb, 21, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0009', '{"a_hd":"7.2","a_nd":"8.8","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"3","kw_nd":"4.0","voltage":"400 V, 3-phase"}'::jsonb, 22, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0011', '{"a_hd":"9.2","a_nd":"11.1","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"4.0","kw_nd":"5.5","voltage":"400 V, 3-phase"}'::jsonb, 23, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0018', '{"a_hd":"14.8","a_nd":"17.5","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"5.5","kw_nd":"7.5","voltage":"400 V, 3-phase"}'::jsonb, 24, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0023', '{"a_hd":"18","a_nd":"23","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"7.5","kw_nd":"11","voltage":"400 V, 3-phase"}'::jsonb, 25, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0031', '{"a_hd":"24","a_nd":"31","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"11","kw_nd":"15","voltage":"400 V, 3-phase"}'::jsonb, 26, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0038', '{"a_hd":"31","a_nd":"38","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"15","kw_nd":"18.5","voltage":"400 V, 3-phase"}'::jsonb, 27, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0044', '{"a_hd":"39","a_nd":"44","encl":"NEMA Type 1","fc_hd":"8","kw_hd":"18.5","kw_nd":"22","voltage":"400 V, 3-phase"}'::jsonb, 28, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0058', '{"a_hd":"45","a_nd":"58","encl":"IP00","fc_hd":"8","kw_hd":"22","kw_nd":"30","voltage":"400 V, 3-phase"}'::jsonb, 29, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0072', '{"a_hd":"60","a_nd":"72","encl":"IP00","fc_hd":"8","kw_hd":"30","kw_nd":"37","voltage":"400 V, 3-phase"}'::jsonb, 30, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0088', '{"a_hd":"75","a_nd":"88","encl":"IP00","fc_hd":"–","kw_hd":"37","kw_nd":"45","voltage":"400 V, 3-phase"}'::jsonb, 31, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0103', '{"a_hd":"91","a_nd":"103","encl":"IP00","fc_hd":"8","kw_hd":"45","kw_nd":"55","voltage":"400 V, 3-phase"}'::jsonb, 32, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0139', '{"a_hd":"112","a_nd":"139","encl":"IP00","fc_hd":"5","kw_hd":"55","kw_nd":"75","voltage":"400 V, 3-phase"}'::jsonb, 33, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0165', '{"a_hd":"150","a_nd":"165","encl":"IP00","fc_hd":"5","kw_hd":"75","kw_nd":"90","voltage":"400 V, 3-phase"}'::jsonb, 34, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0208', '{"a_hd":"180","a_nd":"208","encl":"IP00","fc_hd":"5","kw_hd":"90","kw_nd":"110","voltage":"400 V, 3-phase"}'::jsonb, 35, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0250', '{"a_hd":"216","a_nd":"250","encl":"IP00","fc_hd":"5","kw_hd":"110","kw_nd":"132","voltage":"400 V, 3-phase"}'::jsonb, 36, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0296', '{"a_hd":"260","a_nd":"296","encl":"IP00","fc_hd":"5","kw_hd":"132","kw_nd":"160","voltage":"400 V, 3-phase"}'::jsonb, 37, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0362', '{"a_hd":"304","a_nd":"362","encl":"IP00","fc_hd":"5","kw_hd":"160","kw_nd":"185","voltage":"400 V, 3-phase"}'::jsonb, 38, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0414', '{"a_hd":"370","a_nd":"414","encl":"IP00","fc_hd":"5","kw_hd":"185","kw_nd":"220","voltage":"400 V, 3-phase"}'::jsonb, 39, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0515', '{"a_hd":"450","a_nd":"515","encl":"IP00","fc_hd":"2","kw_hd":"220","kw_nd":"250","voltage":"400 V, 3-phase"}'::jsonb, 40, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0675', '{"a_hd":"605","a_nd":"675","encl":"IP00","fc_hd":"2","kw_hd":"315","kw_nd":"355","voltage":"400 V, 3-phase"}'::jsonb, 41, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A0930', '{"a_hd":"810","a_nd":"930","encl":"IP00","fc_hd":"2","kw_hd":"450","kw_nd":"500","voltage":"400 V, 3-phase"}'::jsonb, 42, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (69, 'CIMR-AC4A1200', '{"a_hd":"1090","a_nd":"1200","encl":"IP00","fc_hd":"2","kw_hd":"560","kw_nd":"630","voltage":"400 V, 3-phase"}'::jsonb, 43, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC2A0028AAA', '{"in":"25","lc":"–","emc":"Built-in (spec E)","kva":"12","out":"28","vclass":"200 V","carrier":"4","carrier_max":"10"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC2A0042AAA', '{"in":"38","lc":"–","emc":"Built-in (spec E)","kva":"17","out":"42","vclass":"200 V","carrier":"4","carrier_max":"10"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC2A0054AAA', '{"in":"49","lc":"–","emc":"Built-in (spec E)","kva":"22","out":"54","vclass":"200 V","carrier":"4","carrier_max":"10"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC2A0068AAA', '{"in":"62","lc":"–","emc":"Built-in (spec E)","kva":"28","out":"68","vclass":"200 V","carrier":"4","carrier_max":"10"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC2A0081AAA', '{"in":"74","lc":"–","emc":"Built-in (spec E)","kva":"34","out":"81","vclass":"200 V","carrier":"4","carrier_max":"10"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC2A0104AAA', '{"in":"95","lc":"–","emc":"Built-in (spec E)","kva":"43","out":"104","vclass":"200 V","carrier":"4","carrier_max":"10"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC2A0130AAA', '{"in":"118","lc":"–","emc":"Built-in (spec E)","kva":"54","out":"130","vclass":"200 V","carrier":"4","carrier_max":"10"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC2A0154AAA', '{"in":"140","lc":"–","emc":"Built-in (spec E)","kva":"64","out":"154","vclass":"200 V","carrier":"4","carrier_max":"10"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC2A0192AAA', '{"in":"175","lc":"–","emc":"Built-in (spec E)","kva":"80","out":"192","vclass":"200 V","carrier":"4","carrier_max":"10"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC2A0248AAA', '{"in":"226","lc":"–","emc":"Built-in (spec E)","kva":"103","out":"248","vclass":"200 V","carrier":"4","carrier_max":"10"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0011AAA', '{"in":"10","lc":"–","emc":"Built-in (spec E)","kva":"9","out":"11","vclass":"400 V","carrier":"4","carrier_max":"10"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0014AAA', '{"in":"13","lc":"–","emc":"Built-in (spec E)","kva":"12","out":"14","vclass":"400 V","carrier":"4","carrier_max":"10"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0021AAA', '{"in":"19","lc":"–","emc":"Built-in (spec E)","kva":"17","out":"21","vclass":"400 V","carrier":"4","carrier_max":"10"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0027AAA', '{"in":"25","lc":"–","emc":"Built-in (spec E)","kva":"22","out":"27","vclass":"400 V","carrier":"4","carrier_max":"10"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0034AAA', '{"in":"31","lc":"–","emc":"Built-in (spec E)","kva":"28","out":"34","vclass":"400 V","carrier":"4","carrier_max":"10"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0040AAA', '{"in":"36","lc":"–","emc":"Built-in (spec E)","kva":"33","out":"40","vclass":"400 V","carrier":"4","carrier_max":"10"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0052AAA', '{"in":"47","lc":"–","emc":"Built-in (spec E)","kva":"43","out":"52","vclass":"400 V","carrier":"4","carrier_max":"10"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0065AAA', '{"in":"59","lc":"–","emc":"Built-in (spec E)","kva":"54","out":"65","vclass":"400 V","carrier":"4","carrier_max":"10"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0077AAA', '{"in":"70","lc":"–","emc":"Built-in (spec E)","kva":"64","out":"77","vclass":"400 V","carrier":"4","carrier_max":"10"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0096AAA', '{"in":"87","lc":"–","emc":"Built-in (spec E)","kva":"80","out":"96","vclass":"400 V","carrier":"4","carrier_max":"10"}'::jsonb, 19, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0124AAA', '{"in":"113","lc":"–","emc":"Built-in (spec E)","kva":"103","out":"124","vclass":"400 V","carrier":"4","carrier_max":"10"}'::jsonb, 20, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0156AAA', '{"in":"142","lc":"–","emc":"Built-in (spec E)","kva":"130","out":"156","vclass":"400 V","carrier":"4","carrier_max":"10"}'::jsonb, 21, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0180AAA', '{"in":"164","lc":"–","emc":"Built-in (spec E)","kva":"150","out":"180","vclass":"400 V","carrier":"4","carrier_max":"6"}'::jsonb, 22, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0216AAA', '{"in":"197","lc":"–","emc":"Built-in (spec E)","kva":"180","out":"216","vclass":"400 V","carrier":"4","carrier_max":"6"}'::jsonb, 23, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0240AAA', '{"in":"218","lc":"–","emc":"Built-in (spec E)","kva":"200","out":"240","vclass":"400 V","carrier":"4","carrier_max":"6"}'::jsonb, 24, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0302AAA', '{"in":"275","lc":"–","emc":"Built-in (spec E)","kva":"251","out":"302","vclass":"400 V","carrier":"4","carrier_max":"6"}'::jsonb, 25, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0361AAA', '{"in":"329","lc":"–","emc":"Built-in (spec E)","kva":"300","out":"361","vclass":"400 V","carrier":"4","carrier_max":"6"}'::jsonb, 26, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0414AAA', '{"in":"377","lc":"–","emc":"Built-in (spec E)","kva":"344","out":"414","vclass":"400 V","carrier":"4","carrier_max":"6"}'::jsonb, 27, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0477AAB', '{"in":"434","lc":"–","emc":"External","kva":"396","out":"477","vclass":"400 V","carrier":"4","carrier_max":"6"}'::jsonb, 28, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0590AAB', '{"in":"537","lc":"–","emc":"External","kva":"490","out":"590","vclass":"400 V","carrier":"4","carrier_max":"6"}'::jsonb, 29, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0720AAB', '{"in":"655","lc":"External","emc":"External","kva":"598","out":"720","vclass":"400 V","carrier":"4","carrier_max":"6"}'::jsonb, 30, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0900AAB', '{"in":"819","lc":"External","emc":"External","kva":"748","out":"900","vclass":"400 V","carrier":"4","carrier_max":"6"}'::jsonb, 31, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (73, 'CIMR-UC4A0930AAB', '{"in":"846","lc":"External","emc":"External","kva":"773","out":"930","vclass":"400 V","carrier":"3","carrier_max":"–"}'::jsonb, 32, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (74, 'CIMR-DC2A0005BAA', '{"kit":"D1KIT20005ABAAA","in_a":"12","motor":"3.7","out_a":"15","out_v":"330","out_kw":"5","vclass":"200 V","hfilter":"EUJ710800.KM","reactor":"100-106-071"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (74, 'CIMR-DC2A0010BAA', '{"kit":"D1KIT20010ABAAA","in_a":"29","motor":"7.5","out_a":"30","out_v":"330","out_kw":"10","vclass":"200 V","hfilter":"EUJ710810.KM","reactor":"100-106-072"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (74, 'CIMR-DC2A0020BAA', '{"kit":"D1KIT20020ABAAA","in_a":"57","motor":"15","out_a":"61","out_v":"330","out_kw":"20","vclass":"200 V","hfilter":"EUJ710820.KM","reactor":"100-106-073"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (74, 'CIMR-DC2A0030AAA', '{"kit":"D1KIT20030ABAAA","in_a":"83","motor":"22","out_a":"90","out_v":"330","out_kw":"30","vclass":"200 V","hfilter":"EUJ710830.KM","reactor":"100-106-074"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (74, 'CIMR-DC2A0050AAA', '{"kit":"D1KIT20050ABAAA","in_a":"140","motor":"37","out_a":"152","out_v":"330","out_kw":"50","vclass":"200 V","hfilter":"EUJ710840.KM","reactor":"100-106-075"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (74, 'CIMR-DC2A0065AAA', '{"kit":"D1KIT20065ABAAA","in_a":"200","motor":"55","out_a":"197","out_v":"330","out_kw":"65","vclass":"200 V","hfilter":"EUJ710850.KM","reactor":"100-106-076"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (74, 'CIMR-DC2A0090AAA', '{"kit":"D1KIT20090ABAAA","in_a":"270","motor":"75","out_a":"273","out_v":"330","out_kw":"90","vclass":"200 V","hfilter":"EUJ710860.KM","reactor":"100-106-077"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (74, 'CIMR-DC2A0130AAA', '{"kit":"D1KIT20130ABAAA","in_a":"400","motor":"110","out_a":"394","out_v":"330","out_kw":"130","vclass":"200 V","hfilter":"EUJ710871.KM","reactor":"100-106-078"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (74, 'CIMR-DC4A0005BAA', '{"kit":"D1KIT40005A□□AB","in_a":"8","motor":"3.7","out_a":"8","out_v":"660","out_kw":"5","vclass":"400 V","hfilter":"B84143G0008R176","reactor":"–"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (74, 'CIMR-DC4A0010BAA', '{"kit":"D1KIT40010A□□AB","in_a":"16","motor":"7.5","out_a":"15","out_v":"660","out_kw":"10","vclass":"400 V","hfilter":"B84143G0016R176","reactor":"–"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (74, 'CIMR-DC4A0020BAA', '{"kit":"D1KIT40020A□□AB","in_a":"30","motor":"15","out_a":"30","out_v":"660","out_kw":"20","vclass":"400 V","hfilter":"B84143G0030R176","reactor":"–"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (74, 'CIMR-DC4A0030AAA', '{"kit":"D1KIT40030A□□AB","in_a":"43","motor":"22","out_a":"45","out_v":"660","out_kw":"30","vclass":"400 V","hfilter":"B84143G0043R176","reactor":"–"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (74, 'CIMR-DC4A0040AAA', '{"kit":"D1KIT40040A□□AB","in_a":"58","motor":"30","out_a":"61","out_v":"660","out_kw":"40","vclass":"400 V","hfilter":"B84143G0058R176","reactor":"–"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (74, 'CIMR-DC4A0060AAA', '{"kit":"D1KIT40060A□AAB","in_a":"86","motor":"45","out_a":"91","out_v":"660","out_kw":"60","vclass":"400 V","hfilter":"B84143G0086R176","reactor":"–"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (74, 'CIMR-DC4A0100AAA', '{"kit":"D1KIT40100A□AAB","in_a":"145","motor":"75","out_a":"152","out_v":"660","out_kw":"100","vclass":"400 V","hfilter":"B84143G0145R176","reactor":"–"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (74, 'CIMR-DC4A0130AAA', '{"kit":"D1KIT40130A□AAB","in_a":"210","motor":"110","out_a":"197","out_v":"660","out_kw":"130","vclass":"400 V","hfilter":"B84143G0210S176","reactor":"–"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (74, 'CIMR-DC4A0185AAA', '{"kit":"D1KIT40185A□AAB","in_a":"300","motor":"160","out_a":"280","out_v":"660","out_kw":"185","vclass":"400 V","hfilter":"B84143G0300S176","reactor":"–"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (74, 'CIMR-DC4A0270AAA', '{"kit":"D1KIT40270A□AAB","in_a":"410","motor":"220","out_a":"409","out_v":"660","out_kw":"270","vclass":"400 V","hfilter":"B84143G0410S176","reactor":"–"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (74, 'CIMR-DC4A0370AAA', '{"kit":"D1KIT40370A□AAB","in_a":"560","motor":"315","out_a":"561","out_v":"660","out_kw":"370","vclass":"400 V","hfilter":"B84143G0560S176","reactor":"–"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (74, 'CIMR-DC4A0630AAA', '{"kit":"D1KIT40630A□AAB","in_a":"1,040","motor":"560","out_a":"955","out_v":"660","out_kw":"630","vclass":"400 V","hfilter":"B84143G1140S176","reactor":"–"}'::jsonb, 19, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (75, 'CIMR-RC4A03P5FAA', '{"ac":"5","dc":"7","kit":"R1KIT40003AA□AA","motor":"3.7","power":"3.5","reactor":"B1509105"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (75, 'CIMR-RC4A0005FAA', '{"ac":"8","dc":"11","kit":"R1KIT40005AA□AA","motor":"5.5","power":"5","reactor":"B1509105"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (75, 'CIMR-RC4A0007FAA', '{"ac":"11","dc":"15","kit":"R1KIT40007AA□AA","motor":"7.5","power":"7","reactor":"B1509106"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (75, 'CIMR-RC4A0010FAA', '{"ac":"16","dc":"22","kit":"R1KIT40010AA□AA","motor":"11","power":"10","reactor":"B1509107"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (75, 'CIMR-RC4A0014FAA', '{"ac":"22","dc":"30","kit":"R1KIT40014AA□AA","motor":"15","power":"14","reactor":"B1509108"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (75, 'CIMR-RC4A0017FAA', '{"ac":"27","dc":"36","kit":"R1KIT40017AA□AA","motor":"18.5","power":"17","reactor":"B1509108"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (75, 'CIMR-RC4A0020FAA', '{"ac":"32","dc":"43","kit":"R1KIT40020AA□AA","motor":"22","power":"20","reactor":"B1509109"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (75, 'CIMR-RC4A0028FAA', '{"ac":"43","dc":"58","kit":"R1KIT40028AA□AA","motor":"30","power":"28","reactor":"B1509110"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (75, 'CIMR-RC4A0035AAA', '{"ac":"54","dc":"73","kit":"R1KIT40035AA□AA","motor":"37","power":"35","reactor":"B1504118"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (75, 'CIMR-RC4A0043AAA', '{"ac":"66","dc":"89","kit":"R1KIT40043AA□AA","motor":"45","power":"43","reactor":"B1509111"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (75, 'CIMR-RC4A0053AAA', '{"ac":"81","dc":"109","kit":"R1KIT40053AA□AA","motor":"55","power":"53","reactor":"B1509112"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (75, 'CIMR-RC4A0073AAA', '{"ac":"110","dc":"149","kit":"R1KIT40073AA□AA","motor":"75","power":"73","reactor":"B1509113"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (75, 'CIMR-RC4A0105AAA', '{"ac":"161","dc":"217","kit":"R1KIT40105AA□AA","motor":"110","power":"105","reactor":"B1509114"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (75, 'CIMR-RC4A0150AAA', '{"ac":"237","dc":"320","kit":"R1KIT40150AA□AA","motor":"160","power":"150","reactor":"B1505002"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (75, 'CIMR-RC4A0210AAA', '{"ac":"326","dc":"440","kit":"R1KIT40210AA□AA","motor":"220","power":"210","reactor":"B1505008"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (75, 'CIMR-RC4A0300AAA', '{"ac":"466","dc":"629","kit":"R1KIT40300AA□AA","motor":"315","power":"300","reactor":"B1505011"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000W023M-SRX', '{"mp":"2.3","fps":"80","lens":"Wide","focal":"6.42","focus":"55–500","light":"Red","pixel":"3","pixels":"1920 × 1200","exposure":"16–300,000","function":"Reader"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000M023M-SRX', '{"mp":"2.3","fps":"80","lens":"Medium","focal":"8.5","focus":"55–500","light":"Red","pixel":"3","pixels":"1920 × 1200","exposure":"16–300,000","function":"Reader"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000N023M-SRX', '{"mp":"2.3","fps":"80","lens":"Narrow","focal":"12.5","focus":"100–1,000","light":"Red","pixel":"3","pixels":"1920 × 1200","exposure":"16–300,000","function":"Reader"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000L023M-SRX', '{"mp":"2.3","fps":"80","lens":"Long","focal":"20","focus":"100–2,000","light":"Red","pixel":"3","pixels":"1920 × 1200","exposure":"16–300,000","function":"Reader"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000W050M-SRX', '{"mp":"5.0","fps":"40","lens":"Wide","focal":"6.42","focus":"55–500","light":"Red","pixel":"2.74","pixels":"2472 × 2048","exposure":"50–300,000","function":"Reader"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000M050M-SRX', '{"mp":"5.0","fps":"40","lens":"Medium","focal":"8.5","focus":"55–500","light":"Red","pixel":"2.74","pixels":"2472 × 2048","exposure":"50–300,000","function":"Reader"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000N050M-SRX', '{"mp":"5.0","fps":"40","lens":"Narrow","focal":"12.5","focus":"100–1,000","light":"Red","pixel":"2.74","pixels":"2472 × 2048","exposure":"50–300,000","function":"Reader"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000L050M-SRX', '{"mp":"5.0","fps":"40","lens":"Long","focal":"20","focus":"100–2,000","light":"Red","pixel":"2.74","pixels":"2472 × 2048","exposure":"50–300,000","function":"Reader"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000W023M-SWX', '{"mp":"2.3","fps":"80","lens":"Wide","focal":"6.42","focus":"55–500","light":"White","pixel":"3","pixels":"1920 × 1200","exposure":"16–300,000","function":"Reader"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000M023M-SWX', '{"mp":"2.3","fps":"80","lens":"Medium","focal":"8.5","focus":"55–500","light":"White","pixel":"3","pixels":"1920 × 1200","exposure":"16–300,000","function":"Reader"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000N023M-SWX', '{"mp":"2.3","fps":"80","lens":"Narrow","focal":"12.5","focus":"100–1,000","light":"White","pixel":"3","pixels":"1920 × 1200","exposure":"16–300,000","function":"Reader"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000L023M-SWX', '{"mp":"2.3","fps":"80","lens":"Long","focal":"20","focus":"100–2,000","light":"White","pixel":"3","pixels":"1920 × 1200","exposure":"16–300,000","function":"Reader"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000W050M-SWX', '{"mp":"5.0","fps":"40","lens":"Wide","focal":"6.42","focus":"55–500","light":"White","pixel":"2.74","pixels":"2472 × 2048","exposure":"50–300,000","function":"Reader"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000M050M-SWX', '{"mp":"5.0","fps":"40","lens":"Medium","focal":"8.5","focus":"55–500","light":"White","pixel":"2.74","pixels":"2472 × 2048","exposure":"50–300,000","function":"Reader"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000N050M-SWX', '{"mp":"5.0","fps":"40","lens":"Narrow","focal":"12.5","focus":"100–1,000","light":"White","pixel":"2.74","pixels":"2472 × 2048","exposure":"50–300,000","function":"Reader"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000L050M-SWX', '{"mp":"5.0","fps":"40","lens":"Long","focal":"20","focus":"100–2,000","light":"White","pixel":"2.74","pixels":"2472 × 2048","exposure":"50–300,000","function":"Reader"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000M023M-SRV', '{"mp":"2.3","fps":"80","lens":"Medium","focal":"8.5","focus":"55–500","light":"Red","pixel":"3","pixels":"1920 × 1200","exposure":"16–300,000","function":"In-line verifier"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000N023M-SRV', '{"mp":"2.3","fps":"80","lens":"Narrow","focal":"12.5","focus":"100–1,000","light":"Red","pixel":"3","pixels":"1920 × 1200","exposure":"16–300,000","function":"In-line verifier"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000L023M-SRV', '{"mp":"2.3","fps":"80","lens":"Long","focal":"20","focus":"100–2,000","light":"Red","pixel":"3","pixels":"1920 × 1200","exposure":"16–300,000","function":"In-line verifier"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000M050M-SRV', '{"mp":"5.0","fps":"40","lens":"Medium","focal":"8.5","focus":"55–500","light":"Red","pixel":"2.74","pixels":"2472 × 2048","exposure":"50–300,000","function":"In-line verifier"}'::jsonb, 19, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000N050M-SRV', '{"mp":"5.0","fps":"40","lens":"Narrow","focal":"12.5","focus":"100–1,000","light":"Red","pixel":"2.74","pixels":"2472 × 2048","exposure":"50–300,000","function":"In-line verifier"}'::jsonb, 20, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (76, 'VHV5-F000L050M-SRV', '{"mp":"5.0","fps":"40","lens":"Long","focal":"20","focus":"100–2,000","light":"Red","pixel":"2.74","pixels":"2472 × 2048","exposure":"50–300,000","function":"In-line verifier"}'::jsonb, 21, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (77, 'FH-5552', '{"weight":"3.4","cameras":"2","cur_load":"5.6","cur_other":"4.5"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (77, 'FH-5552-10', '{"weight":"3.6","cameras":"4","cur_load":"7.7","cur_other":"5.5"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (77, 'FH-5552-20', '{"weight":"3.6","cameras":"8","cur_load":"12.2","cur_other":"7.3"}'::jsonb, 2, '');
+
+DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-S65A', 'Slit', 'สลิต', 'Slit 0.5 mm dia., set for emitter and receiver (through-beam)', 'สลิต 0.5 mm dia. ชุดสำหรับตัวส่งและตัวรับ (Through-beam)', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-S65B', 'Slit', 'สลิต', 'Slit 1 mm dia., set for emitter and receiver (through-beam)', 'สลิต 1 mm dia. ชุดสำหรับตัวส่งและตัวรับ (Through-beam)', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-S65C', 'Slit', 'สลิต', 'Slit 2 mm dia., set for emitter and receiver (through-beam)', 'สลิต 2 mm dia. ชุดสำหรับตัวส่งและตัวรับ (Through-beam)', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-S65D', 'Slit', 'สลิต', 'Slit 0.5 × 10 mm, set for emitter and receiver (through-beam)', 'สลิต 0.5 × 10 mm ชุดสำหรับตัวส่งและตัวรับ (Through-beam)', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-S65E', 'Slit', 'สลิต', 'Slit 1 × 10 mm, set for emitter and receiver (through-beam)', 'สลิต 1 × 10 mm ชุดสำหรับตัวส่งและตัวรับ (Through-beam)', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-S65F', 'Slit', 'สลิต', 'Slit 2 × 10 mm, set for emitter and receiver (through-beam)', 'สลิต 2 × 10 mm ชุดสำหรับตัวส่งและตัวรับ (Through-beam)', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-R1', 'Reflector', 'แผ่นสะท้อนแสง', 'Reflector for retro-reflective models', 'แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-R1S', 'Reflector', 'แผ่นสะท้อนแสง', 'Reflector for retro-reflective models', 'แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-R2', 'Reflector', 'แผ่นสะท้อนแสง', 'Reflector for retro-reflective models', 'แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-R9', 'Reflector', 'แผ่นสะท้อนแสง', 'Reflector for retro-reflective models', 'แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-R10', 'Reflector', 'แผ่นสะท้อนแสง', 'Reflector for retro-reflective models', 'แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-R1K', 'Reflector', 'แผ่นสะท้อนแสง', 'Reflector for retro-reflective models', 'แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-R3', 'Reflector', 'แผ่นสะท้อนแสง', 'Reflector for retro-reflective models', 'แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-RS1', 'Reflector', 'แผ่นสะท้อนแสง', 'Tape reflector', 'แผ่นสะท้อนแสงแบบเทป', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-RS2', 'Reflector', 'แผ่นสะท้อนแสง', 'Tape reflector', 'แผ่นสะท้อนแสงแบบเทป', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-RS3', 'Reflector', 'แผ่นสะท้อนแสง', 'Tape reflector', 'แผ่นสะท้อนแสงแบบเทป', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-E11', 'Mutual interference protection filter', 'ฟิลเตอร์ป้องกันการรบกวนกัน', 'Polarizing filters for E3Z-T@@A, 2 sets (4 pieces)', 'ฟิลเตอร์โพลาไรซ์สำหรับ E3Z-T@@A, 2 ชุด (4 ชิ้น)', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-L153', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-L104', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-L43', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-L142', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-L44', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-L98', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-L150', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 23);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-L151', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 24);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-L144', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 25);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'XS3F-M421-402-A', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M8 4-pin socket, Straight, 2 m, standard cable', 'ซ็อกเก็ต M8 4 ขา, ตรง, 2 m, สายมาตรฐาน', 26);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'XS3F-M421-405-A', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M8 4-pin socket, Straight, 5 m, standard cable', 'ซ็อกเก็ต M8 4 ขา, ตรง, 5 m, สายมาตรฐาน', 27);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'XS3F-M422-402-A', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M8 4-pin socket, L-shaped, 2 m, standard cable', 'ซ็อกเก็ต M8 4 ขา, งอฉาก, 2 m, สายมาตรฐาน', 28);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'XS3F-M422-405-A', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M8 4-pin socket, L-shaped, 5 m, standard cable', 'ซ็อกเก็ต M8 4 ขา, งอฉาก, 5 m, สายมาตรฐาน', 29);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'XS3F-M421-402-L', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M8 4-pin socket, Straight, 2 m, PUR cable', 'ซ็อกเก็ต M8 4 ขา, ตรง, 2 m, สาย PUR', 30);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'XS3F-M421-405-L', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M8 4-pin socket, Straight, 5 m, PUR cable', 'ซ็อกเก็ต M8 4 ขา, ตรง, 5 m, สาย PUR', 31);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'XS3F-M422-402-L', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M8 4-pin socket, L-shaped, 2 m, PUR cable', 'ซ็อกเก็ต M8 4 ขา, งอฉาก, 2 m, สาย PUR', 32);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'XS3F-M422-405-L', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M8 4-pin socket, L-shaped, 5 m, PUR cable', 'ซ็อกเก็ต M8 4 ขา, งอฉาก, 5 m, สาย PUR', 33);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'XS3F-M421-402-R', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M8 4-pin socket, Straight, 2 m, vibration-proof robot cable', 'ซ็อกเก็ต M8 4 ขา, ตรง, 2 m, สายทนแรงสั่นสำหรับหุ่นยนต์', 34);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'XS3F-M421-405-R', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M8 4-pin socket, Straight, 5 m, vibration-proof robot cable', 'ซ็อกเก็ต M8 4 ขา, ตรง, 5 m, สายทนแรงสั่นสำหรับหุ่นยนต์', 35);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'XS3F-M422-402-R', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M8 4-pin socket, L-shaped, 2 m, vibration-proof robot cable', 'ซ็อกเก็ต M8 4 ขา, งอฉาก, 2 m, สายทนแรงสั่นสำหรับหุ่นยนต์', 36);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'XS3F-M422-405-R', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M8 4-pin socket, L-shaped, 5 m, vibration-proof robot cable', 'ซ็อกเก็ต M8 4 ขา, งอฉาก, 5 m, สายทนแรงสั่นสำหรับหุ่นยนต์', 37);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (8, 'NA-7WATW01', 'Waterproof attachment', 'อุปกรณ์กันน้ำ', 'High-pressure waterproof metal frame for UL Type 4X', 'เฟรมโลหะกันน้ำแรงดันสูง ตามมาตรฐาน UL Type 4X', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (8, 'NA-9WATW01', 'Waterproof attachment', 'อุปกรณ์กันน้ำ', 'High-pressure waterproof metal frame for UL Type 4X', 'เฟรมโลหะกันน้ำแรงดันสูง ตามมาตรฐาน UL Type 4X', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (8, 'NA-ATT01', 'Panel mounting bracket', 'ขายึดติดแผง', '2 units; for UL Type 4X: 2 sets for NA5-15W, 1 set for NA5-12W', '2 ชิ้น; สำหรับ UL Type 4X ใช้ 2 ชุดกับ NA5-15W และ 1 ชุดกับ NA5-12W', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (8, 'HMC-SD292', 'SD Memory Card', 'SD Memory Card', '2 GB', '2 GB', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (8, 'HMC-SD492', 'SD Memory Card', 'SD Memory Card', '4 GB', '4 GB', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (8, 'HMC-SD1A2', 'SD Memory Card', 'SD Memory Card', '16 GB', '16 GB', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (8, 'FZ-MEM2G', 'USB memory', 'หน่วยความจำ USB', '2 GB', '2 GB', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (8, 'CJ1W-BAT01', 'Replacement battery', 'แบตเตอรี่สำรอง', 'Battery life 5 years at 25 °C', 'อายุแบตเตอรี่ 5 ปีที่ 25 °C', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (9, 'NX-TBC082', 'Terminal block', 'เทอร์มินัลบล็อก', '8-terminal screwless block, 10 A, with ground mark', 'เทอร์มินัลบล็อก screwless 8 ขั้ว 10 A มีเครื่องหมายกราวด์', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (9, 'XS6W-6PUR8SS30CM-YF', 'EtherCAT cable', 'สาย EtherCAT', 'RJ45/RJ45 cable, PUR, AWG26 4-pair, 0.3 m', 'สาย RJ45/RJ45 PUR AWG26 4 คู่ ยาว 0.3 m', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (9, 'XS6W-6PUR8SS50CM-YF', 'EtherCAT cable', 'สาย EtherCAT', 'RJ45/RJ45 cable, PUR, AWG26 4-pair, 0.5 m', 'สาย RJ45/RJ45 PUR AWG26 4 คู่ ยาว 0.5 m', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (9, 'XS6W-6PUR8SS100CM-YF', 'EtherCAT cable', 'สาย EtherCAT', 'RJ45/RJ45 cable, PUR, AWG26 4-pair, 1 m', 'สาย RJ45/RJ45 PUR AWG26 4 คู่ ยาว 1 m', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (9, 'XS6W-6PUR8SS200CM-YF', 'EtherCAT cable', 'สาย EtherCAT', 'RJ45/RJ45 cable, PUR, AWG26 4-pair, 2 m', 'สาย RJ45/RJ45 PUR AWG26 4 คู่ ยาว 2 m', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (9, 'XS6W-6PUR8SS300CM-YF', 'EtherCAT cable', 'สาย EtherCAT', 'RJ45/RJ45 cable, PUR, AWG26 4-pair, 3 m', 'สาย RJ45/RJ45 PUR AWG26 4 คู่ ยาว 3 m', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (9, 'XS6W-6PUR8SS500CM-YF', 'EtherCAT cable', 'สาย EtherCAT', 'RJ45/RJ45 cable, PUR, AWG26 4-pair, 5 m', 'สาย RJ45/RJ45 PUR AWG26 4 คู่ ยาว 5 m', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (13, 'XW2Z-200T', 'PLC connecting cable', 'สายต่อ PLC', 'NB to PLC via RS-232C (CP/CJ/CS), 2 m', 'NB ต่อ PLC ผ่าน RS-232C (CP/CJ/CS) ยาว 2 m', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (13, 'XW2Z-500T', 'PLC connecting cable', 'สายต่อ PLC', 'NB to PLC via RS-232C (CP/CJ/CS), 5 m', 'NB ต่อ PLC ผ่าน RS-232C (CP/CJ/CS) ยาว 5 m', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (13, 'NB-RSEXT-2M', 'PLC connecting cable', 'สายต่อ PLC', 'NB to PLC via RS-422A/485, 2 m', 'NB ต่อ PLC ผ่าน RS-422A/485 ยาว 2 m', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (13, 'NB3Q-KBA04', 'Display protective sheet', 'แผ่นกันรอยหน้าจอ', 'For NB3Q, 5 sheets', 'สำหรับ NB3Q 5 แผ่น', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (13, 'NB5Q-KBA04', 'Display protective sheet', 'แผ่นกันรอยหน้าจอ', 'For NB5Q, 5 sheets', 'สำหรับ NB5Q 5 แผ่น', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (13, 'NB7W-KBA04', 'Display protective sheet', 'แผ่นกันรอยหน้าจอ', 'For NB7W, 5 sheets', 'สำหรับ NB7W 5 แผ่น', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (13, 'NB10W-KBA04', 'Display protective sheet', 'แผ่นกันรอยหน้าจอ', 'For NB10W, 5 sheets', 'สำหรับ NB10W 5 แผ่น', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (13, 'NB5Q-ATT01', 'Attachment', 'อุปกรณ์ติดตั้ง', 'Mounting bracket for NT31/NT31C cutout to NB5Q', 'ขายึดสำหรับใส่ NB5Q แทน NT31/NT31C', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (13, 'FZ-MEM2G', 'USB memory', 'หน่วยความจำ USB', '2 GB', '2 GB', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (13, 'FZ-MEM8G', 'USB memory', 'หน่วยความจำ USB', '8 GB', '8 GB', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (15, 'E39-L261', 'Mounting bracket', 'ขายึด', 'Flexible mounting bracket, SUS304 (post ordered separately)', 'ขายึดแบบปรับได้ SUS304 (ซื้อเสาแยก)', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (15, 'E39-L262', 'Mounting bracket', 'ขายึด', 'Post, 50 mm', 'เสายึด 50 mm', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (15, 'E39-L263', 'Mounting bracket', 'ขายึด', 'Post, 100 mm', 'เสายึด 100 mm', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (15, 'E39-E16', 'Air blow unit', 'ชุดเป่าลม', 'Air blow unit (air tube not included)', 'ชุดเป่าลมทำความสะอาด (ไม่รวมท่อลม)', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (16, 'SGDXS', 'SERVOPACK', 'SERVOPACK', 'Σ-X single-axis servo drive, 200 V / 400 V', 'เซอร์โวไดรฟ์ Σ-X 1 แกน 200 V / 400 V', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (16, 'SGDXW', 'SERVOPACK', 'SERVOPACK', 'Σ-X dual-axis servo drive, 200 V', 'เซอร์โวไดรฟ์ Σ-X 2 แกน 200 V', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (16, 'SGDXT', 'SERVOPACK', 'SERVOPACK', 'Σ-X triple-axis servo drive, 200 V', 'เซอร์โวไดรฟ์ Σ-X 3 แกน 200 V', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (16, 'JWSP-XP2IF1-□□-G7', 'Encoder cable', 'สายเอนโค้ดเดอร์', 'Batteryless absolute encoder, cable toward load, 3–20 m', 'สำหรับเอนโค้ดเดอร์ batteryless absolute สายออกด้านโหลด 3–20 m', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (16, 'JWSP-XP2IF2-□□-G7', 'Encoder cable', 'สายเอนโค้ดเดอร์', 'Batteryless absolute encoder, cable away from load, 3–20 m', 'สำหรับเอนโค้ดเดอร์ batteryless absolute สายออกด้านตรงข้ามโหลด 3–20 m', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (16, 'JZSP-CSP12-E-G5', 'Encoder cable', 'สายเอนโค้ดเดอร์', 'Cable with battery case (battery included), 0.3 m; required with absolute encoder', 'สายพร้อมกล่องแบตเตอรี่ (มีแบตเตอรี่) 0.3 m ต้องใช้กับเอนโค้ดเดอร์ absolute', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (16, 'JWSP-XMA5NF1-□□-M7', 'Power cable', 'สายกำลัง', 'Motors without holding brake, cable toward load, 3–20 m', 'มอเตอร์ไม่มีเบรก สายออกด้านโหลด 3–20 m', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (16, 'JWSP-XMA5BF1-□□-M7', 'Power cable', 'สายกำลัง', 'Motors with holding brake, cable toward load, 3–20 m', 'มอเตอร์มีเบรก สายออกด้านโหลด 3–20 m', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (16, 'JWSP-XM08NF1-□□-M7', 'Power cable', 'สายกำลัง', 'Motors without holding brake, cable toward load, 3–20 m', 'มอเตอร์ไม่มีเบรก สายออกด้านโหลด 3–20 m', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (16, 'JWSP-XM08BF1-□□-M7', 'Power cable', 'สายกำลัง', 'Motors with holding brake, cable toward load, 3–20 m', 'มอเตอร์มีเบรก สายออกด้านโหลด 3–20 m', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (16, 'JWSP-XM15NFL-□□-G7 / -D7', 'Power cable', 'สายกำลัง', 'Motors with or without holding brake, right-angle plug, 3–20 m', 'มอเตอร์มีหรือไม่มีเบรก หัวต่อมุมฉาก 3–20 m', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (16, 'JWSP-XM20NFL-□□-D7', 'Power cable', 'สายกำลัง', 'Motors with or without holding brake, right-angle plug, 3–20 m', 'มอเตอร์มีหรือไม่มีเบรก หัวต่อมุมฉาก 3–20 m', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (16, 'JWSP-XM30NFL-□□-D7', 'Power cable', 'สายกำลัง', 'Motors with or without holding brake, right-angle plug, 3–20 m', 'มอเตอร์มีหรือไม่มีเบรก หัวต่อมุมฉาก 3–20 m', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (16, 'JWSP-XM55NFL-□□-D7', 'Power cable', 'สายกำลัง', 'Motors with or without holding brake, right-angle plug, 3–20 m', 'มอเตอร์มีหรือไม่มีเบรก หัวต่อมุมฉาก 3–20 m', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (16, 'JWSP-XM5BNFL-□□-D7', 'Power cable', 'สายกำลัง', 'Motors with or without holding brake, right-angle plug, 3–20 m', 'มอเตอร์มีหรือไม่มีเบรก หัวต่อมุมฉาก 3–20 m', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (16, 'JWSP-XM1ANFL-□□-D7', 'Power cable', 'สายกำลัง', 'Motors with or without holding brake, right-angle plug, 3–20 m', 'มอเตอร์มีหรือไม่มีเบรก หัวต่อมุมฉาก 3–20 m', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (16, 'JWSP-XB0FL-□□-G7', 'Brake cable', 'สายเบรก', 'Holding brake cable, 3–20 m', 'สายเบรกค้าง 3–20 m', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (18, 'E39-R1S', 'Reflector', 'แผ่นสะท้อนแสง', 'For retro-reflective models E3FA-R@', 'สำหรับรุ่น retro-reflective E3FA-R@', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (18, 'E39-RP1', 'Reflector', 'แผ่นสะท้อนแสง', 'For transparent object models E3FA-B@', 'สำหรับรุ่นตรวจจับวัตถุใส E3FA-B@', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (18, 'E39-L183', 'Mounting bracket', 'ขายึด', 'Mounting bracket, SUS304, all types', 'ขายึด SUS304 ใช้ได้ทุกรุ่น', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (18, 'E39-L182', 'Mounting bracket', 'ขายึด', 'Flush mounting bracket, POM', 'ขายึดแบบฝังเรียบ วัสดุ POM', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (18, 'XS2F-M12PVC4S2M', 'Sensor I/O connector', 'สายคอนเนคเตอร์', 'M12, straight, 4-wire PVC, 2 m', 'M12 หัวตรง 4 สาย PVC ยาว 2 m', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (18, 'XS2F-M12PVC4S5M', 'Sensor I/O connector', 'สายคอนเนคเตอร์', 'M12, straight, 4-wire PVC, 5 m', 'M12 หัวตรง 4 สาย PVC ยาว 5 m', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (18, 'XS2F-M12PVC4A2M', 'Sensor I/O connector', 'สายคอนเนคเตอร์', 'M12, angle, 4-wire PVC, 2 m', 'M12 หัวงอ 4 สาย PVC ยาว 2 m', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (18, 'XS2F-M12PVC4A5M', 'Sensor I/O connector', 'สายคอนเนคเตอร์', 'M12, angle, 4-wire PVC, 5 m', 'M12 หัวงอ 4 สาย PVC ยาว 5 m', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (19, 'E39-S46', 'Slit', 'สลิต', 'Slits for through-beam models (2, 1 and 0.5 mm)', 'สลิตสำหรับรุ่น through-beam (2, 1 และ 0.5 mm)', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (19, 'E39-L59', 'Mounting bracket', 'ขายึด', 'Mounting bracket', 'ขายึด', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (19, 'E39-L81', 'Mounting bracket', 'ขายึด', 'Mounting bracket for vertical sensor', 'ขายึดสำหรับรุ่นแนวตั้ง', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (19, 'E39-E6', 'Filter', 'ฟิลเตอร์', 'Mutual interference prevention filter for through-beam', 'ฟิลเตอร์ป้องกันการรบกวนกันสำหรับ through-beam', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (19, 'E39-R5', 'Reflector', 'แผ่นสะท้อนแสง', 'Reflector for optical axis adjustment (through-beam)', 'แผ่นสะท้อนสำหรับปรับแนวแกนแสง (through-beam)', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (19, 'E39-R4', 'Reflector', 'แผ่นสะท้อนแสง', 'Reflector', 'แผ่นสะท้อนแสง', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (19, 'E39-R3', 'Reflector', 'แผ่นสะท้อนแสง', 'Mini-reflector', 'แผ่นสะท้อนขนาดเล็ก', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (19, 'XS2F-D421-DC0-A', 'Connector cable', 'สายคอนเนคเตอร์', 'Standard, straight, 3-conductor, 2 m', 'มาตรฐาน หัวตรง 3 สาย ยาว 2 m', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (19, 'XS2F-D421-GC0-A', 'Connector cable', 'สายคอนเนคเตอร์', 'Standard, straight, 3-conductor, 5 m', 'มาตรฐาน หัวตรง 3 สาย ยาว 5 m', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (19, 'XS2F-D422-DC0-A', 'Connector cable', 'สายคอนเนคเตอร์', 'Standard, L-shape, 3-conductor, 2 m', 'มาตรฐาน หัวงอ 3 สาย ยาว 2 m', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (19, 'XS2F-D422-GC0-A', 'Connector cable', 'สายคอนเนคเตอร์', 'Standard, L-shape, 3-conductor, 5 m', 'มาตรฐาน หัวงอ 3 สาย ยาว 5 m', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (19, 'XS2F-D421-D80-R', 'Connector cable', 'สายคอนเนคเตอร์', 'Robot (vibration-proof), straight, 4-conductor, 2 m', 'สายทนการเคลื่อนไหว หัวตรง 4 สาย ยาว 2 m', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (19, 'XS2F-D421-G80-R', 'Connector cable', 'สายคอนเนคเตอร์', 'Robot (vibration-proof), straight, 4-conductor, 5 m', 'สายทนการเคลื่อนไหว หัวตรง 4 สาย ยาว 5 m', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (19, 'XS2F-D422-D80-R', 'Connector cable', 'สายคอนเนคเตอร์', 'Robot (vibration-proof), L-shape, 2 m', 'สายทนการเคลื่อนไหว หัวงอ ยาว 2 m', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (19, 'XS2F-D422-G80-R', 'Connector cable', 'สายคอนเนคเตอร์', 'Robot (vibration-proof), L-shape, 5 m', 'สายทนการเคลื่อนไหว หัวงอ ยาว 5 m', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (21, 'E3X-CN11', 'Wire-saving connector', 'คอนเนกเตอร์ลดสาย', 'Master connector, 3 conductors, 2 m', 'คอนเนกเตอร์ Master, 3 สาย, 2 m', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (21, 'E3X-CN12', 'Wire-saving connector', 'คอนเนกเตอร์ลดสาย', 'Slave connector, 1 conductor, 2 m', 'คอนเนกเตอร์ Slave, 1 สาย, 2 m', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (21, 'XS3F-M421-402-A', 'Sensor I/O connector', 'สายคอนเนกเตอร์ I/O', 'M8, 4-wire, straight, 2 m', 'M8, 4 สาย, หัวตรง, 2 m', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (21, 'XS3F-M421-405-A', 'Sensor I/O connector', 'สายคอนเนกเตอร์ I/O', 'M8, 4-wire, straight, 5 m', 'M8, 4 สาย, หัวตรง, 5 m', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (21, 'XS3F-M422-402-A', 'Sensor I/O connector', 'สายคอนเนกเตอร์ I/O', 'M8, 4-wire, L-shaped, 2 m', 'M8, 4 สาย, หัวงอ, 2 m', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (21, 'XS3F-M422-405-A', 'Sensor I/O connector', 'สายคอนเนกเตอร์ I/O', 'M8, 4-wire, L-shaped, 5 m', 'M8, 4 สาย, หัวงอ, 5 m', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (21, 'E39-L143', 'Mounting bracket', 'ขายึด', 'Mounting bracket', 'ขายึดแอมพลิฟายเออร์', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (21, 'PFP-100N', 'DIN track', 'ราง DIN', 'Shallow type, 1 m', 'แบบตื้น ยาว 1 m', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (21, 'PFP-50N', 'DIN track', 'ราง DIN', 'Shallow type, 0.5 m', 'แบบตื้น ยาว 0.5 m', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (21, 'PFP-100N2', 'DIN track', 'ราง DIN', 'Deep type, 1 m', 'แบบลึก ยาว 1 m', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (21, 'PFP-M', 'End plate', 'แผ่นปิดท้าย', 'End plate', 'แผ่นปิดท้ายราง', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (21, 'E3X-ECT', 'Sensor Communications Unit', 'หน่วยสื่อสารเซนเซอร์', 'EtherCAT (discontinued end of October 2024)', 'EtherCAT (เลิกผลิตปลายเดือนตุลาคม 2024)', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (21, 'E3X-CRT', 'Sensor Communications Unit', 'หน่วยสื่อสารเซนเซอร์', 'CompoNet (discontinued end of October 2024)', 'CompoNet (เลิกผลิตปลายเดือนตุลาคม 2024)', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (22, 'E3X-CN11', 'Wire-saving connector', 'คอนเนกเตอร์ลดสาย', 'Master connector, 3 conductors, 2 m', 'คอนเนกเตอร์ Master, 3 สาย, 2 m', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (22, 'E3X-CN12', 'Wire-saving connector', 'คอนเนกเตอร์ลดสาย', 'Slave connector, 1 conductor, 2 m', 'คอนเนกเตอร์ Slave, 1 สาย, 2 m', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (22, 'E3X-CN21', 'Wire-saving connector', 'คอนเนกเตอร์ลดสาย', 'Master connector, 4 conductors, 2 m', 'คอนเนกเตอร์ Master, 4 สาย, 2 m', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (22, 'E3X-CN22', 'Wire-saving connector', 'คอนเนกเตอร์ลดสาย', 'Slave connector, 2 conductors, 2 m', 'คอนเนกเตอร์ Slave, 2 สาย, 2 m', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (22, 'XS3F-M421-402-A', 'Sensor I/O connector', 'สายคอนเนกเตอร์ I/O', 'M8, 4-wire, straight, 2 m', 'M8, 4 สาย, หัวตรง, 2 m', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (22, 'XS3F-M421-405-A', 'Sensor I/O connector', 'สายคอนเนกเตอร์ I/O', 'M8, 4-wire, straight, 5 m', 'M8, 4 สาย, หัวตรง, 5 m', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (22, 'XS3F-M422-402-A', 'Sensor I/O connector', 'สายคอนเนกเตอร์ I/O', 'M8, 4-wire, L-shaped, 2 m', 'M8, 4 สาย, หัวงอ, 2 m', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (22, 'XS3F-M422-405-A', 'Sensor I/O connector', 'สายคอนเนกเตอร์ I/O', 'M8, 4-wire, L-shaped, 5 m', 'M8, 4 สาย, หัวงอ, 5 m', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (22, 'E39-L143', 'Mounting bracket', 'ขายึด', 'Mounting bracket', 'ขายึดแอมพลิฟายเออร์', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (22, 'PFP-100N', 'DIN track', 'ราง DIN', 'Shallow type, 1 m', 'แบบตื้น ยาว 1 m', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (22, 'PFP-50N', 'DIN track', 'ราง DIN', 'Shallow type, 0.5 m', 'แบบตื้น ยาว 0.5 m', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (22, 'PFP-100N2', 'DIN track', 'ราง DIN', 'Deep type, 1 m', 'แบบลึก ยาว 1 m', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (22, 'PFP-M', 'End plate', 'แผ่นปิดท้าย', 'End plate', 'แผ่นปิดท้ายราง', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (22, 'E39-G25 FOR E3NX-FA', 'Cover', 'ฝาครอบ', 'Replacement cover for E3NX-FA', 'ฝาครอบสำรองสำหรับ E3NX-FA', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (22, 'E3NW-ECT', 'Sensor Communications Unit', 'หน่วยสื่อสารเซนเซอร์', 'EtherCAT', 'EtherCAT', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (22, 'E3NW-CRT', 'Sensor Communications Unit', 'หน่วยสื่อสารเซนเซอร์', 'CompoNet (E3NX-FAH0 cannot be connected)', 'CompoNet (ต่อ E3NX-FAH0 ไม่ได้)', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (22, 'E3NW-CCL', 'Sensor Communications Unit', 'หน่วยสื่อสารเซนเซอร์', 'CC-Link', 'CC-Link', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (22, 'E3NW-DS', 'Distributed Sensor Unit', 'หน่วยเซนเซอร์กระจาย', 'Connects to any Sensor Communications Unit', 'ต่อได้กับหน่วยสื่อสารเซนเซอร์ทุกรุ่น', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (25, 'XS3F-M8PVC3S2M', 'Sensor I/O connector cable', 'สายคอนเนกเตอร์ I/O', 'M8 3-pin, PVC cable, straight, 2 m', 'M8 3-pin, สาย PVC, หัวตรง, 2 m', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (25, 'XS3F-M8PVC3S5M', 'Sensor I/O connector cable', 'สายคอนเนกเตอร์ I/O', 'M8 3-pin, PVC cable, straight, 5 m', 'M8 3-pin, สาย PVC, หัวตรง, 5 m', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (25, 'XS3F-M8PVC3A2M', 'Sensor I/O connector cable', 'สายคอนเนกเตอร์ I/O', 'M8 3-pin, PVC cable, right-angle, 2 m', 'M8 3-pin, สาย PVC, หัวงอฉาก, 2 m', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (25, 'XS3F-M8PVC3A5M', 'Sensor I/O connector cable', 'สายคอนเนกเตอร์ I/O', 'M8 3-pin, PVC cable, right-angle, 5 m', 'M8 3-pin, สาย PVC, หัวงอฉาก, 5 m', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (25, 'XS3F-M321-302-R', 'Sensor I/O connector cable', 'สายคอนเนกเตอร์ I/O', 'M8 3-pin, PVC robot cable, straight, 2 m', 'M8 3-pin, สาย PVC แบบ Robot, หัวตรง, 2 m', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (25, 'XS3F-M321-305-R', 'Sensor I/O connector cable', 'สายคอนเนกเตอร์ I/O', 'M8 3-pin, PVC robot cable, straight, 5 m', 'M8 3-pin, สาย PVC แบบ Robot, หัวตรง, 5 m', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (25, 'XS3F-M322-302-R', 'Sensor I/O connector cable', 'สายคอนเนกเตอร์ I/O', 'M8 3-pin, PVC robot cable, right-angle, 2 m', 'M8 3-pin, สาย PVC แบบ Robot, หัวงอฉาก, 2 m', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (25, 'XS3F-M322-305-R', 'Sensor I/O connector cable', 'สายคอนเนกเตอร์ I/O', 'M8 3-pin, PVC robot cable, right-angle, 5 m', 'M8 3-pin, สาย PVC แบบ Robot, หัวงอฉาก, 5 m', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (25, 'XS2F-M12PVC4S2M', 'Sensor I/O connector cable', 'สายคอนเนกเตอร์ I/O', 'M12 4-pin, PVC cable, straight, 2 m', 'M12 4-pin, สาย PVC, หัวตรง, 2 m', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (25, 'XS2F-M12PVC4S5M', 'Sensor I/O connector cable', 'สายคอนเนกเตอร์ I/O', 'M12 4-pin, PVC cable, straight, 5 m', 'M12 4-pin, สาย PVC, หัวตรง, 5 m', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (25, 'XS2F-M12PVC4A2M', 'Sensor I/O connector cable', 'สายคอนเนกเตอร์ I/O', 'M12 4-pin, PVC cable, right-angle, 2 m', 'M12 4-pin, สาย PVC, หัวงอฉาก, 2 m', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (25, 'XS2F-M12PVC4A5M', 'Sensor I/O connector cable', 'สายคอนเนกเตอร์ I/O', 'M12 4-pin, PVC cable, right-angle, 5 m', 'M12 4-pin, สาย PVC, หัวงอฉาก, 5 m', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (25, 'XS2F-D421-D80-F', 'Sensor I/O connector cable', 'สายคอนเนกเตอร์ I/O', 'M12 4-pin, PVC robot cable, straight, 2 m', 'M12 4-pin, สาย PVC แบบ Robot, หัวตรง, 2 m', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (25, 'XS2F-D421-G80-F', 'Sensor I/O connector cable', 'สายคอนเนกเตอร์ I/O', 'M12 4-pin, PVC robot cable, straight, 5 m', 'M12 4-pin, สาย PVC แบบ Robot, หัวตรง, 5 m', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (25, 'XS2F-D422-D80-F', 'Sensor I/O connector cable', 'สายคอนเนกเตอร์ I/O', 'M12 4-pin, PVC robot cable, right-angle, 2 m', 'M12 4-pin, สาย PVC แบบ Robot, หัวงอฉาก, 2 m', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (25, 'XS2F-D422-G80-F', 'Sensor I/O connector cable', 'สายคอนเนกเตอร์ I/O', 'M12 4-pin, PVC robot cable, right-angle, 5 m', 'M12 4-pin, สาย PVC แบบ Robot, หัวงอฉาก, 5 m', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'E39-R1', 'Reflector', 'แผ่นสะท้อนแสง', 'Reflector for retro-reflective models', 'แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'E39-R1S', 'Reflector', 'แผ่นสะท้อนแสง', 'Reflector for retro-reflective models', 'แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'E39-R2', 'Reflector', 'แผ่นสะท้อนแสง', 'Reflector for retro-reflective models', 'แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'E39-R9', 'Reflector', 'แผ่นสะท้อนแสง', 'Reflector for retro-reflective models', 'แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'E39-R10', 'Reflector', 'แผ่นสะท้อนแสง', 'Reflector for retro-reflective models', 'แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'E39-R1K', 'Reflector', 'แผ่นสะท้อนแสง', 'Reflector for retro-reflective models', 'แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'E39-R3', 'Reflector', 'แผ่นสะท้อนแสง', 'Reflector for retro-reflective models', 'แผ่นสะท้อนแสงสำหรับรุ่น Retro-reflective', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'E39-RS1', 'Reflector', 'แผ่นสะท้อนแสง', 'Tape reflector', 'แผ่นสะท้อนแสงแบบเทป', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'E39-RS2', 'Reflector', 'แผ่นสะท้อนแสง', 'Tape reflector', 'แผ่นสะท้อนแสงแบบเทป', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'E39-RS3', 'Reflector', 'แผ่นสะท้อนแสง', 'Tape reflector', 'แผ่นสะท้อนแสงแบบเทป', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'E39-RP1', 'Reflector', 'แผ่นสะท้อนแสง', 'Reflector for E3ZM-B (rated distance 100 to 500 mm)', 'แผ่นสะท้อนแสงสำหรับ E3ZM-B (ระยะ 100 ถึง 500 mm)', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'E39-L153', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'E39-L104', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'E39-L43', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'E39-L142', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'E39-L44', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'E39-L98', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'E39-L150', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'E39-L151', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'E39-L144', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'XS3F-M421-402-A', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M8 4-pin socket, Straight, 2 m, standard cable', 'ซ็อกเก็ต M8 4 ขา, ตรง, 2 m, สายมาตรฐาน', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'XS3F-M421-405-A', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M8 4-pin socket, Straight, 5 m, standard cable', 'ซ็อกเก็ต M8 4 ขา, ตรง, 5 m, สายมาตรฐาน', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'XS3F-M422-402-A', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M8 4-pin socket, L-shaped, 2 m, standard cable', 'ซ็อกเก็ต M8 4 ขา, งอฉาก, 2 m, สายมาตรฐาน', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'XS3F-M422-405-A', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M8 4-pin socket, L-shaped, 5 m, standard cable', 'ซ็อกเก็ต M8 4 ขา, งอฉาก, 5 m, สายมาตรฐาน', 23);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'XS2F-D421-DC0-A', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M12 socket for -M1J models, straight, 2 m, 3-wire', 'ซ็อกเก็ต M12 สำหรับรุ่น -M1J, ตรง, 2 m, 3 สาย', 24);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'XS2F-D421-GC0-A', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M12 socket for -M1J models, straight, 5 m, 3-wire', 'ซ็อกเก็ต M12 สำหรับรุ่น -M1J, ตรง, 5 m, 3 สาย', 25);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'XS2F-D422-DC0-A', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M12 socket for -M1J models, L-shaped, 2 m, 3-wire', 'ซ็อกเก็ต M12 สำหรับรุ่น -M1J, งอฉาก, 2 m, 3 สาย', 26);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'XS2F-D422-GC0-A', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M12 socket for -M1J models, L-shaped, 5 m, 3-wire', 'ซ็อกเก็ต M12 สำหรับรุ่น -M1J, งอฉาก, 5 m, 3 สาย', 27);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'XS2F-D421-D80-A', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M12 socket for -M1J models, straight, 2 m, 4-wire', 'ซ็อกเก็ต M12 สำหรับรุ่น -M1J, ตรง, 2 m, 4 สาย', 28);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'XS2F-D421-G80-A', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M12 socket for -M1J models, straight, 5 m, 4-wire', 'ซ็อกเก็ต M12 สำหรับรุ่น -M1J, ตรง, 5 m, 4 สาย', 29);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'XS2F-D422-D80-A', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M12 socket for -M1J models, L-shaped, 2 m, 4-wire', 'ซ็อกเก็ต M12 สำหรับรุ่น -M1J, งอฉาก, 2 m, 4 สาย', 30);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (26, 'XS2F-D422-G80-A', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M12 socket for -M1J models, L-shaped, 5 m, 4-wire', 'ซ็อกเก็ต M12 สำหรับรุ่น -M1J, งอฉาก, 5 m, 4 สาย', 31);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (27, 'XS5FR-D423-D80-RB1', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M12 Smartclick socket, straight, 2 m, for -M1TJ models', 'ซ็อกเก็ต M12 Smartclick, ตรง, 2 m, สำหรับรุ่น -M1TJ', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (27, 'XS5FR-D423-G80-RB1', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M12 Smartclick socket, straight, 5 m, for -M1TJ models', 'ซ็อกเก็ต M12 Smartclick, ตรง, 5 m, สำหรับรุ่น -M1TJ', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (27, 'XS5FR-D423-J80-RB1', 'Sensor I/O connector', 'คอนเน็กเตอร์ I/O', 'M12 Smartclick socket, straight, 10 m, for -M1TJ models', 'ซ็อกเก็ต M12 Smartclick, ตรง, 10 m, สำหรับรุ่น -M1TJ', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (27, 'E39-L153', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (27, 'E39-L104', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (27, 'E39-L98', 'Mounting bracket', 'ขายึด', 'Mounting bracket / protective cover bracket (SUS304)', 'ขายึดหรือขายึดแบบมีฝาครอบ (SUS304)', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (27, 'E39-R1R', 'Reflector', 'แผ่นสะท้อนแสง', 'Oil-resistant reflector for E3ZR-CR', 'แผ่นสะท้อนแสงทนน้ำมันสำหรับ E3ZR-CR', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (29, 'Y92E-A34', 'Mounting bracket', 'ขายึด', 'Mounting bracket, 34 mm dia.; provided with the product', 'ขายึดสำหรับขนาด 34 mm แถมมากับสินค้า', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (29, 'Y92E-KC25', 'Sensitivity adjustment driver', 'ไขควงปรับความไว', 'Provided with the standard models', 'แถมมากับรุ่นมาตรฐาน', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (31, 'V640-HS61', 'CIDRW head', 'หัวอ่าน CIDRW', 'CIDRW head for V640-HAM11-V4', 'หัวอ่าน CIDRW สำหรับ V640-HAM11-V4', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (31, 'V640-HS62', 'CIDRW head', 'หัวอ่าน CIDRW', 'CIDRW head for V640-HAM11-L-V2, IP20, coaxial cable 1.9 m', 'หัวอ่าน CIDRW สำหรับ V640-HAM11-L-V2, IP20, สายโคแอกเชียล 1.9 m', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (31, 'V700-L22', 'CIDRW controller', 'คอนโทรลเลอร์ CIDRW', 'CIDRW controller, connects to the RS-232C / RS-485 port (supports SECS commands)', 'คอนโทรลเลอร์ CIDRW ต่อพอร์ต RS-232C / RS-485 (รองรับคำสั่ง SECS)', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-HA63A', 'Amplifier unit', 'ชุดขยายสัญญาณ', 'For 1-kbyte ID tags, 25 × 40 × 65 mm, cable 5 m or 10 m', 'สำหรับ ID Tag 1 kbyte, 25 × 40 × 65 mm, สาย 5 m หรือ 10 m', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-HA63B', 'Amplifier unit', 'ชุดขยายสัญญาณ', 'For 2-/8-/32-kbyte ID tags, 25 × 40 × 65 mm, cable 5 m or 10 m', 'สำหรับ ID Tag 2/8/32 kbyte, 25 × 40 × 65 mm, สาย 5 m หรือ 10 m', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-H01-V2', 'Read/write antenna (built-in amplifier)', 'เสาอากาศอ่าน/เขียน (มีแอมป์ในตัว)', 'Square, 250 × 200 × 35 mm, cable 0.5 m; connect with V700-A40-W antenna cable (max. 30.5 m)', 'ทรงสี่เหลี่ยม 250 × 200 × 35 mm สาย 0.5 m ต่อด้วยสาย V700-A40-W (สูงสุด 30.5 m)', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V700-A40-W', 'Cable', 'สายเคเบิล', 'Antenna cable for V680-H01-V2 to controller', 'สายต่อ V680-H01-V2 กับคอนโทรลเลอร์', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-CA5D01-V2', 'Controller', 'คอนโทรลเลอร์', 'DC power supply, 1 amplifier, RS-232C / RS-422 / RS-485', 'ไฟ DC ต่อแอมป์ได้ 1 ตัว RS-232C / RS-422 / RS-485', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-CA5D02-V2', 'Controller', 'คอนโทรลเลอร์', 'DC power supply, 2 amplifiers, RS-232C / RS-422 / RS-485', 'ไฟ DC ต่อแอมป์ได้ 2 ตัว RS-232C / RS-422 / RS-485', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'CJ1W-V680C11', 'ID Sensor Unit', 'ID Sensor Unit', 'CJ1 Special I/O Unit, 1 head', 'CJ1 Special I/O Unit ต่อหัวได้ 1 หัว', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'CJ1W-V680C12', 'ID Sensor Unit', 'ID Sensor Unit', 'CJ1 Special I/O Unit, 2 heads', 'CJ1 Special I/O Unit ต่อหัวได้ 2 หัว', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'CS1W-V680C11', 'ID Sensor Unit', 'ID Sensor Unit', 'CS1 Special I/O Unit, 1 head', 'CS1 Special I/O Unit ต่อหัวได้ 1 หัว', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'CS1W-V680C12', 'ID Sensor Unit', 'ID Sensor Unit', 'CS1 Special I/O Unit, 2 heads, external 24 VDC', 'CS1 Special I/O Unit ต่อหัวได้ 2 หัว ใช้ไฟภายนอก 24 VDC', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-CH1D', 'Handheld reader/writer', 'เครื่องอ่าน/เขียนแบบมือถือ', 'With standard serial connector', 'คอนเนกเตอร์อนุกรมมาตรฐาน', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-CHUD', 'Handheld reader/writer', 'เครื่องอ่าน/เขียนแบบมือถือ', 'With USB connector, cable 0.8 m or 1.9 m', 'คอนเนกเตอร์ USB สาย 0.8 m หรือ 1.9 m', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-CH1D-PSI', 'Handheld reader/writer', 'เครื่องอ่าน/เขียนแบบมือถือ', 'For Psion Teklogix handheld terminal', 'สำหรับเครื่องมือถือ Psion Teklogix', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V600-A22', 'AC adapter', 'อะแดปเตอร์ AC', 'AC adapter for V680-CH1D', 'อะแดปเตอร์ AC สำหรับ V680-CH1D', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-D1KP52MT', 'RF tag', 'RF Tag', 'Battery-less ID tag, 1 kbyte, 8 dia. × 5 mm, For embedding in metallic or non-metallic surface', 'ID Tag ไม่ใช้แบตเตอรี่ 1 kbyte, 8 dia. × 5 mm, ฝังในโลหะหรืออโลหะได้', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-D1KP53M', 'RF tag', 'RF Tag', 'Battery-less ID tag, 1 kbyte, 10 dia. × 4.5 mm, For embedding in metallic or non-metallic surface', 'ID Tag ไม่ใช้แบตเตอรี่ 1 kbyte, 10 dia. × 4.5 mm, ฝังในโลหะหรืออโลหะได้', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-D1KP54T', 'RF tag', 'RF Tag', 'Battery-less ID tag, 1 kbyte, 20 dia. × 2.7 mm, For flush mounting on non-metallic surface', 'ID Tag ไม่ใช้แบตเตอรี่ 1 kbyte, 20 dia. × 2.7 mm, ติดราบบนผิวอโลหะ', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-D1KP66MT', 'RF tag', 'RF Tag', 'Battery-less ID tag, 1 kbyte, 34 × 34 × 3.5 mm, For flush mounting on metallic surface', 'ID Tag ไม่ใช้แบตเตอรี่ 1 kbyte, 34 × 34 × 3.5 mm, ติดราบบนผิวโลหะ', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-D1KP66T', 'RF tag', 'RF Tag', 'Battery-less ID tag, 1 kbyte, 34 × 34 × 3.5 mm, For flush mounting on non-metallic surface', 'ID Tag ไม่ใช้แบตเตอรี่ 1 kbyte, 34 × 34 × 3.5 mm, ติดราบบนผิวอโลหะ', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-D1KP66T-SP', 'RF tag', 'RF Tag', 'Battery-less ID tag, 1 kbyte, 95 × 36.5 × 6.5 mm, For flush mounting on non-metallic surface', 'ID Tag ไม่ใช้แบตเตอรี่ 1 kbyte, 95 × 36.5 × 6.5 mm, ติดราบบนผิวอโลหะ', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-D1KP58HT', 'RF tag', 'RF Tag', 'Battery-less ID tag, 1 kbyte, 80 dia. × 10 mm, For flush mounting on non-metallic surface', 'ID Tag ไม่ใช้แบตเตอรี่ 1 kbyte, 80 dia. × 10 mm, ติดราบบนผิวอโลหะ', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-D2KF52M', 'RF tag', 'RF Tag', 'Battery-less ID tag, 2 kbytes, 8 dia. × 5 mm, For embedding in metallic or non-metallic surface', 'ID Tag ไม่ใช้แบตเตอรี่ 2 kbytes, 8 dia. × 5 mm, ฝังในโลหะหรืออโลหะได้', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-D2KF67M', 'RF tag', 'RF Tag', 'Battery-less ID tag, 2 kbytes, 40 × 40 × 4.5 mm, For flush mounting on metallic surface', 'ID Tag ไม่ใช้แบตเตอรี่ 2 kbytes, 40 × 40 × 4.5 mm, ติดราบบนผิวโลหะ', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-D2KF67', 'RF tag', 'RF Tag', 'Battery-less ID tag, 2 kbytes, 40 × 40 × 4.5 mm, For flush mounting on non-metallic surface', 'ID Tag ไม่ใช้แบตเตอรี่ 2 kbytes, 40 × 40 × 4.5 mm, ติดราบบนผิวอโลหะ', 23);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-D8KF67M', 'RF tag', 'RF Tag', 'Battery-less ID tag, 8 kbytes, 40 × 40 × 4.5 mm, For flush mounting on metallic surface', 'ID Tag ไม่ใช้แบตเตอรี่ 8 kbytes, 40 × 40 × 4.5 mm, ติดราบบนผิวโลหะ', 24);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-D8KF67', 'RF tag', 'RF Tag', 'Battery-less ID tag, 8 kbytes, 40 × 40 × 4.5 mm, For flush mounting on non-metallic surface', 'ID Tag ไม่ใช้แบตเตอรี่ 8 kbytes, 40 × 40 × 4.5 mm, ติดราบบนผิวอโลหะ', 25);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-D8KF68', 'RF tag', 'RF Tag', 'Battery-less ID tag, 8 kbytes, 86 × 54 × 10 mm, For flush mounting on non-metallic surface', 'ID Tag ไม่ใช้แบตเตอรี่ 8 kbytes, 86 × 54 × 10 mm, ติดราบบนผิวอโลหะ', 26);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (32, 'V680-D32KF68', 'RF tag', 'RF Tag', 'Battery-less ID tag, 32 kbytes, 86 × 54 × 10 mm, For flush mounting on non-metallic surface', 'ID Tag ไม่ใช้แบตเตอรี่ 32 kbytes, 86 × 54 × 10 mm, ติดราบบนผิวอโลหะ', 27);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680S-D2KF67M', 'RF tag', 'RF Tag', '2-kbyte RF tag, for flush mounting on metallic surface', 'RF Tag 2-kbyte ติดราบบนผิวโลหะ', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680S-D2KF67', 'RF tag', 'RF Tag', '2-kbyte RF tag, for flush mounting on non-metallic surface', 'RF Tag 2-kbyte ติดราบบนผิวอโลหะ', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680S-D2KF68M', 'RF tag', 'RF Tag', '2-kbyte RF tag, for flush mounting on metallic surface', 'RF Tag 2-kbyte ติดราบบนผิวโลหะ', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680S-D2KF68', 'RF tag', 'RF Tag', '2-kbyte RF tag, for flush mounting on non-metallic surface', 'RF Tag 2-kbyte ติดราบบนผิวอโลหะ', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680S-D8KF67M', 'RF tag', 'RF Tag', '8-kbyte RF tag, for flush mounting on metallic surface (Reader/Writer version 2.00 or higher)', 'RF Tag 8-kbyte ติดราบบนผิวโลหะ (ใช้กับ Reader/Writer เวอร์ชัน 2.00 ขึ้นไป)', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680S-D8KF67', 'RF tag', 'RF Tag', '8-kbyte RF tag, for flush mounting on non-metallic surface (Reader/Writer version 2.00 or higher)', 'RF Tag 8-kbyte ติดราบบนผิวอโลหะ (ใช้กับ Reader/Writer เวอร์ชัน 2.00 ขึ้นไป)', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680S-D8KF68M', 'RF tag', 'RF Tag', '8-kbyte RF tag, for flush mounting on metallic surface (Reader/Writer version 2.00 or higher)', 'RF Tag 8-kbyte ติดราบบนผิวโลหะ (ใช้กับ Reader/Writer เวอร์ชัน 2.00 ขึ้นไป)', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680S-D8KF68', 'RF tag', 'RF Tag', '8-kbyte RF tag, for flush mounting on non-metallic surface (Reader/Writer version 2.00 or higher)', 'RF Tag 8-kbyte ติดราบบนผิวอโลหะ (ใช้กับ Reader/Writer เวอร์ชัน 2.00 ขึ้นไป)', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680-D1KP54T', 'RF tag', 'RF Tag', '1-kbyte, 20 dia. × 2.7 mm RF tag, for flush mounting on non-metallic surface', 'RF Tag 1-kbyte, 20 dia. × 2.7 mm ติดราบบนผิวอโลหะ', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680-D1KP66MT', 'RF tag', 'RF Tag', '1-kbyte RF tag, for flush mounting on metallic surface', 'RF Tag 1-kbyte ติดราบบนผิวโลหะ', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680-D1KP66T', 'RF tag', 'RF Tag', '1-kbyte RF tag, for flush mounting on non-metallic surface', 'RF Tag 1-kbyte ติดราบบนผิวอโลหะ', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680-D1KP66T-SP', 'RF tag', 'RF Tag', '1-kbyte, 95 × 36.5 × 6.5 mm RF tag, for flush mounting on non-metallic surface', 'RF Tag 1-kbyte, 95 × 36.5 × 6.5 mm ติดราบบนผิวอโลหะ', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680-D1KP58HTN', 'RF tag', 'RF Tag', '1-kbyte, 80 dia. × 10 mm RF tag, for mounting with special attachment', 'RF Tag 1-kbyte, 80 dia. × 10 mm ติดตั้งด้วยตัวยึดเฉพาะ', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V600-A86', 'Tag attachment', 'ตัวยึด Tag', 'Attachment for V680-D1KP66T', 'ตัวยึดสำหรับ V680-D1KP66T', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680-A80', 'Tag attachment', 'ตัวยึด Tag', 'Attachment for V680-D1KP58HTN', 'ตัวยึดสำหรับ V680-D1KP58HTN', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V700-A80', 'Tag attachment', 'ตัวยึด Tag', 'Attachment for V680-D1KP54T', 'ตัวยึดสำหรับ V680-D1KP54T', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680S-A63', 'Connector cover', 'ฝาครอบคอนเนกเตอร์', 'Standard type, POM, four fixing screws, for V680S-HMD63-ETN', 'แบบมาตรฐาน POM ยึดสกรู 4 จุด สำหรับ V680S-HMD63-ETN', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680S-A64', 'Connector cover', 'ฝาครอบคอนเนกเตอร์', 'Standard type, POM, four fixing screws, for V680S-HMD64-ETN', 'แบบมาตรฐาน POM ยึดสกรู 4 จุด สำหรับ V680S-HMD64-ETN', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680S-A66', 'Connector cover', 'ฝาครอบคอนเนกเตอร์', 'Standard type, POM, four fixing screws, for V680S-HMD66-ETN', 'แบบมาตรฐาน POM ยึดสกรู 4 จุด สำหรับ V680S-HMD66-ETN', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680S-A63-S', 'Connector cover', 'ฝาครอบคอนเนกเตอร์', 'Slim type, PBT, two fixing screws, for V680S-HMD63-ETN', 'แบบบาง PBT ยึดสกรู 2 จุด สำหรับ V680S-HMD63-ETN', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680S-A64-S', 'Connector cover', 'ฝาครอบคอนเนกเตอร์', 'Slim type, PBT, two fixing screws, for V680S-HMD64-ETN', 'แบบบาง PBT ยึดสกรู 2 จุด สำหรับ V680S-HMD64-ETN', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680S-A41', 'Cable', 'สายเคเบิล', 'Modbus TCP cable, special connector to RJ45, 2 / 5 / 10 m', 'สาย Modbus TCP คอนเนกเตอร์เฉพาะ–RJ45 ยาว 2 / 5 / 10 m', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680S-A51', 'Cable', 'สายเคเบิล', 'Modbus TCP flexible cable, special connector to RJ45, 2 / 5 / 10 m', 'สาย Modbus TCP แบบอ่อน คอนเนกเตอร์เฉพาะ–RJ45 ยาว 2 / 5 / 10 m', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680S-A42', 'Cable', 'สายเคเบิล', 'Modbus TCP cable, special connector to loose wires, 2 / 5 / 10 m', 'สาย Modbus TCP คอนเนกเตอร์เฉพาะ–ปลายเปลือย ยาว 2 / 5 / 10 m', 23);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680S-A40', 'Cable', 'สายเคเบิล', 'Modbus TCP extension cable, special connector on both ends, 10 / 20 / 50 m', 'สายต่อขยาย Modbus TCP คอนเนกเตอร์เฉพาะทั้งสองด้าน ยาว 10 / 20 / 50 m', 24);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'V680S-A50', 'Cable', 'สายเคเบิล', 'Modbus TCP flexible extension cable, special connector on both ends, 2 / 10 / 20 m', 'สายต่อขยาย Modbus TCP แบบอ่อน คอนเนกเตอร์เฉพาะทั้งสองด้าน ยาว 2 / 10 / 20 m', 25);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'XS5W-T421-@MC-K', 'Cable', 'สายเคเบิล', 'Recommended Ethernet cable for EtherNet/IP and PROFINET (M12 straight to RJ45), AWG22 2-pair', 'สาย Ethernet แนะนำสำหรับ EtherNet/IP และ PROFINET (M12 ตรง–RJ45) AWG22 2 คู่', 26);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (33, 'XS5F-D42@-@80-F', 'Cable', 'สายเคเบิล', 'Recommended power cable for EtherNet/IP and PROFINET models, fire-retardant robot cable, straight / angled', 'สายไฟเลี้ยงแนะนำสำหรับรุ่น EtherNet/IP และ PROFINET สายโรบอททนไฟ หัวตรง / หัวงอ', 27);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (34, 'V780-A-JIME-Z3BLI-10', 'RF tag', 'RF Tag', 'UHF RF tag, 150 × 14 × 6 mm, 10 per package (made by Toppan Forms)', 'RF Tag UHF 150 × 14 × 6 mm แพ็ก 10 ชิ้น (ผลิตโดย Toppan Forms)', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (34, 'V780-A-TA-133-10', 'Tag attachment', 'ตัวยึด Tag', 'RF tag attachment for metal surfaces, polycarbonate, 180 × 50 × 30 mm, 10 per package', 'ตัวยึด RF Tag สำหรับผิวโลหะ โพลีคาร์บอเนต 180 × 50 × 30 mm แพ็ก 10 ชิ้น', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (34, 'XS5W-T421-@ME-K', 'Cable', 'สายเคเบิล', 'Recommended Ethernet cable, M12 straight plug to RJ45, AWG22 2-pair, 0.5 to 10 m', 'สาย Ethernet แนะนำ M12 หัวตรง–RJ45 AWG22 2 คู่ ยาว 0.5–10 m', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (34, 'XS5F-D421-@80-F', 'Cable', 'สายเคเบิล', 'Recommended power cable, straight connector, fire-retardant robot cable, 1 to 10 m', 'สายไฟเลี้ยงแนะนำ หัวตรง สายโรบอททนไฟ ยาว 1–10 m', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (34, 'XS5F-D422-@80-F', 'Cable', 'สายเคเบิล', 'Recommended power cable, angled connector, fire-retardant robot cable, 1 to 10 m', 'สายไฟเลี้ยงแนะนำ หัวงอ สายโรบอททนไฟ ยาว 1–10 m', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-LEM-H06', 'Lens module', 'โมดูลเลนส์', 'High-speed, liquid lens autofocus, f = 6 mm; distance 102–650 mm', 'ความเร็วสูง โฟกัสอัตโนมัติ liquid lens, f = 6 mm; ระยะ 102–650 mm', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-LEM-H19', 'Lens module', 'โมดูลเลนส์', 'High-speed, liquid lens autofocus, f = 19 mm; distance 202–1,050 mm', 'ความเร็วสูง โฟกัสอัตโนมัติ liquid lens, f = 19 mm; ระยะ 202–1,050 mm', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-LEM-S06', 'Lens module', 'โมดูลเลนส์', 'Standard, mechanical autofocus, f = 6 mm; 59–1,000 mm', 'มาตรฐาน โฟกัสอัตโนมัติเชิงกล, f = 6 mm; 59–1,000 mm', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-LEM-S09', 'Lens module', 'โมดูลเลนส์', 'Standard, mechanical autofocus, f = 9 mm; 60–1,000 mm', 'มาตรฐาน โฟกัสอัตโนมัติเชิงกล, f = 9 mm; 60–1,000 mm', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-LEM-S12', 'Lens module', 'โมดูลเลนส์', 'Standard, mechanical autofocus, f = 12 mm; 60–1,000 mm', 'มาตรฐาน โฟกัสอัตโนมัติเชิงกล, f = 12 mm; 60–1,000 mm', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-LEM-S16', 'Lens module', 'โมดูลเลนส์', 'Standard, mechanical autofocus, f = 16 mm; 110–2,000 mm', 'มาตรฐาน โฟกัสอัตโนมัติเชิงกล, f = 16 mm; 110–2,000 mm', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-LEM-S25', 'Lens module', 'โมดูลเลนส์', 'Standard, mechanical autofocus, f = 25 mm; 188–2,000 mm', 'มาตรฐาน โฟกัสอัตโนมัติเชิงกล, f = 25 mm; 188–2,000 mm', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-LTM-W', 'Lighting module', 'โมดูลไฟส่อง', 'White', 'สีขาว', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-LTM-R', 'Lighting module', 'โมดูลไฟส่อง', 'Red', 'สีแดง', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-LTM-IR', 'Lighting module', 'โมดูลไฟส่อง', 'Infrared', 'อินฟราเรด', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-LTM-MC', 'Lighting module', 'โมดูลไฟส่อง', 'Multi color', 'หลายสี', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-XPL', 'Optical filter', 'ฟิลเตอร์แสง', 'Polarization filter, visible light', 'ฟิลเตอร์โพลาไรซ์ แสงที่มองเห็น', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-XPL-IR', 'Optical filter', 'ฟิลเตอร์แสง', 'Polarization filter, infrared and visible light', 'ฟิลเตอร์โพลาไรซ์ อินฟราเรดและแสงที่มองเห็น', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-XDF', 'Optical filter', 'ฟิลเตอร์แสง', 'Diffusion filter', 'ฟิลเตอร์กระจายแสง', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-XHD-LEM', 'Waterproof hood', 'ฝาครอบกันน้ำ', 'For lens modules (IP67 without lighting module)', 'สำหรับโมดูลเลนส์ (IP67 เมื่อไม่ใช้โมดูลไฟ)', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-XHD-S', 'Waterproof hood', 'ฝาครอบกันน้ำ', 'For C-mount lens, short (3Z4S-LE SV-V series)', 'สำหรับเลนส์ C-mount แบบสั้น (3Z4S-LE SV-V)', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-XHD-L', 'Waterproof hood', 'ฝาครอบกันน้ำ', 'For C-mount lens, long (3Z4S-LE SV-H series)', 'สำหรับเลนส์ C-mount แบบยาว (3Z4S-LE SV-H)', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-VDB2 □M', 'Cable', 'สายเคเบิล', 'I/O cable, bend resistant; 2, 3, 5, 10, 20 m', 'สาย I/O ทนการดัดงอ; 2, 3, 5, 10, 20 m', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-VDLB2 □M', 'Cable', 'สายเคเบิล', 'I/O cable, bend resistant, right-angle; 2, 3, 5, 10, 20 m', 'สาย I/O ทนการดัดงอ หัวงอฉาก; 2, 3, 5, 10, 20 m', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-VDBX2 □M', 'Cable', 'สายเคเบิล', 'I/O cable, super bend resistant; 5, 10 m', 'สาย I/O ทนการดัดงอสูง; 5, 10 m', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-VDLBX2 □M', 'Cable', 'สายเคเบิล', 'I/O cable, super bend resistant, right-angle; 5, 10 m', 'สาย I/O ทนการดัดงอสูง หัวงอฉาก; 5, 10 m', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-VNB2 □M', 'Cable', 'สายเคเบิล', 'Ethernet cable, bend resistant; 2, 3, 5, 10, 20 m', 'สาย Ethernet ทนการดัดงอ; 2, 3, 5, 10, 20 m', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-VNLB2 □M', 'Cable', 'สายเคเบิล', 'Ethernet cable, bend resistant, right-angle; 2, 3, 5, 10, 20 m', 'สาย Ethernet ทนการดัดงอ หัวงอฉาก; 2, 3, 5, 10, 20 m', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-VNBX2 □M', 'Cable', 'สายเคเบิล', 'Ethernet cable, super bend resistant; 5, 10 m', 'สาย Ethernet ทนการดัดงอสูง; 5, 10 m', 23);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-VNLBX2 □M', 'Cable', 'สายเคเบิล', 'Ethernet cable, super bend resistant, right-angle; 5, 10 m', 'สาย Ethernet ทนการดัดงอสูง หัวงอฉาก; 5, 10 m', 24);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-VFLX-GD', 'Cable', 'สายเคเบิล', 'External light conversion cable for MDMC / photometric stereo light; 0.1 m', 'สายแปลงไฟภายนอก สำหรับไฟ MDMC / photometric stereo; 0.1 m', 25);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-SDU10', 'Smart camera data unit', 'หน่วยข้อมูลสมาร์ทคาเมรา', 'Parallel interface', 'อินเทอร์เฟซ Parallel', 26);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-SDU30', 'Smart camera data unit', 'หน่วยข้อมูลสมาร์ทคาเมรา', 'EtherCAT interface', 'อินเทอร์เฟซ EtherCAT', 27);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-VUB2 □M', 'Cable', 'สายเคเบิล', 'Smart camera data unit cable, bend resistant; 2, 3, 5, 10, 20 m', 'สายหน่วยข้อมูล ทนการดัดงอ; 2, 3, 5, 10, 20 m', 28);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-VULB2 □M', 'Cable', 'สายเคเบิล', 'Smart camera data unit cable, bend resistant, right-angle; 2, 3, 5, 10, 20 m', 'สายหน่วยข้อมูล ทนการดัดงอ หัวงอฉาก; 2, 3, 5, 10, 20 m', 29);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-VUBX2 □M', 'Cable', 'สายเคเบิล', 'Smart camera data unit cable, super bend resistant; 5, 10 m', 'สายหน่วยข้อมูล ทนการดัดงอสูง; 5, 10 m', 30);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-VULBX2 □M', 'Cable', 'สายเคเบิล', 'Smart camera data unit cable, super bend resistant, right-angle; 5, 10 m', 'สายหน่วยข้อมูล ทนการดัดงอสูง หัวงอฉาก; 5, 10 m', 31);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'XW2Z-S013-□', 'Cable', 'สายเคเบิล', 'Parallel I/O cable; 2 m (-2) or 5 m (-5)', 'สาย Parallel I/O; 2 m (-2) หรือ 5 m (-5)', 32);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'XW2Z-□□□EE', 'Cable', 'สายเคเบิล', 'Parallel I/O cable for connector-terminal conversion unit; 0.5–5 m', 'สาย Parallel I/O สำหรับชุดแปลงขั้วต่อ; 0.5–5 m', 33);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-XMT-7', 'Mounting', 'อุปกรณ์ยึด', 'Base mount for smart cameras and lighting controllers', 'ฐานยึดสมาร์ทคาเมราและตัวควบคุมไฟ', 34);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'FHV-XMT-7-TCC', 'Mounting', 'อุปกรณ์ยึด', 'Base mount for lighting controllers', 'ฐานยึดตัวควบคุมไฟ', 35);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (35, 'W4S1-05D', 'Switching hub', 'สวิตชิงฮับ', 'Industrial switching hub for EtherNet/IP and Ethernet, 5 ports, 0.07 A', 'สวิตชิงฮับอุตสาหกรรม EtherNet/IP และ Ethernet 5 พอร์ต 0.07 A', 36);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (36, 'FHV-VDB2 □M', 'Cable', 'สายเคเบิล', 'I/O cable, bend resistant; 2, 3, 5, 10, 20 m', 'สาย I/O ทนการดัดงอ; 2, 3, 5, 10, 20 m', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (36, 'FHV-VDLB2 □M', 'Cable', 'สายเคเบิล', 'I/O cable, bend resistant, right-angle; 2, 3, 5, 10, 20 m', 'สาย I/O ทนการดัดงอ หัวงอฉาก; 2, 3, 5, 10, 20 m', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (36, 'FHV-VNB2 □M', 'Cable', 'สายเคเบิล', 'Ethernet cable, bend resistant; 2, 3, 5, 10, 20 m', 'สาย Ethernet ทนการดัดงอ; 2, 3, 5, 10, 20 m', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (36, 'FHV-VNLB2 □M', 'Cable', 'สายเคเบิล', 'Ethernet cable, bend resistant, right-angle; 2, 3, 5, 10, 20 m', 'สาย Ethernet ทนการดัดงอ หัวงอฉาก; 2, 3, 5, 10, 20 m', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (36, 'FHV-SDU10', 'Smart camera data unit', 'หน่วยข้อมูลสมาร์ทคาเมรา', 'Parallel interface', 'อินเทอร์เฟซ Parallel', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (36, 'FHV-VUB2 □M', 'Cable', 'สายเคเบิล', 'Smart camera data unit cable, bend resistant; 2, 3, 5, 10, 20 m', 'สายหน่วยข้อมูล ทนการดัดงอ; 2, 3, 5, 10, 20 m', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (36, 'FHV-VULB2 □M', 'Cable', 'สายเคเบิล', 'Smart camera data unit cable, bend resistant, right-angle; 2, 3, 5, 10, 20 m', 'สายหน่วยข้อมูล ทนการดัดงอ หัวงอฉาก; 2, 3, 5, 10, 20 m', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (36, 'XW2Z-S013-□', 'Cable', 'สายเคเบิล', 'Parallel I/O cable; 2 m (-2) or 5 m (-5)', 'สาย Parallel I/O; 2 m (-2) หรือ 5 m (-5)', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (36, 'XW2Z-□□□EE', 'Cable', 'สายเคเบิล', 'Parallel I/O cable for connector-terminal conversion unit; 0.5–5 m', 'สาย Parallel I/O สำหรับชุดแปลงขั้วต่อ; 0.5–5 m', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (36, 'FHV-XPL', 'Optical filter', 'ฟิลเตอร์แสง', 'Polarization filter, visible light', 'ฟิลเตอร์โพลาไรซ์ แสงที่มองเห็น', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (36, 'FHV-XDF', 'Optical filter', 'ฟิลเตอร์แสง', 'Diffusion filter', 'ฟิลเตอร์กระจายแสง', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (36, 'FHV-XMT-7', 'Mounting', 'อุปกรณ์ยึด', 'Base mount for smart cameras and lighting controllers', 'ฐานยึดสมาร์ทคาเมราและตัวควบคุมไฟ', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (36, 'FHV-XCV', 'Spare part', 'อะไหล่', 'Light cover (for replacement)', 'ฝาครอบไฟ (สำหรับเปลี่ยน)', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (36, 'FHV-XWP-LTM', 'Spare part', 'อะไหล่', 'Waterproof packing for lighting module (5 pcs)', 'ปะเก็นกันน้ำสำหรับโมดูลไฟ (5 ชิ้น)', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (36, 'FHV-XWC-ECN', 'Spare part', 'อะไหล่', 'Waterproof cap for Ethernet connector', 'ฝากันน้ำสำหรับขั้วต่อ Ethernet', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (36, 'FHV-XWC-LCN', 'Spare part', 'อะไหล่', 'Waterproof cap for light connector', 'ฝากันน้ำสำหรับขั้วต่อไฟ', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (36, 'FHV-XLS-LTM', 'Spare part', 'อะไหล่', 'Light-shielding for lighting module (3 pcs, consumable)', 'แผ่นกันแสงสำหรับโมดูลไฟ (3 ชิ้น, วัสดุสิ้นเปลือง)', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (36, 'FHV-XSCR-MSD', 'Spare part', 'อะไหล่', 'Screw for microSD card cover (10 pcs)', 'สกรูฝาครอบ microSD (10 ชิ้น)', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (36, 'W4S1-05D', 'Switching hub', 'สวิตชิงฮับ', 'Industrial switching hub for EtherNet/IP and Ethernet, 5 ports, 0.07 A', 'สวิตชิงฮับอุตสาหกรรม EtherNet/IP และ Ethernet 5 พอร์ต 0.07 A', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'FQ2-D30', 'Touch Finder', 'Touch Finder', 'Touch Finder, DC power supply', 'Touch Finder ไฟ DC', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'FQ-SDU10', 'Sensor data unit', 'หน่วยข้อมูลเซนเซอร์', 'Parallel interface, NPN (FQ2-S3/S4/CH)', 'อินเทอร์เฟซ Parallel, NPN (FQ2-S3/S4/CH)', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'FQ-SDU15', 'Sensor data unit', 'หน่วยข้อมูลเซนเซอร์', 'Parallel interface, PNP (FQ2-S3/S4/CH)', 'อินเทอร์เฟซ Parallel, PNP (FQ2-S3/S4/CH)', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'FQ-SDU20', 'Sensor data unit', 'หน่วยข้อมูลเซนเซอร์', 'RS-232C interface, NPN (FQ2-S3/S4/CH)', 'อินเทอร์เฟซ RS-232C, NPN (FQ2-S3/S4/CH)', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'FQ-SDU25', 'Sensor data unit', 'หน่วยข้อมูลเซนเซอร์', 'RS-232C interface, PNP (FQ2-S3/S4/CH)', 'อินเทอร์เฟซ RS-232C, PNP (FQ2-S3/S4/CH)', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'FQ-WN0□□', 'Cable', 'สายเคเบิล', 'FQ Ethernet cable, robotic (sensor to Touch Finder or PC); 2, 5, 10, 20 m', 'สาย Ethernet FQ แบบ robotic (เซนเซอร์–Touch Finder/PC); 2, 5, 10, 20 m', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'FQ-WD0□□', 'Cable', 'สายเคเบิล', 'I/O cable, robotic; 2, 5, 10, 20 m', 'สาย I/O แบบ robotic; 2, 5, 10, 20 m', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'FQ-WU0□□', 'Cable', 'สายเคเบิล', 'Sensor data unit cable, robotic; 2, 5, 10, 20 m', 'สายหน่วยข้อมูลเซนเซอร์ แบบ robotic; 2, 5, 10, 20 m', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'FQ-VP10□□', 'Cable', 'สายเคเบิล', 'Parallel cable for FQ-SDU1□; 2, 5, 10 m (2 cables for all signals)', 'สาย Parallel สำหรับ FQ-SDU1□; 2, 5, 10 m (ใช้ 2 เส้นสำหรับทุกสัญญาณ)', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'FQ-VP20□□', 'Cable', 'สายเคเบิล', 'Parallel cable for FQ-SDU2□; 2, 5, 10 m', 'สาย Parallel สำหรับ FQ-SDU2□; 2, 5, 10 m', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'XW2Z-□00S-V', 'Cable', 'สายเคเบิล', 'RS-232C cable for FQ-SDU2□; 2 m (200), 5 m (500)', 'สาย RS-232C สำหรับ FQ-SDU2□; 2 m (200), 5 m (500)', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'FQ-XL', 'Mounting', 'อุปกรณ์ยึด', 'Mounting bracket (included with integrated sensor)', 'ขายึด (มาพร้อมเซนเซอร์แบบรวมเลนส์)', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'FQ-XL2', 'Mounting', 'อุปกรณ์ยึด', 'Mounting bracket for high-precision sensing', 'ขายึดสำหรับงานตรวจความแม่นยำสูง', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'FQ-XLC', 'Mounting', 'อุปกรณ์ยึด', 'Mounting base for C-mount type (included with C-mount sensor)', 'ฐานยึดสำหรับรุ่น C-mount (มาพร้อมเซนเซอร์ C-mount)', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'FQ-XF1', 'Filter', 'ฟิลเตอร์', 'Polarizing filter attachment', 'ฟิลเตอร์โพลาไรซ์', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'FQ-XF2', 'Spare part', 'อะไหล่', 'Cover attachment (for replacement)', 'ฝาครอบ (สำหรับเปลี่ยน)', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'FQ-XPM', 'Mounting', 'อุปกรณ์ยึด', 'Panel mounting adapter for Touch Finder', 'อะแดปเตอร์ติดตั้ง Touch Finder บนแผง', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'FQ-AC□', 'Power supply', 'แหล่งจ่ายไฟ', 'AC adapter for Touch Finder (FQ-AC1 to AC4 by country plug)', 'อะแดปเตอร์ AC สำหรับ Touch Finder (FQ-AC1 ถึง AC4 ตามปลั๊กแต่ละประเทศ)', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'FQ-XT', 'Touch pen', 'ปากกาสัมผัส', 'Touch pen for Touch Finder', 'ปากกาสัมผัสสำหรับ Touch Finder', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'HMC-SD291', 'SD card', 'การ์ด SD', 'SD card, 2 GB', 'การ์ด SD 2 GB', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'HMC-SD492', 'SD card', 'การ์ด SD', 'SD card, 4 GB', 'การ์ด SD 4 GB', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, 'W4S1-05D', 'Switching hub', 'สวิตชิงฮับ', 'Industrial switching hub, 5 ports, 0.07 A', 'สวิตชิงฮับอุตสาหกรรม 5 พอร์ต 0.07 A', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, '3Z4S-LE SV-0614H', 'C-mount lens', 'เลนส์ C-mount', 'High-resolution, low-distortion lens, 6 mm, F1.4', 'เลนส์ความละเอียดสูง ความบิดเบี้ยวต่ำ 6 mm, F1.4', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, '3Z4S-LE SV-0814H', 'C-mount lens', 'เลนส์ C-mount', 'High-resolution, low-distortion lens, 8 mm, F1.4', 'เลนส์ความละเอียดสูง ความบิดเบี้ยวต่ำ 8 mm, F1.4', 23);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, '3Z4S-LE SV-1214H', 'C-mount lens', 'เลนส์ C-mount', 'High-resolution, low-distortion lens, 12 mm, F1.4', 'เลนส์ความละเอียดสูง ความบิดเบี้ยวต่ำ 12 mm, F1.4', 24);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, '3Z4S-LE SV-1614H', 'C-mount lens', 'เลนส์ C-mount', 'High-resolution, low-distortion lens, 16 mm, F1.4', 'เลนส์ความละเอียดสูง ความบิดเบี้ยวต่ำ 16 mm, F1.4', 25);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, '3Z4S-LE SV-2514H', 'C-mount lens', 'เลนส์ C-mount', 'High-resolution, low-distortion lens, 25 mm, F1.4', 'เลนส์ความละเอียดสูง ความบิดเบี้ยวต่ำ 25 mm, F1.4', 26);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, '3Z4S-LE SV-3514H', 'C-mount lens', 'เลนส์ C-mount', 'High-resolution, low-distortion lens, 35 mm, F1.4', 'เลนส์ความละเอียดสูง ความบิดเบี้ยวต่ำ 35 mm, F1.4', 27);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, '3Z4S-LE SV-5014H', 'C-mount lens', 'เลนส์ C-mount', 'High-resolution, low-distortion lens, 50 mm, F1.4', 'เลนส์ความละเอียดสูง ความบิดเบี้ยวต่ำ 50 mm, F1.4', 28);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, '3Z4S-LE SV-7525H', 'C-mount lens', 'เลนส์ C-mount', 'High-resolution, low-distortion lens, 75 mm, F2.5', 'เลนส์ความละเอียดสูง ความบิดเบี้ยวต่ำ 75 mm, F2.5', 29);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, '3Z4S-LE SV-10028H', 'C-mount lens', 'เลนส์ C-mount', 'High-resolution, low-distortion lens, 100 mm, F2.8', 'เลนส์ความละเอียดสูง ความบิดเบี้ยวต่ำ 100 mm, F2.8', 30);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (37, '3Z4S-LE SV-EXR', 'C-mount lens', 'เลนส์ C-mount', 'Extension tube set (40, 20, 10, 5, 2.0, 1.0, 0.5 mm)', 'ชุดท่อต่อเลนส์ (40, 20, 10, 5, 2.0, 1.0, 0.5 mm)', 31);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (38, 'ZFV-SR10', 'Sensor head', 'หัวเซนเซอร์', 'Monochrome, narrow view; distance 34–49 mm; FOV 5 × 4.6 to 9 × 8.3 mm; red LED pulse lighting; cable 2 m', 'ขาวดำ มุมแคบ; ระยะ 34–49 mm; FOV 5 × 4.6 ถึง 9 × 8.3 mm; ไฟ LED แดง; สาย 2 m', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (38, 'ZFV-SR50', 'Sensor head', 'หัวเซนเซอร์', 'Monochrome, wide view; distance 38–194 mm; FOV 10 × 9.2 to 50 × 46 mm; red LED pulse lighting; cable 2 m', 'ขาวดำ มุมกว้าง; ระยะ 38–194 mm; FOV 10 × 9.2 ถึง 50 × 46 mm; ไฟ LED แดง; สาย 2 m', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (38, 'ZFV-SC10', 'Sensor head', 'หัวเซนเซอร์', 'Color; distance 34–49 mm; FOV 5 × 4.6 to 9 × 8.3 mm; 8 white LEDs; cable 2 m', 'สี; ระยะ 34–49 mm; FOV 5 × 4.6 ถึง 9 × 8.3 mm; LED ขาว 8 ดวง; สาย 2 m', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (38, 'ZFV-SC50', 'Sensor head', 'หัวเซนเซอร์', 'Color; distance 31–187 mm; FOV 10 × 9.2 to 50 × 46 mm; 36 white LEDs; external lighting interface', 'สี; ระยะ 31–187 mm; FOV 10 × 9.2 ถึง 50 × 46 mm; LED ขาว 36 ดวง; ต่อไฟภายนอกได้', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (38, 'ZFV-SC90', 'Sensor head', 'หัวเซนเซอร์', 'Color; distance 66–141 mm; FOV 50 × 46 to 90 × 83 mm', 'สี; ระยะ 66–141 mm; FOV 50 × 46 ถึง 90 × 83 mm', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (38, 'ZFV-SC150', 'Sensor head', 'หัวเซนเซอร์', 'Color; distance 114–226 mm; FOV 90 × 83 to 150 × 138 mm', 'สี; ระยะ 114–226 mm; FOV 90 × 83 ถึง 150 × 138 mm', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (38, 'ZS-DSU11', 'Data storage unit', 'หน่วยเก็บข้อมูล', '24 VDC, NPN', '24 VDC, NPN', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (38, 'ZS-DSU41', 'Data storage unit', 'หน่วยเก็บข้อมูล', '24 VDC, PNP', '24 VDC, PNP', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (38, 'ZFV-XC3B', 'Cable', 'สายเคเบิล', 'Sensor head extension cable, 3 m', 'สายต่อขยายหัวเซนเซอร์ 3 m', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (38, 'ZFV-XC8B', 'Cable', 'สายเคเบิล', 'Sensor head extension cable, 8 m', 'สายต่อขยายหัวเซนเซอร์ 8 m', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (38, 'ZFV-XC3BR', 'Cable', 'สายเคเบิล', 'Sensor head extension cable, robot type, 3 m', 'สายต่อขยายหัวเซนเซอร์ แบบ robot 3 m', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (38, 'ZS-XCN', 'Controller link unit', 'หน่วยเชื่อมต่อคอนโทรลเลอร์', 'Controller link unit', 'หน่วยเชื่อมต่อคอนโทรลเลอร์', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (38, 'ZS-XOM1', 'Panel mounting adapter', 'อะแดปเตอร์ติดตั้งบนแผง', 'Panel mounting adapter, first unit', 'อะแดปเตอร์ติดตั้งบนแผง ตัวแรก', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (38, 'ZS-XPM2', 'Panel mounting adapter', 'อะแดปเตอร์ติดตั้งบนแผง', 'Panel mounting adapter, additional units (for expansion)', 'อะแดปเตอร์ติดตั้งบนแผง ตัวเพิ่ม (ขยาย)', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-SR10', 'Camera', 'กล้อง', 'Monochrome, with lighting; FOV 5 × 4.9 to 9 × 8.9 mm; distance 34–49 mm; cable 2 m', 'ขาวดำ มีไฟส่องในตัว; FOV 5 × 4.9 ถึง 9 × 8.9 mm; ระยะ 34–49 mm; สาย 2 m', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-SR50', 'Camera', 'กล้อง', 'Monochrome, with lighting; FOV 10 × 9.8 to 50 × 49 mm; distance 38–194 mm; cable 2 m', 'ขาวดำ มีไฟส่องในตัว; FOV 10 × 9.8 ถึง 50 × 49 mm; ระยะ 38–194 mm; สาย 2 m', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-SC10', 'Camera', 'กล้อง', 'Color, with lighting; FOV 5 × 4.9 to 9 × 8.9 mm; distance 34–49 mm; cable 2 m', 'สี มีไฟส่องในตัว; FOV 5 × 4.9 ถึง 9 × 8.9 mm; ระยะ 34–49 mm; สาย 2 m', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-SC50', 'Camera', 'กล้อง', 'Color, with lighting; FOV 10 × 9.8 to 50 × 49 mm; distance 31–187 mm; IP65', 'สี มีไฟส่องในตัว; FOV 10 × 9.8 ถึง 50 × 49 mm; ระยะ 31–187 mm; IP65', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-SC50W', 'Camera', 'กล้อง', 'As ZFX-SC50, IP67', 'เหมือน ZFX-SC50 แต่ IP67', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-SC90', 'Camera', 'กล้อง', 'Color, with lighting; FOV 50 × 49 to 90 × 89 mm; distance 67–142 mm; IP65', 'สี มีไฟส่องในตัว; FOV 50 × 49 ถึง 90 × 89 mm; ระยะ 67–142 mm; IP65', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-SC90W', 'Camera', 'กล้อง', 'As ZFX-SC90, IP67', 'เหมือน ZFX-SC90 แต่ IP67', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-SC150', 'Camera', 'กล้อง', 'Color, with lighting; FOV 90 × 89 to 150 × 148 mm; distance 115–227 mm; IP65', 'สี มีไฟส่องในตัว; FOV 90 × 89 ถึง 150 × 148 mm; ระยะ 115–227 mm; IP65', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-SC150W', 'Camera', 'กล้อง', 'As ZFX-SC150, IP67', 'เหมือน ZFX-SC150 แต่ IP67', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-S', 'Camera', 'กล้อง', 'Monochrome, camera only, C-mount lens; needs ZFX-VS/VSR cable', 'ขาวดำ กล้องอย่างเดียว เลนส์ C-mount; ต้องใช้สาย ZFX-VS/VSR', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-SC', 'Camera', 'กล้อง', 'Color, camera only, C-mount lens; needs ZFX-VS/VSR cable', 'สี กล้องอย่างเดียว เลนส์ C-mount; ต้องใช้สาย ZFX-VS/VSR', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-VS', 'Cable', 'สายเคเบิล', 'Camera cable, normal, 3 m or 8 m (for ZFX-S/SC)', 'สายกล้อง แบบปกติ 3 m หรือ 8 m (สำหรับ ZFX-S/SC)', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-VSR', 'Cable', 'สายเคเบิล', 'Camera cable, robot type, 3 m (for ZFX-S/SC)', 'สายกล้อง แบบ robot 3 m (สำหรับ ZFX-S/SC)', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-XC3A', 'Cable', 'สายเคเบิล', 'Camera extension cable, normal, 3 m', 'สายต่อขยายกล้อง แบบปกติ 3 m', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-XC8A', 'Cable', 'สายเคเบิล', 'Camera extension cable, normal, 8 m', 'สายต่อขยายกล้อง แบบปกติ 8 m', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-XC3AR', 'Cable', 'สายเคเบิล', 'Camera extension cable, robot type, 3 m', 'สายต่อขยายกล้อง แบบ robot 3 m', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-VP', 'Cable', 'สายเคเบิล', 'Parallel I/O cable, 2 m or 5 m', 'สาย Parallel I/O 2 m หรือ 5 m', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-XPT2A', 'Cable', 'สายเคเบิล', 'RS-232C cable, 2 m', 'สาย RS-232C 2 m', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-XPT2B', 'Cable', 'สายเคเบิล', 'RS-422 cable, 2 m', 'สาย RS-422 2 m', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'FZ-VM', 'Cable', 'สายเคเบิล', 'Monitor cable, 2 m or 5 m', 'สายจอภาพ 2 m หรือ 5 m', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-KP', 'Console', 'คอนโซล', 'Console (2 m / 5 m)', 'คอนโซล (2 m / 5 m)', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'FZ-M08', 'LCD monitor', 'จอ LCD', 'External LCD monitor', 'จอ LCD ภายนอก', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFX-XPM', 'Panel mount adapter', 'อะแดปเตอร์ติดตั้งบนแผง', 'Panel mount adapter', 'อะแดปเตอร์ติดตั้งบนแผง', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFV-LTL01', 'Optional lighting', 'ไฟส่องเสริม', 'Bar lighting', 'ไฟแบบแท่ง', 23);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFV-LTL02', 'Optional lighting', 'ไฟส่องเสริม', 'Bar double-lighting', 'ไฟแบบแท่งคู่', 24);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFV-LTL04', 'Optional lighting', 'ไฟส่องเสริม', 'Bar low-angle lighting', 'ไฟแบบแท่งมุมต่ำ', 25);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (39, 'ZFV-LTF01', 'Optional lighting', 'ไฟส่องเสริม', 'Light source for through-beam', 'แหล่งแสงสำหรับแบบส่องผ่าน', 26);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (40, 'ZX-LDA11-N', 'Amplifier unit', 'แอมพลิฟายเออร์', 'NPN output', 'เอาต์พุต NPN', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (40, 'ZX-LDA41-N', 'Amplifier unit', 'แอมพลิฟายเออร์', 'PNP output', 'เอาต์พุต PNP', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (40, 'ZX-CAL2', 'Calculating unit', 'หน่วยคำนวณ', 'Connects amplifier units for calculations (A+B, A-B)', 'ต่อแอมพลิฟายเออร์หลายตัวเพื่อคำนวณ (A+B, A-B)', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (40, 'ZX-SF11', 'Interface unit', 'หน่วยอินเทอร์เฟซ', 'Communication with a PC (Smart Monitor)', 'สื่อสารกับคอมพิวเตอร์ (Smart Monitor)', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (40, 'ZX-SW11', 'Setup software', 'ซอฟต์แวร์ตั้งค่า', 'Smart Monitor software for PC', 'ซอฟต์แวร์ Smart Monitor สำหรับ PC', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (40, 'ZX-XC1A', 'Extension cable', 'สายต่อขยาย', 'Sensor head extension cable, 1 m', 'สายต่อขยายหัวเซนเซอร์ 1 m', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (40, 'ZX-XC4A', 'Extension cable', 'สายต่อขยาย', 'Sensor head extension cable, 4 m', 'สายต่อขยายหัวเซนเซอร์ 4 m', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (40, 'ZX-XC8A', 'Extension cable', 'สายต่อขยาย', 'Sensor head extension cable, 8 m', 'สายต่อขยายหัวเซนเซอร์ 8 m', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (40, 'ZX-XC9', 'Extension cable', 'สายต่อขยาย', 'Sensor head extension cable, 9 m', 'สายต่อขยายหัวเซนเซอร์ 9 m', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (40, 'ZX-XF12', 'Side-view attachment', 'อุปกรณ์มองด้านข้าง', 'Side-view attachment for through-beam sensor heads', 'อุปกรณ์เปลี่ยนทิศลำแสงด้านข้าง สำหรับหัวแบบลำแสงผ่าน', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (40, 'ZX-XF22', 'Side-view attachment', 'อุปกรณ์มองด้านข้าง', 'Side-view attachment for through-beam sensor heads', 'อุปกรณ์เปลี่ยนทิศลำแสงด้านข้าง สำหรับหัวแบบลำแสงผ่าน', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (41, 'ZX2-LDA11', 'Amplifier unit', 'แอมพลิฟายเออร์', 'DC, NPN output, 2 m cable', 'ไฟ DC เอาต์พุต NPN สาย 2 m', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (41, 'ZX2-LDA41', 'Amplifier unit', 'แอมพลิฟายเออร์', 'DC, PNP output, 2 m cable', 'ไฟ DC เอาต์พุต PNP สาย 2 m', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (41, 'ZX2-CAL', 'Calculating unit', 'หน่วยคำนวณ', 'Calculating unit between amplifiers', 'หน่วยคำนวณระหว่างแอมพลิฟายเออร์', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (41, 'ZX2-SF11', 'Communication interface unit', 'หน่วยอินเทอร์เฟซสื่อสาร', 'RS-232C', 'RS-232C', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (41, 'ZX2-XC1R', 'Sensor head extension cable', 'สายต่อขยายหัวเซนเซอร์', '1 m (cannot be coupled)', '1 m (ห้ามต่อพ่วงกัน)', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (41, 'ZX2-XC4R', 'Sensor head extension cable', 'สายต่อขยายหัวเซนเซอร์', '4 m (cannot be coupled)', '4 m (ห้ามต่อพ่วงกัน)', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (41, 'ZX2-XC9R', 'Sensor head extension cable', 'สายต่อขยายหัวเซนเซอร์', '9 m (cannot be coupled)', '9 m (ห้ามต่อพ่วงกัน)', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (41, 'ZX2-XC20R', 'Sensor head extension cable', 'สายต่อขยายหัวเซนเซอร์', '20 m (cannot be coupled)', '20 m (ห้ามต่อพ่วงกัน)', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (41, 'E39-L178', 'Mounting bracket', 'ขายึด', 'For ZX2-LD50V / LD50L / LD50 (bracket, nut plate, 2 screws)', 'สำหรับ ZX2-LD50V / LD50L / LD50 (ขายึด แผ่นนัต สกรู 2 ตัว)', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (41, 'E39-L179', 'Mounting bracket', 'ขายึด', 'For ZX2-LD100L / LD100', 'สำหรับ ZX2-LD100L / LD100', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (42, 'ZP-L3000', 'Master amplifier', 'แอมพลิฟายเออร์ Master', 'NPN, analog output', 'NPN, มีเอาต์พุตอนาล็อก', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (42, 'ZP-L3010', 'Master amplifier', 'แอมพลิฟายเออร์ Master', 'NPN, no analog output', 'NPN, ไม่มีเอาต์พุตอนาล็อก', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (42, 'ZP-L3050', 'Master amplifier', 'แอมพลิฟายเออร์ Master', 'PNP, analog output', 'PNP, มีเอาต์พุตอนาล็อก', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (42, 'ZP-L3060', 'Master amplifier', 'แอมพลิฟายเออร์ Master', 'PNP, no analog output', 'PNP, ไม่มีเอาต์พุตอนาล็อก', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (42, 'ZP-L3500', 'Slave amplifier', 'แอมพลิฟายเออร์ Slave', 'NPN, analog output', 'NPN, มีเอาต์พุตอนาล็อก', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (42, 'ZP-L3510', 'Slave amplifier', 'แอมพลิฟายเออร์ Slave', 'NPN, no analog output', 'NPN, ไม่มีเอาต์พุตอนาล็อก', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (42, 'ZP-L3550', 'Slave amplifier', 'แอมพลิฟายเออร์ Slave', 'PNP, analog output', 'PNP, มีเอาต์พุตอนาล็อก', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (42, 'ZP-L3560', 'Slave amplifier', 'แอมพลิฟายเออร์ Slave', 'PNP, no analog output', 'PNP, ไม่มีเอาต์พุตอนาล็อก', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (42, 'ZP-L3590', 'Slave amplifier', 'แอมพลิฟายเออร์ Slave', 'No input/output', 'ไม่มีอินพุต/เอาต์พุต', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (42, 'ZP-L3930-IL3', 'IO-Link amplifier', 'แอมพลิฟายเออร์ IO-Link', 'NPN/PNP switchable, discrete wire cable', 'สลับ NPN/PNP ได้, สายแยกเส้น', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (42, 'ZP-L3931-IL3', 'IO-Link amplifier', 'แอมพลิฟายเออร์ IO-Link', 'NPN/PNP switchable, M12 connector cable', 'สลับ NPN/PNP ได้, สายคอนเนกเตอร์ M12', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (42, 'ZP-EIP', 'Communication unit', 'ยูนิตสื่อสาร', 'EtherNet/IP, no-protocol (TCP)', 'EtherNet/IP, no-protocol (TCP)', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (42, 'ZP-RSA', 'Communication unit', 'ยูนิตสื่อสาร', 'RS-232C', 'RS-232C', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (43, 'ZG2-WDC11', 'Sensor controller', 'คอนโทรลเลอร์', '24 VDC, NPN', '24 VDC, NPN', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (43, 'ZG2-WDC11A', 'Sensor controller', 'คอนโทรลเลอร์', '24 VDC, NPN, with PC setup support software', '24 VDC, NPN, มีซอฟต์แวร์ตั้งค่าบน PC', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (43, 'ZG2-WDC41', 'Sensor controller', 'คอนโทรลเลอร์', '24 VDC, PNP', '24 VDC, PNP', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (43, 'ZG2-WDC41A', 'Sensor controller', 'คอนโทรลเลอร์', '24 VDC, PNP, with PC setup support software', '24 VDC, PNP, มีซอฟต์แวร์ตั้งค่าบน PC', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (43, 'ZG2-DSU11', 'Data storage unit', 'หน่วยเก็บข้อมูล', '24 VDC, NPN (discontinued end of September 2024)', '24 VDC, NPN (เลิกผลิตสิ้นเดือนกันยายน 2024)', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (43, 'ZG2-DSU41', 'Data storage unit', 'หน่วยเก็บข้อมูล', '24 VDC, PNP (discontinued end of September 2024)', '24 VDC, PNP (เลิกผลิตสิ้นเดือนกันยายน 2024)', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (43, 'ZG-RPD11-N', 'Real-time parallel output unit', 'หน่วยเอาต์พุตขนานแบบเรียลไทม์', 'NPN', 'NPN', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (43, 'ZG-RPD41-N', 'Real-time parallel output unit', 'หน่วยเอาต์พุตขนานแบบเรียลไทม์', 'PNP', 'PNP', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (43, 'ZG2-XC3CR', 'Sensor head extension cable', 'สายต่อขยายหัวเซนเซอร์', 'Robot cable, 3 m', 'สาย Robot ยาว 3 m', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (43, 'ZG2-XC8CR', 'Sensor head extension cable', 'สายต่อขยายหัวเซนเซอร์', 'Robot cable, 8 m', 'สาย Robot ยาว 8 m', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (43, 'ZG2-XC15CR', 'Sensor head extension cable', 'สายต่อขยายหัวเซนเซอร์', 'Robot cable, 15 m', 'สาย Robot ยาว 15 m', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (43, 'ZG2-XC25CR', 'Sensor head extension cable', 'สายต่อขยายหัวเซนเซอร์', 'Robot cable, 25 m', 'สาย Robot ยาว 25 m', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (43, 'ZS-XPT3', 'RS-232C cable', 'สาย RS-232C', 'For PLC/PT connection, 2 m', 'สำหรับต่อ PLC/PT ยาว 2 m', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (43, 'ZS-XRS3', 'RS-232C cable', 'สาย RS-232C', 'For personal computer connection, 2 m', 'สำหรับต่อคอมพิวเตอร์ ยาว 2 m', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (43, 'ZS-XPM1', 'Parallel mounting adaptor', 'อะแดปเตอร์ติดตั้งเรียงกัน', 'For 1 unit', 'สำหรับ 1 ยูนิต', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (43, 'ZS-XPM2', 'Parallel mounting adaptor', 'อะแดปเตอร์ติดตั้งเรียงกัน', 'For 2 units or more', 'สำหรับ 2 ยูนิตขึ้นไป', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (43, 'ZS-XCN', 'Controller Link unit', 'หน่วย Controller Link', 'Controller Link unit', 'หน่วยเชื่อมต่อ Controller Link', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (43, 'HMC-EF283', 'Memory card', 'เมมโมรี่การ์ด', '256 MB', '256 MB', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (43, 'HMC-EF583', 'Memory card', 'เมมโมรี่การ์ด', '512 MB', '512 MB', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP2W-BAT02', 'Battery', 'แบตเตอรี่', 'For N/S type CPU Units; needed for the clock function', 'สำหรับ CPU รุ่น N/S; ต้องใช้เมื่อใช้นาฬิกา', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-CIF01', 'Option Board (N type)', 'Option Board (รุ่น N)', 'RS-232C, 15 m max.', 'RS-232C ระยะสูงสุด 15 m', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-CIF11', 'Option Board (N type)', 'Option Board (รุ่น N)', 'Non-isolated RS-422A/485, 50 m max.', 'RS-422A/485 แบบไม่แยกฉนวน ระยะสูงสุด 50 m', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-CIF12-V1', 'Option Board (N type)', 'Option Board (รุ่น N)', 'Isolated RS-422A/485, 500 m max.', 'RS-422A/485 แบบแยกฉนวน ระยะสูงสุด 500 m', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP2W-CIFD1', 'Option Board (N type)', 'Option Board (รุ่น N)', '2 × RS-232C, 15 m max.', 'RS-232C 2 พอร์ต ระยะสูงสุด 15 m', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP2W-CIFD2', 'Option Board (N type)', 'Option Board (รุ่น N)', 'RS-232C + isolated RS-485', 'RS-232C + RS-485 แบบแยกฉนวน', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP2W-CIFD3', 'Option Board (N type)', 'Option Board (รุ่น N)', '2 × isolated RS-485, 500 m max.', 'RS-485 แบบแยกฉนวน 2 พอร์ต ระยะสูงสุด 500 m', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-ADB21', 'Option Board (N type)', 'Option Board (รุ่น N)', '2 analog inputs: 0–10 V (1/4000), 0–20 mA (1/2000)', 'อินพุตอนาล็อก 2 ช่อง: 0–10 V (1/4000), 0–20 mA (1/2000)', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-DAB21V', 'Option Board (N type)', 'Option Board (รุ่น N)', '2 analog outputs: 0–10 V (1/4000)', 'เอาต์พุตอนาล็อก 2 ช่อง: 0–10 V (1/4000)', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-MAB221', 'Option Board (N type)', 'Option Board (รุ่น N)', '2 analog inputs + 2 analog outputs', 'อินพุตอนาล็อก 2 ช่อง + เอาต์พุตอนาล็อก 2 ช่อง', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-8ED', 'Expansion I/O Unit', 'ยูนิตขยาย I/O', 'For E/S/N 30/40/60-point CPU Units', 'สำหรับ CPU 30/40/60 จุด รุ่น E/S/N', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-8ER', 'Expansion I/O Unit', 'ยูนิตขยาย I/O', 'For E/S/N 30/40/60-point CPU Units', 'สำหรับ CPU 30/40/60 จุด รุ่น E/S/N', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-8ET', 'Expansion I/O Unit', 'ยูนิตขยาย I/O', 'For E/S/N 30/40/60-point CPU Units', 'สำหรับ CPU 30/40/60 จุด รุ่น E/S/N', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-8ET1', 'Expansion I/O Unit', 'ยูนิตขยาย I/O', 'For E/S/N 30/40/60-point CPU Units', 'สำหรับ CPU 30/40/60 จุด รุ่น E/S/N', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-16ER', 'Expansion I/O Unit', 'ยูนิตขยาย I/O', 'For E/S/N 30/40/60-point CPU Units', 'สำหรับ CPU 30/40/60 จุด รุ่น E/S/N', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-16ET', 'Expansion I/O Unit', 'ยูนิตขยาย I/O', 'For E/S/N 30/40/60-point CPU Units', 'สำหรับ CPU 30/40/60 จุด รุ่น E/S/N', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-16ET1', 'Expansion I/O Unit', 'ยูนิตขยาย I/O', 'For E/S/N 30/40/60-point CPU Units', 'สำหรับ CPU 30/40/60 จุด รุ่น E/S/N', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-20EDR1', 'Expansion I/O Unit', 'ยูนิตขยาย I/O', 'For E/S/N 30/40/60-point CPU Units', 'สำหรับ CPU 30/40/60 จุด รุ่น E/S/N', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-20EDT', 'Expansion I/O Unit', 'ยูนิตขยาย I/O', 'For E/S/N 30/40/60-point CPU Units', 'สำหรับ CPU 30/40/60 จุด รุ่น E/S/N', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-20EDT1', 'Expansion I/O Unit', 'ยูนิตขยาย I/O', 'For E/S/N 30/40/60-point CPU Units', 'สำหรับ CPU 30/40/60 จุด รุ่น E/S/N', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-32ER', 'Expansion I/O Unit', 'ยูนิตขยาย I/O', 'For E/S/N 30/40/60-point CPU Units', 'สำหรับ CPU 30/40/60 จุด รุ่น E/S/N', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-32ET', 'Expansion I/O Unit', 'ยูนิตขยาย I/O', 'For E/S/N 30/40/60-point CPU Units', 'สำหรับ CPU 30/40/60 จุด รุ่น E/S/N', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-32ET1', 'Expansion I/O Unit', 'ยูนิตขยาย I/O', 'For E/S/N 30/40/60-point CPU Units', 'สำหรับ CPU 30/40/60 จุด รุ่น E/S/N', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-40EDR', 'Expansion I/O Unit', 'ยูนิตขยาย I/O', 'For E/S/N 30/40/60-point CPU Units', 'สำหรับ CPU 30/40/60 จุด รุ่น E/S/N', 23);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-40EDT', 'Expansion I/O Unit', 'ยูนิตขยาย I/O', 'For E/S/N 30/40/60-point CPU Units', 'สำหรับ CPU 30/40/60 จุด รุ่น E/S/N', 24);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-40EDT1', 'Expansion I/O Unit', 'ยูนิตขยาย I/O', 'For E/S/N 30/40/60-point CPU Units', 'สำหรับ CPU 30/40/60 จุด รุ่น E/S/N', 25);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-AD041', 'Expansion Unit', 'ยูนิตขยาย', 'Analog input', 'อินพุตอนาล็อก', 26);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-AD042', 'Expansion Unit', 'ยูนิตขยาย', 'Analog input', 'อินพุตอนาล็อก', 27);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-DA021', 'Expansion Unit', 'ยูนิตขยาย', 'Analog output', 'เอาต์พุตอนาล็อก', 28);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-DA041', 'Expansion Unit', 'ยูนิตขยาย', 'Analog output', 'เอาต์พุตอนาล็อก', 29);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-DA042', 'Expansion Unit', 'ยูนิตขยาย', 'Analog output', 'เอาต์พุตอนาล็อก', 30);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-MAD11', 'Expansion Unit', 'ยูนิตขยาย', 'Analog I/O', 'อนาล็อก I/O', 31);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-MAD42', 'Expansion Unit', 'ยูนิตขยาย', 'Analog I/O', 'อนาล็อก I/O', 32);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-MAD44', 'Expansion Unit', 'ยูนิตขยาย', 'Analog I/O', 'อนาล็อก I/O', 33);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-TS001', 'Expansion Unit', 'ยูนิตขยาย', 'Temperature sensor input', 'อินพุตเซนเซอร์อุณหภูมิ', 34);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-TS002', 'Expansion Unit', 'ยูนิตขยาย', 'Temperature sensor input', 'อินพุตเซนเซอร์อุณหภูมิ', 35);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-TS003', 'Expansion Unit', 'ยูนิตขยาย', 'Temperature sensor input', 'อินพุตเซนเซอร์อุณหภูมิ', 36);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-TS004', 'Expansion Unit', 'ยูนิตขยาย', 'Temperature sensor input', 'อินพุตเซนเซอร์อุณหภูมิ', 37);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-TS101', 'Expansion Unit', 'ยูนิตขยาย', 'Temperature sensor input', 'อินพุตเซนเซอร์อุณหภูมิ', 38);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-TS102', 'Expansion Unit', 'ยูนิตขยาย', 'Temperature sensor input', 'อินพุตเซนเซอร์อุณหภูมิ', 39);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (45, 'CP1W-CN811', 'I/O Connecting Cable', 'สายต่อ I/O', 'Expansion I/O connecting cable', 'สายต่อยูนิตขยาย I/O', 40);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (46, 'CJ1W-PA205R', 'Power Supply Unit', 'ยูนิตแหล่งจ่ายไฟ', '100–240 VAC, with RUN output; 5 A at 5 VDC', '100–240 VAC มีเอาต์พุต RUN; 5 A ที่ 5 VDC', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (46, 'CJ1W-PA205C', 'Power Supply Unit', 'ยูนิตแหล่งจ่ายไฟ', '100–240 VAC, with replacement notification; 5 A at 5 VDC, 0.8 A at 24 VDC', '100–240 VAC แจ้งเตือนเวลาเปลี่ยน; 5 A ที่ 5 VDC, 0.8 A ที่ 24 VDC', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (46, 'CJ1W-PA202', 'Power Supply Unit', 'ยูนิตแหล่งจ่ายไฟ', '100–240 VAC; 2.8 A at 5 VDC', '100–240 VAC; 2.8 A ที่ 5 VDC', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (46, 'CJ1W-PD025', 'Power Supply Unit', 'ยูนิตแหล่งจ่ายไฟ', '24 VDC; 5 A at 5 VDC', '24 VDC; 5 A ที่ 5 VDC', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (46, 'CJ1W-PD022', 'Power Supply Unit', 'ยูนิตแหล่งจ่ายไฟ', '24 VDC, non-insulated; 2.0 A at 5 VDC, 0.4 A at 24 VDC', '24 VDC แบบไม่แยกฉนวน; 2.0 A ที่ 5 VDC, 0.4 A ที่ 24 VDC', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (46, 'HMC-EF372', 'Memory Card', 'Memory Card', 'Flash memory, 30 MB', 'หน่วยความจำแฟลช 30 MB', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (46, 'HMC-EF672', 'Memory Card', 'Memory Card', 'Flash memory, 64 MB', 'หน่วยความจำแฟลช 64 MB', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (46, 'HMC-EF183', 'Memory Card', 'Memory Card', 'Flash memory, 128 MB (not usable with some CPU Units)', 'หน่วยความจำแฟลช 128 MB (ใช้ไม่ได้กับ CPU บางรุ่น)', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (46, 'HMC-AP001', 'Memory Card Adapter', 'อะแดปเตอร์ Memory Card', 'Memory Card Adapter', 'อะแดปเตอร์สำหรับ Memory Card', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (46, 'CJ1W-IC101', 'I/O Control Unit', 'ยูนิตควบคุม I/O', 'Required on the CPU Rack to connect an Expansion Rack', 'ต้องใช้บนแร็ก CPU เพื่อต่อแร็กขยาย', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (46, 'CJ1W-II101', 'I/O Interface Unit', 'ยูนิตอินเทอร์เฟซ I/O', 'Required on each Expansion Rack', 'ต้องใช้บนแร็กขยายทุกแร็ก', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (46, 'CJ1W-TER01', 'End Cover', 'ฝาปิดท้าย', 'Connects to the right end of the CPU Rack (provided with the CPU Unit)', 'ติดที่ปลายขวาของแร็ก CPU (ให้มากับ CPU)', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (47, 'CJ2M-MD211', 'Pulse I/O Module', 'Pulse I/O Module', 'Sinking outputs, MIL connector; 10 inputs, 6 outputs (2 pulse, 2 PWM)', 'เอาต์พุตแบบ Sinking, คอนเนกเตอร์ MIL; 10 อินพุต, 6 เอาต์พุต (พัลส์ 2, PWM 2)', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (47, 'CJ2M-MD212', 'Pulse I/O Module', 'Pulse I/O Module', 'Sourcing outputs, MIL connector; 10 inputs, 6 outputs (2 pulse, 2 PWM)', 'เอาต์พุตแบบ Sourcing, คอนเนกเตอร์ MIL; 10 อินพุต, 6 เอาต์พุต (พัลส์ 2, PWM 2)', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (47, 'CP1W-CIF01', 'Serial Option Board', 'Serial Option Board', 'RS-232C, for CJ2M-CPU3□; 15 m max.', 'RS-232C สำหรับ CJ2M-CPU3□; ระยะสูงสุด 15 m', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (47, 'CP1W-CIF11', 'Serial Option Board', 'Serial Option Board', 'RS-422A/485, for CJ2M-CPU3□; 50 m max.', 'RS-422A/485 สำหรับ CJ2M-CPU3□; ระยะสูงสุด 50 m', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (47, 'CP1W-CIF12', 'Serial Option Board', 'Serial Option Board', 'Isolated RS-422A/485, for CJ2M-CPU3□; 500 m max.', 'RS-422A/485 แบบแยกฉนวน สำหรับ CJ2M-CPU3□; ระยะสูงสุด 500 m', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (47, 'CJ1W-PA205R', 'Power Supply Unit', 'ยูนิตแหล่งจ่ายไฟ', '100–240 VAC, RUN output; 5.0 A at 5 VDC, 0.8 A at 24 VDC', '100–240 VAC มีเอาต์พุต RUN; 5.0 A ที่ 5 VDC, 0.8 A ที่ 24 VDC', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (47, 'CJ1W-PA205C', 'Power Supply Unit', 'ยูนิตแหล่งจ่ายไฟ', '100–240 VAC, replacement notification; 5.0 A at 5 VDC, 0.8 A at 24 VDC', '100–240 VAC แจ้งเตือนเวลาเปลี่ยน; 5.0 A ที่ 5 VDC, 0.8 A ที่ 24 VDC', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (47, 'CJ1W-PA202', 'Power Supply Unit', 'ยูนิตแหล่งจ่ายไฟ', '100–240 VAC; 2.8 A at 5 VDC, 0.4 A at 24 VDC', '100–240 VAC; 2.8 A ที่ 5 VDC, 0.4 A ที่ 24 VDC', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (47, 'CJ1W-PD025', 'Power Supply Unit', 'ยูนิตแหล่งจ่ายไฟ', '24 VDC; 5.0 A at 5 VDC, 0.8 A at 24 VDC', '24 VDC; 5.0 A ที่ 5 VDC, 0.8 A ที่ 24 VDC', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (47, 'CJ1W-PD022', 'Power Supply Unit', 'ยูนิตแหล่งจ่ายไฟ', '24 VDC, non-insulated; 2.0 A at 5 VDC, 0.4 A at 24 VDC', '24 VDC แบบไม่แยกฉนวน; 2.0 A ที่ 5 VDC, 0.4 A ที่ 24 VDC', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (47, 'HMC-EF183', 'Memory Card', 'Memory Card', 'Flash memory, 128 MB', 'หน่วยความจำแฟลช 128 MB', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (47, 'HMC-EF283', 'Memory Card', 'Memory Card', 'Flash memory, 256 MB', 'หน่วยความจำแฟลช 256 MB', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (47, 'HMC-EF583', 'Memory Card', 'Memory Card', 'Flash memory, 512 MB', 'หน่วยความจำแฟลช 512 MB', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (47, 'HMC-AP001', 'Memory Card Adapter', 'อะแดปเตอร์ Memory Card', 'For PCMCIA slot in a personal computer', 'สำหรับช่อง PCMCIA ของคอมพิวเตอร์', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (47, 'CJ1W-IC101', 'I/O Control Unit', 'ยูนิตควบคุม I/O', 'Required on the CPU Rack to connect an Expansion Rack', 'ต้องใช้บนแร็ก CPU เพื่อต่อแร็กขยาย', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (47, 'CJ1W-II101', 'I/O Interface Unit', 'ยูนิตอินเทอร์เฟซ I/O', 'One required on each Expansion Rack', 'ต้องใช้ 1 ตัวบนแร็กขยายแต่ละแร็ก', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (47, 'CJ1W-TER01', 'End Cover', 'ฝาปิดท้าย', 'Connects to the right end of the rack', 'ติดที่ปลายขวาของแร็ก', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (47, 'CJ1W-BAT01', 'Battery', 'แบตเตอรี่', 'Backup battery for CJ2 CPU Unit', 'แบตเตอรี่สำรองสำหรับ CPU CJ2', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'CS1W-BC023', 'CPU Backplane', 'แบ็กเพลน CPU', '2 slots (Expansion Racks cannot be connected)', '2 สล็อต (ต่อแร็กขยายไม่ได้)', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'CS1W-BC033', 'CPU Backplane', 'แบ็กเพลน CPU', '3 slots', '3 สล็อต', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'CS1W-BC053', 'CPU Backplane', 'แบ็กเพลน CPU', '5 slots', '5 สล็อต', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'CS1W-BC083', 'CPU Backplane', 'แบ็กเพลน CPU', '8 slots', '8 สล็อต', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'CS1W-BC103', 'CPU Backplane', 'แบ็กเพลน CPU', '10 slots', '10 สล็อต', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'C200HW-PA204', 'Power Supply Unit', 'ยูนิตแหล่งจ่ายไฟ', '100–240 VAC; 4.6 A at 5 VDC', '100–240 VAC; 4.6 A ที่ 5 VDC', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'C200HW-PA204C', 'Power Supply Unit', 'ยูนิตแหล่งจ่ายไฟ', '100–240 VAC, replacement notification; 4.6 A at 5 VDC', '100–240 VAC แจ้งเตือนเวลาเปลี่ยน; 4.6 A ที่ 5 VDC', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'C200HW-PA204R', 'Power Supply Unit', 'ยูนิตแหล่งจ่ายไฟ', '100–240 VAC, RUN output; 4.6 A at 5 VDC', '100–240 VAC มีเอาต์พุต RUN; 4.6 A ที่ 5 VDC', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'C200HW-PA204S', 'Power Supply Unit', 'ยูนิตแหล่งจ่ายไฟ', '100–120 VAC or 200–240 VAC, 0.8 A 24 VDC service power supply', '100–120 VAC หรือ 200–240 VAC มีไฟเลี้ยง 24 VDC 0.8 A', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'C200HW-PA209R', 'Power Supply Unit', 'ยูนิตแหล่งจ่ายไฟ', '100–120 VAC or 200–240 VAC, RUN output; 9 A at 5 VDC', '100–120 VAC หรือ 200–240 VAC มีเอาต์พุต RUN; 9 A ที่ 5 VDC', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'C200HW-PD024', 'Power Supply Unit', 'ยูนิตแหล่งจ่ายไฟ', '24 VDC input', 'อินพุต 24 VDC', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'C200HW-PD025', 'Power Supply Unit', 'ยูนิตแหล่งจ่ายไฟ', '24 VDC input', 'อินพุต 24 VDC', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'CS1D-PA207R', 'CS1D Power Supply Unit', 'ยูนิตแหล่งจ่ายไฟ CS1D', '100–120 VAC or 200–240 VAC, RUN output; 5 VDC at 7 A, 26 VDC at 1.3 A', '100–120 VAC หรือ 200–240 VAC มีเอาต์พุต RUN; 5 VDC 7 A, 26 VDC 1.3 A', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'CS1D-PD024', 'CS1D Power Supply Unit', 'ยูนิตแหล่งจ่ายไฟ CS1D', '24 VDC input', 'อินพุต 24 VDC', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'CS1D-PD025', 'CS1D Power Supply Unit', 'ยูนิตแหล่งจ่ายไฟ CS1D', '24 VDC input; 5 VDC at 4.3 A', 'อินพุต 24 VDC; 5 VDC 4.3 A', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'CS1D-DPL01', 'Duplex Unit', 'Duplex Unit', 'For Duplex CPU, Single I/O Expansion System', 'สำหรับระบบ CPU คู่ ขยาย I/O เดี่ยว', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'CS1D-DPL02D', 'Duplex Unit', 'Duplex Unit', 'For Duplex CPU, Dual I/O Expansion System; replaceable online', 'สำหรับระบบ CPU คู่ ขยาย I/O คู่; เปลี่ยนขณะทำงานได้', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'CS1D-BC082S', 'CS1D CPU Backplane', 'แบ็กเพลน CPU CS1D', 'Duplex CPU, Single I/O Expansion System; 8 slots', 'ระบบ CPU คู่ ขยาย I/O เดี่ยว; 8 สล็อต', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'CS1D-IC102D', 'CS1D I/O Control Unit', 'ยูนิตควบคุม I/O CS1D', 'For expanding a Duplex CPU, Dual I/O Expansion System', 'สำหรับขยายระบบ CPU คู่ ขยาย I/O คู่', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'HMC-EF183', 'Memory Card', 'Memory Card', 'Flash memory, 128 MB (not usable with all CPU Units)', 'หน่วยความจำแฟลช 128 MB (ใช้ไม่ได้กับ CPU ทุกรุ่น)', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'HMC-AP001', 'Memory Card Adapter', 'อะแดปเตอร์ Memory Card', 'Memory Card Adapter', 'อะแดปเตอร์สำหรับ Memory Card', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'CS1W-SCB21', 'Serial Communications Board', 'บอร์ดสื่อสารอนุกรม', '2 × RS-232C ports, protocol macro function', 'RS-232C 2 พอร์ต, มีฟังก์ชัน Protocol macro', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'CS1W-SCB41', 'Serial Communications Board', 'บอร์ดสื่อสารอนุกรม', '1 × RS-232C + 1 × RS-422/485 port, protocol macro function', 'RS-232C 1 พอร์ต + RS-422/485 1 พอร์ต, มีฟังก์ชัน Protocol macro', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (48, 'CS1W-BAT01', 'Battery', 'แบตเตอรี่', 'Battery set', 'ชุดแบตเตอรี่', 23);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (49, 'NX1W-CIF01', 'Option Board', 'Option Board', 'Serial communications, 1 × RS-232C, 15 m', 'สื่อสารอนุกรม RS-232C 1 พอร์ต ระยะ 15 m', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (49, 'NX1W-CIF11', 'Option Board', 'Option Board', 'Serial communications, 1 × RS-422A/485, 50 m', 'สื่อสารอนุกรม RS-422A/485 1 พอร์ต ระยะ 50 m', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (49, 'NX1W-CIF12', 'Option Board', 'Option Board', 'Serial communications, 1 × RS-422A/485 (isolated), 500 m', 'สื่อสารอนุกรม RS-422A/485 แบบแยกกราวด์ 1 พอร์ต ระยะ 500 m', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (49, 'NX1W-ADB21', 'Option Board', 'Option Board', 'Analog input ×2: 0–10 V (1/4,000), 0–20 mA (1/2,000)', 'อนาล็อกอินพุต 2 ช่อง: 0–10 V (1/4,000), 0–20 mA (1/2,000)', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (49, 'NX1W-DAB21V', 'Option Board', 'Option Board', 'Analog output ×2: 0–10 V (1/4,000)', 'อนาล็อกเอาต์พุต 2 ช่อง: 0–10 V (1/4,000)', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (49, 'NX1W-MAB221', 'Option Board', 'Option Board', 'Analog input ×2 / output ×2', 'อนาล็อกอินพุต 2 ช่อง / เอาต์พุต 2 ช่อง', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (49, 'NX-END02', 'End Cover', 'End Cover', 'End Cover (one supplied with the CPU Unit)', 'ฝาปิดท้าย (มาพร้อม CPU Unit 1 ชิ้น)', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (50, 'CJ1W-BAT01', 'Battery', 'แบตเตอรี่', 'Backup battery, life 5 years (sold separately)', 'แบตเตอรี่สำรอง อายุ 5 ปี (ขายแยก)', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (50, 'NX-END02', 'End Cover', 'End Cover', 'End Cover (one supplied with the CPU Unit)', 'ฝาปิดท้าย (มาพร้อม CPU Unit 1 ชิ้น)', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (50, 'HMC-SD292', 'SD Memory Card', 'SD Memory Card', 'SD card 2 GB (supplied with NX102-@@20)', 'SD card 2 GB (มาพร้อม NX102-@@20)', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (51, 'NJ-PA3001', 'Power supply unit', 'ยูนิตแหล่งจ่ายไฟ', 'AC power supply, 100–240 VAC, one per rack', 'แหล่งจ่ายไฟ AC 100–240 VAC ใช้ 1 ตัวต่อแร็ค', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (51, 'NJ-PD3001', 'Power supply unit', 'ยูนิตแหล่งจ่ายไฟ', 'DC power supply, 24 VDC, one per rack', 'แหล่งจ่ายไฟ DC 24 VDC ใช้ 1 ตัวต่อแร็ค', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (51, 'CJ1W-IC101', 'I/O Control Unit', 'I/O Control Unit', 'Mounted on the CPU Rack to connect Expansion Racks', 'ติดบน CPU Rack เพื่อต่อแร็คขยาย', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (51, 'CJ1W-II101', 'I/O Interface Unit', 'I/O Interface Unit', 'One required on each Expansion Rack', 'ใช้ 1 ตัวต่อแร็คขยาย', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (51, 'CS1W-CN313', 'I/O connecting cable', 'สาย I/O Connecting', 'Expansion connecting cable, 0.3 m', 'สายต่อแร็คขยาย ยาว 0.3 m', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (51, 'CS1W-CN713', 'I/O connecting cable', 'สาย I/O Connecting', 'Expansion connecting cable, 0.7 m', 'สายต่อแร็คขยาย ยาว 0.7 m', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (51, 'CS1W-CN223', 'I/O connecting cable', 'สาย I/O Connecting', 'Expansion connecting cable, 2 m', 'สายต่อแร็คขยาย ยาว 2 m', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (51, 'CS1W-CN323', 'I/O connecting cable', 'สาย I/O Connecting', 'Expansion connecting cable, 3 m', 'สายต่อแร็คขยาย ยาว 3 m', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (51, 'CS1W-CN523', 'I/O connecting cable', 'สาย I/O Connecting', 'Expansion connecting cable, 5 m', 'สายต่อแร็คขยาย ยาว 5 m', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (51, 'CS1W-CN133', 'I/O connecting cable', 'สาย I/O Connecting', 'Expansion connecting cable, 10 m', 'สายต่อแร็คขยาย ยาว 10 m', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (51, 'CS1W-CN133-B2', 'I/O connecting cable', 'สาย I/O Connecting', 'Expansion connecting cable, 12 m', 'สายต่อแร็คขยาย ยาว 12 m', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (51, 'CJ1W-BAT01', 'Battery', 'แบตเตอรี่', 'Backup battery (supplied with the CPU Unit)', 'แบตเตอรี่สำรอง (มาพร้อม CPU Unit)', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (51, 'HMC-SD292', 'SD Memory Card', 'SD Memory Card', 'SD card 2 GB (supplied with NJ101-@@20)', 'SD card 2 GB (มาพร้อม NJ101-@@20)', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (51, 'HMC-SD492', 'SD Memory Card', 'SD Memory Card', 'SDHC card 4 GB (supplied with NJ501-@@20, NJ501-1340, NJ501-R@@@)', 'SDHC card 4 GB (มาพร้อม NJ501-@@20, NJ501-1340, NJ501-R@@@)', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (52, 'NY000-AB00', 'Mounting bracket', 'ขายึด', 'Book mount, Box PC with PCIe slot (NY51@-1@00-1@)', 'ติดแบบ book mount สำหรับ Box PC มีสล็อต PCIe', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (52, 'NY000-AB05', 'Mounting bracket', 'ขายึด', 'Book mount, Box PC without PCIe slot (NY51@-1@00-0@)', 'ติดแบบ book mount สำหรับ Box PC ไม่มีสล็อต PCIe', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (52, 'NY000-AB01', 'Mounting bracket', 'ขายึด', 'Wall mount, Box PC', 'ติดผนัง สำหรับ Box PC', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (52, 'NY000-AB09', 'Mounting bracket', 'ขายึด', 'VESA mount, Panel PC NY53@-1@00-0@1@4', 'VESA mount สำหรับ Panel PC NY53@-1@00-0@1@4', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (52, 'NY000-AB10', 'Mounting bracket', 'ขายึด', 'VESA mount, Panel PC NY53@-1@00-0@2@4', 'VESA mount สำหรับ Panel PC NY53@-1@00-0@2@4', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (52, 'NY000-AB11', 'Mounting bracket', 'ขายึด', 'VESA mount, Panel PC NY53@-1@00-0@3@4', 'VESA mount สำหรับ Panel PC NY53@-1@00-0@3@4', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (52, 'NY000-AB12', 'Mounting bracket', 'ขายึด', 'Handle for NY000-AB06 to AB11', 'ด้ามจับสำหรับ NY000-AB06 ถึง AB11', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (52, 'NY000-AS01', 'Storage device', 'อุปกรณ์เก็บข้อมูล', 'SSD SLC, 64 GB', 'SSD SLC, 64 GB', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (52, 'NY000-AS03', 'Storage device', 'อุปกรณ์เก็บข้อมูล', 'SSD SLC, 64 GB', 'SSD SLC, 64 GB', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (52, 'NY000-AS04', 'Storage device', 'อุปกรณ์เก็บข้อมูล', 'SSD MLC, 128 GB', 'SSD MLC, 128 GB', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (52, 'NY000-AS07', 'Storage device', 'อุปกรณ์เก็บข้อมูล', 'SSD 3DTLC, 1 TB', 'SSD 3DTLC, 1 TB', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (52, 'NY000-AT01', 'Storage device', 'อุปกรณ์เก็บข้อมูล', 'CFast MLC, 128 GB', 'CFast MLC, 128 GB', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (52, 'NY000-AT02', 'Storage device', 'อุปกรณ์เก็บข้อมูล', 'CFast MLC, 256 GB', 'CFast MLC, 256 GB', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (52, 'NY000-AC00 2M', 'DVI cable', 'สาย DVI', 'DVI-D cable, 2 m', 'สาย DVI-D ยาว 2 m', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (52, 'NY000-AC00 5M', 'DVI cable', 'สาย DVI', 'DVI-D cable, 5 m', 'สาย DVI-D ยาว 5 m', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (52, 'S8BA', 'UPS', 'UPS', '24 VDC UPS (revision 09 or higher)', 'UPS 24 VDC (revision 09 ขึ้นไป)', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (53, 'JAPMC-EX2100', 'Rack expansion', 'ขยายแร็ก', 'MP2100MEX expansion interface board for MP2100M/MP2101M, up to 3 MP2200 racks', 'บอร์ด MP2100MEX สำหรับ MP2100M/MP2101M ต่อแร็ก MP2200 ได้สูงสุด 3 แร็ก', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (53, 'JAPMC-EX2200-E', 'Rack expansion', 'ขยายแร็ก', 'EXIOIF expansion interface module, up to 4 racks', 'EXIOIF โมดูลเชื่อมต่อระหว่างแร็ก สูงสุด 4 แร็ก', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (53, 'JEPMC-BU2200-E', 'Rack expansion', 'ขยายแร็ก', 'MP2200 base unit MBU-01, 100/200 VAC, 9 slots', 'Base unit MP2200 MBU-01, 100/200 VAC, 9 ช่อง', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (53, 'JEPMC-BU2210-E', 'Rack expansion', 'ขยายแร็ก', 'MP2200 base unit MBU-02, 24 VDC, 9 slots', 'Base unit MP2200 MBU-02, 24 VDC, 9 ช่อง', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (53, 'JAPMC-MC2310-E', 'Motion module', 'โมดูล Motion', 'SVB-01, 1 channel MECHATROLINK-II', 'SVB-01, MECHATROLINK-II 1 ช่อง', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (53, 'JAPMC-MC2320-E', 'Motion module', 'โมดูล Motion', 'SVC-01, 1 channel MECHATROLINK-III', 'SVC-01, MECHATROLINK-III 1 ช่อง', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (53, 'JAPMC-MC2300-E', 'Motion module', 'โมดูล Motion', 'SVA-01, analog output, 2-axis servo control', 'SVA-01, เอาต์พุตอนาล็อก ควบคุมเซอร์โว 2 แกน', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (53, 'JAPMC-PL2310-E', 'Motion module', 'โมดูล Motion', 'PO-01, pulse output, 4-axis servo control', 'PO-01, เอาต์พุตพัลส์ ควบคุมเซอร์โว 4 แกน', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (53, 'JAPMC-CP2700-E', 'CPU module', 'โมดูล CPU', 'MPU-01 multiple-CPU module with CPU and SVC-01 functions', 'MPU-01 โมดูล Multi-CPU มีฟังก์ชัน CPU และ SVC-01', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (53, 'JAPMC-IO2300-E', 'I/O module', 'โมดูล I/O', 'LIO-01, 16 inputs, 16 outputs (sinking), 1 pulse input', 'LIO-01, อินพุต 16 จุด เอาต์พุต 16 จุด (sink), อินพุตพัลส์ 1 ช่อง', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (53, 'JAPMC-CM2302-E', 'Communication module', 'โมดูลสื่อสาร', '218IF-02, RS-232C / Ethernet 100 Mbps', '218IF-02, RS-232C / Ethernet 100 Mbps', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (53, 'JAPMC-CM2310-E', 'Communication module', 'โมดูลสื่อสาร', '217IF-01, RS-232C / RS-422 / 485', '217IF-01, RS-232C / RS-422 / 485', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (53, 'JAPMC-CM2320-E', 'Communication module', 'โมดูลสื่อสาร', '260IF-01, RS-232C / DeviceNet', '260IF-01, RS-232C / DeviceNet', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (53, 'JAPMC-CM2330-E', 'Communication module', 'โมดูลสื่อสาร', '261IF-01, RS-232C / PROFIBUS', '261IF-01, RS-232C / PROFIBUS', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (53, 'JAPMC-CM2304-E', 'Communication module', 'โมดูลสื่อสาร', '263IF-01, EtherNet/IP', '263IF-01, EtherNet/IP', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (53, 'JAPMC-CM2305-E', 'Communication module', 'โมดูลสื่อสาร', '264IF-01, EtherCAT slave', '264IF-01, EtherCAT slave', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (53, 'JAPMC-CM2306-E', 'Communication module', 'โมดูลสื่อสาร', '266IF-01, PROFINET master', '266IF-01, PROFINET master', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (53, 'JAPMC-CM2307-E', 'Communication module', 'โมดูลสื่อสาร', '266IF-02, PROFINET slave', '266IF-02, PROFINET slave', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (53, 'JAPMC-CM2308-E', 'Communication module', 'โมดูลสื่อสาร', '269IF-01, CC-Link IE Field slave', '269IF-01, CC-Link IE Field slave', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (55, 'JAPMC-EX2200-E', 'Rack expansion', 'ขยายแร็ก', 'EXIOIF expansion interface module, up to 4 racks', 'EXIOIF โมดูลเชื่อมต่อระหว่างแร็ก สูงสุด 4 แร็ก', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (55, 'JAPMC-MC2310-E', 'Motion module', 'โมดูล Motion', 'SVB-01, 1 channel MECHATROLINK-II', 'SVB-01, MECHATROLINK-II 1 ช่อง', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (55, 'JAPMC-MC2320-E', 'Motion module', 'โมดูล Motion', 'SVC-01, 1 channel MECHATROLINK-III', 'SVC-01, MECHATROLINK-III 1 ช่อง', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (55, 'JAPMC-MC2300-E', 'Motion module', 'โมดูล Motion', 'SVA-01, analog output, 2-axis servo control', 'SVA-01, เอาต์พุตอนาล็อก ควบคุมเซอร์โว 2 แกน', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (55, 'JAPMC-PL2310-E', 'Motion module', 'โมดูล Motion', 'PO-01, pulse output, 4-axis servo control', 'PO-01, เอาต์พุตพัลส์ ควบคุมเซอร์โว 4 แกน', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (55, 'JAPMC-CP2700-E', 'CPU module', 'โมดูล CPU', 'MPU-01 multiple-CPU module with CPU and SVC-01 functions', 'MPU-01 โมดูล Multi-CPU มีฟังก์ชัน CPU และ SVC-01', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (55, 'JAPMC-IO2300-E', 'I/O module', 'โมดูล I/O', 'LIO-01, 16 inputs, 16 outputs (sinking), 1 pulse input', 'LIO-01, อินพุต 16 จุด เอาต์พุต 16 จุด (sink), อินพุตพัลส์ 1 ช่อง', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (55, 'JAPMC-CM2302-E', 'Communication module', 'โมดูลสื่อสาร', '218IF-02, RS-232C / Ethernet 100 Mbps', '218IF-02, RS-232C / Ethernet 100 Mbps', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (55, 'JAPMC-CM2310-E', 'Communication module', 'โมดูลสื่อสาร', '217IF-01, RS-232C / RS-422 / 485', '217IF-01, RS-232C / RS-422 / 485', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (55, 'JAPMC-CM2320-E', 'Communication module', 'โมดูลสื่อสาร', '260IF-01, RS-232C / DeviceNet', '260IF-01, RS-232C / DeviceNet', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (55, 'JAPMC-CM2330-E', 'Communication module', 'โมดูลสื่อสาร', '261IF-01, RS-232C / PROFIBUS', '261IF-01, RS-232C / PROFIBUS', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (55, 'JAPMC-CM2304-E', 'Communication module', 'โมดูลสื่อสาร', '263IF-01, EtherNet/IP', '263IF-01, EtherNet/IP', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (55, 'JAPMC-CM2305-E', 'Communication module', 'โมดูลสื่อสาร', '264IF-01, EtherCAT slave', '264IF-01, EtherCAT slave', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (55, 'JAPMC-CM2306-E', 'Communication module', 'โมดูลสื่อสาร', '266IF-01, PROFINET master', '266IF-01, PROFINET master', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (55, 'JAPMC-CM2307-E', 'Communication module', 'โมดูลสื่อสาร', '266IF-02, PROFINET slave', '266IF-02, PROFINET slave', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (55, 'JAPMC-CM2308-E', 'Communication module', 'โมดูลสื่อสาร', '269IF-01, CC-Link IE Field slave', '269IF-01, CC-Link IE Field slave', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JAPMC-EX3100-E', 'Board', 'บอร์ด', 'MP3100EX board for sub-CPU configuration', 'บอร์ด MP3100EX สำหรับต่อ sub-CPU', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JAPMC-EX3101-E', 'Rack expansion', 'ขยายแร็ก', 'MP3101EX rack expansion I/F board, up to 3 MP2200 base units', 'บอร์ด MP3101EX ขยายแร็ก ต่อ base unit MP2200 ได้สูงสุด 3 ชุด', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JAPMC-EX2200-E', 'Rack expansion', 'ขยายแร็ก', 'EXIOIF expansion interface module, up to 4 racks', 'EXIOIF โมดูลเชื่อมต่อระหว่างแร็ก สูงสุด 4 แร็ก', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JEPMC-BU2200-E', 'Rack expansion', 'ขยายแร็ก', 'MP2200 base unit MBU-01, 100/200 VAC, 9 slots', 'Base unit MP2200 MBU-01, 100/200 VAC, 9 ช่อง', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JEPMC-BU2210-E', 'Rack expansion', 'ขยายแร็ก', 'MP2200 base unit MBU-02, 24 VDC, 9 slots', 'Base unit MP2200 MBU-02, 24 VDC, 9 ช่อง', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JEPMC-BU2220-E', 'Rack expansion', 'ขยายแร็ก', 'MP2200 base unit MBU-03, 24 VDC, 4 slots', 'Base unit MP2200 MBU-03, 24 VDC, 4 ช่อง', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JAPMC-MC2330-E', 'Motion module', 'โมดูล Motion', 'SVF-01, 1 channel MECHATROLINK-4', 'SVF-01, MECHATROLINK-4 1 ช่อง', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JAPMC-MC2310-E', 'Motion module', 'โมดูล Motion', 'SVB-01, 1 channel MECHATROLINK-II', 'SVB-01, MECHATROLINK-II 1 ช่อง', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JAPMC-MC2320-E', 'Motion module', 'โมดูล Motion', 'SVC-01, 1 channel MECHATROLINK-III', 'SVC-01, MECHATROLINK-III 1 ช่อง', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JAPMC-MC2300-E', 'Motion module', 'โมดูล Motion', 'SVA-01, analog output, 2-axis servo control', 'SVA-01, เอาต์พุตอนาล็อก ควบคุมเซอร์โว 2 แกน', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JAPMC-PL2310-E', 'Motion module', 'โมดูล Motion', 'PO-01, pulse output, 4-axis servo control', 'PO-01, เอาต์พุตพัลส์ ควบคุมเซอร์โว 4 แกน', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JAPMC-CP2700-E', 'CPU module', 'โมดูล CPU', 'MPU-01 multiple-CPU module with CPU and SVC-01 functions', 'MPU-01 โมดูล Multi-CPU มีฟังก์ชัน CPU และ SVC-01', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JAPMC-IO2300-E', 'I/O module', 'โมดูล I/O', 'LIO-01, 16 inputs, 16 outputs (sinking), 1 pulse input', 'LIO-01, อินพุต 16 จุด เอาต์พุต 16 จุด (sink), อินพุตพัลส์ 1 ช่อง', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JAPMC-CM2302-E', 'Communication module', 'โมดูลสื่อสาร', '218IF-02, RS-232C / Ethernet 100 Mbps', '218IF-02, RS-232C / Ethernet 100 Mbps', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JAPMC-CM2310-E', 'Communication module', 'โมดูลสื่อสาร', '217IF-01, RS-232C / RS-422 / 485', '217IF-01, RS-232C / RS-422 / 485', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JAPMC-CM2320-E', 'Communication module', 'โมดูลสื่อสาร', '260IF-01, RS-232C / DeviceNet', '260IF-01, RS-232C / DeviceNet', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JAPMC-CM2330-E', 'Communication module', 'โมดูลสื่อสาร', '261IF-01, RS-232C / PROFIBUS', '261IF-01, RS-232C / PROFIBUS', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JAPMC-CM2304-E', 'Communication module', 'โมดูลสื่อสาร', '263IF-01, EtherNet/IP', '263IF-01, EtherNet/IP', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JAPMC-CM2305-E', 'Communication module', 'โมดูลสื่อสาร', '264IF-01, EtherCAT slave', '264IF-01, EtherCAT slave', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JAPMC-CM2306-E', 'Communication module', 'โมดูลสื่อสาร', '266IF-01, PROFINET master', '266IF-01, PROFINET master', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JAPMC-CM2307-E', 'Communication module', 'โมดูลสื่อสาร', '266IF-02, PROFINET slave', '266IF-02, PROFINET slave', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JAPMC-CM2308-E', 'Communication module', 'โมดูลสื่อสาร', '269IF-01, CC-Link IE Field slave', '269IF-01, CC-Link IE Field slave', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (57, 'JZSP-BA01', 'Battery', 'แบตเตอรี่', 'Backup battery (included with MP3300 CPU modules)', 'แบตเตอรี่สำรองข้อมูล (มากับ CPU Module MP3300)', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (58, 'NY000-AB00', 'Mounting bracket', 'ขายึด', 'Book mount (NYB27/2E/37/55 with PCIe slot)', 'ติดแบบ book mount (NYB27/2E/37/55 มีสล็อต PCIe)', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (58, 'NY000-AB02', 'Mounting bracket', 'ขายึด', 'Book mount (NYB35/2C/65/13 with PCIe slot)', 'ติดแบบ book mount (NYB35/2C/65/13 มีสล็อต PCIe)', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (58, 'NY000-AB04', 'Mounting bracket', 'ขายึด', 'Book mount (NYB35/2C/2A/65/13/3A without PCIe slot)', 'ติดแบบ book mount (NYB35/2C/2A/65/13/3A ไม่มีสล็อต PCIe)', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (58, 'NY000-AB05', 'Mounting bracket', 'ขายึด', 'Book mount (NYB27/2E/37/55 without PCIe slot)', 'ติดแบบ book mount (NYB27/2E/37/55 ไม่มีสล็อต PCIe)', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (58, 'NY000-AB01', 'Mounting bracket', 'ขายึด', 'Wall mount', 'ติดผนัง', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (58, 'HMC-SD292', 'SD Memory Card', 'SD Memory Card', 'SD card 2 GB', 'SD card 2 GB', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (58, 'HMC-SD492', 'SD Memory Card', 'SD Memory Card', 'SDHC card 4 GB', 'SDHC card 4 GB', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (58, 'HMC-SD1A2', 'SD Memory Card', 'SD Memory Card', 'SDHC card 16 GB', 'SDHC card 16 GB', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (58, 'FZ-MEM2G', 'USB flash drive', 'USB แฟลชไดรฟ์', '2 GB', '2 GB', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (58, 'FZ-MEM16G', 'USB flash drive', 'USB แฟลชไดรฟ์', '16 GB', '16 GB', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (59, 'NY000-AB06', 'Mounting bracket', 'ขายึด', 'VESA mount', 'VESA mount', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (59, 'NY000-AB07', 'Mounting bracket', 'ขายึด', 'VESA mount', 'VESA mount', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (59, 'NY000-AB08', 'Mounting bracket', 'ขายึด', 'VESA mount', 'VESA mount', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (59, 'NY000-AB09', 'Mounting bracket', 'ขายึด', 'VESA mount', 'VESA mount', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (59, 'NY000-AB10', 'Mounting bracket', 'ขายึด', 'VESA mount', 'VESA mount', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (59, 'NY000-AB11', 'Mounting bracket', 'ขายึด', 'VESA mount', 'VESA mount', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (59, 'NY000-AB12', 'Mounting bracket', 'ขายึด', 'VESA mount handle', 'ด้ามจับ VESA mount', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (59, 'HMC-SD292', 'SD Memory Card', 'SD Memory Card', 'SD card 2 GB', 'SD card 2 GB', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (59, 'HMC-SD492', 'SD Memory Card', 'SD Memory Card', 'SDHC card 4 GB', 'SDHC card 4 GB', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (59, 'HMC-SD1A2', 'SD Memory Card', 'SD Memory Card', 'SDHC card 16 GB', 'SDHC card 16 GB', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (59, 'FZ-MEM2G', 'USB flash drive', 'USB แฟลชไดรฟ์', '2 GB', '2 GB', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (59, 'FZ-MEM16G', 'USB flash drive', 'USB แฟลชไดรฟ์', '16 GB', '16 GB', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (60, 'AX-FIJ1006-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'Footprint filter for 3G3JX-AB002/AB004, 6 A', 'ฟิลเตอร์แบบรองใต้ตัวเครื่อง สำหรับ 3G3JX-AB002/AB004, 6 A', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (60, 'AX-FIJ1010-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'Footprint filter for 3G3JX-AB007, 10 A', 'ฟิลเตอร์แบบรองใต้ตัวเครื่อง สำหรับ 3G3JX-AB007, 10 A', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (60, 'AX-FIJ1026-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'Footprint filter for 3G3JX-AB015/AB022, 26 A', 'ฟิลเตอร์แบบรองใต้ตัวเครื่อง สำหรับ 3G3JX-AB015/AB022, 26 A', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (60, 'AX-FIJ2006-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'Footprint filter for 3G3JX-A2002/A2004/A2007, 6 A', 'ฟิลเตอร์แบบรองใต้ตัวเครื่อง สำหรับ 3G3JX-A2002/A2004/A2007, 6 A', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (60, 'AX-FIJ2020-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'Footprint filter for 3G3JX-A2015/A2022/A2037, 20 A', 'ฟิลเตอร์แบบรองใต้ตัวเครื่อง สำหรับ 3G3JX-A2015/A2022/A2037, 20 A', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (60, 'AX-FIJ2040-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'Footprint filter for 3G3JX-A2055/A2075, 40 A', 'ฟิลเตอร์แบบรองใต้ตัวเครื่อง สำหรับ 3G3JX-A2055/A2075, 40 A', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (60, 'AX-FIJ3005-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'Footprint filter for 3G3JX-A4004/A4007/A4015, 5 A', 'ฟิลเตอร์แบบรองใต้ตัวเครื่อง สำหรับ 3G3JX-A4004/A4007/A4015, 5 A', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (60, 'AX-FIJ3011-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'Footprint filter for 3G3JX-A4022/A4040, 11 A', 'ฟิลเตอร์แบบรองใต้ตัวเครื่อง สำหรับ 3G3JX-A4022/A4040, 11 A', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (60, 'AX-FIJ3020-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'Footprint filter for 3G3JX-A4055/A4075, 20 A', 'ฟิลเตอร์แบบรองใต้ตัวเครื่อง สำหรับ 3G3JX-A4055/A4075, 20 A', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (60, 'AX-FER2102-RE', 'Choke', 'โช้ก', 'Output ferrite choke, 21 mm dia., for motors 2.2 kW or below', 'โช้กเฟอร์ไรต์ด้านเอาต์พุต 21 mm สำหรับมอเตอร์ไม่เกิน 2.2 kW', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (60, 'AX-FER2515-RE', 'Choke', 'โช้ก', 'Output ferrite choke, 25 mm dia., for motors 7.5 kW or below', 'โช้กเฟอร์ไรต์ด้านเอาต์พุต 25 mm สำหรับมอเตอร์ไม่เกิน 7.5 kW', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (60, 'AX-OP05-E', 'Digital operator', 'ชุดควบคุมดิจิทัล', '5-line LCD remote operator with copy function, cable max. 3 m (shows 2 lines with JX)', 'รีโมตโอเปอเรเตอร์ LCD 5 บรรทัด มีฟังก์ชันคัดลอก สายยาวสูงสุด 3 m (JX แสดง 2 บรรทัด)', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (60, '3G3AX-OP01', 'Digital operator', 'ชุดควบคุมดิจิทัล', 'LED remote operator, cable max. 3 m', 'รีโมตโอเปอเรเตอร์ LED สายยาวสูงสุด 3 m', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (60, '3G3AX-CAJOP300-EE', 'Cable', 'สายเคเบิล', 'Remote operator cable, 3 m', 'สายต่อรีโมตโอเปอเรเตอร์ 3 m', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (60, '4X-KITMINI', 'Mounting kit', 'ชุดยึด', 'Panel mounting kit for LED operator', 'ชุดยึดโอเปอเรเตอร์ LED บนหน้าตู้', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (60, '3G3AX-PCACN2', 'Cable', 'สายเคเบิล', 'USB converter cable (RJ45 to USB)', 'สายแปลง RJ45 เป็น USB', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (60, '3G3AX-CTB020-EE', 'Cable', 'สายเคเบิล', 'RJ45 T-branch cable for RS-422 connection', 'สายแยก RJ45 แบบ T สำหรับต่อ RS-422', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (60, '3G3AX-CTR150-EE', 'Terminator', 'ตัวต้านทานปลายสาย', 'RJ45 terminator resistor for RS-422 connection', 'ตัวต้านทานปลายสาย RJ45 สำหรับ RS-422', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (61, 'AX-FIC1010-SE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3MX2-EV2 AB001/AB002/AB004, 7.3 A (also listed: AX-FIC1010-SE-LL)', 'สำหรับ 3G3MX2-EV2 AB001/AB002/AB004, 7.3 A (มีรุ่น AX-FIC1010-SE-LL ด้วย)', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (61, 'AX-FIC1020-SE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3MX2-EV2 AB007, 13.8 A (also listed: AX-FIC1020-SE-LL)', 'สำหรับ 3G3MX2-EV2 AB007, 13.8 A (มีรุ่น AX-FIC1020-SE-LL ด้วย)', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (61, 'AX-FIM1024-SE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3MX2-EV2 AB015/AB022, 27 A (also listed: AX-FIM1024-SE-LL)', 'สำหรับ 3G3MX2-EV2 AB015/AB022, 27 A (มีรุ่น AX-FIM1024-SE-LL ด้วย)', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (61, 'AX-FIC1030-SE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3MX2-EV2 AB015/AB022, 24 A (also listed: AX-FIC1030-SE-LL)', 'สำหรับ 3G3MX2-EV2 AB015/AB022, 24 A (มีรุ่น AX-FIC1030-SE-LL ด้วย)', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (61, 'AX-FIC4005-SE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3MX2-EV2 A2001/A2002/A2004, A4004/A4007, 4.3 A (also listed: AX-FIC4005-SE-LL)', 'สำหรับ 3G3MX2-EV2 A2001/A2002/A2004, A4004/A4007, 4.3 A (มีรุ่น AX-FIC4005-SE-LL ด้วย)', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (61, 'AX-FIC4010-SE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3MX2-EV2 A2007, A4015/A4022/A4030, 9.4 A (also listed: AX-FIC4010-SE-LL)', 'สำหรับ 3G3MX2-EV2 A2007, A4015/A4022/A4030, 9.4 A (มีรุ่น AX-FIC4010-SE-LL ด้วย)', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (61, 'AX-FIC4015-SE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3MX2-EV2 A2015/A2022, A4040, 14 A (also listed: AX-FIC4015-SE-LL)', 'สำหรับ 3G3MX2-EV2 A2015/A2022, A4040, 14 A (มีรุ่น AX-FIC4015-SE-LL ด้วย)', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (61, 'AX-FIC4030-SE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3MX2-EV2 A2037, A4055/A4075, 24 A (also listed: AX-FIC4030-SE-LL)', 'สำหรับ 3G3MX2-EV2 A2037, A4055/A4075, 24 A (มีรุ่น AX-FIC4030-SE-LL ด้วย)', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (61, 'AX-FIC4050-SE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3MX2-EV2 A2055/A2075, A4110/A4150, 44 A (also listed: AX-FIC4050-SE-LL)', 'สำหรับ 3G3MX2-EV2 A2055/A2075, A4110/A4150, 44 A (มีรุ่น AX-FIC4050-SE-LL ด้วย)', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (61, 'AX-FIC4080-SE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3MX2-EV2 A2075/A2110/A2150, 81 A (also listed: AX-FIC4080-SE-LL)', 'สำหรับ 3G3MX2-EV2 A2075/A2110/A2150, 81 A (มีรุ่น AX-FIC4080-SE-LL ด้วย)', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (61, 'AX-FER2102-PE', 'Choke', 'โช้ก', 'Ferrite choke, 21 mm dia., for motors 2.2 kW or below', 'โช้กเฟอร์ไรต์ 21 mm สำหรับมอเตอร์ไม่เกิน 2.2 kW', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (61, 'AX-FER2815-PE', 'Choke', 'โช้ก', 'Ferrite choke, 28 mm dia., for motors 15 kW or below', 'โช้กเฟอร์ไรต์ 28 mm สำหรับมอเตอร์ไม่เกิน 15 kW', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (61, 'AX-FER5045-PE', 'Choke', 'โช้ก', 'Ferrite choke, 50 mm dia., for motors 45 kW or below', 'โช้กเฟอร์ไรต์ 50 mm สำหรับมอเตอร์ไม่เกิน 45 kW', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (61, '3G3AX-OP01', 'Digital operator', 'ชุดควบคุมดิจิทัล', 'LED remote operator, cable max. 3 m', 'รีโมตโอเปอเรเตอร์ LED สายยาวสูงสุด 3 m', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (61, '3G3AX-CAJOP300-EE', 'Cable', 'สายเคเบิล', 'Remote operator cable, 3 m', 'สายต่อรีโมตโอเปอเรเตอร์ 3 m', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (61, '4X-KITMINI', 'Mounting kit', 'ชุดยึด', 'Panel mounting kit for LED operator', 'ชุดยึดโอเปอเรเตอร์ LED บนหน้าตู้', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (61, '3G3AX-MX2-ECT', 'Communication option', 'บอร์ดสื่อสาร', 'EtherCAT option board', 'บอร์ดเสริม EtherCAT', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'AX-FIR2021-SE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX2 200 V, rated 21 A', 'สำหรับ 3G3RX2 200 V, พิกัด 21 A', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'AX-FIR2055-SE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX2 200 V, rated 55 A', 'สำหรับ 3G3RX2 200 V, พิกัด 55 A', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'AX-FIR2114-SE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX2 200 V, rated 114 A', 'สำหรับ 3G3RX2 200 V, พิกัด 114 A', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'AX-FIR4146-SE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX2 A2300, A4450/A4550, rated 146 A', 'สำหรับ 3G3RX2 A2300, A4450/A4550, พิกัด 146 A', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'AX-FIR4310-SE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX2 200 V / 400 V large models, rated 310 A', 'สำหรับ 3G3RX2 200 V / 400 V large models, พิกัด 310 A', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'AX-FIR4011-SE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX2 400 V, rated 11 A', 'สำหรับ 3G3RX2 400 V, พิกัด 11 A', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'AX-FIR4030-SE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX2 400 V, rated 30 A', 'สำหรับ 3G3RX2 400 V, พิกัด 30 A', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'AX-FIR4058-SE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX2 400 V, rated 58 A', 'สำหรับ 3G3RX2 400 V, พิกัด 58 A', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'AX-FIR4073-SE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX2 A4300, rated 73 A', 'สำหรับ 3G3RX2 A4300, พิกัด 73 A', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'AX-FIR4090-SE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX2 A4370, rated 90 A', 'สำหรับ 3G3RX2 A4370, พิกัด 90 A', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'AX-FER2102-PE', 'Choke', 'โช้ก', 'Ferrite choke, 21 mm dia., for motors 2.2 kW or below', 'โช้กเฟอร์ไรต์ 21 mm สำหรับมอเตอร์ไม่เกิน 2.2 kW', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'AX-FER2815-PE', 'Choke', 'โช้ก', 'Ferrite choke, 28 mm dia., for motors 15 kW or below', 'โช้กเฟอร์ไรต์ 28 mm สำหรับมอเตอร์ไม่เกิน 15 kW', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'AX-FER5045-PE', 'Choke', 'โช้ก', 'Ferrite choke, 50 mm dia., for motors 45 kW or below', 'โช้กเฟอร์ไรต์ 50 mm สำหรับมอเตอร์ไม่เกิน 45 kW', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'AX-FER5255-PE', 'Choke', 'โช้ก', 'Ferrite choke, 52 mm dia., for motors 55 kW or above', 'โช้กเฟอร์ไรต์ 52 mm สำหรับมอเตอร์ 55 kW ขึ้นไป', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'AX-BCR2070130-TE', 'Braking unit', 'ชุดเบรก', 'Regenerative braking unit, 70 A', 'ชุดเบรกรีเจนเนอเรทีฟ 70 A', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'AX-BCR4017068-TE', 'Braking unit', 'ชุดเบรก', 'Regenerative braking unit, 17 A', 'ชุดเบรกรีเจนเนอเรทีฟ 17 A', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'AX-BCR4035090-TE', 'Braking unit', 'ชุดเบรก', 'Regenerative braking unit, 35 A', 'ชุดเบรกรีเจนเนอเรทีฟ 35 A', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'AX-BCR4070130-TE', 'Braking unit', 'ชุดเบรก', 'Regenerative braking unit, 70 A', 'ชุดเบรกรีเจนเนอเรทีฟ 70 A', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'AX-BCR4090240-TE', 'Braking unit', 'ชุดเบรก', 'Regenerative braking unit, 90 A', 'ชุดเบรกรีเจนเนอเรทีฟ 90 A', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, '3G3AX-OPCN1', 'Cable', 'สายเคเบิล', 'Digital operator cable (RJ45), 1 m', 'สายต่อโอเปอเรเตอร์ (RJ45) 1 m', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, '3G3AX-OPCN3', 'Cable', 'สายเคเบิล', 'Digital operator cable (RJ45), 3 m', 'สายต่อโอเปอเรเตอร์ (RJ45) 3 m', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, '3G3AX-RX2-PG01', 'Option board', 'บอร์ดเสริม', 'PG speed controller option board (encoder feedback)', 'บอร์ดควบคุมความเร็วด้วยเอนโค้ดเดอร์ (PG)', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'P1-PB', 'Communication option', 'บอร์ดสื่อสาร', 'PROFIBUS option board', 'บอร์ดเสริม PROFIBUS', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'P1-PN', 'Communication option', 'บอร์ดสื่อสาร', 'PROFINET option board', 'บอร์ดเสริม PROFINET', 23);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, 'P1-EN', 'Communication option', 'บอร์ดสื่อสาร', 'Modbus TCP option board', 'บอร์ดเสริม Modbus TCP', 24);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (62, '3G3AX-RX2-ECT', 'Communication option', 'บอร์ดสื่อสาร', 'EtherCAT option board', 'บอร์ดเสริม EtherCAT', 25);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-FIR2018-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX A2004–A2037 (200 V), 18 A', 'สำหรับ 3G3RX A2004–A2037 (200 V), 18 A', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-FIR2053-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX A2055/A2075/A2110, 53 A', 'สำหรับ 3G3RX A2055/A2075/A2110, 53 A', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-FIR2110-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX A2150/A2185/A2220, 110 A', 'สำหรับ 3G3RX A2150/A2185/A2220, 110 A', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-FIR2145-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX A2300, 145 A', 'สำหรับ 3G3RX A2300, 145 A', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-FIR3010-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX A4004–A4040 (400 V), 10 A', 'สำหรับ 3G3RX A4004–A4040 (400 V), 10 A', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-FIR3030-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX A4055/A4075/A4110, 30 A', 'สำหรับ 3G3RX A4055/A4075/A4110, 30 A', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-FIR3053-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX A4150/A4185/A4220, 53 A', 'สำหรับ 3G3RX A4150/A4185/A4220, 53 A', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-FIR3064-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX A4300, 64 A', 'สำหรับ 3G3RX A4300, 64 A', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-FIR3100-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX A4370, 100 A', 'สำหรับ 3G3RX A4370, 100 A', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-FIR3130-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX A4450/A4550, 130 A', 'สำหรับ 3G3RX A4450/A4550, 130 A', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-FIR3250-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX A2370/A2450, B4750/B4900, 250 A', 'สำหรับ 3G3RX A2370/A2450, B4750/B4900, 250 A', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-FIR3320-RE', 'Line filter', 'ฟิลเตอร์สายไฟเข้า', 'For 3G3RX A2550, B411K/B413K, 320 A', 'สำหรับ 3G3RX A2550, B411K/B413K, 320 A', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-FER2102-RE', 'Choke', 'โช้ก', 'Ferrite choke, 21 mm dia., for motors 2.2 kW or below', 'โช้กเฟอร์ไรต์ 21 mm สำหรับมอเตอร์ไม่เกิน 2.2 kW', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-FER2515-RE', 'Choke', 'โช้ก', 'Ferrite choke, 25 mm dia., for motors 15 kW or below', 'โช้กเฟอร์ไรต์ 25 mm สำหรับมอเตอร์ไม่เกิน 15 kW', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-FER5045-RE', 'Choke', 'โช้ก', 'Ferrite choke, 50 mm dia., for motors 45 kW or below', 'โช้กเฟอร์ไรต์ 50 mm สำหรับมอเตอร์ไม่เกิน 45 kW', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-FER6055-RE', 'Choke', 'โช้ก', 'Ferrite choke, 60 mm dia., for motors 55 kW or above', 'โช้กเฟอร์ไรต์ 60 mm สำหรับมอเตอร์ 55 kW ขึ้นไป', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-BCR2035090-TE', 'Braking unit', 'ชุดเบรก', 'Regenerative braking unit, 35 A', 'ชุดเบรกรีเจนเนอเรทีฟ 35 A', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-BCR2070130-TE', 'Braking unit', 'ชุดเบรก', 'Regenerative braking unit, 70 A', 'ชุดเบรกรีเจนเนอเรทีฟ 70 A', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-BCR4015045-TE', 'Braking unit', 'ชุดเบรก', 'Regenerative braking unit, 15 A', 'ชุดเบรกรีเจนเนอเรทีฟ 15 A', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-BCR4017068-TE', 'Braking unit', 'ชุดเบรก', 'Regenerative braking unit, 17 A', 'ชุดเบรกรีเจนเนอเรทีฟ 17 A', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-BCR4035090-TE', 'Braking unit', 'ชุดเบรก', 'Regenerative braking unit, 35 A', 'ชุดเบรกรีเจนเนอเรทีฟ 35 A', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-BCR4070130-TE', 'Braking unit', 'ชุดเบรก', 'Regenerative braking unit, 70 A', 'ชุดเบรกรีเจนเนอเรทีฟ 70 A', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, 'AX-BCR4090240-TE', 'Braking unit', 'ชุดเบรก', 'Regenerative braking unit, 90 A', 'ชุดเบรกรีเจนเนอเรทีฟ 90 A', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, '3G3AX-OP05', 'Digital operator', 'ชุดควบคุมดิจิทัล', '5-line LCD digital operator with copy function', 'โอเปอเรเตอร์ LCD 5 บรรทัด มีฟังก์ชันคัดลอก', 23);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, '3G3AX-OP05-H-E', 'Digital operator', 'ชุดควบคุมดิจิทัล', 'Operator holder for inside-cabinet mounting', 'ที่ยึดโอเปอเรเตอร์สำหรับติดตั้งในตู้', 24);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, '3G3AX-OP05-B-E', 'Digital operator', 'ชุดควบคุมดิจิทัล', 'Blind cover', 'ฝาปิดช่องโอเปอเรเตอร์', 25);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, '3G3AX-OP03', 'Digital operator', 'ชุดควบคุมดิจิทัล', 'LED digital operator', 'โอเปอเรเตอร์ LED', 26);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, '3G3AX-OP01', 'Digital operator', 'ชุดควบคุมดิจิทัล', 'LED remote digital operator', 'รีโมตโอเปอเรเตอร์ LED', 27);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, '4X-KITmini', 'Mounting kit', 'ชุดยึด', 'Mounting kit for remote operator', 'ชุดยึดรีโมตโอเปอเรเตอร์', 28);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, '3G3AX-CAJOP300-EE', 'Cable', 'สายเคเบิล', 'Remote digital operator cable, 3 m', 'สายต่อรีโมตโอเปอเรเตอร์ 3 m', 29);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, '3G3AX-PCACN2', 'Cable', 'สายเคเบิล', 'PC connection (USB) cable', 'สายต่อคอมพิวเตอร์ (USB)', 30);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, '3G3AX-PG', 'Option card', 'การ์ดเสริม', 'PG speed controller option card (encoder feedback)', 'การ์ดควบคุมความเร็วด้วยเอนโค้ดเดอร์ (PG)', 31);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, '3G3AX-RX-DRT', 'Communication option', 'บอร์ดสื่อสาร', 'DeviceNet option card', 'การ์ดเสริม DeviceNet', 32);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, '3G3AX-RX-PRT', 'Communication option', 'บอร์ดสื่อสาร', 'PROFIBUS option card', 'การ์ดเสริม PROFIBUS', 33);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, '3G3AX-RX-ECT', 'Communication option', 'บอร์ดสื่อสาร', 'EtherCAT option card', 'การ์ดเสริม EtherCAT', 34);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, '3G3AX-RX-CRT', 'Communication option', 'บอร์ดสื่อสาร', 'CompoNet option card', 'การ์ดเสริม CompoNet', 35);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, '3G3AX-RX-MRT', 'Communication option', 'บอร์ดสื่อสาร', 'MECHATROLINK-II option card', 'การ์ดเสริม MECHATROLINK-II', 36);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (63, '3G3AX-EIO21-ROE', 'Option card', 'การ์ดเสริม', 'Extra I/O card: 8 digital inputs, 8 digital outputs, 4 analog inputs, 1 analog output', 'การ์ด I/O เพิ่ม: อินพุตดิจิทัล 8, เอาต์พุตดิจิทัล 8, อินพุตอนาล็อก 4, เอาต์พุตอนาล็อก 1', 37);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (64, 'JVOP-182', 'Operator', 'ชุดควบคุม', 'Remote LED operator with copy function, cable max. 3 m (needs SI-232/J or SI-232/JC)', 'ชุดควบคุม LED ระยะไกล มีฟังก์ชันคัดลอก สายยาวสุด 3 m (ต้องใช้ SI-232/J หรือ SI-232/JC)', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (64, 'JVOP-181', 'Copy unit', 'ชุดคัดลอกพารามิเตอร์', 'USB/copy unit: copy and verify parameters, PC USB adapter (needs SI-232/JC)', 'ชุดคัดลอกและตรวจสอบพารามิเตอร์ ใช้ต่อ USB กับ PC (ต้องใช้ SI-232/JC)', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (64, 'SI-232/JC', 'Communication interface', 'อินเทอร์เฟซสื่อสาร', 'RS-232C interface unit (removable) for PC, copy unit or LED operator', 'ยูนิตอินเทอร์เฟซ RS-232C แบบถอดได้ สำหรับ PC, ชุดคัดลอก หรือชุดควบคุม LED', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (64, 'SI-232/J', 'Communication interface', 'อินเทอร์เฟซสื่อสาร', 'RS-232C remote operator interface for LED operator, copy unit or PC', 'อินเทอร์เฟซ RS-232C สำหรับชุดควบคุม LED ระยะไกล ชุดคัดลอก หรือ PC', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (64, 'SI-485/J', 'Communication interface', 'อินเทอร์เฟซสื่อสาร', 'RS-422/RS-485 interface for MEMOBUS/Modbus communication', 'อินเทอร์เฟซ RS-422/RS-485 สำหรับสื่อสาร MEMOBUS/Modbus', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (64, 'AI-V3/J', 'Potentiometer option', 'ออปชันโพเทนชิโอมิเตอร์', 'Potentiometer for setting the frequency reference at the drive', 'โพเทนชิโอมิเตอร์ตั้งความถี่ที่ตัวไดรฟ์', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (64, 'EZZ020568', 'Mounting kit', 'ชุดติดตั้ง', 'Heatsink external mounting attachment (side-by-side possible)', 'ชุดติดตั้งให้ฮีตซิงก์อยู่นอกตู้ (ติดตั้งชิดกันได้)', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (64, 'EZZ08122', 'Mounting kit', 'ชุดติดตั้ง', 'DIN rail attachment', 'ชุดติดตั้งบนราง DIN', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (64, 'EZZ020564', 'Enclosure kit', 'ชุดเปลือกหุ้ม', 'NEMA Type 1 kit', 'ชุดแปลงเป็น NEMA Type 1', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'JVOP-180', 'Operator', 'ชุดควบคุม', 'LCD operator, full text, 13 languages, parameter copy', 'ชุดควบคุมจอ LCD แสดงข้อความ 13 ภาษา คัดลอกพารามิเตอร์ได้', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'JVOP-182', 'Operator', 'ชุดควบคุม', 'LED operator, 5 digits, parameter copy', 'ชุดควบคุม LED 5 หลัก คัดลอกพารามิเตอร์ได้', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'JVOP-181', 'Copy unit', 'ชุดคัดลอกพารามิเตอร์', 'USB copy unit / USB converter for PC connection', 'ชุดคัดลอกพารามิเตอร์ และตัวแปลง USB สำหรับต่อ PC', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'EUOP-V11001', 'Mounting kit', 'ชุดติดตั้ง', 'IP65 frame for mounting JVOP-180/182 on panel door or wall', 'กรอบ IP65 สำหรับติด JVOP-180/182 ที่ประตูตู้หรือผนัง', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'EZZ020568', 'Mounting kit', 'ชุดติดตั้ง', 'Heatsink external mounting kit (side-by-side possible)', 'ชุดติดตั้งให้ฮีตซิงก์อยู่นอกตู้ (ติดตั้งชิดกันได้)', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'EZZ08122', 'Mounting kit', 'ชุดติดตั้ง', 'DIN rail mounting kit', 'ชุดติดตั้งบนราง DIN', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'SI-S3/V', 'Communication option', 'การ์ดสื่อสาร', 'CANopen option card', 'การ์ดสื่อสาร CANopen', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'SI-N3/V', 'Communication option', 'การ์ดสื่อสาร', 'DeviceNet option card', 'การ์ดสื่อสาร DeviceNet', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'SI-P3/V', 'Communication option', 'การ์ดสื่อสาร', 'PROFIBUS-DP option card', 'การ์ดสื่อสาร PROFIBUS-DP', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'SI-C3/V', 'Communication option', 'การ์ดสื่อสาร', 'CC-Link option card', 'การ์ดสื่อสาร CC-Link', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'SI-T3/V', 'Communication option', 'การ์ดสื่อสาร', 'MECHATROLINK-II option card', 'การ์ดสื่อสาร MECHATROLINK-II', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'SI-ET3/V', 'Communication option', 'การ์ดสื่อสาร', 'MECHATROLINK-III option card', 'การ์ดสื่อสาร MECHATROLINK-III', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'SI-EN3/V', 'Communication option', 'การ์ดสื่อสาร', 'EtherNet/IP option card', 'การ์ดสื่อสาร EtherNet/IP', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'SI-EN3D/V', 'Communication option', 'การ์ดสื่อสาร', 'Dual-port EtherNet/IP option card', 'การ์ดสื่อสาร Dual-port EtherNet/IP', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'SI-EM3/V', 'Communication option', 'การ์ดสื่อสาร', 'Modbus TCP/IP option card', 'การ์ดสื่อสาร Modbus TCP/IP', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'SI-EP3/V', 'Communication option', 'การ์ดสื่อสาร', 'PROFINET option card', 'การ์ดสื่อสาร PROFINET', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'SI-ES3/V', 'Communication option', 'การ์ดสื่อสาร', 'EtherCAT option card', 'การ์ดสื่อสาร EtherCAT', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'SI-EL3/V', 'Communication option', 'การ์ดสื่อสาร', 'POWERLINK option card', 'การ์ดสื่อสาร POWERLINK', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'FS23638-10-07', 'EMC filter', 'EMC ฟิลเตอร์', 'EMC line filter (IP00) for 1-phase 200 V models', 'EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 1-phase 200 V', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'FS23638-20-07', 'EMC filter', 'EMC ฟิลเตอร์', 'EMC line filter (IP00) for 1-phase 200 V models', 'EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 1-phase 200 V', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'FS23638-30-07', 'EMC filter', 'EMC ฟิลเตอร์', 'EMC line filter (IP00) for 1-phase 200 V models', 'EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 1-phase 200 V', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'FS23638-40-07', 'EMC filter', 'EMC ฟิลเตอร์', 'EMC line filter (IP00) for 1-phase 200 V models', 'EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 1-phase 200 V', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'FS23637-8-07', 'EMC filter', 'EMC ฟิลเตอร์', 'EMC line filter (IP00) for 3-phase 200 V models', 'EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 3-phase 200 V', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'FS23637-14-07', 'EMC filter', 'EMC ฟิลเตอร์', 'EMC line filter (IP00) for 3-phase 200 V models', 'EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 3-phase 200 V', 23);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'FS23637-24-07', 'EMC filter', 'EMC ฟิลเตอร์', 'EMC line filter (IP00) for 3-phase 200 V models', 'EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 3-phase 200 V', 24);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'FS23637-52-07', 'EMC filter', 'EMC ฟิลเตอร์', 'EMC line filter (IP00) for 3-phase 200 V models', 'EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 3-phase 200 V', 25);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'FS23637-68-07', 'EMC filter', 'EMC ฟิลเตอร์', 'EMC line filter (IP00) for 3-phase 200 V models', 'EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 3-phase 200 V', 26);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'FS23637-80-07', 'EMC filter', 'EMC ฟิลเตอร์', 'EMC line filter (IP00) for 3-phase 200 V models', 'EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 3-phase 200 V', 27);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'FS23639-5-07', 'EMC filter', 'EMC ฟิลเตอร์', 'EMC line filter (IP00) for 400 V models', 'EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 400 V', 28);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'FS23639-10-07', 'EMC filter', 'EMC ฟิลเตอร์', 'EMC line filter (IP00) for 400 V models', 'EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 400 V', 29);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'FS23639-15-07', 'EMC filter', 'EMC ฟิลเตอร์', 'EMC line filter (IP00) for 400 V models', 'EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 400 V', 30);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'FS23639-30-07', 'EMC filter', 'EMC ฟิลเตอร์', 'EMC line filter (IP00) for 400 V models', 'EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 400 V', 31);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (65, 'FS23639-50-07', 'EMC filter', 'EMC ฟิลเตอร์', 'EMC line filter (IP00) for 400 V models', 'EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 400 V', 32);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZPZ-GA50V1', 'DIN rail attachment', 'ชุดยึดราง DIN', 'For GA50C B001, B002, B004, 2001, 2002, 2004, 2006', 'สำหรับ GA50C B001, B002, B004, 2001, 2002, 2004, 2006', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZPSA-GA50V1-1', 'External heatsink mounting kit', 'ชุดติดตั้งฮีตซิงก์ภายนอก', 'For GA50C B001, B002, 2001, 2002', 'สำหรับ GA50C B001, B002, 2001, 2002', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZBAA-GA50V1-1', 'UL Type 1 kit', 'ชุด UL Type 1', 'For GA50C B001, B002, 2001, 2002, 2004, 2006', 'สำหรับ GA50C B001, B002, 2001, 2002, 2004, 2006', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZHZ-GA50V1', 'Shield clamp kit', 'ชุดแคลมป์ชีลด์', 'For GA50C B001, B002, B004, 2001, 2002, 2004, 2006', 'สำหรับ GA50C B001, B002, B004, 2001, 2002, 2004, 2006', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZPSA-GA50V1-2', 'External heatsink mounting kit', 'ชุดติดตั้งฮีตซิงก์ภายนอก', 'For GA50C B004, 2004', 'สำหรับ GA50C B004, 2004', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZBAA-GA50V1-2', 'UL Type 1 kit', 'ชุด UL Type 1', 'For GA50C B004', 'สำหรับ GA50C B004', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZPZ-GA50V2', 'DIN rail attachment', 'ชุดยึดราง DIN', 'For GA50C B006, B010, 2008, 2010, 2012, 4001, 4002, 4004, 4005, 4007, 4009', 'สำหรับ GA50C B006, B010, 2008, 2010, 2012, 4001, 4002, 4004, 4005, 4007, 4009', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZPSA-GA50V2-2', 'External heatsink mounting kit', 'ชุดติดตั้งฮีตซิงก์ภายนอก', 'For GA50C B006, 4002, 4004', 'สำหรับ GA50C B006, 4002, 4004', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZBAA-GA50V2-1', 'UL Type 1 kit', 'ชุด UL Type 1', 'For GA50C B006, 2012', 'สำหรับ GA50C B006, 2012', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZHZ-GA50V2', 'Shield clamp kit', 'ชุดแคลมป์ชีลด์', 'For GA50C B006, B010, 2008, 2010, 2012, 4001, 4002, 4004, 4005, 4007, 4009', 'สำหรับ GA50C B006, B010, 2008, 2010, 2012, 4001, 4002, 4004, 4005, 4007, 4009', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZPSA-GA50V2-3', 'External heatsink mounting kit', 'ชุดติดตั้งฮีตซิงก์ภายนอก', 'For GA50C B010, 2008, 2010, 2012, 4005, 4007, 4009', 'สำหรับ GA50C B010, 2008, 2010, 2012, 4005, 4007, 4009', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZBAA-GA50V2-2', 'UL Type 1 kit', 'ชุด UL Type 1', 'For GA50C B010, 4005, 4007, 4009', 'สำหรับ GA50C B010, 4005, 4007, 4009', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZPZ-GA50V3', 'DIN rail attachment', 'ชุดยึดราง DIN', 'For GA50C B012, 2018, 2021, 4012', 'สำหรับ GA50C B012, 2018, 2021, 4012', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZPSA-GA50V3-1', 'External heatsink mounting kit', 'ชุดติดตั้งฮีตซิงก์ภายนอก', 'For GA50C B012, 2018, 2021, 4012', 'สำหรับ GA50C B012, 2018, 2021, 4012', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZBAA-GA50V3-1', 'UL Type 1 kit', 'ชุด UL Type 1', 'For GA50C B012', 'สำหรับ GA50C B012', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZHZ-GA50V3', 'Shield clamp kit', 'ชุดแคลมป์ชีลด์', 'For GA50C B012, 2018, 2021, 4012', 'สำหรับ GA50C B012, 2018, 2021, 4012', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'EZZ08122D', 'DIN rail attachment', 'ชุดยึดราง DIN', 'For GA50C B018', 'สำหรับ GA50C B018', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZPSA-GA50V4-1', 'External heatsink mounting kit', 'ชุดติดตั้งฮีตซิงก์ภายนอก', 'For GA50C B018', 'สำหรับ GA50C B018', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZBAA-GA50V4-1', 'UL Type 1 kit', 'ชุด UL Type 1', 'For GA50C B018', 'สำหรับ GA50C B018', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZHZ-GA50V4', 'Shield clamp kit', 'ชุดแคลมป์ชีลด์', 'For GA50C B018', 'สำหรับ GA50C B018', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZPSA-GA50V1-3', 'External heatsink mounting kit', 'ชุดติดตั้งฮีตซิงก์ภายนอก', 'For GA50C 2006', 'สำหรับ GA50C 2006', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZBAA-GA50V2-3', 'UL Type 1 kit', 'ชุด UL Type 1', 'For GA50C 2008, 2010', 'สำหรับ GA50C 2008, 2010', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZBAA-GA50V3-2', 'UL Type 1 kit', 'ชุด UL Type 1', 'For GA50C 2018, 2021, 4012', 'สำหรับ GA50C 2018, 2021, 4012', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZPSA-GA50V5-1', 'External heatsink mounting kit', 'ชุดติดตั้งฮีตซิงก์ภายนอก', 'For GA50C 2030, 2042, 4018, 4023', 'สำหรับ GA50C 2030, 2042, 4018, 4023', 23);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZBAA-GA50V5-1', 'UL Type 1 kit', 'ชุด UL Type 1', 'For GA50C 2030, 2042, 4018, 4023', 'สำหรับ GA50C 2030, 2042, 4018, 4023', 24);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZHZ-GA50V5', 'Shield clamp kit', 'ชุดแคลมป์ชีลด์', 'For GA50C 2030, 2042, 4018, 4023', 'สำหรับ GA50C 2030, 2042, 4018, 4023', 25);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZPSA-GA50V6-1', 'External heatsink mounting kit', 'ชุดติดตั้งฮีตซิงก์ภายนอก', 'For GA50C 2056, 4031, 4038', 'สำหรับ GA50C 2056, 4031, 4038', 26);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZBAA-GA50V6-1', 'UL Type 1 kit', 'ชุด UL Type 1', 'For GA50C 2056, 4031, 4038', 'สำหรับ GA50C 2056, 4031, 4038', 27);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZHZ-GA50V6', 'Shield clamp kit', 'ชุดแคลมป์ชีลด์', 'For GA50C 2056, 4031, 4038', 'สำหรับ GA50C 2056, 4031, 4038', 28);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZPSA-GA50V7-1', 'External heatsink mounting kit', 'ชุดติดตั้งฮีตซิงก์ภายนอก', 'For GA50C 2070, 2082', 'สำหรับ GA50C 2070, 2082', 29);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZBAA-GA50V7-1', 'UL Type 1 kit', 'ชุด UL Type 1', 'For GA50C 2070, 2082', 'สำหรับ GA50C 2070, 2082', 30);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZHZ-GA50V7', 'Shield clamp kit', 'ชุดแคลมป์ชีลด์', 'For GA50C 2070, 2082', 'สำหรับ GA50C 2070, 2082', 31);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZPSA-GA50V2-1', 'External heatsink mounting kit', 'ชุดติดตั้งฮีตซิงก์ภายนอก', 'For GA50C 4001', 'สำหรับ GA50C 4001', 32);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZBAA-GA50V2-4', 'UL Type 1 kit', 'ชุด UL Type 1', 'For GA50C 4001, 4002', 'สำหรับ GA50C 4001, 4002', 33);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZBAA-GA50V2-5', 'UL Type 1 kit', 'ชุด UL Type 1', 'For GA50C 4004', 'สำหรับ GA50C 4004', 34);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZPSA-GA50V8-1', 'External heatsink mounting kit', 'ชุดติดตั้งฮีตซิงก์ภายนอก', 'For GA50C 4044, 4060', 'สำหรับ GA50C 4044, 4060', 35);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZBAA-GA50V8-1', 'UL Type 1 kit', 'ชุด UL Type 1', 'For GA50C 4044, 4060', 'สำหรับ GA50C 4044, 4060', 36);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'ZHZ-GA50V8', 'Shield clamp kit', 'ชุดแคลมป์ชีลด์', 'For GA50C 4044, 4060', 'สำหรับ GA50C 4044, 4060', 37);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'SI-S3', 'Communication option', 'การ์ดสื่อสาร', 'CANopen', 'CANopen', 38);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'SI-C3', 'Communication option', 'การ์ดสื่อสาร', 'CC-Link', 'CC-Link', 39);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'SI-N3', 'Communication option', 'การ์ดสื่อสาร', 'DeviceNet', 'DeviceNet', 40);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'SI-ET3', 'Communication option', 'การ์ดสื่อสาร', 'MECHATROLINK-III', 'MECHATROLINK-III', 41);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'SI-EL3', 'Communication option', 'การ์ดสื่อสาร', 'POWERLINK', 'POWERLINK', 42);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'SI-P3', 'Communication option', 'การ์ดสื่อสาร', 'PROFIBUS-DP', 'PROFIBUS-DP', 43);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'JOHB-SMP3', 'Communication option', 'การ์ดสื่อสาร', 'Multi-protocol card (EtherCAT, EtherNet/IP, Modbus/TCP, PROFINET)', 'การ์ดหลายโปรโตคอล (EtherCAT, EtherNet/IP, Modbus/TCP, PROFINET)', 44);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'JOHB-GA50', 'Communication option case', 'เคสการ์ดสื่อสาร', 'Required when using a communication option', 'จำเป็นเมื่อใช้การ์ดสื่อสาร', 45);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (66, 'JOHB-GA500', 'Option card mounting kit', 'ชุดติดตั้งการ์ดเสริม', 'Option card mounting kit (accessories table)', 'ชุดติดตั้งการ์ดเสริม (ตารางอุปกรณ์เสริม)', 46);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (67, 'SI-S3', 'Communication option', 'การ์ดสื่อสาร', 'CANopen', 'CANopen', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (67, 'SI-C3', 'Communication option', 'การ์ดสื่อสาร', 'CC-Link', 'CC-Link', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (67, 'SI-N3', 'Communication option', 'การ์ดสื่อสาร', 'DeviceNet', 'DeviceNet', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (67, 'SI-T3', 'Communication option', 'การ์ดสื่อสาร', 'MECHATROLINK-II', 'MECHATROLINK-II', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (67, 'SI-ET3', 'Communication option', 'การ์ดสื่อสาร', 'MECHATROLINK-III', 'MECHATROLINK-III', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (67, 'JOHB-SMP3', 'Communication option', 'การ์ดสื่อสาร', 'Multi-protocol card (EtherCAT, EtherNet/IP, Modbus/TCP, PROFINET)', 'การ์ดหลายโปรโตคอล (EtherCAT, EtherNet/IP, Modbus/TCP, PROFINET)', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (67, 'SI-EL3', 'Communication option', 'การ์ดสื่อสาร', 'POWERLINK', 'POWERLINK', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (67, 'SI-P3', 'Communication option', 'การ์ดสื่อสาร', 'PROFIBUS-DP', 'PROFIBUS-DP', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (67, 'PG-X3', 'Motor feedback option', 'การ์ดรับสัญญาณเอนโค้ดเดอร์', 'Incremental encoder (line driver)', 'เอนโค้ดเดอร์แบบ Incremental (line driver)', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (67, 'PG-B3', 'Motor feedback option', 'การ์ดรับสัญญาณเอนโค้ดเดอร์', 'Complementary encoder (HTL, open collector)', 'เอนโค้ดเดอร์ Complementary (HTL, open collector)', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (67, 'PG-RT3', 'Motor feedback option', 'การ์ดรับสัญญาณเอนโค้ดเดอร์', 'Resolver interface for TS2640N321E64', 'อินเทอร์เฟซ Resolver สำหรับ TS2640N321E64', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (67, 'AI-A3', 'I/O option', 'การ์ด I/O', 'Analog input, 3 channels, ±10 V / 4–20 mA', 'อินพุตอนาล็อก 3 ช่อง, ±10 V / 4–20 mA', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (67, 'AO-A3', 'I/O option', 'การ์ด I/O', 'Analog output, 2 channels, ±10 V', 'เอาต์พุตอนาล็อก 2 ช่อง, ±10 V', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (67, 'DI-A3', 'I/O option', 'การ์ด I/O', '16 digital inputs, 24 V, sink or source', 'อินพุตดิจิทัล 16 จุด, 24 V, sink หรือ source', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (67, 'DO-A3', 'I/O option', 'การ์ด I/O', '6 photocoupler outputs (48 V, 50 mA), 2 relay outputs', 'เอาต์พุตโฟโตคัปเปลอร์ 6 จุด (48 V, 50 mA), รีเลย์ 2 จุด', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'AI-A3', 'I/O option card', 'การ์ด I/O เสริม', '3 additional analog inputs (13-bit signed)', 'อินพุตอนาล็อกเพิ่ม 3 จุด (13 บิต)', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'AO-A3', 'I/O option card', 'การ์ด I/O เสริม', '2 additional analog outputs', 'เอาต์พุตอนาล็อกเพิ่ม 2 จุด', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'DI-A3', 'I/O option card', 'การ์ด I/O เสริม', '16 additional digital inputs', 'อินพุตดิจิทัลเพิ่ม 16 จุด', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'DI-101', 'I/O option card', 'การ์ด I/O เสริม', '120 VAC digital interface', 'อินเทอร์เฟซดิจิทัล 120 VAC', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'DO-A3', 'I/O option card', 'การ์ด I/O เสริม', '8 additional digital outputs', 'เอาต์พุตดิจิทัลเพิ่ม 8 จุด', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'PG-X3', 'Feedback option card', 'การ์ดฟีดแบ็ก', 'Incremental encoder interface, line driver', 'อินเทอร์เฟซเอนโค้ดเดอร์แบบ incremental (line driver)', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'PG-B3', 'Feedback option card', 'การ์ดฟีดแบ็ก', 'Incremental encoder interface', 'อินเทอร์เฟซเอนโค้ดเดอร์แบบ incremental', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'PG-RT3', 'Feedback option card', 'การ์ดฟีดแบ็ก', 'Resolver interface', 'อินเทอร์เฟซรีโซลเวอร์', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'PG-F3', 'Feedback option card', 'การ์ดฟีดแบ็ก', 'Absolute encoder interface (EnDat, HIPERFACE)', 'อินเทอร์เฟซเอนโค้ดเดอร์แบบ absolute (EnDat, HIPERFACE)', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'JOHB-SMP3-MA', 'Communication option', 'การ์ดสื่อสาร', 'Multi-protocol dual-port Ethernet (EtherNet/IP, Modbus TCP/IP, PROFINET, EtherCAT, BACnet/IP, MECHATROLINK-4)', 'การ์ดสื่อสาร Multi-protocol dual-port Ethernet (EtherNet/IP, Modbus TCP/IP, PROFINET, EtherCAT, BACnet/IP, MECHATROLINK-4)', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'SI-P3', 'Communication option', 'การ์ดสื่อสาร', 'PROFIBUS-DP', 'การ์ดสื่อสาร PROFIBUS-DP', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'SI-N3', 'Communication option', 'การ์ดสื่อสาร', 'DeviceNet', 'การ์ดสื่อสาร DeviceNet', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'SI-W3', 'Communication option', 'การ์ดสื่อสาร', 'LonWorks', 'การ์ดสื่อสาร LonWorks', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'SI-B3', 'Communication option', 'การ์ดสื่อสาร', 'BACnet MS/TP', 'การ์ดสื่อสาร BACnet MS/TP', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'SI-J3', 'Communication option', 'การ์ดสื่อสาร', 'APOGEE/Metasys', 'การ์ดสื่อสาร APOGEE/Metasys', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'SI-S3', 'Communication option', 'การ์ดสื่อสาร', 'CANopen', 'การ์ดสื่อสาร CANopen', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'SI-C3', 'Communication option', 'การ์ดสื่อสาร', 'CC-Link', 'การ์ดสื่อสาร CC-Link', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'SI-T3', 'Communication option', 'การ์ดสื่อสาร', 'MECHATROLINK-II', 'การ์ดสื่อสาร MECHATROLINK-II', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'SI-ET3', 'Communication option', 'การ์ดสื่อสาร', 'MECHATROLINK-III', 'การ์ดสื่อสาร MECHATROLINK-III', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'JVOP-KPLCA04MEB', 'Keypad', 'คีย์แพด', 'Standard LCD local/remote keypad', 'คีย์แพด LCD มาตรฐาน ใช้ที่ตัวไดรฟ์หรือระยะไกล', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'JVOP-KPLCC04MBB', 'Keypad', 'คีย์แพด', 'LCD keypad with Bluetooth for DriveWizard Mobile', 'คีย์แพด LCD มี Bluetooth ใช้กับ DriveWizard Mobile', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, '900-192-933-001', 'Keypad mounting kit', 'ชุดติดตั้งคีย์แพด', 'Type 1 LCD keypad panel mount kit A (tapped holes)', 'ชุดติดคีย์แพดบนหน้าตู้ Type 1 แบบ A (รูเกลียว)', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, '900-192-933-002', 'Keypad mounting kit', 'ชุดติดตั้งคีย์แพด', 'Type 1 LCD keypad panel mount kit B (for panel studs)', 'ชุดติดคีย์แพดบนหน้าตู้ Type 1 แบบ B (ใช้สตัด)', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, '900-239-230-001', 'Keypad mounting kit', 'ชุดติดตั้งคีย์แพด', 'Type 12/3R LCD keypad panel mount (embedded studs)', 'ชุดติดคีย์แพดบนหน้าตู้ Type 12/3R', 23);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'UUX001955', 'Keypad mounting kit', 'ชุดติดตั้งคีย์แพด', 'Type 4X LCD keypad panel mount kit', 'ชุดติดคีย์แพดบนหน้าตู้ Type 4X', 24);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'UWR0051', 'Cable', 'สายเคเบิล', 'Keypad remote mount cable, 1 m', 'สายต่อคีย์แพดระยะไกล 1 m', 25);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'UWR0052', 'Cable', 'สายเคเบิล', 'Keypad remote mount cable, 3 m', 'สายต่อคีย์แพดระยะไกล 3 m', 26);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'UWR01258', 'Cable', 'สายเคเบิล', 'USB cable for PC to drive communication, 3 m', 'สาย USB ต่อ PC กับไดรฟ์ 3 m', 27);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'UWR01516-B', 'Cable', 'สายเคเบิล', 'USB Mini-B to USB Micro-B (OTG), 2 m', 'สาย USB Mini-B เป็น Micro-B (OTG) 2 m', 28);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'UWR01516-C', 'Cable', 'สายเคเบิล', 'USB Mini-B to USB Type-C (OTG), 2 m', 'สาย USB Mini-B เป็น Type-C (OTG) 2 m', 29);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'CDBR-20220D', 'Braking transistor module', 'โมดูลทรานซิสเตอร์เบรก', 'Dynamic braking transistor module, 240 V class', 'โมดูลทรานซิสเตอร์เบรก ระดับ 240 V', 30);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'CDBR-20370D', 'Braking transistor module', 'โมดูลทรานซิสเตอร์เบรก', 'Dynamic braking transistor module, 240 V class', 'โมดูลทรานซิสเตอร์เบรก ระดับ 240 V', 31);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'CDBR-20550D', 'Braking transistor module', 'โมดูลทรานซิสเตอร์เบรก', 'Dynamic braking transistor module, 240 V class', 'โมดูลทรานซิสเตอร์เบรก ระดับ 240 V', 32);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'CDBR-21100D', 'Braking transistor module', 'โมดูลทรานซิสเตอร์เบรก', 'Dynamic braking transistor module, 240 V class', 'โมดูลทรานซิสเตอร์เบรก ระดับ 240 V', 33);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'CDBR-40300D', 'Braking transistor module', 'โมดูลทรานซิสเตอร์เบรก', 'Dynamic braking transistor module, 480 V class', 'โมดูลทรานซิสเตอร์เบรก ระดับ 480 V', 34);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'CDBR-40450D', 'Braking transistor module', 'โมดูลทรานซิสเตอร์เบรก', 'Dynamic braking transistor module, 480 V class', 'โมดูลทรานซิสเตอร์เบรก ระดับ 480 V', 35);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'CDBR-40900D', 'Braking transistor module', 'โมดูลทรานซิสเตอร์เบรก', 'Dynamic braking transistor module, 480 V class', 'โมดูลทรานซิสเตอร์เบรก ระดับ 480 V', 36);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'CDBR-42200D', 'Braking transistor module', 'โมดูลทรานซิสเตอร์เบรก', 'Dynamic braking transistor module, 480 V class', 'โมดูลทรานซิสเตอร์เบรก ระดับ 480 V', 37);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'CDBR-50370D', 'Braking transistor module', 'โมดูลทรานซิสเตอร์เบรก', 'Dynamic braking transistor module, 600 V class', 'โมดูลทรานซิสเตอร์เบรก ระดับ 600 V', 38);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'CDBR-51100D', 'Braking transistor module', 'โมดูลทรานซิสเตอร์เบรก', 'Dynamic braking transistor module, 600 V class', 'โมดูลทรานซิสเตอร์เบรก ระดับ 600 V', 39);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (68, 'CDBR-53000D', 'Braking transistor module', 'โมดูลทรานซิสเตอร์เบรก', 'Dynamic braking transistor module, 600 V class', 'โมดูลทรานซิสเตอร์เบรก ระดับ 600 V', 40);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'FB-40008A', 'EMC filter', 'ฟิลเตอร์ EMC', '400 V class (Block); drive assignment per brochure table', 'คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'FB-40014A', 'EMC filter', 'ฟิลเตอร์ EMC', '400 V class (Block); drive assignment per brochure table', 'คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'FB-40025A', 'EMC filter', 'ฟิลเตอร์ EMC', '400 V class (Block); drive assignment per brochure table', 'คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'FB-40044A', 'EMC filter', 'ฟิลเตอร์ EMC', '400 V class (Block); drive assignment per brochure table', 'คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'FB-40060A', 'EMC filter', 'ฟิลเตอร์ EMC', '400 V class (Block); drive assignment per brochure table', 'คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'FB-40072A', 'EMC filter', 'ฟิลเตอร์ EMC', '400 V class (Block); drive assignment per brochure table', 'คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'FB-40105A', 'EMC filter', 'ฟิลเตอร์ EMC', '400 V class (Block); drive assignment per brochure table', 'คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'FB-40170A', 'EMC filter', 'ฟิลเตอร์ EMC', '400 V class (Block); drive assignment per brochure table', 'คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'FB-40250A', 'EMC filter', 'ฟิลเตอร์ EMC', '400 V class (Block); drive assignment per brochure table', 'คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'FB-40414A', 'EMC filter', 'ฟิลเตอร์ EMC', '400 V class (Block); drive assignment per brochure table', 'คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'FB-40675A', 'EMC filter', 'ฟิลเตอร์ EMC', '400 V class (Block); drive assignment per brochure table', 'คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'FB-41200A', 'EMC filter', 'ฟิลเตอร์ EMC', '400 V class (Block); drive assignment per brochure table', 'คลาส 400 V (Block); เลือกตามรุ่นไดรฟ์ในตารางแคตตาล็อก', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'B06040 series', 'Input reactor', 'รีแอกเตอร์ด้านอินพุต', 'Reduces harmonics', 'ลดฮาร์มอนิก', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'AI-A3', 'I/O option', 'การ์ด I/O', 'Analog input, 3 channels, ±10 V / 4–20 mA', 'อินพุตอนาล็อก 3 ช่อง, ±10 V / 4–20 mA', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'DI-A3', 'I/O option', 'การ์ด I/O', '16-bit digital speed reference input, +24 V', 'อินพุตดิจิทัลตั้งความเร็ว 16 บิต, +24 V', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'AO-A3', 'I/O option', 'การ์ด I/O', 'Analog output, 2 channels, ±10 V', 'เอาต์พุตอนาล็อก 2 ช่อง, ±10 V', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'DO-A3', 'I/O option', 'การ์ด I/O', '6 photocoupler outputs (48 V, 50 mA), 2 relay outputs', 'เอาต์พุตโฟโตคัปเปลอร์ 6 จุด (48 V, 50 mA), รีเลย์ 2 จุด', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'SI-N3', 'Communication option', 'การ์ดสื่อสาร', 'DeviceNet', 'DeviceNet', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'SI-C3', 'Communication option', 'การ์ดสื่อสาร', 'CC-Link', 'CC-Link', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'SI-S3', 'Communication option', 'การ์ดสื่อสาร', 'CANopen', 'CANopen', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'SI-T3', 'Communication option', 'การ์ดสื่อสาร', 'MECHATROLINK', 'MECHATROLINK', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'SI-P3', 'Communication option', 'การ์ดสื่อสาร', 'PROFIBUS-DP', 'PROFIBUS-DP', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'PG-B3', 'Motor feedback option', 'การ์ดรับสัญญาณเอนโค้ดเดอร์', 'Open-collector PG (HTL), approx. 50 kHz max.', 'PG แบบ open collector (HTL), สูงสุดประมาณ 50 kHz', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'PG-X3', 'Motor feedback option', 'การ์ดรับสัญญาณเอนโค้ดเดอร์', 'Line-driver PG (RS-422), approx. 300 kHz max.', 'PG แบบ line driver (RS-422), สูงสุดประมาณ 300 kHz', 23);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'JVOP-182', 'Operator', 'ชุดปุ่มกดแสดงผล', 'LED operator', 'ชุดปุ่มกดแบบ LED', 24);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'ERF-150WJ series', 'Braking resistor', 'ตัวต้านทานเบรก', '3 % ED, models up to 3.7 kW', '3 % ED, รุ่นถึง 3.7 kW', 25);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'CDBR series', 'Braking unit', 'ชุดเบรก', 'Braking transistor unit for use with a braking resistor', 'ชุดทรานซิสเตอร์เบรก ใช้ร่วมกับตัวต้านทานเบรก', 26);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'PS-A10H', '24 V power supply', 'แหล่งจ่ายไฟ 24 V', 'External supply for control circuit and option cards', 'จ่ายไฟภายนอกให้วงจรควบคุมและการ์ดเสริม', 27);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'PS-A10L', '24 V power supply', 'แหล่งจ่ายไฟ 24 V', 'External supply for control circuit and option cards', 'จ่ายไฟภายนอกให้วงจรควบคุมและการ์ดเสริม', 28);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'JVOP-181', 'USB copy unit', 'ชุดคัดลอกผ่าน USB', 'RJ-45/USB adapter, copies parameter settings', 'อะแดปเตอร์ RJ-45/USB คัดลอกค่าพารามิเตอร์', 29);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'WV001', 'Operator extension cable', 'สายต่อชุดปุ่มกด', '1 m, for LED and LCD operator', '1 m สำหรับชุดปุ่มกด LED และ LCD', 30);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (69, 'WV003', 'Operator extension cable', 'สายต่อชุดปุ่มกด', '3 m, for LED and LCD operator', '3 m สำหรับชุดปุ่มกด LED และ LCD', 31);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'EUJ711830', 'External LC filter', 'ฟิลเตอร์ LC ภายนอก', '400 V, for CIMR-UC4A0720AAB', '400 V สำหรับ CIMR-UC4A0720AAB', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'EUJ711840', 'External LC filter', 'ฟิลเตอร์ LC ภายนอก', '400 V, for CIMR-UC4A0900AAB', '400 V สำหรับ CIMR-UC4A0900AAB', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'EUJ711850', 'External LC filter', 'ฟิลเตอร์ LC ภายนอก', '400 V, for CIMR-UC4A0930AAB', '400 V สำหรับ CIMR-UC4A0930AAB', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'B84143B1000S080', 'External EMC filter', 'ฟิลเตอร์ EMC ภายนอก', '400 V, for 477 A and above (first entry in the brochure table, CIMR-UC4A0477AAB)', '400 V สำหรับรุ่น 477 A ขึ้นไป (แถวแรกในตาราง CIMR-UC4A0477AAB)', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'B84143B1600S080', 'External EMC filter', 'ฟิลเตอร์ EMC ภายนอก', '400 V, for 477 A and above (second entry in the brochure table)', '400 V สำหรับรุ่น 477 A ขึ้นไป (แถวที่สองในตาราง)', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'AI-A3', 'I/O option', 'ออปชัน I/O', 'Analog input card, 3 inputs', 'การ์ดอินพุตอนาล็อก 3 ช่อง', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'AO-A3', 'I/O option', 'ออปชัน I/O', 'Analog output card, 2 additional outputs', 'การ์ดเอาต์พุตอนาล็อกเพิ่ม 2 ช่อง', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'DI-A3', 'I/O option', 'ออปชัน I/O', 'Digital input card (BCD code)', 'การ์ดอินพุตดิจิทัล (BCD)', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'DO-A3', 'I/O option', 'ออปชัน I/O', 'Digital output card (6 open collector, 2 relays)', 'การ์ดเอาต์พุตดิจิทัล (open collector 6, รีเลย์ 2)', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'SI-C3', 'Communication option', 'ออปชันสื่อสาร', 'CC-Link', 'CC-Link', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'SI-EL3', 'Communication option', 'ออปชันสื่อสาร', 'POWERLINK', 'POWERLINK', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'SI-EN3', 'Communication option', 'ออปชันสื่อสาร', 'EtherNet/IP', 'EtherNet/IP', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'SI-EN3D', 'Communication option', 'ออปชันสื่อสาร', 'EtherNet/IP, dual port', 'EtherNet/IP, แบบ 2 พอร์ต', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'SI-EM3', 'Communication option', 'ออปชันสื่อสาร', 'Modbus/TCP', 'Modbus/TCP', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'SI-EM3D', 'Communication option', 'ออปชันสื่อสาร', 'Modbus/TCP, dual port', 'Modbus/TCP, แบบ 2 พอร์ต', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'SI-EP3', 'Communication option', 'ออปชันสื่อสาร', 'PROFINET', 'PROFINET', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'SI-ES3', 'Communication option', 'ออปชันสื่อสาร', 'EtherCAT', 'EtherCAT', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'SI-N3', 'Communication option', 'ออปชันสื่อสาร', 'DeviceNet', 'DeviceNet', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'SI-P3', 'Communication option', 'ออปชันสื่อสาร', 'PROFIBUS-DP', 'PROFIBUS-DP', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'SI-S3', 'Communication option', 'ออปชันสื่อสาร', 'CANopen', 'CANopen', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'SI-T3', 'Communication option', 'ออปชันสื่อสาร', 'MECHATROLINK-II', 'MECHATROLINK-II', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'PS-U10H', 'Power supply', 'แหล่งจ่ายไฟ', '24 V control power supply card, 400 V', 'การ์ดแหล่งจ่ายไฟควบคุม 24 V รุ่น 400 V', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'PG-B3', 'Speed feedback option', 'ออปชันป้อนกลับความเร็ว', 'Open collector PG interface, 50 kHz', 'PG แบบ open collector 50 kHz', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'PG-X3', 'Speed feedback option', 'ออปชันป้อนกลับความเร็ว', 'Line driver PG interface, 300 kHz', 'PG แบบ line driver 300 kHz', 23);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'PG-F3', 'Speed feedback option', 'ออปชันป้อนกลับความเร็ว', 'EnDat encoder interface card', 'การ์ดเชื่อมต่อเอนโค้ดเดอร์ EnDat', 24);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'PG-RT3', 'Speed feedback option', 'ออปชันป้อนกลับความเร็ว', 'Resolver interface card', 'การ์ดเชื่อมต่อ resolver', 25);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'JVOP-180', 'Operator', 'ชุดควบคุม (Operator)', 'LCD operator, 1000 series (included as standard)', 'LCD operator ซีรีส์ 1000 (ให้มาเป็นมาตรฐาน)', 26);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'JVOP-182', 'Operator', 'ชุดควบคุม (Operator)', 'LED operator, 5-digit 8-segment, 1000 series', 'LED operator 5 หลัก 8 segment ซีรีส์ 1000', 27);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'EZZ020642A', 'Operator attachment', 'อุปกรณ์ติดตั้ง Operator', 'IP20 operator attachment with screws', 'อุปกรณ์ติดตั้ง Operator IP20 แบบสกรู', 28);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'EZZ020642B', 'Operator attachment', 'อุปกรณ์ติดตั้ง Operator', 'IP20 operator attachment with nuts', 'อุปกรณ์ติดตั้ง Operator IP20 แบบน็อต', 29);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'EUOP-V11001', 'Mounting frame', 'เฟรมติดตั้ง', 'IP54/65 LCD/LED operator mounting frame for cabinet door', 'เฟรม IP54/65 ติดตั้ง Operator ที่ประตูตู้', 30);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'JVOP-181', 'Copy unit', 'ชุดคัดลอกพารามิเตอร์', 'Copy unit with USB converter', 'ชุดคัดลอกพารามิเตอร์พร้อมตัวแปลง USB', 31);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'WV001-YEG', 'Cable', 'สายเคเบิล', '1 m extension cable for remote digital operator', 'สายต่อขยาย 1 m สำหรับ Operator ระยะไกล', 32);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'WV003-YEG', 'Cable', 'สายเคเบิล', '3 m extension cable for remote digital operator', 'สายต่อขยาย 3 m สำหรับ Operator ระยะไกล', 33);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (73, 'EZZ022745A–F', 'NEMA 1 kit', 'ชุด NEMA 1', 'NEMA 1 kits A to F by model size (200 V 28–248 A, 400 V 11–414 A)', 'ชุด NEMA 1 แบบ A ถึง F ตามขนาดรุ่น (200 V 28–248 A, 400 V 11–414 A)', 34);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'B84143A0020R106', 'EMC filter (optional)', 'ฟิลเตอร์ EMC (ออปชัน)', '400 V class, for CIMR-DC4A0005, CIMR-DC4A0010', 'รุ่น 400 V สำหรับ CIMR-DC4A0005, CIMR-DC4A0010', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'B84143A0035R106', 'EMC filter (optional)', 'ฟิลเตอร์ EMC (ออปชัน)', '400 V class, for CIMR-DC4A0020', 'รุ่น 400 V สำหรับ CIMR-DC4A0020', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'B84143A0065R106', 'EMC filter (optional)', 'ฟิลเตอร์ EMC (ออปชัน)', '400 V class, for CIMR-DC4A0030, CIMR-DC4A0040', 'รุ่น 400 V สำหรับ CIMR-DC4A0030, CIMR-DC4A0040', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'B84143B0180S080', 'EMC filter (optional)', 'ฟิลเตอร์ EMC (ออปชัน)', '400 V class, for CIMR-DC4A0060, CIMR-DC4A0100', 'รุ่น 400 V สำหรับ CIMR-DC4A0060, CIMR-DC4A0100', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'B84143B0400S080', 'EMC filter (optional)', 'ฟิลเตอร์ EMC (ออปชัน)', '400 V class, for CIMR-DC4A0130, CIMR-DC4A0185', 'รุ่น 400 V สำหรับ CIMR-DC4A0130, CIMR-DC4A0185', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'B84143B1000S080', 'EMC filter (optional)', 'ฟิลเตอร์ EMC (ออปชัน)', '400 V class, for CIMR-DC4A0270, CIMR-DC4A0370', 'รุ่น 400 V สำหรับ CIMR-DC4A0270, CIMR-DC4A0370', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'B84143B1600S080', 'EMC filter (optional)', 'ฟิลเตอร์ EMC (ออปชัน)', '400 V class, for CIMR-DC4A0630', 'รุ่น 400 V สำหรับ CIMR-DC4A0630', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'B84143Q0008R176', 'IP20 cover (optional)', 'ฝาครอบ IP20 (ออปชัน)', 'For LCL filter, 400 V class, CIMR-DC4A0005', 'สำหรับ LCL filter รุ่น 400 V CIMR-DC4A0005', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'B84143Q0016R176', 'IP20 cover (optional)', 'ฝาครอบ IP20 (ออปชัน)', 'For LCL filter, 400 V class, CIMR-DC4A0010, CIMR-DC4A0020', 'สำหรับ LCL filter รุ่น 400 V CIMR-DC4A0010, CIMR-DC4A0020', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'B84143Q0043R176', 'IP20 cover (optional)', 'ฝาครอบ IP20 (ออปชัน)', 'For LCL filter, 400 V class, CIMR-DC4A0030, CIMR-DC4A0040', 'สำหรับ LCL filter รุ่น 400 V CIMR-DC4A0030, CIMR-DC4A0040', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'AO-A3', 'I/O option', 'ออปชัน I/O', 'Analog output card, 2 channels, -10 to +10 VDC (resolution 1/2048)', 'การ์ดเอาต์พุตอนาล็อก 2 ช่อง -10 ถึง +10 VDC (ความละเอียด 1/2048)', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'DO-A3', 'I/O option', 'ออปชัน I/O', 'Digital output card: 6 photocoupler outputs (48 V, 50 mA or less), 2 relay contacts (250 VAC/30 VDC, 1 A max.)', 'การ์ดเอาต์พุตดิจิทัล: photocoupler 6 จุด (48 V, ไม่เกิน 50 mA), รีเลย์ 2 จุด (250 VAC/30 VDC, สูงสุด 1 A)', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'SI-C3', 'Communication option', 'ออปชันสื่อสาร', 'CC-Link', 'CC-Link', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'SI-N3', 'Communication option', 'ออปชันสื่อสาร', 'DeviceNet', 'DeviceNet', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'SI-ES3', 'Communication option', 'ออปชันสื่อสาร', 'EtherCAT', 'EtherCAT', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'SI-EN3', 'Communication option', 'ออปชันสื่อสาร', 'EtherNet/IP', 'EtherNet/IP', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'SI-EN3D', 'Communication option', 'ออปชันสื่อสาร', 'EtherNet/IP, dual port', 'EtherNet/IP แบบ 2 พอร์ต', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'SI-T3', 'Communication option', 'ออปชันสื่อสาร', 'MECHATROLINK-II', 'MECHATROLINK-II', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'SI-EM3', 'Communication option', 'ออปชันสื่อสาร', 'Modbus/TCP', 'Modbus/TCP', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'SI-EM3D', 'Communication option', 'ออปชันสื่อสาร', 'Modbus/TCP, dual port', 'Modbus/TCP แบบ 2 พอร์ต', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'SI-P3', 'Communication option', 'ออปชันสื่อสาร', 'PROFIBUS-DP', 'PROFIBUS-DP', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'PS-A10LB', 'Power supply', 'แหล่งจ่ายไฟ', '24 V power supply for control circuit and option cards when main circuit power is off', 'แหล่งจ่าย 24 V เลี้ยงวงจรควบคุมและการ์ดออปชันขณะตัดไฟวงจรหลัก', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'PS-A10HB', 'Power supply', 'แหล่งจ่ายไฟ', '24 V power supply for control circuit and option cards when main circuit power is off', 'แหล่งจ่าย 24 V เลี้ยงวงจรควบคุมและการ์ดออปชันขณะตัดไฟวงจรหลัก', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'JVOP-181', 'Copy unit', 'ชุดคัดลอกพารามิเตอร์', 'USB copy unit: parameter copy/backup and USB converter for PC tools', 'ชุดคัดลอก/สำรองพารามิเตอร์ และตัวแปลง USB สำหรับซอฟต์แวร์บน PC', 23);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'JVOP-V11001', 'Mounting frame', 'เฟรมติดตั้ง', 'IP65 mounting frame for the LCD operator on a cabinet wall or door', 'เฟรม IP65 สำหรับติดตั้ง LCD operator ที่ผนังหรือประตูตู้', 24);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (74, 'EZZ020800□', 'Mounting kit', 'ชุดติดตั้ง', 'Heatsink outside mounting kit (suffix per model)', 'ชุดติดตั้งฮีตซิงก์นอกตู้ (ตัวท้ายตามรุ่น)', 25);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'IP20-Box31', 'IP20 cover (optional)', 'ฝาครอบ IP20 (ออปชัน)', 'For current suppression reactor, kits R1KIT40003, R1KIT40005, R1KIT40007, R1KIT40010, R1KIT40014, R1KIT40017, R1KIT40020', 'สำหรับรีแอคเตอร์จำกัดกระแส ชุด R1KIT40003, R1KIT40005, R1KIT40007, R1KIT40010, R1KIT40014, R1KIT40017, R1KIT40020', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'IP20-Box32', 'IP20 cover (optional)', 'ฝาครอบ IP20 (ออปชัน)', 'For current suppression reactor, kits R1KIT40028, R1KIT40035, R1KIT40043', 'สำหรับรีแอคเตอร์จำกัดกระแส ชุด R1KIT40028, R1KIT40035, R1KIT40043', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'IP20-Box33', 'IP20 cover (optional)', 'ฝาครอบ IP20 (ออปชัน)', 'For current suppression reactor, kits R1KIT40053', 'สำหรับรีแอคเตอร์จำกัดกระแส ชุด R1KIT40053', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'IP20-Box35', 'IP20 cover (optional)', 'ฝาครอบ IP20 (ออปชัน)', 'For current suppression reactor, kits R1KIT40073, R1KIT40105', 'สำหรับรีแอคเตอร์จำกัดกระแส ชุด R1KIT40073, R1KIT40105', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'IP20-Box39', 'IP20 cover (optional)', 'ฝาครอบ IP20 (ออปชัน)', 'For current suppression reactor, kits R1KIT40150, R1KIT40210, R1KIT40300', 'สำหรับรีแอคเตอร์จำกัดกระแส ชุด R1KIT40150, R1KIT40210, R1KIT40300', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'AO-A3', 'I/O option', 'ออปชัน I/O', 'Analog output card, 2 channels, -10 to +10 VDC (resolution 1/2048)', 'การ์ดเอาต์พุตอนาล็อก 2 ช่อง -10 ถึง +10 VDC (ความละเอียด 1/2048)', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'DO-A3', 'I/O option', 'ออปชัน I/O', 'Digital output card: 6 photocoupler outputs (48 V, 50 mA or less), 2 relay contacts (250 VAC/30 VDC, 1 A max.)', 'การ์ดเอาต์พุตดิจิทัล: photocoupler 6 จุด (48 V, ไม่เกิน 50 mA), รีเลย์ 2 จุด (250 VAC/30 VDC, สูงสุด 1 A)', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'SI-C3', 'Communication option', 'ออปชันสื่อสาร', 'CC-Link', 'CC-Link', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'SI-N3', 'Communication option', 'ออปชันสื่อสาร', 'DeviceNet', 'DeviceNet', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'SI-ES3', 'Communication option', 'ออปชันสื่อสาร', 'EtherCAT', 'EtherCAT', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'SI-EN3', 'Communication option', 'ออปชันสื่อสาร', 'EtherNet/IP', 'EtherNet/IP', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'SI-EN3D', 'Communication option', 'ออปชันสื่อสาร', 'EtherNet/IP, dual port', 'EtherNet/IP แบบ 2 พอร์ต', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'SI-T3', 'Communication option', 'ออปชันสื่อสาร', 'MECHATROLINK-II', 'MECHATROLINK-II', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'SI-EM3', 'Communication option', 'ออปชันสื่อสาร', 'Modbus/TCP', 'Modbus/TCP', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'SI-EM3D', 'Communication option', 'ออปชันสื่อสาร', 'Modbus/TCP, dual port', 'Modbus/TCP แบบ 2 พอร์ต', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'SI-P3', 'Communication option', 'ออปชันสื่อสาร', 'PROFIBUS-DP', 'PROFIBUS-DP', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'PS-A10LB', 'Power supply', 'แหล่งจ่ายไฟ', '24 V power supply for control circuit and option cards when main circuit power is off', 'แหล่งจ่าย 24 V เลี้ยงวงจรควบคุมและการ์ดออปชันขณะตัดไฟวงจรหลัก', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'PS-A10HB', 'Power supply', 'แหล่งจ่ายไฟ', '24 V power supply for control circuit and option cards when main circuit power is off', 'แหล่งจ่าย 24 V เลี้ยงวงจรควบคุมและการ์ดออปชันขณะตัดไฟวงจรหลัก', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'JVOP-181', 'Copy unit', 'ชุดคัดลอกพารามิเตอร์', 'USB copy unit: parameter copy/backup and USB converter for PC tools', 'ชุดคัดลอก/สำรองพารามิเตอร์ และตัวแปลง USB สำหรับซอฟต์แวร์บน PC', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'JVOP-V11001', 'Mounting frame', 'เฟรมติดตั้ง', 'IP65 mounting frame for the LCD operator on a cabinet wall or door', 'เฟรม IP65 สำหรับติดตั้ง LCD operator ที่ผนังหรือประตูตู้', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'EZZ020800B', 'Mounting kit', 'ชุดติดตั้ง', 'Heatsink outside mounting kit, models 03P5 to 0007', 'ชุดติดตั้งฮีตซิงก์นอกตู้ รุ่น 03P5 ถึง 0007', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'EZZ020800C', 'Mounting kit', 'ชุดติดตั้ง', 'Heatsink outside mounting kit, models 0010 to 0014', 'ชุดติดตั้งฮีตซิงก์นอกตู้ รุ่น 0010 ถึง 0014', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'EZZ020800D', 'Mounting kit', 'ชุดติดตั้ง', 'Heatsink outside mounting kit, models 0017 to 0028', 'ชุดติดตั้งฮีตซิงก์นอกตู้ รุ่น 0017 ถึง 0028', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'DACT36126', 'IP20/NEMA1 kit', 'ชุด IP20/NEMA1', 'Models 0035 to 0043', 'รุ่น 0035 ถึง 0043', 23);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'DACT36186', 'IP20/NEMA1 kit', 'ชุด IP20/NEMA1', 'Models 0053 to 0073', 'รุ่น 0053 ถึง 0073', 24);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (75, 'DACT36662', 'IP20/NEMA1 kit', 'ชุด IP20/NEMA1', 'Models 0105 to 0150', 'รุ่น 0105 ถึง 0150', 25);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, 'VHV5-AM0', 'Mounting', 'อุปกรณ์ยึด', 'L-bracket adjustable angle mounting kit', 'ชุดขายึด L ปรับมุมได้', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, 'VHV5-AM1', 'Mounting', 'อุปกรณ์ยึด', 'Universal mounting block and heatsink kit', 'ชุดบล็อกยึดอเนกประสงค์และฮีตซิงก์', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, 'VHV5-AM2', 'Mounting', 'อุปกรณ์ยึด', 'APG pan and tilt camera mount', 'ขายึดกล้องปรับแพนและเอียง APG', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, 'VHV5-AF0', 'Front window', 'หน้าต่างด้านหน้า', 'Standard window (for Wide and Medium lens models)', 'หน้าต่างมาตรฐาน (รุ่นเลนส์ Wide และ Medium)', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, 'VHV5-AF1', 'Front window', 'หน้าต่างด้านหน้า', 'Lensed window (for Narrow and Long lens models)', 'หน้าต่างแบบมีเลนส์ (รุ่นเลนส์ Narrow และ Long)', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, 'VHV5-AF2', 'Front window', 'หน้าต่างด้านหน้า', 'Diffuser accessory', 'ตัวกระจายแสง', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, 'VHV5-AF3', 'Front window', 'หน้าต่างด้านหน้า', 'Polarizer accessory', 'ฟิลเตอร์โพลาไรซ์', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, 'VHV5-AF4', 'Front window', 'หน้าต่างด้านหน้า', 'Half polarizer accessory', 'ฟิลเตอร์โพลาไรซ์ครึ่งหน้า', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, 'FHV-VNB2 □M', 'Cable', 'สายเคเบิล', 'X-code to RJ45 Ethernet cable, high flex, straight; 2, 3, 5, 10, 20 m', 'สาย Ethernet X-code เป็น RJ45 ทนการดัดงอ หัวตรง; 2, 3, 5, 10, 20 m', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, 'FHV-VNLB2 □M', 'Cable', 'สายเคเบิล', 'X-code to RJ45 Ethernet cable, high flex, right-angle; 2, 3, 5, 10, 20 m', 'สาย Ethernet X-code เป็น RJ45 ทนการดัดงอ หัวงอฉาก; 2, 3, 5, 10, 20 m', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, 'V430-W8-□M', 'Cable', 'สายเคเบิล', 'M12 to flying leads, parallel I/O (power, DIO, RS-232); 3, 5, 10 m', 'สาย M12 ปลายเปลือย Parallel I/O (ไฟ, DIO, RS-232); 3, 5, 10 m', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, 'V430-W8LD-3M', 'Cable', 'สายเคเบิล', 'M12 to flying leads, parallel I/O, right angle back; 3 m', 'สาย M12 ปลายเปลือย Parallel I/O หัวงอฉากด้านหลัง; 3 m', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, 'V430-W8LU-3M', 'Cable', 'สายเคเบิล', 'M12 to flying leads, parallel I/O, right angle front; 3 m', 'สาย M12 ปลายเปลือย Parallel I/O หัวงอฉากด้านหน้า; 3 m', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, 'V430-WR-□M', 'Cable', 'สายเคเบิล', 'Reader M12 to RS-232 breakout cable; 1, 3 m', 'สายแยก M12 เป็น RS-232; 1, 3 m', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, '61-000184-01', 'Cable', 'สายเคเบิล', 'To external light, 5-pin M12 plug to 5-pin M12 socket; 1 m', 'สายต่อไฟภายนอก M12 5 ขา ปลั๊กเป็นซ็อกเก็ต; 1 m', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, 'V430-WPLC-2M', 'Cable', 'สายเคเบิล', 'Cable adapter for Omron PLC; 2 m', 'สายอะแดปเตอร์สำหรับ PLC Omron; 2 m', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, 'V430-WQ-□M', 'Cable', 'สายเคเบิล', 'Reader interconnect cable, M12 socket to M12 plug; 1, 3, 5 m', 'สายเชื่อมต่อเครื่องอ่าน M12 ซ็อกเก็ตเป็นปลั๊ก; 1, 3, 5 m', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, 'V430-WQR-□M', 'Cable', 'สายเคเบิล', 'Reader interconnect cable with RS-232 breakout; 3, 5 m', 'สายเชื่อมต่อเครื่องอ่าน พร้อมแยก RS-232; 3, 5 m', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, 'LIC-0801-009', 'License', 'ไลเซนส์', 'Verification license upgrade for VHV5-F readers (.LIC file)', 'ไลเซนส์อัปเกรดการตรวจสอบรหัส สำหรับ VHV5-F (ไฟล์ .LIC)', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, '98-000265-01', 'Calibration card', 'การ์ดสอบเทียบ', 'Kit, NIST-certified calibration card', 'ชุดการ์ดสอบเทียบ รับรอง NIST', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, '98-000265-02', 'Calibration card', 'การ์ดสอบเทียบ', 'Kit, standard calibration card', 'ชุดการ์ดสอบเทียบมาตรฐาน', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, '97-000012-01', 'Power supply', 'แหล่งจ่ายไฟ', 'Standard reader 24 V power supply (2.1 A), 1 m, US/Euro plug', 'แหล่งจ่ายไฟ 24 V (2.1 A) สาย 1 m ปลั๊ก US/Euro', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (76, '98-9000311-01', 'Power supply', 'แหล่งจ่ายไฟ', 'Single-port PoE injector, 30 W, IEEE 802.3at, 90–264 VAC (power cord not included)', 'PoE injector พอร์ตเดียว 30 W, IEEE 802.3at, 90–264 VAC (ไม่รวมสายไฟ)', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (77, 'FH-UMLIC-08', 'Software license', 'ไลเซนส์ซอฟต์แวร์', 'License for AI Defect Inspection (perpetual)', 'ไลเซนส์ AI Defect Inspection (ถาวร)', 0);
 
 COMMIT;

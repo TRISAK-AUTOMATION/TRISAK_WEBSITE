@@ -1,4 +1,5 @@
 import pool from "../config/db.js";
+import { loadSeriesComparison } from "../utils/seriesComparison.js";
 
 /**
  * Products guide (public): the main series, grouped by product type.
@@ -91,7 +92,7 @@ export async function getGuideSeries(req, res) {
     const series = rows[0];
     if (!series) return res.status(404).json({ error: "Series not found" });
 
-    const [{ rows: related }, { rows: successor }, { rows: models }] = await Promise.all([
+    const [{ rows: related }, { rows: successor }, { rows: models }, comparison] = await Promise.all([
       pool.query(
         `${ROOTS_CTE}
          SELECT ${CARD_COLUMNS}
@@ -130,10 +131,12 @@ export async function getGuideSeries(req, res) {
          ORDER BY p.sort_order, p.name`,
         [series.id]
       ),
+      loadSeriesComparison(series.id),
     ]);
     res.json({
       ...series,
       models,
+      comparison,
       related: related.map((s) => ({ ...s, key_specs: (s.key_specs || []).slice(0, 3) })),
       replaced_by: successor[0] || null,
     });

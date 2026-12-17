@@ -450,6 +450,1058 @@
       "model_code_pattern": "CIMR-V{region}{voltage}A{0001-0069}{enclosure}{environment}{revision}. Region: U = USA (manual SIEP C710606 18F), C = Europe (EU catalog). Voltage: B = 1-phase 200 V (BA0001-BA0018), 2 = 3-phase 200 V (2A0001-2A0069), 4 = 3-phase 400 V (4A0001-4A0038). Enclosure (manual): A IP00/Open-Chassis, B IP20/Open-Chassis, F IP20/NEMA Type 1, G NEMA 4X/IP66, J IP20/Finless, L IP00/Finless; EU catalog: B IP20 without top cover, C IP20 with top cover, F IP20 (NEMA 1), H IP66 (built-in filter), J IP20 (cold plate). EU catalog also lists specification B = 1000 Hz output frequency. Examples: CIMR-VU2A0001FAA, CIMR-VCBA0001BAA, CIMR-VC4A0007BAA.",
       "prefix_note": "model_prefixes left empty: common prefix would be 'CIMR-', which also matches other Yaskawa drives (A1000, J1000, GA500, etc.). 'CIMR-VA' (Asia region code) was not seen in the documents read.",
       "other_prefixes_used_in_system": "Option cards SI-xx3/V, operators JVOP-180/181/182, filters FS236xx, reactors ALR3/LR3, harmonic filters HFM-FB, dV/dt filters DB-400xx; not part of this series."
-    }
+    },
+    "review": [
+      {
+        "field": "comparison.models[].specs.in_nd / in_hd",
+        "text": "input currents",
+        "why": "Not in the catalog; taken from the technical manual power ratings tables.",
+        "source": "V1000 Technical Manual SIEP C710606 18F, Tables A.2-A.5 (p.343-347)"
+      },
+      {
+        "field": "comparison.models[].specs.hd_fc",
+        "text": "10 / 8",
+        "why": "Catalog footnote *5 gives 8 kHz for all HD currents; manual gives 10 kHz for 2A0001-2A0006 / BA0001-BA0006 and 8 kHz for the rest. Manual values used; single-phase models assumed to follow their shared column.",
+        "source": "V1000 catalog YEU_INV_V1000_EN v8 (06/2018) p.10 footnotes vs V1000 Technical Manual SIEP C710606 18F Table A.2 notes <7>/<8>"
+      },
+      {
+        "field": "comparison.models[].specs.nd_a",
+        "text": "CIMR-VCBA0003: 3.3; CIMR-VC2A0004: 3.5",
+        "why": "Manual prints \"3.5 (3.3)\" for the shared column; catalog gives 3.3 for BA0003 and 3.5 for 2A0004.",
+        "source": "V1000 catalog YEU_INV_V1000_EN v8 (06/2018) p.10; V1000 Technical Manual SIEP C710606 18F Table A.2"
+      },
+      {
+        "field": "comparison.models[CIMR-VCBA0018]",
+        "text": "ND values \"–\"",
+        "why": "BA0018 has a Heavy Duty rating only.",
+        "source": "V1000 Technical Manual SIEP C710606 18F Table A.2 note <2>"
+      },
+      {
+        "field": "comparison.models",
+        "text": "2A0008J, 2A0018J",
+        "why": "Finless dimension table lists 2A0008J and 2A0018J, which have no power rating; not added as models.",
+        "source": "V1000 catalog YEU_INV_V1000_EN v8 (06/2018), dimensions"
+      },
+      {
+        "field": "comparison.accessories[EUOP-V11001]",
+        "text": "JVOP-V11001 / EUOP-V11001",
+        "why": "Operator page says \"For cabinet door mounting use JVOP-V11001\"; mechanical options table lists EUOP-V11001 for the same frame. EUOP-V11001 used.",
+        "source": "V1000 catalog YEU_INV_V1000_EN v8 (06/2018), options pages"
+      },
+      {
+        "field": "comparison.accessories",
+        "text": "EMC filters",
+        "why": "Filter-to-drive mapping in the catalog table is merged across rows; only the voltage class is given in the description.",
+        "source": "V1000 catalog YEU_INV_V1000_EN v8 (06/2018), EMC filter tables"
+      },
+      {
+        "field": "comparison.models",
+        "text": "V1000 legacy",
+        "why": "Yaskawa America product page marks V1000 as legacy; check availability.",
+        "source": "yaskawa.com V1000 product page"
+      }
+    ],
+    "comparison_sources": [
+      {
+        "label": "V1000 catalog YEU_INV_V1000_EN v8 (06/2018)",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d2169"
+      },
+      {
+        "label": "V1000 Technical Manual SIEP C710606 18F",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC71060618&cmd=documents&openNewTab=true&documentName=SIEPC71060618.pdf"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Control methods",
+        "label_th": "วิธีควบคุม",
+        "value": "Open loop vector control (current vector), V/f control, PM open loop vector control (SPM and IPM motors)"
+      },
+      {
+        "label_en": "Output frequency range",
+        "label_th": "ช่วงความถี่เอาต์พุต",
+        "value": "0.01–400 Hz"
+      },
+      {
+        "label_en": "Max. output voltage",
+        "label_th": "แรงดันเอาต์พุตสูงสุด",
+        "value": "200 V class: three-phase 200–240 V; 400 V class: three-phase 380–480 V (proportional to input voltage)"
+      },
+      {
+        "label_en": "Rated input voltage",
+        "label_th": "แรงดันอินพุต",
+        "value": "Single-phase 200–240 V, three-phase 200–240 V or three-phase 380–480 V, +10%/-15%, 50/60 Hz ±5%"
+      },
+      {
+        "label_en": "Overload capacity",
+        "label_th": "ความสามารถรับโหลดเกิน",
+        "value": "ND: 120% for 60 s; HD: 150% for 60 s"
+      },
+      {
+        "label_en": "Carrier frequency",
+        "label_th": "ความถี่พาหะ",
+        "value": "User-adjustable 2–15 kHz; ND current at 2 kHz (Swing PWM), derating required at higher carrier frequency"
+      },
+      {
+        "label_en": "Starting torque",
+        "label_th": "แรงบิดขณะเริ่มหมุน",
+        "value": "200% / 0.5 Hz (open loop vector, HD, 3.7 kW or less); 50% / 6 Hz (PM open loop vector)"
+      },
+      {
+        "label_en": "Speed control range",
+        "label_th": "ช่วงควบคุมความเร็ว",
+        "value": "1:100 (open loop vector), 1:40 (V/f), 1:10 (PM open loop vector)"
+      },
+      {
+        "label_en": "Braking transistor",
+        "label_th": "ทรานซิสเตอร์เบรก",
+        "value": "Built-in (braking resistor optional, approx. 125% torque at 10% ED)"
+      },
+      {
+        "label_en": "Enclosure",
+        "label_th": "ระดับการป้องกัน",
+        "value": "B: IP20 open chassis; F: IP20/NEMA Type 1; J: IP20 finless (cold plate); H: IP66 with built-in filter"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "-10 to +50 °C (open chassis), -10 to +40 °C (NEMA Type 1); storage -20 to +60 °C"
+      },
+      {
+        "label_en": "Humidity",
+        "label_th": "ความชื้น",
+        "value": "95% RH or less (no condensation)"
+      },
+      {
+        "label_en": "Altitude",
+        "label_th": "ระดับความสูง",
+        "value": "1,000 m without derating (1% per 100 m above 1,000 m, max. 3,000 m)"
+      },
+      {
+        "label_en": "Vibration",
+        "label_th": "การสั่นสะเทือน",
+        "value": "10–20 Hz: 9.8 m/s²; 20–55 Hz: 5.9 m/s²"
+      },
+      {
+        "label_en": "Standards",
+        "label_th": "มาตรฐาน",
+        "value": "CE, UL, cUL, RoHS"
+      }
+    ],
+    "columns": [
+      {
+        "key": "supply",
+        "label_en": "Power supply",
+        "label_th": "แหล่งจ่ายไฟ",
+        "unit": "",
+        "tab": "Ratings",
+        "align": "left"
+      },
+      {
+        "key": "nd_kw",
+        "label_en": "Motor output, ND",
+        "label_th": "กำลังมอเตอร์ ND",
+        "unit": "kW",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "hd_kw",
+        "label_en": "Motor output, HD",
+        "label_th": "กำลังมอเตอร์ HD",
+        "unit": "kW",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "nd_a",
+        "label_en": "Rated output current, ND",
+        "label_th": "กระแสเอาต์พุต ND",
+        "unit": "A",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "Output current, ND (A)"
+      },
+      {
+        "key": "hd_a",
+        "label_en": "Rated output current, HD",
+        "label_th": "กระแสเอาต์พุต HD",
+        "unit": "A",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "Output current, HD (A)"
+      },
+      {
+        "key": "hd_fc",
+        "label_en": "Carrier freq. for HD current",
+        "label_th": "ความถี่พาหะของกระแส HD",
+        "unit": "kHz",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "HD carrier freq. (kHz)",
+        "short_label_th": "ความถี่พาหะ HD (kHz)"
+      },
+      {
+        "key": "nd_kva",
+        "label_en": "Rated output capacity, ND",
+        "label_th": "พิกัดกำลังเอาต์พุต ND",
+        "unit": "kVA",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "Output capacity, ND (kVA)",
+        "short_label_th": "กำลังเอาต์พุต ND (kVA)"
+      },
+      {
+        "key": "hd_kva",
+        "label_en": "Rated output capacity, HD",
+        "label_th": "พิกัดกำลังเอาต์พุต HD",
+        "unit": "kVA",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "Output capacity, HD (kVA)",
+        "short_label_th": "กำลังเอาต์พุต HD (kVA)"
+      },
+      {
+        "key": "in_nd",
+        "label_en": "Input current, ND",
+        "label_th": "กระแสอินพุต ND",
+        "unit": "A",
+        "tab": "Input & weight",
+        "align": "right"
+      },
+      {
+        "key": "in_hd",
+        "label_en": "Input current, HD",
+        "label_th": "กระแสอินพุต HD",
+        "unit": "A",
+        "tab": "Input & weight",
+        "align": "right"
+      },
+      {
+        "key": "wB",
+        "label_en": "Weight, IP20 open chassis (B)",
+        "label_th": "น้ำหนัก IP20 แบบเปิด (B)",
+        "unit": "kg",
+        "tab": "Input & weight",
+        "align": "right",
+        "short_label_en": "Weight, IP20 B (kg)",
+        "short_label_th": "น้ำหนัก รุ่น B (kg)"
+      },
+      {
+        "key": "wF",
+        "label_en": "Weight, IP20/NEMA Type 1 (F)",
+        "label_th": "น้ำหนัก IP20/NEMA 1 (F)",
+        "unit": "kg",
+        "tab": "Input & weight",
+        "align": "right",
+        "short_label_en": "Weight, NEMA 1 F (kg)",
+        "short_label_th": "น้ำหนัก รุ่น F (kg)"
+      },
+      {
+        "key": "wJ",
+        "label_en": "Weight, finless (J)",
+        "label_th": "น้ำหนัก รุ่นไม่มีครีบ (J)",
+        "unit": "kg",
+        "tab": "Input & weight",
+        "align": "right",
+        "short_label_th": "น้ำหนัก รุ่น J (kg)"
+      },
+      {
+        "key": "wH",
+        "label_en": "Weight, IP66 (H)",
+        "label_th": "น้ำหนัก IP66 (H)",
+        "unit": "kg",
+        "tab": "Input & weight",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "CIMR-VCBA0001",
+        "specs": {
+          "supply": "Single-phase 200 V",
+          "nd_kw": "0.18",
+          "hd_kw": "0.1",
+          "nd_a": "1.2",
+          "hd_a": "0.8",
+          "hd_fc": "10",
+          "nd_kva": "0.5",
+          "hd_kva": "0.3",
+          "in_nd": "2.0",
+          "in_hd": "1.4",
+          "wB": "0.6",
+          "wF": "0.8",
+          "wJ": "0.6",
+          "wH": "4.9"
+        }
+      },
+      {
+        "model_code": "CIMR-VCBA0002",
+        "specs": {
+          "supply": "Single-phase 200 V",
+          "nd_kw": "0.37",
+          "hd_kw": "0.18",
+          "nd_a": "1.9",
+          "hd_a": "1.6",
+          "hd_fc": "10",
+          "nd_kva": "0.7",
+          "hd_kva": "0.6",
+          "in_nd": "3.6",
+          "in_hd": "2.8",
+          "wB": "0.6",
+          "wF": "0.8",
+          "wJ": "0.6",
+          "wH": "4.9"
+        }
+      },
+      {
+        "model_code": "CIMR-VCBA0003",
+        "specs": {
+          "supply": "Single-phase 200 V",
+          "nd_kw": "0.75",
+          "hd_kw": "0.55",
+          "nd_a": "3.3",
+          "hd_a": "3.0",
+          "hd_fc": "10",
+          "nd_kva": "1.3",
+          "hd_kva": "1.1",
+          "in_nd": "7.3",
+          "in_hd": "5.5",
+          "wB": "1.0",
+          "wF": "1.2",
+          "wJ": "0.8",
+          "wH": "5.1"
+        }
+      },
+      {
+        "model_code": "CIMR-VCBA0006",
+        "specs": {
+          "supply": "Single-phase 200 V",
+          "nd_kw": "1.1",
+          "hd_kw": "0.75",
+          "nd_a": "6.0",
+          "hd_a": "5.0",
+          "hd_fc": "10",
+          "nd_kva": "2.3",
+          "hd_kva": "1.9",
+          "in_nd": "13.8",
+          "in_hd": "11.0",
+          "wB": "1.7",
+          "wF": "1.9",
+          "wJ": "1.1",
+          "wH": "5.7"
+        }
+      },
+      {
+        "model_code": "CIMR-VCBA0010",
+        "specs": {
+          "supply": "Single-phase 200 V",
+          "nd_kw": "2.2",
+          "hd_kw": "1.5",
+          "nd_a": "9.6",
+          "hd_a": "8.0",
+          "hd_fc": "8",
+          "nd_kva": "3.7",
+          "hd_kva": "3.0",
+          "in_nd": "20.2",
+          "in_hd": "14.1",
+          "wB": "1.8",
+          "wF": "2.0",
+          "wJ": "1.1",
+          "wH": "5.8"
+        }
+      },
+      {
+        "model_code": "CIMR-VCBA0012",
+        "specs": {
+          "supply": "Single-phase 200 V",
+          "nd_kw": "3.0",
+          "hd_kw": "2.2",
+          "nd_a": "12.0",
+          "hd_a": "11.0",
+          "hd_fc": "8",
+          "nd_kva": "4.6",
+          "hd_kva": "4.2",
+          "in_nd": "24.0",
+          "in_hd": "20.6",
+          "wB": "2.4",
+          "wF": "2.6",
+          "wJ": "1.4",
+          "wH": "6.1"
+        }
+      },
+      {
+        "model_code": "CIMR-VCBA0018",
+        "specs": {
+          "supply": "Single-phase 200 V",
+          "nd_kw": "–",
+          "hd_kw": "4.0",
+          "nd_a": "–",
+          "hd_a": "17.5",
+          "hd_fc": "8",
+          "nd_kva": "–",
+          "hd_kva": "6.7",
+          "in_nd": "–",
+          "in_hd": "35.0",
+          "wB": "3.0",
+          "wF": "3.3",
+          "wJ": "–",
+          "wH": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-VC2A0001",
+        "specs": {
+          "supply": "Three-phase 200 V",
+          "nd_kw": "0.18",
+          "hd_kw": "0.1",
+          "nd_a": "1.2",
+          "hd_a": "0.8",
+          "hd_fc": "10",
+          "nd_kva": "0.5",
+          "hd_kva": "0.3",
+          "in_nd": "1.1",
+          "in_hd": "0.7",
+          "wB": "0.6",
+          "wF": "0.8",
+          "wJ": "0.6",
+          "wH": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-VC2A0002",
+        "specs": {
+          "supply": "Three-phase 200 V",
+          "nd_kw": "0.37",
+          "hd_kw": "0.2",
+          "nd_a": "1.9",
+          "hd_a": "1.6",
+          "hd_fc": "10",
+          "nd_kva": "0.7",
+          "hd_kva": "0.6",
+          "in_nd": "1.9",
+          "in_hd": "1.5",
+          "wB": "0.6",
+          "wF": "0.8",
+          "wJ": "0.6",
+          "wH": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-VC2A0004",
+        "specs": {
+          "supply": "Three-phase 200 V",
+          "nd_kw": "0.75",
+          "hd_kw": "0.4",
+          "nd_a": "3.5",
+          "hd_a": "3.0",
+          "hd_fc": "10",
+          "nd_kva": "1.3",
+          "hd_kva": "1.1",
+          "in_nd": "3.9",
+          "in_hd": "2.9",
+          "wB": "1.0",
+          "wF": "1.1",
+          "wJ": "0.7",
+          "wH": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-VC2A0006",
+        "specs": {
+          "supply": "Three-phase 200 V",
+          "nd_kw": "1.1",
+          "hd_kw": "0.75",
+          "nd_a": "6.0",
+          "hd_a": "5.0",
+          "hd_fc": "10",
+          "nd_kva": "2.3",
+          "hd_kva": "1.9",
+          "in_nd": "7.3",
+          "in_hd": "5.8",
+          "wB": "1.1",
+          "wF": "1.3",
+          "wJ": "0.7",
+          "wH": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-VC2A0010",
+        "specs": {
+          "supply": "Three-phase 200 V",
+          "nd_kw": "2.2",
+          "hd_kw": "1.5",
+          "nd_a": "9.6",
+          "hd_a": "8.0",
+          "hd_fc": "8",
+          "nd_kva": "3.7",
+          "hd_kva": "3.0",
+          "in_nd": "10.8",
+          "in_hd": "7.5",
+          "wB": "1.7",
+          "wF": "1.9",
+          "wJ": "1.0",
+          "wH": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-VC2A0012",
+        "specs": {
+          "supply": "Three-phase 200 V",
+          "nd_kw": "3.0",
+          "hd_kw": "2.2",
+          "nd_a": "12.0",
+          "hd_a": "11.0",
+          "hd_fc": "8",
+          "nd_kva": "4.6",
+          "hd_kva": "4.2",
+          "in_nd": "13.9",
+          "in_hd": "11.0",
+          "wB": "1.7",
+          "wF": "1.9",
+          "wJ": "1.0",
+          "wH": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-VC2A0020",
+        "specs": {
+          "supply": "Three-phase 200 V",
+          "nd_kw": "5.5",
+          "hd_kw": "4.0",
+          "nd_a": "19.6",
+          "hd_a": "17.5",
+          "hd_fc": "8",
+          "nd_kva": "7.5",
+          "hd_kva": "6.7",
+          "in_nd": "24.0",
+          "in_hd": "18.9",
+          "wB": "2.4",
+          "wF": "2.6",
+          "wJ": "1.3",
+          "wH": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-VC2A0030",
+        "specs": {
+          "supply": "Three-phase 200 V",
+          "nd_kw": "7.5",
+          "hd_kw": "5.5",
+          "nd_a": "30.0",
+          "hd_a": "25.0",
+          "hd_fc": "8",
+          "nd_kva": "11.4",
+          "hd_kva": "9.5",
+          "in_nd": "37.0",
+          "in_hd": "24.0",
+          "wB": "–",
+          "wF": "3.8",
+          "wJ": "3.2",
+          "wH": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-VC2A0040",
+        "specs": {
+          "supply": "Three-phase 200 V",
+          "nd_kw": "11.0",
+          "hd_kw": "7.5",
+          "nd_a": "40.0",
+          "hd_a": "33.0",
+          "hd_fc": "8",
+          "nd_kva": "15.2",
+          "hd_kva": "12.6",
+          "in_nd": "52.0",
+          "in_hd": "37.0",
+          "wB": "–",
+          "wF": "3.8",
+          "wJ": "3.2",
+          "wH": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-VC2A0056",
+        "specs": {
+          "supply": "Three-phase 200 V",
+          "nd_kw": "15.0",
+          "hd_kw": "11.0",
+          "nd_a": "56.0",
+          "hd_a": "47.0",
+          "hd_fc": "8",
+          "nd_kva": "21.3",
+          "hd_kva": "17.9",
+          "in_nd": "68.0",
+          "in_hd": "52.0",
+          "wB": "–",
+          "wF": "5.5",
+          "wJ": "4.6",
+          "wH": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-VC2A0069",
+        "specs": {
+          "supply": "Three-phase 200 V",
+          "nd_kw": "18.5",
+          "hd_kw": "15.0",
+          "nd_a": "69.0",
+          "hd_a": "60.0",
+          "hd_fc": "8",
+          "nd_kva": "26.3",
+          "hd_kva": "22.9",
+          "in_nd": "80.0",
+          "in_hd": "68.0",
+          "wB": "–",
+          "wF": "9.2",
+          "wJ": "7.0",
+          "wH": "–"
+        }
+      },
+      {
+        "model_code": "CIMR-VC4A0001",
+        "specs": {
+          "supply": "Three-phase 400 V",
+          "nd_kw": "0.37",
+          "hd_kw": "0.37",
+          "nd_a": "1.2",
+          "hd_a": "1.2",
+          "hd_fc": "8",
+          "nd_kva": "0.9",
+          "hd_kva": "0.9",
+          "in_nd": "1.2",
+          "in_hd": "1.2",
+          "wB": "1.0",
+          "wF": "1.2",
+          "wJ": "0.9",
+          "wH": "5.2"
+        }
+      },
+      {
+        "model_code": "CIMR-VC4A0002",
+        "specs": {
+          "supply": "Three-phase 400 V",
+          "nd_kw": "0.75",
+          "hd_kw": "0.55",
+          "nd_a": "2.1",
+          "hd_a": "1.8",
+          "hd_fc": "8",
+          "nd_kva": "1.6",
+          "hd_kva": "1.4",
+          "in_nd": "2.1",
+          "in_hd": "1.8",
+          "wB": "1.2",
+          "wF": "1.4",
+          "wJ": "0.9",
+          "wH": "5.2"
+        }
+      },
+      {
+        "model_code": "CIMR-VC4A0004",
+        "specs": {
+          "supply": "Three-phase 400 V",
+          "nd_kw": "1.5",
+          "hd_kw": "1.1",
+          "nd_a": "4.1",
+          "hd_a": "3.4",
+          "hd_fc": "8",
+          "nd_kva": "3.1",
+          "hd_kva": "2.6",
+          "in_nd": "4.3",
+          "in_hd": "3.2",
+          "wB": "1.7",
+          "wF": "1.9",
+          "wJ": "1.0",
+          "wH": "5.3"
+        }
+      },
+      {
+        "model_code": "CIMR-VC4A0005",
+        "specs": {
+          "supply": "Three-phase 400 V",
+          "nd_kw": "2.2",
+          "hd_kw": "1.5",
+          "nd_a": "5.4",
+          "hd_a": "4.8",
+          "hd_fc": "8",
+          "nd_kva": "4.1",
+          "hd_kva": "3.7",
+          "in_nd": "5.9",
+          "in_hd": "4.4",
+          "wB": "1.7",
+          "wF": "1.9",
+          "wJ": "1.0",
+          "wH": "5.3"
+        }
+      },
+      {
+        "model_code": "CIMR-VC4A0007",
+        "specs": {
+          "supply": "Three-phase 400 V",
+          "nd_kw": "3.0",
+          "hd_kw": "2.2",
+          "nd_a": "6.9",
+          "hd_a": "5.5",
+          "hd_fc": "8",
+          "nd_kva": "5.3",
+          "hd_kva": "4.2",
+          "in_nd": "8.1",
+          "in_hd": "6.0",
+          "wB": "1.7",
+          "wF": "1.9",
+          "wJ": "1.1",
+          "wH": "5.7"
+        }
+      },
+      {
+        "model_code": "CIMR-VC4A0009",
+        "specs": {
+          "supply": "Three-phase 400 V",
+          "nd_kw": "4.0",
+          "hd_kw": "3.0",
+          "nd_a": "8.8",
+          "hd_a": "7.2",
+          "hd_fc": "8",
+          "nd_kva": "6.7",
+          "hd_kva": "5.5",
+          "in_nd": "9.4",
+          "in_hd": "8.2",
+          "wB": "1.7",
+          "wF": "1.9",
+          "wJ": "1.1",
+          "wH": "5.7"
+        }
+      },
+      {
+        "model_code": "CIMR-VC4A0011",
+        "specs": {
+          "supply": "Three-phase 400 V",
+          "nd_kw": "5.5",
+          "hd_kw": "4.0",
+          "nd_a": "11.1",
+          "hd_a": "9.2",
+          "hd_fc": "8",
+          "nd_kva": "8.5",
+          "hd_kva": "7.0",
+          "in_nd": "14.0",
+          "in_hd": "10.4",
+          "wB": "2.4",
+          "wF": "2.6",
+          "wJ": "1.3",
+          "wH": "6.0"
+        }
+      },
+      {
+        "model_code": "CIMR-VC4A0018",
+        "specs": {
+          "supply": "Three-phase 400 V",
+          "nd_kw": "7.5",
+          "hd_kw": "5.5",
+          "nd_a": "17.5",
+          "hd_a": "14.8",
+          "hd_fc": "8",
+          "nd_kva": "13.3",
+          "hd_kva": "11.3",
+          "in_nd": "20.0",
+          "in_hd": "15.0",
+          "wB": "–",
+          "wF": "3.8",
+          "wJ": "3.1",
+          "wH": "19.8"
+        }
+      },
+      {
+        "model_code": "CIMR-VC4A0023",
+        "specs": {
+          "supply": "Three-phase 400 V",
+          "nd_kw": "11.0",
+          "hd_kw": "7.5",
+          "nd_a": "23.0",
+          "hd_a": "18.0",
+          "hd_fc": "8",
+          "nd_kva": "17.5",
+          "hd_kva": "13.7",
+          "in_nd": "24.0",
+          "in_hd": "20.0",
+          "wB": "–",
+          "wF": "3.8",
+          "wJ": "3.2",
+          "wH": "19.9"
+        }
+      },
+      {
+        "model_code": "CIMR-VC4A0031",
+        "specs": {
+          "supply": "Three-phase 400 V",
+          "nd_kw": "15.0",
+          "hd_kw": "11.0",
+          "nd_a": "31.0",
+          "hd_a": "24.0",
+          "hd_fc": "8",
+          "nd_kva": "23.6",
+          "hd_kva": "18.3",
+          "in_nd": "38.0",
+          "in_hd": "29.0",
+          "wB": "–",
+          "wF": "5.2",
+          "wJ": "4.3",
+          "wH": "21.0"
+        }
+      },
+      {
+        "model_code": "CIMR-VC4A0038",
+        "specs": {
+          "supply": "Three-phase 400 V",
+          "nd_kw": "18.5",
+          "hd_kw": "15.0",
+          "nd_a": "38.0",
+          "hd_a": "31.0",
+          "hd_fc": "8",
+          "nd_kva": "29.0",
+          "hd_kva": "23.6",
+          "in_nd": "44.0",
+          "in_hd": "39.0",
+          "wB": "–",
+          "wF": "5.5",
+          "wJ": "4.6",
+          "wH": "21.3"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "JVOP-180",
+        "category_en": "Operator",
+        "category_th": "ชุดควบคุม",
+        "description_en": "LCD operator, full text, 13 languages, parameter copy",
+        "description_th": "ชุดควบคุมจอ LCD แสดงข้อความ 13 ภาษา คัดลอกพารามิเตอร์ได้"
+      },
+      {
+        "model_code": "JVOP-182",
+        "category_en": "Operator",
+        "category_th": "ชุดควบคุม",
+        "description_en": "LED operator, 5 digits, parameter copy",
+        "description_th": "ชุดควบคุม LED 5 หลัก คัดลอกพารามิเตอร์ได้"
+      },
+      {
+        "model_code": "JVOP-181",
+        "category_en": "Copy unit",
+        "category_th": "ชุดคัดลอกพารามิเตอร์",
+        "description_en": "USB copy unit / USB converter for PC connection",
+        "description_th": "ชุดคัดลอกพารามิเตอร์ และตัวแปลง USB สำหรับต่อ PC"
+      },
+      {
+        "model_code": "EUOP-V11001",
+        "category_en": "Mounting kit",
+        "category_th": "ชุดติดตั้ง",
+        "description_en": "IP65 frame for mounting JVOP-180/182 on panel door or wall",
+        "description_th": "กรอบ IP65 สำหรับติด JVOP-180/182 ที่ประตูตู้หรือผนัง"
+      },
+      {
+        "model_code": "EZZ020568",
+        "category_en": "Mounting kit",
+        "category_th": "ชุดติดตั้ง",
+        "description_en": "Heatsink external mounting kit (side-by-side possible)",
+        "description_th": "ชุดติดตั้งให้ฮีตซิงก์อยู่นอกตู้ (ติดตั้งชิดกันได้)"
+      },
+      {
+        "model_code": "EZZ08122",
+        "category_en": "Mounting kit",
+        "category_th": "ชุดติดตั้ง",
+        "description_en": "DIN rail mounting kit",
+        "description_th": "ชุดติดตั้งบนราง DIN"
+      },
+      {
+        "model_code": "SI-S3/V",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "CANopen option card",
+        "description_th": "การ์ดสื่อสาร CANopen"
+      },
+      {
+        "model_code": "SI-N3/V",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "DeviceNet option card",
+        "description_th": "การ์ดสื่อสาร DeviceNet"
+      },
+      {
+        "model_code": "SI-P3/V",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "PROFIBUS-DP option card",
+        "description_th": "การ์ดสื่อสาร PROFIBUS-DP"
+      },
+      {
+        "model_code": "SI-C3/V",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "CC-Link option card",
+        "description_th": "การ์ดสื่อสาร CC-Link"
+      },
+      {
+        "model_code": "SI-T3/V",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "MECHATROLINK-II option card",
+        "description_th": "การ์ดสื่อสาร MECHATROLINK-II"
+      },
+      {
+        "model_code": "SI-ET3/V",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "MECHATROLINK-III option card",
+        "description_th": "การ์ดสื่อสาร MECHATROLINK-III"
+      },
+      {
+        "model_code": "SI-EN3/V",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "EtherNet/IP option card",
+        "description_th": "การ์ดสื่อสาร EtherNet/IP"
+      },
+      {
+        "model_code": "SI-EN3D/V",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "Dual-port EtherNet/IP option card",
+        "description_th": "การ์ดสื่อสาร Dual-port EtherNet/IP"
+      },
+      {
+        "model_code": "SI-EM3/V",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "Modbus TCP/IP option card",
+        "description_th": "การ์ดสื่อสาร Modbus TCP/IP"
+      },
+      {
+        "model_code": "SI-EP3/V",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "PROFINET option card",
+        "description_th": "การ์ดสื่อสาร PROFINET"
+      },
+      {
+        "model_code": "SI-ES3/V",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "EtherCAT option card",
+        "description_th": "การ์ดสื่อสาร EtherCAT"
+      },
+      {
+        "model_code": "SI-EL3/V",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "POWERLINK option card",
+        "description_th": "การ์ดสื่อสาร POWERLINK"
+      },
+      {
+        "model_code": "FS23638-10-07",
+        "category_en": "EMC filter",
+        "category_th": "EMC ฟิลเตอร์",
+        "description_en": "EMC line filter (IP00) for 1-phase 200 V models",
+        "description_th": "EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 1-phase 200 V"
+      },
+      {
+        "model_code": "FS23638-20-07",
+        "category_en": "EMC filter",
+        "category_th": "EMC ฟิลเตอร์",
+        "description_en": "EMC line filter (IP00) for 1-phase 200 V models",
+        "description_th": "EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 1-phase 200 V"
+      },
+      {
+        "model_code": "FS23638-30-07",
+        "category_en": "EMC filter",
+        "category_th": "EMC ฟิลเตอร์",
+        "description_en": "EMC line filter (IP00) for 1-phase 200 V models",
+        "description_th": "EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 1-phase 200 V"
+      },
+      {
+        "model_code": "FS23638-40-07",
+        "category_en": "EMC filter",
+        "category_th": "EMC ฟิลเตอร์",
+        "description_en": "EMC line filter (IP00) for 1-phase 200 V models",
+        "description_th": "EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 1-phase 200 V"
+      },
+      {
+        "model_code": "FS23637-8-07",
+        "category_en": "EMC filter",
+        "category_th": "EMC ฟิลเตอร์",
+        "description_en": "EMC line filter (IP00) for 3-phase 200 V models",
+        "description_th": "EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 3-phase 200 V"
+      },
+      {
+        "model_code": "FS23637-14-07",
+        "category_en": "EMC filter",
+        "category_th": "EMC ฟิลเตอร์",
+        "description_en": "EMC line filter (IP00) for 3-phase 200 V models",
+        "description_th": "EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 3-phase 200 V"
+      },
+      {
+        "model_code": "FS23637-24-07",
+        "category_en": "EMC filter",
+        "category_th": "EMC ฟิลเตอร์",
+        "description_en": "EMC line filter (IP00) for 3-phase 200 V models",
+        "description_th": "EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 3-phase 200 V"
+      },
+      {
+        "model_code": "FS23637-52-07",
+        "category_en": "EMC filter",
+        "category_th": "EMC ฟิลเตอร์",
+        "description_en": "EMC line filter (IP00) for 3-phase 200 V models",
+        "description_th": "EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 3-phase 200 V"
+      },
+      {
+        "model_code": "FS23637-68-07",
+        "category_en": "EMC filter",
+        "category_th": "EMC ฟิลเตอร์",
+        "description_en": "EMC line filter (IP00) for 3-phase 200 V models",
+        "description_th": "EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 3-phase 200 V"
+      },
+      {
+        "model_code": "FS23637-80-07",
+        "category_en": "EMC filter",
+        "category_th": "EMC ฟิลเตอร์",
+        "description_en": "EMC line filter (IP00) for 3-phase 200 V models",
+        "description_th": "EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 3-phase 200 V"
+      },
+      {
+        "model_code": "FS23639-5-07",
+        "category_en": "EMC filter",
+        "category_th": "EMC ฟิลเตอร์",
+        "description_en": "EMC line filter (IP00) for 400 V models",
+        "description_th": "EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 400 V"
+      },
+      {
+        "model_code": "FS23639-10-07",
+        "category_en": "EMC filter",
+        "category_th": "EMC ฟิลเตอร์",
+        "description_en": "EMC line filter (IP00) for 400 V models",
+        "description_th": "EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 400 V"
+      },
+      {
+        "model_code": "FS23639-15-07",
+        "category_en": "EMC filter",
+        "category_th": "EMC ฟิลเตอร์",
+        "description_en": "EMC line filter (IP00) for 400 V models",
+        "description_th": "EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 400 V"
+      },
+      {
+        "model_code": "FS23639-30-07",
+        "category_en": "EMC filter",
+        "category_th": "EMC ฟิลเตอร์",
+        "description_en": "EMC line filter (IP00) for 400 V models",
+        "description_th": "EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 400 V"
+      },
+      {
+        "model_code": "FS23639-50-07",
+        "category_en": "EMC filter",
+        "category_th": "EMC ฟิลเตอร์",
+        "description_en": "EMC line filter (IP00) for 400 V models",
+        "description_th": "EMC ฟิลเตอร์ (IP00) สำหรับรุ่น 400 V"
+      }
+    ]
   }
 }

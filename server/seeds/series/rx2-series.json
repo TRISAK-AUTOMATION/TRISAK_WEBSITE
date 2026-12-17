@@ -317,6 +317,1286 @@
   ],
   "is_new": false,
   "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Output frequency range",
+        "label_th": "ช่วงความถี่เอาต์พุต",
+        "value": "0.00–590.00 Hz"
+      },
+      {
+        "label_en": "Overload current rating",
+        "label_th": "พิกัดกระแสโหลดเกิน",
+        "value": "ND: 150% 60 s / 200% 3 s; LD: 120% 60 s / 150% 3 s; VLD: 110% 60 s / 120% 3 s"
+      },
+      {
+        "label_en": "Control power supply",
+        "label_th": "ไฟเลี้ยงวงจรควบคุม",
+        "value": "Single-phase, same voltage range as main circuit"
+      },
+      {
+        "label_en": "Accel/decel time",
+        "label_th": "เวลาเร่ง/ลดความเร็ว",
+        "value": "0.00 to 3,600.00 s (linear, S, U, reverse U, EL-S)"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "ND: -10 to 50 °C; LD: -10 to 45 °C; VLD: -10 to 40 °C; storage: -20 to 65 °C"
+      },
+      {
+        "label_en": "Humidity",
+        "label_th": "ความชื้น",
+        "value": "20–90% RH (no condensation)"
+      },
+      {
+        "label_en": "Use location",
+        "label_th": "สถานที่ใช้งาน",
+        "value": "1,000 m altitude or lower (no corrosive gas, oil mist or dust)"
+      },
+      {
+        "label_en": "Smoothing capacitor life",
+        "label_th": "อายุตัวเก็บประจุ",
+        "value": "10 years"
+      }
+    ],
+    "columns": [
+      {
+        "key": "supply",
+        "label_en": "Main circuit power supply",
+        "label_th": "แหล่งจ่ายไฟวงจรหลัก",
+        "unit": "",
+        "tab": "Ratings",
+        "align": "left"
+      },
+      {
+        "key": "kw_nd",
+        "label_en": "Motor capacity, ND",
+        "label_th": "ขนาดมอเตอร์ ND",
+        "unit": "kW",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "kw_ld",
+        "label_en": "Motor capacity, LD",
+        "label_th": "ขนาดมอเตอร์ LD",
+        "unit": "kW",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "kw_vld",
+        "label_en": "Motor capacity, VLD",
+        "label_th": "ขนาดมอเตอร์ VLD",
+        "unit": "kW",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "out_nd",
+        "label_en": "Rated output current, ND",
+        "label_th": "กระแสเอาต์พุตพิกัด ND",
+        "unit": "A",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "Output current ND (A)",
+        "short_label_th": "กระแสเอาต์พุต ND (A)"
+      },
+      {
+        "key": "out_ld",
+        "label_en": "Rated output current, LD",
+        "label_th": "กระแสเอาต์พุตพิกัด LD",
+        "unit": "A",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "Output current LD (A)",
+        "short_label_th": "กระแสเอาต์พุต LD (A)"
+      },
+      {
+        "key": "out_vld",
+        "label_en": "Rated output current, VLD",
+        "label_th": "กระแสเอาต์พุตพิกัด VLD",
+        "unit": "A",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "Output current VLD (A)",
+        "short_label_th": "กระแสเอาต์พุต VLD (A)"
+      },
+      {
+        "key": "ip",
+        "label_en": "Protection class",
+        "label_th": "ระดับการป้องกัน",
+        "unit": "",
+        "tab": "Ratings",
+        "align": "left"
+      },
+      {
+        "key": "in_nd",
+        "label_en": "Rated input current, ND",
+        "label_th": "กระแสอินพุตพิกัด ND",
+        "unit": "A",
+        "tab": "Power supply",
+        "align": "right",
+        "short_label_en": "Input current ND (A)",
+        "short_label_th": "กระแสอินพุต ND (A)"
+      },
+      {
+        "key": "in_ld",
+        "label_en": "Rated input current, LD",
+        "label_th": "กระแสอินพุตพิกัด LD",
+        "unit": "A",
+        "tab": "Power supply",
+        "align": "right",
+        "short_label_en": "Input current LD (A)",
+        "short_label_th": "กระแสอินพุต LD (A)"
+      },
+      {
+        "key": "in_vld",
+        "label_en": "Rated input current, VLD",
+        "label_th": "กระแสอินพุตพิกัด VLD",
+        "unit": "A",
+        "tab": "Power supply",
+        "align": "right",
+        "short_label_en": "Input current VLD (A)",
+        "short_label_th": "กระแสอินพุต VLD (A)"
+      },
+      {
+        "key": "cap_nd",
+        "label_en": "Power supply equipment capacity, ND",
+        "label_th": "ขนาดแหล่งจ่ายไฟ ND",
+        "unit": "kVA",
+        "tab": "Power supply",
+        "align": "right",
+        "short_label_en": "Supply capacity ND (kVA)",
+        "short_label_th": "ขนาดแหล่งจ่าย ND (kVA)"
+      },
+      {
+        "key": "cap_ld",
+        "label_en": "Power supply equipment capacity, LD",
+        "label_th": "ขนาดแหล่งจ่ายไฟ LD",
+        "unit": "kVA",
+        "tab": "Power supply",
+        "align": "right",
+        "short_label_en": "Supply capacity LD (kVA)",
+        "short_label_th": "ขนาดแหล่งจ่าย LD (kVA)"
+      },
+      {
+        "key": "cap_vld",
+        "label_en": "Power supply equipment capacity, VLD",
+        "label_th": "ขนาดแหล่งจ่ายไฟ VLD",
+        "unit": "kVA",
+        "tab": "Power supply",
+        "align": "right",
+        "short_label_en": "Supply capacity VLD (kVA)",
+        "short_label_th": "ขนาดแหล่งจ่าย VLD (kVA)"
+      },
+      {
+        "key": "braking",
+        "label_en": "Regenerative braking",
+        "label_th": "การเบรกแบบรีเจนเนอเรทีฟ",
+        "unit": "",
+        "tab": "Mechanical",
+        "align": "left"
+      },
+      {
+        "key": "rmin",
+        "label_en": "Min. connectable resistance",
+        "label_th": "ค่าความต้านทานต่ำสุดที่ต่อได้",
+        "unit": "Ω",
+        "tab": "Mechanical",
+        "align": "right",
+        "short_label_en": "Min. resistance (Ω)",
+        "short_label_th": "ความต้านทานต่ำสุด (Ω)"
+      },
+      {
+        "key": "h",
+        "label_en": "Height",
+        "label_th": "ความสูง",
+        "unit": "mm",
+        "tab": "Mechanical",
+        "align": "right"
+      },
+      {
+        "key": "wd",
+        "label_en": "Width",
+        "label_th": "ความกว้าง",
+        "unit": "mm",
+        "tab": "Mechanical",
+        "align": "right"
+      },
+      {
+        "key": "d",
+        "label_en": "Depth",
+        "label_th": "ความลึก",
+        "unit": "mm",
+        "tab": "Mechanical",
+        "align": "right"
+      },
+      {
+        "key": "mass",
+        "label_en": "Approximate mass",
+        "label_th": "น้ำหนักโดยประมาณ",
+        "unit": "kg",
+        "tab": "Mechanical",
+        "align": "right"
+      },
+      {
+        "key": "vib",
+        "label_en": "Vibration, 10–55 Hz",
+        "label_th": "การสั่นสะเทือน 10–55 Hz",
+        "unit": "m/s²",
+        "tab": "Mechanical",
+        "align": "right",
+        "short_label_en": "",
+        "short_label_th": "สั่นสะเทือน 10–55 Hz (m/s²)"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "3G3RX2-A2004",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_nd": "0.4",
+          "kw_ld": "0.75",
+          "kw_vld": "0.75",
+          "out_nd": "3.2",
+          "out_ld": "3.7",
+          "out_vld": "4.4",
+          "ip": "IP20",
+          "in_nd": "3.8",
+          "in_ld": "4.4",
+          "in_vld": "5.2",
+          "cap_nd": "1.5",
+          "cap_ld": "1.7",
+          "cap_vld": "2.0",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "50",
+          "h": "255",
+          "wd": "150",
+          "d": "140",
+          "mass": "3",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A2007",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_nd": "0.75",
+          "kw_ld": "1.5",
+          "kw_vld": "1.5",
+          "out_nd": "5.0",
+          "out_ld": "6.3",
+          "out_vld": "8.0",
+          "ip": "IP20",
+          "in_nd": "6.0",
+          "in_ld": "7.5",
+          "in_vld": "9.5",
+          "cap_nd": "2.3",
+          "cap_ld": "2.9",
+          "cap_vld": "3.6",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "50",
+          "h": "255",
+          "wd": "150",
+          "d": "140",
+          "mass": "3",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A2015",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_nd": "1.5",
+          "kw_ld": "2.2",
+          "kw_vld": "2.2",
+          "out_nd": "8.0",
+          "out_ld": "9.4",
+          "out_vld": "10.4",
+          "ip": "IP20",
+          "in_nd": "9.5",
+          "in_ld": "11.2",
+          "in_vld": "12.4",
+          "cap_nd": "3.6",
+          "cap_ld": "4.3",
+          "cap_vld": "4.7",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "35",
+          "h": "255",
+          "wd": "150",
+          "d": "140",
+          "mass": "3",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A2022",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_nd": "2.2",
+          "kw_ld": "3.7",
+          "kw_vld": "3.7",
+          "out_nd": "11.0",
+          "out_ld": "12.0",
+          "out_vld": "15.6",
+          "ip": "IP20",
+          "in_nd": "13.1",
+          "in_ld": "14.3",
+          "in_vld": "18.6",
+          "cap_nd": "5.0",
+          "cap_ld": "5.4",
+          "cap_vld": "7.1",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "35",
+          "h": "255",
+          "wd": "150",
+          "d": "140",
+          "mass": "3",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A2037",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_nd": "3.7",
+          "kw_ld": "5.5",
+          "kw_vld": "5.5",
+          "out_nd": "17.5",
+          "out_ld": "19.6",
+          "out_vld": "22.8",
+          "ip": "IP20",
+          "in_nd": "20.8",
+          "in_ld": "23.3",
+          "in_vld": "27.1",
+          "cap_nd": "7.9",
+          "cap_ld": "8.9",
+          "cap_vld": "10.3",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "35",
+          "h": "255",
+          "wd": "150",
+          "d": "140",
+          "mass": "3",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A2055",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_nd": "5.5",
+          "kw_ld": "7.5",
+          "kw_vld": "7.5",
+          "out_nd": "25.0",
+          "out_ld": "30.0",
+          "out_vld": "33.0",
+          "ip": "IP20",
+          "in_nd": "29.8",
+          "in_ld": "35.7",
+          "in_vld": "39.3",
+          "cap_nd": "11.3",
+          "cap_ld": "13.6",
+          "cap_vld": "15.0",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "16",
+          "h": "260",
+          "wd": "210",
+          "d": "170",
+          "mass": "6",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A2075",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_nd": "7.5",
+          "kw_ld": "11",
+          "kw_vld": "11",
+          "out_nd": "32.0",
+          "out_ld": "40.0",
+          "out_vld": "46.0",
+          "ip": "IP20",
+          "in_nd": "38.1",
+          "in_ld": "47.6",
+          "in_vld": "54.8",
+          "cap_nd": "14.5",
+          "cap_ld": "18.1",
+          "cap_vld": "20.9",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "10",
+          "h": "260",
+          "wd": "210",
+          "d": "170",
+          "mass": "6",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A2110",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_nd": "11",
+          "kw_ld": "15",
+          "kw_vld": "15",
+          "out_nd": "46.0",
+          "out_ld": "56.0",
+          "out_vld": "60.0",
+          "ip": "IP20",
+          "in_nd": "54.8",
+          "in_ld": "66.7",
+          "in_vld": "71.4",
+          "cap_nd": "20.9",
+          "cap_ld": "25.4",
+          "cap_vld": "27.2",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "10",
+          "h": "260",
+          "wd": "210",
+          "d": "170",
+          "mass": "6",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A2150",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_nd": "15",
+          "kw_ld": "18.5",
+          "kw_vld": "18.5",
+          "out_nd": "64.0",
+          "out_ld": "73.0",
+          "out_vld": "80.0",
+          "ip": "IP20",
+          "in_nd": "76.2",
+          "in_ld": "86.9",
+          "in_vld": "95.2",
+          "cap_nd": "29.0",
+          "cap_ld": "33.1",
+          "cap_vld": "36.3",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "7.5",
+          "h": "390",
+          "wd": "245",
+          "d": "190",
+          "mass": "10",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A2185",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_nd": "18.5",
+          "kw_ld": "22",
+          "kw_vld": "22",
+          "out_nd": "76.0",
+          "out_ld": "85.0",
+          "out_vld": "93.0",
+          "ip": "IP20",
+          "in_nd": "90.5",
+          "in_ld": "101.2",
+          "in_vld": "110.7",
+          "cap_nd": "34.5",
+          "cap_ld": "38.6",
+          "cap_vld": "42.2",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "7.5",
+          "h": "390",
+          "wd": "245",
+          "d": "190",
+          "mass": "10",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A2220",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_nd": "22",
+          "kw_ld": "30",
+          "kw_vld": "30",
+          "out_nd": "95.0",
+          "out_ld": "113",
+          "out_vld": "124",
+          "ip": "IP20",
+          "in_nd": "113.1",
+          "in_ld": "134.5",
+          "in_vld": "147.6",
+          "cap_nd": "43.1",
+          "cap_ld": "51.3",
+          "cap_vld": "56.3",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "5",
+          "h": "390",
+          "wd": "245",
+          "d": "190",
+          "mass": "10",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A2300",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_nd": "30",
+          "kw_ld": "37",
+          "kw_vld": "37",
+          "out_nd": "122",
+          "out_ld": "140",
+          "out_vld": "153",
+          "ip": "IP20",
+          "in_nd": "145.2",
+          "in_ld": "166.7",
+          "in_vld": "182.1",
+          "cap_nd": "55.3",
+          "cap_ld": "63.5",
+          "cap_vld": "69.4",
+          "braking": "External regenerative braking unit",
+          "rmin": "–",
+          "h": "540",
+          "wd": "300",
+          "d": "195",
+          "mass": "22",
+          "vib": "2.94"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A2370",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_nd": "37",
+          "kw_ld": "45",
+          "kw_vld": "45",
+          "out_nd": "146",
+          "out_ld": "169",
+          "out_vld": "185",
+          "ip": "IP20",
+          "in_nd": "173.8",
+          "in_ld": "201.2",
+          "in_vld": "220.2",
+          "cap_nd": "66.2",
+          "cap_ld": "76.7",
+          "cap_vld": "83.9",
+          "braking": "External regenerative braking unit",
+          "rmin": "–",
+          "h": "550",
+          "wd": "390",
+          "d": "250",
+          "mass": "33",
+          "vib": "2.94"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A2450",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_nd": "45",
+          "kw_ld": "55",
+          "kw_vld": "55",
+          "out_nd": "182",
+          "out_ld": "210",
+          "out_vld": "229",
+          "ip": "IP20",
+          "in_nd": "216.7",
+          "in_ld": "250.0",
+          "in_vld": "272.6",
+          "cap_nd": "82.6",
+          "cap_ld": "95.3",
+          "cap_vld": "103.9",
+          "braking": "External regenerative braking unit",
+          "rmin": "–",
+          "h": "550",
+          "wd": "390",
+          "d": "250",
+          "mass": "33",
+          "vib": "2.94"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A2550",
+        "specs": {
+          "supply": "3-phase 200–240 V, 50/60 Hz",
+          "kw_nd": "55",
+          "kw_ld": "75",
+          "kw_vld": "75",
+          "out_nd": "220",
+          "out_ld": "270",
+          "out_vld": "295",
+          "ip": "IP20",
+          "in_nd": "261.9",
+          "in_ld": "321.4",
+          "in_vld": "351.2",
+          "cap_nd": "99.8",
+          "cap_ld": "122.5",
+          "cap_vld": "133.8",
+          "braking": "External regenerative braking unit",
+          "rmin": "–",
+          "h": "700",
+          "wd": "480",
+          "d": "250",
+          "mass": "47",
+          "vib": "2.94"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A4007",
+        "specs": {
+          "supply": "3-phase 380–500 V, 50/60 Hz",
+          "kw_nd": "0.75",
+          "kw_ld": "1.5",
+          "kw_vld": "1.5",
+          "out_nd": "2.5",
+          "out_ld": "3.1",
+          "out_vld": "4.1",
+          "ip": "IP20",
+          "in_nd": "3.0",
+          "in_ld": "3.7",
+          "in_vld": "4.9",
+          "cap_nd": "2.3",
+          "cap_ld": "2.8",
+          "cap_vld": "3.7",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "100",
+          "h": "255",
+          "wd": "150",
+          "d": "140",
+          "mass": "3",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A4015",
+        "specs": {
+          "supply": "3-phase 380–500 V, 50/60 Hz",
+          "kw_nd": "1.5",
+          "kw_ld": "2.2",
+          "kw_vld": "2.2",
+          "out_nd": "4.0",
+          "out_ld": "4.8",
+          "out_vld": "5.4",
+          "ip": "IP20",
+          "in_nd": "4.8",
+          "in_ld": "5.7",
+          "in_vld": "6.4",
+          "cap_nd": "3.6",
+          "cap_ld": "4.4",
+          "cap_vld": "4.9",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "100",
+          "h": "255",
+          "wd": "150",
+          "d": "140",
+          "mass": "3",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A4022",
+        "specs": {
+          "supply": "3-phase 380–500 V, 50/60 Hz",
+          "kw_nd": "2.2",
+          "kw_ld": "3.7",
+          "kw_vld": "3.7",
+          "out_nd": "5.5",
+          "out_ld": "6.7",
+          "out_vld": "8.3",
+          "ip": "IP20",
+          "in_nd": "6.5",
+          "in_ld": "8.0",
+          "in_vld": "9.9",
+          "cap_nd": "5.0",
+          "cap_ld": "6.1",
+          "cap_vld": "7.5",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "100",
+          "h": "255",
+          "wd": "150",
+          "d": "140",
+          "mass": "3",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A4037",
+        "specs": {
+          "supply": "3-phase 380–500 V, 50/60 Hz",
+          "kw_nd": "3.7",
+          "kw_ld": "5.5",
+          "kw_vld": "5.5",
+          "out_nd": "9.2",
+          "out_ld": "11.1",
+          "out_vld": "12.6",
+          "ip": "IP20",
+          "in_nd": "11.0",
+          "in_ld": "13.2",
+          "in_vld": "15.0",
+          "cap_nd": "8.3",
+          "cap_ld": "10.1",
+          "cap_vld": "11.4",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "70",
+          "h": "255",
+          "wd": "150",
+          "d": "140",
+          "mass": "3",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A4055",
+        "specs": {
+          "supply": "3-phase 380–500 V, 50/60 Hz",
+          "kw_nd": "5.5",
+          "kw_ld": "7.5",
+          "kw_vld": "7.5",
+          "out_nd": "14.8",
+          "out_ld": "16.0",
+          "out_vld": "17.5",
+          "ip": "IP20",
+          "in_nd": "17.6",
+          "in_ld": "19.0",
+          "in_vld": "20.8",
+          "cap_nd": "13.4",
+          "cap_ld": "14.5",
+          "cap_vld": "15.9",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "70",
+          "h": "260",
+          "wd": "210",
+          "d": "170",
+          "mass": "6",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A4075",
+        "specs": {
+          "supply": "3-phase 380–500 V, 50/60 Hz",
+          "kw_nd": "7.5",
+          "kw_ld": "11",
+          "kw_vld": "11",
+          "out_nd": "19.0",
+          "out_ld": "22.0",
+          "out_vld": "25.0",
+          "ip": "IP20",
+          "in_nd": "22.6",
+          "in_ld": "26.2",
+          "in_vld": "29.8",
+          "cap_nd": "17.2",
+          "cap_ld": "20.0",
+          "cap_vld": "22.7",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "35",
+          "h": "260",
+          "wd": "210",
+          "d": "170",
+          "mass": "6",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A4110",
+        "specs": {
+          "supply": "3-phase 380–500 V, 50/60 Hz",
+          "kw_nd": "11",
+          "kw_ld": "15",
+          "kw_vld": "15",
+          "out_nd": "25.0",
+          "out_ld": "29.0",
+          "out_vld": "31.0",
+          "ip": "IP20",
+          "in_nd": "29.8",
+          "in_ld": "34.5",
+          "in_vld": "36.9",
+          "cap_nd": "22.7",
+          "cap_ld": "26.3",
+          "cap_vld": "28.1",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "35",
+          "h": "260",
+          "wd": "210",
+          "d": "170",
+          "mass": "6",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A4150",
+        "specs": {
+          "supply": "3-phase 380–500 V, 50/60 Hz",
+          "kw_nd": "15",
+          "kw_ld": "18.5",
+          "kw_vld": "18.5",
+          "out_nd": "32.0",
+          "out_ld": "37.0",
+          "out_vld": "40.0",
+          "ip": "IP20",
+          "in_nd": "38.1",
+          "in_ld": "44.0",
+          "in_vld": "47.6",
+          "cap_nd": "29.0",
+          "cap_ld": "33.6",
+          "cap_vld": "36.3",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "24",
+          "h": "390",
+          "wd": "245",
+          "d": "190",
+          "mass": "8.5",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A4185",
+        "specs": {
+          "supply": "3-phase 380–500 V, 50/60 Hz",
+          "kw_nd": "18.5",
+          "kw_ld": "22",
+          "kw_vld": "22",
+          "out_nd": "39.0",
+          "out_ld": "43.0",
+          "out_vld": "47.0",
+          "ip": "IP20",
+          "in_nd": "46.4",
+          "in_ld": "51.2",
+          "in_vld": "56.0",
+          "cap_nd": "35.4",
+          "cap_ld": "39.0",
+          "cap_vld": "42.6",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "24",
+          "h": "390",
+          "wd": "245",
+          "d": "190",
+          "mass": "8.5",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A4220",
+        "specs": {
+          "supply": "3-phase 380–500 V, 50/60 Hz",
+          "kw_nd": "22",
+          "kw_ld": "30",
+          "kw_vld": "30",
+          "out_nd": "48.0",
+          "out_ld": "57.0",
+          "out_vld": "62.0",
+          "ip": "IP20",
+          "in_nd": "57.1",
+          "in_ld": "67.9",
+          "in_vld": "73.8",
+          "cap_nd": "43.5",
+          "cap_ld": "51.7",
+          "cap_vld": "56.3",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "20",
+          "h": "390",
+          "wd": "245",
+          "d": "190",
+          "mass": "8.5",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A4300",
+        "specs": {
+          "supply": "3-phase 380–500 V, 50/60 Hz",
+          "kw_nd": "30",
+          "kw_ld": "37",
+          "kw_vld": "37",
+          "out_nd": "61.0",
+          "out_ld": "70.0",
+          "out_vld": "77.0",
+          "ip": "IP20",
+          "in_nd": "72.6",
+          "in_ld": "83.3",
+          "in_vld": "91.7",
+          "cap_nd": "55.3",
+          "cap_ld": "63.5",
+          "cap_vld": "69.9",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "15",
+          "h": "540",
+          "wd": "300",
+          "d": "195",
+          "mass": "22",
+          "vib": "2.94"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A4370",
+        "specs": {
+          "supply": "3-phase 380–500 V, 50/60 Hz",
+          "kw_nd": "37",
+          "kw_ld": "45",
+          "kw_vld": "45",
+          "out_nd": "75.0",
+          "out_ld": "85.0",
+          "out_vld": "93.0",
+          "ip": "IP20",
+          "in_nd": "89.3",
+          "in_ld": "101.2",
+          "in_vld": "110.7",
+          "cap_nd": "68.0",
+          "cap_ld": "77.1",
+          "cap_vld": "84.4",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "15",
+          "h": "550",
+          "wd": "390",
+          "d": "250",
+          "mass": "31",
+          "vib": "2.94"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A4450",
+        "specs": {
+          "supply": "3-phase 380–500 V, 50/60 Hz",
+          "kw_nd": "45",
+          "kw_ld": "55",
+          "kw_vld": "55",
+          "out_nd": "91.0",
+          "out_ld": "105",
+          "out_vld": "116",
+          "ip": "IP20",
+          "in_nd": "108.3",
+          "in_ld": "125.0",
+          "in_vld": "138.1",
+          "cap_nd": "82.6",
+          "cap_ld": "95.3",
+          "cap_vld": "105.2",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "10",
+          "h": "550",
+          "wd": "390",
+          "d": "250",
+          "mass": "31",
+          "vib": "2.94"
+        }
+      },
+      {
+        "model_code": "3G3RX2-A4550",
+        "specs": {
+          "supply": "3-phase 380–500 V, 50/60 Hz",
+          "kw_nd": "55",
+          "kw_ld": "75",
+          "kw_vld": "75",
+          "out_nd": "112",
+          "out_ld": "135",
+          "out_vld": "147",
+          "ip": "IP20",
+          "in_nd": "133.3",
+          "in_ld": "160.7",
+          "in_vld": "175.0",
+          "cap_nd": "101.6",
+          "cap_ld": "122.5",
+          "cap_vld": "133.4",
+          "braking": "Built-in BRD circuit (external resistor)",
+          "rmin": "10",
+          "h": "550",
+          "wd": "390",
+          "d": "250",
+          "mass": "31",
+          "vib": "2.94"
+        }
+      },
+      {
+        "model_code": "3G3RX2-B4750",
+        "specs": {
+          "supply": "3-phase 380–500 V, 50/60 Hz",
+          "kw_nd": "75",
+          "kw_ld": "90",
+          "kw_vld": "90",
+          "out_nd": "150",
+          "out_ld": "160",
+          "out_vld": "176",
+          "ip": "IP00",
+          "in_nd": "178.6",
+          "in_ld": "190.5",
+          "in_vld": "209.5",
+          "cap_nd": "136.1",
+          "cap_ld": "145.2",
+          "cap_vld": "159.7",
+          "braking": "External regenerative braking unit",
+          "rmin": "–",
+          "h": "700",
+          "wd": "390",
+          "d": "270",
+          "mass": "41",
+          "vib": "2.94"
+        }
+      },
+      {
+        "model_code": "3G3RX2-B4900",
+        "specs": {
+          "supply": "3-phase 380–500 V, 50/60 Hz",
+          "kw_nd": "90",
+          "kw_ld": "110",
+          "kw_vld": "110",
+          "out_nd": "180",
+          "out_ld": "195",
+          "out_vld": "213",
+          "ip": "IP00",
+          "in_nd": "214.3",
+          "in_ld": "232.1",
+          "in_vld": "253.6",
+          "cap_nd": "163.3",
+          "cap_ld": "176.9",
+          "cap_vld": "193.2",
+          "braking": "External regenerative braking unit",
+          "rmin": "–",
+          "h": "700",
+          "wd": "390",
+          "d": "270",
+          "mass": "41",
+          "vib": "2.94"
+        }
+      },
+      {
+        "model_code": "3G3RX2-B411K",
+        "specs": {
+          "supply": "3-phase 380–500 V, 50/60 Hz",
+          "kw_nd": "110",
+          "kw_ld": "132",
+          "kw_vld": "132",
+          "out_nd": "217",
+          "out_ld": "230",
+          "out_vld": "252",
+          "ip": "IP00",
+          "in_nd": "258.3",
+          "in_ld": "273.8",
+          "in_vld": "300.0",
+          "cap_nd": "196.9",
+          "cap_ld": "208.7",
+          "cap_vld": "228.6",
+          "braking": "External regenerative braking unit",
+          "rmin": "–",
+          "h": "740",
+          "wd": "480",
+          "d": "270",
+          "mass": "53",
+          "vib": "2.94"
+        }
+      },
+      {
+        "model_code": "3G3RX2-B413K",
+        "specs": {
+          "supply": "3-phase 380–500 V, 50/60 Hz",
+          "kw_nd": "132",
+          "kw_ld": "160",
+          "kw_vld": "160",
+          "out_nd": "260",
+          "out_ld": "290",
+          "out_vld": "316",
+          "ip": "IP00",
+          "in_nd": "309.5",
+          "in_ld": "345.2",
+          "in_vld": "376.2",
+          "cap_nd": "235.9",
+          "cap_ld": "263.1",
+          "cap_vld": "286.7",
+          "braking": "External regenerative braking unit",
+          "rmin": "–",
+          "h": "740",
+          "wd": "480",
+          "d": "270",
+          "mass": "53",
+          "vib": "2.94"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "AX-FIR2021-SE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "For 3G3RX2 200 V, rated 21 A",
+        "description_th": "สำหรับ 3G3RX2 200 V, พิกัด 21 A"
+      },
+      {
+        "model_code": "AX-FIR2055-SE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "For 3G3RX2 200 V, rated 55 A",
+        "description_th": "สำหรับ 3G3RX2 200 V, พิกัด 55 A"
+      },
+      {
+        "model_code": "AX-FIR2114-SE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "For 3G3RX2 200 V, rated 114 A",
+        "description_th": "สำหรับ 3G3RX2 200 V, พิกัด 114 A"
+      },
+      {
+        "model_code": "AX-FIR4146-SE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "For 3G3RX2 A2300, A4450/A4550, rated 146 A",
+        "description_th": "สำหรับ 3G3RX2 A2300, A4450/A4550, พิกัด 146 A"
+      },
+      {
+        "model_code": "AX-FIR4310-SE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "For 3G3RX2 200 V / 400 V large models, rated 310 A",
+        "description_th": "สำหรับ 3G3RX2 200 V / 400 V large models, พิกัด 310 A"
+      },
+      {
+        "model_code": "AX-FIR4011-SE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "For 3G3RX2 400 V, rated 11 A",
+        "description_th": "สำหรับ 3G3RX2 400 V, พิกัด 11 A"
+      },
+      {
+        "model_code": "AX-FIR4030-SE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "For 3G3RX2 400 V, rated 30 A",
+        "description_th": "สำหรับ 3G3RX2 400 V, พิกัด 30 A"
+      },
+      {
+        "model_code": "AX-FIR4058-SE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "For 3G3RX2 400 V, rated 58 A",
+        "description_th": "สำหรับ 3G3RX2 400 V, พิกัด 58 A"
+      },
+      {
+        "model_code": "AX-FIR4073-SE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "For 3G3RX2 A4300, rated 73 A",
+        "description_th": "สำหรับ 3G3RX2 A4300, พิกัด 73 A"
+      },
+      {
+        "model_code": "AX-FIR4090-SE",
+        "category_en": "Line filter",
+        "category_th": "ฟิลเตอร์สายไฟเข้า",
+        "description_en": "For 3G3RX2 A4370, rated 90 A",
+        "description_th": "สำหรับ 3G3RX2 A4370, พิกัด 90 A"
+      },
+      {
+        "model_code": "AX-FER2102-PE",
+        "category_en": "Choke",
+        "category_th": "โช้ก",
+        "description_en": "Ferrite choke, 21 mm dia., for motors 2.2 kW or below",
+        "description_th": "โช้กเฟอร์ไรต์ 21 mm สำหรับมอเตอร์ไม่เกิน 2.2 kW"
+      },
+      {
+        "model_code": "AX-FER2815-PE",
+        "category_en": "Choke",
+        "category_th": "โช้ก",
+        "description_en": "Ferrite choke, 28 mm dia., for motors 15 kW or below",
+        "description_th": "โช้กเฟอร์ไรต์ 28 mm สำหรับมอเตอร์ไม่เกิน 15 kW"
+      },
+      {
+        "model_code": "AX-FER5045-PE",
+        "category_en": "Choke",
+        "category_th": "โช้ก",
+        "description_en": "Ferrite choke, 50 mm dia., for motors 45 kW or below",
+        "description_th": "โช้กเฟอร์ไรต์ 50 mm สำหรับมอเตอร์ไม่เกิน 45 kW"
+      },
+      {
+        "model_code": "AX-FER5255-PE",
+        "category_en": "Choke",
+        "category_th": "โช้ก",
+        "description_en": "Ferrite choke, 52 mm dia., for motors 55 kW or above",
+        "description_th": "โช้กเฟอร์ไรต์ 52 mm สำหรับมอเตอร์ 55 kW ขึ้นไป"
+      },
+      {
+        "model_code": "AX-BCR2070130-TE",
+        "category_en": "Braking unit",
+        "category_th": "ชุดเบรก",
+        "description_en": "Regenerative braking unit, 70 A",
+        "description_th": "ชุดเบรกรีเจนเนอเรทีฟ 70 A"
+      },
+      {
+        "model_code": "AX-BCR4017068-TE",
+        "category_en": "Braking unit",
+        "category_th": "ชุดเบรก",
+        "description_en": "Regenerative braking unit, 17 A",
+        "description_th": "ชุดเบรกรีเจนเนอเรทีฟ 17 A"
+      },
+      {
+        "model_code": "AX-BCR4035090-TE",
+        "category_en": "Braking unit",
+        "category_th": "ชุดเบรก",
+        "description_en": "Regenerative braking unit, 35 A",
+        "description_th": "ชุดเบรกรีเจนเนอเรทีฟ 35 A"
+      },
+      {
+        "model_code": "AX-BCR4070130-TE",
+        "category_en": "Braking unit",
+        "category_th": "ชุดเบรก",
+        "description_en": "Regenerative braking unit, 70 A",
+        "description_th": "ชุดเบรกรีเจนเนอเรทีฟ 70 A"
+      },
+      {
+        "model_code": "AX-BCR4090240-TE",
+        "category_en": "Braking unit",
+        "category_th": "ชุดเบรก",
+        "description_en": "Regenerative braking unit, 90 A",
+        "description_th": "ชุดเบรกรีเจนเนอเรทีฟ 90 A"
+      },
+      {
+        "model_code": "3G3AX-OPCN1",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Digital operator cable (RJ45), 1 m",
+        "description_th": "สายต่อโอเปอเรเตอร์ (RJ45) 1 m"
+      },
+      {
+        "model_code": "3G3AX-OPCN3",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Digital operator cable (RJ45), 3 m",
+        "description_th": "สายต่อโอเปอเรเตอร์ (RJ45) 3 m"
+      },
+      {
+        "model_code": "3G3AX-RX2-PG01",
+        "category_en": "Option board",
+        "category_th": "บอร์ดเสริม",
+        "description_en": "PG speed controller option board (encoder feedback)",
+        "description_th": "บอร์ดควบคุมความเร็วด้วยเอนโค้ดเดอร์ (PG)"
+      },
+      {
+        "model_code": "P1-PB",
+        "category_en": "Communication option",
+        "category_th": "บอร์ดสื่อสาร",
+        "description_en": "PROFIBUS option board",
+        "description_th": "บอร์ดเสริม PROFIBUS"
+      },
+      {
+        "model_code": "P1-PN",
+        "category_en": "Communication option",
+        "category_th": "บอร์ดสื่อสาร",
+        "description_en": "PROFINET option board",
+        "description_th": "บอร์ดเสริม PROFINET"
+      },
+      {
+        "model_code": "P1-EN",
+        "category_en": "Communication option",
+        "category_th": "บอร์ดสื่อสาร",
+        "description_en": "Modbus TCP option board",
+        "description_th": "บอร์ดเสริม Modbus TCP"
+      },
+      {
+        "model_code": "3G3AX-RX2-ECT",
+        "category_en": "Communication option",
+        "category_th": "บอร์ดสื่อสาร",
+        "description_en": "EtherCAT option board",
+        "description_th": "บอร์ดเสริม EtherCAT"
+      }
+    ]
+  },
   "_report": {
     "status": "success",
     "family_name": "RX2 Series is correct: brochure I923 title 'High performance inverter RX2 Series', datasheet I921 'High-function General-purpose Inverters RX2 Series', type designation 3G3RX2-A2/A4/B4 (A: IP20, B: IP00). All 33 inverter models in the documents start with '3G3RX2-'. Option boards (3G3AX-RX2-ECT, 3G3AX-RX2-PG01, P1-PB/PN/EN) use other prefixes and are not caught.",
@@ -416,12 +1696,55 @@
         "field": "symbols lost in PDF text extraction",
         "text": "°, ±, Ω, x",
         "why": "pdftotext output these as replacement characters; restored by editor."
+      },
+      {
+        "field": "comparison",
+        "text": "Inverter output capacity (kVA at 200/240 V, 400/500 V), carrier frequency range and starting torque left out of the comparison",
+        "why": "Too many rows for the table (would need 6 more kVA columns); 400 V carrier frequency / starting torque cells have no clear model split in the extracted text. Reactors left out of accessories (sized per model)."
       }
     ],
     "needs_manual_download": [],
     "variants": {
       "included": "3G3RX2-A2□□□ (three-phase 200 V, IP20, 0.4-55 kW ND), 3G3RX2-A4□□□ (three-phase 400 V, IP20, 0.75-55 kW ND), 3G3RX2-B4□□□ (three-phase 400 V, IP00, 75-132 kW ND: B4750, B4900, B411K, B413K).",
       "other_prefixes_used_in_system": "3G3AX-RX2-ECT (EtherCAT unit), 3G3AX-RX2-PG01 (PG unit), P1-PB / P1-PN / P1-EN (communication boards), AX- filters/reactors/braking units. Not caught by '3G3RX2-'. Prefix not changed."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "RX2 Variable Speed Drives datasheet (Cat. No. I176E-EN-02E), p.3-5, 25-28",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/i176e_rx2-series_variable_frequency_drives_datasheet_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.columns braking / rmin",
+        "text": "Built-in BRD up to A2220 / A4550; external unit above (\"---\")",
+        "why": "Merged cells \"Equipped with BRD circuit\" / \"Regenerative braking unit separately installed\"; mapped to models by the min.-resistance values (\"---\" = no BRD).",
+        "source": "i176e RX2 datasheet (Cat. No. I176E-EN-02E) p.4-5"
+      },
+      {
+        "field": "comparison.columns ip",
+        "text": "A models IP20, B models IP00",
+        "why": "Rating table shows \"IP20 *5 / UL open type   IP00 / UL open type\" without column split; mapped by the ordering table (IP00 = B4750–B413K).",
+        "source": "i176e RX2 datasheet (Cat. No. I176E-EN-02E) p.5, 26"
+      },
+      {
+        "field": "comparison.columns vib",
+        "text": "5.9 / 2.94",
+        "why": "Common specs give vibration by model range (A2004–A2220 / A4007–A4220: 5.9 m/s²; A2300–A2550 / A4300–A413K: 2.94 m/s²); mapped per model.",
+        "source": "i176e RX2 datasheet (Cat. No. I176E-EN-02E) p.3"
+      },
+      {
+        "field": "comparison.columns cap_*",
+        "text": "Power supply equipment capacity",
+        "why": "Footnote *2: values when 220 V rated current is output (also printed for 400 V class). Kept as written.",
+        "source": "i176e RX2 datasheet (Cat. No. I176E-EN-02E) p.4-5"
+      },
+      {
+        "field": "comparison.accessories AX-FIR line filters",
+        "text": "applicable models",
+        "why": "Filter table columns were scrambled in text extraction; only A2300/A4300/A4370/A4450/A4550 assignments were readable. Check PDF p.26 for the rest.",
+        "source": "i176e RX2 datasheet (Cat. No. I176E-EN-02E) p.26"
+      }
+    ]
   }
 }

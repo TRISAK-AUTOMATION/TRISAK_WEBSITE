@@ -475,6 +475,1367 @@
       "prefix_note": "model_prefixes left empty by instruction (no GA800 products in DB yet). Candidate would be 'GA80U' / 'GA80' prefix, to be confirmed against product data.",
       "other_prefixes_used_in_system": "Option cards SI-xx3, JOHB-SMP3-MA, AI-A3, AO-A3, DI-A3, DI-101, DO-A3, PG-X3/B3/RT3/F3; keypads JVOP-KPLCA04MEB, JVOP-KPLCC04MBB; not part of this series.",
       "category_note": "Category requested: General Purpose Drive. Yaskawa America lists GA800 under Industrial AC Drives > General Purpose Drives."
-    }
+    },
+    "review": [
+      {
+        "field": "comparison.models[GA80U2021…].specs.nd_a",
+        "text": "GA800 Selection Guide SL.GA800.01: 22; GA800 datasheet DT.GA800.01 (01/15/2026): 21",
+        "why": "Documents disagree; cell left \"–\".",
+        "source": "GA800 Selection Guide SL.GA800.01 Table 2.1 p.6; GA800 datasheet DT.GA800.01 (01/15/2026) p.1"
+      },
+      {
+        "field": "comparison.columns.nd_hp / hd_hp",
+        "text": "HP",
+        "why": "Yaskawa America documents give motor output in HP only; no kW table found on Yaskawa domains.",
+        "source": "GA800 Selection Guide SL.GA800.01 Tables 2.1-2.4 p.6-9"
+      },
+      {
+        "field": "comparison.models[GA80U4H11AAM]",
+        "text": "900 HP / 1090 A (ND), 800 HP / 930 A (HD)",
+        "why": "Model 4H11AAM is only in the datasheet; selection guide table row is incomplete.",
+        "source": "GA800 datasheet DT.GA800.01 (01/15/2026) p.1"
+      },
+      {
+        "field": "comparison.models[].specs.brake",
+        "text": "Built-in / External (CDBR module)",
+        "why": "Inferred from dynamic braking tables: models with a CDBR module listed (from 2169, 4208, 5125 up) need an external transistor module; smaller models have none listed.",
+        "source": "GA800 Selection Guide SL.GA800.01 Tables 12.1-12.3 p.33-36"
+      },
+      {
+        "field": "comparison.models[].specs.vib",
+        "text": "5.9 / 2.0",
+        "why": "Datasheet groups 2004-2211, 4002-4168, 5002-5099 at 0.6 G and the rest at 0.2 G.",
+        "source": "GA800 datasheet DT.GA800.01 (01/15/2026) p.2"
+      },
+      {
+        "field": "comparison.common",
+        "text": "specification values",
+        "why": "Datasheet p.2 labels and values extract in separate blocks; values were matched to labels by order.",
+        "source": "GA800 datasheet DT.GA800.01 (01/15/2026) p.2"
+      },
+      {
+        "field": "comparison.models",
+        "text": "73 rows",
+        "why": "Over the 60-row target: one row per protected-chassis catalog code in all three voltage classes; flange (AWM) and 12-pulse (T…) variants put in common.",
+        "source": "GA800 datasheet DT.GA800.01 (01/15/2026) p.1"
+      }
+    ],
+    "comparison_sources": [
+      {
+        "label": "GA800 Selection Guide SL.GA800.01",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SL.GA800.01&cmd=documents&openNewTab=true&documentName=SL.GA800.01.pdf"
+      },
+      {
+        "label": "GA800 datasheet DT.GA800.01 (01/15/2026)",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=DT.GA800.01&cmd=documents&openNewTab=true&documentName=DT.GA800.01.pdf"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Input voltage",
+        "label_th": "แรงดันอินพุต",
+        "value": "240 V class: 200 V -15% to 240 V +10%; 480 V class: 380 V -15% to 480 V +10%; 600 V class: 480 V -10% to 600 V +10%; 50/60 Hz ±5%"
+      },
+      {
+        "label_en": "Overload capacity",
+        "label_th": "ความสามารถรับโหลดเกิน",
+        "value": "HD: 150% for 60 s; ND: 110% for 60 s"
+      },
+      {
+        "label_en": "Output frequency",
+        "label_th": "ความถี่เอาต์พุต",
+        "value": "0–590 Hz"
+      },
+      {
+        "label_en": "Control methods",
+        "label_th": "วิธีควบคุม",
+        "value": "Open and closed loop current vector, open and closed loop V/f"
+      },
+      {
+        "label_en": "Motor types",
+        "label_th": "ชนิดมอเตอร์",
+        "value": "Induction, surface PM, interior PM, synchronous reluctance"
+      },
+      {
+        "label_en": "Enclosure",
+        "label_th": "ระดับการป้องกัน",
+        "value": "ABM: protected chassis IP20 (NEMA 1 kit available); AWM: flange (Type 12 backside); AAM (4810–4H12): IP00"
+      },
+      {
+        "label_en": "Variants",
+        "label_th": "รุ่นย่อย",
+        "value": "Flange models GA80U…AWM have the same ratings as …ABM; 480 V 12-pulse models T103AAM–T720AAM have the same ratings as 4103ABM–4720ABM; 4810AAM–4H12AAM can be set for 6- or 12-pulse input"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "-10 to +50 °C (IP20 and flange), -10 to +40 °C (with NEMA 1 kit), up to +60 °C with derating; -40 to +70 °C short-term during transport"
+      },
+      {
+        "label_en": "Humidity",
+        "label_th": "ความชื้น",
+        "value": "95% RH or less (no condensation)"
+      },
+      {
+        "label_en": "Altitude",
+        "label_th": "ระดับความสูง",
+        "value": "Up to 1,000 m without derating, up to 4,000 m with derating"
+      },
+      {
+        "label_en": "Vibration, 10–20 Hz",
+        "label_th": "การสั่นสะเทือน 10–20 Hz",
+        "value": "9.8 m/s² (1 G)"
+      },
+      {
+        "label_en": "Functional safety",
+        "label_th": "ความปลอดภัยเชิงหน้าที่",
+        "value": "Safe Torque Off, SIL3 (IEC 62061), PLe (ISO 13849-1)"
+      },
+      {
+        "label_en": "Certifications",
+        "label_th": "การรับรอง",
+        "value": "UL, CSA, CE, RCM, RoHS, SEMI-F47, IEEE1668"
+      },
+      {
+        "label_en": "Standard I/O",
+        "label_th": "I/O มาตรฐาน",
+        "value": "8 digital inputs (24 VDC), 3 analog inputs, 1 pulse input, 2 STO inputs, 1 fault relay, 3 relay outputs, 2 analog outputs, 1 pulse output"
+      },
+      {
+        "label_en": "Communication",
+        "label_th": "การสื่อสาร",
+        "value": "Standard: Modbus RTU (RS-485, 115 kbps); optional: EtherNet/IP, DeviceNet, Modbus TCP/IP, PROFINET, PROFIBUS-DP"
+      }
+    ],
+    "columns": [
+      {
+        "key": "volt",
+        "label_en": "Voltage class",
+        "label_th": "ระดับแรงดัน",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "nd_hp",
+        "label_en": "Motor output, ND",
+        "label_th": "กำลังมอเตอร์ ND",
+        "unit": "HP",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "nd_a",
+        "label_en": "Rated output current, ND",
+        "label_th": "กระแสเอาต์พุต ND",
+        "unit": "A",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Output current, ND (A)"
+      },
+      {
+        "key": "hd_hp",
+        "label_en": "Motor output, HD",
+        "label_th": "กำลังมอเตอร์ HD",
+        "unit": "HP",
+        "tab": "",
+        "align": "right"
+      },
+      {
+        "key": "hd_a",
+        "label_en": "Rated output current, HD",
+        "label_th": "กระแสเอาต์พุต HD",
+        "unit": "A",
+        "tab": "",
+        "align": "right",
+        "short_label_en": "Output current, HD (A)"
+      },
+      {
+        "key": "brake",
+        "label_en": "Braking transistor",
+        "label_th": "ทรานซิสเตอร์เบรก",
+        "unit": "",
+        "tab": "",
+        "align": "left"
+      },
+      {
+        "key": "vib",
+        "label_en": "Vibration, 20–55 Hz",
+        "label_th": "การสั่นสะเทือน 20–55 Hz",
+        "unit": "m/s²",
+        "tab": "",
+        "align": "right",
+        "short_label_th": "สั่นสะเทือน 20–55 Hz (m/s²)"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "GA80U2004ABM",
+        "specs": {
+          "volt": "240 V",
+          "nd_hp": "1",
+          "nd_a": "4.2",
+          "hd_hp": "0.75",
+          "hd_a": "3.5",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U2006ABM",
+        "specs": {
+          "volt": "240 V",
+          "nd_hp": "1.5",
+          "nd_a": "6",
+          "hd_hp": "1",
+          "hd_a": "5",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U2008ABM",
+        "specs": {
+          "volt": "240 V",
+          "nd_hp": "2",
+          "nd_a": "8",
+          "hd_hp": "1.5",
+          "hd_a": "6.9",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U2010ABM",
+        "specs": {
+          "volt": "240 V",
+          "nd_hp": "3",
+          "nd_a": "9.6",
+          "hd_hp": "2",
+          "hd_a": "8",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U2012ABM",
+        "specs": {
+          "volt": "240 V",
+          "nd_hp": "4",
+          "nd_a": "12.2",
+          "hd_hp": "3",
+          "hd_a": "11",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U2018ABM",
+        "specs": {
+          "volt": "240 V",
+          "nd_hp": "5",
+          "nd_a": "17.5",
+          "hd_hp": "4",
+          "hd_a": "14",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U2021ABM",
+        "specs": {
+          "volt": "240 V",
+          "nd_hp": "7.5",
+          "nd_a": "–",
+          "hd_hp": "5",
+          "hd_a": "17.5",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U2030ABM",
+        "specs": {
+          "volt": "240 V",
+          "nd_hp": "10",
+          "nd_a": "30",
+          "hd_hp": "7.5",
+          "hd_a": "25",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U2042ABM",
+        "specs": {
+          "volt": "240 V",
+          "nd_hp": "15",
+          "nd_a": "42",
+          "hd_hp": "10",
+          "hd_a": "33",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U2056ABM",
+        "specs": {
+          "volt": "240 V",
+          "nd_hp": "20",
+          "nd_a": "56",
+          "hd_hp": "15",
+          "hd_a": "47",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U2070ABM",
+        "specs": {
+          "volt": "240 V",
+          "nd_hp": "25",
+          "nd_a": "70",
+          "hd_hp": "20",
+          "hd_a": "60",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U2082ABM",
+        "specs": {
+          "volt": "240 V",
+          "nd_hp": "30",
+          "nd_a": "82",
+          "hd_hp": "25",
+          "hd_a": "75",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U2110ABM",
+        "specs": {
+          "volt": "240 V",
+          "nd_hp": "40",
+          "nd_a": "110",
+          "hd_hp": "30",
+          "hd_a": "88",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U2138ABM",
+        "specs": {
+          "volt": "240 V",
+          "nd_hp": "50",
+          "nd_a": "138",
+          "hd_hp": "40",
+          "hd_a": "115",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U2169ABM",
+        "specs": {
+          "volt": "240 V",
+          "nd_hp": "60",
+          "nd_a": "169",
+          "hd_hp": "50",
+          "hd_a": "145",
+          "brake": "External (CDBR module)",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U2211ABM",
+        "specs": {
+          "volt": "240 V",
+          "nd_hp": "75",
+          "nd_a": "211",
+          "hd_hp": "60",
+          "hd_a": "180",
+          "brake": "External (CDBR module)",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U2257ABM",
+        "specs": {
+          "volt": "240 V",
+          "nd_hp": "100",
+          "nd_a": "257",
+          "hd_hp": "75",
+          "hd_a": "215",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U2313ABM",
+        "specs": {
+          "volt": "240 V",
+          "nd_hp": "125",
+          "nd_a": "313",
+          "hd_hp": "100",
+          "hd_a": "283",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U2360ABM",
+        "specs": {
+          "volt": "240 V",
+          "nd_hp": "150",
+          "nd_a": "360",
+          "hd_hp": "125",
+          "hd_a": "346",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U2415ABM",
+        "specs": {
+          "volt": "240 V",
+          "nd_hp": "150",
+          "nd_a": "415",
+          "hd_hp": "150",
+          "hd_a": "415",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U4002ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "1",
+          "nd_a": "2.1",
+          "hd_hp": "0.75",
+          "hd_a": "1.8",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U4004ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "2",
+          "nd_a": "4.1",
+          "hd_hp": "1.5",
+          "hd_a": "3.4",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U4005ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "3",
+          "nd_a": "5.4",
+          "hd_hp": "2",
+          "hd_a": "4.8",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U4007ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "4",
+          "nd_a": "7.1",
+          "hd_hp": "3",
+          "hd_a": "5.5",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U4009ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "5",
+          "nd_a": "8.9",
+          "hd_hp": "4",
+          "hd_a": "7.2",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U4012ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "7.5",
+          "nd_a": "11.9",
+          "hd_hp": "5",
+          "hd_a": "9.2",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U4018ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "10",
+          "nd_a": "17.5",
+          "hd_hp": "7.5",
+          "hd_a": "14.8",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U4023ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "15",
+          "nd_a": "23.4",
+          "hd_hp": "10",
+          "hd_a": "18",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U4031ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "20",
+          "nd_a": "31",
+          "hd_hp": "15",
+          "hd_a": "24",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U4038ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "25",
+          "nd_a": "38",
+          "hd_hp": "20",
+          "hd_a": "31",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U4044ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "30",
+          "nd_a": "44",
+          "hd_hp": "25",
+          "hd_a": "39",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U4060ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "40",
+          "nd_a": "59.6",
+          "hd_hp": "30",
+          "hd_a": "45",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U4075ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "50",
+          "nd_a": "74.9",
+          "hd_hp": "40",
+          "hd_a": "60",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U4089ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "60",
+          "nd_a": "89.2",
+          "hd_hp": "50",
+          "hd_a": "75",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U4103ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "75",
+          "nd_a": "103",
+          "hd_hp": "60",
+          "hd_a": "91",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U4140ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "100",
+          "nd_a": "140",
+          "hd_hp": "75",
+          "hd_a": "112",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U4168ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "125",
+          "nd_a": "168",
+          "hd_hp": "100",
+          "hd_a": "150",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U4208ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "150",
+          "nd_a": "208",
+          "hd_hp": "125",
+          "hd_a": "180",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U4250ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "200",
+          "nd_a": "250",
+          "hd_hp": "150",
+          "hd_a": "216",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U4302ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "250",
+          "nd_a": "302",
+          "hd_hp": "200",
+          "hd_a": "260",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U4371ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "300",
+          "nd_a": "371",
+          "hd_hp": "250",
+          "hd_a": "304",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U4414ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "350",
+          "nd_a": "414",
+          "hd_hp": "300",
+          "hd_a": "371",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U4477ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "400",
+          "nd_a": "477",
+          "hd_hp": "350",
+          "hd_a": "414",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U4568ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "450",
+          "nd_a": "568",
+          "hd_hp": "400",
+          "hd_a": "477",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U4605ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "500",
+          "nd_a": "675",
+          "hd_hp": "450",
+          "hd_a": "605",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U4720ABM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "600",
+          "nd_a": "720",
+          "hd_hp": "500",
+          "hd_a": "605",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U4810AAM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "700",
+          "nd_a": "810",
+          "hd_hp": "600",
+          "hd_a": "720",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U4930AAM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "800",
+          "nd_a": "930",
+          "hd_hp": "700",
+          "hd_a": "810",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U4H11AAM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "900",
+          "nd_a": "1090",
+          "hd_hp": "800",
+          "hd_a": "930",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U4H12AAM",
+        "specs": {
+          "volt": "480 V",
+          "nd_hp": "1000",
+          "nd_a": "1200",
+          "hd_hp": "900",
+          "hd_a": "1090",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U5002ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "1",
+          "nd_a": "1.7",
+          "hd_hp": "0.75",
+          "hd_a": "1.3",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U5003ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "2",
+          "nd_a": "2.7",
+          "hd_hp": "1.5",
+          "hd_a": "2.4",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U5004ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "3",
+          "nd_a": "3.9",
+          "hd_hp": "2",
+          "hd_a": "2.7",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U5006ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "5",
+          "nd_a": "6.1",
+          "hd_hp": "3",
+          "hd_a": "3.9",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U5009ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "7.5",
+          "nd_a": "9",
+          "hd_hp": "5",
+          "hd_a": "6.1",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U5011ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "10",
+          "nd_a": "11",
+          "hd_hp": "7.5",
+          "hd_a": "9",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U5017ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "15",
+          "nd_a": "17",
+          "hd_hp": "10",
+          "hd_a": "11",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U5022ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "20",
+          "nd_a": "22",
+          "hd_hp": "15",
+          "hd_a": "17",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U5027ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "25",
+          "nd_a": "27",
+          "hd_hp": "20",
+          "hd_a": "22",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U5032ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "30",
+          "nd_a": "32",
+          "hd_hp": "25",
+          "hd_a": "27",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U5041ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "40",
+          "nd_a": "41",
+          "hd_hp": "30",
+          "hd_a": "32",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U5052ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "50",
+          "nd_a": "52",
+          "hd_hp": "40",
+          "hd_a": "41",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U5062ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "60",
+          "nd_a": "62",
+          "hd_hp": "50",
+          "hd_a": "52",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U5077ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "75",
+          "nd_a": "77",
+          "hd_hp": "60",
+          "hd_a": "62",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U5099ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "100",
+          "nd_a": "99",
+          "hd_hp": "75",
+          "hd_a": "77",
+          "brake": "Built-in",
+          "vib": "5.9"
+        }
+      },
+      {
+        "model_code": "GA80U5125ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "125",
+          "nd_a": "125",
+          "hd_hp": "100",
+          "hd_a": "99",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U5144ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "150",
+          "nd_a": "144",
+          "hd_hp": "125",
+          "hd_a": "125",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U5192ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "200",
+          "nd_a": "192",
+          "hd_hp": "150",
+          "hd_a": "172",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U5242ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "250",
+          "nd_a": "242",
+          "hd_hp": "200",
+          "hd_a": "192",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U5289ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "300",
+          "nd_a": "289",
+          "hd_hp": "250",
+          "hd_a": "242",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U5382ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "400",
+          "nd_a": "382",
+          "hd_hp": "350",
+          "hd_a": "336",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U5412ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "450",
+          "nd_a": "412",
+          "hd_hp": "400",
+          "hd_a": "382",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      },
+      {
+        "model_code": "GA80U5472ABM",
+        "specs": {
+          "volt": "600 V",
+          "nd_hp": "500",
+          "nd_a": "472",
+          "hd_hp": "450",
+          "hd_a": "412",
+          "brake": "External (CDBR module)",
+          "vib": "2.0"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "AI-A3",
+        "category_en": "I/O option card",
+        "category_th": "การ์ด I/O เสริม",
+        "description_en": "3 additional analog inputs (13-bit signed)",
+        "description_th": "อินพุตอนาล็อกเพิ่ม 3 จุด (13 บิต)"
+      },
+      {
+        "model_code": "AO-A3",
+        "category_en": "I/O option card",
+        "category_th": "การ์ด I/O เสริม",
+        "description_en": "2 additional analog outputs",
+        "description_th": "เอาต์พุตอนาล็อกเพิ่ม 2 จุด"
+      },
+      {
+        "model_code": "DI-A3",
+        "category_en": "I/O option card",
+        "category_th": "การ์ด I/O เสริม",
+        "description_en": "16 additional digital inputs",
+        "description_th": "อินพุตดิจิทัลเพิ่ม 16 จุด"
+      },
+      {
+        "model_code": "DI-101",
+        "category_en": "I/O option card",
+        "category_th": "การ์ด I/O เสริม",
+        "description_en": "120 VAC digital interface",
+        "description_th": "อินเทอร์เฟซดิจิทัล 120 VAC"
+      },
+      {
+        "model_code": "DO-A3",
+        "category_en": "I/O option card",
+        "category_th": "การ์ด I/O เสริม",
+        "description_en": "8 additional digital outputs",
+        "description_th": "เอาต์พุตดิจิทัลเพิ่ม 8 จุด"
+      },
+      {
+        "model_code": "PG-X3",
+        "category_en": "Feedback option card",
+        "category_th": "การ์ดฟีดแบ็ก",
+        "description_en": "Incremental encoder interface, line driver",
+        "description_th": "อินเทอร์เฟซเอนโค้ดเดอร์แบบ incremental (line driver)"
+      },
+      {
+        "model_code": "PG-B3",
+        "category_en": "Feedback option card",
+        "category_th": "การ์ดฟีดแบ็ก",
+        "description_en": "Incremental encoder interface",
+        "description_th": "อินเทอร์เฟซเอนโค้ดเดอร์แบบ incremental"
+      },
+      {
+        "model_code": "PG-RT3",
+        "category_en": "Feedback option card",
+        "category_th": "การ์ดฟีดแบ็ก",
+        "description_en": "Resolver interface",
+        "description_th": "อินเทอร์เฟซรีโซลเวอร์"
+      },
+      {
+        "model_code": "PG-F3",
+        "category_en": "Feedback option card",
+        "category_th": "การ์ดฟีดแบ็ก",
+        "description_en": "Absolute encoder interface (EnDat, HIPERFACE)",
+        "description_th": "อินเทอร์เฟซเอนโค้ดเดอร์แบบ absolute (EnDat, HIPERFACE)"
+      },
+      {
+        "model_code": "JOHB-SMP3-MA",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "Multi-protocol dual-port Ethernet (EtherNet/IP, Modbus TCP/IP, PROFINET, EtherCAT, BACnet/IP, MECHATROLINK-4)",
+        "description_th": "การ์ดสื่อสาร Multi-protocol dual-port Ethernet (EtherNet/IP, Modbus TCP/IP, PROFINET, EtherCAT, BACnet/IP, MECHATROLINK-4)"
+      },
+      {
+        "model_code": "SI-P3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "PROFIBUS-DP",
+        "description_th": "การ์ดสื่อสาร PROFIBUS-DP"
+      },
+      {
+        "model_code": "SI-N3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "DeviceNet",
+        "description_th": "การ์ดสื่อสาร DeviceNet"
+      },
+      {
+        "model_code": "SI-W3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "LonWorks",
+        "description_th": "การ์ดสื่อสาร LonWorks"
+      },
+      {
+        "model_code": "SI-B3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "BACnet MS/TP",
+        "description_th": "การ์ดสื่อสาร BACnet MS/TP"
+      },
+      {
+        "model_code": "SI-J3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "APOGEE/Metasys",
+        "description_th": "การ์ดสื่อสาร APOGEE/Metasys"
+      },
+      {
+        "model_code": "SI-S3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "CANopen",
+        "description_th": "การ์ดสื่อสาร CANopen"
+      },
+      {
+        "model_code": "SI-C3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "CC-Link",
+        "description_th": "การ์ดสื่อสาร CC-Link"
+      },
+      {
+        "model_code": "SI-T3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "MECHATROLINK-II",
+        "description_th": "การ์ดสื่อสาร MECHATROLINK-II"
+      },
+      {
+        "model_code": "SI-ET3",
+        "category_en": "Communication option",
+        "category_th": "การ์ดสื่อสาร",
+        "description_en": "MECHATROLINK-III",
+        "description_th": "การ์ดสื่อสาร MECHATROLINK-III"
+      },
+      {
+        "model_code": "JVOP-KPLCA04MEB",
+        "category_en": "Keypad",
+        "category_th": "คีย์แพด",
+        "description_en": "Standard LCD local/remote keypad",
+        "description_th": "คีย์แพด LCD มาตรฐาน ใช้ที่ตัวไดรฟ์หรือระยะไกล"
+      },
+      {
+        "model_code": "JVOP-KPLCC04MBB",
+        "category_en": "Keypad",
+        "category_th": "คีย์แพด",
+        "description_en": "LCD keypad with Bluetooth for DriveWizard Mobile",
+        "description_th": "คีย์แพด LCD มี Bluetooth ใช้กับ DriveWizard Mobile"
+      },
+      {
+        "model_code": "900-192-933-001",
+        "category_en": "Keypad mounting kit",
+        "category_th": "ชุดติดตั้งคีย์แพด",
+        "description_en": "Type 1 LCD keypad panel mount kit A (tapped holes)",
+        "description_th": "ชุดติดคีย์แพดบนหน้าตู้ Type 1 แบบ A (รูเกลียว)"
+      },
+      {
+        "model_code": "900-192-933-002",
+        "category_en": "Keypad mounting kit",
+        "category_th": "ชุดติดตั้งคีย์แพด",
+        "description_en": "Type 1 LCD keypad panel mount kit B (for panel studs)",
+        "description_th": "ชุดติดคีย์แพดบนหน้าตู้ Type 1 แบบ B (ใช้สตัด)"
+      },
+      {
+        "model_code": "900-239-230-001",
+        "category_en": "Keypad mounting kit",
+        "category_th": "ชุดติดตั้งคีย์แพด",
+        "description_en": "Type 12/3R LCD keypad panel mount (embedded studs)",
+        "description_th": "ชุดติดคีย์แพดบนหน้าตู้ Type 12/3R"
+      },
+      {
+        "model_code": "UUX001955",
+        "category_en": "Keypad mounting kit",
+        "category_th": "ชุดติดตั้งคีย์แพด",
+        "description_en": "Type 4X LCD keypad panel mount kit",
+        "description_th": "ชุดติดคีย์แพดบนหน้าตู้ Type 4X"
+      },
+      {
+        "model_code": "UWR0051",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Keypad remote mount cable, 1 m",
+        "description_th": "สายต่อคีย์แพดระยะไกล 1 m"
+      },
+      {
+        "model_code": "UWR0052",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Keypad remote mount cable, 3 m",
+        "description_th": "สายต่อคีย์แพดระยะไกล 3 m"
+      },
+      {
+        "model_code": "UWR01258",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "USB cable for PC to drive communication, 3 m",
+        "description_th": "สาย USB ต่อ PC กับไดรฟ์ 3 m"
+      },
+      {
+        "model_code": "UWR01516-B",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "USB Mini-B to USB Micro-B (OTG), 2 m",
+        "description_th": "สาย USB Mini-B เป็น Micro-B (OTG) 2 m"
+      },
+      {
+        "model_code": "UWR01516-C",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "USB Mini-B to USB Type-C (OTG), 2 m",
+        "description_th": "สาย USB Mini-B เป็น Type-C (OTG) 2 m"
+      },
+      {
+        "model_code": "CDBR-20220D",
+        "category_en": "Braking transistor module",
+        "category_th": "โมดูลทรานซิสเตอร์เบรก",
+        "description_en": "Dynamic braking transistor module, 240 V class",
+        "description_th": "โมดูลทรานซิสเตอร์เบรก ระดับ 240 V"
+      },
+      {
+        "model_code": "CDBR-20370D",
+        "category_en": "Braking transistor module",
+        "category_th": "โมดูลทรานซิสเตอร์เบรก",
+        "description_en": "Dynamic braking transistor module, 240 V class",
+        "description_th": "โมดูลทรานซิสเตอร์เบรก ระดับ 240 V"
+      },
+      {
+        "model_code": "CDBR-20550D",
+        "category_en": "Braking transistor module",
+        "category_th": "โมดูลทรานซิสเตอร์เบรก",
+        "description_en": "Dynamic braking transistor module, 240 V class",
+        "description_th": "โมดูลทรานซิสเตอร์เบรก ระดับ 240 V"
+      },
+      {
+        "model_code": "CDBR-21100D",
+        "category_en": "Braking transistor module",
+        "category_th": "โมดูลทรานซิสเตอร์เบรก",
+        "description_en": "Dynamic braking transistor module, 240 V class",
+        "description_th": "โมดูลทรานซิสเตอร์เบรก ระดับ 240 V"
+      },
+      {
+        "model_code": "CDBR-40300D",
+        "category_en": "Braking transistor module",
+        "category_th": "โมดูลทรานซิสเตอร์เบรก",
+        "description_en": "Dynamic braking transistor module, 480 V class",
+        "description_th": "โมดูลทรานซิสเตอร์เบรก ระดับ 480 V"
+      },
+      {
+        "model_code": "CDBR-40450D",
+        "category_en": "Braking transistor module",
+        "category_th": "โมดูลทรานซิสเตอร์เบรก",
+        "description_en": "Dynamic braking transistor module, 480 V class",
+        "description_th": "โมดูลทรานซิสเตอร์เบรก ระดับ 480 V"
+      },
+      {
+        "model_code": "CDBR-40900D",
+        "category_en": "Braking transistor module",
+        "category_th": "โมดูลทรานซิสเตอร์เบรก",
+        "description_en": "Dynamic braking transistor module, 480 V class",
+        "description_th": "โมดูลทรานซิสเตอร์เบรก ระดับ 480 V"
+      },
+      {
+        "model_code": "CDBR-42200D",
+        "category_en": "Braking transistor module",
+        "category_th": "โมดูลทรานซิสเตอร์เบรก",
+        "description_en": "Dynamic braking transistor module, 480 V class",
+        "description_th": "โมดูลทรานซิสเตอร์เบรก ระดับ 480 V"
+      },
+      {
+        "model_code": "CDBR-50370D",
+        "category_en": "Braking transistor module",
+        "category_th": "โมดูลทรานซิสเตอร์เบรก",
+        "description_en": "Dynamic braking transistor module, 600 V class",
+        "description_th": "โมดูลทรานซิสเตอร์เบรก ระดับ 600 V"
+      },
+      {
+        "model_code": "CDBR-51100D",
+        "category_en": "Braking transistor module",
+        "category_th": "โมดูลทรานซิสเตอร์เบรก",
+        "description_en": "Dynamic braking transistor module, 600 V class",
+        "description_th": "โมดูลทรานซิสเตอร์เบรก ระดับ 600 V"
+      },
+      {
+        "model_code": "CDBR-53000D",
+        "category_en": "Braking transistor module",
+        "category_th": "โมดูลทรานซิสเตอร์เบรก",
+        "description_en": "Dynamic braking transistor module, 600 V class",
+        "description_th": "โมดูลทรานซิสเตอร์เบรก ระดับ 600 V"
+      }
+    ]
   }
 }

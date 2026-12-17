@@ -455,24 +455,787 @@
       "model_prefixes (left for main agent)"
     ],
     "inferred": [
-      { "field": "tagline / tagline_th", "text": "AI-powered autofocus multi-code reader and in-line verifier...", "why": "Built from brochure p.1-2 and datasheet p.1." },
-      { "field": "description / description_th", "text": "Whole paragraph", "why": "Summarized from datasheet p.1-3, 12, 16 and brochure p.2-16." },
-      { "field": "highlights", "text": "All 8 titles, bodies and notes", "why": "Condensed from brochure p.5, 8-10, 14, 16, 18 and datasheet p.16; titles chosen by editor. 'Washdown-ready housing' title is editor wording for IP69K." },
-      { "field": "key_specs", "text": "'55 to 2,000 mm (depending on lens)', 'Up to 4,000 parts per minute', grouping and labels", "why": "Min/max picked from datasheet p.12 lens table; speed from brochure p.10/16 and brief." },
-      { "field": "spec_groups", "text": "Lineup rows with □ placeholders, grouping, 'Front window options', 'Notes' row", "why": "Condensed from ordering tables p.2-3 and model structure p.2; grouping chosen by editor." },
-      { "field": "spec_groups humidity", "text": "'(with no condensation)'", "why": "From brochure p.30; datasheet p.16 omits it." },
-      { "field": "units", "text": "µs, µm, °C, ×, m/s²", "why": "pdftotext output these as missing or '?' characters; restored from context and the brochure text." },
-      { "field": "applications_en / applications_th / application_items", "text": "Industries and 7 application titles", "why": "Taken from brochure p.2, p.11 and product brief p.1; Thai by editor." },
-      { "field": "is_new", "text": "true", "why": "Brochure calls it 'next generation'; no explicit new-product flag." }
+      {
+        "field": "tagline / tagline_th",
+        "text": "AI-powered autofocus multi-code reader and in-line verifier...",
+        "why": "Built from brochure p.1-2 and datasheet p.1."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from datasheet p.1-3, 12, 16 and brochure p.2-16."
+      },
+      {
+        "field": "highlights",
+        "text": "All 8 titles, bodies and notes",
+        "why": "Condensed from brochure p.5, 8-10, 14, 16, 18 and datasheet p.16; titles chosen by editor. 'Washdown-ready housing' title is editor wording for IP69K."
+      },
+      {
+        "field": "key_specs",
+        "text": "'55 to 2,000 mm (depending on lens)', 'Up to 4,000 parts per minute', grouping and labels",
+        "why": "Min/max picked from datasheet p.12 lens table; speed from brochure p.10/16 and brief."
+      },
+      {
+        "field": "spec_groups",
+        "text": "Lineup rows with □ placeholders, grouping, 'Front window options', 'Notes' row",
+        "why": "Condensed from ordering tables p.2-3 and model structure p.2; grouping chosen by editor."
+      },
+      {
+        "field": "spec_groups humidity",
+        "text": "'(with no condensation)'",
+        "why": "From brochure p.30; datasheet p.16 omits it."
+      },
+      {
+        "field": "units",
+        "text": "µs, µm, °C, ×, m/s²",
+        "why": "pdftotext output these as missing or '?' characters; restored from context and the brochure text."
+      },
+      {
+        "field": "applications_en / applications_th / application_items",
+        "text": "Industries and 7 application titles",
+        "why": "Taken from brochure p.2, p.11 and product brief p.1; Thai by editor."
+      },
+      {
+        "field": "is_new",
+        "text": "true",
+        "why": "Brochure calls it 'next generation'; no explicit new-product flag."
+      }
     ],
     "needs_manual_download": [
-      { "file": "vhv5-f_q357-e-03.pdf (VHV5-F catalog, ia.omron.com; 403 for scripts)", "url": "https://www.ia.omron.com/data_pdf/cat/vhv5-f_q357-e-03.pdf" },
-      { "file": "vhv5-f_sdnc-048_1_3.pdf (Japanese catalog, fa.omron.co.jp; 403 for scripts)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/vhv5-f_sdnc-048_1_3.pdf?id=3946" },
-      { "file": "ia.omron.com product family pages (403 for scripts)", "url": "https://www.ia.omron.com/products/family/3946/specification.html" }
+      {
+        "file": "vhv5-f_q357-e-03.pdf (VHV5-F catalog, ia.omron.com; 403 for scripts)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/vhv5-f_q357-e-03.pdf"
+      },
+      {
+        "file": "vhv5-f_sdnc-048_1_3.pdf (Japanese catalog, fa.omron.co.jp; 403 for scripts)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/vhv5-f_sdnc-048_1_3.pdf?id=3946"
+      },
+      {
+        "file": "ia.omron.com product family pages (403 for scripts)",
+        "url": "https://www.ia.omron.com/products/family/3946/specification.html"
+      }
     ],
     "variants": {
       "included": "Readers VHV5-F000{W,M,N,L}{023M,050M}-S{R,W}X (16 models); in-line verifiers VHV5-F000{M,N,L}{023M,050M}-SRV (6 models).",
       "prefix_check": "All models start with 'VHV5-F'. Accessories use VHV5-AM*, VHV5-AF*, V430-W*, FHV-VNB2/VNLB2, 61-000184-01, LIC-0801-009, 98-000265-0x, 97-000012-01, 98-9000311-01."
-    }
+    },
+    "comparison_sources": [
+      {
+        "label": "VHV5-F Autofocus Multicode Reader and In-Line Verifier datasheet (202504)",
+        "url": "https://assets.omron.com/asset/b7f4851a-5398-41fa-b5f9-d59a1857ad72/VHV5-Datasheet-202504.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models[].focus",
+        "text": "Wide 55–500, Medium 55–500, Narrow 100–1,000, Long 100–2,000 mm",
+        "why": "Lens table is misaligned in pdftotext (only 4 range values for 4 lenses on shifted lines); paired in order.",
+        "source": "VHV5-Datasheet-202504.pdf p.12"
+      },
+      {
+        "field": "comparison.models[].exposure",
+        "text": "16–300,000 µs (2.3 MP); 50–300,000 µs (5 MP)",
+        "why": "pdftotext dropped the µ sign ('16 s to 300,000 s'); µs restored from context. 5 MP note: 16 µs with strobe duration.",
+        "source": "VHV5-Datasheet-202504.pdf p.17"
+      },
+      {
+        "field": "comparison.models",
+        "text": "No Wide-lens In-Line Verifier models",
+        "why": "Datasheet lists SRV verifiers only with Medium/Narrow/Long lenses (wide lens not recommended for verification).",
+        "source": "VHV5-Datasheet-202504.pdf p.3"
+      },
+      {
+        "field": "comparison.accessories V430-WQ / V430-WQR",
+        "text": "WQ: 1, 3, 5 m; WQR: 3, 5 m",
+        "why": "Cable table lengths and part numbers are column-scrambled; paired by order.",
+        "source": "VHV5-Datasheet-202504.pdf p.5"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Image sensor",
+        "label_th": "เซนเซอร์ภาพ",
+        "value": "Monochrome CMOS, global shutter"
+      },
+      {
+        "label_en": "Focus",
+        "label_th": "โฟกัส",
+        "value": "Liquid lens autofocus"
+      },
+      {
+        "label_en": "Illumination",
+        "label_th": "ไฟส่องสว่าง",
+        "value": "8 high-power LEDs: white (6,500 K) or red (625 nm)"
+      },
+      {
+        "label_en": "Targeting optics",
+        "label_th": "ไฟเล็งเป้า",
+        "value": "Two green parallel LED spots"
+      },
+      {
+        "label_en": "1D symbologies",
+        "label_th": "รหัส 1D",
+        "value": "Code 39, Code 128, BC412, Interleaved 2 of 5, UPC/EAN, Codabar, Code 93, Pharmacode, PLANET, POSTNET, Japanese Post, Australian Post, Royal Mail, Intelligent Mail, KIX"
+      },
+      {
+        "label_en": "2D symbologies",
+        "label_th": "รหัส 2D",
+        "value": "Data Matrix (ECC 0-200), QR Code, Micro QR Code, Aztec Code, DotCode"
+      },
+      {
+        "label_en": "Stacked symbologies",
+        "label_th": "รหัสแบบซ้อน",
+        "value": "PDF417, MicroPDF417, GS1 DataBar (composite and stacked)"
+      },
+      {
+        "label_en": "ISO code quality",
+        "label_th": "การตรวจคุณภาพรหัส ISO",
+        "value": "Without verification license: validation only; with verification license: calibrated verification to ISO 15416:2016, ISO 15415:2011, ISO 29158:2020"
+      },
+      {
+        "label_en": "Reading angle",
+        "label_th": "มุมการอ่าน",
+        "value": "Pitch ±30°, skew ±30°, tilt ±180°"
+      },
+      {
+        "label_en": "Trigger",
+        "label_th": "ทริกเกอร์",
+        "value": "External (edge or level), serial (Ethernet, RS-232C), PLC"
+      },
+      {
+        "label_en": "Digital I/O",
+        "label_th": "Digital I/O",
+        "value": "3 inputs (IN1 trigger), 3 configurable outputs; optoisolated"
+      },
+      {
+        "label_en": "Connectivity",
+        "label_th": "การเชื่อมต่อ",
+        "value": "RS-232C, Ethernet TCP/IP, EtherNet/IP, PROFINET; 1000BASE-T"
+      },
+      {
+        "label_en": "Power supply",
+        "label_th": "แหล่งจ่ายไฟ",
+        "value": "PoE (IEEE 802.3at) or 24 VDC ±10%"
+      },
+      {
+        "label_en": "Current consumption",
+        "label_th": "กระแสไฟ",
+        "value": "PoE+ 50–57 VDC: 0.6 A max.; 24 VDC: 2.1 A max.; external light port: 1.5 A max."
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating: 0–45 °C; storage: -25–65 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "Operating and storage: 25–85%"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP65, IP67 (IEC 60529), IP69K (ISO 20653)"
+      },
+      {
+        "label_en": "Dimensions",
+        "label_th": "ขนาด",
+        "value": "57.5 × 50.5 × 75 mm (W × D × H); 89 mm high with connectors"
+      },
+      {
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "value": "372 g (main body)"
+      },
+      {
+        "label_en": "Materials",
+        "label_th": "วัสดุ",
+        "value": "Case: aluminum, black anodized; window: acrylic"
+      },
+      {
+        "label_en": "Software",
+        "label_th": "ซอฟต์แวร์",
+        "value": "WebLink"
+      }
+    ],
+    "columns": [
+      {
+        "key": "lens",
+        "label_en": "Lens",
+        "label_th": "เลนส์",
+        "unit": "",
+        "tab": "Optics",
+        "align": "left"
+      },
+      {
+        "key": "focal",
+        "label_en": "Focal length",
+        "label_th": "ความยาวโฟกัส",
+        "unit": "mm",
+        "tab": "Optics",
+        "align": "right"
+      },
+      {
+        "key": "focus",
+        "label_en": "Focus range",
+        "label_th": "ช่วงโฟกัส",
+        "unit": "mm",
+        "tab": "Optics",
+        "align": "right"
+      },
+      {
+        "key": "light",
+        "label_en": "Light color",
+        "label_th": "สีของแสง",
+        "unit": "",
+        "tab": "Optics",
+        "align": "left"
+      },
+      {
+        "key": "function",
+        "label_en": "Function",
+        "label_th": "ฟังก์ชัน",
+        "unit": "",
+        "tab": "Optics",
+        "align": "left"
+      },
+      {
+        "key": "mp",
+        "label_en": "Resolution",
+        "label_th": "ความละเอียด",
+        "unit": "MP",
+        "tab": "Image sensor",
+        "align": "right"
+      },
+      {
+        "key": "pixels",
+        "label_en": "Pixels, H × V",
+        "label_th": "จำนวนพิกเซล H × V",
+        "unit": "",
+        "tab": "Image sensor",
+        "align": "right"
+      },
+      {
+        "key": "pixel",
+        "label_en": "Pixel size",
+        "label_th": "ขนาดพิกเซล",
+        "unit": "µm",
+        "tab": "Image sensor",
+        "align": "right"
+      },
+      {
+        "key": "fps",
+        "label_en": "Frame rate",
+        "label_th": "อัตราเฟรม",
+        "unit": "fps",
+        "tab": "Image sensor",
+        "align": "right"
+      },
+      {
+        "key": "exposure",
+        "label_en": "Exposure",
+        "label_th": "เวลารับแสง",
+        "unit": "µs",
+        "tab": "Image sensor",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "VHV5-F000W023M-SRX",
+        "specs": {
+          "lens": "Wide",
+          "focal": "6.42",
+          "focus": "55–500",
+          "light": "Red",
+          "function": "Reader",
+          "mp": "2.3",
+          "pixels": "1920 × 1200",
+          "pixel": "3",
+          "fps": "80",
+          "exposure": "16–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000M023M-SRX",
+        "specs": {
+          "lens": "Medium",
+          "focal": "8.5",
+          "focus": "55–500",
+          "light": "Red",
+          "function": "Reader",
+          "mp": "2.3",
+          "pixels": "1920 × 1200",
+          "pixel": "3",
+          "fps": "80",
+          "exposure": "16–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000N023M-SRX",
+        "specs": {
+          "lens": "Narrow",
+          "focal": "12.5",
+          "focus": "100–1,000",
+          "light": "Red",
+          "function": "Reader",
+          "mp": "2.3",
+          "pixels": "1920 × 1200",
+          "pixel": "3",
+          "fps": "80",
+          "exposure": "16–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000L023M-SRX",
+        "specs": {
+          "lens": "Long",
+          "focal": "20",
+          "focus": "100–2,000",
+          "light": "Red",
+          "function": "Reader",
+          "mp": "2.3",
+          "pixels": "1920 × 1200",
+          "pixel": "3",
+          "fps": "80",
+          "exposure": "16–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000W050M-SRX",
+        "specs": {
+          "lens": "Wide",
+          "focal": "6.42",
+          "focus": "55–500",
+          "light": "Red",
+          "function": "Reader",
+          "mp": "5.0",
+          "pixels": "2472 × 2048",
+          "pixel": "2.74",
+          "fps": "40",
+          "exposure": "50–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000M050M-SRX",
+        "specs": {
+          "lens": "Medium",
+          "focal": "8.5",
+          "focus": "55–500",
+          "light": "Red",
+          "function": "Reader",
+          "mp": "5.0",
+          "pixels": "2472 × 2048",
+          "pixel": "2.74",
+          "fps": "40",
+          "exposure": "50–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000N050M-SRX",
+        "specs": {
+          "lens": "Narrow",
+          "focal": "12.5",
+          "focus": "100–1,000",
+          "light": "Red",
+          "function": "Reader",
+          "mp": "5.0",
+          "pixels": "2472 × 2048",
+          "pixel": "2.74",
+          "fps": "40",
+          "exposure": "50–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000L050M-SRX",
+        "specs": {
+          "lens": "Long",
+          "focal": "20",
+          "focus": "100–2,000",
+          "light": "Red",
+          "function": "Reader",
+          "mp": "5.0",
+          "pixels": "2472 × 2048",
+          "pixel": "2.74",
+          "fps": "40",
+          "exposure": "50–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000W023M-SWX",
+        "specs": {
+          "lens": "Wide",
+          "focal": "6.42",
+          "focus": "55–500",
+          "light": "White",
+          "function": "Reader",
+          "mp": "2.3",
+          "pixels": "1920 × 1200",
+          "pixel": "3",
+          "fps": "80",
+          "exposure": "16–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000M023M-SWX",
+        "specs": {
+          "lens": "Medium",
+          "focal": "8.5",
+          "focus": "55–500",
+          "light": "White",
+          "function": "Reader",
+          "mp": "2.3",
+          "pixels": "1920 × 1200",
+          "pixel": "3",
+          "fps": "80",
+          "exposure": "16–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000N023M-SWX",
+        "specs": {
+          "lens": "Narrow",
+          "focal": "12.5",
+          "focus": "100–1,000",
+          "light": "White",
+          "function": "Reader",
+          "mp": "2.3",
+          "pixels": "1920 × 1200",
+          "pixel": "3",
+          "fps": "80",
+          "exposure": "16–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000L023M-SWX",
+        "specs": {
+          "lens": "Long",
+          "focal": "20",
+          "focus": "100–2,000",
+          "light": "White",
+          "function": "Reader",
+          "mp": "2.3",
+          "pixels": "1920 × 1200",
+          "pixel": "3",
+          "fps": "80",
+          "exposure": "16–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000W050M-SWX",
+        "specs": {
+          "lens": "Wide",
+          "focal": "6.42",
+          "focus": "55–500",
+          "light": "White",
+          "function": "Reader",
+          "mp": "5.0",
+          "pixels": "2472 × 2048",
+          "pixel": "2.74",
+          "fps": "40",
+          "exposure": "50–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000M050M-SWX",
+        "specs": {
+          "lens": "Medium",
+          "focal": "8.5",
+          "focus": "55–500",
+          "light": "White",
+          "function": "Reader",
+          "mp": "5.0",
+          "pixels": "2472 × 2048",
+          "pixel": "2.74",
+          "fps": "40",
+          "exposure": "50–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000N050M-SWX",
+        "specs": {
+          "lens": "Narrow",
+          "focal": "12.5",
+          "focus": "100–1,000",
+          "light": "White",
+          "function": "Reader",
+          "mp": "5.0",
+          "pixels": "2472 × 2048",
+          "pixel": "2.74",
+          "fps": "40",
+          "exposure": "50–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000L050M-SWX",
+        "specs": {
+          "lens": "Long",
+          "focal": "20",
+          "focus": "100–2,000",
+          "light": "White",
+          "function": "Reader",
+          "mp": "5.0",
+          "pixels": "2472 × 2048",
+          "pixel": "2.74",
+          "fps": "40",
+          "exposure": "50–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000M023M-SRV",
+        "specs": {
+          "lens": "Medium",
+          "focal": "8.5",
+          "focus": "55–500",
+          "light": "Red",
+          "function": "In-line verifier",
+          "mp": "2.3",
+          "pixels": "1920 × 1200",
+          "pixel": "3",
+          "fps": "80",
+          "exposure": "16–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000N023M-SRV",
+        "specs": {
+          "lens": "Narrow",
+          "focal": "12.5",
+          "focus": "100–1,000",
+          "light": "Red",
+          "function": "In-line verifier",
+          "mp": "2.3",
+          "pixels": "1920 × 1200",
+          "pixel": "3",
+          "fps": "80",
+          "exposure": "16–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000L023M-SRV",
+        "specs": {
+          "lens": "Long",
+          "focal": "20",
+          "focus": "100–2,000",
+          "light": "Red",
+          "function": "In-line verifier",
+          "mp": "2.3",
+          "pixels": "1920 × 1200",
+          "pixel": "3",
+          "fps": "80",
+          "exposure": "16–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000M050M-SRV",
+        "specs": {
+          "lens": "Medium",
+          "focal": "8.5",
+          "focus": "55–500",
+          "light": "Red",
+          "function": "In-line verifier",
+          "mp": "5.0",
+          "pixels": "2472 × 2048",
+          "pixel": "2.74",
+          "fps": "40",
+          "exposure": "50–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000N050M-SRV",
+        "specs": {
+          "lens": "Narrow",
+          "focal": "12.5",
+          "focus": "100–1,000",
+          "light": "Red",
+          "function": "In-line verifier",
+          "mp": "5.0",
+          "pixels": "2472 × 2048",
+          "pixel": "2.74",
+          "fps": "40",
+          "exposure": "50–300,000"
+        }
+      },
+      {
+        "model_code": "VHV5-F000L050M-SRV",
+        "specs": {
+          "lens": "Long",
+          "focal": "20",
+          "focus": "100–2,000",
+          "light": "Red",
+          "function": "In-line verifier",
+          "mp": "5.0",
+          "pixels": "2472 × 2048",
+          "pixel": "2.74",
+          "fps": "40",
+          "exposure": "50–300,000"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "VHV5-AM0",
+        "category_en": "Mounting",
+        "category_th": "อุปกรณ์ยึด",
+        "description_en": "L-bracket adjustable angle mounting kit",
+        "description_th": "ชุดขายึด L ปรับมุมได้"
+      },
+      {
+        "model_code": "VHV5-AM1",
+        "category_en": "Mounting",
+        "category_th": "อุปกรณ์ยึด",
+        "description_en": "Universal mounting block and heatsink kit",
+        "description_th": "ชุดบล็อกยึดอเนกประสงค์และฮีตซิงก์"
+      },
+      {
+        "model_code": "VHV5-AM2",
+        "category_en": "Mounting",
+        "category_th": "อุปกรณ์ยึด",
+        "description_en": "APG pan and tilt camera mount",
+        "description_th": "ขายึดกล้องปรับแพนและเอียง APG"
+      },
+      {
+        "model_code": "VHV5-AF0",
+        "category_en": "Front window",
+        "category_th": "หน้าต่างด้านหน้า",
+        "description_en": "Standard window (for Wide and Medium lens models)",
+        "description_th": "หน้าต่างมาตรฐาน (รุ่นเลนส์ Wide และ Medium)"
+      },
+      {
+        "model_code": "VHV5-AF1",
+        "category_en": "Front window",
+        "category_th": "หน้าต่างด้านหน้า",
+        "description_en": "Lensed window (for Narrow and Long lens models)",
+        "description_th": "หน้าต่างแบบมีเลนส์ (รุ่นเลนส์ Narrow และ Long)"
+      },
+      {
+        "model_code": "VHV5-AF2",
+        "category_en": "Front window",
+        "category_th": "หน้าต่างด้านหน้า",
+        "description_en": "Diffuser accessory",
+        "description_th": "ตัวกระจายแสง"
+      },
+      {
+        "model_code": "VHV5-AF3",
+        "category_en": "Front window",
+        "category_th": "หน้าต่างด้านหน้า",
+        "description_en": "Polarizer accessory",
+        "description_th": "ฟิลเตอร์โพลาไรซ์"
+      },
+      {
+        "model_code": "VHV5-AF4",
+        "category_en": "Front window",
+        "category_th": "หน้าต่างด้านหน้า",
+        "description_en": "Half polarizer accessory",
+        "description_th": "ฟิลเตอร์โพลาไรซ์ครึ่งหน้า"
+      },
+      {
+        "model_code": "FHV-VNB2 □M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "X-code to RJ45 Ethernet cable, high flex, straight; 2, 3, 5, 10, 20 m",
+        "description_th": "สาย Ethernet X-code เป็น RJ45 ทนการดัดงอ หัวตรง; 2, 3, 5, 10, 20 m"
+      },
+      {
+        "model_code": "FHV-VNLB2 □M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "X-code to RJ45 Ethernet cable, high flex, right-angle; 2, 3, 5, 10, 20 m",
+        "description_th": "สาย Ethernet X-code เป็น RJ45 ทนการดัดงอ หัวงอฉาก; 2, 3, 5, 10, 20 m"
+      },
+      {
+        "model_code": "V430-W8-□M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "M12 to flying leads, parallel I/O (power, DIO, RS-232); 3, 5, 10 m",
+        "description_th": "สาย M12 ปลายเปลือย Parallel I/O (ไฟ, DIO, RS-232); 3, 5, 10 m"
+      },
+      {
+        "model_code": "V430-W8LD-3M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "M12 to flying leads, parallel I/O, right angle back; 3 m",
+        "description_th": "สาย M12 ปลายเปลือย Parallel I/O หัวงอฉากด้านหลัง; 3 m"
+      },
+      {
+        "model_code": "V430-W8LU-3M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "M12 to flying leads, parallel I/O, right angle front; 3 m",
+        "description_th": "สาย M12 ปลายเปลือย Parallel I/O หัวงอฉากด้านหน้า; 3 m"
+      },
+      {
+        "model_code": "V430-WR-□M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Reader M12 to RS-232 breakout cable; 1, 3 m",
+        "description_th": "สายแยก M12 เป็น RS-232; 1, 3 m"
+      },
+      {
+        "model_code": "61-000184-01",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "To external light, 5-pin M12 plug to 5-pin M12 socket; 1 m",
+        "description_th": "สายต่อไฟภายนอก M12 5 ขา ปลั๊กเป็นซ็อกเก็ต; 1 m"
+      },
+      {
+        "model_code": "V430-WPLC-2M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Cable adapter for Omron PLC; 2 m",
+        "description_th": "สายอะแดปเตอร์สำหรับ PLC Omron; 2 m"
+      },
+      {
+        "model_code": "V430-WQ-□M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Reader interconnect cable, M12 socket to M12 plug; 1, 3, 5 m",
+        "description_th": "สายเชื่อมต่อเครื่องอ่าน M12 ซ็อกเก็ตเป็นปลั๊ก; 1, 3, 5 m"
+      },
+      {
+        "model_code": "V430-WQR-□M",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Reader interconnect cable with RS-232 breakout; 3, 5 m",
+        "description_th": "สายเชื่อมต่อเครื่องอ่าน พร้อมแยก RS-232; 3, 5 m"
+      },
+      {
+        "model_code": "LIC-0801-009",
+        "category_en": "License",
+        "category_th": "ไลเซนส์",
+        "description_en": "Verification license upgrade for VHV5-F readers (.LIC file)",
+        "description_th": "ไลเซนส์อัปเกรดการตรวจสอบรหัส สำหรับ VHV5-F (ไฟล์ .LIC)"
+      },
+      {
+        "model_code": "98-000265-01",
+        "category_en": "Calibration card",
+        "category_th": "การ์ดสอบเทียบ",
+        "description_en": "Kit, NIST-certified calibration card",
+        "description_th": "ชุดการ์ดสอบเทียบ รับรอง NIST"
+      },
+      {
+        "model_code": "98-000265-02",
+        "category_en": "Calibration card",
+        "category_th": "การ์ดสอบเทียบ",
+        "description_en": "Kit, standard calibration card",
+        "description_th": "ชุดการ์ดสอบเทียบมาตรฐาน"
+      },
+      {
+        "model_code": "97-000012-01",
+        "category_en": "Power supply",
+        "category_th": "แหล่งจ่ายไฟ",
+        "description_en": "Standard reader 24 V power supply (2.1 A), 1 m, US/Euro plug",
+        "description_th": "แหล่งจ่ายไฟ 24 V (2.1 A) สาย 1 m ปลั๊ก US/Euro"
+      },
+      {
+        "model_code": "98-9000311-01",
+        "category_en": "Power supply",
+        "category_th": "แหล่งจ่ายไฟ",
+        "description_en": "Single-port PoE injector, 30 W, IEEE 802.3at, 90–264 VAC (power cord not included)",
+        "description_th": "PoE injector พอร์ตเดียว 30 W, IEEE 802.3at, 90–264 VAC (ไม่รวมสายไฟ)"
+      }
+    ]
   }
 }
