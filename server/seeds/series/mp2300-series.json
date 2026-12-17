@@ -6,26 +6,10 @@
   "description": "The MP2300 is an all-in-one, compact machine controller in the MP2000 family that combines power supply, CPU, MECHATROLINK motion control (SVB), I/O and communication in one system. It consists of a Basic Module (JEPMC-MP2300 / JEPMC-MP2300-E) that performs motion control and sequence control, plus up to three Optional Modules for I/O, motion and communication, which can be inserted into any of the three slots. The built-in MECHATROLINK-I/II port controls up to 16 axes (up to 48 axes with two additional SVB Modules) with position, speed, torque and phase control, and Communication Modules add networks such as Ethernet, DeviceNet, PROFIBUS, EtherNet/IP, EtherCAT, PROFINET and CC-Link. Yaskawa lists the MP2300 as a legacy product that is no longer promoted and not intended for new applications.",
   "description_th": "MP2300 คือ Machine Controller แบบ all-in-one ขนาดกะทัดรัดในตระกูล MP2000 รวมแหล่งจ่ายไฟ CPU motion control ผ่าน MECHATROLINK (SVB) I/O และการสื่อสารไว้ในระบบเดียว ประกอบด้วย Basic Module (JEPMC-MP2300 / JEPMC-MP2300-E) ที่ทำ motion control และ sequence control และ Optional Module สูงสุด 3 ตัวสำหรับ I/O, motion และการสื่อสาร เสียบได้ทุกช่องจาก 3 ช่อง พอร์ต MECHATROLINK-I/II ในตัวควบคุมได้สูงสุด 16 แกน (สูงสุด 48 แกนเมื่อติดตั้ง SVB Module เพิ่ม 2 ตัว) รองรับการควบคุมตำแหน่ง ความเร็ว แรงบิด และเฟส และเพิ่มเครือข่าย เช่น Ethernet, DeviceNet, PROFIBUS, EtherNet/IP, EtherCAT, PROFINET และ CC-Link ได้ด้วย Communication Module ทั้งนี้ Yaskawa ระบุว่า MP2300 เป็นสินค้า legacy ไม่ได้โปรโมตแล้ว และไม่แนะนำสำหรับงานใหม่",
   "key_specs": [
-    {
-      "value": "48 axes",
-      "label_en": "Max. controlled axes (with two additional SVB Modules)",
-      "label_th": "จำนวนแกนสูงสุด (เมื่อติดตั้ง SVB Module เพิ่ม 2 ตัว)"
-    },
-    {
-      "value": "3 slots",
-      "label_en": "Option slots for Optional Modules",
-      "label_th": "ช่องเสียบ Optional Module"
-    },
-    {
-      "value": "8 MB",
-      "label_en": "Flash memory (user area 5.5 MB)",
-      "label_th": "หน่วยความจำ Flash (พื้นที่ผู้ใช้ 5.5 MB)"
-    },
-    {
-      "value": "10 Mbps",
-      "label_en": "MECHATROLINK-II baud rate",
-      "label_th": "ความเร็ว MECHATROLINK-II"
-    }
+    { "value": "48 axes", "label_en": "Max. controlled axes", "label_th": "จำนวนแกนสูงสุด", "note_en": "With two additional SVB Modules", "note_th": "เมื่อติดตั้ง SVB Module เพิ่ม 2 ตัว" },
+    { "value": "3 slots", "label_en": "Option slots", "label_th": "ช่องเสียบ Optional Module", "note_en": "", "note_th": "" },
+    { "value": "8 MB", "label_en": "Flash memory", "label_th": "หน่วยความจำ Flash", "note_en": "User area 5.5 MB", "note_th": "พื้นที่ผู้ใช้ 5.5 MB" },
+    { "value": "10 Mbps", "label_en": "MECHATROLINK-II baud rate", "label_th": "ความเร็ว MECHATROLINK-II", "note_en": "", "note_th": "" }
   ],
   "highlights": [
     {

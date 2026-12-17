@@ -6,26 +6,10 @@
   "description": "The NA Series is Omron's Programmable Terminal (Machine Interface) of the Sysmac automation platform. The NA5 is offered as widescreen 7-inch (NA5-7W), 9-inch (NA5-9W), 12.1-inch (NA5-12W) and 15.4-inch (NA5-15W) models with a TFT LCD of 16,770,000 colors (24 bit full color), 1,280 × 800 dots on the 12 and 15-inch models and 800 × 480 dots on the 7 and 9-inch models, an analog resistive touch panel that works with gloves, three capacitive function keys and silver or black frames. Every model has two Ethernet ports (10/100/1000BASE-T) that separate the control-device and maintenance segments, two USB Type-A ports, a USB Type-B port, an RS-232C port and an SD card slot. Together with NJ/NX/NY-series controllers and Sysmac Studio, the NA Series shares controller variables, runs Visual Basic code, and can be tested with the controller program in the Integrated Simulator. The current NA5-V2 is up to about 80% lighter than its predecessor NA5-V1 and keeps the clock running for up to 10 days without a battery. Soft-NA (NA-RTLD□□) provides NA5-equivalent functionality as a Windows application on a PC or panel PC.",
   "description_th": "NA Series คือ Programmable Terminal (Machine Interface) ของแพลตฟอร์ม Sysmac จาก Omron รุ่น NA5 มีจอ widescreen ขนาด 7 นิ้ว (NA5-7W), 9 นิ้ว (NA5-9W), 12.1 นิ้ว (NA5-12W) และ 15.4 นิ้ว (NA5-15W) ใช้จอ TFT LCD 16,770,000 สี (24 bit full color) ความละเอียด 1,280 × 800 dots ในรุ่น 12 และ 15 นิ้ว และ 800 × 480 dots ในรุ่น 7 และ 9 นิ้ว ทัชพาเนลแบบ analog resistive ใช้งานขณะสวมถุงมือได้ มี function key แบบ capacitive 3 ปุ่ม และมีกรอบสีเงินหรือสีดำให้เลือก ทุกรุ่นมีพอร์ต Ethernet 2 พอร์ต (10/100/1000BASE-T) แยกเครือข่ายอุปกรณ์ควบคุมกับเครือข่ายงานบำรุงรักษา พอร์ต USB Type-A 2 พอร์ต พอร์ต USB Type-B พอร์ต RS-232C และช่อง SD card เมื่อใช้ร่วมกับคอนโทรลเลอร์ NJ/NX/NY และ Sysmac Studio จะใช้ตัวแปรของคอนโทรลเลอร์ร่วมกันได้ เขียนโค้ดด้วย Visual Basic และทดสอบพร้อมโปรแกรมคอนโทรลเลอร์ใน Integrated Simulator รุ่นปัจจุบัน NA5-V2 เบากว่ารุ่นก่อนหน้า NA5-V1 ได้ถึงประมาณ 80% และนาฬิกา RTC ทำงานต่อได้สูงสุด 10 วันโดยไม่ต้องใช้แบตเตอรี่ นอกจากนี้ Soft-NA (NA-RTLD□□) ให้ฟังก์ชันเทียบเท่า NA5 ในรูปแบบแอปพลิเคชัน Windows บน PC หรือ panel PC",
   "key_specs": [
-    {
-      "value": "7 to 15.4 inch (widescreen)",
-      "label_en": "Screen size (TFT LCD)",
-      "label_th": "ขนาดจอ (TFT LCD)"
-    },
-    {
-      "value": "16,770,000 (24 bit full color)",
-      "label_en": "Display colors",
-      "label_th": "จำนวนสีที่แสดงผล"
-    },
-    {
-      "value": "1,280 × 800 dots (12/15 inch)",
-      "label_en": "Max. resolution",
-      "label_th": "ความละเอียดสูงสุด"
-    },
-    {
-      "value": "2 × 10/100/1000BASE-T",
-      "label_en": "Ethernet ports",
-      "label_th": "พอร์ต Ethernet"
-    }
+    { "value": "7–15.4 inch", "label_en": "Screen size", "label_th": "ขนาดจอ", "note_en": "Widescreen; TFT LCD", "note_th": "Widescreen; TFT LCD" },
+    { "value": "16,770,000", "label_en": "Display colors", "label_th": "จำนวนสีที่แสดงผล", "note_en": "24 bit full color", "note_th": "24 bit full color" },
+    { "value": "1,280 × 800", "label_en": "Max. resolution", "label_th": "ความละเอียดสูงสุด", "note_en": "12.1 / 15.4 inch models", "note_th": "รุ่น 12.1 / 15.4 นิ้ว" },
+    { "value": "2 ports", "label_en": "Ethernet ports", "label_th": "พอร์ต Ethernet", "note_en": "10/100/1000BASE-T", "note_th": "10/100/1000BASE-T" }
   ],
   "highlights": [
     {

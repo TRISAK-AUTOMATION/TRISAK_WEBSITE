@@ -6,26 +6,10 @@
   "description": "V600 is an Omron RFID system that communicates at 530 kHz. The family includes Read/Write Heads (V600-H), Amplifiers (V600-HA), battery-less EEPROM Data Carriers with 254 bytes (V600-D23P) and 8K-byte Data Carriers (V600-D8K), ID Controllers (V600-CA5D), handheld Reader Writers (V600-CH) and ID Sensor Units for CJ/CS PLCs (CJ1W-V600, CS1W-V600). Omron has discontinued the series and recommends the V680 series as replacement; V680 uses a different frequency (13.56 MHz) and cannot be mixed with V600.",
   "description_th": "V600 คือระบบ RFID ของ Omron ที่สื่อสารด้วยความถี่ 530 kHz ประกอบด้วยหัวอ่าน/เขียน (V600-H) แอมพลิฟายเออร์ (V600-HA) Data Carrier แบบไม่ใช้แบตเตอรี่หน่วยความจำ EEPROM 254 bytes (V600-D23P) และ Data Carrier ขนาด 8K bytes (V600-D8K) ID Controller (V600-CA5D) เครื่องอ่าน/เขียนแบบมือถือ (V600-CH) และ ID Sensor Unit สำหรับ PLC ตระกูล CJ/CS (CJ1W-V600, CS1W-V600) ปัจจุบัน Omron เลิกผลิตแล้วและแนะนำให้ใช้ V680 แทน ซึ่งใช้ความถี่ต่างกัน (13.56 MHz) จึงใช้ร่วมกับ V600 ไม่ได้",
   "key_specs": [
-    {
-      "value": "530 kHz",
-      "label_en": "Communications frequency",
-      "label_th": "ความถี่การสื่อสาร"
-    },
-    {
-      "value": "254 bytes",
-      "label_en": "Memory capacity (V600-D23P Data Carriers, EEPROM)",
-      "label_th": "ความจุหน่วยความจำ (Data Carrier V600-D23P แบบ EEPROM)"
-    },
-    {
-      "value": "8K bytes",
-      "label_en": "Memory capacity (V600-D8K Data Carriers)",
-      "label_th": "ความจุหน่วยความจำ (Data Carrier V600-D8K)"
-    },
-    {
-      "value": "IP67",
-      "label_en": "Degree of protection, V600-D23P53/54/55 and V600-D23P61 (IEC 60529)",
-      "label_th": "ระดับการป้องกัน V600-D23P53/54/55 และ V600-D23P61 (IEC 60529)"
-    }
+    { "value": "530 kHz", "label_en": "Communications frequency", "label_th": "ความถี่การสื่อสาร", "note_en": "", "note_th": "" },
+    { "value": "254 bytes", "label_en": "Memory capacity", "label_th": "ความจุหน่วยความจำ", "note_en": "V600-D23P Data Carriers, EEPROM", "note_th": "Data Carrier V600-D23P แบบ EEPROM" },
+    { "value": "8K bytes", "label_en": "Memory capacity", "label_th": "ความจุหน่วยความจำ", "note_en": "V600-D8K Data Carriers", "note_th": "Data Carrier V600-D8K" },
+    { "value": "IP67", "label_en": "Protection", "label_th": "ระดับการป้องกัน", "note_en": "V600-D23P53/54/55, D23P61", "note_th": "V600-D23P53/54/55, D23P61" }
   ],
   "highlights": [
     {

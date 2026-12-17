@@ -6,26 +6,10 @@
   "description": "D1000 is a regenerative converter unit, a low-harmonic active front end that supplies a controlled DC bus to inverter drives, servo drives or robots and feeds excess braking energy back to the power grid instead of dissipating it as heat in braking resistors. It is available for three-phase 200 to 240 VAC (rated output capacity 5 to 130 kW, 330 VDC output) and three-phase 380 to 480 VAC (5 to 630 kW, 660 VDC output). The sinusoidal input current has a total harmonic distortion of less than 5% and an input power factor of 0.99 min. at rated operation, and the DC voltage can be boosted so connected drives get the same DC voltage regardless of the supply voltage. Overload capability is 150% of rated output current for 60 s. D1000 can supply one drive (1:1) or several drives on a shared DC bus (1:n). It is sold as a kit with one part number that includes the D1000 unit, input reactor(s), a harmonic filter module or kit and, optionally, an EMC filter.",
   "description_th": "D1000 คือชุดแปลงไฟแบบรีเจนเนอเรทีฟ (active front end ฮาร์มอนิกต่ำ) จ่ายไฟ DC bus ที่ควบคุมแรงดันได้ให้อินเวอร์เตอร์ เซอร์โวไดรฟ์ หรือหุ่นยนต์ และคืนพลังงานส่วนเกินจากการเบรกกลับเข้าระบบไฟ แทนที่จะทิ้งเป็นความร้อนในตัวต้านทานเบรก มีรุ่นสำหรับไฟ 200 ถึง 240 VAC 3 เฟส (พิกัดกำลังเอาต์พุต 5 ถึง 130 kW, เอาต์พุต 330 VDC) และ 380 ถึง 480 VAC 3 เฟส (5 ถึง 630 kW, เอาต์พุต 660 VDC) กระแสอินพุตเป็นรูปไซน์ มีความเพี้ยนฮาร์มอนิกรวมต่ำกว่า 5% และ power factor อินพุตไม่ต่ำกว่า 0.99 ที่พิกัด แรงดัน DC เพิ่ม (boost) ได้ อินเวอร์เตอร์ที่ต่ออยู่จึงได้แรงดัน DC เท่าเดิมไม่ว่าแรงดันไฟเข้าจะเป็นเท่าใด รับโหลดเกินได้ 150% ของกระแสพิกัด 60 วินาที D1000 จ่ายไฟให้อินเวอร์เตอร์ตัวเดียว (1:1) หรือหลายตัวบน DC bus ร่วม (1:n) ได้ จำหน่ายเป็นชุด kit รหัสเดียว ประกอบด้วยตัว D1000, input reactor, harmonic filter module หรือ filter kit และ EMC filter (เลือกได้)",
   "key_specs": [
-    {
-      "value": "5 to 130 kW (200 V class), 5 to 630 kW (400 V class)",
-      "label_en": "Rated output capacity",
-      "label_th": "พิกัดกำลังเอาต์พุต"
-    },
-    {
-      "value": "3-phase 200 to 240 VAC / 3-phase 380 to 480 VAC",
-      "label_en": "Power supply",
-      "label_th": "แหล่งจ่ายไฟ"
-    },
-    {
-      "value": "Less than 5% THD, power factor 0.99 min.",
-      "label_en": "Input current harmonics",
-      "label_th": "ฮาร์มอนิกกระแสอินพุต"
-    },
-    {
-      "value": "150% of rated output current for 60 s",
-      "label_en": "Overload capability",
-      "label_th": "พิกัดโหลดเกิน"
-    }
+    { "value": "5–630 kW", "label_en": "Rated output capacity", "label_th": "พิกัดกำลังเอาต์พุต", "note_en": "200 V: 5–130 kW · 400 V: 5–630 kW", "note_th": "คลาส 200 V: 5–130 kW · 400 V: 5–630 kW" },
+    { "value": "200 / 400 V", "label_en": "Power supply", "label_th": "แหล่งจ่ายไฟ", "note_en": "3-phase 200–240 / 380–480 VAC", "note_th": "3 เฟส 200–240 / 380–480 VAC" },
+    { "value": "< 5% THD", "label_en": "Input current harmonics", "label_th": "ฮาร์มอนิกกระแสอินพุต", "note_en": "Power factor 0.99 min.", "note_th": "Power factor ต่ำสุด 0.99" },
+    { "value": "150% 60 s", "label_en": "Overload capability", "label_th": "พิกัดโหลดเกิน", "note_en": "Of rated output current", "note_th": "ของกระแสเอาต์พุตพิกัด" }
   ],
   "highlights": [
     {

@@ -6,26 +6,10 @@
   "description": "The NYB is Omron's NY-series Industrial Box PC, designed to be powerful, reliable and scalable for visualization, data handling, measuring and controlling. It has no internal cables, a simplified thermal design and industrial Intel CPUs with long availability (100% operation, minimal 10 years). Processor options range from Intel Atom x5-E3940 and x6425RE, Celeron 3965U and Core i3/i5/i7 to Xeon W-11865MRE, with fanless (passive) or fan-cooled models, 2 to 96 GB DDR4 or DDR3L memory (ECC available on Xeon models), SSD or CFast storage and hardware RAID1 on selected models. Every model has three Ethernet ports, USB 3.0 and USB 2.0 ports, a watchdog and TPM, and runs on 24 VDC. One optional interface can be selected per system: RS-232C, DVI-D, DisplayPort++, NY Monitor Link (monitor up to 100 m over an Ethernet cable) or GigE LAN, and models with a PCIe slot take a standard-height, half-length card. Windows 10 IoT Enterprise LTSB/LTSC or Windows 11 IoT Enterprise 2024 LTSC (64 bit) is pre-installed, together with Omron's Industrial PC support utilities.",
   "description_th": "NYB คือ Industrial Box PC ตระกูล NY ของ Omron ออกแบบให้แรง เชื่อถือได้ และขยายได้ สำหรับงานแสดงผล จัดการข้อมูล วัดค่า และควบคุม ภายในไม่มีสายเคเบิล ใช้การระบายความร้อนแบบเรียบง่าย และใช้ CPU Intel เกรดอุตสาหกรรมที่มีจำหน่ายยาวนาน (ทำงาน 100% ได้อย่างน้อย 10 ปี) มี CPU ให้เลือกตั้งแต่ Intel Atom x5-E3940 และ x6425RE, Celeron 3965U, Core i3/i5/i7 ไปจนถึง Xeon W-11865MRE ทั้งรุ่นไม่มีพัดลม (passive cooling) และรุ่นมีพัดลม หน่วยความจำ DDR4 หรือ DDR3L ตั้งแต่ 2 ถึง 96 GB (รุ่น Xeon เลือกแบบ ECC ได้) ใช้ SSD หรือ CFast และบางรุ่นรองรับ hardware RAID1 ทุกรุ่นมีพอร์ต Ethernet 3 พอร์ต พอร์ต USB 3.0 และ USB 2.0 มี watchdog และ TPM และใช้ไฟ 24 VDC เลือกพอร์ตเสริมได้ 1 แบบต่อระบบ ได้แก่ RS-232C, DVI-D, DisplayPort++, NY Monitor Link (ต่อจอได้ไกลถึง 100 m ด้วยสาย Ethernet) หรือ GigE LAN รุ่นที่มีช่อง PCIe ใส่การ์ดแบบ standard height ยาวครึ่งความยาว (half length) ได้ ติดตั้ง Windows 10 IoT Enterprise LTSB/LTSC หรือ Windows 11 IoT Enterprise 2024 LTSC (64 bit) มาให้ พร้อมยูทิลิตีสำหรับ Industrial PC ของ Omron",
   "key_specs": [
-    {
-      "value": "Atom x5-E3940 to Xeon W-11865MRE",
-      "label_en": "CPU range (Intel, industrial grade)",
-      "label_th": "CPU ที่เลือกได้ (Intel เกรดอุตสาหกรรม)"
-    },
-    {
-      "value": "Up to 96 GB",
-      "label_en": "Max. main memory",
-      "label_th": "หน่วยความจำหลักสูงสุด"
-    },
-    {
-      "value": "3 ports",
-      "label_en": "Ethernet",
-      "label_th": "พอร์ต Ethernet"
-    },
-    {
-      "value": "24 VDC",
-      "label_en": "Power supply",
-      "label_th": "แรงดันไฟเลี้ยง"
-    }
+    { "value": "8 cores", "label_en": "Max. CPU cores", "label_th": "จำนวนคอร์ CPU สูงสุด", "note_en": "Xeon W-11865MRE, 16 threads", "note_th": "Xeon W-11865MRE, 16 เธรด" },
+    { "value": "Up to 96 GB", "label_en": "Max. main memory", "label_th": "หน่วยความจำหลักสูงสุด", "note_en": "", "note_th": "" },
+    { "value": "3 ports", "label_en": "Ethernet", "label_th": "พอร์ต Ethernet", "note_en": "", "note_th": "" },
+    { "value": "24 VDC", "label_en": "Power supply", "label_th": "แรงดันไฟเลี้ยง", "note_en": "", "note_th": "" }
   ],
   "highlights": [
     {

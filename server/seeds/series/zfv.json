@@ -6,26 +6,10 @@
   "description": "ZFV is an image-processing system in a sensor format. An inspection is set up in a few steps with the 1.8-inch TFT colour LCD and menu keys on the amplifier unit, with no PC needed, and the screen shows live images during set-up and operation. Gray scale (ZFV-A□ amplifiers, ZFV-SR□ heads) and colour (ZFV-CA□ amplifiers, ZFV-SC□ heads) versions offer pattern, brightness, area, width, position, count and character tools, plus hue inspection on the colour version, with one tool selected at a time. Six sensor heads with focus adjustment cover fields of view from 5 mm to 150 mm, settings are stored for 8 banks, and up to five amplifier units can be snapped together, with a ZS-DSU data storage unit for logging. Omron Japan lists ZFV and ZFV-C as orders closed in March 2021.",
   "description_th": "ZFV คือระบบประมวลผลภาพในรูปแบบเซนเซอร์ ตั้งค่างานตรวจสอบได้ในไม่กี่ขั้นตอนด้วยจอ TFT LCD สีขนาด 1.8 นิ้ว และปุ่มเมนูบนแอมพลิฟายเออร์ยูนิต ไม่ต้องต่อ PC และจอแสดงภาพสดทั้งระหว่างตั้งค่าและขณะทำงาน มีทั้งรุ่นขาวดำ (แอมพลิฟายเออร์ ZFV-A□ หัวเซนเซอร์ ZFV-SR□) และรุ่นสี (แอมพลิฟายเออร์ ZFV-CA□ หัวเซนเซอร์ ZFV-SC□) มีเครื่องมือตรวจสอบรูปแบบ (Pattern) ความสว่าง พื้นที่ ความกว้าง ตำแหน่ง การนับ และตัวอักษร ส่วนรุ่นสีเพิ่มการตรวจสอบเฉดสี (Hue) เลือกใช้ได้ครั้งละหนึ่งเครื่องมือ หัวเซนเซอร์ 6 แบบพร้อมฟังก์ชันปรับโฟกัสครอบคลุมขอบเขตภาพ 5 mm ถึง 150 mm เก็บค่าตั้งได้ 8 แบงก์ และต่อแอมพลิฟายเออร์ยูนิตแบบสแนปได้สูงสุด 5 ตัว พร้อมเพิ่มยูนิตเก็บข้อมูล ZS-DSU สำหรับบันทึกข้อมูล ทั้งนี้ Omron ญี่ปุ่นระบุว่า ZFV และ ZFV-C ปิดรับคำสั่งซื้อแล้วตั้งแต่เดือนมีนาคม 2021",
   "key_specs": [
-    {
-      "value": "5 to 150 mm",
-      "label_en": "Field of view range (6 sensor heads)",
-      "label_th": "ขอบเขตภาพ (หัวเซนเซอร์ 6 แบบ)"
-    },
-    {
-      "value": "468 x 432",
-      "label_en": "Resolution (H x V) max.",
-      "label_th": "ความละเอียดสูงสุด (H x V)"
-    },
-    {
-      "value": "8 banks",
-      "label_en": "Stored configurations",
-      "label_th": "จำนวนชุดค่าตั้งที่เก็บได้"
-    },
-    {
-      "value": "1.8-inch TFT LCD",
-      "label_en": "Built-in colour monitor",
-      "label_th": "จอสีในตัว"
-    }
+    { "value": "5–150 mm", "label_en": "Field of view", "label_th": "ขอบเขตภาพ", "note_en": "6 sensor heads", "note_th": "หัวเซนเซอร์ 6 แบบ" },
+    { "value": "468 × 432", "label_en": "Max. resolution", "label_th": "ความละเอียดสูงสุด", "note_en": "H × V", "note_th": "H × V" },
+    { "value": "8 banks", "label_en": "Stored configurations", "label_th": "จำนวนชุดค่าตั้งที่เก็บได้", "note_en": "", "note_th": "" },
+    { "value": "1.8-inch", "label_en": "Colour monitor", "label_th": "จอสีในตัว", "note_en": "Built-in TFT LCD", "note_th": "จอ TFT LCD ในตัว" }
   ],
   "highlights": [
     {

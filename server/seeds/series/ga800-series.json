@@ -6,26 +6,10 @@
   "description": "GA800 is a general-purpose AC drive for industrial applications, for three-phase 240 V class (1 to 150 HP), 480 V class (1 to 1000 HP) and 600 V class (1 to 500 HP) supplies. Each model has a Heavy Duty rating (150% for 60 s) and a Normal Duty rating (110% for 60 s). It offers open and closed loop current vector and open and closed loop V/f control for induction, surface and interior permanent magnet, and synchronous reluctance motors, with output frequency up to 590 Hz. Safe Torque Off (SIL3 according to IEC 62061, PLe according to ISO 13849-1) is built in, and DriveWorksEZ adds custom functions with function block programming. Modbus RTU (RS-485) is standard, and option cards add EtherNet/IP, Modbus TCP/IP, PROFINET, EtherCAT, BACnet, PROFIBUS-DP, DeviceNet, CANopen, CC-Link, LonWorks and MECHATROLINK. Applications range from simple fans and pumps to high performance test dynamometers.",
   "description_th": "GA800 คืออินเวอร์เตอร์อเนกประสงค์สำหรับงานอุตสาหกรรม สำหรับไฟ 3 เฟส 240 V (1 ถึง 150 HP) 480 V (1 ถึง 1000 HP) และ 600 V (1 ถึง 500 HP) ทุกรุ่นมีพิกัด Heavy Duty (150% 60 วินาที) และพิกัด Normal Duty (110% 60 วินาที) ควบคุมได้แบบ current vector และ V/f ทั้ง open loop และ closed loop ขับได้ทั้งมอเตอร์เหนี่ยวนำ มอเตอร์แม่เหล็กถาวรแบบ SPM และ IPM และมอเตอร์ synchronous reluctance ความถี่เอาต์พุตสูงสุด 590 Hz มี Safe Torque Off ในตัว (SIL3 ตาม IEC 62061, PLe ตาม ISO 13849-1) และใช้ DriveWorksEZ สร้างฟังก์ชันเองด้วยการเขียนโปรแกรมแบบบล็อกฟังก์ชันได้ มี Modbus RTU (RS-485) เป็นมาตรฐาน และเพิ่ม EtherNet/IP, Modbus TCP/IP, PROFINET, EtherCAT, BACnet, PROFIBUS-DP, DeviceNet, CANopen, CC-Link, LonWorks และ MECHATROLINK ได้ด้วยการ์ดเสริม ใช้งานได้ตั้งแต่พัดลมและปั๊มทั่วไป ไปจนถึงไดนาโมมิเตอร์ทดสอบที่ต้องการสมรรถนะสูง",
   "key_specs": [
-    {
-      "value": "0.75 to 1000 HP",
-      "label_en": "Rated motor output",
-      "label_th": "พิกัดมอเตอร์"
-    },
-    {
-      "value": "3-phase 240 V / 3-phase 480 V / 3-phase 600 V",
-      "label_en": "Power supply",
-      "label_th": "แหล่งจ่ายไฟ"
-    },
-    {
-      "value": "Open and closed loop current vector, open and closed loop V/f",
-      "label_en": "Control method",
-      "label_th": "วิธีควบคุม"
-    },
-    {
-      "value": "Modbus RTU RS-485 (built in); fieldbus option cards",
-      "label_en": "Communications",
-      "label_th": "การสื่อสาร"
-    }
+    { "value": "0.75–1000 HP", "label_en": "Rated motor output", "label_th": "พิกัดมอเตอร์", "note_en": "", "note_th": "" },
+    { "value": "240–600 V", "label_en": "Power supply", "label_th": "แหล่งจ่ายไฟ", "note_en": "3-phase 240 / 480 / 600 V class", "note_th": "3 เฟส คลาส 240 / 480 / 600 V" },
+    { "value": "1500:1", "label_en": "Speed control range", "label_th": "ช่วงควบคุมความเร็ว", "note_en": "Closed loop vector, IM and PM", "note_th": "Closed loop vector, มอเตอร์ IM และ PM" },
+    { "value": "RS-485", "label_en": "Built-in comms", "label_th": "การสื่อสารในตัว", "note_en": "Modbus RTU · fieldbus options", "note_th": "Modbus RTU · การ์ดฟิลด์บัสเสริม" }
   ],
   "highlights": [
     {
