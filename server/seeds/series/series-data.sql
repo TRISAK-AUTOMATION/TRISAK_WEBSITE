@@ -1,4 +1,4 @@
--- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80 exported 2026-12-18T03:55:57.381Z
+-- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80 exported 2026-12-18T03:56:38.383Z
 
 BEGIN;
 
@@ -1834,13 +1834,9 @@ INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_orde
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (80, 'Encoder', 'Encoder', '1S: 23-bit batteryless absolute · 1S Safety: 20-bit batteryless absolute · G5: 17-bit absolute (T, C) or 20-bit incremental (H, F)', 2);
 
-INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (80, 'G5 encoder variants', 'รุ่น encoder ของ G5', 'G5 rows show absolute-encoder codes (T = 230 V, C = 400 V); H (230 V) and F (400 V) incremental versions have the same ratings', 3);
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (80, 'Inertia values', 'ค่าความเฉื่อย', 'Rotor inertia without brake', 3);
 
-INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (80, 'Inertia values', 'ค่าความเฉื่อย', 'Rotor inertia without brake', 4);
-
-INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (80, '1S Safety motors', 'มอเตอร์ 1S Safety', 'R88M-1AL / R88M-1AM, 200 W–3 kW, 200 / 400 VAC, 20-bit batteryless absolute encoder (16 models, see 1SA datasheet)', 5);
-
-INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (80, 'G5 high inertia motors', 'มอเตอร์ G5 ความเฉื่อยสูง', 'R88M-KH, 200 W–7.5 kW, 230 / 400 VAC (10 models, see I100E datasheet)', 6);
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (80, 'G5 motors (legacy)', 'มอเตอร์ G5 (รุ่นเก่า)', 'R88M-K standard inertia, 50 W–15 kW, 230 / 400 VAC (33 models) · R88M-KH high inertia, 200 W–7.5 kW, 230 / 400 VAC (10 models; 230 V: IP65) · see I100E datasheet', 4);
 
 DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80);
 
@@ -5216,61 +5212,29 @@ INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model)
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-1M3K010T / R88M-1M3K010C', '{"line":"1S","output":"3,000","torque":"28.7","inertia":"68.0122","voltage":"200 / 400","max_speed":"2,000","rated_speed":"1,000","inertia_type":"Middle"}'::jsonb, 26, '');
 
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K05030T', '{"line":"G5","output":"50","torque":"0.16","inertia":"0.025","voltage":"230","max_speed":"6,000","rated_speed":"3,000","inertia_type":"Standard"}'::jsonb, 27, '');
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-1AM20030T', '{"line":"1S Safety","output":"200","torque":"0.637","inertia":"0.224","voltage":"200","max_speed":"6,000","rated_speed":"3,000","inertia_type":"Middle"}'::jsonb, 27, '');
 
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K10030T', '{"line":"G5","output":"100","torque":"0.32","inertia":"0.051","voltage":"230","max_speed":"6,000","rated_speed":"3,000","inertia_type":"Standard"}'::jsonb, 28, '');
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-1AM40030T', '{"line":"1S Safety","output":"400","torque":"1.27","inertia":"0.446","voltage":"200","max_speed":"6,000","rated_speed":"3,000","inertia_type":"Middle"}'::jsonb, 28, '');
 
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K20030T', '{"line":"G5","output":"200","torque":"0.64","inertia":"0.14","voltage":"230","max_speed":"6,000","rated_speed":"3,000","inertia_type":"Standard"}'::jsonb, 29, '');
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-1AM75030T', '{"line":"1S Safety","output":"750","torque":"2.39","inertia":"1.825","voltage":"200","max_speed":"6,000","rated_speed":"3,000","inertia_type":"Middle"}'::jsonb, 29, '');
 
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K40030T', '{"line":"G5","output":"400","torque":"1.3","inertia":"0.26","voltage":"230","max_speed":"6,000","rated_speed":"3,000","inertia_type":"Standard"}'::jsonb, 30, '');
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-1AL1K030T / R88M-1AL1K030C', '{"line":"1S Safety","output":"1,000","torque":"3.18","inertia":"2.105","voltage":"200 / 400","max_speed":"5,000","rated_speed":"3,000","inertia_type":"Low"}'::jsonb, 30, '');
 
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K75030T', '{"line":"G5","output":"750","torque":"2.4","inertia":"0.87","voltage":"230","max_speed":"6,000","rated_speed":"3,000","inertia_type":"Standard"}'::jsonb, 31, '');
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-1AL1K530T / R88M-1AL1K530C', '{"line":"1S Safety","output":"1,500","torque":"4.77","inertia":"2.105","voltage":"200 / 400","max_speed":"5,000","rated_speed":"3,000","inertia_type":"Low"}'::jsonb, 31, '');
 
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K1K030T / R88M-K1K030C', '{"line":"G5","output":"1,000","torque":"3.18","inertia":"2.03","voltage":"230 / 400","max_speed":"5,000","rated_speed":"3,000","inertia_type":"Standard"}'::jsonb, 32, '');
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-1AL2K030T / R88M-1AL2K030C', '{"line":"1S Safety","output":"2,000","torque":"6.37","inertia":"2.405","voltage":"200 / 400","max_speed":"5,000","rated_speed":"3,000","inertia_type":"Low"}'::jsonb, 32, '');
 
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K1K530T / R88M-K1K530C', '{"line":"G5","output":"1,500","torque":"4.77","inertia":"2.84","voltage":"230 / 400","max_speed":"5,000","rated_speed":"3,000","inertia_type":"Standard"}'::jsonb, 33, '');
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-1AL2K630T', '{"line":"1S Safety","output":"2,600","torque":"8.28","inertia":"6.813","voltage":"200","max_speed":"5,000","rated_speed":"3,000","inertia_type":"Low"}'::jsonb, 33, '');
 
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K75030C', '{"line":"G5","output":"750","torque":"2.39","inertia":"1.61","voltage":"400","max_speed":"5,000","rated_speed":"3,000","inertia_type":"Standard"}'::jsonb, 34, '');
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-1AL75030C', '{"line":"1S Safety","output":"750","torque":"2.39","inertia":"1.305","voltage":"400","max_speed":"5,000","rated_speed":"3,000","inertia_type":"Low"}'::jsonb, 34, '');
 
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K2K030C', '{"line":"G5","output":"2,000","torque":"6.37","inertia":"3.68","voltage":"400","max_speed":"5,000","rated_speed":"3,000","inertia_type":"Standard"}'::jsonb, 35, '');
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-1AL3K030C', '{"line":"1S Safety","output":"3,000","torque":"9.55","inertia":"6.813","voltage":"400","max_speed":"5,000","rated_speed":"3,000","inertia_type":"Low"}'::jsonb, 35, '');
 
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K3K030C', '{"line":"G5","output":"3,000","torque":"9.55","inertia":"6.5","voltage":"400","max_speed":"–","rated_speed":"3,000","inertia_type":"Standard"}'::jsonb, 36, '');
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-1AM1K515T / R88M-1AM1K515C', '{"line":"1S Safety","output":"1,500","torque":"9.55","inertia":"12.413","voltage":"200 / 400","max_speed":"3,000","rated_speed":"1,500","inertia_type":"Middle"}'::jsonb, 36, '');
 
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K4K030C', '{"line":"G5","output":"4,000","torque":"12.7","inertia":"12.9","voltage":"400","max_speed":"4,500","rated_speed":"3,000","inertia_type":"Standard"}'::jsonb, 37, '');
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-1AM2K715T', '{"line":"1S Safety","output":"2,700","torque":"17.2","inertia":"40.013","voltage":"200","max_speed":"3,000","rated_speed":"1,500","inertia_type":"Middle"}'::jsonb, 37, '');
 
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K5K030C', '{"line":"G5","output":"5,000","torque":"15.9","inertia":"17.4","voltage":"400","max_speed":"4,500","rated_speed":"3,000","inertia_type":"Standard"}'::jsonb, 38, '');
-
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K1K020T / R88M-K1K020C', '{"line":"G5","output":"1,000","torque":"4.77","inertia":"4.60","voltage":"230 / 400","max_speed":"3,000","rated_speed":"2,000","inertia_type":"Standard"}'::jsonb, 39, '');
-
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K1K520T / R88M-K1K520C', '{"line":"G5","output":"1,500","torque":"7.16","inertia":"6.70","voltage":"230 / 400","max_speed":"3,000","rated_speed":"2,000","inertia_type":"Standard"}'::jsonb, 40, '');
-
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K40020C', '{"line":"G5","output":"400","torque":"1.91","inertia":"1.61","voltage":"400","max_speed":"3,000","rated_speed":"2,000","inertia_type":"Standard"}'::jsonb, 41, '');
-
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K60020C', '{"line":"G5","output":"600","torque":"2.86","inertia":"2.03","voltage":"400","max_speed":"3,000","rated_speed":"2,000","inertia_type":"Standard"}'::jsonb, 42, '');
-
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K2K020C', '{"line":"G5","output":"2,000","torque":"9.55","inertia":"8.72","voltage":"400","max_speed":"3,000","rated_speed":"2,000","inertia_type":"Standard"}'::jsonb, 43, '');
-
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K3K020C', '{"line":"G5","output":"3,000","torque":"14.3","inertia":"12.9","voltage":"400","max_speed":"3,000","rated_speed":"2,000","inertia_type":"Standard"}'::jsonb, 44, '');
-
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K4K020C', '{"line":"G5","output":"4,000","torque":"19.1","inertia":"37.6","voltage":"400","max_speed":"3,000","rated_speed":"2,000","inertia_type":"Standard"}'::jsonb, 45, '');
-
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K5K020C', '{"line":"G5","output":"5,000","torque":"23.9","inertia":"48","voltage":"400","max_speed":"3,000","rated_speed":"2,000","inertia_type":"Standard"}'::jsonb, 46, '');
-
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K7K515C', '{"line":"G5","output":"7,500","torque":"47.8","inertia":"101","voltage":"400","max_speed":"3,000","rated_speed":"1,500","inertia_type":"Standard"}'::jsonb, 47, '');
-
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K11K015C', '{"line":"G5","output":"11,000","torque":"70.0","inertia":"212","voltage":"400","max_speed":"2,000","rated_speed":"1,500","inertia_type":"Standard"}'::jsonb, 48, '');
-
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K15K015C', '{"line":"G5","output":"15,000","torque":"95.5","inertia":"302","voltage":"400","max_speed":"2,000","rated_speed":"1,500","inertia_type":"Standard"}'::jsonb, 49, '');
-
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K90010T / R88M-K90010C', '{"line":"G5","output":"900","torque":"8.59","inertia":"6.70","voltage":"230 / 400","max_speed":"2,000","rated_speed":"1,000","inertia_type":"Standard"}'::jsonb, 50, '');
-
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K2K010C', '{"line":"G5","output":"2,000","torque":"19.1","inertia":"30.3","voltage":"400","max_speed":"2,000","rated_speed":"1,000","inertia_type":"Standard"}'::jsonb, 51, '');
-
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K3K010C', '{"line":"G5","output":"3,000","torque":"28.7","inertia":"48.4","voltage":"400","max_speed":"2,000","rated_speed":"1,000","inertia_type":"Standard"}'::jsonb, 52, '');
-
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K4K510C', '{"line":"G5","output":"4,500","torque":"43.0","inertia":"79.1","voltage":"400","max_speed":"2,000","rated_speed":"1,000","inertia_type":"Standard"}'::jsonb, 53, '');
-
-INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-K6K010C', '{"line":"G5","output":"6,000","torque":"57.3","inertia":"101","voltage":"400","max_speed":"2,000","rated_speed":"1,000","inertia_type":"Standard"}'::jsonb, 54, '');
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (80, 'R88M-1AM3K015C', '{"line":"1S Safety","output":"3,000","torque":"19.1","inertia":"40.013","voltage":"400","max_speed":"3,000","rated_speed":"1,500","inertia_type":"Middle"}'::jsonb, 38, '');
 
 DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80);
 
