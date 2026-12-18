@@ -1,0 +1,974 @@
+{
+  "name": "1S Series",
+  "slug": "1s-series",
+  "tagline": "EtherCAT AC servo system with batteryless absolute encoders and built-in STO, from 100 W to 15 kW.",
+  "tagline_th": "ระบบ AC servo แบบ EtherCAT พร้อม encoder absolute ไม่ต้องใช้แบตเตอรี่ และ STO ในตัว ตั้งแต่ 100 W ถึง 15 kW",
+  "description": "The 1S Series pairs R88D-1SN servo drives with built-in EtherCAT and R88M-1 servomotors. Drives cover 100 W to 400 W on single-phase 100 VAC, 100 W to 15 kW on 200 VAC and 600 W to 15 kW on three-phase 400 VAC. EtherCAT runs in DC mode at cycles down to 125 µs with the CiA 402 drive profile, and Safe Torque Off is available through safety inputs (SIL3, PLe) or over EtherCAT. Motors use a batteryless 23-bit absolute encoder and IP67 construction, and the drive supports two-degree-of-freedom control. The 1S Series with Safety Functionality (R88D-1SAN, 200 W to 3 kW) adds eight safety functions over Safety over EtherCAT (FSoE) and a single cable for power, encoder and brake.",
+  "description_th": "1S Series ประกอบด้วยเซอร์โวไดรฟ์ R88D-1SN ที่มี EtherCAT ในตัว และเซอร์โวมอเตอร์ R88M-1 ไดรฟ์มีตั้งแต่ 100 W ถึง 400 W สำหรับไฟ 100 VAC 1 เฟส, 100 W ถึง 15 kW สำหรับไฟ 200 VAC และ 600 W ถึง 15 kW สำหรับไฟ 400 VAC 3 เฟส EtherCAT ทำงานแบบ DC mode รอบการสื่อสารเร็วสุด 125 µs ตาม CiA 402 drive profile มี Safe Torque Off ผ่าน safety input (SIL3, PLe) หรือผ่าน EtherCAT มอเตอร์ใช้ encoder absolute 23-bit แบบไม่ต้องใช้แบตเตอรี่ โครงสร้าง IP67 และไดรฟ์รองรับการควบคุมแบบ two-degree-of-freedom ส่วน 1S Series with Safety Functionality (R88D-1SAN, 200 W ถึง 3 kW) เพิ่มฟังก์ชันความปลอดภัย 8 ฟังก์ชันผ่าน Safety over EtherCAT (FSoE) และใช้สายเส้นเดียวสำหรับกำลัง encoder และเบรก",
+  "key_specs": [
+    {
+      "value": "100 W–15 kW",
+      "label_en": "Drive capacity",
+      "label_th": "พิกัดไดรฟ์",
+      "note_en": "100 / 200 / 400 VAC input",
+      "note_th": "ไฟเข้า 100 / 200 / 400 VAC"
+    },
+    {
+      "value": "125 µs",
+      "label_en": "EtherCAT cycle",
+      "label_th": "รอบ EtherCAT",
+      "note_en": "DC mode, CiA 402 drive profile",
+      "note_th": "DC mode, CiA 402 drive profile"
+    },
+    {
+      "value": "23-bit",
+      "label_en": "Encoder resolution",
+      "label_th": "ความละเอียด encoder",
+      "note_en": "Batteryless absolute · 1SA: 20-bit",
+      "note_th": "absolute ไม่ใช้แบตเตอรี่ · 1SA: 20-bit"
+    },
+    {
+      "value": "SIL3 / PLe",
+      "label_en": "Safe Torque Off",
+      "label_th": "Safe Torque Off",
+      "note_en": "Via safety input signals",
+      "note_th": "ผ่าน safety input"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "network",
+      "title_en": "EtherCAT motion",
+      "title_th": "โมชันผ่าน EtherCAT",
+      "body_en": "125 µs cycle with the CiA 402 drive profile",
+      "body_th": "รอบ 125 µs ตาม CiA 402 drive profile",
+      "note_en": "DC mode synchronized with Sync0",
+      "note_th": "DC mode ซิงก์กับ Sync0",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "Built-in STO",
+      "title_th": "STO ในตัว",
+      "body_en": "Safe Torque Off via safety inputs or EtherCAT",
+      "body_th": "Safe Torque Off ผ่าน safety input หรือ EtherCAT",
+      "note_en": "Inputs SIL3/PLe, EtherCAT SIL2/PLd",
+      "note_th": "ผ่าน input SIL3/PLe, ผ่าน EtherCAT SIL2/PLd",
+      "image": ""
+    },
+    {
+      "icon": "shield-lock",
+      "title_en": "Extended safety",
+      "title_th": "ฟังก์ชันความปลอดภัยเพิ่มเติม",
+      "body_en": "Eight safety functions over Safety over EtherCAT",
+      "body_th": "ฟังก์ชันความปลอดภัย 8 ฟังก์ชันผ่าน Safety over EtherCAT",
+      "note_en": "STO, SS1, SS2, SOS, SLS, SLP, SDI, SBC · R88D-1SAN",
+      "note_th": "STO, SS1, SS2, SOS, SLS, SLP, SDI, SBC · รุ่น R88D-1SAN",
+      "image": ""
+    },
+    {
+      "icon": "target",
+      "title_en": "Batteryless encoder",
+      "title_th": "Encoder ไม่ใช้แบตเตอรี่",
+      "body_en": "23-bit absolute position kept without a battery",
+      "body_th": "เก็บตำแหน่ง absolute 23-bit โดยไม่ต้องใช้แบตเตอรี่",
+      "note_en": "1SA servomotors use 20-bit",
+      "note_th": "เซอร์โวมอเตอร์ 1SA ใช้ 20-bit",
+      "image": ""
+    },
+    {
+      "icon": "adjustments",
+      "title_en": "TDF control",
+      "title_th": "การควบคุม TDF",
+      "body_en": "Two-degree-of-freedom structure for easier tuning",
+      "body_th": "โครงสร้าง two-degree-of-freedom ปรับจูนได้ง่ายขึ้น",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "bolt",
+      "title_en": "High peak torque",
+      "title_th": "แรงบิดสูงสุดสูง",
+      "body_en": "Up to 350% momentary maximum torque",
+      "body_th": "แรงบิดสูงสุดชั่วขณะได้ถึง 350%",
+      "note_en": "200 V models up to 750 W",
+      "note_th": "รุ่น 200 V ไม่เกิน 750 W",
+      "image": ""
+    },
+    {
+      "icon": "circuit-motor",
+      "title_en": "Wide motor range",
+      "title_th": "มอเตอร์หลายขนาด",
+      "body_en": "50 W–15 kW servomotors at 1,000–3,000 r/min",
+      "body_th": "เซอร์โวมอเตอร์ 50 W–15 kW ความเร็วพิกัด 1,000–3,000 r/min",
+      "note_en": "IP67 except shaft and connector pins",
+      "note_th": "IP67 ยกเว้นส่วนเพลาและขาคอนเนกเตอร์",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Servo drives",
+      "title_th": "เซอร์โวไดรฟ์",
+      "rows": [
+        {
+          "value": "Single-phase 100 to 120 VAC, 100 to 400 W (R88D-1SN□L-ECT)",
+          "label_en": "100 VAC input",
+          "label_th": "ไฟเข้า 100 VAC"
+        },
+        {
+          "value": "Single-phase/3-phase or 3-phase 200 to 240 VAC, 100 W to 15 kW (R88D-1SN□H-ECT)",
+          "label_en": "200 VAC input",
+          "label_th": "ไฟเข้า 200 VAC"
+        },
+        {
+          "value": "3-phase 380 to 480 VAC, 600 W to 15 kW (R88D-1SN□F-ECT)",
+          "label_en": "400 VAC input",
+          "label_th": "ไฟเข้า 400 VAC"
+        },
+        {
+          "value": "24 VDC (21.6 to 26.4 V)",
+          "label_en": "Control power supply",
+          "label_th": "ไฟเลี้ยงวงจรควบคุม"
+        },
+        {
+          "value": "IP20 (built into IP54 panel)",
+          "label_en": "Protective structure",
+          "label_th": "โครงสร้างป้องกัน"
+        },
+        {
+          "value": "0 to 55°C, 90% max. (no condensation)",
+          "label_en": "Operating ambient temperature",
+          "label_th": "อุณหภูมิใช้งาน"
+        }
+      ]
+    },
+    {
+      "title_en": "EtherCAT",
+      "title_th": "EtherCAT",
+      "rows": [
+        {
+          "value": "IEC 61158 Type 12, IEC 61800-7 CiA 402 Drive Profile",
+          "label_en": "Communications standard",
+          "label_th": "มาตรฐานการสื่อสาร"
+        },
+        {
+          "value": "125 µs, 250 µs, 500 µs, 750 µs, 1 to 10 ms (DC mode)",
+          "label_en": "Communications cycle",
+          "label_th": "รอบการสื่อสาร"
+        },
+        {
+          "value": "Cyclic synchronous position, velocity and torque; profile position and velocity; homing",
+          "label_en": "Control modes",
+          "label_th": "โหมดควบคุม"
+        }
+      ]
+    },
+    {
+      "title_en": "Safety",
+      "title_th": "ความปลอดภัย",
+      "rows": [
+        {
+          "value": "EN ISO 13849-1 Cat.3 PLe, EN 61508 SIL3, EN 62061 SIL3",
+          "label_en": "STO via safety inputs",
+          "label_th": "STO ผ่าน safety input"
+        },
+        {
+          "value": "EN ISO 13849-1 Cat.3 PLd, EN 61508 SIL2, EN 62061 SIL2",
+          "label_en": "STO via EtherCAT",
+          "label_th": "STO ผ่าน EtherCAT"
+        },
+        {
+          "value": "STO, SS1, SS2, SOS, SLS, SLP, SDI, SBC up to SIL3/PLe over FSoE (R88D-1SAN□-ECT)",
+          "label_en": "1S with Safety Functionality",
+          "label_th": "1S with Safety Functionality"
+        }
+      ]
+    },
+    {
+      "title_en": "Servomotors",
+      "title_th": "เซอร์โวมอเตอร์",
+      "rows": [
+        {
+          "value": "Optical batteryless absolute, 23 bits per rotation, 16-bit multi-turn (R88M-1L/-1M)",
+          "label_en": "Encoder",
+          "label_th": "Encoder"
+        },
+        {
+          "value": "IP67 (except through-shaft part and connector pins)",
+          "label_en": "Protective structure",
+          "label_th": "โครงสร้างป้องกัน"
+        },
+        {
+          "value": "3,000, 2,000, 1,500 and 1,000 r/min",
+          "label_en": "Rated speeds",
+          "label_th": "ความเร็วพิกัด"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [],
+  "catalog_url": "https://assets.omron.com/m/24715fd06537f0f5/original/1S-Datasheet.pdf",
+  "model_prefixes": "R88D-1SN,R88D-1SAN",
+  "sources": [
+    {
+      "label": "AC Servo System 1S-series R88M-1/R88D-1SN-ECT datasheet (© 2023), p.1-9, 17, 83-84",
+      "url": "https://assets.omron.com/m/24715fd06537f0f5/original/1S-Datasheet.pdf"
+    },
+    {
+      "label": "AC Servo System 1S-series with Safety Functionality R88M-1A/R88D-1SAN-ECT datasheet (© 2021), p.1-8",
+      "url": "https://assets.omron.com/m/6c3ce6827d54c975/original/1SA-Datasheet.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Control power supply",
+        "label_th": "ไฟเลี้ยงวงจรควบคุม",
+        "value": "24 VDC (21.6–26.4 V)"
+      },
+      {
+        "label_en": "Main circuit frequency",
+        "label_th": "ความถี่ไฟวงจรหลัก",
+        "value": "50/60 Hz (47.5–63 Hz)"
+      },
+      {
+        "label_en": "Hold time at momentary power interruption",
+        "label_th": "เวลาคงการทำงานเมื่อไฟดับชั่วขณะ",
+        "value": "10 ms (rated output)"
+      },
+      {
+        "label_en": "Network",
+        "label_th": "เครือข่าย",
+        "value": "EtherCAT, 100BASE-TX, RJ45 × 2, 100 m max. between nodes"
+      },
+      {
+        "label_en": "Communications cycle",
+        "label_th": "รอบการสื่อสาร",
+        "value": "125 µs, 250 µs, 500 µs, 750 µs, 1–10 ms (DC mode)"
+      },
+      {
+        "label_en": "Operating ambient temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "0–55°C, 90% RH max. (no condensation)"
+      },
+      {
+        "label_en": "Protective structure",
+        "label_th": "โครงสร้างป้องกัน",
+        "value": "IP20 (built into IP54 panel)"
+      },
+      {
+        "label_en": "Encoder type",
+        "label_th": "ชนิด encoder",
+        "value": "Batteryless absolute"
+      },
+      {
+        "label_en": "Input voltage range",
+        "label_th": "ช่วงแรงดันไฟเข้า",
+        "value": "100–120 VAC (85–132 V), 200–240 VAC (170–252 V), 380–480 VAC (323–504 V)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "type",
+        "label_en": "Type",
+        "label_th": "ประเภท",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "voltage",
+        "label_en": "Input voltage",
+        "label_th": "แรงดันไฟเข้า",
+        "unit": "VAC",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "phase",
+        "label_en": "Input phases",
+        "label_th": "จำนวนเฟสไฟเข้า",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "motor_output",
+        "label_en": "Applicable motor output",
+        "label_th": "กำลังมอเตอร์ที่ใช้ได้",
+        "unit": "W",
+        "tab": "",
+        "short_label_en": "Motor output (W)",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "rated_current",
+        "label_en": "Rated output current",
+        "label_th": "กระแสเอาต์พุตพิกัด",
+        "unit": "Arms",
+        "tab": "",
+        "short_label_en": "Rated current (Arms)",
+        "short_label_th": "กระแสพิกัด (Arms)",
+        "align": "right"
+      },
+      {
+        "key": "max_current",
+        "label_en": "Maximum output current",
+        "label_th": "กระแสเอาต์พุตสูงสุด",
+        "unit": "Arms",
+        "tab": "",
+        "short_label_en": "Max. current (Arms)",
+        "short_label_th": "กระแสสูงสุด (Arms)",
+        "align": "right"
+      },
+      {
+        "key": "encoder",
+        "label_en": "Motor encoder resolution",
+        "label_th": "ความละเอียด encoder มอเตอร์",
+        "unit": "bit",
+        "tab": "",
+        "short_label_en": "Encoder (bit)",
+        "short_label_th": "Encoder (bit)",
+        "align": "right"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "unit": "kg",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "R88D-1SN01L-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "100",
+          "phase": "1",
+          "motor_output": "100",
+          "rated_current": "1.5",
+          "max_current": "4.7",
+          "encoder": "23",
+          "weight": "1.2"
+        }
+      },
+      {
+        "model_code": "R88D-1SN02L-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "100",
+          "phase": "1",
+          "motor_output": "200",
+          "rated_current": "2.5",
+          "max_current": "8.4",
+          "encoder": "23",
+          "weight": "1.5"
+        }
+      },
+      {
+        "model_code": "R88D-1SN04L-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "100",
+          "phase": "1",
+          "motor_output": "400",
+          "rated_current": "4.8",
+          "max_current": "14.7",
+          "encoder": "23",
+          "weight": "1.9"
+        }
+      },
+      {
+        "model_code": "R88D-1SN01H-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "200",
+          "phase": "1/3",
+          "motor_output": "100",
+          "rated_current": "0.8",
+          "max_current": "3.1",
+          "encoder": "23",
+          "weight": "1.2"
+        }
+      },
+      {
+        "model_code": "R88D-1SN02H-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "200",
+          "phase": "1/3",
+          "motor_output": "200",
+          "rated_current": "1.5",
+          "max_current": "5.6",
+          "encoder": "23",
+          "weight": "1.2"
+        }
+      },
+      {
+        "model_code": "R88D-1SN04H-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "200",
+          "phase": "1/3",
+          "motor_output": "400",
+          "rated_current": "2.5",
+          "max_current": "9.1",
+          "encoder": "23",
+          "weight": "1.5"
+        }
+      },
+      {
+        "model_code": "R88D-1SN08H-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "200",
+          "phase": "1/3",
+          "motor_output": "750",
+          "rated_current": "4.6",
+          "max_current": "16.9",
+          "encoder": "23",
+          "weight": "2.0"
+        }
+      },
+      {
+        "model_code": "R88D-1SN10H-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "200",
+          "phase": "3",
+          "motor_output": "1,000",
+          "rated_current": "7.7",
+          "max_current": "16.9",
+          "encoder": "23",
+          "weight": "2.0"
+        }
+      },
+      {
+        "model_code": "R88D-1SN15H-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "200",
+          "phase": "1/3",
+          "motor_output": "1,500",
+          "rated_current": "9.7",
+          "max_current": "28.4",
+          "encoder": "23",
+          "weight": "3.4"
+        }
+      },
+      {
+        "model_code": "R88D-1SN20H-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "200",
+          "phase": "3",
+          "motor_output": "2,000",
+          "rated_current": "16.2",
+          "max_current": "41.0",
+          "encoder": "23",
+          "weight": "3.4"
+        }
+      },
+      {
+        "model_code": "R88D-1SN30H-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "200",
+          "phase": "3",
+          "motor_output": "3,000",
+          "rated_current": "22.3",
+          "max_current": "54.7",
+          "encoder": "23",
+          "weight": "3.4"
+        }
+      },
+      {
+        "model_code": "R88D-1SN55H-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "200",
+          "phase": "3",
+          "motor_output": "5,500",
+          "rated_current": "28.6",
+          "max_current": "84.8",
+          "encoder": "23",
+          "weight": "9.4"
+        }
+      },
+      {
+        "model_code": "R88D-1SN75H-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "200",
+          "phase": "3",
+          "motor_output": "7,500",
+          "rated_current": "42.0",
+          "max_current": "113",
+          "encoder": "23",
+          "weight": "9.4"
+        }
+      },
+      {
+        "model_code": "R88D-1SN150H-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "200",
+          "phase": "3",
+          "motor_output": "15,000",
+          "rated_current": "70.0",
+          "max_current": "169.7",
+          "encoder": "23",
+          "weight": "21"
+        }
+      },
+      {
+        "model_code": "R88D-1SN06F-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "400",
+          "phase": "3",
+          "motor_output": "600",
+          "rated_current": "1.8",
+          "max_current": "5.5",
+          "encoder": "23",
+          "weight": "3.4"
+        }
+      },
+      {
+        "model_code": "R88D-1SN10F-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "400",
+          "phase": "3",
+          "motor_output": "1,000",
+          "rated_current": "4.1",
+          "max_current": "9.6",
+          "encoder": "23",
+          "weight": "3.4"
+        }
+      },
+      {
+        "model_code": "R88D-1SN15F-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "400",
+          "phase": "3",
+          "motor_output": "1,500",
+          "rated_current": "4.7",
+          "max_current": "14.1",
+          "encoder": "23",
+          "weight": "3.4"
+        }
+      },
+      {
+        "model_code": "R88D-1SN20F-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "400",
+          "phase": "3",
+          "motor_output": "2,000",
+          "rated_current": "7.8",
+          "max_current": "19.8",
+          "encoder": "23",
+          "weight": "3.4"
+        }
+      },
+      {
+        "model_code": "R88D-1SN30F-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "400",
+          "phase": "3",
+          "motor_output": "3,000",
+          "rated_current": "11.3",
+          "max_current": "28.3",
+          "encoder": "23",
+          "weight": "3.4"
+        }
+      },
+      {
+        "model_code": "R88D-1SN55F-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "400",
+          "phase": "3",
+          "motor_output": "5,500",
+          "rated_current": "14.5",
+          "max_current": "42.4",
+          "encoder": "23",
+          "weight": "9.4"
+        }
+      },
+      {
+        "model_code": "R88D-1SN75F-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "400",
+          "phase": "3",
+          "motor_output": "7,500",
+          "rated_current": "22.6",
+          "max_current": "56.5",
+          "encoder": "23",
+          "weight": "9.4"
+        }
+      },
+      {
+        "model_code": "R88D-1SN150F-ECT",
+        "specs": {
+          "type": "1S",
+          "voltage": "400",
+          "phase": "3",
+          "motor_output": "15,000",
+          "rated_current": "33.9",
+          "max_current": "84.8",
+          "encoder": "23",
+          "weight": "21"
+        }
+      },
+      {
+        "model_code": "R88D-1SAN02H-ECT",
+        "specs": {
+          "type": "1S Safety",
+          "voltage": "200",
+          "phase": "1/3",
+          "motor_output": "200",
+          "rated_current": "1.5",
+          "max_current": "5.6",
+          "encoder": "20",
+          "weight": "2.6"
+        }
+      },
+      {
+        "model_code": "R88D-1SAN04H-ECT",
+        "specs": {
+          "type": "1S Safety",
+          "voltage": "200",
+          "phase": "1/3",
+          "motor_output": "400",
+          "rated_current": "2.5",
+          "max_current": "9.1",
+          "encoder": "20",
+          "weight": "2.6"
+        }
+      },
+      {
+        "model_code": "R88D-1SAN08H-ECT",
+        "specs": {
+          "type": "1S Safety",
+          "voltage": "200",
+          "phase": "1/3",
+          "motor_output": "750",
+          "rated_current": "4.6",
+          "max_current": "16.9",
+          "encoder": "20",
+          "weight": "2.6"
+        }
+      },
+      {
+        "model_code": "R88D-1SAN10H-ECT",
+        "specs": {
+          "type": "1S Safety",
+          "voltage": "200",
+          "phase": "3",
+          "motor_output": "1,000",
+          "rated_current": "7.7",
+          "max_current": "16.9",
+          "encoder": "20",
+          "weight": "2.6"
+        }
+      },
+      {
+        "model_code": "R88D-1SAN15H-ECT",
+        "specs": {
+          "type": "1S Safety",
+          "voltage": "200",
+          "phase": "1/3",
+          "motor_output": "1,500",
+          "rated_current": "9.7",
+          "max_current": "28.4",
+          "encoder": "20",
+          "weight": "4.2"
+        }
+      },
+      {
+        "model_code": "R88D-1SAN20H-ECT",
+        "specs": {
+          "type": "1S Safety",
+          "voltage": "200",
+          "phase": "3",
+          "motor_output": "2,000",
+          "rated_current": "16.2",
+          "max_current": "41.0",
+          "encoder": "20",
+          "weight": "4.2"
+        }
+      },
+      {
+        "model_code": "R88D-1SAN30H-ECT",
+        "specs": {
+          "type": "1S Safety",
+          "voltage": "200",
+          "phase": "3",
+          "motor_output": "3,000",
+          "rated_current": "22.3",
+          "max_current": "54.7",
+          "encoder": "20",
+          "weight": "4.2"
+        }
+      },
+      {
+        "model_code": "R88D-1SAN10F-ECT",
+        "specs": {
+          "type": "1S Safety",
+          "voltage": "400",
+          "phase": "3",
+          "motor_output": "1,000",
+          "rated_current": "4.1",
+          "max_current": "9.6",
+          "encoder": "20",
+          "weight": "4.2"
+        }
+      },
+      {
+        "model_code": "R88D-1SAN15F-ECT",
+        "specs": {
+          "type": "1S Safety",
+          "voltage": "400",
+          "phase": "3",
+          "motor_output": "1,500",
+          "rated_current": "4.7",
+          "max_current": "14.1",
+          "encoder": "20",
+          "weight": "4.2"
+        }
+      },
+      {
+        "model_code": "R88D-1SAN20F-ECT",
+        "specs": {
+          "type": "1S Safety",
+          "voltage": "400",
+          "phase": "3",
+          "motor_output": "2,000",
+          "rated_current": "7.8",
+          "max_current": "19.8",
+          "encoder": "20",
+          "weight": "4.2"
+        }
+      },
+      {
+        "model_code": "R88D-1SAN30F-ECT",
+        "specs": {
+          "type": "1S Safety",
+          "voltage": "400",
+          "phase": "3",
+          "motor_output": "3,000",
+          "rated_current": "11.3",
+          "max_current": "28.3",
+          "encoder": "20",
+          "weight": "4.2"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "R88M-1L□ / R88M-1M□",
+        "category_en": "Servomotor",
+        "category_th": "เซอร์โวมอเตอร์",
+        "description_en": "1S servomotors, 50 W–15 kW, batteryless 23-bit encoder, IP67",
+        "description_th": "เซอร์โวมอเตอร์ 1S 50 W–15 kW, encoder 23-bit ไม่ใช้แบตเตอรี่, IP67"
+      },
+      {
+        "model_code": "R88M-1AL□ / R88M-1AM□",
+        "category_en": "Servomotor",
+        "category_th": "เซอร์โวมอเตอร์",
+        "description_en": "Servomotors for 1S with Safety Functionality, batteryless 20-bit encoder",
+        "description_th": "เซอร์โวมอเตอร์สำหรับ 1S with Safety Functionality, encoder 20-bit ไม่ใช้แบตเตอรี่"
+      },
+      {
+        "model_code": "R88A-CA1□",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Motor power cables, standard or flexible, with or without brake wire",
+        "description_th": "สายกำลังมอเตอร์ แบบมาตรฐานหรือแบบ flexible มีหรือไม่มีสายเบรก"
+      },
+      {
+        "model_code": "R88A-CR1□",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Encoder cables, standard or flexible",
+        "description_th": "สาย encoder แบบมาตรฐานหรือแบบ flexible"
+      },
+      {
+        "model_code": "R88G-HPG",
+        "category_en": "Decelerator",
+        "category_th": "ชุดเกียร์ทด",
+        "description_en": "Backlash 3 arcminutes max.",
+        "description_th": "Backlash ไม่เกิน 3 arcminute"
+      },
+      {
+        "model_code": "R88G-VRXF",
+        "category_en": "Decelerator",
+        "category_th": "ชุดเกียร์ทด",
+        "description_en": "Backlash 15 arcminutes max.",
+        "description_th": "Backlash ไม่เกิน 15 arcminute"
+      },
+      {
+        "model_code": "R88A-RR□",
+        "category_en": "Regeneration resistor",
+        "category_th": "ตัวต้านทานรีเจน",
+        "description_en": "External regeneration resistors and resistance units",
+        "description_th": "ตัวต้านทานรีเจนและชุดตัวต้านทานรีเจนภายนอก"
+      },
+      {
+        "model_code": "R88A-DBR□",
+        "category_en": "Dynamic brake resistor",
+        "category_th": "ตัวต้านทาน dynamic brake",
+        "description_en": "External dynamic brake resistors for 5.5 kW and larger drives",
+        "description_th": "ตัวต้านทาน dynamic brake ภายนอกสำหรับไดรฟ์ 5.5 kW ขึ้นไป"
+      },
+      {
+        "model_code": "R88A-PD□",
+        "category_en": "DC reactor",
+        "category_th": "DC reactor",
+        "description_en": "DC reactors for 100 W–3 kW drives",
+        "description_th": "DC reactor สำหรับไดรฟ์ 100 W–3 kW"
+      },
+      {
+        "model_code": "R88A-FI1S□",
+        "category_en": "Noise filter",
+        "category_th": "ฟิลเตอร์กันสัญญาณรบกวน",
+        "description_en": "Footprint-type noise filters",
+        "description_th": "ฟิลเตอร์กันสัญญาณรบกวนแบบติดใต้ไดรฟ์"
+      },
+      {
+        "model_code": "Sysmac Studio",
+        "category_en": "Software",
+        "category_th": "ซอฟต์แวร์",
+        "description_en": "Setup and tuning software, CX-One not supported",
+        "description_th": "ซอฟต์แวร์ตั้งค่าและจูน ไม่รองรับ CX-One"
+      }
+    ]
+  },
+  "_report": {
+    "status": "partial",
+    "family_name": "1S Series is correct: datasheet title 'AC Servo System 1S-series R88M-1/R88D-1SN-ECT'. 'AC Servo System 1S-series with Safety Functionality R88M-1A/R88D-1SAN-ECT' is included as a variant (model_prefixes R88D-1SAN, R88M-1).",
+    "source_files": [
+      {
+        "file": "1S-Datasheet.pdf",
+        "revision": "© 2023 Omron, 9,016,522 bytes",
+        "url": "https://assets.omron.com/m/24715fd06537f0f5/original/1S-Datasheet.pdf",
+        "pages_used": "1-2 (features, system configuration), 3 (general specs, safety standards), 4-7 (drive characteristics), 9 (EtherCAT), 17 (motor general and encoder specs), 83-84 (regeneration resistors, DC reactors, noise filters)"
+      },
+      {
+        "file": "1SA-Datasheet.pdf",
+        "revision": "© 2021 Omron, 6,151,387 bytes",
+        "url": "https://assets.omron.com/m/6c3ce6827d54c975/original/1SA-Datasheet.pdf",
+        "pages_used": "1 (features), 3-6 (general specs, drive characteristics), 7-8 (safety functions)"
+      }
+    ],
+    "discontinued": "No discontinuation notice in either datasheet. is_legacy false.",
+    "empty_fields": [
+      "applications_en / applications_th / application_items (datasheets list no applications)",
+      "highlights[].image",
+      "Per-motor ratings (torque, speed, inertia) not tabulated; comparison covers drives only"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "EtherCAT AC servo system with batteryless absolute encoders and built-in STO, from 100 W to 15 kW.",
+        "why": "Summarized from 1S datasheet p.1-7."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from 1S datasheet p.1-9, 17 and 1SA datasheet p.1, 7."
+      },
+      {
+        "field": "highlights",
+        "text": "All titles and bodies",
+        "why": "Condensed from datasheet feature lists p.1; titles chosen by editor. 'TDF control ... easier tuning' paraphrases 1SA p.1 'TDF control structure for easy adjustment'."
+      },
+      {
+        "field": "highlights 'Wide motor range'",
+        "text": "50 W–15 kW servomotors at 1,000–3,000 r/min",
+        "why": "50 W from motor R88M-1M05030S/T (applicable to 100 W drives) and 15 kW from R88M-1M15K015T/C, 1S datasheet p.4-7; speeds from motor groups 3,000/2,000/1,500/1,000 r/min."
+      },
+      {
+        "field": "key_specs 'Drive capacity'",
+        "text": "100 W–15 kW",
+        "why": "Smallest and largest drive ratings across 100/200/400 V tables, 1S datasheet p.4-7."
+      },
+      {
+        "field": "comparison.common 'Input voltage range'",
+        "text": "Combined three voltage classes",
+        "why": "Voltage class is a column; range per class from 1S datasheet p.4-7."
+      },
+      {
+        "field": "comparison.models type '1S Safety'",
+        "text": "Label for R88D-1SAN models",
+        "why": "Short label chosen by editor for '1S-series with Safety Functionality'."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "title": "1S Series Catalog I821-E1 (403 Forbidden from fa.omron.co.jp; ~25 MB)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/1s_series_i821-e1_11_1_csm1052864.pdf"
+      },
+      {
+        "title": "1S Series with Safety Functionality datasheet I842-E1 (403 Forbidden)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/1sa_i842-e1_3_1_csm1105109.pdf"
+      }
+    ],
+    "variants": [
+      "R88D-1SN□-ECT-51 (1S with SS1/SLS, catalog I928-E1) not covered; prefix R88D-1SN will also link it.",
+      "R88M-1 prefix also links 1SA motors R88M-1AL/-1AM."
+    ],
+    "comparison_sources": [
+      {
+        "label": "1S datasheet p.4-7 (drive characteristics)",
+        "url": "https://assets.omron.com/m/24715fd06537f0f5/original/1S-Datasheet.pdf"
+      },
+      {
+        "label": "1SA datasheet p.5-6 (drive characteristics)",
+        "url": "https://assets.omron.com/m/6c3ce6827d54c975/original/1SA-Datasheet.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models phase",
+        "text": "R88D-1SN10H-ECT / R88D-1SAN10H-ECT 3-phase only, 15H single/3-phase",
+        "why": "Read from text layout of 200 VAC tables; single-phase input current is '---' for 10H and 15.7 A for 15H.",
+        "source": "1S datasheet p.5; 1SA datasheet p.5"
+      },
+      {
+        "field": "comparison.models weight",
+        "text": "R88D-1SN06F/10F/15F/20F-ECT 3.4 kg",
+        "why": "All 400 V 600 W–3 kW drives listed as 3.4 kg; please confirm against catalog I821.",
+        "source": "1S datasheet p.7"
+      },
+      {
+        "field": "spec_groups / description",
+        "text": "Motors R88M-1L5K030T, 1M4K015T, 1M5K515T marked 'Available soon'",
+        "why": "Availability may have changed since the 2023 datasheet.",
+        "source": "1S datasheet p.6"
+      }
+    ]
+  }
+}

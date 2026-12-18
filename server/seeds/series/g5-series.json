@@ -1,0 +1,1014 @@
+{
+  "name": "G5 Series",
+  "slug": "g5-series",
+  "tagline": "Compact AC servo system with EtherCAT, MECHATROLINK-II or analog/pulse drives, 2 kHz response and built-in safe torque off.",
+  "tagline_th": "ระบบ AC servo ขนาดกะทัดรัด มีไดรฟ์แบบ EtherCAT, MECHATROLINK-II หรือ analog/pulse ตอบสนอง 2 kHz และมี Safe Torque OFF ในตัว",
+  "description": "Accurax G5 is an AC servo system of R88D-K servo drives and R88M-K servo motors. Drives come in three types: R88D-KN-ECT with built-in EtherCAT (CiA402 drive profile), R88D-KN-ML2 with MECHATROLINK-II, and R88D-KT for analog or pulse train commands with an embedded indexer (Drive Programming). Ratings cover 230 VAC from 100 W to 1.5 kW and 400 VAC three-phase from 600 W to 15 kW. All drives have a 2 kHz frequency response, real-time autotuning, anti-vibration functions, an external encoder input for full-closed control, and Safe Torque OFF to ISO 13849-1 PL d. Matching R88M-K motors use a 20-bit incremental or 17-bit absolute encoder, give 300% peak torque and are IP67 in most models.",
+  "description_th": "Accurax G5 คือระบบ AC servo ประกอบด้วยเซอร์โวไดรฟ์ R88D-K และเซอร์โวมอเตอร์ R88M-K ไดรฟ์มี 3 แบบ ได้แก่ R88D-KN-ECT ที่มี EtherCAT ในตัว (CiA402 drive profile), R88D-KN-ML2 สื่อสารแบบ MECHATROLINK-II และ R88D-KT รับคำสั่งแบบ analog หรือ pulse train พร้อมฟังก์ชัน indexer ในตัว (Drive Programming) พิกัดครอบคลุม 230 VAC ตั้งแต่ 100 W ถึง 1.5 kW และ 400 VAC 3 เฟส ตั้งแต่ 600 W ถึง 15 kW ทุกรุ่นมีการตอบสนองความถี่ 2 kHz, real-time autotuning, ฟังก์ชันลดการสั่นสะเทือน, อินพุต encoder ภายนอกสำหรับ full-closed control และ Safe Torque OFF ตาม ISO 13849-1 PL d มอเตอร์ R88M-K ที่ใช้คู่กันมี encoder แบบ incremental 20 บิต หรือ absolute 17 บิต ให้แรงบิดสูงสุด 300% และเป็น IP67 ในรุ่นส่วนใหญ่",
+  "key_specs": [
+    {
+      "value": "0.1–15 kW",
+      "label_en": "Drive capacity",
+      "label_th": "พิกัดไดรฟ์",
+      "note_en": "230 V to 1.5 kW · 400 V to 15 kW",
+      "note_th": "230 V ถึง 1.5 kW · 400 V ถึง 15 kW"
+    },
+    {
+      "value": "2 kHz",
+      "label_en": "Frequency response",
+      "label_th": "การตอบสนองความถี่",
+      "note_en": "",
+      "note_th": ""
+    },
+    {
+      "value": "20 bit",
+      "label_en": "Encoder resolution",
+      "label_th": "ความละเอียด encoder",
+      "note_en": "Incremental · 17-bit absolute",
+      "note_th": "Incremental · absolute 17 บิต"
+    },
+    {
+      "value": "PL d",
+      "label_en": "Safe Torque OFF",
+      "label_th": "Safe Torque OFF",
+      "note_en": "ISO 13849-1 · SIL2",
+      "note_th": "ISO 13849-1 · SIL2"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "network",
+      "title_en": "Three drive types",
+      "title_th": "ไดรฟ์ 3 แบบ",
+      "body_en": "EtherCAT, MECHATROLINK-II or analog/pulse command interface",
+      "body_th": "สั่งงานผ่าน EtherCAT, MECHATROLINK-II หรือ analog/pulse",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "gauge",
+      "title_en": "2 kHz response",
+      "title_th": "ตอบสนอง 2 kHz",
+      "body_en": "Fast speed loop for short settling times",
+      "body_th": "ลูปความเร็วตอบสนองเร็ว เข้าตำแหน่งได้ไว",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "wand",
+      "title_en": "Real-time autotuning",
+      "title_th": "Real-time autotuning",
+      "body_en": "Sets gains automatically with one rigidity parameter",
+      "body_th": "ตั้งค่าเกนอัตโนมัติด้วยพารามิเตอร์ความแข็งเกร็งตัวเดียว",
+      "note_en": "Also anti-vibration, torque feed-forward, disturbance observer",
+      "note_th": "มี anti-vibration, torque feed-forward และ disturbance observer ด้วย",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "Safe Torque OFF",
+      "title_th": "Safe Torque OFF",
+      "body_en": "Built-in STO to ISO 13849-1 PL d",
+      "body_th": "มี STO ในตัวตาม ISO 13849-1 PL d",
+      "note_en": "IEC 61800-5-2, IEC 61508 SIL2",
+      "note_th": "IEC 61800-5-2, IEC 61508 SIL2",
+      "image": ""
+    },
+    {
+      "icon": "target",
+      "title_en": "Full-closed control",
+      "title_th": "Full-closed control",
+      "body_en": "External encoder input for direct load position feedback",
+      "body_th": "อินพุต encoder ภายนอก รับตำแหน่งจากโหลดโดยตรง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "list-check",
+      "title_en": "Drive Programming",
+      "title_th": "Drive Programming",
+      "body_en": "Embedded indexer runs up to 32 motion commands",
+      "body_th": "indexer ในตัว รันคำสั่งเคลื่อนที่ได้สูงสุด 32 คำสั่ง",
+      "note_en": "Analog/pulse drives, firmware 1.10 or later",
+      "note_th": "ไดรฟ์ analog/pulse เฟิร์มแวร์ 1.10 ขึ้นไป",
+      "image": ""
+    },
+    {
+      "icon": "circuit-motor",
+      "title_en": "Matched R88M-K motors",
+      "title_th": "มอเตอร์ R88M-K",
+      "body_en": "50 W to 15 kW, 300% peak torque",
+      "body_th": "50 W ถึง 15 kW แรงบิดสูงสุด 300%",
+      "note_en": "Standard and high inertia models",
+      "note_th": "มีรุ่นมาตรฐานและรุ่น high inertia",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Ratings",
+      "title_th": "พิกัด",
+      "rows": [
+        {
+          "value": "100 W to 1.5 kW (01H to 15H)",
+          "label_en": "230 V drives",
+          "label_th": "ไดรฟ์ 230 V"
+        },
+        {
+          "value": "600 W to 15 kW (06F to 150F)",
+          "label_en": "400 V drives",
+          "label_th": "ไดรฟ์ 400 V"
+        },
+        {
+          "value": "230 V: single/3-phase 200 to 240 VAC +10 to -15% (50/60 Hz); 400 V: 3-phase 380 to 480 VAC +10 to -15% (50/60 Hz)",
+          "label_en": "Main circuit supply",
+          "label_th": "ไฟวงจรหลัก"
+        },
+        {
+          "value": "230 V: single-phase 200 to 240 VAC; 400 V: 24 VDC ±15%",
+          "label_en": "Control circuit supply",
+          "label_th": "ไฟวงจรควบคุม"
+        }
+      ]
+    },
+    {
+      "title_en": "Control",
+      "title_th": "การควบคุม",
+      "rows": [
+        {
+          "value": "IGBT-driven PWM, sinusoidal drive",
+          "label_en": "Control method",
+          "label_th": "วิธีควบคุม"
+        },
+        {
+          "value": "2 kHz",
+          "label_en": "Frequency response",
+          "label_th": "การตอบสนองความถี่"
+        },
+        {
+          "value": "Serial encoder, incremental or absolute (75F and 150F: absolute only)",
+          "label_en": "Feedback",
+          "label_th": "การป้อนกลับ"
+        },
+        {
+          "value": "CiA402: CSP, CSV, CST, homing and profile position modes; IEC 61158 Type 12; dual touch probe",
+          "label_en": "EtherCAT drives",
+          "label_th": "ไดรฟ์ EtherCAT"
+        },
+        {
+          "value": "Position, velocity, torque and full-closed control; 10 Mbps; 1, 2 or 4 ms cycle; up to 30 slaves",
+          "label_en": "MECHATROLINK-II drives",
+          "label_th": "ไดรฟ์ MECHATROLINK-II"
+        },
+        {
+          "value": "Position, velocity, torque and full-closed control; pulse input 4 Mpps max. (200 kpps open collector); Drive Programming indexer",
+          "label_en": "Analog/pulse drives",
+          "label_th": "ไดรฟ์ analog/pulse"
+        },
+        {
+          "value": "Real-time autotuning, dynamic brake, regenerative processing, overtravel prevention, encoder divider, 2-channel analog monitor",
+          "label_en": "Integrated functions",
+          "label_th": "ฟังก์ชันในตัว"
+        }
+      ]
+    },
+    {
+      "title_en": "Interfaces and safety",
+      "title_th": "อินเทอร์เฟซและความปลอดภัย",
+      "rows": [
+        {
+          "value": "Mini-USB (USB 2.0)",
+          "label_en": "PC connection",
+          "label_th": "การเชื่อมต่อ PC"
+        },
+        {
+          "value": "Serial signal and line-driver A-B-Z encoder for full-closed control",
+          "label_en": "External encoder",
+          "label_th": "encoder ภายนอก"
+        },
+        {
+          "value": "Safe Torque OFF: EN ISO 13849-1 PL d, IEC 61800-5-2 STO, EN 61508 SIL2, EN 954-1 CAT3",
+          "label_en": "Safety",
+          "label_th": "ความปลอดภัย"
+        },
+        {
+          "value": "Sysmac Studio, CX-Drive (CX-One)",
+          "label_en": "Software",
+          "label_th": "ซอฟต์แวร์"
+        }
+      ]
+    },
+    {
+      "title_en": "Environment",
+      "title_th": "สภาพแวดล้อม",
+      "rows": [
+        {
+          "value": "0 to 55°C / -20 to 65°C",
+          "label_en": "Operating / storage temperature",
+          "label_th": "อุณหภูมิใช้งาน / เก็บรักษา"
+        },
+        {
+          "value": "90% RH or less (non-condensing)",
+          "label_en": "Humidity",
+          "label_th": "ความชื้น"
+        },
+        {
+          "value": "1,000 m or less",
+          "label_en": "Altitude",
+          "label_th": "ความสูงติดตั้ง"
+        },
+        {
+          "value": "5.88 m/s² (10 to 60 Hz) / 19.6 m/s²",
+          "label_en": "Vibration / shock",
+          "label_th": "ความสั่นสะเทือน / แรงกระแทก"
+        },
+        {
+          "value": "Base mounted",
+          "label_en": "Mounting",
+          "label_th": "การติดตั้ง"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/i101e_r88d-k_accurax_g5_rotary_drive_datasheet_en.pdf",
+  "model_prefixes": "R88D-K",
+  "sources": [
+    {
+      "label": "Accurax G5 rotary drive datasheet (I101E-EN-04A), p.1-5, 17-18",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/i101e_r88d-k_accurax_g5_rotary_drive_datasheet_en.pdf"
+    },
+    {
+      "label": "Accurax G5 servo motors datasheet (I100E-EN-04C), p.1, type designation",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/i100e_r88m-k_accurax_g5_servo_motors_datasheet_en.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": true,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Control method",
+        "label_th": "วิธีควบคุม",
+        "value": "IGBT-driven PWM, sinusoidal drive"
+      },
+      {
+        "label_en": "Frequency response",
+        "label_th": "การตอบสนองความถี่",
+        "value": "2 kHz"
+      },
+      {
+        "label_en": "Safety",
+        "label_th": "ความปลอดภัย",
+        "value": "Safe Torque OFF, EN ISO 13849-1 PL d, EN 61508 SIL2"
+      },
+      {
+        "label_en": "Operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "0–55°C"
+      },
+      {
+        "label_en": "Humidity",
+        "label_th": "ความชื้น",
+        "value": "90% RH or less (non-condensing)"
+      },
+      {
+        "label_en": "Mounting",
+        "label_th": "การติดตั้ง",
+        "value": "Base mounted"
+      }
+    ],
+    "columns": [
+      {
+        "key": "iface",
+        "label_en": "Command interface",
+        "label_th": "การสั่งงาน",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "voltage",
+        "label_en": "Voltage class",
+        "label_th": "คลาสแรงดัน",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "power",
+        "label_en": "Max. motor capacity",
+        "label_th": "กำลังมอเตอร์สูงสุด",
+        "unit": "W",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "current",
+        "label_en": "Continuous output current",
+        "label_th": "กระแสเอาต์พุตต่อเนื่อง",
+        "unit": "Arms",
+        "tab": "",
+        "short_label_en": "Cont. current (Arms)",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "main",
+        "label_en": "Main circuit supply",
+        "label_th": "ไฟวงจรหลัก",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "ctrl",
+        "label_en": "Control circuit supply",
+        "label_th": "ไฟวงจรควบคุม",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "enc",
+        "label_en": "Encoder",
+        "label_th": "Encoder",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "R88D-KN01H-ECT",
+        "specs": {
+          "iface": "EtherCAT",
+          "voltage": "230 V",
+          "power": "100",
+          "current": "1.2",
+          "main": "1/3-phase 200–240 VAC",
+          "ctrl": "1-phase 200–240 VAC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN02H-ECT",
+        "specs": {
+          "iface": "EtherCAT",
+          "voltage": "230 V",
+          "power": "200",
+          "current": "1.6",
+          "main": "1/3-phase 200–240 VAC",
+          "ctrl": "1-phase 200–240 VAC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN04H-ECT",
+        "specs": {
+          "iface": "EtherCAT",
+          "voltage": "230 V",
+          "power": "400",
+          "current": "2.6",
+          "main": "1/3-phase 200–240 VAC",
+          "ctrl": "1-phase 200–240 VAC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN08H-ECT",
+        "specs": {
+          "iface": "EtherCAT",
+          "voltage": "230 V",
+          "power": "750",
+          "current": "4.1",
+          "main": "1/3-phase 200–240 VAC",
+          "ctrl": "1-phase 200–240 VAC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN10H-ECT",
+        "specs": {
+          "iface": "EtherCAT",
+          "voltage": "230 V",
+          "power": "1,000",
+          "current": "5.9",
+          "main": "1/3-phase 200–240 VAC",
+          "ctrl": "1-phase 200–240 VAC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN15H-ECT",
+        "specs": {
+          "iface": "EtherCAT",
+          "voltage": "230 V",
+          "power": "1,500",
+          "current": "9.4",
+          "main": "1/3-phase 200–240 VAC",
+          "ctrl": "1-phase 200–240 VAC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN06F-ECT",
+        "specs": {
+          "iface": "EtherCAT",
+          "voltage": "400 V",
+          "power": "600",
+          "current": "1.5",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN10F-ECT",
+        "specs": {
+          "iface": "EtherCAT",
+          "voltage": "400 V",
+          "power": "1,000",
+          "current": "2.9",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN15F-ECT",
+        "specs": {
+          "iface": "EtherCAT",
+          "voltage": "400 V",
+          "power": "1,500",
+          "current": "4.7",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN20F-ECT",
+        "specs": {
+          "iface": "EtherCAT",
+          "voltage": "400 V",
+          "power": "2,000",
+          "current": "6.7",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN30F-ECT",
+        "specs": {
+          "iface": "EtherCAT",
+          "voltage": "400 V",
+          "power": "3,000",
+          "current": "9.4",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN50F-ECT",
+        "specs": {
+          "iface": "EtherCAT",
+          "voltage": "400 V",
+          "power": "5,000",
+          "current": "16.5",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN75F-ECT",
+        "specs": {
+          "iface": "EtherCAT",
+          "voltage": "400 V",
+          "power": "7,500",
+          "current": "22.0",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN150F-ECT",
+        "specs": {
+          "iface": "EtherCAT",
+          "voltage": "400 V",
+          "power": "15,000",
+          "current": "33.4",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN01H-ML2",
+        "specs": {
+          "iface": "MECHATROLINK-II",
+          "voltage": "230 V",
+          "power": "100",
+          "current": "1.2",
+          "main": "1/3-phase 200–240 VAC",
+          "ctrl": "1-phase 200–240 VAC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN02H-ML2",
+        "specs": {
+          "iface": "MECHATROLINK-II",
+          "voltage": "230 V",
+          "power": "200",
+          "current": "1.6",
+          "main": "1/3-phase 200–240 VAC",
+          "ctrl": "1-phase 200–240 VAC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN04H-ML2",
+        "specs": {
+          "iface": "MECHATROLINK-II",
+          "voltage": "230 V",
+          "power": "400",
+          "current": "2.6",
+          "main": "1/3-phase 200–240 VAC",
+          "ctrl": "1-phase 200–240 VAC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN08H-ML2",
+        "specs": {
+          "iface": "MECHATROLINK-II",
+          "voltage": "230 V",
+          "power": "750",
+          "current": "4.1",
+          "main": "1/3-phase 200–240 VAC",
+          "ctrl": "1-phase 200–240 VAC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN10H-ML2",
+        "specs": {
+          "iface": "MECHATROLINK-II",
+          "voltage": "230 V",
+          "power": "1,000",
+          "current": "5.9",
+          "main": "1/3-phase 200–240 VAC",
+          "ctrl": "1-phase 200–240 VAC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN15H-ML2",
+        "specs": {
+          "iface": "MECHATROLINK-II",
+          "voltage": "230 V",
+          "power": "1,500",
+          "current": "9.4",
+          "main": "1/3-phase 200–240 VAC",
+          "ctrl": "1-phase 200–240 VAC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN06F-ML2",
+        "specs": {
+          "iface": "MECHATROLINK-II",
+          "voltage": "400 V",
+          "power": "600",
+          "current": "1.5",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN10F-ML2",
+        "specs": {
+          "iface": "MECHATROLINK-II",
+          "voltage": "400 V",
+          "power": "1,000",
+          "current": "2.9",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN15F-ML2",
+        "specs": {
+          "iface": "MECHATROLINK-II",
+          "voltage": "400 V",
+          "power": "1,500",
+          "current": "4.7",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN20F-ML2",
+        "specs": {
+          "iface": "MECHATROLINK-II",
+          "voltage": "400 V",
+          "power": "2,000",
+          "current": "6.7",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN30F-ML2",
+        "specs": {
+          "iface": "MECHATROLINK-II",
+          "voltage": "400 V",
+          "power": "3,000",
+          "current": "9.4",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KN50F-ML2",
+        "specs": {
+          "iface": "MECHATROLINK-II",
+          "voltage": "400 V",
+          "power": "5,000",
+          "current": "16.5",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KT01H",
+        "specs": {
+          "iface": "Analog/pulse",
+          "voltage": "230 V",
+          "power": "100",
+          "current": "1.2",
+          "main": "1/3-phase 200–240 VAC",
+          "ctrl": "1-phase 200–240 VAC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KT02H",
+        "specs": {
+          "iface": "Analog/pulse",
+          "voltage": "230 V",
+          "power": "200",
+          "current": "1.6",
+          "main": "1/3-phase 200–240 VAC",
+          "ctrl": "1-phase 200–240 VAC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KT04H",
+        "specs": {
+          "iface": "Analog/pulse",
+          "voltage": "230 V",
+          "power": "400",
+          "current": "2.6",
+          "main": "1/3-phase 200–240 VAC",
+          "ctrl": "1-phase 200–240 VAC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KT08H",
+        "specs": {
+          "iface": "Analog/pulse",
+          "voltage": "230 V",
+          "power": "750",
+          "current": "4.1",
+          "main": "1/3-phase 200–240 VAC",
+          "ctrl": "1-phase 200–240 VAC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KT10H",
+        "specs": {
+          "iface": "Analog/pulse",
+          "voltage": "230 V",
+          "power": "1,000",
+          "current": "5.9",
+          "main": "1/3-phase 200–240 VAC",
+          "ctrl": "1-phase 200–240 VAC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KT15H",
+        "specs": {
+          "iface": "Analog/pulse",
+          "voltage": "230 V",
+          "power": "1,500",
+          "current": "9.4",
+          "main": "1/3-phase 200–240 VAC",
+          "ctrl": "1-phase 200–240 VAC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KT06F",
+        "specs": {
+          "iface": "Analog/pulse",
+          "voltage": "400 V",
+          "power": "600",
+          "current": "1.5",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KT10F",
+        "specs": {
+          "iface": "Analog/pulse",
+          "voltage": "400 V",
+          "power": "1,000",
+          "current": "2.9",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KT15F",
+        "specs": {
+          "iface": "Analog/pulse",
+          "voltage": "400 V",
+          "power": "1,500",
+          "current": "4.7",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KT20F",
+        "specs": {
+          "iface": "Analog/pulse",
+          "voltage": "400 V",
+          "power": "2,000",
+          "current": "6.7",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KT30F",
+        "specs": {
+          "iface": "Analog/pulse",
+          "voltage": "400 V",
+          "power": "3,000",
+          "current": "9.4",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KT50F",
+        "specs": {
+          "iface": "Analog/pulse",
+          "voltage": "400 V",
+          "power": "5,000",
+          "current": "16.5",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Incremental or absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KT75F",
+        "specs": {
+          "iface": "Analog/pulse",
+          "voltage": "400 V",
+          "power": "7,500",
+          "current": "22.0",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Absolute"
+        }
+      },
+      {
+        "model_code": "R88D-KT150F",
+        "specs": {
+          "iface": "Analog/pulse",
+          "voltage": "400 V",
+          "power": "15,000",
+          "current": "33.4",
+          "main": "3-phase 380–480 VAC",
+          "ctrl": "24 VDC",
+          "enc": "Absolute"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "R88A-RR08050S",
+        "category_en": "Regenerative resistor",
+        "category_th": "ตัวต้านทาน regenerative",
+        "description_en": "50 Ω, 80 W",
+        "description_th": "50 Ω, 80 W"
+      },
+      {
+        "model_code": "R88A-RR080100S",
+        "category_en": "Regenerative resistor",
+        "category_th": "ตัวต้านทาน regenerative",
+        "description_en": "100 Ω, 80 W",
+        "description_th": "100 Ω, 80 W"
+      },
+      {
+        "model_code": "R88A-RR22047S",
+        "category_en": "Regenerative resistor",
+        "category_th": "ตัวต้านทาน regenerative",
+        "description_en": "47 Ω, 220 W",
+        "description_th": "47 Ω, 220 W"
+      },
+      {
+        "model_code": "R88A-RR50020S",
+        "category_en": "Regenerative resistor",
+        "category_th": "ตัวต้านทาน regenerative",
+        "description_en": "20 Ω, 500 W",
+        "description_th": "20 Ω, 500 W"
+      },
+      {
+        "model_code": "R88A-CNW01C",
+        "category_en": "I/O connector",
+        "category_th": "ขั้วต่อ I/O",
+        "description_en": "I/O connector kit for CN1",
+        "description_th": "ชุดขั้วต่อ I/O สำหรับ CN1"
+      },
+      {
+        "model_code": "R88A-CRKM005SR-E",
+        "category_en": "External encoder cable",
+        "category_th": "สายต่อ encoder ภายนอก",
+        "description_en": "For CN4, 5 m (also 10 m and 20 m)",
+        "description_th": "สำหรับ CN4 ยาว 5 m (มี 10 m และ 20 m)"
+      },
+      {
+        "model_code": "R88A-CNK41L",
+        "category_en": "External encoder connector",
+        "category_th": "ขั้วต่อ encoder ภายนอก",
+        "description_en": "For CN4",
+        "description_th": "สำหรับ CN4"
+      },
+      {
+        "model_code": "R88A-CMK001S",
+        "category_en": "Analog monitor cable",
+        "category_th": "สายมอนิเตอร์อนาล็อก",
+        "description_en": "For CN5, 1 m",
+        "description_th": "สำหรับ CN5 ยาว 1 m"
+      },
+      {
+        "model_code": "AX-CUSBM002-E",
+        "category_en": "USB cable",
+        "category_th": "สาย USB",
+        "description_en": "USB mini-connector cable for CN7, 2 m",
+        "description_th": "สาย USB mini สำหรับ CN7 ยาว 2 m"
+      },
+      {
+        "model_code": "R88A-CSK003S-E",
+        "category_en": "Safety cable",
+        "category_th": "สาย safety",
+        "description_en": "For CN8, 3 m",
+        "description_th": "สำหรับ CN8 ยาว 3 m"
+      },
+      {
+        "model_code": "R88A-CNK81S",
+        "category_en": "Safety connector",
+        "category_th": "ขั้วต่อ safety",
+        "description_en": "Safety I/O signal connector for CN8",
+        "description_th": "ขั้วต่อสัญญาณ safety I/O สำหรับ CN8"
+      }
+    ]
+  },
+  "_report": {
+    "status": "partial",
+    "family_name": "Official name 'Accurax G5' (Omron Europe datasheets I100E/I101E); Japan name OMNUC G5. Name kept as 'G5 Series'.",
+    "source_files": [
+      {
+        "file": "i101e_r88d-k_accurax_g5_rotary_drive_datasheet_en.pdf",
+        "revision": "I101E-EN-04A",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/i101e_r88d-k_accurax_g5_rotary_drive_datasheet_en.pdf",
+        "pages_used": "1 (features, ratings), 2 (type designation), 3 (drive specifications), 4-6 (general specifications per drive type), 17-18 (ordering: cables, regenerative resistors, filters, software)"
+      },
+      {
+        "file": "i100e_r88m-k_accurax_g5_servo_motors_datasheet_en.pdf",
+        "revision": "I100E-EN-04C",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/i100e_r88m-k_accurax_g5_servo_motors_datasheet_en.pdf",
+        "pages_used": "1 (features, motor ratings), type designation (encoder codes), basic specifications (enclosure)"
+      },
+      {
+        "file": "G5_High_Inertia_Servomotors_Drives_Datasheet_en_201406_I101E-EN04A-pdf.pdf",
+        "revision": "I101E-EN-04A",
+        "url": "https://assets.omron.com/m/123c071810c94b19/original/G5_High_Inertia_Servomotors_Drives_Datasheet_en_201406_I101E-EN04A-pdf.pdf",
+        "pages_used": "same document as I101E-EN-04A; only used to confirm"
+      }
+    ],
+    "discontinued": "No discontinuation notice for G5 found on Omron domains. Omron publishes replace guide I868 (G5 EtherCAT to 1S EtherCAT) on files.omron.eu, so 1S is the successor for EtherCAT models; is_legacy left false.",
+    "doc_conflicts": [
+      "Motor datasheet p.1 says IP67 in all models, but the 230 V high inertia R88M-KH motor table states IP65 (excluding shaft opening and lead wire ends). Description says IP67 in most models."
+    ],
+    "empty_fields": [
+      "applications_en / applications_th / application_items (datasheets list no applications)",
+      "highlights[].image",
+      "comparison weight column (merged cells)",
+      "100 V class models (OMNUC G5 R88D-KN..L in Japan catalog) not covered by the EU datasheets"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description",
+        "text": "Whole text",
+        "why": "Summarized from I101E p.1-6 and I100E p.1."
+      },
+      {
+        "field": "highlights",
+        "text": "All titles and bodies",
+        "why": "Condensed from I101E p.1, 4-6 and I100E p.1. 'Fast speed loop for short settling times' is editor wording for the 2 kHz frequency characteristic."
+      },
+      {
+        "field": "key_specs Drive capacity",
+        "text": "0.1–15 kW",
+        "why": "Smallest 230 V and largest 400 V drive (I101E p.1-2)."
+      },
+      {
+        "field": "comparison.models",
+        "text": "One row per drive model code",
+        "why": "Built from capacity table (I101E p.2-3) x three drive types; ML2 versions of 75F/150F are not offered (\"-\" in selection table p.1-2)."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "label": "OMNUC G5 / Accurax G5 catalog I816-E1 (R88M-K, R88D-KT, R88D-KN-ML2/-ECT), 403 to automated download",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/r88m-k_r88d-kt_r88d-kn_-ml2_-ect_i816-e1_9_16_csm2179.pdf?id=2611"
+      }
+    ],
+    "comparison_sources": [
+      {
+        "label": "Accurax G5 rotary drive datasheet I101E-EN-04A, p.2-6, 17-18",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/i101e_r88d-k_accurax_g5_rotary_drive_datasheet_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.columns (weight)",
+        "text": "not included",
+        "why": "Weight row has merged cells (230 V: 4 values for 6 models; 400 V: 5 values for 8 models); pdftotext cannot tell which models each value covers.",
+        "source": "I101E-EN-04A p.3"
+      },
+      {
+        "field": "comparison.models[].specs.enc",
+        "text": "Absolute (75F, 150F)",
+        "why": "Drive table lists 'Absolute encoder' feedback for the 7.5 kW and 15 kW drives; matching motors are C (17-bit absolute) only.",
+        "source": "I101E-EN-04A p.3"
+      },
+      {
+        "field": "comparison.models[].specs.main (230 V)",
+        "text": "1/3-phase 200–240 VAC",
+        "why": "Drive spec table says 'Single-phase/3-phase', but page 1 ratings say '230 VAC single-phase'.",
+        "source": "I101E-EN-04A p.1, p.3"
+      },
+      {
+        "field": "description (motor enclosure)",
+        "text": "IP67 in most models",
+        "why": "I100E p.1 says IP67 in all models; 230 V R88M-KH high inertia table says IP65.",
+        "source": "I100E-EN-04C p.1 and high inertia 230 V specification table"
+      }
+    ]
+  }
+}
