@@ -1166,7 +1166,8 @@
   left: 0;
   z-index: 1;
   font-weight: 700;
-  white-space: nowrap;
+  /* wrap: column is max 160px; joined codes ("A / B") break at the slash instead of spilling into the next column */
+  white-space: normal;
   color: #0b1b3f;
 }
 
