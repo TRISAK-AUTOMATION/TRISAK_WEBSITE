@@ -212,7 +212,7 @@
   "applications_th": "",
   "application_items": [],
   "catalog_url": "https://assets.omron.com/m/24715fd06537f0f5/original/1S-Datasheet.pdf",
-  "model_prefixes": "R88D-1SN,R88D-1SAN,R88M-1",
+  "model_prefixes": "R88D-1SN,R88D-1SAN",
   "sources": [
     {
       "label": "AC Servo System 1S-series R88M-1/R88D-1SN-ECT datasheet (© 2023), p.1-9, 17, 83-84",

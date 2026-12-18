@@ -237,7 +237,7 @@
   "applications_th": "",
   "application_items": [],
   "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/i101e_r88d-k_accurax_g5_rotary_drive_datasheet_en.pdf",
-  "model_prefixes": "R88D-K,R88M-K",
+  "model_prefixes": "R88D-K",
   "sources": [
     {
       "label": "Accurax G5 rotary drive datasheet (I101E-EN-04A), p.1-5, 17-18",
@@ -249,7 +249,7 @@
     }
   ],
   "is_new": false,
-  "is_legacy": false,
+  "is_legacy": true,
   "comparison": {
     "common": [
       {

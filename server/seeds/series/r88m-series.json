@@ -1,0 +1,1883 @@
+{
+  "name": "R88M Series",
+  "slug": "r88m-series",
+  "tagline": "Omron AC servomotors for 1S, 1S Safety and Accurax G5 servo drives, from 50 W to 15 kW.",
+  "tagline_th": "เซอร์โวมอเตอร์ AC ของ Omron สำหรับไดรฟ์ 1S, 1S Safety และ Accurax G5 ตั้งแต่ 50 W ถึง 15 kW",
+  "description": "R88M covers Omron's AC servomotors in three motor lines. R88M-1L (low inertia) and R88M-1M (middle inertia) motors pair with R88D-1SN EtherCAT drives of the 1S Series, from 50 W to 15 kW on 100, 200 and 400 VAC, with a batteryless 23-bit absolute encoder. R88M-1AL and R88M-1AM motors pair with R88D-1SAN drives of the 1S Series with Safety Functionality, from 200 W to 3 kW on 200 and 400 VAC, with a batteryless 20-bit absolute encoder. R88M-K (standard inertia) and R88M-KH (high inertia) Accurax G5 motors pair with R88D-K drives of the G5 Series, from 50 W to 15 kW on 230 and 400 VAC, with a 17-bit absolute or 20-bit incremental encoder. Rated speeds run from 1,000 to 3,000 r/min, all motors are IP67, and a 24 VDC holding brake, oil seal and keyed shaft are available as options.",
+  "description_th": "R88M คือกลุ่มเซอร์โวมอเตอร์ AC ของ Omron แบ่งเป็น 3 กลุ่ม มอเตอร์ R88M-1L (ความเฉื่อยต่ำ) และ R88M-1M (ความเฉื่อยปานกลาง) ใช้คู่กับไดรฟ์ EtherCAT R88D-1SN ของ 1S Series มีตั้งแต่ 50 W ถึง 15 kW สำหรับไฟ 100, 200 และ 400 VAC พร้อม encoder absolute 23-bit แบบไม่ต้องใช้แบตเตอรี่ มอเตอร์ R88M-1AL และ R88M-1AM ใช้คู่กับไดรฟ์ R88D-1SAN ของ 1S Series with Safety Functionality มีตั้งแต่ 200 W ถึง 3 kW สำหรับไฟ 200 และ 400 VAC พร้อม encoder absolute 20-bit แบบไม่ต้องใช้แบตเตอรี่ ส่วนมอเตอร์ Accurax G5 รุ่น R88M-K (ความเฉื่อยมาตรฐาน) และ R88M-KH (ความเฉื่อยสูง) ใช้คู่กับไดรฟ์ R88D-K ของ G5 Series มีตั้งแต่ 50 W ถึง 15 kW สำหรับไฟ 230 และ 400 VAC พร้อม encoder absolute 17-bit หรือ incremental 20-bit ความเร็วพิกัดอยู่ระหว่าง 1,000 ถึง 3,000 r/min มอเตอร์ทุกรุ่นเป็น IP67 และเลือกเบรก 24 VDC, oil seal และเพลามีร่องลิ่มเพิ่มได้",
+  "key_specs": [
+    {
+      "value": "50 W–15 kW",
+      "label_en": "Rated output",
+      "label_th": "กำลังพิกัด",
+      "note_en": "Across 1S, 1S Safety and G5",
+      "note_th": "รวม 1S, 1S Safety และ G5"
+    },
+    {
+      "value": "1,000–3,000",
+      "label_en": "Rated speed",
+      "label_th": "ความเร็วพิกัด",
+      "note_en": "r/min · max. 6,000 r/min",
+      "note_th": "r/min · สูงสุด 6,000 r/min"
+    },
+    {
+      "value": "23-bit",
+      "label_en": "Encoder resolution",
+      "label_th": "ความละเอียด encoder",
+      "note_en": "1S batteryless absolute",
+      "note_th": "1S แบบ absolute ไม่ใช้แบตเตอรี่"
+    },
+    {
+      "value": "IP67",
+      "label_en": "Protection",
+      "label_th": "ระดับการป้องกัน",
+      "note_en": "R88M-KH 230 V: IP65",
+      "note_th": "R88M-KH 230 V: IP65"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "circuit-motor",
+      "title_en": "Three motor lines",
+      "title_th": "มอเตอร์ 3 กลุ่ม",
+      "body_en": "Motors for 1S, 1S Safety and G5 servo drives",
+      "body_th": "มอเตอร์สำหรับไดรฟ์ 1S, 1S Safety และ G5",
+      "note_en": "R88M-1, R88M-1A and R88M-K / R88M-KH",
+      "note_th": "R88M-1, R88M-1A และ R88M-K / R88M-KH",
+      "image": ""
+    },
+    {
+      "icon": "gauge",
+      "title_en": "Wide power range",
+      "title_th": "ช่วงกำลังกว้าง",
+      "body_en": "50 W to 15 kW at 1,000–3,000 r/min",
+      "body_th": "50 W ถึง 15 kW ที่ 1,000–3,000 r/min",
+      "note_en": "Depending on motor line",
+      "note_th": "ขึ้นกับกลุ่มมอเตอร์",
+      "image": ""
+    },
+    {
+      "icon": "battery",
+      "title_en": "Batteryless encoder",
+      "title_th": "Encoder ไม่ใช้แบตเตอรี่",
+      "body_en": "23-bit absolute position with no backup battery",
+      "body_th": "ตำแหน่ง absolute 23-bit โดยไม่ต้องใช้แบตเตอรี่สำรอง",
+      "note_en": "1S motors; 1S Safety motors use 20-bit",
+      "note_th": "มอเตอร์ 1S ส่วนมอเตอร์ 1S Safety ใช้ 20-bit",
+      "image": ""
+    },
+    {
+      "icon": "adjustments",
+      "title_en": "Inertia choices",
+      "title_th": "เลือกความเฉื่อยได้",
+      "body_en": "Low, middle, standard and high inertia motor types",
+      "body_th": "มีมอเตอร์ความเฉื่อยต่ำ ปานกลาง มาตรฐาน และสูง",
+      "note_en": "1S: low or middle · G5: standard or high",
+      "note_th": "1S: ต่ำหรือปานกลาง · G5: มาตรฐานหรือสูง",
+      "image": ""
+    },
+    {
+      "icon": "arrows-maximize",
+      "title_en": "High peak torque",
+      "title_th": "แรงบิดสูงสุดสูง",
+      "body_en": "Up to 350% of rated torque momentarily",
+      "body_th": "แรงบิดชั่วขณะสูงสุด 350% ของแรงบิดพิกัด",
+      "note_en": "1S 200 V up to 750 W; G5: 300% for 3 s",
+      "note_th": "1S 200 V ไม่เกิน 750 W; G5: 300% นาน 3 วินาที",
+      "image": ""
+    },
+    {
+      "icon": "droplet",
+      "title_en": "Sealed motors",
+      "title_th": "ตัวมอเตอร์กันน้ำกันฝุ่น",
+      "body_en": "IP67 rating on most motors",
+      "body_th": "ระดับป้องกัน IP67 ในมอเตอร์เกือบทุกรุ่น",
+      "note_en": "G5 R88M-KH 230 V: IP65",
+      "note_th": "G5 R88M-KH 230 V: IP65",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "One-cable wiring",
+      "title_th": "เดินสายเส้นเดียว",
+      "body_en": "Power, encoder and brake share one cable",
+      "body_th": "สายกำลัง encoder และเบรกรวมอยู่ในเส้นเดียว",
+      "note_en": "1S Safety motors",
+      "note_th": "มอเตอร์ 1S Safety",
+      "image": ""
+    },
+    {
+      "icon": "settings",
+      "title_en": "Motor options",
+      "title_th": "ตัวเลือกมอเตอร์",
+      "body_en": "24 VDC brake, oil seal and keyed shaft",
+      "body_th": "เบรก 24 VDC, oil seal และเพลามีร่องลิ่ม",
+      "note_en": "Set by model suffix",
+      "note_th": "เลือกตามรหัสท้ายรุ่น",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Motor lines",
+      "title_th": "กลุ่มมอเตอร์",
+      "rows": [
+        {
+          "value": "50 W–15 kW, 100 / 200 / 400 VAC, low or middle inertia, for R88D-1SN drives",
+          "label_en": "1S (R88M-1L / R88M-1M)",
+          "label_th": "1S (R88M-1L / R88M-1M)"
+        },
+        {
+          "value": "200 W–3 kW, 200 / 400 VAC, low or middle inertia, for R88D-1SAN drives",
+          "label_en": "1S Safety (R88M-1AL / R88M-1AM)",
+          "label_th": "1S Safety (R88M-1AL / R88M-1AM)"
+        },
+        {
+          "value": "50 W–15 kW, 230 / 400 VAC, for R88D-K drives",
+          "label_en": "G5 standard inertia (R88M-K)",
+          "label_th": "G5 ความเฉื่อยมาตรฐาน (R88M-K)"
+        },
+        {
+          "value": "200 W–7.5 kW, 230 / 400 VAC, for R88D-K drives",
+          "label_en": "G5 high inertia (R88M-KH)",
+          "label_th": "G5 ความเฉื่อยสูง (R88M-KH)"
+        }
+      ]
+    },
+    {
+      "title_en": "Encoder",
+      "title_th": "Encoder",
+      "rows": [
+        {
+          "value": "Optical batteryless absolute, 23 bits per rotation, 16-bit multi-turn",
+          "label_en": "1S",
+          "label_th": "1S"
+        },
+        {
+          "value": "Optical batteryless absolute, 20 bits per rotation, 12-bit multi-turn",
+          "label_en": "1S Safety",
+          "label_th": "1S Safety"
+        },
+        {
+          "value": "17-bit absolute (T, C models) or 20-bit incremental (H, F models)",
+          "label_en": "G5",
+          "label_th": "G5"
+        }
+      ]
+    },
+    {
+      "title_en": "General",
+      "title_th": "ทั่วไป",
+      "rows": [
+        {
+          "value": "IP67 (excluding shaft opening and connector pins)",
+          "label_en": "Protection",
+          "label_th": "ระดับการป้องกัน"
+        },
+        {
+          "value": "24 VDC ±10% holding brake (B models)",
+          "label_en": "Brake option",
+          "label_th": "ตัวเลือกเบรก"
+        },
+        {
+          "value": "Oil seal (O), key and tap shaft (S2)",
+          "label_en": "Other options",
+          "label_th": "ตัวเลือกอื่น"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [],
+  "catalog_url": "https://assets.omron.com/m/24715fd06537f0f5/original/1S-Datasheet.pdf",
+  "model_prefixes": "R88M-",
+  "sources": [
+    {
+      "label": "AC Servo System 1S-series R88M-1/R88D-1SN-ECT datasheet (© 2023), p.17-34, 65-66",
+      "url": "https://assets.omron.com/m/24715fd06537f0f5/original/1S-Datasheet.pdf"
+    },
+    {
+      "label": "AC Servo System 1S-series with Safety Functionality R88M-1A/R88D-1SAN-ECT datasheet (© 2021), p.1, 11-19, 35",
+      "url": "https://assets.omron.com/m/6c3ce6827d54c975/original/1SA-Datasheet.pdf"
+    },
+    {
+      "label": "Accurax G5 servo motors datasheet (I100E-EN-04C), p.1-10",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/i100e_r88m-k_accurax_g5_servo_motors_datasheet_en.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP67 (excluding shaft opening and connector pins)"
+      },
+      {
+        "label_en": "Brake option",
+        "label_th": "ตัวเลือกเบรก",
+        "value": "24 VDC ±10% holding brake (B models)"
+      },
+      {
+        "label_en": "Encoder",
+        "label_th": "Encoder",
+        "value": "1S: 23-bit batteryless absolute · 1S Safety: 20-bit batteryless absolute · G5: 17-bit absolute (T, C) or 20-bit incremental (H, F)"
+      },
+      {
+        "label_en": "G5 encoder variants",
+        "label_th": "รุ่น encoder ของ G5",
+        "value": "G5 rows show absolute-encoder codes (T = 230 V, C = 400 V); H (230 V) and F (400 V) incremental versions have the same ratings"
+      },
+      {
+        "label_en": "Inertia values",
+        "label_th": "ค่าความเฉื่อย",
+        "value": "Rotor inertia without brake"
+      }
+    ],
+    "columns": [
+      {
+        "key": "line",
+        "label_en": "Motor line",
+        "label_th": "กลุ่มมอเตอร์",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "inertia_type",
+        "label_en": "Inertia type",
+        "label_th": "ประเภทความเฉื่อย",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "voltage",
+        "label_en": "Voltage",
+        "label_th": "แรงดันไฟ",
+        "unit": "VAC",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "output",
+        "label_en": "Rated output",
+        "label_th": "กำลังพิกัด",
+        "unit": "W",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "torque",
+        "label_en": "Rated torque",
+        "label_th": "แรงบิดพิกัด",
+        "unit": "N·m",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "rated_speed",
+        "label_en": "Rated speed",
+        "label_th": "ความเร็วพิกัด",
+        "unit": "r/min",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "max_speed",
+        "label_en": "Max. speed",
+        "label_th": "ความเร็วสูงสุด",
+        "unit": "r/min",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "inertia",
+        "label_en": "Rotor inertia",
+        "label_th": "ความเฉื่อยของโรเตอร์",
+        "unit": "×10⁻⁴ kg·m²",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "ความเฉื่อย (×10⁻⁴ kg·m²)",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "R88M-1M05030S",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "100",
+          "output": "50",
+          "torque": "0.159",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "inertia": "0.0418"
+        }
+      },
+      {
+        "model_code": "R88M-1M10030S",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "100",
+          "output": "100",
+          "torque": "0.318",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "inertia": "0.0890"
+        }
+      },
+      {
+        "model_code": "R88M-1M20030S",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "100",
+          "output": "200",
+          "torque": "0.637",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "inertia": "0.2232"
+        }
+      },
+      {
+        "model_code": "R88M-1M40030S",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "100",
+          "output": "400",
+          "torque": "1.27",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "inertia": "0.4452"
+        }
+      },
+      {
+        "model_code": "R88M-1M05030T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "50",
+          "torque": "0.159",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "inertia": "0.0418"
+        }
+      },
+      {
+        "model_code": "R88M-1M10030T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "100",
+          "torque": "0.318",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "inertia": "0.0890"
+        }
+      },
+      {
+        "model_code": "R88M-1M20030T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "200",
+          "torque": "0.637",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "inertia": "0.2232"
+        }
+      },
+      {
+        "model_code": "R88M-1M40030T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "400",
+          "torque": "1.27",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "inertia": "0.4452"
+        }
+      },
+      {
+        "model_code": "R88M-1M75030T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "750",
+          "torque": "2.39",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "inertia": "1.8242"
+        }
+      },
+      {
+        "model_code": "R88M-1L1K030T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Low",
+          "voltage": "200",
+          "output": "1,000",
+          "torque": "3.18",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "2.1042"
+        }
+      },
+      {
+        "model_code": "R88M-1L1K530T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Low",
+          "voltage": "200",
+          "output": "1,500",
+          "torque": "4.77",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "2.1042"
+        }
+      },
+      {
+        "model_code": "R88M-1L2K030T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Low",
+          "voltage": "200",
+          "output": "2,000",
+          "torque": "6.37",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "2.4042"
+        }
+      },
+      {
+        "model_code": "R88M-1L3K030T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Low",
+          "voltage": "200",
+          "output": "3,000",
+          "torque": "9.55",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "6.8122"
+        }
+      },
+      {
+        "model_code": "R88M-1L4K030T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Low",
+          "voltage": "200",
+          "output": "4,000",
+          "torque": "12.7",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "8.8122"
+        }
+      },
+      {
+        "model_code": "R88M-1L5K030T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Low",
+          "voltage": "200",
+          "output": "–",
+          "torque": "–",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "–"
+        }
+      },
+      {
+        "model_code": "R88M-1L75030C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Low",
+          "voltage": "400",
+          "output": "750",
+          "torque": "2.39",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "1.3042"
+        }
+      },
+      {
+        "model_code": "R88M-1L1K030C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Low",
+          "voltage": "400",
+          "output": "1,000",
+          "torque": "3.18",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "2.1042"
+        }
+      },
+      {
+        "model_code": "R88M-1L1K530C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Low",
+          "voltage": "400",
+          "output": "1,500",
+          "torque": "4.77",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "2.1042"
+        }
+      },
+      {
+        "model_code": "R88M-1L2K030C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Low",
+          "voltage": "400",
+          "output": "2,000",
+          "torque": "6.37",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "2.4042"
+        }
+      },
+      {
+        "model_code": "R88M-1L3K030C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Low",
+          "voltage": "400",
+          "output": "3,000",
+          "torque": "9.55",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "6.8122"
+        }
+      },
+      {
+        "model_code": "R88M-1L4K030C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Low",
+          "voltage": "400",
+          "output": "4,000",
+          "torque": "12.7",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "8.8122"
+        }
+      },
+      {
+        "model_code": "R88M-1L5K030C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Low",
+          "voltage": "400",
+          "output": "5,000",
+          "torque": "15.9",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "10.6122"
+        }
+      },
+      {
+        "model_code": "R88M-1M1K020T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "1,000",
+          "torque": "4.77",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "6.0042"
+        }
+      },
+      {
+        "model_code": "R88M-1M1K520T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "1,500",
+          "torque": "7.16",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "9.0042"
+        }
+      },
+      {
+        "model_code": "R88M-1M2K020T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "2,000",
+          "torque": "9.55",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "12.2042"
+        }
+      },
+      {
+        "model_code": "R88M-1M3K020T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "3,000",
+          "torque": "14.3",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "15.3122"
+        }
+      },
+      {
+        "model_code": "R88M-1M40020C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "400",
+          "output": "400",
+          "torque": "1.91",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "2.5042"
+        }
+      },
+      {
+        "model_code": "R88M-1M60020C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "400",
+          "output": "600",
+          "torque": "2.86",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "3.9042"
+        }
+      },
+      {
+        "model_code": "R88M-1M1K020C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "400",
+          "output": "1,000",
+          "torque": "4.77",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "6.0042"
+        }
+      },
+      {
+        "model_code": "R88M-1M1K520C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "400",
+          "output": "1,500",
+          "torque": "7.16",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "9.0042"
+        }
+      },
+      {
+        "model_code": "R88M-1M2K020C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "400",
+          "output": "2,000",
+          "torque": "9.55",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "12.2042"
+        }
+      },
+      {
+        "model_code": "R88M-1M3K020C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "400",
+          "output": "3,000",
+          "torque": "14.3",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "15.3122"
+        }
+      },
+      {
+        "model_code": "R88M-1M4K015T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "4,000",
+          "torque": "25.5",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "inertia": "54.0122"
+        }
+      },
+      {
+        "model_code": "R88M-1M5K515T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "–",
+          "torque": "–",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "inertia": "–"
+        }
+      },
+      {
+        "model_code": "R88M-1M7K515T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "7,500",
+          "torque": "47.8",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "inertia": "113.0122"
+        }
+      },
+      {
+        "model_code": "R88M-1M11K015T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "11,000",
+          "torque": "70.0",
+          "rated_speed": "1,500",
+          "max_speed": "2,000",
+          "inertia": "229.0122"
+        }
+      },
+      {
+        "model_code": "R88M-1M15K015T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "15,000",
+          "torque": "95.5",
+          "rated_speed": "1,500",
+          "max_speed": "2,000",
+          "inertia": "340.0122"
+        }
+      },
+      {
+        "model_code": "R88M-1M4K015C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "400",
+          "output": "4,000",
+          "torque": "25.5",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "inertia": "54.0122"
+        }
+      },
+      {
+        "model_code": "R88M-1M5K515C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "400",
+          "output": "5,500",
+          "torque": "35.0",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "inertia": "77.0122"
+        }
+      },
+      {
+        "model_code": "R88M-1M7K515C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "400",
+          "output": "7,500",
+          "torque": "47.8",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "inertia": "113.0122"
+        }
+      },
+      {
+        "model_code": "R88M-1M11K015C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "400",
+          "output": "11,000",
+          "torque": "70",
+          "rated_speed": "1,500",
+          "max_speed": "2,000",
+          "inertia": "229.0122"
+        }
+      },
+      {
+        "model_code": "R88M-1M15K015C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "400",
+          "output": "15,000",
+          "torque": "95.5",
+          "rated_speed": "1,500",
+          "max_speed": "2,000",
+          "inertia": "340.0122"
+        }
+      },
+      {
+        "model_code": "R88M-1M90010T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "900",
+          "torque": "8.59",
+          "rated_speed": "1,000",
+          "max_speed": "2,000",
+          "inertia": "9.0042"
+        }
+      },
+      {
+        "model_code": "R88M-1M2K010T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "2,000",
+          "torque": "19.1",
+          "rated_speed": "1,000",
+          "max_speed": "2,000",
+          "inertia": "40.0122"
+        }
+      },
+      {
+        "model_code": "R88M-1M3K010T",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "3,000",
+          "torque": "28.7",
+          "rated_speed": "1,000",
+          "max_speed": "2,000",
+          "inertia": "68.0122"
+        }
+      },
+      {
+        "model_code": "R88M-1M90010C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "400",
+          "output": "900",
+          "torque": "8.59",
+          "rated_speed": "1,000",
+          "max_speed": "2,000",
+          "inertia": "9.0042"
+        }
+      },
+      {
+        "model_code": "R88M-1M2K010C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "400",
+          "output": "2,000",
+          "torque": "19.1",
+          "rated_speed": "1,000",
+          "max_speed": "2,000",
+          "inertia": "40.0122"
+        }
+      },
+      {
+        "model_code": "R88M-1M3K010C",
+        "specs": {
+          "line": "1S",
+          "inertia_type": "Middle",
+          "voltage": "400",
+          "output": "3,000",
+          "torque": "28.7",
+          "rated_speed": "1,000",
+          "max_speed": "2,000",
+          "inertia": "68.0122"
+        }
+      },
+      {
+        "model_code": "R88M-1AM20030T",
+        "specs": {
+          "line": "1S Safety",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "200",
+          "torque": "0.637",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "inertia": "0.224"
+        }
+      },
+      {
+        "model_code": "R88M-1AM40030T",
+        "specs": {
+          "line": "1S Safety",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "400",
+          "torque": "1.27",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "inertia": "0.446"
+        }
+      },
+      {
+        "model_code": "R88M-1AM75030T",
+        "specs": {
+          "line": "1S Safety",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "750",
+          "torque": "2.39",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "inertia": "1.825"
+        }
+      },
+      {
+        "model_code": "R88M-1AL1K030T",
+        "specs": {
+          "line": "1S Safety",
+          "inertia_type": "Low",
+          "voltage": "200",
+          "output": "1,000",
+          "torque": "3.18",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "2.105"
+        }
+      },
+      {
+        "model_code": "R88M-1AL1K530T",
+        "specs": {
+          "line": "1S Safety",
+          "inertia_type": "Low",
+          "voltage": "200",
+          "output": "1,500",
+          "torque": "4.77",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "2.105"
+        }
+      },
+      {
+        "model_code": "R88M-1AL2K030T",
+        "specs": {
+          "line": "1S Safety",
+          "inertia_type": "Low",
+          "voltage": "200",
+          "output": "2,000",
+          "torque": "6.37",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "2.405"
+        }
+      },
+      {
+        "model_code": "R88M-1AL2K630T",
+        "specs": {
+          "line": "1S Safety",
+          "inertia_type": "Low",
+          "voltage": "200",
+          "output": "2,600",
+          "torque": "8.28",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "6.813"
+        }
+      },
+      {
+        "model_code": "R88M-1AL75030C",
+        "specs": {
+          "line": "1S Safety",
+          "inertia_type": "Low",
+          "voltage": "400",
+          "output": "750",
+          "torque": "2.39",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "1.305"
+        }
+      },
+      {
+        "model_code": "R88M-1AL1K030C",
+        "specs": {
+          "line": "1S Safety",
+          "inertia_type": "Low",
+          "voltage": "400",
+          "output": "1,000",
+          "torque": "3.18",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "2.105"
+        }
+      },
+      {
+        "model_code": "R88M-1AL1K530C",
+        "specs": {
+          "line": "1S Safety",
+          "inertia_type": "Low",
+          "voltage": "400",
+          "output": "1,500",
+          "torque": "4.77",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "2.105"
+        }
+      },
+      {
+        "model_code": "R88M-1AL2K030C",
+        "specs": {
+          "line": "1S Safety",
+          "inertia_type": "Low",
+          "voltage": "400",
+          "output": "2,000",
+          "torque": "6.37",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "2.405"
+        }
+      },
+      {
+        "model_code": "R88M-1AL3K030C",
+        "specs": {
+          "line": "1S Safety",
+          "inertia_type": "Low",
+          "voltage": "400",
+          "output": "3,000",
+          "torque": "9.55",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "6.813"
+        }
+      },
+      {
+        "model_code": "R88M-1AM1K515T",
+        "specs": {
+          "line": "1S Safety",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "1,500",
+          "torque": "9.55",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "inertia": "12.413"
+        }
+      },
+      {
+        "model_code": "R88M-1AM2K715T",
+        "specs": {
+          "line": "1S Safety",
+          "inertia_type": "Middle",
+          "voltage": "200",
+          "output": "2,700",
+          "torque": "17.2",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "inertia": "40.013"
+        }
+      },
+      {
+        "model_code": "R88M-1AM1K515C",
+        "specs": {
+          "line": "1S Safety",
+          "inertia_type": "Middle",
+          "voltage": "400",
+          "output": "1,500",
+          "torque": "9.55",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "inertia": "12.413"
+        }
+      },
+      {
+        "model_code": "R88M-1AM3K015C",
+        "specs": {
+          "line": "1S Safety",
+          "inertia_type": "Middle",
+          "voltage": "400",
+          "output": "3,000",
+          "torque": "19.1",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "inertia": "40.013"
+        }
+      },
+      {
+        "model_code": "R88M-K05030T",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "230",
+          "output": "50",
+          "torque": "0.16",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "inertia": "0.025"
+        }
+      },
+      {
+        "model_code": "R88M-K10030T",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "230",
+          "output": "100",
+          "torque": "0.32",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "inertia": "0.051"
+        }
+      },
+      {
+        "model_code": "R88M-K20030T",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "230",
+          "output": "200",
+          "torque": "0.64",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "inertia": "0.14"
+        }
+      },
+      {
+        "model_code": "R88M-K40030T",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "230",
+          "output": "400",
+          "torque": "1.3",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "inertia": "0.26"
+        }
+      },
+      {
+        "model_code": "R88M-K75030T",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "230",
+          "output": "750",
+          "torque": "2.4",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "inertia": "0.87"
+        }
+      },
+      {
+        "model_code": "R88M-K1K030T",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "230",
+          "output": "1,000",
+          "torque": "3.18",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "2.03"
+        }
+      },
+      {
+        "model_code": "R88M-K1K530T",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "230",
+          "output": "1,500",
+          "torque": "4.77",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "2.84"
+        }
+      },
+      {
+        "model_code": "R88M-K75030C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "750",
+          "torque": "2.39",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "1.61"
+        }
+      },
+      {
+        "model_code": "R88M-K1K030C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "1,000",
+          "torque": "3.18",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "2.03"
+        }
+      },
+      {
+        "model_code": "R88M-K1K530C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "1,500",
+          "torque": "4.77",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "2.84"
+        }
+      },
+      {
+        "model_code": "R88M-K2K030C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "2,000",
+          "torque": "6.37",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "3.68"
+        }
+      },
+      {
+        "model_code": "R88M-K3K030C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "3,000",
+          "torque": "9.55",
+          "rated_speed": "3,000",
+          "max_speed": "–",
+          "inertia": "6.5"
+        }
+      },
+      {
+        "model_code": "R88M-K4K030C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "4,000",
+          "torque": "12.7",
+          "rated_speed": "3,000",
+          "max_speed": "4,500",
+          "inertia": "12.9"
+        }
+      },
+      {
+        "model_code": "R88M-K5K030C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "5,000",
+          "torque": "15.9",
+          "rated_speed": "3,000",
+          "max_speed": "4,500",
+          "inertia": "17.4"
+        }
+      },
+      {
+        "model_code": "R88M-K1K020T",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "230",
+          "output": "1,000",
+          "torque": "4.77",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "4.60"
+        }
+      },
+      {
+        "model_code": "R88M-K1K520T",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "230",
+          "output": "1,500",
+          "torque": "7.16",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "6.70"
+        }
+      },
+      {
+        "model_code": "R88M-K40020C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "400",
+          "torque": "1.91",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "1.61"
+        }
+      },
+      {
+        "model_code": "R88M-K60020C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "600",
+          "torque": "2.86",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "2.03"
+        }
+      },
+      {
+        "model_code": "R88M-K1K020C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "1,000",
+          "torque": "4.77",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "4.60"
+        }
+      },
+      {
+        "model_code": "R88M-K1K520C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "1,500",
+          "torque": "7.16",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "6.70"
+        }
+      },
+      {
+        "model_code": "R88M-K2K020C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "2,000",
+          "torque": "9.55",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "8.72"
+        }
+      },
+      {
+        "model_code": "R88M-K3K020C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "3,000",
+          "torque": "14.3",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "12.9"
+        }
+      },
+      {
+        "model_code": "R88M-K4K020C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "4,000",
+          "torque": "19.1",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "37.6"
+        }
+      },
+      {
+        "model_code": "R88M-K5K020C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "5,000",
+          "torque": "23.9",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "48"
+        }
+      },
+      {
+        "model_code": "R88M-K7K515C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "7,500",
+          "torque": "47.8",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "inertia": "101"
+        }
+      },
+      {
+        "model_code": "R88M-K11K015C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "11,000",
+          "torque": "70.0",
+          "rated_speed": "1,500",
+          "max_speed": "2,000",
+          "inertia": "212"
+        }
+      },
+      {
+        "model_code": "R88M-K15K015C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "15,000",
+          "torque": "95.5",
+          "rated_speed": "1,500",
+          "max_speed": "2,000",
+          "inertia": "302"
+        }
+      },
+      {
+        "model_code": "R88M-K90010T",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "230",
+          "output": "900",
+          "torque": "8.59",
+          "rated_speed": "1,000",
+          "max_speed": "2,000",
+          "inertia": "6.70"
+        }
+      },
+      {
+        "model_code": "R88M-K90010C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "900",
+          "torque": "8.59",
+          "rated_speed": "1,000",
+          "max_speed": "2,000",
+          "inertia": "6.70"
+        }
+      },
+      {
+        "model_code": "R88M-K2K010C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "2,000",
+          "torque": "19.1",
+          "rated_speed": "1,000",
+          "max_speed": "2,000",
+          "inertia": "30.3"
+        }
+      },
+      {
+        "model_code": "R88M-K3K010C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "3,000",
+          "torque": "28.7",
+          "rated_speed": "1,000",
+          "max_speed": "2,000",
+          "inertia": "48.4"
+        }
+      },
+      {
+        "model_code": "R88M-K4K510C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "4,500",
+          "torque": "43.0",
+          "rated_speed": "1,000",
+          "max_speed": "2,000",
+          "inertia": "79.1"
+        }
+      },
+      {
+        "model_code": "R88M-K6K010C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "Standard",
+          "voltage": "400",
+          "output": "6,000",
+          "torque": "57.3",
+          "rated_speed": "1,000",
+          "max_speed": "2,000",
+          "inertia": "101"
+        }
+      },
+      {
+        "model_code": "R88M-KH20030T",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "High",
+          "voltage": "230",
+          "output": "200",
+          "torque": "0.64",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "0.42"
+        }
+      },
+      {
+        "model_code": "R88M-KH40030T",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "High",
+          "voltage": "230",
+          "output": "400",
+          "torque": "1.3",
+          "rated_speed": "3,000",
+          "max_speed": "5,000",
+          "inertia": "0.67"
+        }
+      },
+      {
+        "model_code": "R88M-KH75030T",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "High",
+          "voltage": "230",
+          "output": "750",
+          "torque": "2.4",
+          "rated_speed": "3,000",
+          "max_speed": "4,500",
+          "inertia": "1.51"
+        }
+      },
+      {
+        "model_code": "R88M-KH1K020C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "High",
+          "voltage": "400",
+          "output": "1,000",
+          "torque": "4.77",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "24.7"
+        }
+      },
+      {
+        "model_code": "R88M-KH1K520C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "High",
+          "voltage": "400",
+          "output": "1,500",
+          "torque": "7.16",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "37.1"
+        }
+      },
+      {
+        "model_code": "R88M-KH2K020C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "High",
+          "voltage": "400",
+          "output": "2,000",
+          "torque": "9.55",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "57.8"
+        }
+      },
+      {
+        "model_code": "R88M-KH3K020C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "High",
+          "voltage": "400",
+          "output": "3,000",
+          "torque": "14.3",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "90.2"
+        }
+      },
+      {
+        "model_code": "R88M-KH4K020C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "High",
+          "voltage": "400",
+          "output": "4,000",
+          "torque": "19.1",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "112"
+        }
+      },
+      {
+        "model_code": "R88M-KH5K020C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "High",
+          "voltage": "400",
+          "output": "5,000",
+          "torque": "23.9",
+          "rated_speed": "2,000",
+          "max_speed": "3,000",
+          "inertia": "162"
+        }
+      },
+      {
+        "model_code": "R88M-KH7K515C",
+        "specs": {
+          "line": "G5",
+          "inertia_type": "High",
+          "voltage": "400",
+          "output": "7,500",
+          "torque": "47.8",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "inertia": "273"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "R88D-1SN□-ECT",
+        "category_en": "Servo drive",
+        "category_th": "เซอร์โวไดรฟ์",
+        "description_en": "1S Series EtherCAT drive for R88M-1L / R88M-1M motors",
+        "description_th": "ไดรฟ์ EtherCAT ของ 1S Series สำหรับมอเตอร์ R88M-1L / R88M-1M"
+      },
+      {
+        "model_code": "R88D-1SAN□-ECT",
+        "category_en": "Servo drive",
+        "category_th": "เซอร์โวไดรฟ์",
+        "description_en": "1S Series with Safety Functionality drive for R88M-1AL / R88M-1AM motors",
+        "description_th": "ไดรฟ์ 1S Series with Safety Functionality สำหรับมอเตอร์ R88M-1AL / R88M-1AM"
+      },
+      {
+        "model_code": "R88D-KN□-ECT",
+        "category_en": "Servo drive",
+        "category_th": "เซอร์โวไดรฟ์",
+        "description_en": "G5 Series EtherCAT drive for R88M-K / R88M-KH motors",
+        "description_th": "ไดรฟ์ EtherCAT ของ G5 Series สำหรับมอเตอร์ R88M-K / R88M-KH"
+      },
+      {
+        "model_code": "R88D-KT□",
+        "category_en": "Servo drive",
+        "category_th": "เซอร์โวไดรฟ์",
+        "description_en": "G5 Series analog / pulse drive for R88M-K / R88M-KH motors",
+        "description_th": "ไดรฟ์ analog / pulse ของ G5 Series สำหรับมอเตอร์ R88M-K / R88M-KH"
+      },
+      {
+        "model_code": "R88D-KN□-ML2",
+        "category_en": "Servo drive",
+        "category_th": "เซอร์โวไดรฟ์",
+        "description_en": "G5 Series MECHATROLINK-II drive for R88M-K / R88M-KH motors",
+        "description_th": "ไดรฟ์ MECHATROLINK-II ของ G5 Series สำหรับมอเตอร์ R88M-K / R88M-KH"
+      }
+    ]
+  },
+  "_report": {
+    "status": "complete",
+    "family_name": "R88M is Omron's servomotor model prefix, not a catalog family name. It groups R88M-1 (1S, datasheet 'AC Servomotors [1S-series] R88M-1L/-1M'), R88M-1A (1S with Safety Functionality) and R88M-K / R88M-KH (Accurax G5 servo motors).",
+    "source_files": [
+      {
+        "file": "1S-Datasheet.pdf",
+        "revision": "© 2023 Omron, 9,016,522 bytes",
+        "url": "https://assets.omron.com/m/24715fd06537f0f5/original/1S-Datasheet.pdf",
+        "pages_used": "17 (motor general and encoder specs), 18-34 (motor characteristics), 65-66 (ordering, type designation)"
+      },
+      {
+        "file": "1SA-Datasheet.pdf",
+        "revision": "© 2021 Omron, 6,151,387 bytes",
+        "url": "https://assets.omron.com/m/6c3ce6827d54c975/original/1SA-Datasheet.pdf",
+        "pages_used": "1 (features), 11 (motor general and encoder specs), 12-19 (motor characteristics), 35 (type designation)"
+      },
+      {
+        "file": "i100e_r88m-k_accurax_g5_servo_motors_datasheet_en.pdf",
+        "revision": "I100E-EN-04C, 1,053,132 bytes",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/i100e_r88m-k_accurax_g5_servo_motors_datasheet_en.pdf",
+        "pages_used": "1 (features, ratings), 2 (motor / drive combination), 3 (type designation), 4-10 (motor specifications)"
+      }
+    ],
+    "discontinued": "No discontinuation notice in the datasheets. R88M-1L5K030T, R88M-1M4K015T and R88M-1M5K515T are marked 'Available soon' in the 1S datasheet. is_legacy false.",
+    "empty_fields": [
+      "applications_en / applications_th / application_items (datasheets list no applications)",
+      "highlights[].image",
+      "comparison: output, torque and inertia of R88M-1L5K030T and R88M-1M5K515T (conflict, see review); max. speed of R88M-K3K030C (unclear in layout, see review)"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "Omron AC servomotors for 1S, 1S Safety and Accurax G5 servo drives, from 50 W to 15 kW.",
+        "why": "Summarized from the three datasheets."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized from 1S datasheet p.17-34, 1SA datasheet p.1, 11-19 and G5 motor datasheet p.1-10."
+      },
+      {
+        "field": "highlights",
+        "text": "All titles and bodies",
+        "why": "Condensed from datasheet features and spec tables; titles chosen by editor. '300% for 3 seconds' is from G5 datasheet p.1 ('or more depending on model')."
+      },
+      {
+        "field": "key_specs 'Rated output'",
+        "text": "50 W–15 kW",
+        "why": "Smallest and largest rated output across 1S (R88M-1M05030S/T to 1M15K015T/C) and G5 (R88M-K05030 to K15K015C) tables."
+      },
+      {
+        "field": "key_specs 'Rated speed'",
+        "text": "1,000–3,000 r/min, max. 6,000",
+        "why": "Lowest and highest rated speed groups; 6,000 r/min is the max. speed of 3,000-r/min small motors in both lines."
+      },
+      {
+        "field": "comparison.models",
+        "text": "107 rows, over the ~60-row guideline of SPECS.md",
+        "why": "Series owns every Omron servomotor (1S, 1S Safety, G5 standard and high inertia). To limit rows, G5 incremental-encoder codes (H/F) are not separate rows; they share ratings with the T/C rows (G5 datasheet p.2 lists them together as (H/T), (F/C)). Oil seal, brake and shaft variants are not separate rows."
+      },
+      {
+        "field": "comparison.models line / inertia_type",
+        "text": "'1S Safety', 'Low', 'Middle', 'Standard', 'High'",
+        "why": "Short labels chosen by editor from type designations (1S p.66: L Low inertia, M Middle inertia; 1SA p.35: AL/AM; G5 p.1-3: standard and high inertia motors)."
+      },
+      {
+        "field": "comparison.models max_speed (1S 1,500 r/min, G5 3,000 r/min 230 V and 400 V, G5 1,500 r/min, G5 KH 230 V)",
+        "text": "Values spanning several columns",
+        "why": "Max. speed cells span several models in the PDF; assigned by horizontal position of the spanned value (pdftotext -table)."
+      },
+      {
+        "field": "spec_groups 'Motor lines' G5 high inertia",
+        "text": "200 W–7.5 kW",
+        "why": "Smallest and largest R88M-KH models in G5 datasheet p.2."
+      }
+    ],
+    "needs_manual_download": [],
+    "variants": "Model suffixes: -B brake, -O oil seal, -S2 key and tap (G5 400 V KH: -S1 key). G5 KH 230 V models also have circular-connector versions (-D). Covered by prefix R88M-.",
+    "comparison_sources": [
+      {
+        "label": "1S datasheet p.18-34 (motor characteristics)",
+        "url": "https://assets.omron.com/m/24715fd06537f0f5/original/1S-Datasheet.pdf"
+      },
+      {
+        "label": "1SA datasheet p.12-19 (motor characteristics)",
+        "url": "https://assets.omron.com/m/6c3ce6827d54c975/original/1SA-Datasheet.pdf"
+      },
+      {
+        "label": "G5 servo motors datasheet I100E p.2, 4-10",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/i100e_r88m-k_accurax_g5_servo_motors_datasheet_en.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models R88M-1L5K030T",
+        "text": "Output / torque / inertia left as –",
+        "why": "Characteristics table (p.20) lists 200 VAC model 1L4K730T with 4,700 W, 15.0 N·m, 10.6122 ×10⁻⁴ kg·m²; ordering pages (p.65-66) list R88M-1L5K030T 5 kW 'Available soon' instead. Values conflict, not chosen.",
+        "source": "1S datasheet p.20, 65-66"
+      },
+      {
+        "field": "comparison.models R88M-1M5K515T",
+        "text": "Output / torque / inertia left as –",
+        "why": "Characteristics table (p.30) lists 200 VAC model 1M5K015T with 5,000 W, 31.8 N·m, 77.0122 ×10⁻⁴ kg·m²; ordering pages (p.65-66) list R88M-1M5K515T 5.5 kW 'Available soon'. Values conflict, not chosen.",
+        "source": "1S datasheet p.30, 65-66"
+      },
+      {
+        "field": "comparison.models R88M-K3K030C max_speed",
+        "text": "–",
+        "why": "Max. speed row on p.5 shows 5000 and 4500 spanning the 750 W–5 kW columns; the boundary at 3 kW cannot be read from the text layout (2 kW read as 5,000, 4 kW and 5 kW as 4,500).",
+        "source": "G5 servo motors datasheet I100E p.5"
+      },
+      {
+        "field": "comparison.models G5 2,000 r/min and KH 400 V inertia",
+        "text": "Rotor inertia values",
+        "why": "Row label on p.6 and p.10 shows 'kg·m²×10⁻⁴' without '(without brake)'; taken as without-brake values like the other pages.",
+        "source": "G5 servo motors datasheet I100E p.6, 10"
+      },
+      {
+        "field": "comparison.models R88M-1M11K015C torque",
+        "text": "70",
+        "why": "Printed as '70' for 400 VAC and '70.0' for 200 VAC; kept as printed.",
+        "source": "1S datasheet p.30-31"
+      },
+      {
+        "field": "highlights High peak torque / Sealed motors",
+        "text": "Up to 350% / IP67 on most motors",
+        "why": "Main agent corrected: 1S datasheet p.1 says 350% (200 V, 750 W max.), G5 300% for 3 s; G5 R88M-KH 230 V is IP65.",
+        "source": "1S datasheet p.1; I100E p.1 and KH 230 V table"
+      }
+    ]
+  }
+}
