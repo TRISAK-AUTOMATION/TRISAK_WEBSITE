@@ -155,7 +155,7 @@
     }
   ],
   "catalog_url": "https://www.yaskawa.com/delegate/getAttachment?documentId=YEA-KAEPS80000042&cmd=documents&openNewTab=true&documentName=YEA-KAEPS80000042L.pdf",
-  "model_prefixes": "SGMMV-, SGMAV-, SGMJV-, SGMEV-, SGMSV-, SGMGV-, SGMVV-, SGMCS-, SGDV-",
+  "model_prefixes": "SGMMV-, SGMAV-, SGMJV-, SGMEV-, SGMSV-, SGMGV-, SGMVV-, SGDV-",
   "sources": [
     {
       "label": "Yaskawa Europe Sigma-5 Series brochure (YEU_MuC_Sigma5-Series_FR_v1_0513, 05/2013, French), p.3-15",

@@ -1,0 +1,1105 @@
+{
+  "name": "SGMCS Series",
+  "slug": "sgmcs-series",
+  "tagline": "Yaskawa direct drive servomotors: small coreless and medium-capacity inner-rotor motors that drive the load without a gearbox.",
+  "tagline_th": "เซอร์โวมอเตอร์ direct drive ของ Yaskawa แบบ inner rotor รุ่นเล็กไม่มีแกนเหล็กและรุ่นขนาดกลางมีแกนเหล็ก ขับโหลดได้โดยไม่ต้องใช้เกียร์",
+  "description": "The SGMCS Series are Yaskawa direct drive servomotors with an inner rotor. The load is attached directly to the motor, so no gearbox is needed. Small-capacity coreless models (outer diameter 135 to 290 mm) are rated 2 to 35 Nm; medium-capacity models with cores (outer diameter 280 or 360 mm) are rated 45 to 200 Nm. Instantaneous maximum torque reaches 600 Nm and maximum speed 500 min-1. A 20-bit encoder, single-turn absolute or incremental, gives ±15 s absolute accuracy and ±1.3 s repeatability. The motors run on 200 V Σ-7 SGD7S SERVOPACKs and are also listed among Yaskawa's Sigma-5 (Σ-V) products. In a model number such as SGMCS-17D3C11, the 4th digit is the encoder (3 = 20-bit single-turn absolute, D = 20-bit incremental), the 5th the design revision, the 6th the flange (1 = non-load side installation, 4 = non-load side installation with cable on side) and the 7th the options (1 = without options). Holding brakes are not available. Yaskawa America lists SGMCS as a legacy product that is no longer promoted in the Americas.",
+  "description_th": "SGMCS Series คือเซอร์โวมอเตอร์ direct drive ของ Yaskawa แบบ inner rotor โหลดยึดกับตัวมอเตอร์โดยตรงจึงไม่ต้องใช้เกียร์ รุ่นเล็กแบบไม่มีแกนเหล็ก (เส้นผ่านศูนย์กลางภายนอก 135 ถึง 290 mm) มีแรงบิดพิกัด 2 ถึง 35 Nm ส่วนรุ่นขนาดกลางแบบมีแกนเหล็ก (เส้นผ่านศูนย์กลางภายนอก 280 หรือ 360 mm) มีแรงบิดพิกัด 45 ถึง 200 Nm แรงบิดสูงสุดชั่วขณะถึง 600 Nm และความเร็วสูงสุด 500 min-1 ใช้ encoder 20 บิตแบบ single-turn absolute หรือ incremental ให้ความแม่นยำสัมบูรณ์ ±15 s และความซ้ำได้ ±1.3 s ใช้กับ SERVOPACK Σ-7 SGD7S 200 V และยังอยู่ในรายการสินค้า Sigma-5 (Σ-V) ของ Yaskawa ด้วย ในรหัสรุ่น เช่น SGMCS-17D3C11 หลักที่ 4 คือ encoder (3 = 20 บิต single-turn absolute, D = 20 บิต incremental) หลักที่ 5 คือลำดับการปรับปรุงแบบ หลักที่ 6 คือหน้าแปลน (1 = ติดตั้งด้าน non-load, 4 = ติดตั้งด้าน non-load สายออกด้านข้าง) และหลักที่ 7 คือออปชัน (1 = ไม่มีออปชัน) ไม่มีรุ่นที่มีเบรกยึด (holding brake) Yaskawa America ระบุว่า SGMCS เป็นสินค้า legacy ที่ไม่ได้ทำตลาดในทวีปอเมริกาแล้ว",
+  "key_specs": [
+    {
+      "value": "2–200 Nm",
+      "label_en": "Rated torque",
+      "label_th": "แรงบิดพิกัด",
+      "note_en": "Instantaneous max. up to 600 Nm",
+      "note_th": "แรงบิดสูงสุดชั่วขณะถึง 600 Nm"
+    },
+    {
+      "value": "500 min-1",
+      "label_en": "Maximum speed",
+      "label_th": "ความเร็วสูงสุด",
+      "note_en": "Depending on model",
+      "note_th": "ขึ้นกับรุ่น"
+    },
+    {
+      "value": "±15 s",
+      "label_en": "Absolute accuracy",
+      "label_th": "ความแม่นยำสัมบูรณ์",
+      "note_en": "Repeatability ±1.3 s",
+      "note_th": "ความซ้ำได้ ±1.3 s"
+    },
+    {
+      "value": "20-bit",
+      "label_en": "Encoder",
+      "label_th": "Encoder",
+      "note_en": "Single-turn absolute or incremental",
+      "note_th": "Single-turn absolute หรือ incremental"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "rotate-clockwise",
+      "title_en": "Direct drive",
+      "title_th": "ขับตรง",
+      "body_en": "Load mounts on the motor, no gearbox needed",
+      "body_th": "โหลดยึดบนมอเตอร์โดยตรง ไม่ต้องใช้เกียร์",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "arrows-exchange",
+      "title_en": "No backlash",
+      "title_th": "ไม่มี backlash",
+      "body_en": "High torsional stiffness handles fast load reversals",
+      "body_th": "ความแข็งเชิงบิดสูง รับการกลับทิศโหลดที่รวดเร็วได้",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "target",
+      "title_en": "Precise positioning",
+      "title_th": "ระบุตำแหน่งแม่นยำ",
+      "body_en": "±15 s absolute accuracy, ±1.3 s repeatability",
+      "body_th": "ความแม่นยำสัมบูรณ์ ±15 s ความซ้ำได้ ±1.3 s",
+      "note_en": "Typical values at shipment",
+      "note_th": "ค่าทั่วไปตอนส่งมอบ",
+      "image": ""
+    },
+    {
+      "icon": "binary",
+      "title_en": "20-bit encoder",
+      "title_th": "Encoder 20 บิต",
+      "body_en": "1,048,576 pulses per revolution as standard",
+      "body_th": "1,048,576 พัลส์ต่อรอบเป็นมาตรฐาน",
+      "note_en": "Single-turn absolute or incremental",
+      "note_th": "Single-turn absolute หรือ incremental",
+      "image": ""
+    },
+    {
+      "icon": "stack-2",
+      "title_en": "Two capacity ranges",
+      "title_th": "2 ช่วงขนาด",
+      "body_en": "Small coreless motors and medium motors with cores",
+      "body_th": "รุ่นเล็กไม่มีแกนเหล็ก และรุ่นขนาดกลางมีแกนเหล็ก",
+      "note_en": "Small 2–35 Nm, medium 45–200 Nm rated",
+      "note_th": "รุ่นเล็ก 2–35 Nm รุ่นกลาง 45–200 Nm พิกัด",
+      "image": ""
+    },
+    {
+      "icon": "tool",
+      "title_en": "Low maintenance",
+      "title_th": "บำรุงรักษาน้อย",
+      "body_en": "No gear lubrication to maintain",
+      "body_th": "ไม่มีเกียร์ที่ต้องหล่อลื่น",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "settings-automation",
+      "title_en": "Auto recognition",
+      "title_th": "จดจำมอเตอร์อัตโนมัติ",
+      "body_en": "SERVOPACK identifies the motor and sets parameters",
+      "body_th": "SERVOPACK ตรวจรู้รุ่นมอเตอร์และตั้งพารามิเตอร์ให้",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Small capacity, coreless",
+      "title_th": "รุ่นเล็ก ไม่มีแกนเหล็ก",
+      "rows": [
+        {
+          "label_en": "Models",
+          "label_th": "รุ่น",
+          "value": "SGMCS-02B, -05B, -07B, -04C, -10C, -14C, -08D, -17D, -25D, -16E, -35E"
+        },
+        {
+          "label_en": "Rated torque",
+          "label_th": "แรงบิดพิกัด",
+          "value": "2.00 to 35.0 Nm"
+        },
+        {
+          "label_en": "Protective structure",
+          "label_th": "โครงสร้างการป้องกัน",
+          "value": "Totally enclosed, self-cooled, IP42"
+        }
+      ]
+    },
+    {
+      "title_en": "Medium capacity, with core",
+      "title_th": "รุ่นขนาดกลาง มีแกนเหล็ก",
+      "rows": [
+        {
+          "label_en": "Models",
+          "label_th": "รุ่น",
+          "value": "SGMCS-45M, -80M, -1AM, -80N, -1EN, -2ZN"
+        },
+        {
+          "label_en": "Rated torque",
+          "label_th": "แรงบิดพิกัด",
+          "value": "45.0 to 200 Nm"
+        },
+        {
+          "label_en": "Protective structure",
+          "label_th": "โครงสร้างการป้องกัน",
+          "value": "Totally enclosed, self-cooled, IP44"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Dial tables, transfer lines, die actuators, electronic parts assembly, print registration",
+  "applications_th": "โต๊ะหมุนแบ่งตำแหน่ง, สายลำเลียงชิ้นงาน, ตัวขับแม่พิมพ์, งานประกอบชิ้นส่วนอิเล็กทรอนิกส์, การจัดตำแหน่งงานพิมพ์",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Dial tables",
+      "title_th": "โต๊ะหมุนแบ่งตำแหน่ง"
+    },
+    {
+      "image": "",
+      "title_en": "Transfer lines",
+      "title_th": "สายลำเลียงชิ้นงาน"
+    },
+    {
+      "image": "",
+      "title_en": "Die actuators",
+      "title_th": "ตัวขับแม่พิมพ์"
+    },
+    {
+      "image": "",
+      "title_en": "Electronic parts assembly",
+      "title_th": "งานประกอบชิ้นส่วนอิเล็กทรอนิกส์"
+    },
+    {
+      "image": "",
+      "title_en": "Print registration",
+      "title_th": "การจัดตำแหน่งงานพิมพ์"
+    }
+  ],
+  "catalog_url": "https://www.yaskawa.eu.com/_downloads/download_d5500",
+  "model_prefixes": "SGMCS-",
+  "sources": [
+    {
+      "label": "Σ-7-Series Direct Drive Servomotor Product Manual (SIEP S800001 38L): SGMCS model designations, specifications, ratings, SERVOPACK combinations, cables",
+      "url": "https://www.yaskawa.eu.com/_downloads/download_d5500"
+    },
+    {
+      "label": "Yaskawa America SGMCS Direct Drive page (Sigma-7): features, applications, legacy status",
+      "url": "https://www.yaskawa.com/products/motion/sigma-7-servo-products/direct-drive-servo-motors/sgmcs-direct-drive"
+    },
+    {
+      "label": "Yaskawa America SGMCS Direct Drive page (Sigma-5): encoder resolution, Sigma-5 listing",
+      "url": "https://www.yaskawa.com/products/motion/sigma-5-servo-products/direct-drive-servo-motors/sgmcs-direct-drive"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": true,
+  "_report": {
+    "status": "success",
+    "comparison_sources": [
+      {
+        "label": "Σ-7 Direct Drive Servomotor Product Manual SIEP S800001 38L, sections 1.4, 7.1, 7.2.1, 7.2.2, 7.2.5, 7.2.6, 7.4",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d5500"
+      }
+    ],
+    "source_files": [
+      {
+        "file": "download_d5500 (SIEP S800001 38L, Σ-7 Direct Drive Servomotor Product Manual, SGM7D/SGM7E/SGM7F/SGMCV/SGMCS)",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d5500",
+        "pages_used": "1.4 combinations (PDF p.37); 7.1 model designations (p.133); 7.2.1 small specs (p.134); 7.2.2 small ratings (p.136); 7.2.5 medium specs (p.139); 7.2.6 medium ratings (p.141); 7.4 cables (p.153-156)"
+      },
+      {
+        "file": "yaskawa.com SGMCS Direct Drive pages (Sigma-7 and Sigma-5 sections, HTML)",
+        "url": "https://www.yaskawa.com/products/motion/sigma-7-servo-products/direct-drive-servo-motors/sgmcs-direct-drive",
+        "pages_used": "Features (direct drive, backlash-free, no lubrication maintenance, auto motor recognition, 1,048,576 ppr encoder), applications, legacy notice"
+      }
+    ],
+    "discontinued": [
+      {
+        "model": "SGMCS (all)",
+        "text": "'The SGMCS direct drive is a legacy product no longer promoted in the Americas.' No successor named on the page. The Σ-7 direct drive manual SIEP S800001 38L still lists SGMCS. is_legacy set true for consistency with sigma-5-series (Yaskawa 'legacy' wording).",
+        "source": "https://www.yaskawa.com/products/motion/sigma-7-servo-products/direct-drive-servo-motors/sgmcs-direct-drive"
+      }
+    ],
+    "empty_fields": [],
+    "needs_manual_download": [
+      {
+        "label": "Sigma-5 Series Product Catalog YEA-KAEPS80000042 (35.4 MB, > 10 MB): Σ-V SGDV + SGMCS combinations",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=YEA-KAEPS80000042&cmd=documents&openNewTab=true&documentName=YEA-KAEPS80000042K.pdf"
+      },
+      {
+        "label": "SGMCS Tech Supplement YAI-KAEPS80000123 (HTTP 403 bot-check, not bypassed)",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=YAI-KAEPS80000123&cmd=documents&openNewTab=true&documentName=YAI-KAEPS80000123.pdf"
+      }
+    ],
+    "prefix_overlap": "SGMCS- is also listed in sigma-5-series.json model_prefixes; the DB products SGMCS-04C3C41, -17D3C11, -17D3C41, -25D3C11, -25D3C41 would match both. Main agent to decide which series keeps the prefix.",
+    "model_decoding": [
+      {
+        "model": "SGMCS-04C3C41",
+        "text": "04 = 4.00 Nm; C = 175-mm dia.; 3 = 20-bit single-turn absolute encoder; C = design revision (outer dia. code B, C or D); 4 = flange non-load side installation with cable on side; 1 = without options"
+      },
+      {
+        "model": "SGMCS-17D3C11 / -25D3C11",
+        "text": "17/25 = 17.0/25.0 Nm; D = 230-mm dia.; 3 = 20-bit single-turn absolute; C = design revision; 1 = flange non-load side installation; 1 = without options"
+      },
+      {
+        "model": "SGMCS-17D3C41 / -25D3C41",
+        "text": "Same as above with flange 4 = non-load side installation with cable on side"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description",
+        "text": "Editor summary",
+        "why": "Summarised from manual 7.1-7.2 ratings and yaskawa.com features; ranges are min/max of the manual ratings tables."
+      },
+      {
+        "field": "description / highlights",
+        "text": "Also listed among Sigma-5 (Σ-V) products",
+        "why": "Based only on yaskawa.com listing SGMCS under Sigma-5 Servo Products; the Σ-V catalog with SGDV combinations (>10 MB) was not read."
+      },
+      {
+        "field": "highlights",
+        "text": "Direct drive, No backlash, Precise positioning, 20-bit encoder, Two capacity ranges, Low maintenance, Auto recognition",
+        "why": "Shortened by editor from yaskawa.com features and manual 7.2.1/7.2.5 (accuracy, repeatability)."
+      },
+      {
+        "field": "key_specs Maximum speed",
+        "text": "500 min-1",
+        "why": "Highest maximum motor speed in manual 7.2.2 (02B/05B/07B/04C/08D/16E); also yaskawa.com 'maximum speed up to 500 rpm'."
+      },
+      {
+        "field": "applications",
+        "text": "Dial tables, transfer lines, die actuators, electronic parts assembly, print registration",
+        "why": "From yaskawa.com SGMCS features; Thai wording by editor."
+      },
+      {
+        "field": "comparison scope",
+        "text": "17 rows, base models (4th-7th digits omitted)",
+        "why": "Manual 'Manufactured Models' table lists 17 base models; encoder/flange/option digits do not change ratings."
+      },
+      {
+        "field": "comparison merged cells",
+        "text": "Rated speed, max. speed, rated/max. current 04C+10C, thrust load, moment load (medium), heat-sink-based groups",
+        "why": "Manual ratings tables use merged cells; values assigned to models by column position in pdftotext -table output and cross-checked (e.g. rated current ≈ rated torque / torque constant)."
+      },
+      {
+        "field": "comparison omitted",
+        "text": "Rated power rate, rated angular acceleration, heat sink size, parallelism, concentricity, perpendicularity",
+        "why": "Kept table to 8 columns per tab; small-capacity parallelism/concentricity (0.07 or 0.08 mm) split could not be mapped to models from the text extraction."
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison rated_current / peak_current SGMCS-04C, -10C",
+        "text": "2.2 / 7.0 Arms for both",
+        "why": "Rated-current row has 10 values for 11 models; 2.2 and 7.0 sit in a merged cell over 04C and 10C (by column position).",
+        "source": "SIEP S800001 38L, 7.2.2 (PDF p.136)"
+      },
+      {
+        "field": "comparison rated_speed small capacity",
+        "text": "02B–14C and 08D/17D/16E 200; 25D/35E 150",
+        "why": "Only 6 values for 11 models (merged cells); mapping by column position.",
+        "source": "SIEP S800001 38L, 7.2.2 (PDF p.136)"
+      },
+      {
+        "field": "comparison max_speed 02B/05B/07B and medium",
+        "text": "500 for 02B, 05B, 07B; 300 for 45M/80M/1AM/80N; 250 for 1EN/2ZN",
+        "why": "Merged cells; mapping by column position.",
+        "source": "SIEP S800001 38L, 7.2.2 and 7.2.6"
+      },
+      {
+        "field": "comparison load_inertia D and E sizes",
+        "text": "3 times for 08D, 17D, 25D, 16E, 35E",
+        "why": "Only three values (10 / 5 / 3 times) printed for B / C / D+E; the 3-times cell appears to span D and E.",
+        "source": "SIEP S800001 38L, 7.2.2 (PDF p.136)"
+      },
+      {
+        "field": "comparison sgd7s / sgd7w small capacity",
+        "text": "B: SGD7S-2R8A, 2R1F; C, D: SGD7S-2R8A, 2R8F; SGD7W-2R8A for B–D; E: SGD7S/SGD7W-5R5A",
+        "why": "Combination table cells are merged; the SGD7C- row on the spec page is blank (possibly merged with SGD7W), so SGD7C is not listed.",
+        "source": "SIEP S800001 38L, 1.4 (PDF p.37) and 7.2.1 (PDF p.134)"
+      },
+      {
+        "field": "accessories SGDV",
+        "text": "Σ-V SERVOPACK",
+        "why": "No Σ-V document read; SGDV compatibility rests on yaskawa.com listing SGMCS under Sigma-5 products. Check against catalog YEA-KAEPS80000042.",
+        "source": "https://www.yaskawa.com/products/motion/sigma-5-servo-products/direct-drive-servo-motors/sgmcs-direct-drive"
+      },
+      {
+        "field": "description flange code 3",
+        "text": "Not decoded",
+        "why": "Model designation table lists flange codes 1, 3, 4 with mountings 'Non-load side / Load side / Non-load side / Non-load side (with cable on side)'; the row for code 3 and the applicability marks are lost in extraction. Codes 1 and 4 confirmed by cable table 7.4.2.",
+        "source": "SIEP S800001 38L, 7.1 and 7.4.2"
+      },
+      {
+        "field": "is_legacy",
+        "text": "true",
+        "why": "yaskawa.com: legacy, no longer promoted in the Americas; no global discontinuation or successor stated in Yaskawa documents read.",
+        "source": "https://www.yaskawa.com/products/motion/sigma-7-servo-products/direct-drive-servo-motors/sgmcs-direct-drive"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "200 V"
+      },
+      {
+        "label_en": "Time rating",
+        "label_th": "ลักษณะการใช้งาน",
+        "value": "Continuous"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "500 VDC, 10 MΩ min."
+      },
+      {
+        "label_en": "Withstand voltage",
+        "label_th": "แรงดันทนได้",
+        "value": "1,500 VAC for 1 minute"
+      },
+      {
+        "label_en": "Excitation",
+        "label_th": "การกระตุ้น",
+        "value": "Permanent magnet"
+      },
+      {
+        "label_en": "Mounting",
+        "label_th": "การติดตั้ง",
+        "value": "Flange-mounted"
+      },
+      {
+        "label_en": "Drive method",
+        "label_th": "วิธีขับ",
+        "value": "Direct drive"
+      },
+      {
+        "label_en": "Rotation direction",
+        "label_th": "ทิศทางการหมุน",
+        "value": "CCW for forward reference, viewed from the load side"
+      },
+      {
+        "label_en": "Encoder",
+        "label_th": "Encoder",
+        "value": "20-bit single-turn absolute or 20-bit incremental"
+      },
+      {
+        "label_en": "Cooling",
+        "label_th": "การระบายความร้อน",
+        "value": "Totally enclosed, self-cooled"
+      },
+      {
+        "label_en": "Holding brake",
+        "label_th": "เบรกยึด",
+        "value": "Not available"
+      },
+      {
+        "label_en": "Vibration class",
+        "label_th": "ระดับการสั่นสะเทือน",
+        "value": "V15"
+      },
+      {
+        "label_en": "Absolute accuracy",
+        "label_th": "ความแม่นยำสัมบูรณ์",
+        "value": "±15 s"
+      },
+      {
+        "label_en": "Repeatability",
+        "label_th": "ความซ้ำได้",
+        "value": "±1.3 s"
+      },
+      {
+        "label_en": "Runout of output shaft surface",
+        "label_th": "การเยื้องศูนย์ผิวเพลาส่งออก",
+        "value": "0.02 mm"
+      },
+      {
+        "label_en": "Runout at end of output shaft",
+        "label_th": "การเยื้องศูนย์ปลายเพลาส่งออก",
+        "value": "0.04 mm"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "490 m/s², 2 times"
+      },
+      {
+        "label_en": "Surrounding air temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "0 to 40 °C, no freezing"
+      },
+      {
+        "label_en": "Surrounding air humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "20% to 80% RH, no condensation"
+      },
+      {
+        "label_en": "Altitude",
+        "label_th": "ความสูงจากระดับน้ำทะเล",
+        "value": "1,000 m or less"
+      },
+      {
+        "label_en": "Storage temperature",
+        "label_th": "อุณหภูมิจัดเก็บ",
+        "value": "-20 to 60 °C, no freezing"
+      }
+    ],
+    "columns": [
+      {
+        "key": "type",
+        "label_en": "Motor type",
+        "label_th": "ประเภทมอเตอร์",
+        "unit": "",
+        "tab": "Torque & speed",
+        "align": "left"
+      },
+      {
+        "key": "diameter",
+        "label_en": "Outer diameter",
+        "label_th": "เส้นผ่านศูนย์กลางภายนอก",
+        "unit": "mm",
+        "tab": "Torque & speed",
+        "align": "right"
+      },
+      {
+        "key": "rated_output",
+        "label_en": "Rated output",
+        "label_th": "กำลังพิกัด",
+        "unit": "W",
+        "tab": "Torque & speed",
+        "align": "right"
+      },
+      {
+        "key": "rated_torque",
+        "label_en": "Rated torque",
+        "label_th": "แรงบิดพิกัด",
+        "unit": "Nm",
+        "tab": "Torque & speed",
+        "align": "right"
+      },
+      {
+        "key": "peak_torque",
+        "label_en": "Instantaneous max. torque",
+        "label_th": "แรงบิดสูงสุดชั่วขณะ",
+        "unit": "Nm",
+        "tab": "Torque & speed",
+        "align": "right"
+      },
+      {
+        "key": "rated_speed",
+        "label_en": "Rated speed",
+        "label_th": "ความเร็วพิกัด",
+        "unit": "min-1",
+        "tab": "Torque & speed",
+        "align": "right"
+      },
+      {
+        "key": "max_speed",
+        "label_en": "Maximum speed",
+        "label_th": "ความเร็วสูงสุด",
+        "unit": "min-1",
+        "tab": "Torque & speed",
+        "align": "right"
+      },
+      {
+        "key": "rated_current",
+        "label_en": "Rated current",
+        "label_th": "กระแสพิกัด",
+        "unit": "Arms",
+        "tab": "Electrical & mechanical",
+        "align": "right"
+      },
+      {
+        "key": "peak_current",
+        "label_en": "Instantaneous max. current",
+        "label_th": "กระแสสูงสุดชั่วขณะ",
+        "unit": "Arms",
+        "tab": "Electrical & mechanical",
+        "align": "right",
+        "short_label_en": "Max. current (Arms)",
+        "short_label_th": ""
+      },
+      {
+        "key": "torque_const",
+        "label_en": "Torque constant",
+        "label_th": "ค่าคงที่แรงบิด",
+        "unit": "Nm/Arms",
+        "tab": "Electrical & mechanical",
+        "align": "right"
+      },
+      {
+        "key": "inertia",
+        "label_en": "Moment of inertia",
+        "label_th": "โมเมนต์ความเฉื่อย",
+        "unit": "×10⁻⁴ kg·m²",
+        "tab": "Electrical & mechanical",
+        "align": "right",
+        "short_label_en": "Inertia (×10⁻⁴ kg·m²)",
+        "short_label_th": "ความเฉื่อย (×10⁻⁴ kg·m²)"
+      },
+      {
+        "key": "protection",
+        "label_en": "Protection",
+        "label_th": "ระดับการป้องกัน",
+        "unit": "",
+        "tab": "Electrical & mechanical",
+        "align": "left"
+      },
+      {
+        "key": "thermal_class",
+        "label_en": "Thermal class",
+        "label_th": "ระดับฉนวนความร้อน",
+        "unit": "",
+        "tab": "Electrical & mechanical",
+        "align": "left"
+      },
+      {
+        "key": "thrust_load",
+        "label_en": "Allowable thrust load",
+        "label_th": "แรงตามแนวแกนที่รับได้",
+        "unit": "N",
+        "tab": "Electrical & mechanical",
+        "align": "right"
+      },
+      {
+        "key": "moment_load",
+        "label_en": "Allowable moment load",
+        "label_th": "โมเมนต์โหลดที่รับได้",
+        "unit": "Nm",
+        "tab": "Electrical & mechanical",
+        "align": "right"
+      },
+      {
+        "key": "sgd7s",
+        "label_en": "SERVOPACK SGD7S-",
+        "label_th": "SERVOPACK SGD7S-",
+        "unit": "",
+        "tab": "Drive & load",
+        "align": "left"
+      },
+      {
+        "key": "sgd7w",
+        "label_en": "SERVOPACK SGD7W-",
+        "label_th": "SERVOPACK SGD7W-",
+        "unit": "",
+        "tab": "Drive & load",
+        "align": "left"
+      },
+      {
+        "key": "load_inertia",
+        "label_en": "Allowable load inertia",
+        "label_th": "ความเฉื่อยโหลดที่รับได้",
+        "unit": "× motor",
+        "tab": "Drive & load",
+        "align": "right",
+        "short_label_en": "Load inertia (× motor)",
+        "short_label_th": "ความเฉื่อยโหลด (× motor)"
+      },
+      {
+        "key": "vibration",
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "unit": "m/s²",
+        "tab": "Drive & load",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "SGMCS-02B",
+        "specs": {
+          "type": "Small, coreless",
+          "diameter": "135",
+          "rated_output": "42",
+          "rated_torque": "2.00",
+          "peak_torque": "6.00",
+          "rated_speed": "200",
+          "max_speed": "500",
+          "rated_current": "1.8",
+          "peak_current": "5.4",
+          "torque_const": "1.18",
+          "inertia": "28.0",
+          "protection": "IP42",
+          "thermal_class": "A",
+          "thrust_load": "1,500",
+          "moment_load": "40",
+          "sgd7s": "2R8A, 2R1F",
+          "sgd7w": "2R8A",
+          "load_inertia": "10",
+          "vibration": "49"
+        }
+      },
+      {
+        "model_code": "SGMCS-05B",
+        "specs": {
+          "type": "Small, coreless",
+          "diameter": "135",
+          "rated_output": "105",
+          "rated_torque": "5.00",
+          "peak_torque": "15.0",
+          "rated_speed": "200",
+          "max_speed": "500",
+          "rated_current": "1.7",
+          "peak_current": "5.1",
+          "torque_const": "3.17",
+          "inertia": "51.0",
+          "protection": "IP42",
+          "thermal_class": "A",
+          "thrust_load": "1,500",
+          "moment_load": "50",
+          "sgd7s": "2R8A, 2R1F",
+          "sgd7w": "2R8A",
+          "load_inertia": "10",
+          "vibration": "49"
+        }
+      },
+      {
+        "model_code": "SGMCS-07B",
+        "specs": {
+          "type": "Small, coreless",
+          "diameter": "135",
+          "rated_output": "147",
+          "rated_torque": "7.00",
+          "peak_torque": "21.0",
+          "rated_speed": "200",
+          "max_speed": "500",
+          "rated_current": "1.4",
+          "peak_current": "4.1",
+          "torque_const": "5.44",
+          "inertia": "77.0",
+          "protection": "IP42",
+          "thermal_class": "A",
+          "thrust_load": "1,500",
+          "moment_load": "64",
+          "sgd7s": "2R8A, 2R1F",
+          "sgd7w": "2R8A",
+          "load_inertia": "10",
+          "vibration": "49"
+        }
+      },
+      {
+        "model_code": "SGMCS-04C",
+        "specs": {
+          "type": "Small, coreless",
+          "diameter": "175",
+          "rated_output": "84",
+          "rated_torque": "4.00",
+          "peak_torque": "12.0",
+          "rated_speed": "200",
+          "max_speed": "500",
+          "rated_current": "2.2",
+          "peak_current": "7.0",
+          "torque_const": "2.04",
+          "inertia": "77.0",
+          "protection": "IP42",
+          "thermal_class": "A",
+          "thrust_load": "3,300",
+          "moment_load": "70",
+          "sgd7s": "2R8A, 2R8F",
+          "sgd7w": "2R8A",
+          "load_inertia": "5",
+          "vibration": "49"
+        }
+      },
+      {
+        "model_code": "SGMCS-10C",
+        "specs": {
+          "type": "Small, coreless",
+          "diameter": "175",
+          "rated_output": "209",
+          "rated_torque": "10.0",
+          "peak_torque": "30.0",
+          "rated_speed": "200",
+          "max_speed": "400",
+          "rated_current": "2.2",
+          "peak_current": "7.0",
+          "torque_const": "5.05",
+          "inertia": "140",
+          "protection": "IP42",
+          "thermal_class": "A",
+          "thrust_load": "3,300",
+          "moment_load": "75",
+          "sgd7s": "2R8A, 2R8F",
+          "sgd7w": "2R8A",
+          "load_inertia": "5",
+          "vibration": "49"
+        }
+      },
+      {
+        "model_code": "SGMCS-14C",
+        "specs": {
+          "type": "Small, coreless",
+          "diameter": "175",
+          "rated_output": "293",
+          "rated_torque": "14.0",
+          "peak_torque": "42.0",
+          "rated_speed": "200",
+          "max_speed": "300",
+          "rated_current": "2.8",
+          "peak_current": "8.3",
+          "torque_const": "5.39",
+          "inertia": "220",
+          "protection": "IP42",
+          "thermal_class": "A",
+          "thrust_load": "3,300",
+          "moment_load": "90",
+          "sgd7s": "2R8A, 2R8F",
+          "sgd7w": "2R8A",
+          "load_inertia": "5",
+          "vibration": "49"
+        }
+      },
+      {
+        "model_code": "SGMCS-08D",
+        "specs": {
+          "type": "Small, coreless",
+          "diameter": "230",
+          "rated_output": "168",
+          "rated_torque": "8.00",
+          "peak_torque": "24.0",
+          "rated_speed": "200",
+          "max_speed": "500",
+          "rated_current": "1.9",
+          "peak_current": "5.6",
+          "torque_const": "5.10",
+          "inertia": "285",
+          "protection": "IP42",
+          "thermal_class": "A",
+          "thrust_load": "4,000",
+          "moment_load": "93",
+          "sgd7s": "2R8A, 2R8F",
+          "sgd7w": "2R8A",
+          "load_inertia": "3",
+          "vibration": "49"
+        }
+      },
+      {
+        "model_code": "SGMCS-17D",
+        "specs": {
+          "type": "Small, coreless",
+          "diameter": "230",
+          "rated_output": "356",
+          "rated_torque": "17.0",
+          "peak_torque": "51.0",
+          "rated_speed": "200",
+          "max_speed": "350",
+          "rated_current": "2.5",
+          "peak_current": "7.5",
+          "torque_const": "7.79",
+          "inertia": "510",
+          "protection": "IP42",
+          "thermal_class": "A",
+          "thrust_load": "4,000",
+          "moment_load": "103",
+          "sgd7s": "2R8A, 2R8F",
+          "sgd7w": "2R8A",
+          "load_inertia": "3",
+          "vibration": "49"
+        }
+      },
+      {
+        "model_code": "SGMCS-25D",
+        "specs": {
+          "type": "Small, coreless",
+          "diameter": "230",
+          "rated_output": "393",
+          "rated_torque": "25.0",
+          "peak_torque": "75.0",
+          "rated_speed": "150",
+          "max_speed": "250",
+          "rated_current": "2.6",
+          "peak_current": "8.0",
+          "torque_const": "10.8",
+          "inertia": "750",
+          "protection": "IP42",
+          "thermal_class": "A",
+          "thrust_load": "4,000",
+          "moment_load": "135",
+          "sgd7s": "2R8A, 2R8F",
+          "sgd7w": "2R8A",
+          "load_inertia": "3",
+          "vibration": "49"
+        }
+      },
+      {
+        "model_code": "SGMCS-16E",
+        "specs": {
+          "type": "Small, coreless",
+          "diameter": "290",
+          "rated_output": "335",
+          "rated_torque": "16.0",
+          "peak_torque": "48.0",
+          "rated_speed": "200",
+          "max_speed": "500",
+          "rated_current": "3.3",
+          "peak_current": "9.4",
+          "torque_const": "5.58",
+          "inertia": "930",
+          "protection": "IP42",
+          "thermal_class": "A",
+          "thrust_load": "11,000",
+          "moment_load": "250",
+          "sgd7s": "5R5A",
+          "sgd7w": "5R5A",
+          "load_inertia": "3",
+          "vibration": "49"
+        }
+      },
+      {
+        "model_code": "SGMCS-35E",
+        "specs": {
+          "type": "Small, coreless",
+          "diameter": "290",
+          "rated_output": "550",
+          "rated_torque": "35.0",
+          "peak_torque": "105",
+          "rated_speed": "150",
+          "max_speed": "250",
+          "rated_current": "3.5",
+          "peak_current": "10.0",
+          "torque_const": "11.1",
+          "inertia": "1,430",
+          "protection": "IP42",
+          "thermal_class": "A",
+          "thrust_load": "11,000",
+          "moment_load": "320",
+          "sgd7s": "5R5A",
+          "sgd7w": "5R5A",
+          "load_inertia": "3",
+          "vibration": "49"
+        }
+      },
+      {
+        "model_code": "SGMCS-45M",
+        "specs": {
+          "type": "Medium, with core",
+          "diameter": "280",
+          "rated_output": "707",
+          "rated_torque": "45.0",
+          "peak_torque": "135",
+          "rated_speed": "150",
+          "max_speed": "300",
+          "rated_current": "5.8",
+          "peak_current": "17.0",
+          "torque_const": "8.39",
+          "inertia": "388",
+          "protection": "IP44",
+          "thermal_class": "F",
+          "thrust_load": "9,000",
+          "moment_load": "180",
+          "sgd7s": "7R6A",
+          "sgd7w": "7R6A",
+          "load_inertia": "3",
+          "vibration": "24.5"
+        }
+      },
+      {
+        "model_code": "SGMCS-80M",
+        "specs": {
+          "type": "Medium, with core",
+          "diameter": "280",
+          "rated_output": "1,260",
+          "rated_torque": "80.0",
+          "peak_torque": "240",
+          "rated_speed": "150",
+          "max_speed": "300",
+          "rated_current": "9.7",
+          "peak_current": "28.0",
+          "torque_const": "8.91",
+          "inertia": "627",
+          "protection": "IP44",
+          "thermal_class": "F",
+          "thrust_load": "9,000",
+          "moment_load": "180",
+          "sgd7s": "120A",
+          "sgd7w": "–",
+          "load_inertia": "3",
+          "vibration": "24.5"
+        }
+      },
+      {
+        "model_code": "SGMCS-1AM",
+        "specs": {
+          "type": "Medium, with core",
+          "diameter": "280",
+          "rated_output": "1,730",
+          "rated_torque": "110",
+          "peak_torque": "330",
+          "rated_speed": "150",
+          "max_speed": "300",
+          "rated_current": "13.4",
+          "peak_current": "42.0",
+          "torque_const": "8.45",
+          "inertia": "865",
+          "protection": "IP44",
+          "thermal_class": "F",
+          "thrust_load": "9,000",
+          "moment_load": "180",
+          "sgd7s": "180A",
+          "sgd7w": "–",
+          "load_inertia": "3",
+          "vibration": "24.5"
+        }
+      },
+      {
+        "model_code": "SGMCS-80N",
+        "specs": {
+          "type": "Medium, with core",
+          "diameter": "360",
+          "rated_output": "1,260",
+          "rated_torque": "80.0",
+          "peak_torque": "240",
+          "rated_speed": "150",
+          "max_speed": "300",
+          "rated_current": "9.4",
+          "peak_current": "28.0",
+          "torque_const": "9.08",
+          "inertia": "1,360",
+          "protection": "IP44",
+          "thermal_class": "F",
+          "thrust_load": "16,000",
+          "moment_load": "350",
+          "sgd7s": "120A",
+          "sgd7w": "–",
+          "load_inertia": "3",
+          "vibration": "24.5"
+        }
+      },
+      {
+        "model_code": "SGMCS-1EN",
+        "specs": {
+          "type": "Medium, with core",
+          "diameter": "360",
+          "rated_output": "2,360",
+          "rated_torque": "150",
+          "peak_torque": "450",
+          "rated_speed": "150",
+          "max_speed": "250",
+          "rated_current": "17.4",
+          "peak_current": "56.0",
+          "torque_const": "9.05",
+          "inertia": "2,470",
+          "protection": "IP44",
+          "thermal_class": "F",
+          "thrust_load": "16,000",
+          "moment_load": "350",
+          "sgd7s": "200A",
+          "sgd7w": "–",
+          "load_inertia": "3",
+          "vibration": "24.5"
+        }
+      },
+      {
+        "model_code": "SGMCS-2ZN",
+        "specs": {
+          "type": "Medium, with core",
+          "diameter": "360",
+          "rated_output": "3,140",
+          "rated_torque": "200",
+          "peak_torque": "600",
+          "rated_speed": "150",
+          "max_speed": "250",
+          "rated_current": "18.9",
+          "peak_current": "56.0",
+          "torque_const": "11.5",
+          "inertia": "3,060",
+          "protection": "IP44",
+          "thermal_class": "F",
+          "thrust_load": "16,000",
+          "moment_load": "350",
+          "sgd7s": "200A",
+          "sgd7w": "–",
+          "load_inertia": "3",
+          "vibration": "24.5"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "SGD7S",
+        "category_en": "SERVOPACK",
+        "category_th": "SERVOPACK",
+        "description_en": "Σ-7S single-axis, 200 V (100 V F-types for small models)",
+        "description_th": "Σ-7S 1 แกน 200 V (รุ่นเล็กใช้แบบ F 100 V ได้)"
+      },
+      {
+        "model_code": "SGD7W",
+        "category_en": "SERVOPACK",
+        "category_th": "SERVOPACK",
+        "description_en": "Σ-7W dual-axis, small models and SGMCS-45M only",
+        "description_th": "Σ-7W 2 แกน เฉพาะรุ่นเล็กและ SGMCS-45M"
+      },
+      {
+        "model_code": "SGDV",
+        "category_en": "SERVOPACK",
+        "category_th": "SERVOPACK",
+        "description_en": "Σ-V (Sigma-5) SERVOPACK",
+        "description_th": "SERVOPACK Σ-V (Sigma-5)"
+      },
+      {
+        "model_code": "JZSP-CMM60 / JZSP-CSM60",
+        "category_en": "Main circuit cable",
+        "category_th": "สายไฟกำลังมอเตอร์",
+        "description_en": "Small models, flange 1; standard / flexible, 3–20 m",
+        "description_th": "รุ่นเล็ก หน้าแปลน 1; แบบมาตรฐาน / แบบยืดหยุ่น 3–20 m"
+      },
+      {
+        "model_code": "JZSP-CMM00 / JZSP-CMM01",
+        "category_en": "Main circuit cable",
+        "category_th": "สายไฟกำลังมอเตอร์",
+        "description_en": "Small models, flange 4; standard / flexible, 3–20 m",
+        "description_th": "รุ่นเล็ก หน้าแปลน 4; แบบมาตรฐาน / แบบยืดหยุ่น 3–20 m"
+      },
+      {
+        "model_code": "JZSP-USA101, -USA102 / JZSP-USA121, -USA122",
+        "category_en": "Main circuit cable",
+        "category_th": "สายไฟกำลังมอเตอร์",
+        "description_en": "SGMCS-45M, -80M, -80N; standard / flexible, 3–20 m",
+        "description_th": "SGMCS-45M, -80M, -80N; แบบมาตรฐาน / แบบยืดหยุ่น 3–20 m"
+      },
+      {
+        "model_code": "JZSP-USA301, -USA302 / JZSP-USA321, -USA322",
+        "category_en": "Main circuit cable",
+        "category_th": "สายไฟกำลังมอเตอร์",
+        "description_en": "SGMCS-1AM; standard / flexible, 3–20 m",
+        "description_th": "SGMCS-1AM; แบบมาตรฐาน / แบบยืดหยุ่น 3–20 m"
+      },
+      {
+        "model_code": "JZSP-USA501, -USA502 / JZSP-USA521, -USA522",
+        "category_en": "Main circuit cable",
+        "category_th": "สายไฟกำลังมอเตอร์",
+        "description_en": "SGMCS-1EN, -2ZN; standard / flexible, 3–20 m",
+        "description_th": "SGMCS-1EN, -2ZN; แบบมาตรฐาน / แบบยืดหยุ่น 3–20 m"
+      },
+      {
+        "model_code": "JZSP-CMP60 / JZSP-CSP60",
+        "category_en": "Encoder cable",
+        "category_th": "สาย encoder",
+        "description_en": "Flange 1 or 3; standard / flexible, 3–20 m",
+        "description_th": "หน้าแปลน 1 หรือ 3; แบบมาตรฐาน / แบบยืดหยุ่น 3–20 m"
+      },
+      {
+        "model_code": "JZSP-CMP00 / JZSP-CMP10",
+        "category_en": "Encoder cable",
+        "category_th": "สาย encoder",
+        "description_en": "Flange 4; standard / flexible, 3–20 m",
+        "description_th": "หน้าแปลน 4; แบบมาตรฐาน / แบบยืดหยุ่น 3–20 m"
+      },
+      {
+        "model_code": "JZSP-CSP15 + JZSP-UCMP00",
+        "category_en": "Relay encoder cable",
+        "category_th": "สาย encoder แบบต่อพ่วง",
+        "description_en": "0.3 m encoder-end cable (flange 1 or 3) plus 30–50 m relay cable",
+        "description_th": "สายฝั่ง encoder 0.3 m (หน้าแปลน 1 หรือ 3) ต่อกับสายพ่วง 30–50 m"
+      }
+    ]
+  }
+}
