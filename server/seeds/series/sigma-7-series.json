@@ -1,0 +1,1114 @@
+{
+  "name": "Sigma-7 Series",
+  "slug": "sigma-7-series",
+  "tagline": "Yaskawa Σ-7 AC servo system: 24-bit encoder motors from 50 W to 15 kW with fast-response SERVOPACKs.",
+  "tagline_th": "ระบบเซอร์โว AC Σ-7 ของ Yaskawa มอเตอร์ encoder 24 บิต ตั้งแต่ 50 W ถึง 15 kW พร้อม SERVOPACK ตอบสนองเร็ว",
+  "description": "Sigma-7 (Σ-7) is a Yaskawa AC servo system of SERVOPACK drives and servomotors. The rotary motors carry a 24-bit encoder (16,777,216 pulses/rev): SGM7A low inertia, 50 W to 7 kW; SGM7J medium inertia, 50 W to 750 W; SGM7P medium inertia flat type, 100 W to 1.5 kW; SGM7G medium inertia, high torque at 1,500 min-1, 300 W to 15 kW. SGM7D direct drive motors (rated 1.3 to 240 Nm) drive loads without gears. SGD7S single-axis and SGD7W dual-axis SERVOPACKs have a 3.1 kHz speed frequency response, a tuning-less function and built-in Safe Torque Off, with interfaces for analog/pulse train, MECHATROLINK-II/-III, EtherCAT and PROFINET.",
+  "description_th": "Sigma-7 (Σ-7) คือระบบเซอร์โว AC ของ Yaskawa ประกอบด้วยไดรฟ์ SERVOPACK และเซอร์โวมอเตอร์ มอเตอร์แบบหมุนใช้ encoder 24 บิต (16,777,216 พัลส์/รอบ): SGM7A แบบ low inertia 50 W ถึง 7 kW, SGM7J แบบ medium inertia 50 W ถึง 750 W, SGM7P แบบ medium inertia ทรงแบน 100 W ถึง 1.5 kW และ SGM7G แบบ medium inertia แรงบิดสูงที่ 1,500 min-1 ตั้งแต่ 300 W ถึง 15 kW ส่วนมอเตอร์ direct drive SGM7D (แรงบิดพิกัด 1.3 ถึง 240 Nm) ขับโหลดได้โดยไม่ต้องใช้เกียร์ SERVOPACK แบบ 1 แกน SGD7S และ 2 แกน SGD7W มี speed frequency response 3.1 kHz ฟังก์ชัน tuning-less และ Safe Torque Off ในตัว รองรับอินเทอร์เฟซ analog/pulse train, MECHATROLINK-II/-III, EtherCAT และ PROFINET",
+  "key_specs": [
+    {
+      "value": "50 W–15 kW",
+      "label_en": "Rated output",
+      "label_th": "กำลังพิกัด",
+      "note_en": "Rotary servomotors, 200 V",
+      "note_th": "มอเตอร์แบบหมุน 200 V"
+    },
+    {
+      "value": "24-bit",
+      "label_en": "Encoder resolution",
+      "label_th": "ความละเอียด encoder",
+      "note_en": "16,777,216 pulses/rev",
+      "note_th": "16,777,216 พัลส์/รอบ"
+    },
+    {
+      "value": "3.1 kHz",
+      "label_en": "Speed response",
+      "label_th": "การตอบสนองความเร็ว",
+      "note_en": "SERVOPACK speed frequency response",
+      "note_th": "speed frequency response ของ SERVOPACK"
+    },
+    {
+      "value": "SIL3 / PLe",
+      "label_en": "Functional safety",
+      "label_th": "ความปลอดภัย",
+      "note_en": "STO built in · Cat. 3",
+      "note_th": "มี STO ในตัว · Cat. 3"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "target",
+      "title_en": "24-bit encoder",
+      "title_th": "Encoder 24 บิต",
+      "body_en": "16 million pulses per revolution for precise positioning",
+      "body_th": "16 ล้านพัลส์ต่อรอบ กำหนดตำแหน่งได้แม่นยำ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "gauge",
+      "title_en": "Fast response",
+      "title_th": "ตอบสนองเร็ว",
+      "body_en": "3.1 kHz speed loop shortens settling time",
+      "body_th": "speed loop 3.1 kHz ช่วยลด settling time",
+      "note_en": "Settling time down to 4 ms with advanced autotuning",
+      "note_th": "settling time ต่ำสุด 4 ms เมื่อใช้ advanced autotuning",
+      "image": ""
+    },
+    {
+      "icon": "wand",
+      "title_en": "Tuning-less function",
+      "title_th": "ฟังก์ชัน Tuning-less",
+      "body_en": "Runs from day one with load inertia up to 30:1",
+      "body_th": "ใช้งานได้ทันทีกับ load inertia สูงสุด 30:1",
+      "note_en": "Advanced autotuning and one-parameter tuning also available",
+      "note_th": "มี advanced autotuning และ one-parameter tuning ด้วย",
+      "image": ""
+    },
+    {
+      "icon": "adjustments-horizontal",
+      "title_en": "Vibration suppression",
+      "title_th": "ลดการสั่นสะเทือน",
+      "body_en": "Ripple compensation and anti-resonance filters smooth motion",
+      "body_th": "Ripple compensation และ anti-resonance filter ทำให้เคลื่อนที่นุ่มนวล",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "Built-in STO",
+      "title_th": "STO ในตัว",
+      "body_en": "Safe Torque Off in every SERVOPACK, SIL3/PLe",
+      "body_th": "Safe Torque Off ในทุก SERVOPACK ระดับ SIL3/PLe",
+      "note_en": "Cat. 3; safety modules add up to 14 safety functions",
+      "note_th": "Cat. 3; โมดูลความปลอดภัยเพิ่มได้สูงสุด 14 ฟังก์ชัน",
+      "image": ""
+    },
+    {
+      "icon": "leaf",
+      "title_en": "Low heat",
+      "title_th": "ความร้อนต่ำ",
+      "body_en": "Motor efficiency cuts heat generation by about 20%",
+      "body_th": "ประสิทธิภาพมอเตอร์ช่วยลดความร้อนลงราว 20%",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "circuit-motor",
+      "title_en": "Motor choices",
+      "title_th": "เลือกมอเตอร์ได้",
+      "body_en": "Low or medium inertia rotary and direct drive motors",
+      "body_th": "มอเตอร์แบบหมุน low หรือ medium inertia และ direct drive",
+      "note_en": "SGM7A, SGM7J, SGM7P, SGM7G; direct drive SGM7D",
+      "note_th": "SGM7A, SGM7J, SGM7P, SGM7G; direct drive SGM7D",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Rotary servomotors",
+      "title_th": "เซอร์โวมอเตอร์แบบหมุน",
+      "rows": [
+        {
+          "label_en": "SGM7A",
+          "label_th": "SGM7A",
+          "value": "Low inertia, high speed; 50 W to 7 kW; 3,000 min-1"
+        },
+        {
+          "label_en": "SGM7J",
+          "label_th": "SGM7J",
+          "value": "Medium inertia, high speed; 50 W to 750 W; 3,000 min-1"
+        },
+        {
+          "label_en": "SGM7P",
+          "label_th": "SGM7P",
+          "value": "Medium inertia, flat; 100 W to 1.5 kW; 3,000 min-1"
+        },
+        {
+          "label_en": "SGM7G",
+          "label_th": "SGM7G",
+          "value": "Medium inertia, low speed, high torque; 300 W to 15 kW; 1,500 min-1"
+        },
+        {
+          "label_en": "Encoder",
+          "label_th": "Encoder",
+          "value": "24-bit absolute, 24-bit batteryless absolute or 24-bit incremental"
+        }
+      ]
+    },
+    {
+      "title_en": "Direct drive servomotors",
+      "title_th": "เซอร์โวมอเตอร์ direct drive",
+      "rows": [
+        {
+          "label_en": "SGM7D",
+          "label_th": "SGM7D",
+          "value": "Medium capacity, with core; rated 1.3 to 240 Nm, peak 4 to 400 Nm"
+        }
+      ]
+    },
+    {
+      "title_en": "SERVOPACKs",
+      "title_th": "SERVOPACK",
+      "rows": [
+        {
+          "label_en": "SGD7S",
+          "label_th": "SGD7S",
+          "value": "Single-axis; 200 V 50 W to 15 kW"
+        },
+        {
+          "label_en": "SGD7W",
+          "label_th": "SGD7W",
+          "value": "Dual-axis; 200 W to 1.0 kW per axis"
+        },
+        {
+          "label_en": "Interfaces",
+          "label_th": "อินเทอร์เฟซ",
+          "value": "Analog voltage/pulse train, MECHATROLINK-II, MECHATROLINK-III, EtherCAT, PROFINET, command option"
+        },
+        {
+          "label_en": "Speed frequency response",
+          "label_th": "Speed frequency response",
+          "value": "3.1 kHz"
+        },
+        {
+          "label_en": "Safety",
+          "label_th": "ความปลอดภัย",
+          "value": "STO built in, SIL3, PLe (Cat. 3)"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Packaging machines\nSemiconductor manufacturing\nWood processing\nDigital printing machines",
+  "applications_th": "เครื่องบรรจุภัณฑ์\nการผลิตเซมิคอนดักเตอร์\nงานแปรรูปไม้\nเครื่องพิมพ์ดิจิทัล",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Packaging machines",
+      "title_th": "เครื่องบรรจุภัณฑ์"
+    },
+    {
+      "image": "",
+      "title_en": "Semiconductor manufacturing",
+      "title_th": "การผลิตเซมิคอนดักเตอร์"
+    },
+    {
+      "image": "",
+      "title_en": "Wood processing",
+      "title_th": "งานแปรรูปไม้"
+    },
+    {
+      "image": "",
+      "title_en": "Digital printing machines",
+      "title_th": "เครื่องพิมพ์ดิจิทัล"
+    }
+  ],
+  "catalog_url": "https://www.yaskawa.eu.com/_downloads/download_d2718",
+  "model_prefixes": "SGM7A-, SGM7J-, SGM7P-, SGM7G-, SGM7D-, SGD7S-, SGD7W-",
+  "sources": [
+    {
+      "label": "Sigma-7 Series AC Servo Drives brochure (Yaskawa Europe), features, product overview 200 V/400 V, model designations",
+      "url": "https://www.yaskawa.eu.com/_downloads/download_d2718"
+    },
+    {
+      "label": "Σ-7-Series Rotary Servomotor Product Manual (SIEP S800001 36J), sections 4.2, 5.2, 6.2, 7.2",
+      "url": "https://www.yaskawa.eu.com/_downloads/download_d5516"
+    },
+    {
+      "label": "Yaskawa Europe Sigma-7 Servo Series pages",
+      "url": "https://www.yaskawa.eu.com/motion-control/Sigma-7"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "partial",
+    "source_files": [
+      {
+        "file": "download_d2718 (Sigma-7 Series AC Servo Drives brochure, EU)",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d2718",
+        "pages_used": "Seven reasons, SERVOPACKs/Servomotors, Safety in Motion, Tuning Suite, 200V/400V product overview, model designations (SGM7J/A/G/D, SGD7S/W/C)"
+      },
+      {
+        "file": "download_d5516 (Σ-7 Rotary Servomotor Product Manual)",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d5516",
+        "pages_used": "4.2.1-4.2.2 SGM7J, 5.2.2/5.2.4 SGM7A, 6.2.1-6.2.2 SGM7P, 7.2.1-7.2.4 SGM7G specifications and ratings; 2.x encoder resolution"
+      },
+      {
+        "file": "yaskawa.eu.com Sigma-7 HTML pages",
+        "url": "https://www.yaskawa.eu.com/motion-control/Sigma-7",
+        "pages_used": "/motion-control/Sigma-7, /s7-rotary-servomotors, /s7-servopacks (fetched 2026-12-21): Sigma-7 listed as current, not under Legacy"
+      }
+    ],
+    "discontinued": "No discontinuation notice. Yaskawa Europe lists Sigma-7 under current motion control (separate from Legacy Drives/Phased-out Controllers). is_legacy false. yaskawa.com pages returned bot-check (403), not bypassed.",
+    "empty_fields": [],
+    "needs_manual_download": [
+      {
+        "label": "Yaskawa America Sigma-7 servo products page (bot-check 403, used to confirm status)",
+        "url": "https://www.yaskawa.com/products/motion/sigma-7-servo-products"
+      },
+      {
+        "label": "SGM7D direct drive ratings: not in the rotary motor manual; separate SGM7D manual not downloaded (Yaskawa Europe download center, search sigma-7)",
+        "url": "https://www.yaskawa.eu.com/services/download-center?name=sigma-7"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "Yaskawa Σ-7 AC servo system: 24-bit encoder motors from 50 W to 15 kW with fast-response SERVOPACKs.",
+        "why": "Editor summary from brochure."
+      },
+      {
+        "field": "description",
+        "text": "Sigma-7 (Σ-7) is a Yaskawa AC servo system ...",
+        "why": "Editor summary combining brochure overview and manual model list; \"drive loads without gears\" is editor wording for direct drive."
+      },
+      {
+        "field": "highlights titles/bodies",
+        "text": "Fast response, Low heat, Motor choices, Vibration suppression",
+        "why": "Shortened by editor from brochure text (3.1 kHz, settling 4 ms, ~20% less heat, ripple compensation, twice as many anti-resonance filters)."
+      },
+      {
+        "field": "key_specs Speed response label",
+        "text": "Speed response / 3.1 kHz",
+        "why": "Brochure: \"Speed frequency response: 3.1kHz\" and \"Speed loop bandwidth of 3.1kHz\"; label shortened by editor."
+      },
+      {
+        "field": "spec_groups SGD7S",
+        "text": "Single-axis; 200 V 50 W to 15 kW",
+        "why": "From SGD7S model designation max applicable motor capacity codes R70 (50 W) to 780 (15 kW)."
+      },
+      {
+        "field": "applications",
+        "text": "Packaging machines, Semiconductor manufacturing, Wood processing, Digital printing machines",
+        "why": "Brochure intro: \"packaging plants, semiconductor manufacturing, wood processing and digital printing machines\"; wording adjusted."
+      },
+      {
+        "field": "comparison scope",
+        "text": "38 rotary 200 V models (SGM7J 7, SGM7A 15, SGM7P 5, SGM7G 11)",
+        "why": "Rotary motor manual covers 200 V only; 400 V SGM7A/J/G models (brochure) and SGM7D direct drive have no ratings in downloaded documents and are not in the table."
+      },
+      {
+        "field": "comparison accessories SGD7C, safety modules",
+        "text": "SGD7C, SGDV-OSA01A, SGD7S-OSB01A/-OSB02A",
+        "why": "From brochure product overview and safety-module table; brochure table layout scrambled, function lists per module read as: OSA01A = STO/SS1/SS2/SOS/SLS, OSB01A/OSB02A = up to 14 functions + FSoE."
+      },
+      {
+        "field": "model_prefixes",
+        "text": "SGD7S-, SGD7W-",
+        "why": "Added SERVOPACK prefixes as allowed by instruction; SGM7S- not added (no Σ-7 motor family SGM7S found in Yaskawa documents). SGM7M (Σ-7 mini, in manual) not added: no products in DB."
+      }
+    ],
+    "variants": "Each comparison row is the 200 V base model; encoder (6/7/F), shaft end and options (brake, oil seal) are suffix choices listed in common.",
+    "comparison_sources": [
+      {
+        "label": "Σ-7-Series Rotary Servomotor Product Manual (SIEP S800001 36J), 4.2.2, 5.2.2, 5.2.4, 6.2.2, 7.2.2, 7.2.4",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d5516"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison values",
+        "text": "All rating values for 38 models",
+        "why": "pdftotext -layout scrambles the ratings tables (values of some columns shifted into neighbouring rows); values were re-assigned per column by hand. Spot-check against the PDF.",
+        "source": "download_d5516 (SIEP S800001 36J) 4.2.2, 5.2.2, 5.2.4, 6.2.2, 7.2.2, 7.2.4"
+      },
+      {
+        "field": "comparison SGM7G-30A",
+        "text": "2,900 W, 18.6 Nm",
+        "why": "Rated output is 2.4 kW (15.1 Nm) when combined with SGD7S-200A; table shows the standard combination.",
+        "source": "download_d5516 7.2.4; brochure SGM7G designation note"
+      },
+      {
+        "field": "comparison SGM7A-25A / -50A max speed",
+        "text": "6,000",
+        "why": "Footnote *9: max. speed in the continuous duty zone is 5,000 min-1 for SGM7A-25A and -50A.",
+        "source": "download_d5516 5.2.4 footnote *9"
+      },
+      {
+        "field": "comparison SGM7A-70A enclosure",
+        "text": "IP22",
+        "why": "SGM7A-70A is totally enclosed, separately cooled (with fan), IP22; others totally enclosed, self-cooled, IP67 (SGM7P IP65). Protective structure excludes shaft opening and applies only with the special cable.",
+        "source": "download_d5516 5.2.4, 6.2.2"
+      },
+      {
+        "field": "description / spec_groups SGM7J capacity",
+        "text": "50 W to 750 W",
+        "why": "Brochure feature list says \"Medium inertia SGM7J up to 1.5kW\" (and 400 V overview SGM7J 200 W–1.5 kW), while 200 V overview and manual list SGM7J 50 W–750 W. Used 750 W for 200 V.",
+        "source": "download_d2718 SERVOPACKs/Servomotors page and Product Overview 200V/400V; download_d5516 4.2.2"
+      },
+      {
+        "field": "common Power supply voltage",
+        "text": "200 VAC",
+        "why": "Table rows are 200 V models only; brochure lists 400 V SGM7A (200 W–7 kW), SGM7J (200 W–1.5 kW), SGM7G (450 W–15 kW). If DB holds 400 V (…D) models they are not in the table.",
+        "source": "download_d2718 Product Overview 400V"
+      },
+      {
+        "field": "common Ambient temperature",
+        "text": "0 to 40 °C (40 to 60 °C with derating)",
+        "why": "Motor value. Brochure also states -5 to 55 °C (60 °C with derating), which is the SERVOPACK value.",
+        "source": "download_d5516 4.2.1/6.2.1/7.2.1; download_d2718 Seven reasons"
+      },
+      {
+        "field": "model_prefixes SGM7S-",
+        "text": "not included",
+        "why": "DB has 1 SGM7S product; no SGM7S family found in Σ-7 documents (brochure, manual). Check the product manually.",
+        "source": "download_d2718, download_d5516"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "200 VAC"
+      },
+      {
+        "label_en": "Encoder",
+        "label_th": "Encoder",
+        "value": "24-bit (16,777,216 pulses/rev): absolute, batteryless absolute or incremental"
+      },
+      {
+        "label_en": "Time rating",
+        "label_th": "ลักษณะการใช้งาน",
+        "value": "Continuous"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "500 VDC, 10 MΩ min."
+      },
+      {
+        "label_en": "Vibration class",
+        "label_th": "คลาสการสั่นสะเทือน",
+        "value": "V15"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "0 to 40 °C (40 to 60 °C with derating)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "20% to 80% RH (no condensation)"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "490 m/s², 2 times"
+      },
+      {
+        "label_en": "Options",
+        "label_th": "ตัวเลือก",
+        "value": "Holding brake 24 VDC, oil seal, shaft end (straight, key and tap)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "type",
+        "label_en": "Motor type",
+        "label_th": "ประเภทมอเตอร์",
+        "unit": "",
+        "tab": "Ratings",
+        "align": "left"
+      },
+      {
+        "key": "output",
+        "label_en": "Rated output",
+        "label_th": "กำลังพิกัด",
+        "unit": "W",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "torque",
+        "label_en": "Rated torque",
+        "label_th": "แรงบิดพิกัด",
+        "unit": "Nm",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "peak_torque",
+        "label_en": "Instantaneous peak torque",
+        "label_th": "แรงบิดสูงสุดชั่วขณะ",
+        "unit": "Nm",
+        "tab": "Ratings",
+        "align": "right",
+        "short_label_en": "Peak torque (Nm)"
+      },
+      {
+        "key": "rated_speed",
+        "label_en": "Rated speed",
+        "label_th": "ความเร็วพิกัด",
+        "unit": "min-1",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "max_speed",
+        "label_en": "Max. speed",
+        "label_th": "ความเร็วสูงสุด",
+        "unit": "min-1",
+        "tab": "Ratings",
+        "align": "right"
+      },
+      {
+        "key": "current",
+        "label_en": "Rated current",
+        "label_th": "กระแสพิกัด",
+        "unit": "Arms",
+        "tab": "Electrical & mechanical",
+        "align": "right"
+      },
+      {
+        "key": "max_current",
+        "label_en": "Instantaneous max. current",
+        "label_th": "กระแสสูงสุดชั่วขณะ",
+        "unit": "Arms",
+        "tab": "Electrical & mechanical",
+        "align": "right",
+        "short_label_en": "Max. current (Arms)"
+      },
+      {
+        "key": "inertia",
+        "label_en": "Rotor moment of inertia, without brake",
+        "label_th": "โมเมนต์ความเฉื่อยโรเตอร์ ไม่มีเบรก",
+        "unit": "×10⁻⁴ kg·m²",
+        "tab": "Electrical & mechanical",
+        "align": "right",
+        "short_label_en": "Rotor inertia (×10⁻⁴ kg·m²)",
+        "short_label_th": "ความเฉื่อย (×10⁻⁴ kg·m²)"
+      },
+      {
+        "key": "enclosure",
+        "label_en": "Protection rating",
+        "label_th": "ระดับการป้องกัน",
+        "unit": "",
+        "tab": "Electrical & mechanical",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "SGM7J-A5A",
+        "specs": {
+          "type": "Medium inertia",
+          "output": "50",
+          "torque": "0.159",
+          "peak_torque": "0.557",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "0.55",
+          "max_current": "2.0",
+          "inertia": "0.0395",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7J-01A",
+        "specs": {
+          "type": "Medium inertia",
+          "output": "100",
+          "torque": "0.318",
+          "peak_torque": "1.11",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "0.85",
+          "max_current": "3.1",
+          "inertia": "0.0659",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7J-C2A",
+        "specs": {
+          "type": "Medium inertia",
+          "output": "150",
+          "torque": "0.477",
+          "peak_torque": "1.67",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "1.6",
+          "max_current": "5.7",
+          "inertia": "0.0915",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7J-02A",
+        "specs": {
+          "type": "Medium inertia",
+          "output": "200",
+          "torque": "0.637",
+          "peak_torque": "2.23",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "1.6",
+          "max_current": "5.8",
+          "inertia": "0.263",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7J-04A",
+        "specs": {
+          "type": "Medium inertia",
+          "output": "400",
+          "torque": "1.27",
+          "peak_torque": "4.46",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "2.5",
+          "max_current": "9.3",
+          "inertia": "0.486",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7J-06A",
+        "specs": {
+          "type": "Medium inertia",
+          "output": "600",
+          "torque": "1.91",
+          "peak_torque": "6.69",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "4.2",
+          "max_current": "15.3",
+          "inertia": "0.800",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7J-08A",
+        "specs": {
+          "type": "Medium inertia",
+          "output": "750",
+          "torque": "2.39",
+          "peak_torque": "8.36",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "4.4",
+          "max_current": "16.9",
+          "inertia": "1.59",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7A-A5A",
+        "specs": {
+          "type": "Low inertia",
+          "output": "50",
+          "torque": "0.159",
+          "peak_torque": "0.557",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "0.57",
+          "max_current": "2.1",
+          "inertia": "0.0217",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7A-01A",
+        "specs": {
+          "type": "Low inertia",
+          "output": "100",
+          "torque": "0.318",
+          "peak_torque": "1.11",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "0.89",
+          "max_current": "3.2",
+          "inertia": "0.0337",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7A-C2A",
+        "specs": {
+          "type": "Low inertia",
+          "output": "150",
+          "torque": "0.477",
+          "peak_torque": "1.67",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "1.5",
+          "max_current": "5.6",
+          "inertia": "0.0458",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7A-02A",
+        "specs": {
+          "type": "Low inertia",
+          "output": "200",
+          "torque": "0.637",
+          "peak_torque": "2.23",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "1.5",
+          "max_current": "5.9",
+          "inertia": "0.139",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7A-04A",
+        "specs": {
+          "type": "Low inertia",
+          "output": "400",
+          "torque": "1.27",
+          "peak_torque": "4.46",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "2.4",
+          "max_current": "9.3",
+          "inertia": "0.216",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7A-06A",
+        "specs": {
+          "type": "Low inertia",
+          "output": "600",
+          "torque": "1.91",
+          "peak_torque": "6.69",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "4.5",
+          "max_current": "16.9",
+          "inertia": "0.315",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7A-08A",
+        "specs": {
+          "type": "Low inertia",
+          "output": "750",
+          "torque": "2.39",
+          "peak_torque": "8.36",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "4.4",
+          "max_current": "16.8",
+          "inertia": "0.775",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7A-10A",
+        "specs": {
+          "type": "Low inertia",
+          "output": "1,000",
+          "torque": "3.18",
+          "peak_torque": "11.1",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "6.4",
+          "max_current": "23.2",
+          "inertia": "0.971",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7A-15A",
+        "specs": {
+          "type": "Low inertia",
+          "output": "1,500",
+          "torque": "4.90",
+          "peak_torque": "14.7",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "9.3",
+          "max_current": "28",
+          "inertia": "2.00",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7A-20A",
+        "specs": {
+          "type": "Low inertia",
+          "output": "2,000",
+          "torque": "6.36",
+          "peak_torque": "19.1",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "12.1",
+          "max_current": "42",
+          "inertia": "2.47",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7A-25A",
+        "specs": {
+          "type": "Low inertia",
+          "output": "2,500",
+          "torque": "7.96",
+          "peak_torque": "23.9",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "15.6",
+          "max_current": "51",
+          "inertia": "3.19",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7A-30A",
+        "specs": {
+          "type": "Low inertia",
+          "output": "3,000",
+          "torque": "9.80",
+          "peak_torque": "29.4",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "17.9",
+          "max_current": "56",
+          "inertia": "7.00",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7A-40A",
+        "specs": {
+          "type": "Low inertia",
+          "output": "4,000",
+          "torque": "12.6",
+          "peak_torque": "37.8",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "25.4",
+          "max_current": "77",
+          "inertia": "9.60",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7A-50A",
+        "specs": {
+          "type": "Low inertia",
+          "output": "5,000",
+          "torque": "15.8",
+          "peak_torque": "47.6",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "27.6",
+          "max_current": "84",
+          "inertia": "12.3",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7A-70A",
+        "specs": {
+          "type": "Low inertia",
+          "output": "7,000",
+          "torque": "22.3",
+          "peak_torque": "54.0",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "38.3",
+          "max_current": "105",
+          "inertia": "12.3",
+          "enclosure": "IP22"
+        }
+      },
+      {
+        "model_code": "SGM7P-01A",
+        "specs": {
+          "type": "Flat medium inertia",
+          "output": "100",
+          "torque": "0.318",
+          "peak_torque": "0.955",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "0.86",
+          "max_current": "2.8",
+          "inertia": "0.0592",
+          "enclosure": "IP65"
+        }
+      },
+      {
+        "model_code": "SGM7P-02A",
+        "specs": {
+          "type": "Flat medium inertia",
+          "output": "200",
+          "torque": "0.637",
+          "peak_torque": "1.91",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "2.0",
+          "max_current": "6.4",
+          "inertia": "0.263",
+          "enclosure": "IP65"
+        }
+      },
+      {
+        "model_code": "SGM7P-04A",
+        "specs": {
+          "type": "Flat medium inertia",
+          "output": "400",
+          "torque": "1.27",
+          "peak_torque": "3.82",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "2.6",
+          "max_current": "8.4",
+          "inertia": "0.409",
+          "enclosure": "IP65"
+        }
+      },
+      {
+        "model_code": "SGM7P-08A",
+        "specs": {
+          "type": "Flat medium inertia",
+          "output": "750",
+          "torque": "2.39",
+          "peak_torque": "7.16",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "5.4",
+          "max_current": "16.5",
+          "inertia": "2.10",
+          "enclosure": "IP65"
+        }
+      },
+      {
+        "model_code": "SGM7P-15A",
+        "specs": {
+          "type": "Flat medium inertia",
+          "output": "1,500",
+          "torque": "4.77",
+          "peak_torque": "14.3",
+          "rated_speed": "3,000",
+          "max_speed": "6,000",
+          "current": "9.2",
+          "max_current": "28.0",
+          "inertia": "4.02",
+          "enclosure": "IP65"
+        }
+      },
+      {
+        "model_code": "SGM7G-03A",
+        "specs": {
+          "type": "High torque",
+          "output": "300",
+          "torque": "1.96",
+          "peak_torque": "5.88",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "current": "2.8",
+          "max_current": "8.0",
+          "inertia": "2.48",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7G-05A",
+        "specs": {
+          "type": "High torque",
+          "output": "450",
+          "torque": "2.86",
+          "peak_torque": "8.92",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "current": "3.8",
+          "max_current": "11",
+          "inertia": "3.33",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7G-09A",
+        "specs": {
+          "type": "High torque",
+          "output": "850",
+          "torque": "5.39",
+          "peak_torque": "14.2",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "current": "6.9",
+          "max_current": "17",
+          "inertia": "13.9",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7G-13A",
+        "specs": {
+          "type": "High torque",
+          "output": "1,300",
+          "torque": "8.34",
+          "peak_torque": "23.3",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "current": "10.7",
+          "max_current": "28",
+          "inertia": "19.9",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7G-20A",
+        "specs": {
+          "type": "High torque",
+          "output": "1,800",
+          "torque": "11.5",
+          "peak_torque": "28.7",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "current": "16.7",
+          "max_current": "42",
+          "inertia": "26.0",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7G-30A",
+        "specs": {
+          "type": "High torque",
+          "output": "2,900",
+          "torque": "18.6",
+          "peak_torque": "54.0",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "current": "23.8",
+          "max_current": "70",
+          "inertia": "46.0",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7G-44A",
+        "specs": {
+          "type": "High torque",
+          "output": "4,400",
+          "torque": "28.4",
+          "peak_torque": "71.6",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "current": "32.8",
+          "max_current": "84",
+          "inertia": "67.5",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7G-55A",
+        "specs": {
+          "type": "High torque",
+          "output": "5,500",
+          "torque": "35.0",
+          "peak_torque": "102",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "current": "37.2",
+          "max_current": "110",
+          "inertia": "89.0",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7G-75A",
+        "specs": {
+          "type": "High torque",
+          "output": "7,500",
+          "torque": "48.0",
+          "peak_torque": "119",
+          "rated_speed": "1,500",
+          "max_speed": "3,000",
+          "current": "54.7",
+          "max_current": "130",
+          "inertia": "125",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7G-1AA",
+        "specs": {
+          "type": "High torque",
+          "output": "11,000",
+          "torque": "70.0",
+          "peak_torque": "175",
+          "rated_speed": "1,500",
+          "max_speed": "2,000",
+          "current": "58.6",
+          "max_current": "140",
+          "inertia": "242",
+          "enclosure": "IP67"
+        }
+      },
+      {
+        "model_code": "SGM7G-1EA",
+        "specs": {
+          "type": "High torque",
+          "output": "15,000",
+          "torque": "95.4",
+          "peak_torque": "224",
+          "rated_speed": "1,500",
+          "max_speed": "2,000",
+          "current": "78.0",
+          "max_current": "170",
+          "inertia": "303",
+          "enclosure": "IP67"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "SGD7S",
+        "category_en": "SERVOPACK",
+        "category_th": "SERVOPACK",
+        "description_en": "Σ-7S single-axis, 200 V 50 W–15 kW; 400 V versions",
+        "description_th": "Σ-7S 1 แกน 200 V 50 W–15 kW; มีรุ่น 400 V"
+      },
+      {
+        "model_code": "SGD7W",
+        "category_en": "SERVOPACK",
+        "category_th": "SERVOPACK",
+        "description_en": "Σ-7W dual-axis, 200 W–1.0 kW per axis; 400 V versions",
+        "description_th": "Σ-7W 2 แกน 200 W–1.0 kW ต่อแกน; มีรุ่น 400 V"
+      },
+      {
+        "model_code": "SGD7C",
+        "category_en": "SERVOPACK",
+        "category_th": "SERVOPACK",
+        "description_en": "Σ-7C dual-axis with built-in controller, 200 V",
+        "description_th": "Σ-7C 2 แกน มีคอนโทรลเลอร์ในตัว 200 V"
+      },
+      {
+        "model_code": "SGDV-OSA01A",
+        "category_en": "Safety module",
+        "category_th": "โมดูลความปลอดภัย",
+        "description_en": "STO, SS1, SS2, SOS, SLS; 2 safe inputs",
+        "description_th": "STO, SS1, SS2, SOS, SLS; อินพุตปลอดภัย 2 จุด"
+      },
+      {
+        "model_code": "SGD7S-OSB01A",
+        "category_en": "Safety module",
+        "category_th": "โมดูลความปลอดภัย",
+        "description_en": "Up to 14 safety functions, FSoE",
+        "description_th": "ฟังก์ชันความปลอดภัยสูงสุด 14 แบบ, FSoE"
+      },
+      {
+        "model_code": "SGD7S-OSB02A",
+        "category_en": "Safety module",
+        "category_th": "โมดูลความปลอดภัย",
+        "description_en": "Up to 14 safety functions, FSoE, safe analog and PT100/PT1000 input",
+        "description_th": "ฟังก์ชันความปลอดภัยสูงสุด 14 แบบ, FSoE, อินพุตอนาล็อกปลอดภัยและ PT100/PT1000"
+      }
+    ]
+  }
+}
