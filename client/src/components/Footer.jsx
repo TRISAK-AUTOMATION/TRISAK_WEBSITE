@@ -13,7 +13,7 @@ import { DEFAULT_LINE_ID, DEFAULT_MAP_LINKS, lineHref, telHref } from "../utils/
 // Matches the default items seeded into menu_items.
 const FALLBACK_FOOTER_ITEMS = [
   { id: "home", label_en: "Home", label_th: "หน้าแรก", url: "/" },
-  { id: "history", label_en: "History", label_th: "ประวัติบริษัท", url: "/aboutus" },
+  { id: "history", label_en: "About Us", label_th: "เกี่ยวกับเรา", url: "/aboutus" },
   { id: "products", label_en: "Products", label_th: "สินค้า", url: "/products" },
   {
     id: "automationSolution",

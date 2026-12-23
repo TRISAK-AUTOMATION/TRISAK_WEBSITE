@@ -147,7 +147,7 @@ export default function Career() {
       .getCareerPageContent()
       .then(setPageContent)
       .catch(() => setPageContent(null));
-    // founding year = earliest numeric year on the History timeline
+    // founding year = earliest numeric year on the About Us timeline
     api
       .getAboutUsContent()
       .then((h) => {

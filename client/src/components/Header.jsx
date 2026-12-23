@@ -337,7 +337,7 @@ export default function Header() {
   }, []);
 
   useEffect(() => {
-    // a dark full-screen section under the header (History timeline) keeps it
+    // a dark full-screen section under the header (About Us timeline) keeps it
     // transparent with white text until that section has scrolled past
     const overDark = () => {
       const el = document.querySelector("[data-header-over=\"dark\"]");

@@ -18,8 +18,8 @@ import { TodaySection, ClosingSection } from "../../components/AboutUsSections.j
 import { translations } from "../../i18n/translations.js";
 
 /**
- * Admin > ประวัติบริษัท (History) > Content — built from the same sections as
- * the public History page (pages/AboutUs.jsx): opening story, Today, Business
+ * Admin > เกี่ยวกับเรา (About Us) > Content — built from the same sections as
+ * the public About Us page (pages/AboutUs.jsx): opening story, Today, Business
  * Fields, Why, Our Experience, Closing. Text is edited in place; empty fields fall
  * back to the built-in translation (shown as a faded placeholder), the same
  * rule the public page uses. The opening uses its plain (flow) layout so it
@@ -136,7 +136,7 @@ export default function AdminAboutUsEditor() {
     setStatRows((rows) => rows.map((r) => (r.id === id ? { ...r, ...patch } : r)));
   };
 
-  const t = translations[lang]?.history || translations.en.history;
+  const t = translations[lang]?.aboutUs || translations.en.aboutUs;
   const common = translations[lang]?.common || translations.en.common;
 
   const value = (base) => form[`${base}_${lang}`] || "";
@@ -281,7 +281,7 @@ export default function AdminAboutUsEditor() {
       {success && <SuccessModal onClose={() => setSuccess(false)} />}
 
       <div className="admin-edit-notice">
-        🔔 กำลังแก้ไขเวอร์ชัน <strong>{lang === "th" ? "ภาษาไทย 🇹🇭" : "English 🇬🇧"}</strong> — หน้าด้านล่างเรียงเหมือนหน้าประวัติบริษัทจริง
+        🔔 กำลังแก้ไขเวอร์ชัน <strong>{lang === "th" ? "ภาษาไทย 🇹🇭" : "English 🇬🇧"}</strong> — หน้าด้านล่างเรียงเหมือนหน้าเกี่ยวกับเราจริง
         คลิกที่ข้อความเพื่อพิมพ์แก้ได้ทันที ช่องที่เว้นว่างจะใช้ข้อความเริ่มต้น (ตัวจาง) ระบบจะบันทึกทั้งสองภาษาพร้อมกันตอนกด
         “บันทึก” ส่วนไทม์ไลน์ แก้ไขได้จากแท็บด้านบน (ช่วงเปิดหน้าคลิกปีเพื่อดูทีละปี ส่วนหน้าเว็บจริงบนจอใหญ่เลื่อนดูทีละปี)
       </div>

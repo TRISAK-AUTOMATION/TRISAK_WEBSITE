@@ -9,7 +9,7 @@ import { translations } from "../../i18n/translations.js";
 import { InlineInput, ItemTools, builtInWhyList } from "./AboutUsWhyEditor.jsx";
 
 /**
- * Admin > History: the "Our Business Fields" section laid out as on the site
+ * Admin > About Us: the "Our Business Fields" section laid out as on the site
  * (components/BusinessFields.jsx) — heading and lede, the numbered list on the
  * left (title, icon, order) and the stage on the right showing the chosen
  * field's photo and text. Click a row to edit that field in the stage.
@@ -27,7 +27,7 @@ export const builtInBizFields = () => builtInWhyList("bizFields").map((f) => ({ 
 export default function AboutUsBizEditor({ form, lang, onChange }) {
   const [active, setActive] = useState(0);
   const [picker, setPicker] = useState(null); // index whose icon picker is open
-  const t = translations[lang]?.history || translations.en.history;
+  const t = translations[lang]?.aboutUs || translations.en.aboutUs;
   const other = lang === "th" ? "en" : "th";
 
   const bind = (base, placeholder, label) => ({

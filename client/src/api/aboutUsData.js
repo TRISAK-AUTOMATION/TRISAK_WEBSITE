@@ -1,10 +1,10 @@
 import { api } from "./client.js";
 
 /**
- * Everything the History page needs from the API, loaded together and kept
+ * Everything the About Us page needs from the API, loaded together and kept
  * for the session, so returning to the page renders instantly from memory
  * (the page still refreshes it in the background). The header calls
- * prefetchAboutUs() when the pointer reaches the History link, so the data
+ * prefetchAboutUs() when the pointer reaches the About Us link, so the data
  * and the opening photo are usually here before the click lands.
  *
  * Shape: { about, history, aboutUsFailed, brands }.

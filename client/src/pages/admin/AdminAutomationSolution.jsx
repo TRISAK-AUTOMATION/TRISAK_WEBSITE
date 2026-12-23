@@ -16,7 +16,7 @@ import { STEP_ICONS, parseProcessSteps } from "../AutomationSolution.jsx";
 
 /**
  * Admin > Automation Solution — laid out like the public page
- * (pages/AutomationSolution.jsx), the same way Admin > Contact / History /
+ * (pages/AutomationSolution.jsx), the same way Admin > Contact / About Us /
  * Home mirror theirs. Hero text and every Solution Block are edited in
  * place; one Save button stores the hero and every changed block.
  * Each solution's own page (/automation-solution/:slug) is edited in

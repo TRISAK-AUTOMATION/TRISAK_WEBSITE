@@ -112,7 +112,7 @@ export async function updateAboutContent(req, res) {
     body.biz_fields = cleanIconList(body.biz_fields, "biz_fields", ["title", "body"], 8, true);
     body.exp_slides = cleanExpSlides(body.exp_slides);
     const row = await upsertSingleton("about_content", ABOUT_FIELDS, body);
-    logActivity("about_updated", "อัปเดตเนื้อหาหน้าประวัติบริษัท (History)");
+    logActivity("about_updated", "อัปเดตเนื้อหาหน้าเกี่ยวกับเรา (About Us)");
     res.json(row);
   } catch (err) {
     console.error(err);

@@ -108,7 +108,7 @@ export default function AdminIndustryForm() {
     try {
       if (isEdit) {
         await api.adminUpdateIndustry(id, form);
-        setSuccess(true); // Home/History convention: stay on the Edit page after saving
+        setSuccess(true); // Home/About Us convention: stay on the Edit page after saving
       } else {
         await api.adminCreateIndustry(form);
         showToast("Slide created successfully.");

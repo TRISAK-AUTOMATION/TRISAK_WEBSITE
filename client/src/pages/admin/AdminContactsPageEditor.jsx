@@ -12,7 +12,7 @@ import { DEFAULT_LINE_ID, DEFAULT_MAP_LINKS, defaultLineQr, toMapEmbedSrc } from
 
 /**
  * Admin > ติดต่อเรา — laid out like the public Contacts page
- * (pages/Contacts.jsx), the same way Admin > History and Admin > Home mirror
+ * (pages/Contacts.jsx), the same way Admin > About Us and Admin > Home mirror
  * theirs. Every text is edited in place; empty fields fall back to the
  * built-in text (shown faded), and blocks that are empty stay hidden on the
  * public page. The quote form and the brand logos are preview only.

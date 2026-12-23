@@ -32,7 +32,7 @@ const columns = [
   },
 ];
 
-/** History → Timeline management list (add / edit / enable / reorder / delete). */
+/** About Us → Timeline management list (add / edit / enable / reorder / delete). */
 export default function AdminAboutUsTimeline() {
   return (
     <AboutUsItemsList

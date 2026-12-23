@@ -254,7 +254,7 @@ export default function App() {
           <Route path="aboutus/statistics" element={<AdminAboutUsStats />} />
           <Route path="aboutus/statistics/new" element={<AdminAboutUsStatForm />} />
           <Route path="aboutus/statistics/:id/edit" element={<AdminAboutUsStatForm />} />
-          {/* Old /admin/about URLs (the History editor's previous path) */}
+          {/* Old /admin/about URLs (the About Us editor's previous path) */}
           <Route path="about/*" element={<AdminAboutRedirect />} />
           <Route path="products-page" element={<AdminProductsPageEditor />} />
           <Route path="contact" element={<AdminContactsPageEditor />} />

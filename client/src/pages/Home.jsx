@@ -102,7 +102,7 @@ export default function Home() {
   // (SolutionPillars shows its built-in fallback), array = the active cards.
   const pillars = loaded ? data.pillars : undefined;
 
-  // `${base}_${lang}`, English when that translation is blank (as on History).
+  // `${base}_${lang}`, English when that translation is blank (as on About Us).
   const pick = (row, base) => row[`${base}_${lang}`] || row[`${base}_en`] || "";
 
   // Admin-edited home_content text, else the built-in translation.
@@ -166,7 +166,7 @@ export default function Home() {
             </Link>
           </div>
 
-          {/* Milestones — same data as History (Admin → History → Statistics) */}
+          {/* Milestones — same data as About Us (Admin → About Us → Statistics) */}
           {stats.length > 0 && (
             <div className="hero-stats">
               <span className="hero-stats__label">{t("home.heroStatsLabel")}</span>

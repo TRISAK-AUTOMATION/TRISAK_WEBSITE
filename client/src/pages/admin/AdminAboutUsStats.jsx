@@ -23,7 +23,7 @@ const columns = [
   },
 ];
 
-/** History → Statistics management list. */
+/** About Us → Statistics management list. */
 export default function AdminAboutUsStats() {
   return (
     <AboutUsItemsList

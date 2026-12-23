@@ -21,7 +21,7 @@ export const translations = {
     },
     nav: {
       home: "Home",
-      history: "History",
+      aboutUs: "About Us",
       products: "Products",
       productsAll: "All products",
       productsAllHint: "The full catalog by brand and category",
@@ -168,9 +168,9 @@ export const translations = {
       "Power & Electrical",
       "Building & Infrastructure",
     ],
-    history: {
+    aboutUs: {
       heroMeta: "Our Story",
-      heroTitle: "History",
+      heroTitle: "About Us",
       heroSub:
         "From authorized distributor to full-scale engineering partner — the path TRISAK GROUP has taken to where it stands today.",
       introEyebrow: "Introduction",
@@ -937,7 +937,7 @@ export const translations = {
     },
     nav: {
       home: "หน้าแรก",
-      history: "ประวัติบริษัท",
+      aboutUs: "เกี่ยวกับเรา",
       products: "สินค้า",
       productsAll: "สินค้าทั้งหมด",
       productsAllHint: "แคตตาล็อกทั้งหมด ตามแบรนด์และหมวดหมู่",
@@ -1083,9 +1083,9 @@ export const translations = {
       "พลังงานและไฟฟ้า",
       "อาคารและโครงสร้างพื้นฐาน",
     ],
-    history: {
+    aboutUs: {
       heroMeta: "เรื่องราวของเรา",
-      heroTitle: "ประวัติบริษัท",
+      heroTitle: "เกี่ยวกับเรา",
       heroSub:
         "จากตัวแทนจำหน่ายสู่พันธมิตรด้านวิศวกรรมแบบครบวงจร — เส้นทางที่ TRISAK GROUP เดินทางมาจนถึงวันนี้",
       introEyebrow: "แนะนำบริษัท",

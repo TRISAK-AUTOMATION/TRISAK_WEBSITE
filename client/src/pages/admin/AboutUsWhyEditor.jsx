@@ -6,7 +6,7 @@ import { Icon, WHY_BG_IMAGE, parseIconList } from "../../components/WhyTrisak.js
 import { translations } from "../../i18n/translations.js";
 
 /**
- * Admin > History: the "Why TRISAK Group" section (components/WhyTrisak.jsx)
+ * Admin > About Us: the "Why TRISAK Group" section (components/WhyTrisak.jsx)
  * edited in place — heading, lede, the reasons on the left, the process
  * chain on the right (icon, title, text, order) and the background photo.
  * Reasons/steps live in about_content.why_reasons / why_steps as JSON text.
@@ -16,8 +16,8 @@ const MAX_ITEMS = 8;
 
 /** The built-in reasons or steps in both languages, as stored in the DB. */
 export function builtInWhyList(key) {
-  const en = translations.en.history[key];
-  const th = translations.th.history[key];
+  const en = translations.en.aboutUs[key];
+  const th = translations.th.aboutUs[key];
   return en.map((item, i) => ({
     icon: item.icon,
     title_en: item.title,
@@ -55,7 +55,7 @@ export function ItemTools({ index, count, min, onMove, onRemove, label }) {
 
 export default function AboutUsWhyEditor({ form, lang, onChange }) {
   const [picker, setPicker] = useState(null); // "reasons:2" / "steps:0"
-  const t = translations[lang]?.history || translations.en.history;
+  const t = translations[lang]?.aboutUs || translations.en.aboutUs;
   const other = lang === "th" ? "en" : "th";
 
   const text = (base) => form[`${base}_${lang}`] || "";

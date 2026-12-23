@@ -19,7 +19,7 @@ const IMAGE_TYPES = "image/jpeg,image/png,image/webp";
 
 /**
  * Home → Automation Solutions → Add / Edit card.
- * Same page structure as the History Add/Edit forms: language dropdown, status + display order in the sidebar, SuccessModal after saving.
+ * Same page structure as the About Us Add/Edit forms: language dropdown, status + display order in the sidebar, SuccessModal after saving.
  * Reads / writes the same automation-pillars API and fields as before.
  */
 export default function AdminHomeAutomationForm() {

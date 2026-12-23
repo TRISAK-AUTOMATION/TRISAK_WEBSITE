@@ -10,7 +10,7 @@ import HomeClosing from "../components/HomeClosing.jsx";
 import { objectPositionStyle } from "../utils/imagePosition.js";
 import { WORK_URL } from "../components/SolutionProjects.jsx";
 
-// One icon per engineering-process step, in order (same set as History's
+// One icon per engineering-process step, in order (same set as the About Us page's
 // "How we work").
 export const STEP_ICONS = ["consult", "design", "box", "wrench", "check", "headset"];
 
@@ -395,7 +395,7 @@ export default function AutomationSolution() {
 
       <SectionNav
         rootRef={pageRoot}
-        labels={t("history.sectionNav")}
+        labels={t("aboutUs.sectionNav")}
         selector=":scope > section.as-hero, :scope > .sol-bands > .sol-band, :scope > section.home-closing"
       />
     </>
