@@ -1,4 +1,4 @@
--- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94 exported 2026-12-23T03:39:13.060Z
+-- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95 exported 2026-12-23T03:48:15.844Z
 
 BEGIN;
 
@@ -584,6 +584,16 @@ Elevators and escalators', 'ตรวจจับตำแหน่งประ�
 ลิฟต์และบันไดเลื่อน', 'https://files.omron.eu/downloads/latest/datasheet/en/d4n_safety_limit_switch_datasheet_en.pdf', false, NULL, 'D4N-', '[{"url":"https://files.omron.eu/downloads/latest/datasheet/en/d4n_safety_limit_switch_datasheet_en.pdf","label":"D4N Safety Limit Switch datasheet (CSM_D4N_DS_E_10_10), p.1-19"}]'::jsonb, '[{"image":"","title_en":"Safety door and guard position detection","title_th":"ตรวจจับตำแหน่งประตูและ guard นิรภัย"},{"image":"","title_en":"Machine moving-part position detection","title_th":"ตรวจจับตำแหน่งชิ้นส่วนเคลื่อนที่ของเครื่องจักร"},{"image":"","title_en":"Elevators and escalators","title_th":"ลิฟต์และบันไดเลื่อน"}]'::jsonb)
 ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
 
+INSERT INTO series (id, brand_id, category_id, name, slug, tagline, description, image_url, is_new, sort_order, is_active, updated_at, tagline_th, description_th, key_specs, highlights, spec_groups, applications_en, applications_th, catalog_url, is_legacy, replaced_by_id, model_prefixes, sources, application_items)
+VALUES (95, 1, 921, 'D4SL-N Series', 'd4sl-n-series', 'Omron guard lock safety-door switch with 4-, 5- and 6-contact models, 1,300 N key holding force and terminal-block or connector wiring.', 'The D4SL-N is a guard lock safety-door switch that holds the operation key with a solenoid-driven lock. Two locking methods are offered: mechanical lock with 24 VDC solenoid release, and 24 VDC solenoid lock with mechanical release. Built-in switches combine a door monitor and a lock monitor in 4-, 5- and 6-contact configurations, with NC contacts that have a certified direct opening mechanism. The key holding force is 1,300 N min. (ISO 14119), and the operation key insertion point can be changed without detaching the head, which can be mounted from four directions. Two wiring methods, terminal block or connector, allow one-touch attachment and removal, and the solenoid can be driven directly from the controller. Options include G1/2, 1/2-14NPT or M20 conduit outlets, resin or metal heads, a 24 VDC orange LED indicator and a special resin release key. The switch is rated IP67 and conforms to EN ISO 14119 and EN60947-5-1. Operation keys D4SL-NK□, connector cables D4SL-CN□ and the D4SL-NSK10-LK slide key with lockout keys for 40 × 40 mm aluminium frames are sold separately.', NULL, false, 0, true, '2026-12-23T03:47:36.696Z', 'Guard lock safety-door switch ของ Omron มีรุ่น 4, 5 และ 6 หน้าสัมผัส แรงยึด key 1,300 N เดินสายได้ทั้งแบบ terminal block และขั้วต่อ', 'D4SL-N คือ guard lock safety-door switch ที่ล็อก operation key ด้วยกลไกที่ขับด้วย solenoid มีวิธีล็อกให้เลือก 2 แบบ คือ mechanical lock ปลดล็อกด้วย solenoid 24 VDC และ solenoid lock 24 VDC ปลดล็อกด้วยกลไก สวิตช์ภายในรวม door monitor และ lock monitor ไว้ด้วยกันในรุ่น 4, 5 และ 6 หน้าสัมผัส โดยหน้าสัมผัส NC มีกลไก direct opening ที่ได้รับการรับรอง แรงยึด key 1,300 N ขึ้นไป (ISO 14119) เปลี่ยนตำแหน่งเสียบ operation key ได้โดยไม่ต้องถอดหัว และติดตั้งหัวได้ 4 ทิศทาง เดินสายได้ 2 แบบ คือ terminal block หรือขั้วต่อ ถอดและต่อได้ในครั้งเดียว และขับ solenoid ได้โดยตรงจาก controller มีตัวเลือกช่องร้อยสาย G1/2, 1/2-14NPT หรือ M20 หัวแบบเรซินหรือโลหะ ไฟแสดงสถานะ LED สีส้ม 24 VDC และ release key แบบเรซินพิเศษ ตัวสวิตช์กันน้ำกันฝุ่นระดับ IP67 ตามมาตรฐาน EN ISO 14119 และ EN60947-5-1 ส่วน operation key รุ่น D4SL-NK□ สายขั้วต่อ D4SL-CN□ และ slide key รุ่น D4SL-NSK10-LK พร้อม lockout key สำหรับโครงอะลูมิเนียม 40 × 40 mm จำหน่ายแยก', '[{"value":"1,300 N","note_en":"Min., ISO 14119 evaluation","note_th":"ขั้นต่ำ ตามวิธีประเมิน ISO 14119","label_en":"Holding force","label_th":"แรงยึด key"},{"value":"4, 5 or 6","note_en":"Door monitor + lock monitor","note_th":"door monitor + lock monitor","label_en":"Built-in contacts","label_th":"จำนวนหน้าสัมผัส"},{"value":"IP67","note_en":"EN60947-5-1, UL TYPE 4X indoor","note_th":"EN60947-5-1, UL TYPE 4X ในอาคาร","label_en":"Degree of protection","label_th":"ระดับการป้องกัน"},{"value":"24 VDC","note_en":"100% ED, +10%/−15%","note_th":"100% ED, +10%/−15%","label_en":"Solenoid voltage","label_th":"แรงดัน solenoid"}]'::jsonb, '[{"icon":"shield-lock","image":"","body_en":"Holds the operation key with 1,300 N min","body_th":"ยึด operation key ด้วยแรง 1,300 N ขึ้นไป","note_en":"ISO 14119 evaluation method","note_th":"ตามวิธีประเมิน ISO 14119","title_en":"Guard locking","title_th":"Guard locking"},{"icon":"lock","image":"","body_en":"Mechanical lock or 24 VDC solenoid lock","body_th":"Mechanical lock หรือ solenoid lock 24 VDC","note_en":"Release by solenoid or mechanically, depending on model","note_th":"ปลดล็อกด้วย solenoid หรือกลไก ขึ้นกับรุ่น","title_en":"Two lock methods","title_th":"ล็อกได้ 2 แบบ"},{"icon":"list-check","image":"","body_en":"4-, 5- and 6-contact door and lock monitors","body_th":"door monitor และ lock monitor รุ่น 4, 5 และ 6 หน้าสัมผัส","note_en":"","note_th":"","title_en":"Multi-contact line-up","title_th":"หน้าสัมผัสหลายแบบ"},{"icon":"plug-connected","image":"","body_en":"Terminal block or connector reduces wiring time","body_th":"แบบ terminal block หรือขั้วต่อ ช่วยลดเวลาเดินสาย","note_en":"Connector cables D4SL-CN□ sold separately","note_th":"สายขั้วต่อ D4SL-CN□ จำหน่ายแยก","title_en":"One-touch wiring","title_th":"เดินสายง่าย"},{"icon":"bolt","image":"","body_en":"Solenoid driven directly from the controller","body_th":"ขับ solenoid ได้โดยตรงจาก controller","note_en":"","note_th":"","title_en":"Direct solenoid drive","title_th":"ขับ solenoid โดยตรง"},{"icon":"bulb","image":"","body_en":"Orange 24 VDC LED on front and back","body_th":"LED สีส้ม 24 VDC ทั้งด้านหน้าและด้านหลัง","note_en":"Not available on 4-contact models","note_th":"ไม่มีในรุ่น 4 หน้าสัมผัส","title_en":"LED indicator","title_th":"ไฟแสดงสถานะ"},{"icon":"certificate","image":"","body_en":"Certified NC contacts, conforms to EN ISO 14119","body_th":"หน้าสัมผัส NC ผ่านการรับรอง ตาม EN ISO 14119","note_en":"EN60947-5-1 certified direct opening, specific NC contacts","note_th":"รับรอง direct opening ตาม EN60947-5-1 เฉพาะบางหน้าสัมผัส NC","title_en":"Direct opening","title_th":"Direct opening"},{"icon":"droplet","image":"","body_en":"IP67 to EN60947-5-1","body_th":"IP67 ตาม EN60947-5-1","note_en":"Keep chips, oil and water out of the key hole","note_th":"ห้ามมีเศษโลหะ น้ำมัน หรือน้ำเข้ารูกุญแจ","title_en":"Sealed housing","title_th":"ตัวเรือนกันน้ำ"}]'::jsonb, '[{"rows":[{"value":"4-, 5- or 6-contact (door monitor + lock monitor)","label_en":"Built-in switch","label_th":"สวิตช์ภายใน"},{"value":"Mechanical lock / 24 VDC solenoid release; 24 VDC solenoid lock / mechanical release","label_en":"Door lock and release","label_th":"การล็อกและปลดล็อก"},{"value":"G1/2, 1/2-14NPT, M20","label_en":"Conduit outlet","label_th":"ช่องร้อยสาย"},{"value":"1,300 N min.","label_en":"Holding force (Fzh)","label_th":"แรงยึด key (Fzh)"},{"value":"IP67 (EN60947-5-1), TYPE 4X indoor use only (UL, CSA)","label_en":"Degree of protection","label_th":"ระดับการป้องกัน"},{"value":"−10–55°C (with no icing)","label_en":"Ambient operating temperature","label_th":"อุณหภูมิใช้งาน"}],"title_en":"General","title_th":"ทั่วไป"},{"rows":[{"value":"EN ISO 14119, EN60947-5-1, GS-ET-19; EN60947-5-1 certified direct opening (TÜV SÜD)","label_en":"Standards","label_th":"มาตรฐาน"}],"title_en":"Safety","title_th":"ความปลอดภัย"}]'::jsonb, 'Guard locking of machine safety doors
+Safety doors that must stay locked until machine stops
+Safe access with D4SL-NSK10-LK slide key and lockout keys
+Doors on 40 × 40 mm aluminium frames', 'ล็อกประตู guard ของเครื่องจักร
+ประตูนิรภัยที่ต้องล็อกไว้จนกว่าเครื่องจักรจะหยุด
+การเข้าพื้นที่อย่างปลอดภัยด้วย slide key D4SL-NSK10-LK และ lockout key
+ประตูบนโครงอะลูมิเนียม 40 × 40 mm', 'https://files.omron.eu/downloads/latest/datasheet/en/c146_d4sl-n_guard_lock_safety-door_switch_datasheet_en.pdf', false, NULL, 'D4SL-', '[{"url":"https://files.omron.eu/downloads/latest/datasheet/en/c146_d4sl-n_guard_lock_safety-door_switch_datasheet_en.pdf","label":"D4SL-N / D4SL-NSK10-LK Guard Lock Safety-door Switch datasheet (Cat. No. C146-E1-10), p.1-28"},{"url":"https://assets.omron.com/m/74c716dd4c74ffae/original/D4SL-N-Series-Datasheet.pdf","label":"D4SL-N Series datasheet, Omron Americas (Cat. No. C146I-E3-05)"}]'::jsonb, '[{"image":"","title_en":"Guard locking of machine safety doors","title_th":"ล็อกประตู guard ของเครื่องจักร"},{"image":"","title_en":"Safety doors that must stay locked until machine stops","title_th":"ประตูนิรภัยที่ต้องล็อกไว้จนกว่าเครื่องจักรจะหยุด"},{"image":"","title_en":"Safe access with D4SL-NSK10-LK slide key and lockout keys","title_th":"การเข้าพื้นที่อย่างปลอดภัยด้วย slide key D4SL-NSK10-LK และ lockout key"},{"image":"","title_en":"Doors on 40 × 40 mm aluminium frames","title_th":"ประตูบนโครงอะลูมิเนียม 40 × 40 mm"}]'::jsonb)
+ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
+
 SELECT setval(pg_get_serial_sequence('series', 'id'), GREATEST((SELECT max(id) FROM series), 1));
 
 UPDATE products SET series_id = 7 WHERE id IN (414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643) AND series_id IS NULL;
@@ -618,7 +628,7 @@ UPDATE products SET series_id = 84 WHERE id IN (1500, 1501, 1502, 1503, 1504, 15
 
 UPDATE products SET series_id = 86 WHERE id IN (1222, 1223, 1224, 1225, 1226) AND series_id IS NULL;
 
-DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94);
+DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95);
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (7, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '12 to 24 VDC ±10%, ripple (p-p) 10% max.', 0);
 
@@ -2482,7 +2492,75 @@ INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_orde
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Certification', 'การรับรอง', 'TÜV SÜD EN60947-5-1 (certified direct opening), UL508, CSA C22.2 No.14 (E76675), CQC (CCC) GB/T14048.5', 29);
 
-DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94);
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Head material', 'วัสดุหัวสวิตช์', 'Resin (listed models); metal head (D) available except 4-contact type', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Indicator', 'ไฟแสดงสถานะ', '24 VDC orange LED, approx. 10 mA', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Operation keys', 'Operation key', 'Sold separately (D4SL-NK1/NK1S/NK1G/NK2/NK2G/NK3/NK5)', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Head mounting', 'การติดตั้งหัวสวิตช์', 'Four mounting directions, two operation key holes; key insertion point changeable without detaching the head', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Interlock type / coding level', 'ประเภท interlock / ระดับ coding', 'Type 2, low level coded (EN ISO 14119)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Holding force (Fzh)', 'แรงยึด key (Fzh)', '1,300 N min. (ISO 14119 evaluation method)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Solenoid rated voltage', 'แรงดันพิกัด solenoid', '24 VDC +10%/−15% (100% ED)', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Solenoid current consumption (constant)', 'กระแส solenoid (คงที่)', 'Approx. 2.6 W (average) at 0.2 A (max.), after approx. 10 s starting current', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Solenoid insulation', 'ฉนวน solenoid', 'Class E (to 120°C)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Rated operating current/voltage (EN60947-5-1)', 'กระแส/แรงดันพิกัด (EN60947-5-1)', 'AC-15: 1.5 A (11-42, 21-52, 21-22) / 1 A (other terminals) at 120 V; DC-13: 0.22 A at 125 V', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'UL/CSA rating', 'พิกัด UL/CSA', 'C150, R150', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Short-circuit protection', 'อุปกรณ์ป้องกันลัดวงจร', '4 A fuse to IEC60127, not built in', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Degree of protection', 'ระดับการป้องกัน', 'IP67 (EN60947-5-1), TYPE 4X indoor use only (UL, CSA)', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Mechanical durability', 'อายุทางกล', '1,000,000 operations min.', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Electrical durability', 'อายุทางไฟฟ้า', '150,000 operations min. (1 A resistive load at 125 VAC)', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Operating speed', 'ความเร็วการทำงาน', '0.05–1 m/s', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Direct opening force', 'แรง direct opening', '60 N min. (EN60947-5-1)', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Direct opening travel', 'ระยะ direct opening', '15 mm min. (EN60947-5-1)', 17);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Contact resistance', 'ความต้านทานหน้าสัมผัส', '200 mΩ max.', 18);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Minimum applicable load', 'โหลดต่ำสุด', '1 mA resistive load at 5 VDC (N-level reference value)', 19);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Rated insulation voltage (Ui)', 'แรงดันฉนวนพิกัด (Ui)', '150 V (EN60947-5-1)', 20);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Rated frequency', 'ความถี่พิกัด', '50/60 Hz', 21);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Protection against electric shock', 'การป้องกันไฟฟ้าดูด', 'Class II (double insulation)', 22);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Pollution degree', 'ระดับมลภาวะ', '3 (EN60947-5-1)', 23);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Impulse withstand voltage', 'แรงดันอิมพัลส์ที่ทนได้', '1.5 kV same polarity, 1.5 kV different polarity, 2.5 kV terminal to non-current-carrying metal parts', 24);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Insulation resistance', 'ความต้านทานฉนวน', '100 MΩ min. (at 500 VDC)', 25);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Vibration resistance', 'ทนการสั่นสะเทือน', 'Malfunction: 10–55 Hz, 0.35 mm single amplitude', 26);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Shock resistance', 'ทนแรงกระแทก', 'Destruction 1,000 m/s² min., malfunction 80 m/s² min.', 27);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Conditional short-circuit current', 'กระแสลัดวงจรแบบมีเงื่อนไข', '100 A (EN60947-5-1)', 28);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Conventional free air thermal current (Ith)', 'กระแสความร้อน (Ith)', '2.5 A (11-42, 21-52, 21-22), 1 A (others)', 29);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Ambient operating temperature', 'อุณหภูมิใช้งาน', '−10–55°C (with no icing)', 30);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Ambient operating humidity', 'ความชื้นขณะใช้งาน', '95% max.', 31);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Standards', 'มาตรฐาน', 'EN ISO 14119, EN60947-5-1, GS-ET-19; Machinery, Low Voltage and EMC Directives', 32);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (95, 'Certification', 'การรับรอง', 'TÜV SÜD EN60947-5-1 (certified direct opening), UL508 / CSA C22.2 No.14 (E76675), CQC GB/T 14048.5, KOSHA (certain models)', 33);
+
+DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95);
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (7, 'method', 'Sensing method', 'วิธีตรวจจับ', '', '', 0, '', '', 'left');
 
@@ -3826,7 +3904,27 @@ INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, 
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (94, 'mech_durability', 'Mechanical durability', 'อายุทางกล', 'operations', '', 7, 'Mech. durability (operations)', 'อายุทางกล (ครั้ง)', 'right');
 
-DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94);
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (95, 'total_contacts', 'Total contacts', 'จำนวนหน้าสัมผัสรวม', '', 'Configuration', 0, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (95, 'door_monitor', 'Door monitor', 'Door monitor', '', 'Configuration', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (95, 'lock_monitor', 'Lock monitor', 'Lock monitor', '', 'Configuration', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (95, 'lock_type', 'Door lock / release', 'การล็อก / ปลดล็อก', '', 'Configuration', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (95, 'conduit', 'Conduit outlet', 'ช่องร้อยสาย', '', 'Configuration', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (95, 'connection', 'Connection method', 'วิธีต่อสาย', '', 'Configuration', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (95, 'release_key', 'Release key', 'Release key', '', 'Configuration', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (95, 'solenoid_start', 'Solenoid power at start', 'กำลัง solenoid ขณะเริ่ม', 'W', 'Ratings', 7, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (95, 'op_frequency', 'Operating frequency', 'ความถี่การทำงาน', 'operations/min', 'Ratings', 8, 'Op. frequency (ops/min)', 'ความถี่ทำงาน (ครั้ง/นาที)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (95, 'weight', 'Weight', 'น้ำหนัก', 'g', 'Ratings', 9, '', '', 'right');
+
+DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95);
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-T61', '{"light":"Infrared LED (870 nm)","method":"Through-beam","output":"NPN","current":"35","distance":"15,000","response":"1"}'::jsonb, 0, 'E3Z-T61');
 
@@ -6750,7 +6848,31 @@ INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model)
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (94, 'D4N-□□LE', '{"lever":"–","roller":"–","actuator":"Fork lever lock, left operation","contacts":"A–D, F","conduit_1":"G1/2, M20","conduit_2":"None","direct_opening":"No","mech_durability":"10,000,000"}'::jsonb, 13, '');
 
-DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94);
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (95, 'D4SL-N2FFA-D', '{"weight":"330","conduit":"G1/2","lock_type":"Mechanical lock / solenoid release","connection":"Terminal block","release_key":"Standard (metal)","door_monitor":"2NC/1NO","lock_monitor":"2NC","op_frequency":"30","solenoid_start":"4.8","total_contacts":"5"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (95, 'D4SL-N2FFG-D', '{"weight":"330","conduit":"G1/2","lock_type":"Solenoid lock / mechanical release","connection":"Terminal block","release_key":"Standard (metal)","door_monitor":"2NC/1NO","lock_monitor":"2NC","op_frequency":"30","solenoid_start":"4.8","total_contacts":"5"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (95, 'D4SL-N2HFA-D', '{"weight":"330","conduit":"G1/2","lock_type":"Mechanical lock / solenoid release","connection":"Terminal block","release_key":"Standard (metal)","door_monitor":"3NC","lock_monitor":"2NC","op_frequency":"30","solenoid_start":"4.8","total_contacts":"5"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (95, 'D4SL-N2HFG-D', '{"weight":"330","conduit":"G1/2","lock_type":"Solenoid lock / mechanical release","connection":"Terminal block","release_key":"Standard (metal)","door_monitor":"3NC","lock_monitor":"2NC","op_frequency":"30","solenoid_start":"4.8","total_contacts":"5"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (95, 'D4SL-N2NFA-D', '{"weight":"330","conduit":"G1/2","lock_type":"Mechanical lock / solenoid release","connection":"Terminal block","release_key":"Standard (metal)","door_monitor":"2NC/1NO","lock_monitor":"2NC/1NO","op_frequency":"5","solenoid_start":"6.4","total_contacts":"6"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (95, 'D4SL-N4NFA-D', '{"weight":"330","conduit":"M20","lock_type":"Mechanical lock / solenoid release","connection":"Terminal block","release_key":"Standard (metal)","door_monitor":"2NC/1NO","lock_monitor":"2NC/1NO","op_frequency":"5","solenoid_start":"6.4","total_contacts":"6"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (95, 'D4SL-N2NFA-DN', '{"weight":"290","conduit":"G1/2","lock_type":"Mechanical lock / solenoid release","connection":"Connector","release_key":"Standard (metal)","door_monitor":"2NC/1NO","lock_monitor":"2NC/1NO","op_frequency":"5","solenoid_start":"6.4","total_contacts":"6"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (95, 'D4SL-N2NFA-D4', '{"weight":"330","conduit":"G1/2","lock_type":"Mechanical lock / solenoid release","connection":"Terminal block","release_key":"Special (resin)","door_monitor":"2NC/1NO","lock_monitor":"2NC/1NO","op_frequency":"5","solenoid_start":"6.4","total_contacts":"6"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (95, 'D4SL-N2NFG-D', '{"weight":"330","conduit":"G1/2","lock_type":"Solenoid lock / mechanical release","connection":"Terminal block","release_key":"Standard (metal)","door_monitor":"2NC/1NO","lock_monitor":"2NC/1NO","op_frequency":"5","solenoid_start":"6.4","total_contacts":"6"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (95, 'D4SL-N4NFG-D', '{"weight":"330","conduit":"M20","lock_type":"Solenoid lock / mechanical release","connection":"Terminal block","release_key":"Standard (metal)","door_monitor":"2NC/1NO","lock_monitor":"2NC/1NO","op_frequency":"5","solenoid_start":"6.4","total_contacts":"6"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (95, 'D4SL-N2RFA-D', '{"weight":"330","conduit":"G1/2","lock_type":"Mechanical lock / solenoid release","connection":"Terminal block","release_key":"Standard (metal)","door_monitor":"3NC","lock_monitor":"3NC","op_frequency":"5","solenoid_start":"6.4","total_contacts":"6"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (95, 'D4SL-N2RFG-D', '{"weight":"330","conduit":"G1/2","lock_type":"Solenoid lock / mechanical release","connection":"Terminal block","release_key":"Standard (metal)","door_monitor":"3NC","lock_monitor":"3NC","op_frequency":"5","solenoid_start":"6.4","total_contacts":"6"}'::jsonb, 11, '');
+
+DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-S65A', 'Slit', 'สลิต', 'Slit 0.5 mm dia., set for emitter and receiver (through-beam)', 'สลิต 0.5 mm dia. ชุดสำหรับตัวส่งและตัวรับ (Through-beam)', 0);
 
@@ -9159,5 +9281,33 @@ INSERT INTO series_accessories (series_id, model_code, category_en, category_th,
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (93, 'D4NS-SK01', 'Slide key', 'Slide key', 'For D4NS 1-conduit type on 20 × 20 mm aluminium frame doors; with auxiliary mounting and receptacle brackets, approx. 422 g', 'สำหรับ D4NS แบบ 1 conduit บนประตูโครงอะลูมิเนียม 20 × 20 mm พร้อมขายึดเสริมและขารับ น้ำหนักประมาณ 422 g', 4);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (93, 'D4NS-SK30', 'Slide key', 'Slide key', 'For D4NS 1-conduit type on large doors; with mounting tool, inner lever, protective and disable-prevention covers, approx. 2,800 g', 'สำหรับ D4NS แบบ 1 conduit บนประตูขนาดใหญ่ พร้อมอุปกรณ์ติดตั้ง inner lever ฝาครอบป้องกันและฝากันปลดระบบ น้ำหนักประมาณ 2,800 g', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (95, 'D4SL-NK1', 'Operation key', 'Operation key', 'Horizontal mounting', 'ติดตั้งแนวนอน', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (95, 'D4SL-NK1S', 'Operation key', 'Operation key', 'Horizontal mounting, short type', 'ติดตั้งแนวนอน แบบสั้น', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (95, 'D4SL-NK1G', 'Operation key', 'Operation key', 'Horizontal mounting, with cushion rubber', 'ติดตั้งแนวนอน มียางกันกระแทก', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (95, 'D4SL-NK2', 'Operation key', 'Operation key', 'Vertical mounting', 'ติดตั้งแนวตั้ง', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (95, 'D4SL-NK2G', 'Operation key', 'Operation key', 'Vertical mounting, with cushion rubber', 'ติดตั้งแนวตั้ง มียางกันกระแทก', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (95, 'D4SL-NK3', 'Operation key', 'Operation key', 'Adjustable mounting (horizontal)', 'ติดตั้งแบบปรับได้ (แนวนอน)', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (95, 'D4SL-NK5', 'Operation key', 'Operation key', 'Adjustable mounting (horizontal/vertical)', 'ติดตั้งแบบปรับได้ (แนวนอน/แนวตั้ง)', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (95, 'D4SL-CN1', 'Connector cable', 'สายขั้วต่อ', 'For connector type, 1 m', 'สำหรับรุ่นขั้วต่อ ยาว 1 m', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (95, 'D4SL-CN3', 'Connector cable', 'สายขั้วต่อ', 'For connector type, 3 m', 'สำหรับรุ่นขั้วต่อ ยาว 3 m', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (95, 'D4SL-CN5', 'Connector cable', 'สายขั้วต่อ', 'For connector type, 5 m', 'สำหรับรุ่นขั้วต่อ ยาว 5 m', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (95, 'D4SL-CN10', 'Connector cable', 'สายขั้วต่อ', 'For connector type, 10 m', 'สำหรับรุ่นขั้วต่อ ยาว 10 m', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (95, 'D4SL-NSK10-LK', 'Slide key', 'Slide key', 'No inner lever; with D4SL-N mounting plate, D4SL-NK1 key and 2 lockout keys (No. 01), approx. 0.6 kg, 20,000 operations min.; door switch not included', 'ไม่มี inner lever พร้อมแผ่นยึด D4SL-N, operation key D4SL-NK1 และ lockout key 2 ดอก (หมายเลข 01) น้ำหนักประมาณ 0.6 kg อายุ 20,000 ครั้งขึ้นไป ไม่รวม door switch', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (95, 'D4SL-NSK10-LKH', 'Slide key', 'Slide key', 'With inner lever; with D4SL-N mounting plate, D4SL-NK1 key and 2 lockout keys (No. 01), approx. 0.7 kg, 20,000 operations min.; door switch not included', 'มี inner lever พร้อมแผ่นยึด D4SL-N, operation key D4SL-NK1 และ lockout key 2 ดอก (หมายเลข 01) น้ำหนักประมาณ 0.7 kg อายุ 20,000 ครั้งขึ้นไป ไม่รวม door switch', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (95, 'D4SL-SK10H', 'Inner lever', 'Inner lever', 'Inner lever for D4SL-NSK10 only, approx. 0.1 kg', 'Inner lever สำหรับ D4SL-NSK10 เท่านั้น น้ำหนักประมาณ 0.1 kg', 13);
 
 COMMIT;

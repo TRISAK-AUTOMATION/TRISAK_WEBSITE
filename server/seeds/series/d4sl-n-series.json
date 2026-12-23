@@ -1,0 +1,865 @@
+{
+  "name": "D4SL-N Series",
+  "slug": "d4sl-n-series",
+  "tagline": "Omron guard lock safety-door switch with 4-, 5- and 6-contact models, 1,300 N key holding force and terminal-block or connector wiring.",
+  "tagline_th": "Guard lock safety-door switch ของ Omron มีรุ่น 4, 5 และ 6 หน้าสัมผัส แรงยึด key 1,300 N เดินสายได้ทั้งแบบ terminal block และขั้วต่อ",
+  "description": "The D4SL-N is a guard lock safety-door switch that holds the operation key with a solenoid-driven lock. Two locking methods are offered: mechanical lock with 24 VDC solenoid release, and 24 VDC solenoid lock with mechanical release. Built-in switches combine a door monitor and a lock monitor in 4-, 5- and 6-contact configurations, with NC contacts that have a certified direct opening mechanism. The key holding force is 1,300 N min. (ISO 14119), and the operation key insertion point can be changed without detaching the head, which can be mounted from four directions. Two wiring methods, terminal block or connector, allow one-touch attachment and removal, and the solenoid can be driven directly from the controller. Options include G1/2, 1/2-14NPT or M20 conduit outlets, resin or metal heads, a 24 VDC orange LED indicator and a special resin release key. The switch is rated IP67 and conforms to EN ISO 14119 and EN60947-5-1. Operation keys D4SL-NK□, connector cables D4SL-CN□ and the D4SL-NSK10-LK slide key with lockout keys for 40 × 40 mm aluminium frames are sold separately.",
+  "description_th": "D4SL-N คือ guard lock safety-door switch ที่ล็อก operation key ด้วยกลไกที่ขับด้วย solenoid มีวิธีล็อกให้เลือก 2 แบบ คือ mechanical lock ปลดล็อกด้วย solenoid 24 VDC และ solenoid lock 24 VDC ปลดล็อกด้วยกลไก สวิตช์ภายในรวม door monitor และ lock monitor ไว้ด้วยกันในรุ่น 4, 5 และ 6 หน้าสัมผัส โดยหน้าสัมผัส NC มีกลไก direct opening ที่ได้รับการรับรอง แรงยึด key 1,300 N ขึ้นไป (ISO 14119) เปลี่ยนตำแหน่งเสียบ operation key ได้โดยไม่ต้องถอดหัว และติดตั้งหัวได้ 4 ทิศทาง เดินสายได้ 2 แบบ คือ terminal block หรือขั้วต่อ ถอดและต่อได้ในครั้งเดียว และขับ solenoid ได้โดยตรงจาก controller มีตัวเลือกช่องร้อยสาย G1/2, 1/2-14NPT หรือ M20 หัวแบบเรซินหรือโลหะ ไฟแสดงสถานะ LED สีส้ม 24 VDC และ release key แบบเรซินพิเศษ ตัวสวิตช์กันน้ำกันฝุ่นระดับ IP67 ตามมาตรฐาน EN ISO 14119 และ EN60947-5-1 ส่วน operation key รุ่น D4SL-NK□ สายขั้วต่อ D4SL-CN□ และ slide key รุ่น D4SL-NSK10-LK พร้อม lockout key สำหรับโครงอะลูมิเนียม 40 × 40 mm จำหน่ายแยก",
+  "key_specs": [
+    {
+      "value": "1,300 N",
+      "label_en": "Holding force",
+      "label_th": "แรงยึด key",
+      "note_en": "Min., ISO 14119 evaluation",
+      "note_th": "ขั้นต่ำ ตามวิธีประเมิน ISO 14119"
+    },
+    {
+      "value": "4, 5 or 6",
+      "label_en": "Built-in contacts",
+      "label_th": "จำนวนหน้าสัมผัส",
+      "note_en": "Door monitor + lock monitor",
+      "note_th": "door monitor + lock monitor"
+    },
+    {
+      "value": "IP67",
+      "label_en": "Degree of protection",
+      "label_th": "ระดับการป้องกัน",
+      "note_en": "EN60947-5-1, UL TYPE 4X indoor",
+      "note_th": "EN60947-5-1, UL TYPE 4X ในอาคาร"
+    },
+    {
+      "value": "24 VDC",
+      "label_en": "Solenoid voltage",
+      "label_th": "แรงดัน solenoid",
+      "note_en": "100% ED, +10%/−15%",
+      "note_th": "100% ED, +10%/−15%"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "shield-lock",
+      "title_en": "Guard locking",
+      "title_th": "Guard locking",
+      "body_en": "Holds the operation key with 1,300 N min",
+      "body_th": "ยึด operation key ด้วยแรง 1,300 N ขึ้นไป",
+      "note_en": "ISO 14119 evaluation method",
+      "note_th": "ตามวิธีประเมิน ISO 14119",
+      "image": ""
+    },
+    {
+      "icon": "lock",
+      "title_en": "Two lock methods",
+      "title_th": "ล็อกได้ 2 แบบ",
+      "body_en": "Mechanical lock or 24 VDC solenoid lock",
+      "body_th": "Mechanical lock หรือ solenoid lock 24 VDC",
+      "note_en": "Release by solenoid or mechanically, depending on model",
+      "note_th": "ปลดล็อกด้วย solenoid หรือกลไก ขึ้นกับรุ่น",
+      "image": ""
+    },
+    {
+      "icon": "list-check",
+      "title_en": "Multi-contact line-up",
+      "title_th": "หน้าสัมผัสหลายแบบ",
+      "body_en": "4-, 5- and 6-contact door and lock monitors",
+      "body_th": "door monitor และ lock monitor รุ่น 4, 5 และ 6 หน้าสัมผัส",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "One-touch wiring",
+      "title_th": "เดินสายง่าย",
+      "body_en": "Terminal block or connector reduces wiring time",
+      "body_th": "แบบ terminal block หรือขั้วต่อ ช่วยลดเวลาเดินสาย",
+      "note_en": "Connector cables D4SL-CN□ sold separately",
+      "note_th": "สายขั้วต่อ D4SL-CN□ จำหน่ายแยก",
+      "image": ""
+    },
+    {
+      "icon": "bolt",
+      "title_en": "Direct solenoid drive",
+      "title_th": "ขับ solenoid โดยตรง",
+      "body_en": "Solenoid driven directly from the controller",
+      "body_th": "ขับ solenoid ได้โดยตรงจาก controller",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "bulb",
+      "title_en": "LED indicator",
+      "title_th": "ไฟแสดงสถานะ",
+      "body_en": "Orange 24 VDC LED on front and back",
+      "body_th": "LED สีส้ม 24 VDC ทั้งด้านหน้าและด้านหลัง",
+      "note_en": "Not available on 4-contact models",
+      "note_th": "ไม่มีในรุ่น 4 หน้าสัมผัส",
+      "image": ""
+    },
+    {
+      "icon": "certificate",
+      "title_en": "Direct opening",
+      "title_th": "Direct opening",
+      "body_en": "Certified NC contacts, conforms to EN ISO 14119",
+      "body_th": "หน้าสัมผัส NC ผ่านการรับรอง ตาม EN ISO 14119",
+      "note_en": "EN60947-5-1 certified direct opening, specific NC contacts",
+      "note_th": "รับรอง direct opening ตาม EN60947-5-1 เฉพาะบางหน้าสัมผัส NC",
+      "image": ""
+    },
+    {
+      "icon": "droplet",
+      "title_en": "Sealed housing",
+      "title_th": "ตัวเรือนกันน้ำ",
+      "body_en": "IP67 to EN60947-5-1",
+      "body_th": "IP67 ตาม EN60947-5-1",
+      "note_en": "Keep chips, oil and water out of the key hole",
+      "note_th": "ห้ามมีเศษโลหะ น้ำมัน หรือน้ำเข้ารูกุญแจ",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "General",
+      "title_th": "ทั่วไป",
+      "rows": [
+        {
+          "label_en": "Built-in switch",
+          "label_th": "สวิตช์ภายใน",
+          "value": "4-, 5- or 6-contact (door monitor + lock monitor)"
+        },
+        {
+          "label_en": "Door lock and release",
+          "label_th": "การล็อกและปลดล็อก",
+          "value": "Mechanical lock / 24 VDC solenoid release; 24 VDC solenoid lock / mechanical release"
+        },
+        {
+          "label_en": "Conduit outlet",
+          "label_th": "ช่องร้อยสาย",
+          "value": "G1/2, 1/2-14NPT, M20"
+        },
+        {
+          "label_en": "Holding force (Fzh)",
+          "label_th": "แรงยึด key (Fzh)",
+          "value": "1,300 N min."
+        },
+        {
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน",
+          "value": "IP67 (EN60947-5-1), TYPE 4X indoor use only (UL, CSA)"
+        },
+        {
+          "label_en": "Ambient operating temperature",
+          "label_th": "อุณหภูมิใช้งาน",
+          "value": "−10–55°C (with no icing)"
+        }
+      ]
+    },
+    {
+      "title_en": "Safety",
+      "title_th": "ความปลอดภัย",
+      "rows": [
+        {
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน",
+          "value": "EN ISO 14119, EN60947-5-1, GS-ET-19; EN60947-5-1 certified direct opening (TÜV SÜD)"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Guard locking of machine safety doors\nSafety doors that must stay locked until machine stops\nSafe access with D4SL-NSK10-LK slide key and lockout keys\nDoors on 40 × 40 mm aluminium frames",
+  "applications_th": "ล็อกประตู guard ของเครื่องจักร\nประตูนิรภัยที่ต้องล็อกไว้จนกว่าเครื่องจักรจะหยุด\nการเข้าพื้นที่อย่างปลอดภัยด้วย slide key D4SL-NSK10-LK และ lockout key\nประตูบนโครงอะลูมิเนียม 40 × 40 mm",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Guard locking of machine safety doors",
+      "title_th": "ล็อกประตู guard ของเครื่องจักร"
+    },
+    {
+      "image": "",
+      "title_en": "Safety doors that must stay locked until machine stops",
+      "title_th": "ประตูนิรภัยที่ต้องล็อกไว้จนกว่าเครื่องจักรจะหยุด"
+    },
+    {
+      "image": "",
+      "title_en": "Safe access with D4SL-NSK10-LK slide key and lockout keys",
+      "title_th": "การเข้าพื้นที่อย่างปลอดภัยด้วย slide key D4SL-NSK10-LK และ lockout key"
+    },
+    {
+      "image": "",
+      "title_en": "Doors on 40 × 40 mm aluminium frames",
+      "title_th": "ประตูบนโครงอะลูมิเนียม 40 × 40 mm"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/c146_d4sl-n_guard_lock_safety-door_switch_datasheet_en.pdf",
+  "model_prefixes": "D4SL-",
+  "sources": [
+    {
+      "label": "D4SL-N / D4SL-NSK10-LK Guard Lock Safety-door Switch datasheet (Cat. No. C146-E1-10), p.1-28",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/c146_d4sl-n_guard_lock_safety-door_switch_datasheet_en.pdf"
+    },
+    {
+      "label": "D4SL-N Series datasheet, Omron Americas (Cat. No. C146I-E3-05)",
+      "url": "https://assets.omron.com/m/74c716dd4c74ffae/original/D4SL-N-Series-Datasheet.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Head material",
+        "label_th": "วัสดุหัวสวิตช์",
+        "value": "Resin (listed models); metal head (D) available except 4-contact type"
+      },
+      {
+        "label_en": "Indicator",
+        "label_th": "ไฟแสดงสถานะ",
+        "value": "24 VDC orange LED, approx. 10 mA"
+      },
+      {
+        "label_en": "Operation keys",
+        "label_th": "Operation key",
+        "value": "Sold separately (D4SL-NK1/NK1S/NK1G/NK2/NK2G/NK3/NK5)"
+      },
+      {
+        "label_en": "Head mounting",
+        "label_th": "การติดตั้งหัวสวิตช์",
+        "value": "Four mounting directions, two operation key holes; key insertion point changeable without detaching the head"
+      },
+      {
+        "label_en": "Interlock type / coding level",
+        "label_th": "ประเภท interlock / ระดับ coding",
+        "value": "Type 2, low level coded (EN ISO 14119)"
+      },
+      {
+        "label_en": "Holding force (Fzh)",
+        "label_th": "แรงยึด key (Fzh)",
+        "value": "1,300 N min. (ISO 14119 evaluation method)"
+      },
+      {
+        "label_en": "Solenoid rated voltage",
+        "label_th": "แรงดันพิกัด solenoid",
+        "value": "24 VDC +10%/−15% (100% ED)"
+      },
+      {
+        "label_en": "Solenoid current consumption (constant)",
+        "label_th": "กระแส solenoid (คงที่)",
+        "value": "Approx. 2.6 W (average) at 0.2 A (max.), after approx. 10 s starting current"
+      },
+      {
+        "label_en": "Solenoid insulation",
+        "label_th": "ฉนวน solenoid",
+        "value": "Class E (to 120°C)"
+      },
+      {
+        "label_en": "Rated operating current/voltage (EN60947-5-1)",
+        "label_th": "กระแส/แรงดันพิกัด (EN60947-5-1)",
+        "value": "AC-15: 1.5 A (11-42, 21-52, 21-22) / 1 A (other terminals) at 120 V; DC-13: 0.22 A at 125 V"
+      },
+      {
+        "label_en": "UL/CSA rating",
+        "label_th": "พิกัด UL/CSA",
+        "value": "C150, R150"
+      },
+      {
+        "label_en": "Short-circuit protection",
+        "label_th": "อุปกรณ์ป้องกันลัดวงจร",
+        "value": "4 A fuse to IEC60127, not built in"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP67 (EN60947-5-1), TYPE 4X indoor use only (UL, CSA)"
+      },
+      {
+        "label_en": "Mechanical durability",
+        "label_th": "อายุทางกล",
+        "value": "1,000,000 operations min."
+      },
+      {
+        "label_en": "Electrical durability",
+        "label_th": "อายุทางไฟฟ้า",
+        "value": "150,000 operations min. (1 A resistive load at 125 VAC)"
+      },
+      {
+        "label_en": "Operating speed",
+        "label_th": "ความเร็วการทำงาน",
+        "value": "0.05–1 m/s"
+      },
+      {
+        "label_en": "Direct opening force",
+        "label_th": "แรง direct opening",
+        "value": "60 N min. (EN60947-5-1)"
+      },
+      {
+        "label_en": "Direct opening travel",
+        "label_th": "ระยะ direct opening",
+        "value": "15 mm min. (EN60947-5-1)"
+      },
+      {
+        "label_en": "Contact resistance",
+        "label_th": "ความต้านทานหน้าสัมผัส",
+        "value": "200 mΩ max."
+      },
+      {
+        "label_en": "Minimum applicable load",
+        "label_th": "โหลดต่ำสุด",
+        "value": "1 mA resistive load at 5 VDC (N-level reference value)"
+      },
+      {
+        "label_en": "Rated insulation voltage (Ui)",
+        "label_th": "แรงดันฉนวนพิกัด (Ui)",
+        "value": "150 V (EN60947-5-1)"
+      },
+      {
+        "label_en": "Rated frequency",
+        "label_th": "ความถี่พิกัด",
+        "value": "50/60 Hz"
+      },
+      {
+        "label_en": "Protection against electric shock",
+        "label_th": "การป้องกันไฟฟ้าดูด",
+        "value": "Class II (double insulation)"
+      },
+      {
+        "label_en": "Pollution degree",
+        "label_th": "ระดับมลภาวะ",
+        "value": "3 (EN60947-5-1)"
+      },
+      {
+        "label_en": "Impulse withstand voltage",
+        "label_th": "แรงดันอิมพัลส์ที่ทนได้",
+        "value": "1.5 kV same polarity, 1.5 kV different polarity, 2.5 kV terminal to non-current-carrying metal parts"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "100 MΩ min. (at 500 VDC)"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "Malfunction: 10–55 Hz, 0.35 mm single amplitude"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "Destruction 1,000 m/s² min., malfunction 80 m/s² min."
+      },
+      {
+        "label_en": "Conditional short-circuit current",
+        "label_th": "กระแสลัดวงจรแบบมีเงื่อนไข",
+        "value": "100 A (EN60947-5-1)"
+      },
+      {
+        "label_en": "Conventional free air thermal current (Ith)",
+        "label_th": "กระแสความร้อน (Ith)",
+        "value": "2.5 A (11-42, 21-52, 21-22), 1 A (others)"
+      },
+      {
+        "label_en": "Ambient operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "−10–55°C (with no icing)"
+      },
+      {
+        "label_en": "Ambient operating humidity",
+        "label_th": "ความชื้นขณะใช้งาน",
+        "value": "95% max."
+      },
+      {
+        "label_en": "Standards",
+        "label_th": "มาตรฐาน",
+        "value": "EN ISO 14119, EN60947-5-1, GS-ET-19; Machinery, Low Voltage and EMC Directives"
+      },
+      {
+        "label_en": "Certification",
+        "label_th": "การรับรอง",
+        "value": "TÜV SÜD EN60947-5-1 (certified direct opening), UL508 / CSA C22.2 No.14 (E76675), CQC GB/T 14048.5, KOSHA (certain models)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "total_contacts",
+        "label_en": "Total contacts",
+        "label_th": "จำนวนหน้าสัมผัสรวม",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "door_monitor",
+        "label_en": "Door monitor",
+        "label_th": "Door monitor",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "lock_monitor",
+        "label_en": "Lock monitor",
+        "label_th": "Lock monitor",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "lock_type",
+        "label_en": "Door lock / release",
+        "label_th": "การล็อก / ปลดล็อก",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "conduit",
+        "label_en": "Conduit outlet",
+        "label_th": "ช่องร้อยสาย",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "connection",
+        "label_en": "Connection method",
+        "label_th": "วิธีต่อสาย",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "release_key",
+        "label_en": "Release key",
+        "label_th": "Release key",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "solenoid_start",
+        "label_en": "Solenoid power at start",
+        "label_th": "กำลัง solenoid ขณะเริ่ม",
+        "unit": "W",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "op_frequency",
+        "label_en": "Operating frequency",
+        "label_th": "ความถี่การทำงาน",
+        "unit": "operations/min",
+        "tab": "Ratings",
+        "short_label_en": "Op. frequency (ops/min)",
+        "short_label_th": "ความถี่ทำงาน (ครั้ง/นาที)",
+        "align": "right"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "unit": "g",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "D4SL-N2FFA-D",
+        "specs": {
+          "total_contacts": "5",
+          "door_monitor": "2NC/1NO",
+          "lock_monitor": "2NC",
+          "lock_type": "Mechanical lock / solenoid release",
+          "conduit": "G1/2",
+          "connection": "Terminal block",
+          "release_key": "Standard (metal)",
+          "solenoid_start": "4.8",
+          "op_frequency": "30",
+          "weight": "330"
+        }
+      },
+      {
+        "model_code": "D4SL-N2FFG-D",
+        "specs": {
+          "total_contacts": "5",
+          "door_monitor": "2NC/1NO",
+          "lock_monitor": "2NC",
+          "lock_type": "Solenoid lock / mechanical release",
+          "conduit": "G1/2",
+          "connection": "Terminal block",
+          "release_key": "Standard (metal)",
+          "solenoid_start": "4.8",
+          "op_frequency": "30",
+          "weight": "330"
+        }
+      },
+      {
+        "model_code": "D4SL-N2HFA-D",
+        "specs": {
+          "total_contacts": "5",
+          "door_monitor": "3NC",
+          "lock_monitor": "2NC",
+          "lock_type": "Mechanical lock / solenoid release",
+          "conduit": "G1/2",
+          "connection": "Terminal block",
+          "release_key": "Standard (metal)",
+          "solenoid_start": "4.8",
+          "op_frequency": "30",
+          "weight": "330"
+        }
+      },
+      {
+        "model_code": "D4SL-N2HFG-D",
+        "specs": {
+          "total_contacts": "5",
+          "door_monitor": "3NC",
+          "lock_monitor": "2NC",
+          "lock_type": "Solenoid lock / mechanical release",
+          "conduit": "G1/2",
+          "connection": "Terminal block",
+          "release_key": "Standard (metal)",
+          "solenoid_start": "4.8",
+          "op_frequency": "30",
+          "weight": "330"
+        }
+      },
+      {
+        "model_code": "D4SL-N2NFA-D",
+        "specs": {
+          "total_contacts": "6",
+          "door_monitor": "2NC/1NO",
+          "lock_monitor": "2NC/1NO",
+          "lock_type": "Mechanical lock / solenoid release",
+          "conduit": "G1/2",
+          "connection": "Terminal block",
+          "release_key": "Standard (metal)",
+          "solenoid_start": "6.4",
+          "op_frequency": "5",
+          "weight": "330"
+        }
+      },
+      {
+        "model_code": "D4SL-N4NFA-D",
+        "specs": {
+          "total_contacts": "6",
+          "door_monitor": "2NC/1NO",
+          "lock_monitor": "2NC/1NO",
+          "lock_type": "Mechanical lock / solenoid release",
+          "conduit": "M20",
+          "connection": "Terminal block",
+          "release_key": "Standard (metal)",
+          "solenoid_start": "6.4",
+          "op_frequency": "5",
+          "weight": "330"
+        }
+      },
+      {
+        "model_code": "D4SL-N2NFA-DN",
+        "specs": {
+          "total_contacts": "6",
+          "door_monitor": "2NC/1NO",
+          "lock_monitor": "2NC/1NO",
+          "lock_type": "Mechanical lock / solenoid release",
+          "conduit": "G1/2",
+          "connection": "Connector",
+          "release_key": "Standard (metal)",
+          "solenoid_start": "6.4",
+          "op_frequency": "5",
+          "weight": "290"
+        }
+      },
+      {
+        "model_code": "D4SL-N2NFA-D4",
+        "specs": {
+          "total_contacts": "6",
+          "door_monitor": "2NC/1NO",
+          "lock_monitor": "2NC/1NO",
+          "lock_type": "Mechanical lock / solenoid release",
+          "conduit": "G1/2",
+          "connection": "Terminal block",
+          "release_key": "Special (resin)",
+          "solenoid_start": "6.4",
+          "op_frequency": "5",
+          "weight": "330"
+        }
+      },
+      {
+        "model_code": "D4SL-N2NFG-D",
+        "specs": {
+          "total_contacts": "6",
+          "door_monitor": "2NC/1NO",
+          "lock_monitor": "2NC/1NO",
+          "lock_type": "Solenoid lock / mechanical release",
+          "conduit": "G1/2",
+          "connection": "Terminal block",
+          "release_key": "Standard (metal)",
+          "solenoid_start": "6.4",
+          "op_frequency": "5",
+          "weight": "330"
+        }
+      },
+      {
+        "model_code": "D4SL-N4NFG-D",
+        "specs": {
+          "total_contacts": "6",
+          "door_monitor": "2NC/1NO",
+          "lock_monitor": "2NC/1NO",
+          "lock_type": "Solenoid lock / mechanical release",
+          "conduit": "M20",
+          "connection": "Terminal block",
+          "release_key": "Standard (metal)",
+          "solenoid_start": "6.4",
+          "op_frequency": "5",
+          "weight": "330"
+        }
+      },
+      {
+        "model_code": "D4SL-N2RFA-D",
+        "specs": {
+          "total_contacts": "6",
+          "door_monitor": "3NC",
+          "lock_monitor": "3NC",
+          "lock_type": "Mechanical lock / solenoid release",
+          "conduit": "G1/2",
+          "connection": "Terminal block",
+          "release_key": "Standard (metal)",
+          "solenoid_start": "6.4",
+          "op_frequency": "5",
+          "weight": "330"
+        }
+      },
+      {
+        "model_code": "D4SL-N2RFG-D",
+        "specs": {
+          "total_contacts": "6",
+          "door_monitor": "3NC",
+          "lock_monitor": "3NC",
+          "lock_type": "Solenoid lock / mechanical release",
+          "conduit": "G1/2",
+          "connection": "Terminal block",
+          "release_key": "Standard (metal)",
+          "solenoid_start": "6.4",
+          "op_frequency": "5",
+          "weight": "330"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "D4SL-NK1",
+        "category_en": "Operation key",
+        "category_th": "Operation key",
+        "description_en": "Horizontal mounting",
+        "description_th": "ติดตั้งแนวนอน"
+      },
+      {
+        "model_code": "D4SL-NK1S",
+        "category_en": "Operation key",
+        "category_th": "Operation key",
+        "description_en": "Horizontal mounting, short type",
+        "description_th": "ติดตั้งแนวนอน แบบสั้น"
+      },
+      {
+        "model_code": "D4SL-NK1G",
+        "category_en": "Operation key",
+        "category_th": "Operation key",
+        "description_en": "Horizontal mounting, with cushion rubber",
+        "description_th": "ติดตั้งแนวนอน มียางกันกระแทก"
+      },
+      {
+        "model_code": "D4SL-NK2",
+        "category_en": "Operation key",
+        "category_th": "Operation key",
+        "description_en": "Vertical mounting",
+        "description_th": "ติดตั้งแนวตั้ง"
+      },
+      {
+        "model_code": "D4SL-NK2G",
+        "category_en": "Operation key",
+        "category_th": "Operation key",
+        "description_en": "Vertical mounting, with cushion rubber",
+        "description_th": "ติดตั้งแนวตั้ง มียางกันกระแทก"
+      },
+      {
+        "model_code": "D4SL-NK3",
+        "category_en": "Operation key",
+        "category_th": "Operation key",
+        "description_en": "Adjustable mounting (horizontal)",
+        "description_th": "ติดตั้งแบบปรับได้ (แนวนอน)"
+      },
+      {
+        "model_code": "D4SL-NK5",
+        "category_en": "Operation key",
+        "category_th": "Operation key",
+        "description_en": "Adjustable mounting (horizontal/vertical)",
+        "description_th": "ติดตั้งแบบปรับได้ (แนวนอน/แนวตั้ง)"
+      },
+      {
+        "model_code": "D4SL-CN1",
+        "category_en": "Connector cable",
+        "category_th": "สายขั้วต่อ",
+        "description_en": "For connector type, 1 m",
+        "description_th": "สำหรับรุ่นขั้วต่อ ยาว 1 m"
+      },
+      {
+        "model_code": "D4SL-CN3",
+        "category_en": "Connector cable",
+        "category_th": "สายขั้วต่อ",
+        "description_en": "For connector type, 3 m",
+        "description_th": "สำหรับรุ่นขั้วต่อ ยาว 3 m"
+      },
+      {
+        "model_code": "D4SL-CN5",
+        "category_en": "Connector cable",
+        "category_th": "สายขั้วต่อ",
+        "description_en": "For connector type, 5 m",
+        "description_th": "สำหรับรุ่นขั้วต่อ ยาว 5 m"
+      },
+      {
+        "model_code": "D4SL-CN10",
+        "category_en": "Connector cable",
+        "category_th": "สายขั้วต่อ",
+        "description_en": "For connector type, 10 m",
+        "description_th": "สำหรับรุ่นขั้วต่อ ยาว 10 m"
+      },
+      {
+        "model_code": "D4SL-NSK10-LK",
+        "category_en": "Slide key",
+        "category_th": "Slide key",
+        "description_en": "No inner lever; with D4SL-N mounting plate, D4SL-NK1 key and 2 lockout keys (No. 01), approx. 0.6 kg, 20,000 operations min.; door switch not included",
+        "description_th": "ไม่มี inner lever พร้อมแผ่นยึด D4SL-N, operation key D4SL-NK1 และ lockout key 2 ดอก (หมายเลข 01) น้ำหนักประมาณ 0.6 kg อายุ 20,000 ครั้งขึ้นไป ไม่รวม door switch"
+      },
+      {
+        "model_code": "D4SL-NSK10-LKH",
+        "category_en": "Slide key",
+        "category_th": "Slide key",
+        "description_en": "With inner lever; with D4SL-N mounting plate, D4SL-NK1 key and 2 lockout keys (No. 01), approx. 0.7 kg, 20,000 operations min.; door switch not included",
+        "description_th": "มี inner lever พร้อมแผ่นยึด D4SL-N, operation key D4SL-NK1 และ lockout key 2 ดอก (หมายเลข 01) น้ำหนักประมาณ 0.7 kg อายุ 20,000 ครั้งขึ้นไป ไม่รวม door switch"
+      },
+      {
+        "model_code": "D4SL-SK10H",
+        "category_en": "Inner lever",
+        "category_th": "Inner lever",
+        "description_en": "Inner lever for D4SL-NSK10 only, approx. 0.1 kg",
+        "description_th": "Inner lever สำหรับ D4SL-NSK10 เท่านั้น น้ำหนักประมาณ 0.1 kg"
+      }
+    ]
+  },
+  "_report": {
+    "status": "partial",
+    "comparison_sources": [
+      {
+        "label": "D4SL-N / D4SL-NSK10-LK datasheet (Cat. No. C146-E1-10), p.2 (model legend), p.3 (operation key / slide key legend), p.4 (list of models), p.5 (operation keys, connector cables), p.6 (slide key), p.10-11 (specifications), p.13-14 (model and contact configuration)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/c146_d4sl-n_guard_lock_safety-door_switch_datasheet_en.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description",
+        "text": "Whole text",
+        "why": "Summarized from datasheet C146-E1-10 p.1-6 and p.10-11."
+      },
+      {
+        "field": "highlights",
+        "text": "All titles and bodies",
+        "why": "Condensed from feature bullets p.1, structure p.8 (four mounting directions, LED on back) and specifications p.10-11."
+      },
+      {
+        "field": "applications / application_items",
+        "text": "Whole list",
+        "why": "Datasheet has no application list; derived from product type, application example p.21 and slide key pages p.1, p.6-7 (lockout key, 40 × 40 mm aluminium frames)."
+      },
+      {
+        "field": "comparison.models",
+        "text": "12 rows = models in 'List of Models' p.4 only",
+        "why": "pdftotext scrambled the p.4 table; columns decoded from model number legend p.2 (conduit digit, circuit letter, head F, lock A/G, indicator D, release key 4, connector N) and door/lock monitor contacts from p.13-14. Full matrix (4-contact A/B/C/D/S/T/U/V, 5-contact E/F/G/H, 6-contact N/P/Q/R × 3 conduits × options) not expanded."
+      },
+      {
+        "field": "comparison.models weight",
+        "text": "290 g (connector) / 330 g (terminal block)",
+        "why": "From p.11 weight for resin head by connection method; all listed models have resin head (F)."
+      },
+      {
+        "field": "comparison.models solenoid_start",
+        "text": "6.4 W (6-contact) / 4.8 W (5-contact)",
+        "why": "Power-ON current consumption p.10 (approx. 6.4 W at 0.26 A / approx. 4.8 W at 0.2 A)."
+      },
+      {
+        "field": "comparison.common Rated operating current/voltage",
+        "text": "AC-15: 1.5 A / 1 A at 120 V; DC-13: 0.22 A at 125 V",
+        "why": "Ratings table p.10 is scrambled by pdftotext; 1.5 A (*1 terminals 11-42, 21-52, 21-22) and 1 A (*2 other terminals) assigned to AC-15 at 120 V by footnotes."
+      },
+      {
+        "field": "comparison.common Characteristics",
+        "text": "Interlock type, durability, speed, frequency, forces, resistance, Ui",
+        "why": "Characteristics table p.11 extracted with labels and values on misaligned lines; values matched to labels in order. Ω symbol lost in extraction for contact resistance (200 m… max.) and insulation resistance (100 … min.), restored as mΩ / MΩ."
+      },
+      {
+        "field": "model_prefixes",
+        "text": "D4SL-",
+        "why": "Series models are D4SL-N□□□□-□; prefix must end with '-', so 'D4SL-' is used. It also matches accessories D4SL-NK□, D4SL-CN□, D4SL-NSK10-LK□, D4SL-SK10H and any older D4SL (non-N) models."
+      }
+    ],
+    "review": [
+      {
+        "field": "key insertion / extraction force, pre-travel, movement before lock",
+        "text": "Not included",
+        "why": "Operating characteristics p.14-15 print 15 N max., 30 N max., 15 mm max., 3 mm min. with labels on misaligned lines; cannot assign values to labels reliably.",
+        "source": "Datasheet C146-E1-10 p.14-15 (Dimensions and Operating Characteristics)"
+      },
+      {
+        "field": "model_prefixes",
+        "text": "D4SL- may overlap with old D4SL (non-N) products and D4SL accessories",
+        "why": "Check DB for D4SL-□ (non-N) products before applying; accessories D4SL-NK□/CN□/NSK10-LK□/SK10H belong to this catalog.",
+        "source": "Datasheet C146-E1-10 p.3, p.5-6"
+      },
+      {
+        "field": "comparison.common Head material",
+        "text": "Metal head (D) available except 4-contact type",
+        "why": "Legend p.2 offers metal head D but p.4 list shows resin only; metal-head weights 370 g (connector) / 410 g (terminal block) not in model table.",
+        "source": "Datasheet C146-E1-10 p.2, p.11"
+      },
+      {
+        "field": "comparison.common Indicator",
+        "text": "24 VDC orange LED",
+        "why": "True for all listed models (-D); 4-contact models are without indicator only (legend p.2 note *4). If DB has 4-contact products they have no indicator.",
+        "source": "Datasheet C146-E1-10 p.2, p.10"
+      },
+      {
+        "field": "catalog revision",
+        "text": "EU C146-E1-10 vs Americas C146I-E3-05",
+        "why": "Both read; Americas list p.3 uses wildcard ordering table (built-in switch @). Newer ia.omron.com C146-E1-8-10 returned 403.",
+        "source": "files.omron.eu C146-E1-10; assets.omron.com C146I-E3-05"
+      },
+      {
+        "field": "discontinued status",
+        "text": "No model marked discontinued",
+        "why": "Datasheet does not state discontinuation; ia.omron.com pages not checked (403).",
+        "source": "Datasheet C146-E1-10"
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "label": "D4SL-N datasheet C146-E1-8-10 (ia.omron.com, 403)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/d4sl-n_c146-e1_8_10.pdf"
+      }
+    ]
+  }
+}
