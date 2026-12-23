@@ -1,0 +1,145 @@
+{
+  "name": "D4N Series",
+  "slug": "d4n-series",
+  "tagline": "Omron safety limit switches with direct opening mechanism, 1NC/1NO to 3NC contacts and M12-connector models.",
+  "tagline_th": "Safety limit switch ของ Omron มี direct opening mechanism หน้าสัมผัสตั้งแต่ 1NC/1NO ถึง 3NC และมีรุ่นขั้วต่อ M12",
+  "description": "The D4N Series is a line-up of popular safety limit switches with a built-in switch that has a direct opening mechanism conforming to EN60947-5-1: the NC contacts are forcibly separated by the plunger even if contact welding occurs. Contact forms include 1NC/1NO and 2NC in snap-action or slow-action, and 2NC/1NO and 3NC in slow-action, plus slow-action make-before-break (MBB) 1NC/1NO and 2NC/1NO models. Actuators include roller levers with resin or metal levers and resin, metal or bearing rollers, form-lock adjustable roller levers, plungers, roller plungers and one-way roller arm levers; fork lever lock, cat whisker and plastic rod models are general-purpose switches without a direct opening mechanism. The housing is IP67 with 1-conduit (Pg13.5, G1/2, M20 or M12 connector) or 2-conduit (G1/2 or M20) types, and the head can be turned to any of four directions. The switches handle both standard loads and microloads, and slow-action models conform to the safety-contact requirements of EN 115-1, EN 81-20 and EN 81-50. Certified standards: UL, CSA, EN (TÜV) and CCC.",
+  "description_th": "D4N Series คือ safety limit switch รุ่นยอดนิยมของ Omron สวิตช์ภายในมี direct opening mechanism ตาม EN60947-5-1 คือ plunger จะดันให้หน้าสัมผัส NC แยกออกจากกันได้แม้หน้าสัมผัสจะเชื่อมติด มีหน้าสัมผัสแบบ 1NC/1NO และ 2NC ทั้งแบบ snap-action และ slow-action แบบ 2NC/1NO และ 3NC แบบ slow-action และแบบ make-before-break (MBB) 1NC/1NO และ 2NC/1NO แบบ slow-action ตัวกระตุ้นมีทั้ง roller lever แบบก้านเรซินหรือโลหะ ลูกล้อเรซิน โลหะ หรือ bearing, adjustable roller lever แบบ form lock, plunger, roller plunger และ one-way roller arm lever ส่วนรุ่น fork lever lock, cat whisker และ plastic rod เป็นสวิตช์ทั่วไปที่ไม่มี direct opening mechanism ตัวเครื่องมีระดับการป้องกัน IP67 มีแบบ 1 ช่องร้อยสาย (Pg13.5, G1/2, M20 หรือขั้วต่อ M12) และแบบ 2 ช่องร้อยสาย (G1/2 หรือ M20) หมุนหัวสวิตช์ได้ 4 ทิศทาง ใช้ได้ทั้งโหลดมาตรฐานและโหลดขนาดเล็ก (microload) รุ่น slow-action เป็นไปตามข้อกำหนดหน้าสัมผัส safety ของ EN 115-1, EN 81-20 และ EN 81-50 ได้รับการรับรอง UL, CSA, EN (TÜV) และ CCC",
+  "key_specs": [
+    { "value": "IP67", "label_en": "Protection", "label_th": "ระดับการป้องกัน", "note_en": "EN60947-5-1", "note_th": "EN60947-5-1" },
+    { "value": "10 A", "label_en": "Thermal current", "label_th": "กระแส Ith", "note_en": "AC-15: 3 A at 240 VAC", "note_th": "AC-15: 3 A ที่ 240 VAC" },
+    { "value": "15,000,000", "label_en": "Mechanical durability", "label_th": "อายุทางกล", "note_en": "Operations min.; fork lever 10,000,000", "note_th": "ครั้งขึ้นไป; fork lever 10,000,000" },
+    { "value": "−30–70°C", "label_en": "Operating temperature", "label_th": "อุณหภูมิใช้งาน", "note_en": "With no icing", "note_th": "ไม่เป็นน้ำแข็ง" }
+  ],
+  "highlights": [
+    { "icon": "circuit-switch-open", "title_en": "Direct opening", "title_th": "Direct opening", "body_en": "NC contacts are forced open even when welded", "body_th": "บังคับหน้าสัมผัส NC ให้แยกแม้หน้าสัมผัสเชื่อมติด", "note_en": "EN60947-5-1; not on fork lever, cat whisker or plastic rod models", "note_th": "EN60947-5-1; ไม่มีในรุ่น fork lever, cat whisker และ plastic rod", "image": "" },
+    { "icon": "list", "title_en": "Wide contact lineup", "title_th": "หน้าสัมผัสหลายแบบ", "body_en": "1NC/1NO, 2NC, 2NC/1NO, 3NC and MBB contact forms", "body_th": "มีแบบ 1NC/1NO, 2NC, 2NC/1NO, 3NC และ MBB", "note_en": "Snap-action or slow-action, depending on model", "note_th": "snap-action หรือ slow-action ขึ้นกับรุ่น", "image": "" },
+    { "icon": "plug-connected", "title_en": "M12 connector", "title_th": "ขั้วต่อ M12", "body_en": "Saves wiring work and simplifies switch replacement", "body_th": "ลดงานเดินสายและเปลี่ยนสวิตช์ได้ง่าย", "note_en": "Two-contact models only", "note_th": "เฉพาะรุ่นหน้าสัมผัส 2 ชุด", "image": "" },
+    { "icon": "rotate-clockwise", "title_en": "Rotating head", "title_th": "หมุนหัวได้", "body_en": "Head can face any of four directions", "body_th": "หันหัวสวิตช์ได้ 4 ทิศทาง", "note_en": "Roller plunger models: two directions at 90°", "note_th": "รุ่น roller plunger หันได้ 2 ทิศทางที่ 90°", "image": "" },
+    { "icon": "droplet", "title_en": "Sealed housing", "title_th": "ตัวเครื่องกันน้ำ", "body_en": "IP67 switch box resists dust and water", "body_th": "กล่องสวิตช์ IP67 กันฝุ่นและน้ำ", "note_en": "EN60947-5-1; protect the head from foreign material", "note_th": "EN60947-5-1; ระวังสิ่งแปลกปลอมเข้าทางหัวสวิตช์", "image": "" },
+    { "icon": "lock", "title_en": "Form-lock lever", "title_th": "ก้าน form lock", "body_en": "Grooved lever and shaft stop the lever slipping", "body_th": "ร่องบนก้านและเพลากันก้านลื่นหลุดตำแหน่ง", "note_en": "", "note_th": "", "image": "" },
+    { "icon": "elevator", "title_en": "Lift safety contacts", "title_th": "หน้าสัมผัสสำหรับลิฟต์", "body_en": "Meets EN 115-1, EN 81-20 and EN 81-50 requirements", "body_th": "เป็นไปตามข้อกำหนด EN 115-1, EN 81-20 และ EN 81-50", "note_en": "Slow-action models only", "note_th": "เฉพาะรุ่น slow-action", "image": "" },
+    { "icon": "certificate", "title_en": "Global certifications", "title_th": "การรับรองสากล", "body_en": "Certified to UL, CSA, TÜV and CCC", "body_th": "ได้รับการรับรอง UL, CSA, TÜV และ CCC", "note_en": "Ask Omron for certified models", "note_th": "สอบถาม Omron สำหรับรุ่นที่ได้รับการรับรอง", "image": "" }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "General",
+      "title_th": "ทั่วไป",
+      "rows": [
+        { "label_en": "Contact forms", "label_th": "รูปแบบหน้าสัมผัส", "value": "1NC/1NO, 2NC (snap-action or slow-action); 2NC/1NO, 3NC, 1NC/1NO MBB, 2NC/1NO MBB (slow-action)" },
+        { "label_en": "Conduit", "label_th": "ช่องร้อยสาย", "value": "1-conduit: Pg13.5, G1/2, M20, M12 connector; 2-conduit: G1/2, M20" },
+        { "label_en": "Degree of protection", "label_th": "ระดับการป้องกัน", "value": "IP67 (EN60947-5-1)" },
+        { "label_en": "Conventional free air thermal current (Ith)", "label_th": "กระแส Ith", "value": "10 A (EN60947-5-1)" },
+        { "label_en": "Ambient operating temperature", "label_th": "อุณหภูมิใช้งาน", "value": "−30–70°C (with no icing)" }
+      ]
+    },
+    {
+      "title_en": "Safety",
+      "title_th": "ความปลอดภัย",
+      "rows": [
+        { "label_en": "Direct opening", "label_th": "Direct opening", "value": "EN60947-5-1 certified direct opening (except fork lever lock, cat whisker and plastic rod models)" },
+        { "label_en": "Certified standards", "label_th": "มาตรฐานที่ได้รับการรับรอง", "value": "TÜV SÜD EN60947-5-1, UL508, CSA C22.2 No.14, CQC (CCC) GB/T14048.5" }
+      ]
+    }
+  ],
+  "applications_en": "Safety door and guard position detection\nMachine moving-part position detection\nElevators and escalators",
+  "applications_th": "ตรวจจับตำแหน่งประตูและ guard นิรภัย\nตรวจจับตำแหน่งชิ้นส่วนเคลื่อนที่ของเครื่องจักร\nลิฟต์และบันไดเลื่อน",
+  "application_items": [
+    { "image": "", "title_en": "Safety door and guard position detection", "title_th": "ตรวจจับตำแหน่งประตูและ guard นิรภัย" },
+    { "image": "", "title_en": "Machine moving-part position detection", "title_th": "ตรวจจับตำแหน่งชิ้นส่วนเคลื่อนที่ของเครื่องจักร" },
+    { "image": "", "title_en": "Elevators and escalators", "title_th": "ลิฟต์และบันไดเลื่อน" }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/d4n_safety_limit_switch_datasheet_en.pdf",
+  "model_prefixes": "D4N-",
+  "sources": [
+    { "label": "D4N Safety Limit Switch datasheet (CSM_D4N_DS_E_10_10), p.1-19", "url": "https://files.omron.eu/downloads/latest/datasheet/en/d4n_safety_limit_switch_datasheet_en.pdf" }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      { "label_en": "Contact code legend", "label_th": "ความหมายรหัสหน้าสัมผัส", "value": "1: 1NC/1NO snap-action, 2: 2NC snap-action, A: 1NC/1NO slow-action, B: 2NC slow-action, C: 2NC/1NO slow-action, D: 3NC slow-action, E: 1NC/1NO MBB slow-action, F: 2NC/1NO MBB slow-action" },
+      { "label_en": "Conduit codes", "label_th": "รหัสช่องร้อยสาย", "value": "1-conduit: 1 Pg13.5, 2 G1/2, 4 M20, 9 M12 connector; 2-conduit: 6 G1/2, 8 M20" },
+      { "label_en": "M12 connector", "label_th": "ขั้วต่อ M12", "value": "Not available for switches with three contacts" },
+      { "label_en": "Model number", "label_th": "รหัสรุ่น", "value": "D4N-[conduit][contact form][actuator], e.g. D4N-2120; not all combinations are available" },
+      { "label_en": "Degree of protection", "label_th": "ระดับการป้องกัน", "value": "IP67 (EN60947-5-1)" },
+      { "label_en": "Electrical durability", "label_th": "อายุทางไฟฟ้า", "value": "500,000 operations min. (3 A resistive load at 250 VAC); 300,000 operations min. (10 A resistive load at 250 VAC)" },
+      { "label_en": "Operating speed", "label_th": "ความเร็วกระตุ้น", "value": "1–500 mm/s (D4N-1120)" },
+      { "label_en": "Operating frequency", "label_th": "ความถี่การทำงาน", "value": "30 operations/minute max." },
+      { "label_en": "Contact resistance", "label_th": "ความต้านทานหน้าสัมผัส", "value": "25 mΩ max." },
+      { "label_en": "Minimum applicable load", "label_th": "โหลดต่ำสุด", "value": "1 mA resistive load at 5 VDC (N-level reference value)" },
+      { "label_en": "Utilization category", "label_th": "Utilization category", "value": "AC-15: 3 A at 240 V; DC-13: 0.27 A at 250 V (TÜV EN60947-5-1, CCC)" },
+      { "label_en": "UL/CSA rating", "label_th": "พิกัด UL/CSA", "value": "A300, Q300" },
+      { "label_en": "Short-circuit protection", "label_th": "การป้องกันลัดวงจร", "value": "10 A fuse type gI or gG (IEC60269), not built in" },
+      { "label_en": "Conditional short-circuit current", "label_th": "กระแสลัดวงจรแบบมีเงื่อนไข", "value": "100 A (EN60947-5-1)" },
+      { "label_en": "Conventional free air thermal current (Ith)", "label_th": "กระแส Ith", "value": "10 A (EN60947-5-1)" },
+      { "label_en": "Rated insulation voltage (Ui)", "label_th": "แรงดันฉนวนพิกัด (Ui)", "value": "300 V" },
+      { "label_en": "Rated frequency", "label_th": "ความถี่พิกัด", "value": "50/60 Hz" },
+      { "label_en": "Protection against electric shock", "label_th": "การป้องกันไฟดูด", "value": "Class II (double insulation)" },
+      { "label_en": "Pollution degree", "label_th": "Pollution degree", "value": "3 (EN60947-5-1)" },
+      { "label_en": "Impulse withstand voltage (EN60947-5-1)", "label_th": "แรงดันอิมพัลส์ที่ทนได้ (EN60947-5-1)", "value": "2.5 kV same polarity, 4 kV different polarity, 6 kV terminal to non-current-carrying metal parts" },
+      { "label_en": "Insulation resistance", "label_th": "ความต้านทานฉนวน", "value": "100 MΩ min." },
+      { "label_en": "Contact gap", "label_th": "ระยะห่างหน้าสัมผัส", "value": "Snap-action: 2 × 0.5 mm min.; slow-action: 2 × 2 mm min." },
+      { "label_en": "Vibration resistance", "label_th": "ทนการสั่นสะเทือน", "value": "Malfunction: 10–55 Hz, 0.75 mm single amplitude" },
+      { "label_en": "Shock resistance", "label_th": "ทนแรงกระแทก", "value": "Destruction 1,000 m/s² min., malfunction 300 m/s² min." },
+      { "label_en": "Ambient operating temperature", "label_th": "อุณหภูมิใช้งาน", "value": "−30–70°C (with no icing)" },
+      { "label_en": "Ambient operating humidity", "label_th": "ความชื้นขณะใช้งาน", "value": "95% max." },
+      { "label_en": "Weight", "label_th": "น้ำหนัก", "value": "Approx. 82 g (D4N-1120), approx. 99 g (D4N-6120)" },
+      { "label_en": "Head direction", "label_th": "ทิศทางหัวสวิตช์", "value": "Any of four directions (roller plunger: two directions at 90°)" },
+      { "label_en": "Standards", "label_th": "มาตรฐาน", "value": "EN50047, EN60204-1, EN ISO 14119, GS-ET-15; safety contacts to EN 115-1, EN 81-20, EN 81-50 (slow-action models only)" },
+      { "label_en": "Certification", "label_th": "การรับรอง", "value": "TÜV SÜD EN60947-5-1 (certified direct opening), UL508, CSA C22.2 No.14 (E76675), CQC (CCC) GB/T14048.5" }
+    ],
+    "columns": [
+      { "key": "actuator", "label_en": "Actuator", "label_th": "ตัวกระตุ้น", "unit": "", "tab": "", "short_label_en": "", "short_label_th": "", "align": "left" },
+      { "key": "lever", "label_en": "Lever", "label_th": "ก้าน", "unit": "", "tab": "", "short_label_en": "", "short_label_th": "", "align": "left" },
+      { "key": "roller", "label_en": "Roller", "label_th": "ลูกล้อ", "unit": "", "tab": "", "short_label_en": "", "short_label_th": "", "align": "left" },
+      { "key": "direct_opening", "label_en": "Direct opening", "label_th": "Direct opening", "unit": "", "tab": "", "short_label_en": "", "short_label_th": "", "align": "left" },
+      { "key": "conduit_1", "label_en": "1-conduit types", "label_th": "แบบ 1 ช่องร้อยสาย", "unit": "", "tab": "", "short_label_en": "", "short_label_th": "", "align": "left" },
+      { "key": "conduit_2", "label_en": "2-conduit types", "label_th": "แบบ 2 ช่องร้อยสาย", "unit": "", "tab": "", "short_label_en": "", "short_label_th": "", "align": "left" },
+      { "key": "contacts", "label_en": "Available contact codes", "label_th": "รหัสหน้าสัมผัสที่มี", "unit": "", "tab": "", "short_label_en": "", "short_label_th": "", "align": "left" },
+      { "key": "mech_durability", "label_en": "Mechanical durability", "label_th": "อายุทางกล", "unit": "operations", "tab": "", "short_label_en": "Mech. durability (operations)", "short_label_th": "อายุทางกล (ครั้ง)", "align": "right" }
+    ],
+    "models": [
+      { "model_code": "D4N-□□20", "specs": { "actuator": "Roller lever", "lever": "Resin", "roller": "Resin", "direct_opening": "Yes", "conduit_1": "Pg13.5, G1/2, M20, M12", "conduit_2": "G1/2, M20", "contacts": "1, 2, A–F", "mech_durability": "15,000,000" } },
+      { "model_code": "D4N-□□22", "specs": { "actuator": "Roller lever", "lever": "Metal", "roller": "Resin", "direct_opening": "Yes", "conduit_1": "Pg13.5, G1/2, M20, M12", "conduit_2": "G1/2, M20", "contacts": "1, 2, A–D, F", "mech_durability": "15,000,000" } },
+      { "model_code": "D4N-□□25", "specs": { "actuator": "Roller lever", "lever": "Metal", "roller": "Metal", "direct_opening": "Yes", "conduit_1": "Pg13.5, G1/2, M20, M12", "conduit_2": "None", "contacts": "1, 2, A–F", "mech_durability": "15,000,000" } },
+      { "model_code": "D4N-□□26", "specs": { "actuator": "Roller lever", "lever": "Metal", "roller": "Bearing", "direct_opening": "Yes", "conduit_1": "Pg13.5, G1/2, M20, M12", "conduit_2": "None", "contacts": "1, 2, A–D, F", "mech_durability": "15,000,000" } },
+      { "model_code": "D4N-□□2G", "specs": { "actuator": "Adjustable roller lever, form lock", "lever": "Metal", "roller": "Resin", "direct_opening": "Yes", "conduit_1": "Pg13.5, G1/2, M20, M12", "conduit_2": "G1/2, M20", "contacts": "1, 2, A–F", "mech_durability": "15,000,000" } },
+      { "model_code": "D4N-□□2H", "specs": { "actuator": "Adjustable roller lever, form lock", "lever": "Metal", "roller": "Rubber", "direct_opening": "Yes", "conduit_1": "Pg13.5, G1/2, M20, M12", "conduit_2": "G1/2, M20", "contacts": "1, 2, A–D", "mech_durability": "15,000,000" } },
+      { "model_code": "D4N-□□31", "specs": { "actuator": "Plunger", "lever": "–", "roller": "–", "direct_opening": "Yes", "conduit_1": "Pg13.5, G1/2, M20, M12", "conduit_2": "G1/2, M20", "contacts": "1, 2, A–F", "mech_durability": "15,000,000" } },
+      { "model_code": "D4N-□□32", "specs": { "actuator": "Roller plunger", "lever": "–", "roller": "–", "direct_opening": "Yes", "conduit_1": "Pg13.5, G1/2, M20, M12", "conduit_2": "G1/2, M20", "contacts": "1, 2, A–F", "mech_durability": "15,000,000" } },
+      { "model_code": "D4N-□□62", "specs": { "actuator": "One-way roller arm lever, horizontal", "lever": "–", "roller": "–", "direct_opening": "Yes", "conduit_1": "Pg13.5, G1/2, M20, M12", "conduit_2": "G1/2, M20", "contacts": "1, 2, A–F", "mech_durability": "15,000,000" } },
+      { "model_code": "D4N-□□72", "specs": { "actuator": "One-way roller arm lever, vertical", "lever": "–", "roller": "–", "direct_opening": "Yes", "conduit_1": "Pg13.5, G1/2, M20, M12", "conduit_2": "G1/2, M20", "contacts": "1, 2, A–E", "mech_durability": "15,000,000" } },
+      { "model_code": "D4N-□□80", "specs": { "actuator": "Cat whisker", "lever": "–", "roller": "–", "direct_opening": "No", "conduit_1": "G1/2, M20", "conduit_2": "None", "contacts": "1, 2, B, D", "mech_durability": "15,000,000" } },
+      { "model_code": "D4N-□□87", "specs": { "actuator": "Plastic rod", "lever": "–", "roller": "–", "direct_opening": "No", "conduit_1": "G1/2, M20", "conduit_2": "None", "contacts": "1, 2, B, D", "mech_durability": "15,000,000" } },
+      { "model_code": "D4N-□□RE", "specs": { "actuator": "Fork lever lock, right operation", "lever": "–", "roller": "–", "direct_opening": "No", "conduit_1": "G1/2, M20", "conduit_2": "None", "contacts": "A–C, E, F", "mech_durability": "10,000,000" } },
+      { "model_code": "D4N-□□LE", "specs": { "actuator": "Fork lever lock, left operation", "lever": "–", "roller": "–", "direct_opening": "No", "conduit_1": "G1/2, M20", "conduit_2": "None", "contacts": "A–D, F", "mech_durability": "10,000,000" } }
+    ],
+    "accessories": []
+  },
+  "_report": {
+    "status": "partial: full datasheet read; comparison rows grouped by actuator (not per orderable model); per-actuator operating characteristics not included",
+    "comparison_sources": [
+      { "label": "D4N Safety Limit Switch datasheet (CSM_D4N_DS_E_10_10), p.1 (features, model legend), p.2-4 (list of models), p.5 (standards, ratings), p.6 (characteristics), p.7 (structure, conduit table), p.8 (contact forms), p.17-19 (precautions, connectors)", "url": "https://files.omron.eu/downloads/latest/datasheet/en/d4n_safety_limit_switch_datasheet_en.pdf" }
+    ],
+    "inferred": [
+      { "field": "tagline / description", "text": "Whole text", "why": "Summarized from datasheet CSM_D4N_DS_E_10_10 p.1, p.5-8." },
+      { "field": "highlights", "text": "All titles and bodies", "why": "Condensed from feature bullets p.1 and structure page p.7." },
+      { "field": "applications_en / applications_th / application_items", "text": "Whole list", "why": "Datasheet has no application section; derived from product type (safety limit switch) and EN 115-1 / EN 81 lift standards on p.1." },
+      { "field": "comparison.models", "text": "Rows are actuator groups D4N-□□XX, not orderable models", "why": "Catalog lists ~350 model codes (conduit × contact form × actuator); grouped by actuator per SPECS.md rule 12." },
+      { "field": "comparison.models conduit_1 / conduit_2 / contacts", "text": "Availability per actuator", "why": "Derived by collecting all model codes in the List of Models tables p.2-4 (pdftotext layout is scrambled, codes themselves are reliable)." },
+      { "field": "comparison.models lever / roller", "text": "'–' for plunger, roller plunger, one-way roller arm, cat whisker, plastic rod, fork lever", "why": "Model legend p.1 gives lever/roller material only for roller lever types 20/22/25/26/2G/2H." },
+      { "field": "comparison.common Characteristics values", "text": "Contact resistance 25 mΩ, impulse 2.5/4/6 kV, etc.", "why": "Characteristics table p.6 extracted with labels and values in separate columns; values matched to labels by order. 'Ω' symbol lost in extraction (shown as '25 m max.')." }
+    ],
+    "review": [
+      { "field": "model_prefixes", "text": "D4N- also matches pull-reset D4N-□R models (D4N-□□□□R)", "why": "D4N-□R is a separate datasheet (separate series). Prefix D4N- will catch them unless a more specific series is created; D4NS-/D4NL-/D4NH- are not caught.", "source": "files.omron.eu d4n-_r_pull-reset_safety_limit_switch_datasheet_en.pdf (not used)" },
+      { "field": "comparison.models", "text": "Per-actuator operating characteristics (OF, RF, PT, OT, MD, DOT, DOF) not included", "why": "Dimensions/operating characteristics tables p.9-16 extract with columns interleaved; values could not be assigned to models with confidence.", "source": "Datasheet CSM_D4N_DS_E_10_10 p.9-16" },
+      { "field": "comparison.models direct_opening", "text": "Fork lever lock, cat whisker and plastic rod = No", "why": "Datasheet p.4 note: 'Mechanically speaking, these models are general-purpose switches with no direct opening mechanism.'", "source": "Datasheet CSM_D4N_DS_E_10_10 p.4" },
+      { "field": "description / highlights", "text": "Older catalog C68I-E-02 mentions gold-clad contacts and EN81-1/EN81-2; current CSM_D4N_DS_E_10_10 does not", "why": "Used current datasheet values only (EN 115-1, EN 81-20, EN 81-50).", "source": "assets.omron.com D4N_Datasheet_en_201508__C68I-E-02 p.1 vs files.omron.eu CSM_D4N_DS_E_10_10 p.1" },
+      { "field": "discontinued status", "text": "No D4N model marked discontinued", "why": "Datasheet CSM_D4N_DS_E_10_10 has no discontinuation note.", "source": "Datasheet CSM_D4N_DS_E_10_10" }
+    ],
+    "needs_manual_download": [
+      { "label": "D4N datasheet CSM_D4N_DS_E_10_8 (fa.omron.co.jp, 403) — newer EU version used instead", "url": "https://www.fa.omron.co.jp/data_pdf/cat/d4n_ds_e_10_8_csm1248.pdf" }
+    ]
+  }
+}

@@ -1,4 +1,4 @@
--- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92 exported 2026-12-23T03:28:27.365Z
+-- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94 exported 2026-12-23T03:39:13.060Z
 
 BEGIN;
 
@@ -566,6 +566,24 @@ High-pressure wash-down applications (IP69K model)', 'ป้องกันจ�
 งานที่ล้างด้วยน้ำแรงดันสูง (รุ่น IP69K)', 'https://assets.omron.com/m/14f3c5635b2c7832/original/F3SG-SR-PG-Series-Datasheet.pdf', false, NULL, 'F3SG-', '[{"url":"https://assets.omron.com/m/14f3c5635b2c7832/original/F3SG-SR-PG-Series-Datasheet.pdf","label":"F3SG-SR/PG Safety Light Curtain/Safety Multi-Light Beam datasheet (Cat. No. F1055I-E3-07A), p.1-108"},{"url":"https://files.omron.eu/downloads/latest/discontinuation_notice/en/20260708_f3sg-ra_re_safety_light_curtains_discontinuation_notice_en.pdf","label":"F3SG-RA/RE Safety Light Curtains discontinuation notice (July 8, 2026)"}]'::jsonb, '[{"image":"","title_en":"Point-of-operation guarding (finger and hand protection)","title_th":"ป้องกันจุดทำงานของเครื่องจักร (ป้องกันนิ้วและมือ)"},{"image":"","title_en":"Access and area guarding (arm/leg and body protection)","title_th":"ป้องกันการเข้าพื้นที่อันตราย (ป้องกันแขน/ขาและลำตัว)"},{"image":"","title_en":"Perimeter access guarding with multi-light beams","title_th":"ป้องกันการเข้าพื้นที่รอบเครื่องจักรด้วย multi-light beam"},{"image":"","title_en":"High-pressure wash-down applications (IP69K model)","title_th":"งานที่ล้างด้วยน้ำแรงดันสูง (รุ่น IP69K)"}]'::jsonb)
 ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
 
+INSERT INTO series (id, brand_id, category_id, name, slug, tagline, description, image_url, is_new, sort_order, is_active, updated_at, tagline_th, description_th, key_specs, highlights, spec_groups, applications_en, applications_th, catalog_url, is_legacy, replaced_by_id, model_prefixes, sources, application_items)
+VALUES (93, 1, 920, 'D4NS Series', 'd4ns-series', 'Omron key-operated safety-door switch with 2- and 3-contact models, M12-connector options and IP67 sealing.', 'The D4NS is a key-operated (tongue) safety-door switch that conforms to ISO 14119 and EN 50047. The line-up covers 1NC/1NO, 2NC, 2NC/1NO and 3NC slow-action contacts, plus 1NC/1NO and 2NC/1NO MBB (make-before-break) contacts, with NC contacts certified for direct opening to EN 60947-5-1. Switches are available with 1 conduit (Pg13.5, G1/2 or M20), 2 conduits (G1/2 or M20) or an M12 connector, which saves wiring labor and simplifies replacement. A high pull-force type (-SJ) with 80 N min. direct opening force is also offered. Standardized gold-clad contacts handle both standard loads and micro-loads, the head can be mounted in four directions, and the switch casing is rated IP67. Operation keys D4DS-K1/K2/K3/K5 for horizontal, vertical and adjustable mounting are sold separately, and D4NS-SK01/SK30 slide keys are available for aluminium-frame and large doors.', NULL, false, 0, true, '2026-12-23T03:39:07.545Z', 'Safety-door switch แบบใช้กุญแจ (operation key) ของ Omron มีรุ่น 2 และ 3 หน้าสัมผัส รุ่นขั้วต่อ M12 และกันน้ำกันฝุ่น IP67', 'D4NS คือ safety-door switch แบบใช้ operation key ตามมาตรฐาน ISO 14119 และ EN 50047 มีหน้าสัมผัสแบบ slow-action ให้เลือก 1NC/1NO, 2NC, 2NC/1NO และ 3NC รวมถึงหน้าสัมผัสแบบ MBB (make-before-break) 1NC/1NO และ 2NC/1NO โดยหน้าสัมผัส NC ได้รับการรับรอง direct opening ตาม EN 60947-5-1 มีรุ่น 1 conduit (Pg13.5, G1/2 หรือ M20), 2 conduit (G1/2 หรือ M20) และรุ่นขั้วต่อ M12 ที่ช่วยลดงานเดินสายและเปลี่ยนตัวได้ง่าย มีรุ่น high pull-force (-SJ) ที่มีแรง direct opening 80 N ขึ้นไป หน้าสัมผัสชุบทองใช้ได้ทั้งโหลดมาตรฐานและโหลดขนาดเล็ก (micro-load) หัวสวิตช์ติดตั้งได้ 4 ทิศทาง ตัวเรือนกันน้ำกันฝุ่นระดับ IP67 ส่วน operation key รุ่น D4DS-K1/K2/K3/K5 สำหรับติดตั้งแนวนอน แนวตั้ง และแบบปรับได้ จำหน่ายแยก และมี slide key รุ่น D4NS-SK01/SK30 สำหรับประตูโครงอะลูมิเนียมและประตูขนาดใหญ่', '[{"value":"IP67","note_en":"EN 60947-5-1, switch casing","note_th":"EN 60947-5-1 ตัวเรือนสวิตช์","label_en":"Degree of protection","label_th":"ระดับการป้องกัน"},{"value":"Up to 3","note_en":"2NC/1NO or 3NC models","note_th":"รุ่น 2NC/1NO หรือ 3NC","label_en":"Built-in contacts","label_th":"จำนวนหน้าสัมผัส"},{"value":"1,000,000","note_en":"Operations min., standard type","note_th":"ครั้งขึ้นไป รุ่น standard","label_en":"Mechanical durability","label_th":"อายุทางกล"},{"value":"−30–70°C","note_en":"With no icing","note_th":"ไม่มีน้ำแข็งเกาะ","label_en":"Operating temperature","label_th":"อุณหภูมิใช้งาน"}]'::jsonb, '[{"icon":"list-check","image":"","body_en":"1NC/1NO, 2NC, 2NC/1NO, 3NC and MBB contacts","body_th":"มี 1NC/1NO, 2NC, 2NC/1NO, 3NC และแบบ MBB","note_en":"","note_th":"","title_en":"Multi-contact line-up","title_th":"หน้าสัมผัสหลายแบบ"},{"icon":"plug-connected","image":"","body_en":"Saves wiring labor and simplifies switch replacement","body_th":"ลดงานเดินสายและเปลี่ยนสวิตช์ได้ง่าย","note_en":"D4NS-9□F models","note_th":"รุ่น D4NS-9□F","title_en":"M12 connector","title_th":"ขั้วต่อ M12"},{"icon":"sparkles","image":"","body_en":"Handles both standard loads and micro-loads","body_th":"ใช้ได้ทั้งโหลดมาตรฐานและ micro-load","note_en":"","note_th":"","title_en":"Gold-clad contacts","title_th":"หน้าสัมผัสชุบทอง"},{"icon":"rotate-clockwise","image":"","body_en":"Head mounts in four directions","body_th":"ติดตั้งหัวสวิตช์ได้ 4 ทิศทาง","note_en":"","note_th":"","title_en":"Rotatable head","title_th":"หัวหมุนได้"},{"icon":"droplet","image":"","body_en":"IP67 switch casing to EN 60947-5-1","body_th":"ตัวเรือน IP67 ตาม EN 60947-5-1","note_en":"Keep foreign matter out of the key hole","note_th":"ห้ามมีสิ่งแปลกปลอมเข้ารูกุญแจ","title_en":"Sealed housing","title_th":"ตัวเรือนกันน้ำ"},{"icon":"certificate","image":"","body_en":"Certified NC contacts, conforms to ISO 14119","body_th":"หน้าสัมผัส NC ผ่านการรับรอง ตาม ISO 14119","note_en":"EN 60947-5-1 certified direct opening","note_th":"รับรอง direct opening ตาม EN 60947-5-1","title_en":"Direct opening","title_th":"Direct opening"},{"icon":"hand-stop","image":"","body_en":"At least 80 N direct opening force","body_th":"แรง direct opening 80 N ขึ้นไป","note_en":"D4NS-□□F-SJ models","note_th":"รุ่น D4NS-□□F-SJ","title_en":"High pull-force type","title_th":"รุ่น high pull-force"}]'::jsonb, '[{"rows":[{"value":"1NC/1NO, 2NC, 2NC/1NO, 3NC (slow-action); 1NC/1NO, 2NC/1NO (slow-action MBB)","label_en":"Contact forms","label_th":"รูปแบบหน้าสัมผัส"},{"value":"Pg13.5, G1/2, M20 (1-conduit); G1/2, M20 (2-conduit); M12 connector","label_en":"Conduit opening","label_th":"ช่องร้อยสาย"},{"value":"IP67 (EN60947-5-1)","label_en":"Degree of protection","label_th":"ระดับการป้องกัน"},{"value":"−30–70°C (with no icing)","label_en":"Ambient operating temperature","label_th":"อุณหภูมิใช้งาน"}],"title_en":"General","title_th":"ทั่วไป"},{"rows":[{"value":"EN ISO 14119, EN50047, EN60204-1, GS-ET-15; EN60947-5-1 certified direct opening (TÜV SÜD)","label_en":"Standards","label_th":"มาตรฐาน"}],"title_en":"Safety","title_th":"ความปลอดภัย"}]'::jsonb, 'Machine guard door interlocking
+Sliding and hinged safety doors
+Aluminium-frame doors with D4NS-SK01
+Large safety doors with D4NS-SK30', 'อินเตอร์ล็อกประตู guard ของเครื่องจักร
+ประตูนิรภัยแบบบานเลื่อนและบานพับ
+ประตูโครงอะลูมิเนียมร่วมกับ D4NS-SK01
+ประตูนิรภัยขนาดใหญ่ร่วมกับ D4NS-SK30', 'https://assets.omron.com/m/7967720f50378da1/original/D4NS_D4NS-SK_Datasheet_en_201507_C23I-E-01_rev8-pdf.pdf', false, NULL, 'D4NS-', '[{"url":"https://assets.omron.com/m/7967720f50378da1/original/D4NS_D4NS-SK_Datasheet_en_201507_C23I-E-01_rev8-pdf.pdf","label":"D4NS/D4NS-SK Safety-door Switch datasheet (Cat. No. C23I-E-02), p.1-17"}]'::jsonb, '[{"image":"","title_en":"Machine guard door interlocking","title_th":"อินเตอร์ล็อกประตู guard ของเครื่องจักร"},{"image":"","title_en":"Sliding and hinged safety doors","title_th":"ประตูนิรภัยแบบบานเลื่อนและบานพับ"},{"image":"","title_en":"Aluminium-frame doors with D4NS-SK01","title_th":"ประตูโครงอะลูมิเนียมร่วมกับ D4NS-SK01"},{"image":"","title_en":"Large safety doors with D4NS-SK30","title_th":"ประตูนิรภัยขนาดใหญ่ร่วมกับ D4NS-SK30"}]'::jsonb)
+ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
+
+INSERT INTO series (id, brand_id, category_id, name, slug, tagline, description, image_url, is_new, sort_order, is_active, updated_at, tagline_th, description_th, key_specs, highlights, spec_groups, applications_en, applications_th, catalog_url, is_legacy, replaced_by_id, model_prefixes, sources, application_items)
+VALUES (94, 1, 920, 'D4N Series', 'd4n-series', 'Omron safety limit switches with direct opening mechanism, 1NC/1NO to 3NC contacts and M12-connector models.', 'The D4N Series is a line-up of popular safety limit switches with a built-in switch that has a direct opening mechanism conforming to EN60947-5-1: the NC contacts are forcibly separated by the plunger even if contact welding occurs. Contact forms include 1NC/1NO and 2NC in snap-action or slow-action, and 2NC/1NO and 3NC in slow-action, plus slow-action make-before-break (MBB) 1NC/1NO and 2NC/1NO models. Actuators include roller levers with resin or metal levers and resin, metal or bearing rollers, form-lock adjustable roller levers, plungers, roller plungers and one-way roller arm levers; fork lever lock, cat whisker and plastic rod models are general-purpose switches without a direct opening mechanism. The housing is IP67 with 1-conduit (Pg13.5, G1/2, M20 or M12 connector) or 2-conduit (G1/2 or M20) types, and the head can be turned to any of four directions. The switches handle both standard loads and microloads, and slow-action models conform to the safety-contact requirements of EN 115-1, EN 81-20 and EN 81-50. Certified standards: UL, CSA, EN (TÜV) and CCC.', NULL, false, 0, true, '2026-12-23T03:39:07.545Z', 'Safety limit switch ของ Omron มี direct opening mechanism หน้าสัมผัสตั้งแต่ 1NC/1NO ถึง 3NC และมีรุ่นขั้วต่อ M12', 'D4N Series คือ safety limit switch รุ่นยอดนิยมของ Omron สวิตช์ภายในมี direct opening mechanism ตาม EN60947-5-1 คือ plunger จะดันให้หน้าสัมผัส NC แยกออกจากกันได้แม้หน้าสัมผัสจะเชื่อมติด มีหน้าสัมผัสแบบ 1NC/1NO และ 2NC ทั้งแบบ snap-action และ slow-action แบบ 2NC/1NO และ 3NC แบบ slow-action และแบบ make-before-break (MBB) 1NC/1NO และ 2NC/1NO แบบ slow-action ตัวกระตุ้นมีทั้ง roller lever แบบก้านเรซินหรือโลหะ ลูกล้อเรซิน โลหะ หรือ bearing, adjustable roller lever แบบ form lock, plunger, roller plunger และ one-way roller arm lever ส่วนรุ่น fork lever lock, cat whisker และ plastic rod เป็นสวิตช์ทั่วไปที่ไม่มี direct opening mechanism ตัวเครื่องมีระดับการป้องกัน IP67 มีแบบ 1 ช่องร้อยสาย (Pg13.5, G1/2, M20 หรือขั้วต่อ M12) และแบบ 2 ช่องร้อยสาย (G1/2 หรือ M20) หมุนหัวสวิตช์ได้ 4 ทิศทาง ใช้ได้ทั้งโหลดมาตรฐานและโหลดขนาดเล็ก (microload) รุ่น slow-action เป็นไปตามข้อกำหนดหน้าสัมผัส safety ของ EN 115-1, EN 81-20 และ EN 81-50 ได้รับการรับรอง UL, CSA, EN (TÜV) และ CCC', '[{"value":"IP67","note_en":"EN60947-5-1","note_th":"EN60947-5-1","label_en":"Protection","label_th":"ระดับการป้องกัน"},{"value":"10 A","note_en":"AC-15: 3 A at 240 VAC","note_th":"AC-15: 3 A ที่ 240 VAC","label_en":"Thermal current","label_th":"กระแส Ith"},{"value":"15,000,000","note_en":"Operations min.; fork lever 10,000,000","note_th":"ครั้งขึ้นไป; fork lever 10,000,000","label_en":"Mechanical durability","label_th":"อายุทางกล"},{"value":"−30–70°C","note_en":"With no icing","note_th":"ไม่เป็นน้ำแข็ง","label_en":"Operating temperature","label_th":"อุณหภูมิใช้งาน"}]'::jsonb, '[{"icon":"circuit-switch-open","image":"","body_en":"NC contacts are forced open even when welded","body_th":"บังคับหน้าสัมผัส NC ให้แยกแม้หน้าสัมผัสเชื่อมติด","note_en":"EN60947-5-1; not on fork lever, cat whisker or plastic rod models","note_th":"EN60947-5-1; ไม่มีในรุ่น fork lever, cat whisker และ plastic rod","title_en":"Direct opening","title_th":"Direct opening"},{"icon":"list","image":"","body_en":"1NC/1NO, 2NC, 2NC/1NO, 3NC and MBB contact forms","body_th":"มีแบบ 1NC/1NO, 2NC, 2NC/1NO, 3NC และ MBB","note_en":"Snap-action or slow-action, depending on model","note_th":"snap-action หรือ slow-action ขึ้นกับรุ่น","title_en":"Wide contact lineup","title_th":"หน้าสัมผัสหลายแบบ"},{"icon":"plug-connected","image":"","body_en":"Saves wiring work and simplifies switch replacement","body_th":"ลดงานเดินสายและเปลี่ยนสวิตช์ได้ง่าย","note_en":"Two-contact models only","note_th":"เฉพาะรุ่นหน้าสัมผัส 2 ชุด","title_en":"M12 connector","title_th":"ขั้วต่อ M12"},{"icon":"rotate-clockwise","image":"","body_en":"Head can face any of four directions","body_th":"หันหัวสวิตช์ได้ 4 ทิศทาง","note_en":"Roller plunger models: two directions at 90°","note_th":"รุ่น roller plunger หันได้ 2 ทิศทางที่ 90°","title_en":"Rotating head","title_th":"หมุนหัวได้"},{"icon":"droplet","image":"","body_en":"IP67 switch box resists dust and water","body_th":"กล่องสวิตช์ IP67 กันฝุ่นและน้ำ","note_en":"EN60947-5-1; protect the head from foreign material","note_th":"EN60947-5-1; ระวังสิ่งแปลกปลอมเข้าทางหัวสวิตช์","title_en":"Sealed housing","title_th":"ตัวเครื่องกันน้ำ"},{"icon":"lock","image":"","body_en":"Grooved lever and shaft stop the lever slipping","body_th":"ร่องบนก้านและเพลากันก้านลื่นหลุดตำแหน่ง","note_en":"","note_th":"","title_en":"Form-lock lever","title_th":"ก้าน form lock"},{"icon":"elevator","image":"","body_en":"Meets EN 115-1, EN 81-20 and EN 81-50 requirements","body_th":"เป็นไปตามข้อกำหนด EN 115-1, EN 81-20 และ EN 81-50","note_en":"Slow-action models only","note_th":"เฉพาะรุ่น slow-action","title_en":"Lift safety contacts","title_th":"หน้าสัมผัสสำหรับลิฟต์"},{"icon":"certificate","image":"","body_en":"Certified to UL, CSA, TÜV and CCC","body_th":"ได้รับการรับรอง UL, CSA, TÜV และ CCC","note_en":"Ask Omron for certified models","note_th":"สอบถาม Omron สำหรับรุ่นที่ได้รับการรับรอง","title_en":"Global certifications","title_th":"การรับรองสากล"}]'::jsonb, '[{"rows":[{"value":"1NC/1NO, 2NC (snap-action or slow-action); 2NC/1NO, 3NC, 1NC/1NO MBB, 2NC/1NO MBB (slow-action)","label_en":"Contact forms","label_th":"รูปแบบหน้าสัมผัส"},{"value":"1-conduit: Pg13.5, G1/2, M20, M12 connector; 2-conduit: G1/2, M20","label_en":"Conduit","label_th":"ช่องร้อยสาย"},{"value":"IP67 (EN60947-5-1)","label_en":"Degree of protection","label_th":"ระดับการป้องกัน"},{"value":"10 A (EN60947-5-1)","label_en":"Conventional free air thermal current (Ith)","label_th":"กระแส Ith"},{"value":"−30–70°C (with no icing)","label_en":"Ambient operating temperature","label_th":"อุณหภูมิใช้งาน"}],"title_en":"General","title_th":"ทั่วไป"},{"rows":[{"value":"EN60947-5-1 certified direct opening (except fork lever lock, cat whisker and plastic rod models)","label_en":"Direct opening","label_th":"Direct opening"},{"value":"TÜV SÜD EN60947-5-1, UL508, CSA C22.2 No.14, CQC (CCC) GB/T14048.5","label_en":"Certified standards","label_th":"มาตรฐานที่ได้รับการรับรอง"}],"title_en":"Safety","title_th":"ความปลอดภัย"}]'::jsonb, 'Safety door and guard position detection
+Machine moving-part position detection
+Elevators and escalators', 'ตรวจจับตำแหน่งประตูและ guard นิรภัย
+ตรวจจับตำแหน่งชิ้นส่วนเคลื่อนที่ของเครื่องจักร
+ลิฟต์และบันไดเลื่อน', 'https://files.omron.eu/downloads/latest/datasheet/en/d4n_safety_limit_switch_datasheet_en.pdf', false, NULL, 'D4N-', '[{"url":"https://files.omron.eu/downloads/latest/datasheet/en/d4n_safety_limit_switch_datasheet_en.pdf","label":"D4N Safety Limit Switch datasheet (CSM_D4N_DS_E_10_10), p.1-19"}]'::jsonb, '[{"image":"","title_en":"Safety door and guard position detection","title_th":"ตรวจจับตำแหน่งประตูและ guard นิรภัย"},{"image":"","title_en":"Machine moving-part position detection","title_th":"ตรวจจับตำแหน่งชิ้นส่วนเคลื่อนที่ของเครื่องจักร"},{"image":"","title_en":"Elevators and escalators","title_th":"ลิฟต์และบันไดเลื่อน"}]'::jsonb)
+ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
+
 SELECT setval(pg_get_serial_sequence('series', 'id'), GREATEST((SELECT max(id) FROM series), 1));
 
 UPDATE products SET series_id = 7 WHERE id IN (414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643) AND series_id IS NULL;
@@ -600,7 +618,7 @@ UPDATE products SET series_id = 84 WHERE id IN (1500, 1501, 1502, 1503, 1504, 15
 
 UPDATE products SET series_id = 86 WHERE id IN (1222, 1223, 1224, 1225, 1226) AND series_id IS NULL;
 
-DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92);
+DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94);
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (7, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '12 to 24 VDC ±10%, ripple (p-p) 10% max.', 0);
 
@@ -2348,7 +2366,123 @@ INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_orde
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Root cable extension', 'ความยาวสายเพิ่มสูงสุด', '100 m max. between power supply and sensor', 25);
 
-DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92);
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Operation keys', 'Operation key', 'Sold separately (D4DS-K1/K2/K3/K5)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Head mounting', 'การติดตั้งหัวสวิตช์', 'Four mounting directions possible (front-side mounting at shipping), plastic head', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Contacts', 'หน้าสัมผัส', 'Gold-clad, for standard loads or micro-loads', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Rated operating current/voltage (EN60947-5-1)', 'กระแส/แรงดันพิกัด (EN60947-5-1)', 'AC-15: 3 A at 240 V; DC-13: 0.27 A at 250 V', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'UL/CSA rating', 'พิกัด UL/CSA', 'A300, Q300', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Short-circuit protection', 'อุปกรณ์ป้องกันลัดวงจร', '10 A fuse type gI or gG (IEC60269), not built in', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Degree of protection', 'ระดับการป้องกัน', 'IP67 (EN60947-5-1)', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Electrical durability', 'อายุทางไฟฟ้า', 'Standard type: 500,000 operations min. (3 A resistive load at 250 VAC), 300,000 operations min. (10 A resistive load at 250 VAC); high pull-force type: 100,000 operations min. (10 A resistive load at 250 VAC)', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Operating speed', 'ความเร็วการทำงาน', '0.05–0.5 m/s', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Direct opening travel', 'ระยะ direct opening', '10 mm min.', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Pretravel / total travel', 'ระยะ pretravel / total travel', '6±3 mm / 28 mm', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Contact resistance', 'ความต้านทานหน้าสัมผัส', '25 mΩ max.', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Minimum applicable load', 'โหลดต่ำสุด', '1 mA resistive load at 5 VDC (N-level reference value)', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Rated insulation voltage (Ui)', 'แรงดันฉนวนพิกัด (Ui)', '300 V', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Rated frequency', 'ความถี่พิกัด', '50/60 Hz', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Protection against electric shock', 'การป้องกันไฟฟ้าดูด', 'Class II (double insulation)', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Pollution degree', 'ระดับมลภาวะ', '3 (EN60947-5-1)', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Impulse withstand voltage', 'แรงดันอิมพัลส์ที่ทนได้', '2.5 kV same polarity, 4 kV different polarity, 6 kV terminal to non-current-carrying metal parts', 17);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Insulation resistance', 'ความต้านทานฉนวน', '100 MΩ min.', 18);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Contact gap', 'ระยะห่างหน้าสัมผัส', '2 × 2 mm min.', 19);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Vibration resistance', 'ทนการสั่นสะเทือน', 'Malfunction: 10–55 Hz, 0.75 mm single amplitude', 20);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Shock resistance', 'ทนแรงกระแทก', 'Destruction 1,000 m/s² min., malfunction 300 m/s² min.', 21);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Conditional short-circuit current', 'กระแสลัดวงจรแบบมีเงื่อนไข', '100 A (EN60947-5-1)', 22);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Conventional free air thermal current (Ith)', 'กระแสความร้อน (Ith)', '10 A (EN60947-5-1)', 23);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Ambient operating temperature', 'อุณหภูมิใช้งาน', '−30–70°C (with no icing)', 24);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Ambient operating humidity', 'ความชื้นขณะใช้งาน', '95% max.', 25);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Standards', 'มาตรฐาน', 'EN ISO 14119, EN50047, EN60204-1, GS-ET-15; Machinery and Low Voltage Directives', 26);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (93, 'Certification', 'การรับรอง', 'TÜV SÜD EN60947-5-1 (certified direct opening), UL508 / CSA C22.2 No.14 (E76675), CQC GB14048.5, KOSHA (certain models)', 27);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Contact code legend', 'ความหมายรหัสหน้าสัมผัส', '1: 1NC/1NO snap-action, 2: 2NC snap-action, A: 1NC/1NO slow-action, B: 2NC slow-action, C: 2NC/1NO slow-action, D: 3NC slow-action, E: 1NC/1NO MBB slow-action, F: 2NC/1NO MBB slow-action', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Conduit codes', 'รหัสช่องร้อยสาย', '1-conduit: 1 Pg13.5, 2 G1/2, 4 M20, 9 M12 connector; 2-conduit: 6 G1/2, 8 M20', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'M12 connector', 'ขั้วต่อ M12', 'Not available for switches with three contacts', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Model number', 'รหัสรุ่น', 'D4N-[conduit][contact form][actuator], e.g. D4N-2120; not all combinations are available', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Degree of protection', 'ระดับการป้องกัน', 'IP67 (EN60947-5-1)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Electrical durability', 'อายุทางไฟฟ้า', '500,000 operations min. (3 A resistive load at 250 VAC); 300,000 operations min. (10 A resistive load at 250 VAC)', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Operating speed', 'ความเร็วกระตุ้น', '1–500 mm/s (D4N-1120)', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Operating frequency', 'ความถี่การทำงาน', '30 operations/minute max.', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Contact resistance', 'ความต้านทานหน้าสัมผัส', '25 mΩ max.', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Minimum applicable load', 'โหลดต่ำสุด', '1 mA resistive load at 5 VDC (N-level reference value)', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Utilization category', 'Utilization category', 'AC-15: 3 A at 240 V; DC-13: 0.27 A at 250 V (TÜV EN60947-5-1, CCC)', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'UL/CSA rating', 'พิกัด UL/CSA', 'A300, Q300', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Short-circuit protection', 'การป้องกันลัดวงจร', '10 A fuse type gI or gG (IEC60269), not built in', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Conditional short-circuit current', 'กระแสลัดวงจรแบบมีเงื่อนไข', '100 A (EN60947-5-1)', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Conventional free air thermal current (Ith)', 'กระแส Ith', '10 A (EN60947-5-1)', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Rated insulation voltage (Ui)', 'แรงดันฉนวนพิกัด (Ui)', '300 V', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Rated frequency', 'ความถี่พิกัด', '50/60 Hz', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Protection against electric shock', 'การป้องกันไฟดูด', 'Class II (double insulation)', 17);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Pollution degree', 'Pollution degree', '3 (EN60947-5-1)', 18);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Impulse withstand voltage (EN60947-5-1)', 'แรงดันอิมพัลส์ที่ทนได้ (EN60947-5-1)', '2.5 kV same polarity, 4 kV different polarity, 6 kV terminal to non-current-carrying metal parts', 19);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Insulation resistance', 'ความต้านทานฉนวน', '100 MΩ min.', 20);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Contact gap', 'ระยะห่างหน้าสัมผัส', 'Snap-action: 2 × 0.5 mm min.; slow-action: 2 × 2 mm min.', 21);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Vibration resistance', 'ทนการสั่นสะเทือน', 'Malfunction: 10–55 Hz, 0.75 mm single amplitude', 22);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Shock resistance', 'ทนแรงกระแทก', 'Destruction 1,000 m/s² min., malfunction 300 m/s² min.', 23);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Ambient operating temperature', 'อุณหภูมิใช้งาน', '−30–70°C (with no icing)', 24);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Ambient operating humidity', 'ความชื้นขณะใช้งาน', '95% max.', 25);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Weight', 'น้ำหนัก', 'Approx. 82 g (D4N-1120), approx. 99 g (D4N-6120)', 26);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Head direction', 'ทิศทางหัวสวิตช์', 'Any of four directions (roller plunger: two directions at 90°)', 27);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Standards', 'มาตรฐาน', 'EN50047, EN60204-1, EN ISO 14119, GS-ET-15; safety contacts to EN 115-1, EN 81-20, EN 81-50 (slow-action models only)', 28);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (94, 'Certification', 'การรับรอง', 'TÜV SÜD EN60947-5-1 (certified direct opening), UL508, CSA C22.2 No.14 (E76675), CQC (CCC) GB/T14048.5', 29);
+
+DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94);
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (7, 'method', 'Sensing method', 'วิธีตรวจจับ', '', '', 0, '', '', 'left');
 
@@ -3662,7 +3796,37 @@ INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, 
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (92, 'connection', 'Connection', 'การต่อสาย', '', 'General', 12, '', '', 'left');
 
-DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92);
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (93, 'conduits', 'Number of conduits', 'จำนวนช่องร้อยสาย', '', '', 0, 'Conduits', 'ช่องร้อยสาย', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (93, 'opening', 'Conduit opening / connector', 'ช่องร้อยสาย / ขั้วต่อ', '', '', 1, 'Conduit / connector', 'ช่องร้อยสาย/ขั้วต่อ', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (93, 'contact_form', 'Contact form', 'รูปแบบหน้าสัมผัส', '', '', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (93, 'contact_action', 'Contact action', 'การทำงานหน้าสัมผัส', '', '', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (93, 'switch_type', 'Switch type', 'ประเภทสวิตช์', '', '', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (93, 'direct_opening_force', 'Direct opening force', 'แรง direct opening', 'N', '', 5, '', 'แรง direct opening (N)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (93, 'mech_durability', 'Mechanical durability', 'อายุทางกล', 'operations', '', 6, 'Mech. durability (ops)', 'อายุทางกล (ครั้ง)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (94, 'actuator', 'Actuator', 'ตัวกระตุ้น', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (94, 'lever', 'Lever', 'ก้าน', '', '', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (94, 'roller', 'Roller', 'ลูกล้อ', '', '', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (94, 'direct_opening', 'Direct opening', 'Direct opening', '', '', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (94, 'conduit_1', '1-conduit types', 'แบบ 1 ช่องร้อยสาย', '', '', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (94, 'conduit_2', '2-conduit types', 'แบบ 2 ช่องร้อยสาย', '', '', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (94, 'contacts', 'Available contact codes', 'รหัสหน้าสัมผัสที่มี', '', '', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (94, 'mech_durability', 'Mechanical durability', 'อายุทางกล', 'operations', '', 7, 'Mech. durability (operations)', 'อายุทางกล (ครั้ง)', 'right');
+
+DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94);
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-T61', '{"light":"Infrared LED (870 nm)","method":"Through-beam","output":"NPN","current":"35","distance":"15,000","response":"1"}'::jsonb, 0, 'E3Z-T61');
 
@@ -6476,7 +6640,117 @@ INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model)
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4PGA1370-4C', '{"type":"Perimeter guarding passive mirror","beams":"4","height":"1,370","cascade":"Not available","housing":"Aluminum alloy","beam_gap":"400","response":"8","connection":"Dedicated connector, cable sold separately","protection":"IP65 / IP67","range_long":"0.5–5","resolution":"30","range_short":"–","interference":"Scan code: 2 sets; wired sync: 3 sets"}'::jsonb, 20, 'F3SG-4PGA-C');
 
-DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92);
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-1AF', '{"opening":"Pg13.5","conduits":"1","switch_type":"Standard","contact_form":"1NC/1NO","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-2AF', '{"opening":"G1/2","conduits":"1","switch_type":"Standard","contact_form":"1NC/1NO","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-4AF', '{"opening":"M20","conduits":"1","switch_type":"Standard","contact_form":"1NC/1NO","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-1BF', '{"opening":"Pg13.5","conduits":"1","switch_type":"Standard","contact_form":"2NC","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-2BF', '{"opening":"G1/2","conduits":"1","switch_type":"Standard","contact_form":"2NC","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-4BF', '{"opening":"M20","conduits":"1","switch_type":"Standard","contact_form":"2NC","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-1CF', '{"opening":"Pg13.5","conduits":"1","switch_type":"Standard","contact_form":"2NC/1NO","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-2CF', '{"opening":"G1/2","conduits":"1","switch_type":"Standard","contact_form":"2NC/1NO","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-4CF', '{"opening":"M20","conduits":"1","switch_type":"Standard","contact_form":"2NC/1NO","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-1DF', '{"opening":"Pg13.5","conduits":"1","switch_type":"Standard","contact_form":"3NC","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-2DF', '{"opening":"G1/2","conduits":"1","switch_type":"Standard","contact_form":"3NC","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-4DF', '{"opening":"M20","conduits":"1","switch_type":"Standard","contact_form":"3NC","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-1EF', '{"opening":"Pg13.5","conduits":"1","switch_type":"Standard","contact_form":"1NC/1NO","contact_action":"Slow-action MBB","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-2EF', '{"opening":"G1/2","conduits":"1","switch_type":"Standard","contact_form":"1NC/1NO","contact_action":"Slow-action MBB","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-4EF', '{"opening":"M20","conduits":"1","switch_type":"Standard","contact_form":"1NC/1NO","contact_action":"Slow-action MBB","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-1FF', '{"opening":"Pg13.5","conduits":"1","switch_type":"Standard","contact_form":"2NC/1NO","contact_action":"Slow-action MBB","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-2FF', '{"opening":"G1/2","conduits":"1","switch_type":"Standard","contact_form":"2NC/1NO","contact_action":"Slow-action MBB","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-4FF', '{"opening":"M20","conduits":"1","switch_type":"Standard","contact_form":"2NC/1NO","contact_action":"Slow-action MBB","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-6AF', '{"opening":"G1/2","conduits":"2","switch_type":"Standard","contact_form":"1NC/1NO","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-8AF', '{"opening":"M20","conduits":"2","switch_type":"Standard","contact_form":"1NC/1NO","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 19, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-6BF', '{"opening":"G1/2","conduits":"2","switch_type":"Standard","contact_form":"2NC","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 20, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-8BF', '{"opening":"M20","conduits":"2","switch_type":"Standard","contact_form":"2NC","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 21, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-6CF', '{"opening":"G1/2","conduits":"2","switch_type":"Standard","contact_form":"2NC/1NO","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 22, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-8CF', '{"opening":"M20","conduits":"2","switch_type":"Standard","contact_form":"2NC/1NO","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 23, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-6DF', '{"opening":"G1/2","conduits":"2","switch_type":"Standard","contact_form":"3NC","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 24, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-8DF', '{"opening":"M20","conduits":"2","switch_type":"Standard","contact_form":"3NC","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 25, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-6EF', '{"opening":"G1/2","conduits":"2","switch_type":"Standard","contact_form":"1NC/1NO","contact_action":"Slow-action MBB","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 26, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-8EF', '{"opening":"M20","conduits":"2","switch_type":"Standard","contact_form":"1NC/1NO","contact_action":"Slow-action MBB","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 27, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-6FF', '{"opening":"G1/2","conduits":"2","switch_type":"Standard","contact_form":"2NC/1NO","contact_action":"Slow-action MBB","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 28, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-8FF', '{"opening":"M20","conduits":"2","switch_type":"Standard","contact_form":"2NC/1NO","contact_action":"Slow-action MBB","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 29, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-9AF', '{"opening":"M12 connector","conduits":"1","switch_type":"Standard","contact_form":"1NC/1NO","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 30, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-9BF', '{"opening":"M12 connector","conduits":"1","switch_type":"Standard","contact_form":"2NC","contact_action":"Slow-action","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 31, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-9EF', '{"opening":"M12 connector","conduits":"1","switch_type":"Standard","contact_form":"1NC/1NO","contact_action":"Slow-action MBB","mech_durability":"1,000,000","direct_opening_force":"60"}'::jsonb, 32, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-2AF-SJ', '{"opening":"G1/2","conduits":"1","switch_type":"High pull-force","contact_form":"1NC/1NO","contact_action":"Slow-action","mech_durability":"100,000","direct_opening_force":"80"}'::jsonb, 33, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-4AF-SJ', '{"opening":"M20","conduits":"1","switch_type":"High pull-force","contact_form":"1NC/1NO","contact_action":"Slow-action","mech_durability":"100,000","direct_opening_force":"80"}'::jsonb, 34, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-2BF-SJ', '{"opening":"G1/2","conduits":"1","switch_type":"High pull-force","contact_form":"2NC","contact_action":"Slow-action","mech_durability":"100,000","direct_opening_force":"80"}'::jsonb, 35, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-4BF-SJ', '{"opening":"M20","conduits":"1","switch_type":"High pull-force","contact_form":"2NC","contact_action":"Slow-action","mech_durability":"100,000","direct_opening_force":"80"}'::jsonb, 36, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-2CF-SJ', '{"opening":"G1/2","conduits":"1","switch_type":"High pull-force","contact_form":"2NC/1NO","contact_action":"Slow-action","mech_durability":"100,000","direct_opening_force":"80"}'::jsonb, 37, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-4CF-SJ', '{"opening":"M20","conduits":"1","switch_type":"High pull-force","contact_form":"2NC/1NO","contact_action":"Slow-action","mech_durability":"100,000","direct_opening_force":"80"}'::jsonb, 38, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-2DF-SJ', '{"opening":"G1/2","conduits":"1","switch_type":"High pull-force","contact_form":"3NC","contact_action":"Slow-action","mech_durability":"100,000","direct_opening_force":"80"}'::jsonb, 39, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (93, 'D4NS-4DF-SJ', '{"opening":"M20","conduits":"1","switch_type":"High pull-force","contact_form":"3NC","contact_action":"Slow-action","mech_durability":"100,000","direct_opening_force":"80"}'::jsonb, 40, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (94, 'D4N-□□20', '{"lever":"Resin","roller":"Resin","actuator":"Roller lever","contacts":"1, 2, A–F","conduit_1":"Pg13.5, G1/2, M20, M12","conduit_2":"G1/2, M20","direct_opening":"Yes","mech_durability":"15,000,000"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (94, 'D4N-□□22', '{"lever":"Metal","roller":"Resin","actuator":"Roller lever","contacts":"1, 2, A–D, F","conduit_1":"Pg13.5, G1/2, M20, M12","conduit_2":"G1/2, M20","direct_opening":"Yes","mech_durability":"15,000,000"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (94, 'D4N-□□25', '{"lever":"Metal","roller":"Metal","actuator":"Roller lever","contacts":"1, 2, A–F","conduit_1":"Pg13.5, G1/2, M20, M12","conduit_2":"None","direct_opening":"Yes","mech_durability":"15,000,000"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (94, 'D4N-□□26', '{"lever":"Metal","roller":"Bearing","actuator":"Roller lever","contacts":"1, 2, A–D, F","conduit_1":"Pg13.5, G1/2, M20, M12","conduit_2":"None","direct_opening":"Yes","mech_durability":"15,000,000"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (94, 'D4N-□□2G', '{"lever":"Metal","roller":"Resin","actuator":"Adjustable roller lever, form lock","contacts":"1, 2, A–F","conduit_1":"Pg13.5, G1/2, M20, M12","conduit_2":"G1/2, M20","direct_opening":"Yes","mech_durability":"15,000,000"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (94, 'D4N-□□2H', '{"lever":"Metal","roller":"Rubber","actuator":"Adjustable roller lever, form lock","contacts":"1, 2, A–D","conduit_1":"Pg13.5, G1/2, M20, M12","conduit_2":"G1/2, M20","direct_opening":"Yes","mech_durability":"15,000,000"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (94, 'D4N-□□31', '{"lever":"–","roller":"–","actuator":"Plunger","contacts":"1, 2, A–F","conduit_1":"Pg13.5, G1/2, M20, M12","conduit_2":"G1/2, M20","direct_opening":"Yes","mech_durability":"15,000,000"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (94, 'D4N-□□32', '{"lever":"–","roller":"–","actuator":"Roller plunger","contacts":"1, 2, A–F","conduit_1":"Pg13.5, G1/2, M20, M12","conduit_2":"G1/2, M20","direct_opening":"Yes","mech_durability":"15,000,000"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (94, 'D4N-□□62', '{"lever":"–","roller":"–","actuator":"One-way roller arm lever, horizontal","contacts":"1, 2, A–F","conduit_1":"Pg13.5, G1/2, M20, M12","conduit_2":"G1/2, M20","direct_opening":"Yes","mech_durability":"15,000,000"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (94, 'D4N-□□72', '{"lever":"–","roller":"–","actuator":"One-way roller arm lever, vertical","contacts":"1, 2, A–E","conduit_1":"Pg13.5, G1/2, M20, M12","conduit_2":"G1/2, M20","direct_opening":"Yes","mech_durability":"15,000,000"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (94, 'D4N-□□80', '{"lever":"–","roller":"–","actuator":"Cat whisker","contacts":"1, 2, B, D","conduit_1":"G1/2, M20","conduit_2":"None","direct_opening":"No","mech_durability":"15,000,000"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (94, 'D4N-□□87', '{"lever":"–","roller":"–","actuator":"Plastic rod","contacts":"1, 2, B, D","conduit_1":"G1/2, M20","conduit_2":"None","direct_opening":"No","mech_durability":"15,000,000"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (94, 'D4N-□□RE', '{"lever":"–","roller":"–","actuator":"Fork lever lock, right operation","contacts":"A–C, E, F","conduit_1":"G1/2, M20","conduit_2":"None","direct_opening":"No","mech_durability":"10,000,000"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (94, 'D4N-□□LE', '{"lever":"–","roller":"–","actuator":"Fork lever lock, left operation","contacts":"A–D, F","conduit_1":"G1/2, M20","conduit_2":"None","direct_opening":"No","mech_durability":"10,000,000"}'::jsonb, 13, '');
+
+DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-S65A', 'Slit', 'สลิต', 'Slit 0.5 mm dia., set for emitter and receiver (through-beam)', 'สลิต 0.5 mm dia. ชุดสำหรับตัวส่งและตัวรับ (Through-beam)', 0);
 
@@ -8873,5 +9147,17 @@ INSERT INTO series_accessories (series_id, model_code, category_en, category_th,
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-ST□□□□', 'Floor mount column', 'เสาตั้งพื้น', 'Floor mount column, 990–2,270 mm', 'เสาตั้งพื้น ความสูง 990–2,270 mm', 24);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-SML□□□□', 'Mirror column', 'เสากระจก', 'Mirror column, 990–1,950 mm', 'เสากระจก ความสูง 990–1,950 mm', 25);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (93, 'D4DS-K1', 'Operation key', 'Operation key', 'Horizontal mounting', 'ติดตั้งแนวนอน', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (93, 'D4DS-K2', 'Operation key', 'Operation key', 'Vertical mounting', 'ติดตั้งแนวตั้ง', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (93, 'D4DS-K3', 'Operation key', 'Operation key', 'Adjustable mounting (horizontal)', 'ติดตั้งแบบปรับได้ (แนวนอน)', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (93, 'D4DS-K5', 'Operation key', 'Operation key', 'Adjustable mounting (horizontal/vertical)', 'ติดตั้งแบบปรับได้ (แนวนอน/แนวตั้ง)', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (93, 'D4NS-SK01', 'Slide key', 'Slide key', 'For D4NS 1-conduit type on 20 × 20 mm aluminium frame doors; with auxiliary mounting and receptacle brackets, approx. 422 g', 'สำหรับ D4NS แบบ 1 conduit บนประตูโครงอะลูมิเนียม 20 × 20 mm พร้อมขายึดเสริมและขารับ น้ำหนักประมาณ 422 g', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (93, 'D4NS-SK30', 'Slide key', 'Slide key', 'For D4NS 1-conduit type on large doors; with mounting tool, inner lever, protective and disable-prevention covers, approx. 2,800 g', 'สำหรับ D4NS แบบ 1 conduit บนประตูขนาดใหญ่ พร้อมอุปกรณ์ติดตั้ง inner lever ฝาครอบป้องกันและฝากันปลดระบบ น้ำหนักประมาณ 2,800 g', 5);
 
 COMMIT;

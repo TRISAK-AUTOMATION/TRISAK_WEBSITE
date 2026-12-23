@@ -1,0 +1,1032 @@
+{
+  "name": "D4NS Series",
+  "slug": "d4ns-series",
+  "tagline": "Omron key-operated safety-door switch with 2- and 3-contact models, M12-connector options and IP67 sealing.",
+  "tagline_th": "Safety-door switch แบบใช้กุญแจ (operation key) ของ Omron มีรุ่น 2 และ 3 หน้าสัมผัส รุ่นขั้วต่อ M12 และกันน้ำกันฝุ่น IP67",
+  "description": "The D4NS is a key-operated (tongue) safety-door switch that conforms to ISO 14119 and EN 50047. The line-up covers 1NC/1NO, 2NC, 2NC/1NO and 3NC slow-action contacts, plus 1NC/1NO and 2NC/1NO MBB (make-before-break) contacts, with NC contacts certified for direct opening to EN 60947-5-1. Switches are available with 1 conduit (Pg13.5, G1/2 or M20), 2 conduits (G1/2 or M20) or an M12 connector, which saves wiring labor and simplifies replacement. A high pull-force type (-SJ) with 80 N min. direct opening force is also offered. Standardized gold-clad contacts handle both standard loads and micro-loads, the head can be mounted in four directions, and the switch casing is rated IP67. Operation keys D4DS-K1/K2/K3/K5 for horizontal, vertical and adjustable mounting are sold separately, and D4NS-SK01/SK30 slide keys are available for aluminium-frame and large doors.",
+  "description_th": "D4NS คือ safety-door switch แบบใช้ operation key ตามมาตรฐาน ISO 14119 และ EN 50047 มีหน้าสัมผัสแบบ slow-action ให้เลือก 1NC/1NO, 2NC, 2NC/1NO และ 3NC รวมถึงหน้าสัมผัสแบบ MBB (make-before-break) 1NC/1NO และ 2NC/1NO โดยหน้าสัมผัส NC ได้รับการรับรอง direct opening ตาม EN 60947-5-1 มีรุ่น 1 conduit (Pg13.5, G1/2 หรือ M20), 2 conduit (G1/2 หรือ M20) และรุ่นขั้วต่อ M12 ที่ช่วยลดงานเดินสายและเปลี่ยนตัวได้ง่าย มีรุ่น high pull-force (-SJ) ที่มีแรง direct opening 80 N ขึ้นไป หน้าสัมผัสชุบทองใช้ได้ทั้งโหลดมาตรฐานและโหลดขนาดเล็ก (micro-load) หัวสวิตช์ติดตั้งได้ 4 ทิศทาง ตัวเรือนกันน้ำกันฝุ่นระดับ IP67 ส่วน operation key รุ่น D4DS-K1/K2/K3/K5 สำหรับติดตั้งแนวนอน แนวตั้ง และแบบปรับได้ จำหน่ายแยก และมี slide key รุ่น D4NS-SK01/SK30 สำหรับประตูโครงอะลูมิเนียมและประตูขนาดใหญ่",
+  "key_specs": [
+    {
+      "value": "IP67",
+      "label_en": "Degree of protection",
+      "label_th": "ระดับการป้องกัน",
+      "note_en": "EN 60947-5-1, switch casing",
+      "note_th": "EN 60947-5-1 ตัวเรือนสวิตช์"
+    },
+    {
+      "value": "Up to 3",
+      "label_en": "Built-in contacts",
+      "label_th": "จำนวนหน้าสัมผัส",
+      "note_en": "2NC/1NO or 3NC models",
+      "note_th": "รุ่น 2NC/1NO หรือ 3NC"
+    },
+    {
+      "value": "1,000,000",
+      "label_en": "Mechanical durability",
+      "label_th": "อายุทางกล",
+      "note_en": "Operations min., standard type",
+      "note_th": "ครั้งขึ้นไป รุ่น standard"
+    },
+    {
+      "value": "−30–70°C",
+      "label_en": "Operating temperature",
+      "label_th": "อุณหภูมิใช้งาน",
+      "note_en": "With no icing",
+      "note_th": "ไม่มีน้ำแข็งเกาะ"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "list-check",
+      "title_en": "Multi-contact line-up",
+      "title_th": "หน้าสัมผัสหลายแบบ",
+      "body_en": "1NC/1NO, 2NC, 2NC/1NO, 3NC and MBB contacts",
+      "body_th": "มี 1NC/1NO, 2NC, 2NC/1NO, 3NC และแบบ MBB",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "M12 connector",
+      "title_th": "ขั้วต่อ M12",
+      "body_en": "Saves wiring labor and simplifies switch replacement",
+      "body_th": "ลดงานเดินสายและเปลี่ยนสวิตช์ได้ง่าย",
+      "note_en": "D4NS-9□F models",
+      "note_th": "รุ่น D4NS-9□F",
+      "image": ""
+    },
+    {
+      "icon": "sparkles",
+      "title_en": "Gold-clad contacts",
+      "title_th": "หน้าสัมผัสชุบทอง",
+      "body_en": "Handles both standard loads and micro-loads",
+      "body_th": "ใช้ได้ทั้งโหลดมาตรฐานและ micro-load",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "rotate-clockwise",
+      "title_en": "Rotatable head",
+      "title_th": "หัวหมุนได้",
+      "body_en": "Head mounts in four directions",
+      "body_th": "ติดตั้งหัวสวิตช์ได้ 4 ทิศทาง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "droplet",
+      "title_en": "Sealed housing",
+      "title_th": "ตัวเรือนกันน้ำ",
+      "body_en": "IP67 switch casing to EN 60947-5-1",
+      "body_th": "ตัวเรือน IP67 ตาม EN 60947-5-1",
+      "note_en": "Keep foreign matter out of the key hole",
+      "note_th": "ห้ามมีสิ่งแปลกปลอมเข้ารูกุญแจ",
+      "image": ""
+    },
+    {
+      "icon": "certificate",
+      "title_en": "Direct opening",
+      "title_th": "Direct opening",
+      "body_en": "Certified NC contacts, conforms to ISO 14119",
+      "body_th": "หน้าสัมผัส NC ผ่านการรับรอง ตาม ISO 14119",
+      "note_en": "EN 60947-5-1 certified direct opening",
+      "note_th": "รับรอง direct opening ตาม EN 60947-5-1",
+      "image": ""
+    },
+    {
+      "icon": "hand-stop",
+      "title_en": "High pull-force type",
+      "title_th": "รุ่น high pull-force",
+      "body_en": "At least 80 N direct opening force",
+      "body_th": "แรง direct opening 80 N ขึ้นไป",
+      "note_en": "D4NS-□□F-SJ models",
+      "note_th": "รุ่น D4NS-□□F-SJ",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "General",
+      "title_th": "ทั่วไป",
+      "rows": [
+        {
+          "label_en": "Contact forms",
+          "label_th": "รูปแบบหน้าสัมผัส",
+          "value": "1NC/1NO, 2NC, 2NC/1NO, 3NC (slow-action); 1NC/1NO, 2NC/1NO (slow-action MBB)"
+        },
+        {
+          "label_en": "Conduit opening",
+          "label_th": "ช่องร้อยสาย",
+          "value": "Pg13.5, G1/2, M20 (1-conduit); G1/2, M20 (2-conduit); M12 connector"
+        },
+        {
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน",
+          "value": "IP67 (EN60947-5-1)"
+        },
+        {
+          "label_en": "Ambient operating temperature",
+          "label_th": "อุณหภูมิใช้งาน",
+          "value": "−30–70°C (with no icing)"
+        }
+      ]
+    },
+    {
+      "title_en": "Safety",
+      "title_th": "ความปลอดภัย",
+      "rows": [
+        {
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน",
+          "value": "EN ISO 14119, EN50047, EN60204-1, GS-ET-15; EN60947-5-1 certified direct opening (TÜV SÜD)"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Machine guard door interlocking\nSliding and hinged safety doors\nAluminium-frame doors with D4NS-SK01\nLarge safety doors with D4NS-SK30",
+  "applications_th": "อินเตอร์ล็อกประตู guard ของเครื่องจักร\nประตูนิรภัยแบบบานเลื่อนและบานพับ\nประตูโครงอะลูมิเนียมร่วมกับ D4NS-SK01\nประตูนิรภัยขนาดใหญ่ร่วมกับ D4NS-SK30",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Machine guard door interlocking",
+      "title_th": "อินเตอร์ล็อกประตู guard ของเครื่องจักร"
+    },
+    {
+      "image": "",
+      "title_en": "Sliding and hinged safety doors",
+      "title_th": "ประตูนิรภัยแบบบานเลื่อนและบานพับ"
+    },
+    {
+      "image": "",
+      "title_en": "Aluminium-frame doors with D4NS-SK01",
+      "title_th": "ประตูโครงอะลูมิเนียมร่วมกับ D4NS-SK01"
+    },
+    {
+      "image": "",
+      "title_en": "Large safety doors with D4NS-SK30",
+      "title_th": "ประตูนิรภัยขนาดใหญ่ร่วมกับ D4NS-SK30"
+    }
+  ],
+  "catalog_url": "https://assets.omron.com/m/7967720f50378da1/original/D4NS_D4NS-SK_Datasheet_en_201507_C23I-E-01_rev8-pdf.pdf",
+  "model_prefixes": "D4NS-",
+  "sources": [
+    {
+      "label": "D4NS/D4NS-SK Safety-door Switch datasheet (Cat. No. C23I-E-02), p.1-17",
+      "url": "https://assets.omron.com/m/7967720f50378da1/original/D4NS_D4NS-SK_Datasheet_en_201507_C23I-E-01_rev8-pdf.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Operation keys",
+        "label_th": "Operation key",
+        "value": "Sold separately (D4DS-K1/K2/K3/K5)"
+      },
+      {
+        "label_en": "Head mounting",
+        "label_th": "การติดตั้งหัวสวิตช์",
+        "value": "Four mounting directions possible (front-side mounting at shipping), plastic head"
+      },
+      {
+        "label_en": "Contacts",
+        "label_th": "หน้าสัมผัส",
+        "value": "Gold-clad, for standard loads or micro-loads"
+      },
+      {
+        "label_en": "Rated operating current/voltage (EN60947-5-1)",
+        "label_th": "กระแส/แรงดันพิกัด (EN60947-5-1)",
+        "value": "AC-15: 3 A at 240 V; DC-13: 0.27 A at 250 V"
+      },
+      {
+        "label_en": "UL/CSA rating",
+        "label_th": "พิกัด UL/CSA",
+        "value": "A300, Q300"
+      },
+      {
+        "label_en": "Short-circuit protection",
+        "label_th": "อุปกรณ์ป้องกันลัดวงจร",
+        "value": "10 A fuse type gI or gG (IEC60269), not built in"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP67 (EN60947-5-1)"
+      },
+      {
+        "label_en": "Electrical durability",
+        "label_th": "อายุทางไฟฟ้า",
+        "value": "Standard type: 500,000 operations min. (3 A resistive load at 250 VAC), 300,000 operations min. (10 A resistive load at 250 VAC); high pull-force type: 100,000 operations min. (10 A resistive load at 250 VAC)"
+      },
+      {
+        "label_en": "Operating speed",
+        "label_th": "ความเร็วการทำงาน",
+        "value": "0.05–0.5 m/s"
+      },
+      {
+        "label_en": "Direct opening travel",
+        "label_th": "ระยะ direct opening",
+        "value": "10 mm min."
+      },
+      {
+        "label_en": "Pretravel / total travel",
+        "label_th": "ระยะ pretravel / total travel",
+        "value": "6±3 mm / 28 mm"
+      },
+      {
+        "label_en": "Contact resistance",
+        "label_th": "ความต้านทานหน้าสัมผัส",
+        "value": "25 mΩ max."
+      },
+      {
+        "label_en": "Minimum applicable load",
+        "label_th": "โหลดต่ำสุด",
+        "value": "1 mA resistive load at 5 VDC (N-level reference value)"
+      },
+      {
+        "label_en": "Rated insulation voltage (Ui)",
+        "label_th": "แรงดันฉนวนพิกัด (Ui)",
+        "value": "300 V"
+      },
+      {
+        "label_en": "Rated frequency",
+        "label_th": "ความถี่พิกัด",
+        "value": "50/60 Hz"
+      },
+      {
+        "label_en": "Protection against electric shock",
+        "label_th": "การป้องกันไฟฟ้าดูด",
+        "value": "Class II (double insulation)"
+      },
+      {
+        "label_en": "Pollution degree",
+        "label_th": "ระดับมลภาวะ",
+        "value": "3 (EN60947-5-1)"
+      },
+      {
+        "label_en": "Impulse withstand voltage",
+        "label_th": "แรงดันอิมพัลส์ที่ทนได้",
+        "value": "2.5 kV same polarity, 4 kV different polarity, 6 kV terminal to non-current-carrying metal parts"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "100 MΩ min."
+      },
+      {
+        "label_en": "Contact gap",
+        "label_th": "ระยะห่างหน้าสัมผัส",
+        "value": "2 × 2 mm min."
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "Malfunction: 10–55 Hz, 0.75 mm single amplitude"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "Destruction 1,000 m/s² min., malfunction 300 m/s² min."
+      },
+      {
+        "label_en": "Conditional short-circuit current",
+        "label_th": "กระแสลัดวงจรแบบมีเงื่อนไข",
+        "value": "100 A (EN60947-5-1)"
+      },
+      {
+        "label_en": "Conventional free air thermal current (Ith)",
+        "label_th": "กระแสความร้อน (Ith)",
+        "value": "10 A (EN60947-5-1)"
+      },
+      {
+        "label_en": "Ambient operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "−30–70°C (with no icing)"
+      },
+      {
+        "label_en": "Ambient operating humidity",
+        "label_th": "ความชื้นขณะใช้งาน",
+        "value": "95% max."
+      },
+      {
+        "label_en": "Standards",
+        "label_th": "มาตรฐาน",
+        "value": "EN ISO 14119, EN50047, EN60204-1, GS-ET-15; Machinery and Low Voltage Directives"
+      },
+      {
+        "label_en": "Certification",
+        "label_th": "การรับรอง",
+        "value": "TÜV SÜD EN60947-5-1 (certified direct opening), UL508 / CSA C22.2 No.14 (E76675), CQC GB14048.5, KOSHA (certain models)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "conduits",
+        "label_en": "Number of conduits",
+        "label_th": "จำนวนช่องร้อยสาย",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "Conduits",
+        "short_label_th": "ช่องร้อยสาย",
+        "align": "right"
+      },
+      {
+        "key": "opening",
+        "label_en": "Conduit opening / connector",
+        "label_th": "ช่องร้อยสาย / ขั้วต่อ",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "Conduit / connector",
+        "short_label_th": "ช่องร้อยสาย/ขั้วต่อ",
+        "align": "left"
+      },
+      {
+        "key": "contact_form",
+        "label_en": "Contact form",
+        "label_th": "รูปแบบหน้าสัมผัส",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "contact_action",
+        "label_en": "Contact action",
+        "label_th": "การทำงานหน้าสัมผัส",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "switch_type",
+        "label_en": "Switch type",
+        "label_th": "ประเภทสวิตช์",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "direct_opening_force",
+        "label_en": "Direct opening force",
+        "label_th": "แรง direct opening",
+        "unit": "N",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "แรง direct opening (N)",
+        "align": "right"
+      },
+      {
+        "key": "mech_durability",
+        "label_en": "Mechanical durability",
+        "label_th": "อายุทางกล",
+        "unit": "operations",
+        "tab": "",
+        "short_label_en": "Mech. durability (ops)",
+        "short_label_th": "อายุทางกล (ครั้ง)",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "D4NS-1AF",
+        "specs": {
+          "conduits": "1",
+          "opening": "Pg13.5",
+          "contact_form": "1NC/1NO",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-2AF",
+        "specs": {
+          "conduits": "1",
+          "opening": "G1/2",
+          "contact_form": "1NC/1NO",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-4AF",
+        "specs": {
+          "conduits": "1",
+          "opening": "M20",
+          "contact_form": "1NC/1NO",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-1BF",
+        "specs": {
+          "conduits": "1",
+          "opening": "Pg13.5",
+          "contact_form": "2NC",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-2BF",
+        "specs": {
+          "conduits": "1",
+          "opening": "G1/2",
+          "contact_form": "2NC",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-4BF",
+        "specs": {
+          "conduits": "1",
+          "opening": "M20",
+          "contact_form": "2NC",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-1CF",
+        "specs": {
+          "conduits": "1",
+          "opening": "Pg13.5",
+          "contact_form": "2NC/1NO",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-2CF",
+        "specs": {
+          "conduits": "1",
+          "opening": "G1/2",
+          "contact_form": "2NC/1NO",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-4CF",
+        "specs": {
+          "conduits": "1",
+          "opening": "M20",
+          "contact_form": "2NC/1NO",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-1DF",
+        "specs": {
+          "conduits": "1",
+          "opening": "Pg13.5",
+          "contact_form": "3NC",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-2DF",
+        "specs": {
+          "conduits": "1",
+          "opening": "G1/2",
+          "contact_form": "3NC",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-4DF",
+        "specs": {
+          "conduits": "1",
+          "opening": "M20",
+          "contact_form": "3NC",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-1EF",
+        "specs": {
+          "conduits": "1",
+          "opening": "Pg13.5",
+          "contact_form": "1NC/1NO",
+          "contact_action": "Slow-action MBB",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-2EF",
+        "specs": {
+          "conduits": "1",
+          "opening": "G1/2",
+          "contact_form": "1NC/1NO",
+          "contact_action": "Slow-action MBB",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-4EF",
+        "specs": {
+          "conduits": "1",
+          "opening": "M20",
+          "contact_form": "1NC/1NO",
+          "contact_action": "Slow-action MBB",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-1FF",
+        "specs": {
+          "conduits": "1",
+          "opening": "Pg13.5",
+          "contact_form": "2NC/1NO",
+          "contact_action": "Slow-action MBB",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-2FF",
+        "specs": {
+          "conduits": "1",
+          "opening": "G1/2",
+          "contact_form": "2NC/1NO",
+          "contact_action": "Slow-action MBB",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-4FF",
+        "specs": {
+          "conduits": "1",
+          "opening": "M20",
+          "contact_form": "2NC/1NO",
+          "contact_action": "Slow-action MBB",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-6AF",
+        "specs": {
+          "conduits": "2",
+          "opening": "G1/2",
+          "contact_form": "1NC/1NO",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-8AF",
+        "specs": {
+          "conduits": "2",
+          "opening": "M20",
+          "contact_form": "1NC/1NO",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-6BF",
+        "specs": {
+          "conduits": "2",
+          "opening": "G1/2",
+          "contact_form": "2NC",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-8BF",
+        "specs": {
+          "conduits": "2",
+          "opening": "M20",
+          "contact_form": "2NC",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-6CF",
+        "specs": {
+          "conduits": "2",
+          "opening": "G1/2",
+          "contact_form": "2NC/1NO",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-8CF",
+        "specs": {
+          "conduits": "2",
+          "opening": "M20",
+          "contact_form": "2NC/1NO",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-6DF",
+        "specs": {
+          "conduits": "2",
+          "opening": "G1/2",
+          "contact_form": "3NC",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-8DF",
+        "specs": {
+          "conduits": "2",
+          "opening": "M20",
+          "contact_form": "3NC",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-6EF",
+        "specs": {
+          "conduits": "2",
+          "opening": "G1/2",
+          "contact_form": "1NC/1NO",
+          "contact_action": "Slow-action MBB",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-8EF",
+        "specs": {
+          "conduits": "2",
+          "opening": "M20",
+          "contact_form": "1NC/1NO",
+          "contact_action": "Slow-action MBB",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-6FF",
+        "specs": {
+          "conduits": "2",
+          "opening": "G1/2",
+          "contact_form": "2NC/1NO",
+          "contact_action": "Slow-action MBB",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-8FF",
+        "specs": {
+          "conduits": "2",
+          "opening": "M20",
+          "contact_form": "2NC/1NO",
+          "contact_action": "Slow-action MBB",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-9AF",
+        "specs": {
+          "conduits": "1",
+          "opening": "M12 connector",
+          "contact_form": "1NC/1NO",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-9BF",
+        "specs": {
+          "conduits": "1",
+          "opening": "M12 connector",
+          "contact_form": "2NC",
+          "contact_action": "Slow-action",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-9EF",
+        "specs": {
+          "conduits": "1",
+          "opening": "M12 connector",
+          "contact_form": "1NC/1NO",
+          "contact_action": "Slow-action MBB",
+          "switch_type": "Standard",
+          "direct_opening_force": "60",
+          "mech_durability": "1,000,000"
+        }
+      },
+      {
+        "model_code": "D4NS-2AF-SJ",
+        "specs": {
+          "conduits": "1",
+          "opening": "G1/2",
+          "contact_form": "1NC/1NO",
+          "contact_action": "Slow-action",
+          "switch_type": "High pull-force",
+          "direct_opening_force": "80",
+          "mech_durability": "100,000"
+        }
+      },
+      {
+        "model_code": "D4NS-4AF-SJ",
+        "specs": {
+          "conduits": "1",
+          "opening": "M20",
+          "contact_form": "1NC/1NO",
+          "contact_action": "Slow-action",
+          "switch_type": "High pull-force",
+          "direct_opening_force": "80",
+          "mech_durability": "100,000"
+        }
+      },
+      {
+        "model_code": "D4NS-2BF-SJ",
+        "specs": {
+          "conduits": "1",
+          "opening": "G1/2",
+          "contact_form": "2NC",
+          "contact_action": "Slow-action",
+          "switch_type": "High pull-force",
+          "direct_opening_force": "80",
+          "mech_durability": "100,000"
+        }
+      },
+      {
+        "model_code": "D4NS-4BF-SJ",
+        "specs": {
+          "conduits": "1",
+          "opening": "M20",
+          "contact_form": "2NC",
+          "contact_action": "Slow-action",
+          "switch_type": "High pull-force",
+          "direct_opening_force": "80",
+          "mech_durability": "100,000"
+        }
+      },
+      {
+        "model_code": "D4NS-2CF-SJ",
+        "specs": {
+          "conduits": "1",
+          "opening": "G1/2",
+          "contact_form": "2NC/1NO",
+          "contact_action": "Slow-action",
+          "switch_type": "High pull-force",
+          "direct_opening_force": "80",
+          "mech_durability": "100,000"
+        }
+      },
+      {
+        "model_code": "D4NS-4CF-SJ",
+        "specs": {
+          "conduits": "1",
+          "opening": "M20",
+          "contact_form": "2NC/1NO",
+          "contact_action": "Slow-action",
+          "switch_type": "High pull-force",
+          "direct_opening_force": "80",
+          "mech_durability": "100,000"
+        }
+      },
+      {
+        "model_code": "D4NS-2DF-SJ",
+        "specs": {
+          "conduits": "1",
+          "opening": "G1/2",
+          "contact_form": "3NC",
+          "contact_action": "Slow-action",
+          "switch_type": "High pull-force",
+          "direct_opening_force": "80",
+          "mech_durability": "100,000"
+        }
+      },
+      {
+        "model_code": "D4NS-4DF-SJ",
+        "specs": {
+          "conduits": "1",
+          "opening": "M20",
+          "contact_form": "3NC",
+          "contact_action": "Slow-action",
+          "switch_type": "High pull-force",
+          "direct_opening_force": "80",
+          "mech_durability": "100,000"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "D4DS-K1",
+        "category_en": "Operation key",
+        "category_th": "Operation key",
+        "description_en": "Horizontal mounting",
+        "description_th": "ติดตั้งแนวนอน"
+      },
+      {
+        "model_code": "D4DS-K2",
+        "category_en": "Operation key",
+        "category_th": "Operation key",
+        "description_en": "Vertical mounting",
+        "description_th": "ติดตั้งแนวตั้ง"
+      },
+      {
+        "model_code": "D4DS-K3",
+        "category_en": "Operation key",
+        "category_th": "Operation key",
+        "description_en": "Adjustable mounting (horizontal)",
+        "description_th": "ติดตั้งแบบปรับได้ (แนวนอน)"
+      },
+      {
+        "model_code": "D4DS-K5",
+        "category_en": "Operation key",
+        "category_th": "Operation key",
+        "description_en": "Adjustable mounting (horizontal/vertical)",
+        "description_th": "ติดตั้งแบบปรับได้ (แนวนอน/แนวตั้ง)"
+      },
+      {
+        "model_code": "D4NS-SK01",
+        "category_en": "Slide key",
+        "category_th": "Slide key",
+        "description_en": "For D4NS 1-conduit type on 20 × 20 mm aluminium frame doors; with auxiliary mounting and receptacle brackets, approx. 422 g",
+        "description_th": "สำหรับ D4NS แบบ 1 conduit บนประตูโครงอะลูมิเนียม 20 × 20 mm พร้อมขายึดเสริมและขารับ น้ำหนักประมาณ 422 g"
+      },
+      {
+        "model_code": "D4NS-SK30",
+        "category_en": "Slide key",
+        "category_th": "Slide key",
+        "description_en": "For D4NS 1-conduit type on large doors; with mounting tool, inner lever, protective and disable-prevention covers, approx. 2,800 g",
+        "description_th": "สำหรับ D4NS แบบ 1 conduit บนประตูขนาดใหญ่ พร้อมอุปกรณ์ติดตั้ง inner lever ฝาครอบป้องกันและฝากันปลดระบบ น้ำหนักประมาณ 2,800 g"
+      }
+    ]
+  },
+  "_report": {
+    "status": "partial",
+    "comparison_sources": [
+      {
+        "label": "D4NS/D4NS-SK Safety-door Switch datasheet (Cat. No. C23I-E-02), p.1 (model legend), p.2 (ordering: switches), p.3 (operation keys, slide keys), p.6 (specifications), p.7 (contact forms), p.8 (operating characteristics)",
+        "url": "https://assets.omron.com/m/7967720f50378da1/original/D4NS_D4NS-SK_Datasheet_en_201507_C23I-E-01_rev8-pdf.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description",
+        "text": "Whole text",
+        "why": "Summarized from datasheet C23I-E-02 p.1-3 and p.6."
+      },
+      {
+        "field": "highlights",
+        "text": "All titles and bodies",
+        "why": "Condensed from feature bullets p.1, characteristics p.6 and structure p.7."
+      },
+      {
+        "field": "applications / application_items",
+        "text": "Whole list",
+        "why": "Datasheet has no application list; derived from product type and slide-key pages p.4-5 (20 × 20 mm aluminium frame doors, large doors)."
+      },
+      {
+        "field": "key_specs 'Built-in contacts'",
+        "text": "Up to 3",
+        "why": "Derived from 2NC/1NO and 3NC contact forms (p.1-2)."
+      },
+      {
+        "field": "comparison.models",
+        "text": "41 rows built from ordering table p.2",
+        "why": "Conduit/contact/type values decoded per model number legend p.1 (digit = conduit, letter = contact form, -SJ = high pull-force); pdftotext scrambled the table layout so the legend was used to assign columns."
+      },
+      {
+        "field": "comparison.common Pretravel / total travel",
+        "text": "6±3 mm / 28 mm",
+        "why": "Same values for standard and -SJ columns on p.8; total travel printed in parentheses (28 mm) as reference value."
+      }
+    ],
+    "review": [
+      {
+        "field": "key insertion / extraction force",
+        "text": "Not included",
+        "why": "Operating characteristics table p.8 prints '15 N max.', '15 N max. (50N max.)' and '30 N max.' with layout that cannot be assigned to standard vs -SJ columns reliably.",
+        "source": "Datasheet C23I-E-02 p.8"
+      },
+      {
+        "field": "catalog revision",
+        "text": "File name says C23I-E-01 rev8 (2015-07) but cover shows C23I-E-02",
+        "why": "Newer Omron Japan catalog CSM_D4NS_D4NS-SK_DS_E_9_9 could not be downloaded (403); line-up/certifications may differ.",
+        "source": "Datasheet C23I-E-02 p.1"
+      },
+      {
+        "field": "metal head models",
+        "text": "Legend p.1 lists head code D (metal) but ordering table p.2 lists only F (plastic) models",
+        "why": "No D4NS-□□D models included; 'consult Omron' for unlisted models. Check if DB has D4NS-□□D products.",
+        "source": "Datasheet C23I-E-02 p.1-2"
+      },
+      {
+        "field": "weight",
+        "text": "Approx. 96 g given only for D4NS-1CF",
+        "why": "Not common to all models; per-model weights not in datasheet, so left out of comparison.",
+        "source": "Datasheet C23I-E-02 p.6"
+      },
+      {
+        "field": "Korean S-mark",
+        "text": "Only models marked * have KOSHA S-mark",
+        "why": "D4NS-1/2□F for A-D contacts and all -SJ models are marked *; not shown as a column.",
+        "source": "Datasheet C23I-E-02 p.2"
+      },
+      {
+        "field": "model_prefixes",
+        "text": "D4NS- also matches slide keys D4NS-SK01/SK30",
+        "why": "Slide keys are part of the same D4NS/D4NS-SK catalog and listed as accessories; operation keys D4DS-K□ are not matched by the prefix.",
+        "source": "Datasheet C23I-E-02 p.3"
+      },
+      {
+        "field": "discontinued status",
+        "text": "No model marked discontinued",
+        "why": "Datasheet does not state discontinuation; ia.omron.com / fa.omron.co.jp pages not checked (403).",
+        "source": "Datasheet C23I-E-02"
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "label": "D4NS/D4NS-SK datasheet CSM_D4NS_D4NS-SK_DS_E_9_9 (fa.omron.co.jp, 403)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/d4ns_d4ns-sk_ds_e_9_9_csm1235.pdf"
+      },
+      {
+        "label": "D4NS/D4NS-SK datasheet CSM_D4NS_D4NS-SK_DS_E_9_8 (fa.omron.co.jp, 403)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/d4ns_d4ns-sk_ds_e_9_8_csm1235.pdf"
+      }
+    ]
+  }
+}
