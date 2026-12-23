@@ -1952,3 +1952,25 @@ Lighted e-stop to show stop status","Datasheet has no application list; derived 
 2026-12-23,A22E Series,a22e-series,ไฟล์ขาด,sources,https://www.ia.omron.com/products/family/1111/specification.html,Specification page โหลดไม่ได้ (403),-,ยังไม่ตรวจ
 2026-12-23,A22E Series,a22e-series,ข้อมูลขาด,products.series_id,ผูกสินค้าได้ 0 รายการ,ไม่มีสินค้าที่ model/item_no ขึ้นต้น A22E- ในฐานข้อมูล,-,ยังไม่ตรวจ
 2026-12-23,A22E Series,a22e-series,รูป,image_url,(ว่าง),ยังไม่มีรูป series,-,ยังไม่ตรวจ
+2026-12-23,OS32C Series,os32c-series,ไม่แน่ใจ,comparison comparison.common / spec table,Spec table values mapped from shifted pdftotext columns,Labels and values on datasheet p.4 are offset in text extraction; confirm against PDF table.,Datasheet Z298I-E3-04 p.4,ยังไม่ตรวจ
+2026-12-23,OS32C Series,os32c-series,ไม่แน่ใจ,comparison comparison.models,Discontinuation status not checked,No Omron discontinuation notice found; product pages automation.omron.com / industrial.omron.co.uk returned empty/404.,automation.omron.com/en/us/products/family/os32c,ยังไม่ตรวจ
+2026-12-23,OS32C Series,os32c-series,ไม่แน่ใจ,comparison comparison.common Connection with PC,"Windows XP SP3, 7, 8.1, 10",OS list as printed in 2019 datasheet; configuration tool versions per OS32C version p.18-19.,"Datasheet Z298I-E3-04 p.1, 4",ยังไม่ตรวจ
+2026-12-23,OS32C Series,os32c-series,อนุมาน,tagline / description,"Omron compact Type 3 safety laser scanner with up to 70 zone sets, for area guarding and AGVs.
+The OS32C is a compact (104.5 mm high), lightweight (1.3 kg) Type 3 safety laser scanner to IEC 61496-1/-3 that provides a PLd/Category 3 (ISO 13849-1) and SIL 2 (IEC 61508) safety circuit without a dedicated controller. It scans 270° with 0.4° angular resolution and supports 70 zone sets, each made of one safety zone and two warning zones. The minimum object resolution is configurable to 30, 40, 50 or 70 mm, and the response time from 80 ms (2 scans) to 680 ms. Standard models cover a safety zone up to 3 m and warning zones up to 10 m; -4M models extend this to 4 m and 15 m. Models are available with back (OS32C-BP) or side (OS32C-SP1) cable entry, and -DM models add EtherNet/IP for monitoring zone status and measurement data. Outputs are two PNP safety outputs (OSSD) plus auxiliary and warning outputs, with eight zone select inputs, a standby input and EDM. Reference Boundary Monitoring prevents unauthorized changes in scanner position, and the sensor block can be replaced without reprogramming. Configuration is done from a PC over Ethernet with the OS32C configuration tool.",Summarized from datasheet,"Datasheet Z298I-E3-04 p.1, 4-5, 9, 17",ยังไม่ตรวจ
+2026-12-23,OS32C Series,os32c-series,อนุมาน,highlights,"Type 3 safety: PLd/Category 3 and SIL 2 without a controller
+70 zone sets: Each set has one safety and two warning zones
+Long range: Safety zone up to 4 m, warning zone 15 m
+Selectable resolution: Minimum object size of 30, 40, 50 or 70 mm
+Reference boundary monitoring: Detects unauthorized changes in scanner position
+Replaceable sensor block: Swap the sensor block without reprogramming
+EtherNet/IP: Monitors zone status and measurement data over the network
+Compact body: 104.5 mm high and 1.3 kg for easy installation","Condensed from feature bullets, spec table, EtherNet/IP note","Datasheet Z298I-E3-04 p.1, 4, 17",ยังไม่ตรวจ
+2026-12-23,OS32C Series,os32c-series,อนุมาน,applications_en / application_items,"Area guarding around hazardous machinery
+Collision avoidance on AGVs
+Access guarding with zone switching for changing work conditions",Datasheet has no application list; derived from connection examples and zone switching,"Datasheet Z298I-E3-04 p.1, 6-8",ยังไม่ตรวจ
+2026-12-23,OS32C Series,os32c-series,อนุมาน,comparison.columns safety / warning range,"Standard 3.0 m / 10.0 m, -4M 4.0 m / 15.0 m",pdftotext columns shifted; values mapped by order,Datasheet Z298I-E3-04 p.4,ยังไม่ตรวจ
+2026-12-23,OS32C Series,os32c-series,อนุมาน,comparison.models EtherNet/IP,Yes / No,From model names (-DM = EtherNet/IP),Datasheet Z298I-E3-04 p.1,ยังไม่ตรวจ
+2026-12-23,OS32C Series,os32c-series,ไฟล์ขาด,sources,https://files.omron.eu/downloads/latest/manual/en/z296_os32c_users_manual_en.pdf,User's Manual Z296 ใหญ่เกิน 10 MB (16.7 MB),-,ยังไม่ตรวจ
+2026-12-23,OS32C Series,os32c-series,ไฟล์ขาด,sources,https://www.fa.omron.co.jp/data_pdf/cat/os32c_z298-e1_14_8_csm2602.pdf?id=2717,Datasheet Z298-E1-14 โหลดไม่ได้ (403),-,ยังไม่ตรวจ
+2026-12-23,OS32C Series,os32c-series,ข้อมูลขาด,products.series_id,ผูกสินค้าได้ 0 รายการ,ไม่มีสินค้าที่ model/item_no ขึ้นต้น OS32C- ในฐานข้อมูล,-,ยังไม่ตรวจ
+2026-12-23,OS32C Series,os32c-series,รูป,image_url,(ว่าง),ยังไม่มีรูป series,-,ยังไม่ตรวจ

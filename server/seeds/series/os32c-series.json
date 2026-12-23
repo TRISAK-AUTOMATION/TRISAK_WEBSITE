@@ -1,0 +1,783 @@
+{
+  "name": "OS32C Series",
+  "slug": "os32c-series",
+  "tagline": "Omron compact Type 3 safety laser scanner with up to 70 zone sets, for area guarding and AGVs.",
+  "tagline_th": "Safety laser scanner ขนาดกะทัดรัดของ Omron ระดับ Type 3 ตั้งค่าได้สูงสุด 70 ชุดโซน สำหรับป้องกันพื้นที่และรถ AGV",
+  "description": "The OS32C is a compact (104.5 mm high), lightweight (1.3 kg) Type 3 safety laser scanner to IEC 61496-1/-3 that provides a PLd/Category 3 (ISO 13849-1) and SIL 2 (IEC 61508) safety circuit without a dedicated controller. It scans 270° with 0.4° angular resolution and supports 70 zone sets, each made of one safety zone and two warning zones. The minimum object resolution is configurable to 30, 40, 50 or 70 mm, and the response time from 80 ms (2 scans) to 680 ms. Standard models cover a safety zone up to 3 m and warning zones up to 10 m; -4M models extend this to 4 m and 15 m. Models are available with back (OS32C-BP) or side (OS32C-SP1) cable entry, and -DM models add EtherNet/IP for monitoring zone status and measurement data. Outputs are two PNP safety outputs (OSSD) plus auxiliary and warning outputs, with eight zone select inputs, a standby input and EDM. Reference Boundary Monitoring prevents unauthorized changes in scanner position, and the sensor block can be replaced without reprogramming. Configuration is done from a PC over Ethernet with the OS32C configuration tool.",
+  "description_th": "OS32C เป็น safety laser scanner ขนาดกะทัดรัด (สูง 104.5 mm) น้ำหนักเบา (1.3 kg) ระดับ Type 3 ตาม IEC 61496-1/-3 สร้างวงจรความปลอดภัยระดับ PLd/Category 3 (ISO 13849-1) และ SIL 2 (IEC 61508) ได้โดยไม่ต้องใช้ controller เฉพาะ สแกนได้ 270° ความละเอียดเชิงมุม 0.4° และตั้งค่าได้ 70 ชุดโซน แต่ละชุดประกอบด้วย safety zone 1 โซนและ warning zone 2 โซน เลือกความละเอียดวัตถุขั้นต่ำได้ 30, 40, 50 หรือ 70 mm และตั้งเวลาตอบสนองได้ตั้งแต่ 80 ms (2 รอบสแกน) ถึง 680 ms รุ่นมาตรฐานมี safety zone สูงสุด 3 m และ warning zone สูงสุด 10 m ส่วนรุ่น -4M ขยายเป็น 4 m และ 15 m มีแบบสายออกด้านหลัง (OS32C-BP) และสายออกด้านข้าง (OS32C-SP1) รุ่น -DM เพิ่ม EtherNet/IP สำหรับตรวจสอบสถานะโซนและข้อมูลการวัด เอาต์พุตเป็น safety output (OSSD) แบบ PNP 2 ช่อง พร้อม auxiliary output และ warning output มีอินพุตเลือกโซน 8 ช่อง อินพุต standby และ EDM ฟังก์ชัน Reference Boundary Monitoring ป้องกันการเปลี่ยนตำแหน่งสแกนเนอร์โดยไม่ได้รับอนุญาต และเปลี่ยน sensor block ได้โดยไม่ต้องตั้งโปรแกรมใหม่ ตั้งค่าผ่าน PC ทาง Ethernet ด้วย OS32C configuration tool",
+  "key_specs": [
+    {
+      "value": "Type 3",
+      "label_en": "Scanner type",
+      "label_th": "ประเภทสแกนเนอร์",
+      "note_en": "PLd/Category 3, SIL 2",
+      "note_th": "PLd/Category 3, SIL 2"
+    },
+    {
+      "value": "4 m",
+      "label_en": "Safety zone",
+      "label_th": "Safety zone",
+      "note_en": "-4M models, 70 mm; standard 3 m",
+      "note_th": "รุ่น -4M ที่ 70 mm; รุ่นมาตรฐาน 3 m"
+    },
+    {
+      "value": "270°",
+      "label_en": "Detection angle",
+      "label_th": "มุมตรวจจับ",
+      "note_en": "0.4° angular resolution",
+      "note_th": "ความละเอียดเชิงมุม 0.4°"
+    },
+    {
+      "value": "70 sets",
+      "label_en": "Zone sets",
+      "label_th": "ชุดโซน",
+      "note_en": "Safety zone + 2 warning zones",
+      "note_th": "Safety zone + warning zone 2 โซน"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "shield-check",
+      "title_en": "Type 3 safety",
+      "title_th": "ความปลอดภัย Type 3",
+      "body_en": "PLd/Category 3 and SIL 2 without a controller",
+      "body_th": "ระดับ PLd/Category 3 และ SIL 2 โดยไม่ต้องใช้ controller",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "layers-intersect",
+      "title_en": "70 zone sets",
+      "title_th": "70 ชุดโซน",
+      "body_en": "Each set has one safety and two warning zones",
+      "body_th": "แต่ละชุดมี safety zone 1 โซนและ warning zone 2 โซน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "radar",
+      "title_en": "Long range",
+      "title_th": "ระยะตรวจจับไกล",
+      "body_en": "Safety zone up to 4 m, warning zone 15 m",
+      "body_th": "Safety zone สูงสุด 4 m และ warning zone 15 m",
+      "note_en": "-4M models",
+      "note_th": "รุ่น -4M",
+      "image": ""
+    },
+    {
+      "icon": "target",
+      "title_en": "Selectable resolution",
+      "title_th": "เลือกความละเอียดได้",
+      "body_en": "Minimum object size of 30, 40, 50 or 70 mm",
+      "body_th": "ขนาดวัตถุขั้นต่ำ 30, 40, 50 หรือ 70 mm",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "lock",
+      "title_en": "Reference boundary monitoring",
+      "title_th": "Reference boundary monitoring",
+      "body_en": "Detects unauthorized changes in scanner position",
+      "body_th": "ตรวจจับการเปลี่ยนตำแหน่งสแกนเนอร์โดยไม่ได้รับอนุญาต",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "replace",
+      "title_en": "Replaceable sensor block",
+      "title_th": "เปลี่ยน sensor block ได้",
+      "body_en": "Swap the sensor block without reprogramming",
+      "body_th": "เปลี่ยน sensor block ได้โดยไม่ต้องตั้งโปรแกรมใหม่",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "network",
+      "title_en": "EtherNet/IP",
+      "title_th": "EtherNet/IP",
+      "body_en": "Monitors zone status and measurement data over the network",
+      "body_th": "ตรวจสอบสถานะโซนและข้อมูลการวัดผ่านเครือข่าย",
+      "note_en": "-DM models, diagnostics only",
+      "note_th": "รุ่น -DM ใช้เพื่อวินิจฉัยเท่านั้น",
+      "image": ""
+    },
+    {
+      "icon": "dimensions",
+      "title_en": "Compact body",
+      "title_th": "ตัวเครื่องกะทัดรัด",
+      "body_en": "104.5 mm high and 1.3 kg for easy installation",
+      "body_th": "สูง 104.5 mm น้ำหนัก 1.3 kg ติดตั้งง่าย",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Models",
+      "title_th": "รุ่น",
+      "rows": [
+        {
+          "label_en": "OS32C-BP / -BP-4M",
+          "label_th": "OS32C-BP / -BP-4M",
+          "value": "Back location cable entry, safety zone 3 m / 4 m"
+        },
+        {
+          "label_en": "OS32C-SP1 / -SP1-4M",
+          "label_th": "OS32C-SP1 / -SP1-4M",
+          "value": "Side location cable entry, safety zone 3 m / 4 m"
+        },
+        {
+          "label_en": "OS32C-BP-DM / -BP-DM-4M",
+          "label_th": "OS32C-BP-DM / -BP-DM-4M",
+          "value": "EtherNet/IP, back location cable entry, safety zone 3 m / 4 m"
+        },
+        {
+          "label_en": "OS32C-SP1-DM / -SP1-DM-4M",
+          "label_th": "OS32C-SP1-DM / -SP1-DM-4M",
+          "value": "EtherNet/IP, side location cable entry, safety zone 3 m / 4 m"
+        }
+      ]
+    },
+    {
+      "title_en": "Performance",
+      "title_th": "ประสิทธิภาพ",
+      "rows": [
+        {
+          "label_en": "Detection capability",
+          "label_th": "ความสามารถตรวจจับ",
+          "value": "30, 40, 50 or 70 mm, configurable (default 70 mm)"
+        },
+        {
+          "label_en": "Detection angle",
+          "label_th": "มุมตรวจจับ",
+          "value": "270°"
+        },
+        {
+          "label_en": "Response time ON to OFF",
+          "label_th": "เวลาตอบสนอง ON→OFF",
+          "value": "80 ms (2 scans) to 680 ms (up to 17 scans)"
+        },
+        {
+          "label_en": "Emission source",
+          "label_th": "แหล่งกำเนิดแสง",
+          "value": "Infrared laser diode, 905 nm, Class 1"
+        }
+      ]
+    },
+    {
+      "title_en": "General",
+      "title_th": "ทั่วไป",
+      "rows": [
+        {
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง",
+          "value": "24 VDC +25%/−30% (ripple p-p 2.5 V max.)"
+        },
+        {
+          "label_en": "Safety outputs (OSSD)",
+          "label_th": "เอาต์พุตความปลอดภัย (OSSD)",
+          "value": "PNP transistor × 2, load current 250 mA max."
+        },
+        {
+          "label_en": "Ambient operating temperature",
+          "label_th": "อุณหภูมิใช้งาน",
+          "value": "−10–50°C"
+        },
+        {
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน",
+          "value": "IP65 (IEC 60529)"
+        }
+      ]
+    },
+    {
+      "title_en": "Safety",
+      "title_th": "ความปลอดภัย",
+      "rows": [
+        {
+          "label_en": "Sensor type",
+          "label_th": "ประเภทเซนเซอร์",
+          "value": "Type 3 safety laser scanner (IEC 61496-1/-3)"
+        },
+        {
+          "label_en": "PL / Safety category",
+          "label_th": "PL / Safety category",
+          "value": "PLd/Category 3 (ISO 13849-1)"
+        },
+        {
+          "label_en": "SIL",
+          "label_th": "SIL",
+          "value": "SIL 2, PFHd = 8.3 × 10⁻⁸ (IEC 61508)"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Area guarding around hazardous machinery\nCollision avoidance on AGVs\nAccess guarding with zone switching for changing work conditions",
+  "applications_th": "ป้องกันพื้นที่อันตรายรอบเครื่องจักร\nป้องกันการชนสำหรับรถ AGV\nป้องกันการเข้าพื้นที่ พร้อมสลับโซนตามสภาพการทำงานที่เปลี่ยนไป",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Area guarding around hazardous machinery",
+      "title_th": "ป้องกันพื้นที่อันตรายรอบเครื่องจักร"
+    },
+    {
+      "image": "",
+      "title_en": "Collision avoidance on AGVs",
+      "title_th": "ป้องกันการชนสำหรับรถ AGV"
+    },
+    {
+      "image": "",
+      "title_en": "Access guarding with zone switching for changing work conditions",
+      "title_th": "ป้องกันการเข้าพื้นที่ พร้อมสลับโซนตามสภาพการทำงานที่เปลี่ยนไป"
+    }
+  ],
+  "catalog_url": "https://assets.omron.com/m/fbf9384a45c46d9/original/OS32C-Safety-Laser-Scanner-Datasheet.pdf",
+  "model_prefixes": "OS32C-",
+  "sources": [
+    {
+      "label": "OS32C Safety Laser Scanner datasheet (Cat. No. Z298I-E3-04), p.1-19",
+      "url": "https://assets.omron.com/m/fbf9384a45c46d9/original/OS32C-Safety-Laser-Scanner-Datasheet.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Sensor type",
+        "label_th": "ประเภทเซนเซอร์",
+        "value": "Type 3 safety laser scanner (IEC 61496-1/-3)"
+      },
+      {
+        "label_en": "PL / Safety category",
+        "label_th": "PL / Safety category",
+        "value": "PLd/Category 3 (ISO 13849-1)"
+      },
+      {
+        "label_en": "SIL",
+        "label_th": "SIL",
+        "value": "SIL 2, PFHd = 8.3 × 10⁻⁸ (IEC 61508)"
+      },
+      {
+        "label_en": "Detection capability",
+        "label_th": "ความสามารถตรวจจับ",
+        "value": "Non-transparent, 30, 40, 50 or 70 mm diameter, configurable (1.8% reflectivity or greater, default 70 mm)"
+      },
+      {
+        "label_en": "Monitoring zone sets",
+        "label_th": "จำนวนชุดโซน",
+        "value": "(Safety zone + 2 warning zones) × 70 sets"
+      },
+      {
+        "label_en": "Safety zone range, 30 / 40 / 50 mm",
+        "label_th": "ระยะ safety zone ที่ 30 / 40 / 50 mm",
+        "value": "1.75 m / 2.5 m / 3.0 m"
+      },
+      {
+        "label_en": "Maximum measurement error",
+        "label_th": "ค่าผิดพลาดการวัดสูงสุด",
+        "value": "100 mm at 3 m or less; 110 mm above 3 m up to 4 m"
+      },
+      {
+        "label_en": "Detection angle",
+        "label_th": "มุมตรวจจับ",
+        "value": "270°"
+      },
+      {
+        "label_en": "Angular resolution",
+        "label_th": "ความละเอียดเชิงมุม",
+        "value": "0.4°"
+      },
+      {
+        "label_en": "Laser beam diameter",
+        "label_th": "เส้นผ่านศูนย์กลางลำแสง",
+        "value": "6 mm at optics cover, 14 mm (typical) at 3 m"
+      },
+      {
+        "label_en": "Laser scan plane height",
+        "label_th": "ความสูงระนาบสแกน",
+        "value": "67 mm from the bottom of the scanner"
+      },
+      {
+        "label_en": "Response time ON to OFF",
+        "label_th": "เวลาตอบสนอง ON→OFF",
+        "value": "80 ms (2 scans) to 680 ms (up to 17 scans)"
+      },
+      {
+        "label_en": "Response time OFF to ON",
+        "label_th": "เวลาตอบสนอง OFF→ON",
+        "value": "Response time ON to OFF + 100 ms to 60 s (configurable)"
+      },
+      {
+        "label_en": "Zone switching time",
+        "label_th": "เวลาสลับโซน",
+        "value": "20–320 ms"
+      },
+      {
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "24 VDC +25%/−30% (ripple p-p 2.5 V max.)"
+      },
+      {
+        "label_en": "Power consumption",
+        "label_th": "การใช้พลังงาน",
+        "value": "Normal operation 5 W max., 4 W typical; standby 3.75 W (without output load)"
+      },
+      {
+        "label_en": "Emission source",
+        "label_th": "แหล่งกำเนิดแสง",
+        "value": "Infrared laser diode, 905 nm"
+      },
+      {
+        "label_en": "Laser protection class",
+        "label_th": "ระดับความปลอดภัยเลเซอร์",
+        "value": "Class 1 (IEC/EN 60825-1, JIS C 6802); Class I (CFR21 1040.10, 1040.11)"
+      },
+      {
+        "label_en": "Safety outputs (OSSD)",
+        "label_th": "เอาต์พุตความปลอดภัย (OSSD)",
+        "value": "PNP transistor × 2, load current 250 mA max., residual voltage 2 V max., load capacity 2.2 µF max., leak current 1 mA max."
+      },
+      {
+        "label_en": "Auxiliary output",
+        "label_th": "เอาต์พุตเสริม",
+        "value": "NPN/PNP transistor × 1, load current 100 mA max., residual voltage 2 V max."
+      },
+      {
+        "label_en": "Warning output",
+        "label_th": "เอาต์พุตเตือน",
+        "value": "NPN/PNP transistor × 1, load current 100 mA max., residual voltage 2 V max."
+      },
+      {
+        "label_en": "Operation mode",
+        "label_th": "โหมดการทำงาน",
+        "value": "Auto start, start interlock, start/restart interlock"
+      },
+      {
+        "label_en": "Inputs",
+        "label_th": "อินพุต",
+        "value": "EDM, start, zone select × 8, standby"
+      },
+      {
+        "label_en": "Connection",
+        "label_th": "การต่อสาย",
+        "value": "Power: 18-pin mini-connector (pigtail); communication: M12, 4-pin connector"
+      },
+      {
+        "label_en": "Connection with PC",
+        "label_th": "การเชื่อมต่อ PC",
+        "value": "Ethernet; Windows XP SP3, 7, 8.1, 10"
+      },
+      {
+        "label_en": "Indicators",
+        "label_th": "ไฟแสดงสถานะ",
+        "value": "RUN, STOP, interlock, warning output; 2 × 7-segment display; 8 individual sector indicators"
+      },
+      {
+        "label_en": "Protective circuit",
+        "label_th": "วงจรป้องกัน",
+        "value": "Output load short and reverse power connection protection"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operation −10–50°C, storage −25–70°C"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "95% RH max. (non-condensing)"
+      },
+      {
+        "label_en": "Ambient illumination",
+        "label_th": "แสงรบกวน",
+        "value": "Incandescent lamp 1,500 lx max. on receiving surface"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "20 MΩ min. (500 VDC)"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันฉนวน",
+        "value": "350 VDC, 1 min"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP65 (IEC 60529)"
+      },
+      {
+        "label_en": "Materials",
+        "label_th": "วัสดุ",
+        "value": "Sensor head and I/O block: die-cast aluminum; optical cover: polycarbonate"
+      },
+      {
+        "label_en": "Dimensions (W × H × D)",
+        "label_th": "ขนาด (W × H × D)",
+        "value": "133.0 × 104.5 × 142.7 mm (except cable)"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ความทนแรงกระแทก",
+        "value": "98 m/s², 1,000 times each in X, Y and Z (IEC 60068-2-29)"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ความทนการสั่นสะเทือน",
+        "value": "10–55 Hz, 0.7 mm double amplitude, 20 sweeps each in X, Y and Z (IEC 60068-2-6)"
+      },
+      {
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "value": "1.3 kg (main unit only)"
+      },
+      {
+        "label_en": "Cable length",
+        "label_th": "ความยาวสาย",
+        "value": "Power cable up to 30 m; communication cable up to 100 m (100BASE-TX)"
+      },
+      {
+        "label_en": "Approvals",
+        "label_th": "มาตรฐานที่รับรอง",
+        "value": "TÜV Rheinland, UL; EN/IEC 61496-1, EN/IEC 61496-3, EN/IEC 61508 (SIL 2), UL508, UL1998, CAN/CSA-C22.2 No. 14, No. 0.8"
+      }
+    ],
+    "columns": [
+      {
+        "key": "cable_entry",
+        "label_en": "Cable entry",
+        "label_th": "ตำแหน่งสายออก",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "eip",
+        "label_en": "EtherNet/IP",
+        "label_th": "EtherNet/IP",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "safety_70",
+        "label_en": "Safety zone at 70 mm",
+        "label_th": "Safety zone ที่ 70 mm",
+        "unit": "m",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "warning",
+        "label_en": "Warning zone",
+        "label_th": "Warning zone",
+        "unit": "m",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "OS32C-BP",
+        "specs": {
+          "cable_entry": "Back",
+          "eip": "No",
+          "safety_70": "3.0",
+          "warning": "10.0"
+        }
+      },
+      {
+        "model_code": "OS32C-BP-4M",
+        "specs": {
+          "cable_entry": "Back",
+          "eip": "No",
+          "safety_70": "4.0",
+          "warning": "15.0"
+        }
+      },
+      {
+        "model_code": "OS32C-SP1",
+        "specs": {
+          "cable_entry": "Side",
+          "eip": "No",
+          "safety_70": "3.0",
+          "warning": "10.0"
+        }
+      },
+      {
+        "model_code": "OS32C-SP1-4M",
+        "specs": {
+          "cable_entry": "Side",
+          "eip": "No",
+          "safety_70": "4.0",
+          "warning": "15.0"
+        }
+      },
+      {
+        "model_code": "OS32C-BP-DM",
+        "specs": {
+          "cable_entry": "Back",
+          "eip": "Yes",
+          "safety_70": "3.0",
+          "warning": "10.0"
+        }
+      },
+      {
+        "model_code": "OS32C-BP-DM-4M",
+        "specs": {
+          "cable_entry": "Back",
+          "eip": "Yes",
+          "safety_70": "4.0",
+          "warning": "15.0"
+        }
+      },
+      {
+        "model_code": "OS32C-SP1-DM",
+        "specs": {
+          "cable_entry": "Side",
+          "eip": "Yes",
+          "safety_70": "3.0",
+          "warning": "10.0"
+        }
+      },
+      {
+        "model_code": "OS32C-SP1-DM-4M",
+        "specs": {
+          "cable_entry": "Side",
+          "eip": "Yes",
+          "safety_70": "4.0",
+          "warning": "15.0"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "OS32C-CBL-03M",
+        "category_en": "Power cable",
+        "category_th": "สายไฟ",
+        "description_en": "3 m, one cable required per sensor",
+        "description_th": "ยาว 3 m ใช้ 1 เส้นต่อเซนเซอร์"
+      },
+      {
+        "model_code": "OS32C-CBL-10M",
+        "category_en": "Power cable",
+        "category_th": "สายไฟ",
+        "description_en": "10 m",
+        "description_th": "ยาว 10 m"
+      },
+      {
+        "model_code": "OS32C-CBL-20M",
+        "category_en": "Power cable",
+        "category_th": "สายไฟ",
+        "description_en": "20 m",
+        "description_th": "ยาว 20 m"
+      },
+      {
+        "model_code": "OS32C-CBL-30M",
+        "category_en": "Power cable",
+        "category_th": "สายไฟ",
+        "description_en": "30 m",
+        "description_th": "ยาว 30 m"
+      },
+      {
+        "model_code": "OS32C-ECBL-02M",
+        "category_en": "Ethernet cable",
+        "category_th": "สาย Ethernet",
+        "description_en": "2 m, M12 4-pin, for configuration and monitoring",
+        "description_th": "ยาว 2 m หัว M12 4 ขา สำหรับตั้งค่าและตรวจสอบ"
+      },
+      {
+        "model_code": "OS32C-ECBL-05M",
+        "category_en": "Ethernet cable",
+        "category_th": "สาย Ethernet",
+        "description_en": "5 m, M12 4-pin",
+        "description_th": "ยาว 5 m หัว M12 4 ขา"
+      },
+      {
+        "model_code": "OS32C-ECBL-15M",
+        "category_en": "Ethernet cable",
+        "category_th": "สาย Ethernet",
+        "description_en": "15 m, M12 4-pin",
+        "description_th": "ยาว 15 m หัว M12 4 ขา"
+      },
+      {
+        "model_code": "OS32C-BKT1",
+        "category_en": "Mounting bracket",
+        "category_th": "Bracket ติดตั้ง",
+        "description_en": "Bottom/side mounting bracket",
+        "description_th": "Bracket ติดด้านล่าง/ด้านข้าง"
+      },
+      {
+        "model_code": "OS32C-BKT2",
+        "category_en": "Mounting bracket",
+        "category_th": "Bracket ติดตั้ง",
+        "description_en": "XY axis rotation mounting bracket, used with OS32C-BKT1",
+        "description_th": "Bracket ปรับหมุนแกน XY ใช้ร่วมกับ OS32C-BKT1"
+      },
+      {
+        "model_code": "OS32C-BKT3",
+        "category_en": "Mounting bracket",
+        "category_th": "Bracket ติดตั้ง",
+        "description_en": "Simple mounting brackets × 2",
+        "description_th": "Bracket ติดตั้งแบบง่าย 2 ชิ้น"
+      },
+      {
+        "model_code": "OS32C-BKT4",
+        "category_en": "Protective cover",
+        "category_th": "ฝาครอบป้องกัน",
+        "description_en": "Protective cover for scan window",
+        "description_th": "ฝาครอบป้องกันหน้าต่างสแกน"
+      },
+      {
+        "model_code": "OS32C-MT",
+        "category_en": "Mounting stand",
+        "category_th": "ขาตั้ง",
+        "description_en": "Mounting stand for side cable entry models (OS32C-SP1), used with OS32C-BKT1 and BKT2",
+        "description_th": "ขาตั้งสำหรับรุ่นสายออกด้านข้าง (OS32C-SP1) ใช้ร่วมกับ OS32C-BKT1 และ BKT2"
+      },
+      {
+        "model_code": "OS32C-HDT",
+        "category_en": "Mounting stand",
+        "category_th": "ขาตั้ง",
+        "description_en": "Hardware kit for mounting a bracket to the stand",
+        "description_th": "ชุดอุปกรณ์ยึด bracket เข้ากับขาตั้ง"
+      },
+      {
+        "model_code": "OS32C-WIN-KT",
+        "category_en": "Spare part",
+        "category_th": "อะไหล่",
+        "description_en": "Replacement scan window",
+        "description_th": "หน้าต่างสแกนสำหรับเปลี่ยน"
+      },
+      {
+        "model_code": "OS32C-SN",
+        "category_en": "Spare part",
+        "category_th": "อะไหล่",
+        "description_en": "Sensor block without I/O block, 3 m",
+        "description_th": "Sensor block ไม่รวม I/O block ระยะ 3 m"
+      },
+      {
+        "model_code": "OS32C-SN-4M",
+        "category_en": "Spare part",
+        "category_th": "อะไหล่",
+        "description_en": "Sensor block without I/O block, 4 m",
+        "description_th": "Sensor block ไม่รวม I/O block ระยะ 4 m"
+      },
+      {
+        "model_code": "OS32C-SN-DM",
+        "category_en": "Spare part",
+        "category_th": "อะไหล่",
+        "description_en": "Sensor block without I/O block, EtherNet/IP, 3 m",
+        "description_th": "Sensor block ไม่รวม I/O block รุ่น EtherNet/IP ระยะ 3 m"
+      },
+      {
+        "model_code": "OS32C-SN-DM-4M",
+        "category_en": "Spare part",
+        "category_th": "อะไหล่",
+        "description_en": "Sensor block without I/O block, EtherNet/IP, 4 m",
+        "description_th": "Sensor block ไม่รวม I/O block รุ่น EtherNet/IP ระยะ 4 m"
+      },
+      {
+        "model_code": "OS32C-CBBP",
+        "category_en": "Spare part",
+        "category_th": "อะไหล่",
+        "description_en": "I/O block, cable access from the back",
+        "description_th": "I/O block สายออกด้านหลัง"
+      },
+      {
+        "model_code": "OS32C-CBSP1",
+        "category_en": "Spare part",
+        "category_th": "อะไหล่",
+        "description_en": "I/O block, cable access from the left side",
+        "description_th": "I/O block สายออกด้านซ้าย"
+      }
+    ]
+  },
+  "_report": {
+    "status": "partial",
+    "comparison_sources": [
+      {
+        "label": "OS32C datasheet (Cat. No. Z298I-E3-04), p.1-3 (ordering, accessories), p.4-5 (ratings/performance), p.9 (components), p.18-19 (configuration tool compatibility)",
+        "url": "https://assets.omron.com/m/fbf9384a45c46d9/original/OS32C-Safety-Laser-Scanner-Datasheet.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description",
+        "text": "Whole text",
+        "why": "Summarized from datasheet Z298I-E3-04 p.1, 4-5, 9, 17."
+      },
+      {
+        "field": "highlights",
+        "text": "All titles and bodies",
+        "why": "Condensed from feature bullets p.1, spec table p.4, EtherNet/IP note p.17 (diagnostics only)."
+      },
+      {
+        "field": "applications / application_items",
+        "text": "Whole list",
+        "why": "No applications page; derived from connection examples p.6-8 (machine guarding, AGV controls) and zone switching feature p.1."
+      },
+      {
+        "field": "comparison.columns safety_70 / warning",
+        "text": "Standard 3.0 m / 10.0 m, -4M 4.0 m / 15.0 m",
+        "why": "Spec table p.4 lists OS32C-@@@ and OS32C-@@@-4M ranges; pdftotext column layout is shifted, values mapped by order."
+      },
+      {
+        "field": "comparison.models eip",
+        "text": "Yes / No",
+        "why": "From model names (-DM = EtherNet/IP) in ordering table p.1."
+      },
+      {
+        "field": "comparison.common Inputs / Indicators",
+        "text": "Summarised lists",
+        "why": "Condensed from spec table p.4 and components p.9."
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.common / spec table",
+        "text": "Spec table values mapped from shifted pdftotext columns",
+        "why": "Labels and values on datasheet p.4 are offset in text extraction; confirm against PDF table.",
+        "source": "Datasheet Z298I-E3-04 p.4"
+      },
+      {
+        "field": "comparison.models",
+        "text": "Discontinuation status not checked",
+        "why": "No Omron discontinuation notice found; product pages automation.omron.com / industrial.omron.co.uk returned empty/404.",
+        "source": "automation.omron.com/en/us/products/family/os32c"
+      },
+      {
+        "field": "comparison.common Connection with PC",
+        "text": "Windows XP SP3, 7, 8.1, 10",
+        "why": "OS list as printed in 2019 datasheet; configuration tool versions per OS32C version p.18-19.",
+        "source": "Datasheet Z298I-E3-04 p.1, 4"
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "label": "OS32C User's Manual (Man. No. Z296-E1), 16.7 MB > 10 MB",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/z296_os32c_users_manual_en.pdf"
+      },
+      {
+        "label": "OS32C datasheet Japan site (Z298-E1-14), HTTP 403",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/os32c_z298-e1_14_8_csm2602.pdf?id=2717"
+      }
+    ]
+  }
+}

@@ -1,4 +1,4 @@
--- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98 exported 2026-12-23T04:52:25.845Z
+-- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99 exported 2026-12-23T06:24:10.181Z
 
 BEGIN;
 
@@ -624,6 +624,14 @@ Lighted e-stop to show stop status', 'ปุ่มหยุดฉุกเฉิ
 ปุ่มหยุดฉุกเฉินแบบมีไฟแสดงสถานะ', 'https://assets.omron.com/m/2308f6a01e7c8efc/original/A22E-A22NE-P-Datasheet.pdf', false, NULL, 'A22E-', '[{"url":"https://assets.omron.com/m/2308f6a01e7c8efc/original/A22E-A22NE-P-Datasheet.pdf","label":"A22NE-PD/A22NE-P/A22E Emergency Stop Pushbutton Switches datasheet, Omron Americas (Cat. No. A263I-E3-06), A22E section p.32-40"},{"url":"https://assets.omron.com/m/292df1597ed894d0/original/A22E-A22NE-P-A22NE-PD-Series-Brochure.pdf","label":"A22E/A22NE-P/A22NE-PD Series brochure, Omron Americas (Cat. No. A263I-E5-05)"}]'::jsonb, '[{"image":"","title_en":"Emergency stop on machine control panels","title_th":"ปุ่มหยุดฉุกเฉินบนแผงควบคุมเครื่องจักร"},{"image":"","title_en":"Stand-alone e-stop stations with control box","title_th":"จุดหยุดฉุกเฉินแบบติดตั้งแยกพร้อมกล่องควบคุม"},{"image":"","title_en":"Equipment needing EMO or EMS marked buttons","title_th":"อุปกรณ์ที่ต้องใช้ปุ่มพิมพ์ EMO หรือ EMS"},{"image":"","title_en":"Lighted e-stop to show stop status","title_th":"ปุ่มหยุดฉุกเฉินแบบมีไฟแสดงสถานะ"}]'::jsonb)
 ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
 
+INSERT INTO series (id, brand_id, category_id, name, slug, tagline, description, image_url, is_new, sort_order, is_active, updated_at, tagline_th, description_th, key_specs, highlights, spec_groups, applications_en, applications_th, catalog_url, is_legacy, replaced_by_id, model_prefixes, sources, application_items)
+VALUES (99, 1, 926, 'OS32C Series', 'os32c-series', 'Omron compact Type 3 safety laser scanner with up to 70 zone sets, for area guarding and AGVs.', 'The OS32C is a compact (104.5 mm high), lightweight (1.3 kg) Type 3 safety laser scanner to IEC 61496-1/-3 that provides a PLd/Category 3 (ISO 13849-1) and SIL 2 (IEC 61508) safety circuit without a dedicated controller. It scans 270° with 0.4° angular resolution and supports 70 zone sets, each made of one safety zone and two warning zones. The minimum object resolution is configurable to 30, 40, 50 or 70 mm, and the response time from 80 ms (2 scans) to 680 ms. Standard models cover a safety zone up to 3 m and warning zones up to 10 m; -4M models extend this to 4 m and 15 m. Models are available with back (OS32C-BP) or side (OS32C-SP1) cable entry, and -DM models add EtherNet/IP for monitoring zone status and measurement data. Outputs are two PNP safety outputs (OSSD) plus auxiliary and warning outputs, with eight zone select inputs, a standby input and EDM. Reference Boundary Monitoring prevents unauthorized changes in scanner position, and the sensor block can be replaced without reprogramming. Configuration is done from a PC over Ethernet with the OS32C configuration tool.', NULL, false, 0, true, '2026-12-23T06:23:37.876Z', 'Safety laser scanner ขนาดกะทัดรัดของ Omron ระดับ Type 3 ตั้งค่าได้สูงสุด 70 ชุดโซน สำหรับป้องกันพื้นที่และรถ AGV', 'OS32C เป็น safety laser scanner ขนาดกะทัดรัด (สูง 104.5 mm) น้ำหนักเบา (1.3 kg) ระดับ Type 3 ตาม IEC 61496-1/-3 สร้างวงจรความปลอดภัยระดับ PLd/Category 3 (ISO 13849-1) และ SIL 2 (IEC 61508) ได้โดยไม่ต้องใช้ controller เฉพาะ สแกนได้ 270° ความละเอียดเชิงมุม 0.4° และตั้งค่าได้ 70 ชุดโซน แต่ละชุดประกอบด้วย safety zone 1 โซนและ warning zone 2 โซน เลือกความละเอียดวัตถุขั้นต่ำได้ 30, 40, 50 หรือ 70 mm และตั้งเวลาตอบสนองได้ตั้งแต่ 80 ms (2 รอบสแกน) ถึง 680 ms รุ่นมาตรฐานมี safety zone สูงสุด 3 m และ warning zone สูงสุด 10 m ส่วนรุ่น -4M ขยายเป็น 4 m และ 15 m มีแบบสายออกด้านหลัง (OS32C-BP) และสายออกด้านข้าง (OS32C-SP1) รุ่น -DM เพิ่ม EtherNet/IP สำหรับตรวจสอบสถานะโซนและข้อมูลการวัด เอาต์พุตเป็น safety output (OSSD) แบบ PNP 2 ช่อง พร้อม auxiliary output และ warning output มีอินพุตเลือกโซน 8 ช่อง อินพุต standby และ EDM ฟังก์ชัน Reference Boundary Monitoring ป้องกันการเปลี่ยนตำแหน่งสแกนเนอร์โดยไม่ได้รับอนุญาต และเปลี่ยน sensor block ได้โดยไม่ต้องตั้งโปรแกรมใหม่ ตั้งค่าผ่าน PC ทาง Ethernet ด้วย OS32C configuration tool', '[{"value":"Type 3","note_en":"PLd/Category 3, SIL 2","note_th":"PLd/Category 3, SIL 2","label_en":"Scanner type","label_th":"ประเภทสแกนเนอร์"},{"value":"4 m","note_en":"-4M models, 70 mm; standard 3 m","note_th":"รุ่น -4M ที่ 70 mm; รุ่นมาตรฐาน 3 m","label_en":"Safety zone","label_th":"Safety zone"},{"value":"270°","note_en":"0.4° angular resolution","note_th":"ความละเอียดเชิงมุม 0.4°","label_en":"Detection angle","label_th":"มุมตรวจจับ"},{"value":"70 sets","note_en":"Safety zone + 2 warning zones","note_th":"Safety zone + warning zone 2 โซน","label_en":"Zone sets","label_th":"ชุดโซน"}]'::jsonb, '[{"icon":"shield-check","image":"","body_en":"PLd/Category 3 and SIL 2 without a controller","body_th":"ระดับ PLd/Category 3 และ SIL 2 โดยไม่ต้องใช้ controller","note_en":"","note_th":"","title_en":"Type 3 safety","title_th":"ความปลอดภัย Type 3"},{"icon":"layers-intersect","image":"","body_en":"Each set has one safety and two warning zones","body_th":"แต่ละชุดมี safety zone 1 โซนและ warning zone 2 โซน","note_en":"","note_th":"","title_en":"70 zone sets","title_th":"70 ชุดโซน"},{"icon":"radar","image":"","body_en":"Safety zone up to 4 m, warning zone 15 m","body_th":"Safety zone สูงสุด 4 m และ warning zone 15 m","note_en":"-4M models","note_th":"รุ่น -4M","title_en":"Long range","title_th":"ระยะตรวจจับไกล"},{"icon":"target","image":"","body_en":"Minimum object size of 30, 40, 50 or 70 mm","body_th":"ขนาดวัตถุขั้นต่ำ 30, 40, 50 หรือ 70 mm","note_en":"","note_th":"","title_en":"Selectable resolution","title_th":"เลือกความละเอียดได้"},{"icon":"lock","image":"","body_en":"Detects unauthorized changes in scanner position","body_th":"ตรวจจับการเปลี่ยนตำแหน่งสแกนเนอร์โดยไม่ได้รับอนุญาต","note_en":"","note_th":"","title_en":"Reference boundary monitoring","title_th":"Reference boundary monitoring"},{"icon":"replace","image":"","body_en":"Swap the sensor block without reprogramming","body_th":"เปลี่ยน sensor block ได้โดยไม่ต้องตั้งโปรแกรมใหม่","note_en":"","note_th":"","title_en":"Replaceable sensor block","title_th":"เปลี่ยน sensor block ได้"},{"icon":"network","image":"","body_en":"Monitors zone status and measurement data over the network","body_th":"ตรวจสอบสถานะโซนและข้อมูลการวัดผ่านเครือข่าย","note_en":"-DM models, diagnostics only","note_th":"รุ่น -DM ใช้เพื่อวินิจฉัยเท่านั้น","title_en":"EtherNet/IP","title_th":"EtherNet/IP"},{"icon":"dimensions","image":"","body_en":"104.5 mm high and 1.3 kg for easy installation","body_th":"สูง 104.5 mm น้ำหนัก 1.3 kg ติดตั้งง่าย","note_en":"","note_th":"","title_en":"Compact body","title_th":"ตัวเครื่องกะทัดรัด"}]'::jsonb, '[{"rows":[{"value":"Back location cable entry, safety zone 3 m / 4 m","label_en":"OS32C-BP / -BP-4M","label_th":"OS32C-BP / -BP-4M"},{"value":"Side location cable entry, safety zone 3 m / 4 m","label_en":"OS32C-SP1 / -SP1-4M","label_th":"OS32C-SP1 / -SP1-4M"},{"value":"EtherNet/IP, back location cable entry, safety zone 3 m / 4 m","label_en":"OS32C-BP-DM / -BP-DM-4M","label_th":"OS32C-BP-DM / -BP-DM-4M"},{"value":"EtherNet/IP, side location cable entry, safety zone 3 m / 4 m","label_en":"OS32C-SP1-DM / -SP1-DM-4M","label_th":"OS32C-SP1-DM / -SP1-DM-4M"}],"title_en":"Models","title_th":"รุ่น"},{"rows":[{"value":"30, 40, 50 or 70 mm, configurable (default 70 mm)","label_en":"Detection capability","label_th":"ความสามารถตรวจจับ"},{"value":"270°","label_en":"Detection angle","label_th":"มุมตรวจจับ"},{"value":"80 ms (2 scans) to 680 ms (up to 17 scans)","label_en":"Response time ON to OFF","label_th":"เวลาตอบสนอง ON→OFF"},{"value":"Infrared laser diode, 905 nm, Class 1","label_en":"Emission source","label_th":"แหล่งกำเนิดแสง"}],"title_en":"Performance","title_th":"ประสิทธิภาพ"},{"rows":[{"value":"24 VDC +25%/−30% (ripple p-p 2.5 V max.)","label_en":"Power supply voltage","label_th":"แรงดันไฟเลี้ยง"},{"value":"PNP transistor × 2, load current 250 mA max.","label_en":"Safety outputs (OSSD)","label_th":"เอาต์พุตความปลอดภัย (OSSD)"},{"value":"−10–50°C","label_en":"Ambient operating temperature","label_th":"อุณหภูมิใช้งาน"},{"value":"IP65 (IEC 60529)","label_en":"Degree of protection","label_th":"ระดับการป้องกัน"}],"title_en":"General","title_th":"ทั่วไป"},{"rows":[{"value":"Type 3 safety laser scanner (IEC 61496-1/-3)","label_en":"Sensor type","label_th":"ประเภทเซนเซอร์"},{"value":"PLd/Category 3 (ISO 13849-1)","label_en":"PL / Safety category","label_th":"PL / Safety category"},{"value":"SIL 2, PFHd = 8.3 × 10⁻⁸ (IEC 61508)","label_en":"SIL","label_th":"SIL"}],"title_en":"Safety","title_th":"ความปลอดภัย"}]'::jsonb, 'Area guarding around hazardous machinery
+Collision avoidance on AGVs
+Access guarding with zone switching for changing work conditions', 'ป้องกันพื้นที่อันตรายรอบเครื่องจักร
+ป้องกันการชนสำหรับรถ AGV
+ป้องกันการเข้าพื้นที่ พร้อมสลับโซนตามสภาพการทำงานที่เปลี่ยนไป', 'https://assets.omron.com/m/fbf9384a45c46d9/original/OS32C-Safety-Laser-Scanner-Datasheet.pdf', false, NULL, 'OS32C-', '[{"url":"https://assets.omron.com/m/fbf9384a45c46d9/original/OS32C-Safety-Laser-Scanner-Datasheet.pdf","label":"OS32C Safety Laser Scanner datasheet (Cat. No. Z298I-E3-04), p.1-19"}]'::jsonb, '[{"image":"","title_en":"Area guarding around hazardous machinery","title_th":"ป้องกันพื้นที่อันตรายรอบเครื่องจักร"},{"image":"","title_en":"Collision avoidance on AGVs","title_th":"ป้องกันการชนสำหรับรถ AGV"},{"image":"","title_en":"Access guarding with zone switching for changing work conditions","title_th":"ป้องกันการเข้าพื้นที่ พร้อมสลับโซนตามสภาพการทำงานที่เปลี่ยนไป"}]'::jsonb)
+ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
+
 SELECT setval(pg_get_serial_sequence('series', 'id'), GREATEST((SELECT max(id) FROM series), 1));
 
 UPDATE products SET series_id = 7 WHERE id IN (414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643) AND series_id IS NULL;
@@ -658,7 +666,7 @@ UPDATE products SET series_id = 84 WHERE id IN (1500, 1501, 1502, 1503, 1504, 15
 
 UPDATE products SET series_id = 86 WHERE id IN (1222, 1223, 1224, 1225, 1226) AND series_id IS NULL;
 
-DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98);
+DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99);
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (7, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '12 to 24 VDC ±10%, ripple (p-p) 10% max.', 0);
 
@@ -2694,7 +2702,87 @@ INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_orde
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Standards', 'มาตรฐาน', 'UL508, C22.2 No.14 (UL, E41515); EN60947-5-1 (certified direct opening), EN60947-5-5 (TÜV SÜD); GB14048.5 (CQC/CCC); EN60947-5-1 (KOSHA, some models)', 28);
 
-DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98);
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Sensor type', 'ประเภทเซนเซอร์', 'Type 3 safety laser scanner (IEC 61496-1/-3)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'PL / Safety category', 'PL / Safety category', 'PLd/Category 3 (ISO 13849-1)', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'SIL', 'SIL', 'SIL 2, PFHd = 8.3 × 10⁻⁸ (IEC 61508)', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Detection capability', 'ความสามารถตรวจจับ', 'Non-transparent, 30, 40, 50 or 70 mm diameter, configurable (1.8% reflectivity or greater, default 70 mm)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Monitoring zone sets', 'จำนวนชุดโซน', '(Safety zone + 2 warning zones) × 70 sets', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Safety zone range, 30 / 40 / 50 mm', 'ระยะ safety zone ที่ 30 / 40 / 50 mm', '1.75 m / 2.5 m / 3.0 m', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Maximum measurement error', 'ค่าผิดพลาดการวัดสูงสุด', '100 mm at 3 m or less; 110 mm above 3 m up to 4 m', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Detection angle', 'มุมตรวจจับ', '270°', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Angular resolution', 'ความละเอียดเชิงมุม', '0.4°', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Laser beam diameter', 'เส้นผ่านศูนย์กลางลำแสง', '6 mm at optics cover, 14 mm (typical) at 3 m', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Laser scan plane height', 'ความสูงระนาบสแกน', '67 mm from the bottom of the scanner', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Response time ON to OFF', 'เวลาตอบสนอง ON→OFF', '80 ms (2 scans) to 680 ms (up to 17 scans)', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Response time OFF to ON', 'เวลาตอบสนอง OFF→ON', 'Response time ON to OFF + 100 ms to 60 s (configurable)', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Zone switching time', 'เวลาสลับโซน', '20–320 ms', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '24 VDC +25%/−30% (ripple p-p 2.5 V max.)', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Power consumption', 'การใช้พลังงาน', 'Normal operation 5 W max., 4 W typical; standby 3.75 W (without output load)', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Emission source', 'แหล่งกำเนิดแสง', 'Infrared laser diode, 905 nm', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Laser protection class', 'ระดับความปลอดภัยเลเซอร์', 'Class 1 (IEC/EN 60825-1, JIS C 6802); Class I (CFR21 1040.10, 1040.11)', 17);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Safety outputs (OSSD)', 'เอาต์พุตความปลอดภัย (OSSD)', 'PNP transistor × 2, load current 250 mA max., residual voltage 2 V max., load capacity 2.2 µF max., leak current 1 mA max.', 18);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Auxiliary output', 'เอาต์พุตเสริม', 'NPN/PNP transistor × 1, load current 100 mA max., residual voltage 2 V max.', 19);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Warning output', 'เอาต์พุตเตือน', 'NPN/PNP transistor × 1, load current 100 mA max., residual voltage 2 V max.', 20);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Operation mode', 'โหมดการทำงาน', 'Auto start, start interlock, start/restart interlock', 21);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Inputs', 'อินพุต', 'EDM, start, zone select × 8, standby', 22);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Connection', 'การต่อสาย', 'Power: 18-pin mini-connector (pigtail); communication: M12, 4-pin connector', 23);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Connection with PC', 'การเชื่อมต่อ PC', 'Ethernet; Windows XP SP3, 7, 8.1, 10', 24);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Indicators', 'ไฟแสดงสถานะ', 'RUN, STOP, interlock, warning output; 2 × 7-segment display; 8 individual sector indicators', 25);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Protective circuit', 'วงจรป้องกัน', 'Output load short and reverse power connection protection', 26);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operation −10–50°C, storage −25–70°C', 27);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Ambient humidity', 'ความชื้นแวดล้อม', '95% RH max. (non-condensing)', 28);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Ambient illumination', 'แสงรบกวน', 'Incandescent lamp 1,500 lx max. on receiving surface', 29);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Insulation resistance', 'ความต้านทานฉนวน', '20 MΩ min. (500 VDC)', 30);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Dielectric strength', 'ความทนแรงดันฉนวน', '350 VDC, 1 min', 31);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Degree of protection', 'ระดับการป้องกัน', 'IP65 (IEC 60529)', 32);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Materials', 'วัสดุ', 'Sensor head and I/O block: die-cast aluminum; optical cover: polycarbonate', 33);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Dimensions (W × H × D)', 'ขนาด (W × H × D)', '133.0 × 104.5 × 142.7 mm (except cable)', 34);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Shock resistance', 'ความทนแรงกระแทก', '98 m/s², 1,000 times each in X, Y and Z (IEC 60068-2-29)', 35);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Vibration resistance', 'ความทนการสั่นสะเทือน', '10–55 Hz, 0.7 mm double amplitude, 20 sweeps each in X, Y and Z (IEC 60068-2-6)', 36);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Weight', 'น้ำหนัก', '1.3 kg (main unit only)', 37);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Cable length', 'ความยาวสาย', 'Power cable up to 30 m; communication cable up to 100 m (100BASE-TX)', 38);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (99, 'Approvals', 'มาตรฐานที่รับรอง', 'TÜV Rheinland, UL; EN/IEC 61496-1, EN/IEC 61496-3, EN/IEC 61508 (SIL 2), UL508, UL1998, CAN/CSA-C22.2 No. 14, No. 0.8', 39);
+
+DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99);
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (7, 'method', 'Sensing method', 'วิธีตรวจจับ', '', '', 0, '', '', 'left');
 
@@ -4088,7 +4176,15 @@ INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, 
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (98, 's_mark', 'Korean S-mark', 'การรับรอง S-mark เกาหลี', '', 'Characteristics', 10, '', '', 'left');
 
-DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98);
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (99, 'cable_entry', 'Cable entry', 'ตำแหน่งสายออก', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (99, 'eip', 'EtherNet/IP', 'EtherNet/IP', '', '', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (99, 'safety_70', 'Safety zone at 70 mm', 'Safety zone ที่ 70 mm', 'm', '', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (99, 'warning', 'Warning zone', 'Warning zone', 'm', '', 3, '', '', 'right');
+
+DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99);
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-T61', '{"light":"Infrared LED (870 nm)","method":"Through-beam","output":"NPN","current":"35","distance":"15,000","response":"1"}'::jsonb, 0, 'E3Z-T61');
 
@@ -7110,7 +7206,23 @@ INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model)
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22EL-M-T2-02', '{"ttf":"44.1","head":"40","temp":"−20–55","reset":"Turn-reset","blocks":"2","s_mark":"No","contacts":"2NC","lighting":"LED, 200 VAC voltage-reduction","protection":"IP65","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 33, '');
 
-DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98);
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (99, 'OS32C-BP', '{"eip":"No","warning":"10.0","safety_70":"3.0","cable_entry":"Back"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (99, 'OS32C-BP-4M', '{"eip":"No","warning":"15.0","safety_70":"4.0","cable_entry":"Back"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (99, 'OS32C-SP1', '{"eip":"No","warning":"10.0","safety_70":"3.0","cable_entry":"Side"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (99, 'OS32C-SP1-4M', '{"eip":"No","warning":"15.0","safety_70":"4.0","cable_entry":"Side"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (99, 'OS32C-BP-DM', '{"eip":"Yes","warning":"10.0","safety_70":"3.0","cable_entry":"Back"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (99, 'OS32C-BP-DM-4M', '{"eip":"Yes","warning":"15.0","safety_70":"4.0","cable_entry":"Back"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (99, 'OS32C-SP1-DM', '{"eip":"Yes","warning":"10.0","safety_70":"3.0","cable_entry":"Side"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (99, 'OS32C-SP1-DM-4M', '{"eip":"Yes","warning":"15.0","safety_70":"4.0","cable_entry":"Side"}'::jsonb, 7, '');
+
+DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-S65A', 'Slit', 'สลิต', 'Slit 0.5 mm dia., set for emitter and receiver (through-beam)', 'สลิต 0.5 mm dia. ชุดสำหรับตัวส่งและตัวรับ (Through-beam)', 0);
 
@@ -9617,5 +9729,45 @@ INSERT INTO series_accessories (series_id, model_code, category_en, category_th,
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22Z-R25', 'Lock ring', 'Lock ring', 'For 25 mm dia. panel cutout, required to keep IP65', 'สำหรับรูเจาะแผง 25 mm ต้องใช้เพื่อคงระดับ IP65', 20);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22Z-A30', 'Attachment', 'อะแดปเตอร์', 'Resin attachment for 30 mm dia. panel cutout', 'อะแดปเตอร์เรซินสำหรับรูเจาะแผง 30 mm', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (99, 'OS32C-CBL-03M', 'Power cable', 'สายไฟ', '3 m, one cable required per sensor', 'ยาว 3 m ใช้ 1 เส้นต่อเซนเซอร์', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (99, 'OS32C-CBL-10M', 'Power cable', 'สายไฟ', '10 m', 'ยาว 10 m', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (99, 'OS32C-CBL-20M', 'Power cable', 'สายไฟ', '20 m', 'ยาว 20 m', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (99, 'OS32C-CBL-30M', 'Power cable', 'สายไฟ', '30 m', 'ยาว 30 m', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (99, 'OS32C-ECBL-02M', 'Ethernet cable', 'สาย Ethernet', '2 m, M12 4-pin, for configuration and monitoring', 'ยาว 2 m หัว M12 4 ขา สำหรับตั้งค่าและตรวจสอบ', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (99, 'OS32C-ECBL-05M', 'Ethernet cable', 'สาย Ethernet', '5 m, M12 4-pin', 'ยาว 5 m หัว M12 4 ขา', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (99, 'OS32C-ECBL-15M', 'Ethernet cable', 'สาย Ethernet', '15 m, M12 4-pin', 'ยาว 15 m หัว M12 4 ขา', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (99, 'OS32C-BKT1', 'Mounting bracket', 'Bracket ติดตั้ง', 'Bottom/side mounting bracket', 'Bracket ติดด้านล่าง/ด้านข้าง', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (99, 'OS32C-BKT2', 'Mounting bracket', 'Bracket ติดตั้ง', 'XY axis rotation mounting bracket, used with OS32C-BKT1', 'Bracket ปรับหมุนแกน XY ใช้ร่วมกับ OS32C-BKT1', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (99, 'OS32C-BKT3', 'Mounting bracket', 'Bracket ติดตั้ง', 'Simple mounting brackets × 2', 'Bracket ติดตั้งแบบง่าย 2 ชิ้น', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (99, 'OS32C-BKT4', 'Protective cover', 'ฝาครอบป้องกัน', 'Protective cover for scan window', 'ฝาครอบป้องกันหน้าต่างสแกน', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (99, 'OS32C-MT', 'Mounting stand', 'ขาตั้ง', 'Mounting stand for side cable entry models (OS32C-SP1), used with OS32C-BKT1 and BKT2', 'ขาตั้งสำหรับรุ่นสายออกด้านข้าง (OS32C-SP1) ใช้ร่วมกับ OS32C-BKT1 และ BKT2', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (99, 'OS32C-HDT', 'Mounting stand', 'ขาตั้ง', 'Hardware kit for mounting a bracket to the stand', 'ชุดอุปกรณ์ยึด bracket เข้ากับขาตั้ง', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (99, 'OS32C-WIN-KT', 'Spare part', 'อะไหล่', 'Replacement scan window', 'หน้าต่างสแกนสำหรับเปลี่ยน', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (99, 'OS32C-SN', 'Spare part', 'อะไหล่', 'Sensor block without I/O block, 3 m', 'Sensor block ไม่รวม I/O block ระยะ 3 m', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (99, 'OS32C-SN-4M', 'Spare part', 'อะไหล่', 'Sensor block without I/O block, 4 m', 'Sensor block ไม่รวม I/O block ระยะ 4 m', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (99, 'OS32C-SN-DM', 'Spare part', 'อะไหล่', 'Sensor block without I/O block, EtherNet/IP, 3 m', 'Sensor block ไม่รวม I/O block รุ่น EtherNet/IP ระยะ 3 m', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (99, 'OS32C-SN-DM-4M', 'Spare part', 'อะไหล่', 'Sensor block without I/O block, EtherNet/IP, 4 m', 'Sensor block ไม่รวม I/O block รุ่น EtherNet/IP ระยะ 4 m', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (99, 'OS32C-CBBP', 'Spare part', 'อะไหล่', 'I/O block, cable access from the back', 'I/O block สายออกด้านหลัง', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (99, 'OS32C-CBSP1', 'Spare part', 'อะไหล่', 'I/O block, cable access from the left side', 'I/O block สายออกด้านซ้าย', 19);
 
 COMMIT;
