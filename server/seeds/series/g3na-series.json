@@ -1,0 +1,1271 @@
+{
+  "name": "G3NA Series",
+  "slug": "g3na-series",
+  "tagline": "Hockey-puck solid state relay for 5 to 90 A AC loads and 10 A DC loads, in one compact mounting size.",
+  "tagline_th": "โซลิดสเตตรีเลย์ทรง hockey-puck สำหรับโหลด AC 5 ถึง 90 A และโหลด DC 10 A ใช้ระยะยึดเดียวกันทุกรุ่น",
+  "description": "G3NA is Omron's hockey-puck-style solid state relay with screw terminals. AC output models switch 5 to 90 A at 24 to 240 VAC or 10 to 90 A at 200 to 480 VAC and have a zero cross function; a DC output model switches 10 A at 5 to 200 VDC. These load currents apply at 40 °C with the specified heat sink; without a heat sink the maximum is 3 to 7 A depending on model. Every model is available with a 5 to 24 VDC or a 100 to 240 VAC input, and has an operation indicator and a protective cover. All models share the same mounting pitch, and AC output models have a built-in varistor that absorbs external surges. Models with the -UTU suffix are certified by UL, CSA and TÜV.",
+  "description_th": "G3NA คือโซลิดสเตตรีเลย์ทรง hockey-puck ของ Omron แบบขั้วสกรู รุ่นเอาต์พุต AC รับโหลด 5 ถึง 90 A ที่ 24 ถึง 240 VAC หรือ 10 ถึง 90 A ที่ 200 ถึง 480 VAC และมีฟังก์ชัน zero cross ส่วนรุ่นเอาต์พุต DC รับโหลด 10 A ที่ 5 ถึง 200 VDC ค่ากระแสนี้ใช้ที่ 40 °C เมื่อติดตั้ง heat sink ตามที่กำหนด หากไม่ใช้ heat sink จะรับได้สูงสุด 3 ถึง 7 A ตามรุ่น ทุกรุ่นเลือกอินพุตได้ทั้ง 5 ถึง 24 VDC และ 100 ถึง 240 VAC มีไฟแสดงการทำงานและฝาครอบป้องกัน ทุกรุ่นใช้ระยะยึดเดียวกัน และรุ่นเอาต์พุต AC มีวาริสเตอร์ในตัวช่วยดูดซับไฟกระชากจากภายนอก รุ่นที่ลงท้าย -UTU ผ่านการรับรอง UL, CSA และ TÜV",
+  "key_specs": [
+    {
+      "value": "5–90 A",
+      "label_en": "Rated load current",
+      "label_th": "กระแสโหลดพิกัด",
+      "note_en": "With heat sink, 40 °C; DC output 10 A",
+      "note_th": "มี heat sink ที่ 40 °C; เอาต์พุต DC 10 A"
+    },
+    {
+      "value": "24–480 VAC",
+      "label_en": "Load voltage",
+      "label_th": "แรงดันโหลด",
+      "note_en": "24–240 or 200–480 VAC; DC 5–200 VDC",
+      "note_th": "24–240 หรือ 200–480 VAC; DC 5–200 VDC"
+    },
+    {
+      "value": "DC or AC",
+      "label_en": "Input voltage",
+      "label_th": "แรงดันอินพุต",
+      "note_en": "5–24 VDC or 100–240 VAC",
+      "note_th": "5–24 VDC หรือ 100–240 VAC"
+    },
+    {
+      "value": "−30–80 °C",
+      "label_en": "Operating temperature",
+      "label_th": "อุณหภูมิใช้งาน",
+      "note_en": "Load current is derated above 40 °C",
+      "note_th": "ต้องลดกระแสโหลดเมื่อเกิน 40 °C"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "bolt",
+      "title_en": "Wide current range",
+      "title_th": "ช่วงกระแสกว้าง",
+      "body_en": "Eight AC load ratings from 5 to 90 A",
+      "body_th": "โหลด AC 8 พิกัด ตั้งแต่ 5 ถึง 90 A",
+      "note_en": "With the specified heat sink at 40 °C; DC output model 10 A",
+      "note_th": "เมื่อใช้ heat sink ที่กำหนด ที่ 40 °C; รุ่นเอาต์พุต DC 10 A",
+      "image": ""
+    },
+    {
+      "icon": "plug",
+      "title_en": "Two input types",
+      "title_th": "อินพุต 2 แบบ",
+      "body_en": "5–24 VDC or 100–240 VAC on every rating",
+      "body_th": "5–24 VDC หรือ 100–240 VAC ทุกพิกัด",
+      "note_en": "Selected by the order suffix DC5-24 or AC100-240",
+      "note_th": "เลือกด้วยรหัสท้าย DC5-24 หรือ AC100-240",
+      "image": ""
+    },
+    {
+      "icon": "wave-sine",
+      "title_en": "Zero cross function",
+      "title_th": "ฟังก์ชัน zero cross",
+      "body_en": "Built into every AC output model",
+      "body_th": "มีในรุ่นเอาต์พุต AC ทุกรุ่น",
+      "note_en": "Not on G3NA-D210B-UTU",
+      "note_th": "ไม่มีใน G3NA-D210B-UTU",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "Built-in varistor",
+      "title_th": "วาริสเตอร์ในตัว",
+      "body_en": "Absorbs external surges",
+      "body_th": "ดูดซับไฟกระชากจากภายนอก",
+      "note_en": "Except G3NA-D210B-UTU",
+      "note_th": "ยกเว้น G3NA-D210B-UTU",
+      "image": ""
+    },
+    {
+      "icon": "dimensions",
+      "title_en": "Uniform mounting pitch",
+      "title_th": "ระยะยึดเท่ากัน",
+      "body_en": "All models mount on the same 47.6 mm hole pitch",
+      "body_th": "ทุกรุ่นใช้รูยึดระยะ 47.6 mm เท่ากัน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "bulb",
+      "title_en": "Operation indicator",
+      "title_th": "ไฟแสดงการทำงาน",
+      "body_en": "Lets you check operation at a glance",
+      "body_th": "ตรวจสอบการทำงานได้จากหน้ารีเลย์",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "shield",
+      "title_en": "Protective cover",
+      "title_th": "ฝาครอบป้องกัน",
+      "body_en": "Covers the charged terminals for greater safety",
+      "body_th": "ปิดขั้วที่มีไฟเพื่อความปลอดภัย",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "certificate",
+      "title_en": "UL, CSA, TÜV",
+      "title_th": "มาตรฐาน UL, CSA, TÜV",
+      "body_en": "All current -UTU models are certified",
+      "body_th": "รุ่น -UTU ปัจจุบันผ่านการรับรองทุกรุ่น",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Output",
+      "title_th": "เอาต์พุต",
+      "rows": [
+        {
+          "label_en": "Rated load voltage",
+          "label_th": "แรงดันโหลดพิกัด",
+          "value": "24 to 240 VAC, 200 to 480 VAC or 5 to 200 VDC (depending on model)"
+        },
+        {
+          "label_en": "Load current with heat sink",
+          "label_th": "กระแสโหลดเมื่อมี heat sink",
+          "value": "5 to 90 A (AC output), 10 A (DC output) at 40 °C"
+        },
+        {
+          "label_en": "Load current without heat sink",
+          "label_th": "กระแสโหลดเมื่อไม่มี heat sink",
+          "value": "3 to 7 A at 40 °C (depending on model)"
+        },
+        {
+          "label_en": "Inrush current",
+          "label_th": "กระแสกระชาก",
+          "value": "60 to 1,000 A (60 Hz, 1 cycle); DC output 20 A (10 ms)"
+        },
+        {
+          "label_en": "Output ON voltage drop",
+          "label_th": "แรงดันตกคร่อมขณะ ON",
+          "value": "1.6 V or 1.8 V (RMS) max. (AC output), 1.5 V max. (DC output)"
+        }
+      ]
+    },
+    {
+      "title_en": "Input",
+      "title_th": "อินพุต",
+      "rows": [
+        {
+          "label_en": "Rated input voltage",
+          "label_th": "แรงดันอินพุตพิกัด",
+          "value": "5 to 24 VDC or 100 to 240 VAC"
+        },
+        {
+          "label_en": "Operating voltage",
+          "label_th": "ช่วงแรงดันใช้งาน",
+          "value": "4 to 32 VDC or 75 to 264 VAC"
+        },
+        {
+          "label_en": "Input current / impedance",
+          "label_th": "กระแส / อิมพีแดนซ์อินพุต",
+          "value": "DC: 5 or 7 mA max. (depending on model); AC: 72 kΩ ±20%"
+        }
+      ]
+    },
+    {
+      "title_en": "Insulation and environment",
+      "title_th": "ฉนวนและสภาพแวดล้อม",
+      "rows": [
+        {
+          "label_en": "Dielectric strength",
+          "label_th": "ความทนแรงดัน",
+          "value": "2,500 or 4,000 VAC, 50/60 Hz for 1 min (depending on model)"
+        },
+        {
+          "label_en": "Insulation resistance",
+          "label_th": "ความต้านทานฉนวน",
+          "value": "100 MΩ min. at 500 VDC"
+        },
+        {
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิใช้งาน",
+          "value": "−30 to 80 °C"
+        },
+        {
+          "label_en": "Approvals",
+          "label_th": "มาตรฐานที่ผ่านการรับรอง",
+          "value": "UL, CSA, TÜV"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/j166_g3na_solid_state_relays_datasheet_en.pdf",
+  "model_prefixes": "G3NA-",
+  "sources": [
+    {
+      "label": "G3NA Solid State Relays datasheet (Cat. No. J166-E1-15), p.1-17",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/j166_g3na_solid_state_relays_datasheet_en.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Rated input voltage",
+        "label_th": "แรงดันอินพุตพิกัด",
+        "value": "5 to 24 VDC (order suffix DC5-24) or 100 to 240 VAC (order suffix AC100-240)"
+      },
+      {
+        "label_en": "Operating input voltage",
+        "label_th": "ช่วงแรงดันอินพุตใช้งาน",
+        "value": "DC input: 4 to 32 VDC; AC input: 75 to 264 VAC"
+      },
+      {
+        "label_en": "Must operate voltage",
+        "label_th": "แรงดันทำงาน",
+        "value": "DC input: 4 VDC max.; AC input: 75 VAC max."
+      },
+      {
+        "label_en": "Must release voltage",
+        "label_th": "แรงดันปล่อย",
+        "value": "DC input: 1 VDC min.; AC input: 20 VAC min."
+      },
+      {
+        "label_en": "Input impedance, AC input",
+        "label_th": "อิมพีแดนซ์อินพุต AC",
+        "value": "72 kΩ ±20% (measured at 240 VAC)"
+      },
+      {
+        "label_en": "Isolation, AC input",
+        "label_th": "การแยกวงจร อินพุต AC",
+        "value": "Photocoupler"
+      },
+      {
+        "label_en": "Operation indicator",
+        "label_th": "ไฟแสดงการทำงาน",
+        "value": "Yes"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "100 MΩ min. at 500 VDC"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "Destruction: 10–55–10 Hz, 0.75 mm single amplitude (1.5 mm double amplitude)"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating −30 to 80 °C, storage −30 to 100 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "Operating 45% to 85%"
+      },
+      {
+        "label_en": "MTTFd (reference value)",
+        "label_th": "MTTFd (ค่าอ้างอิง)",
+        "value": "1,000 years min."
+      },
+      {
+        "label_en": "Dimensions (W × L)",
+        "label_th": "ขนาด (กว้าง × ยาว)",
+        "value": "43 mm max. × 58 mm max."
+      },
+      {
+        "label_en": "Mounting holes",
+        "label_th": "รูยึด",
+        "value": "Two, 4.3 mm dia. or M4, 47.6 ±0.2 mm pitch"
+      },
+      {
+        "label_en": "Terminals",
+        "label_th": "ขั้วต่อ",
+        "value": "Screw terminals; input side M4 × 8"
+      },
+      {
+        "label_en": "Terminal tightening torque",
+        "label_th": "แรงบิดขันขั้วต่อ",
+        "value": "M4: 1.2 N·m; M5: 2.0 N·m"
+      },
+      {
+        "label_en": "Mounting screw torque",
+        "label_th": "แรงบิดขันสกรูยึดตัวรีเลย์",
+        "value": "0.78 to 0.98 N·m"
+      },
+      {
+        "label_en": "Approvals",
+        "label_th": "มาตรฐานที่ผ่านการรับรอง",
+        "value": "UL, CSA, TÜV"
+      }
+    ],
+    "columns": [
+      {
+        "key": "load_v",
+        "label_en": "Rated load voltage",
+        "label_th": "แรงดันโหลดพิกัด",
+        "unit": "",
+        "tab": "Load",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "load_range",
+        "label_en": "Load voltage range",
+        "label_th": "ช่วงแรงดันโหลด",
+        "unit": "",
+        "tab": "Load",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "i_hs",
+        "label_en": "Load current with heat sink, 40°C",
+        "label_th": "กระแสโหลดเมื่อมี heat sink ที่ 40°C",
+        "unit": "A",
+        "tab": "Load",
+        "short_label_en": "With heat sink, 40°C (A)",
+        "short_label_th": "มี heat sink, 40°C (A)",
+        "align": "right"
+      },
+      {
+        "key": "i_free",
+        "label_en": "Load current without heat sink, 40°C",
+        "label_th": "กระแสโหลดเมื่อไม่มี heat sink ที่ 40°C",
+        "unit": "A",
+        "tab": "Load",
+        "short_label_en": "No heat sink, 40°C (A)",
+        "short_label_th": "ไม่มี heat sink, 40°C (A)",
+        "align": "right"
+      },
+      {
+        "key": "inrush",
+        "label_en": "Inrush current, 60 Hz, 1 cycle",
+        "label_th": "กระแสกระชาก 60 Hz 1 ไซเคิล",
+        "unit": "A",
+        "tab": "Load",
+        "short_label_en": "Inrush, 60 Hz 1 cycle (A)",
+        "short_label_th": "กระชาก 60 Hz 1 ไซเคิล (A)",
+        "align": "right"
+      },
+      {
+        "key": "vdrm",
+        "label_en": "VDRM (reference value)",
+        "label_th": "VDRM (ค่าอ้างอิง)",
+        "unit": "V",
+        "tab": "Load",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "zero",
+        "label_en": "Zero cross function",
+        "label_th": "ฟังก์ชัน zero cross",
+        "unit": "",
+        "tab": "Input and timing",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "iso_dc",
+        "label_en": "Isolation, DC input",
+        "label_th": "การแยกวงจร อินพุต DC",
+        "unit": "",
+        "tab": "Input and timing",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "in_dc",
+        "label_en": "Input current max., DC input",
+        "label_th": "กระแสอินพุตสูงสุด อินพุต DC",
+        "unit": "mA",
+        "tab": "Input and timing",
+        "short_label_en": "Input current, DC, max. (mA)",
+        "short_label_th": "กระแสอินพุต DC สูงสุด (mA)",
+        "align": "right"
+      },
+      {
+        "key": "op_dc",
+        "label_en": "Operate time max., DC input",
+        "label_th": "เวลาทำงานสูงสุด อินพุต DC",
+        "unit": "",
+        "tab": "Input and timing",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "op_ac",
+        "label_en": "Operate time max., AC input",
+        "label_th": "เวลาทำงานสูงสุด อินพุต AC",
+        "unit": "",
+        "tab": "Input and timing",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "rel_dc",
+        "label_en": "Release time max., DC input",
+        "label_th": "เวลาปล่อยสูงสุด อินพุต DC",
+        "unit": "",
+        "tab": "Input and timing",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "rel_ac",
+        "label_en": "Release time max., AC input",
+        "label_th": "เวลาปล่อยสูงสุด อินพุต AC",
+        "unit": "",
+        "tab": "Input and timing",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "drop",
+        "label_en": "Output ON voltage drop, max.",
+        "label_th": "แรงดันตกคร่อมขณะ ON สูงสุด",
+        "unit": "V",
+        "tab": "Characteristics",
+        "short_label_en": "ON voltage drop, max. (V)",
+        "short_label_th": "แรงดันตกขณะ ON สูงสุด (V)",
+        "align": "right"
+      },
+      {
+        "key": "leak100",
+        "label_en": "Leakage max., 100 VAC",
+        "label_th": "กระแสรั่วสูงสุด 100 VAC",
+        "unit": "mA",
+        "tab": "Characteristics",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "leak200",
+        "label_en": "Leakage max., 200 V",
+        "label_th": "กระแสรั่วสูงสุด 200 V",
+        "unit": "mA",
+        "tab": "Characteristics",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "leak400",
+        "label_en": "Leakage max., 400 VAC",
+        "label_th": "กระแสรั่วสูงสุด 400 VAC",
+        "unit": "mA",
+        "tab": "Characteristics",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "diel",
+        "label_en": "Dielectric strength, 1 min",
+        "label_th": "ความทนแรงดัน 1 นาที",
+        "unit": "VAC",
+        "tab": "Characteristics",
+        "short_label_en": "Dielectric, 1 min (VAC)",
+        "short_label_th": "ทนแรงดัน 1 นาที (VAC)",
+        "align": "right"
+      },
+      {
+        "key": "screw",
+        "label_en": "Output terminal screw",
+        "label_th": "สกรูขั้วเอาต์พุต",
+        "unit": "",
+        "tab": "Construction",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "rth",
+        "label_en": "Thermal resistance Rth",
+        "label_th": "ความต้านทานความร้อน Rth",
+        "unit": "°C/W",
+        "tab": "Construction",
+        "short_label_en": "Rth (°C/W)",
+        "short_label_th": "Rth (°C/W)",
+        "align": "right"
+      },
+      {
+        "key": "depth",
+        "label_en": "Height above base, max.",
+        "label_th": "ความสูงจากฐาน สูงสุด",
+        "unit": "mm",
+        "tab": "Construction",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight, approx.",
+        "label_th": "น้ำหนักโดยประมาณ",
+        "unit": "g",
+        "tab": "Construction",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "shock",
+        "label_en": "Shock resistance (destruction)",
+        "label_th": "ทนแรงกระแทก (destruction)",
+        "unit": "m/s²",
+        "tab": "Construction",
+        "short_label_en": "Shock resistance (m/s²)",
+        "short_label_th": "ทนแรงกระแทก (m/s²)",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "G3NA-205B-UTU",
+        "specs": {
+          "load_v": "24–240 VAC",
+          "load_range": "19–264 VAC",
+          "i_hs": "0.1–5",
+          "i_free": "0.1–3",
+          "inrush": "60",
+          "vdrm": "600",
+          "zero": "Yes",
+          "iso_dc": "Phototriac",
+          "in_dc": "7",
+          "op_dc": "1/2 load cycle + 1 ms",
+          "op_ac": "3/2 load cycle + 1 ms",
+          "rel_dc": "1/2 load cycle + 1 ms",
+          "rel_ac": "3/2 load cycle + 1 ms",
+          "drop": "1.6 (RMS)",
+          "leak100": "5",
+          "leak200": "10",
+          "leak400": "–",
+          "diel": "2,500",
+          "screw": "M4 × 8",
+          "rth": "3.22",
+          "depth": "27",
+          "weight": "60",
+          "shock": "1,000"
+        }
+      },
+      {
+        "model_code": "G3NA-210B-UTU",
+        "specs": {
+          "load_v": "24–240 VAC",
+          "load_range": "19–264 VAC",
+          "i_hs": "0.1–10",
+          "i_free": "0.1–4",
+          "inrush": "150",
+          "vdrm": "600",
+          "zero": "Yes",
+          "iso_dc": "Phototriac",
+          "in_dc": "7",
+          "op_dc": "1/2 load cycle + 1 ms",
+          "op_ac": "3/2 load cycle + 1 ms",
+          "rel_dc": "1/2 load cycle + 1 ms",
+          "rel_ac": "3/2 load cycle + 1 ms",
+          "drop": "1.6 (RMS)",
+          "leak100": "5",
+          "leak200": "10",
+          "leak400": "–",
+          "diel": "2,500",
+          "screw": "M4 × 8",
+          "rth": "2.62",
+          "depth": "27",
+          "weight": "60",
+          "shock": "1,000"
+        }
+      },
+      {
+        "model_code": "G3NA-220B-UTU",
+        "specs": {
+          "load_v": "24–240 VAC",
+          "load_range": "19–264 VAC",
+          "i_hs": "0.1–20",
+          "i_free": "0.1–4",
+          "inrush": "220",
+          "vdrm": "600",
+          "zero": "Yes",
+          "iso_dc": "Phototriac",
+          "in_dc": "7",
+          "op_dc": "1/2 load cycle + 1 ms",
+          "op_ac": "3/2 load cycle + 1 ms",
+          "rel_dc": "1/2 load cycle + 1 ms",
+          "rel_ac": "3/2 load cycle + 1 ms",
+          "drop": "1.6 (RMS)",
+          "leak100": "5",
+          "leak200": "10",
+          "leak400": "–",
+          "diel": "2,500",
+          "screw": "M4 × 8",
+          "rth": "1.99",
+          "depth": "27",
+          "weight": "60",
+          "shock": "1,000"
+        }
+      },
+      {
+        "model_code": "G3NA-225B-UTU",
+        "specs": {
+          "load_v": "24–240 VAC",
+          "load_range": "19–264 VAC",
+          "i_hs": "0.1–25",
+          "i_free": "0.1–4",
+          "inrush": "220",
+          "vdrm": "600",
+          "zero": "Yes",
+          "iso_dc": "Phototriac",
+          "in_dc": "7",
+          "op_dc": "1/2 load cycle + 1 ms",
+          "op_ac": "3/2 load cycle + 1 ms",
+          "rel_dc": "1/2 load cycle + 1 ms",
+          "rel_ac": "3/2 load cycle + 1 ms",
+          "drop": "1.6 (RMS)",
+          "leak100": "5",
+          "leak200": "10",
+          "leak400": "–",
+          "diel": "2,500",
+          "screw": "M4 × 8",
+          "rth": "1.99",
+          "depth": "27",
+          "weight": "60",
+          "shock": "1,000"
+        }
+      },
+      {
+        "model_code": "G3NA-240B-UTU",
+        "specs": {
+          "load_v": "24–240 VAC",
+          "load_range": "19–264 VAC",
+          "i_hs": "0.1–40",
+          "i_free": "0.1–6",
+          "inrush": "440",
+          "vdrm": "600",
+          "zero": "Yes",
+          "iso_dc": "Phototriac",
+          "in_dc": "7",
+          "op_dc": "1/2 load cycle + 1 ms",
+          "op_ac": "3/2 load cycle + 1 ms",
+          "rel_dc": "1/2 load cycle + 1 ms",
+          "rel_ac": "3/2 load cycle + 1 ms",
+          "drop": "1.6 (RMS)",
+          "leak100": "5",
+          "leak200": "10",
+          "leak400": "–",
+          "diel": "2,500",
+          "screw": "M5 × 12",
+          "rth": "0.45",
+          "depth": "30",
+          "weight": "70",
+          "shock": "300"
+        }
+      },
+      {
+        "model_code": "G3NA-250B-UTU",
+        "specs": {
+          "load_v": "24–240 VAC",
+          "load_range": "19–264 VAC",
+          "i_hs": "0.1–50",
+          "i_free": "0.1–6",
+          "inrush": "440",
+          "vdrm": "600",
+          "zero": "Yes",
+          "iso_dc": "Phototriac",
+          "in_dc": "7",
+          "op_dc": "1/2 load cycle + 1 ms",
+          "op_ac": "3/2 load cycle + 1 ms",
+          "rel_dc": "1/2 load cycle + 1 ms",
+          "rel_ac": "3/2 load cycle + 1 ms",
+          "drop": "1.6 (RMS)",
+          "leak100": "5",
+          "leak200": "10",
+          "leak400": "–",
+          "diel": "2,500",
+          "screw": "M5 × 12",
+          "rth": "0.45",
+          "depth": "30",
+          "weight": "70",
+          "shock": "300"
+        }
+      },
+      {
+        "model_code": "G3NA-275B-UTU-2",
+        "specs": {
+          "load_v": "24–240 VAC",
+          "load_range": "19–264 VAC",
+          "i_hs": "1–75",
+          "i_free": "1–7",
+          "inrush": "800",
+          "vdrm": "600",
+          "zero": "Yes",
+          "iso_dc": "Phototriac",
+          "in_dc": "7",
+          "op_dc": "1/2 load cycle + 1 ms",
+          "op_ac": "3/2 load cycle + 1 ms",
+          "rel_dc": "1/2 load cycle + 1 ms",
+          "rel_ac": "3/2 load cycle + 1 ms",
+          "drop": "1.6 (RMS)",
+          "leak100": "5",
+          "leak200": "10",
+          "leak400": "–",
+          "diel": "2,500",
+          "screw": "M5 × 12",
+          "rth": "0.45",
+          "depth": "30",
+          "weight": "120",
+          "shock": "300"
+        }
+      },
+      {
+        "model_code": "G3NA-290B-UTU-2",
+        "specs": {
+          "load_v": "24–240 VAC",
+          "load_range": "19–264 VAC",
+          "i_hs": "1–90",
+          "i_free": "1–7",
+          "inrush": "1,000",
+          "vdrm": "600",
+          "zero": "Yes",
+          "iso_dc": "Phototriac",
+          "in_dc": "7",
+          "op_dc": "1/2 load cycle + 1 ms",
+          "op_ac": "3/2 load cycle + 1 ms",
+          "rel_dc": "1/2 load cycle + 1 ms",
+          "rel_ac": "3/2 load cycle + 1 ms",
+          "drop": "1.6 (RMS)",
+          "leak100": "5",
+          "leak200": "10",
+          "leak400": "–",
+          "diel": "2,500",
+          "screw": "M5 × 12",
+          "rth": "0.45",
+          "depth": "30",
+          "weight": "120",
+          "shock": "300"
+        }
+      },
+      {
+        "model_code": "G3NA-410B-UTU",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_hs": "0.2–10",
+          "i_free": "0.2–4",
+          "inrush": "150",
+          "vdrm": "1,200",
+          "zero": "Yes",
+          "iso_dc": "Photocoupler",
+          "in_dc": "5",
+          "op_dc": "1/2 load cycle + 1 ms",
+          "op_ac": "3/2 load cycle + 1 ms",
+          "rel_dc": "1/2 load cycle + 1 ms",
+          "rel_ac": "3/2 load cycle + 1 ms",
+          "drop": "1.8 (RMS)",
+          "leak100": "–",
+          "leak200": "10",
+          "leak400": "20",
+          "diel": "4,000",
+          "screw": "M4 × 8",
+          "rth": "0.45",
+          "depth": "30",
+          "weight": "80",
+          "shock": "300"
+        }
+      },
+      {
+        "model_code": "G3NA-420B-UTU",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_hs": "0.2–20",
+          "i_free": "0.2–4",
+          "inrush": "220",
+          "vdrm": "1,200",
+          "zero": "Yes",
+          "iso_dc": "Photocoupler",
+          "in_dc": "5",
+          "op_dc": "1/2 load cycle + 1 ms",
+          "op_ac": "3/2 load cycle + 1 ms",
+          "rel_dc": "1/2 load cycle + 1 ms",
+          "rel_ac": "3/2 load cycle + 1 ms",
+          "drop": "1.8 (RMS)",
+          "leak100": "–",
+          "leak200": "10",
+          "leak400": "20",
+          "diel": "4,000",
+          "screw": "M4 × 8",
+          "rth": "0.45",
+          "depth": "30",
+          "weight": "80",
+          "shock": "300"
+        }
+      },
+      {
+        "model_code": "G3NA-425B-UTU-2",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_hs": "0.2–25",
+          "i_free": "0.2–4",
+          "inrush": "220",
+          "vdrm": "1,200",
+          "zero": "Yes",
+          "iso_dc": "Photocoupler",
+          "in_dc": "5",
+          "op_dc": "1/2 load cycle + 1 ms",
+          "op_ac": "3/2 load cycle + 1 ms",
+          "rel_dc": "1/2 load cycle + 1 ms",
+          "rel_ac": "3/2 load cycle + 1 ms",
+          "drop": "1.8 (RMS)",
+          "leak100": "–",
+          "leak200": "10",
+          "leak400": "20",
+          "diel": "4,000",
+          "screw": "M4 × 8",
+          "rth": "0.45",
+          "depth": "30",
+          "weight": "80",
+          "shock": "300"
+        }
+      },
+      {
+        "model_code": "G3NA-440B-UTU-2",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_hs": "0.2–40",
+          "i_free": "0.2–6",
+          "inrush": "440",
+          "vdrm": "1,200",
+          "zero": "Yes",
+          "iso_dc": "Photocoupler",
+          "in_dc": "5",
+          "op_dc": "1/2 load cycle + 1 ms",
+          "op_ac": "3/2 load cycle + 1 ms",
+          "rel_dc": "1/2 load cycle + 1 ms",
+          "rel_ac": "3/2 load cycle + 1 ms",
+          "drop": "1.8 (RMS)",
+          "leak100": "–",
+          "leak200": "10",
+          "leak400": "20",
+          "diel": "4,000",
+          "screw": "M5 × 12",
+          "rth": "0.45",
+          "depth": "30",
+          "weight": "80",
+          "shock": "300"
+        }
+      },
+      {
+        "model_code": "G3NA-450B-UTU-2",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_hs": "0.2–50",
+          "i_free": "0.2–6",
+          "inrush": "440",
+          "vdrm": "1,200",
+          "zero": "Yes",
+          "iso_dc": "Photocoupler",
+          "in_dc": "5",
+          "op_dc": "1/2 load cycle + 1 ms",
+          "op_ac": "3/2 load cycle + 1 ms",
+          "rel_dc": "1/2 load cycle + 1 ms",
+          "rel_ac": "3/2 load cycle + 1 ms",
+          "drop": "1.8 (RMS)",
+          "leak100": "–",
+          "leak200": "10",
+          "leak400": "20",
+          "diel": "4,000",
+          "screw": "M5 × 12",
+          "rth": "0.45",
+          "depth": "30",
+          "weight": "80",
+          "shock": "300"
+        }
+      },
+      {
+        "model_code": "G3NA-475B-UTU-2",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_hs": "1–75",
+          "i_free": "1–7",
+          "inrush": "800",
+          "vdrm": "1,200",
+          "zero": "Yes",
+          "iso_dc": "Photocoupler",
+          "in_dc": "7",
+          "op_dc": "1/2 load cycle + 1 ms",
+          "op_ac": "3/2 load cycle + 1 ms",
+          "rel_dc": "1/2 load cycle + 1 ms",
+          "rel_ac": "3/2 load cycle + 1 ms",
+          "drop": "1.8 (RMS)",
+          "leak100": "–",
+          "leak200": "10",
+          "leak400": "20",
+          "diel": "4,000",
+          "screw": "M5 × 12",
+          "rth": "0.45",
+          "depth": "30",
+          "weight": "120",
+          "shock": "300"
+        }
+      },
+      {
+        "model_code": "G3NA-490B-UTU-2",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_hs": "1–90",
+          "i_free": "1–7",
+          "inrush": "1,000",
+          "vdrm": "1,200",
+          "zero": "Yes",
+          "iso_dc": "Photocoupler",
+          "in_dc": "7",
+          "op_dc": "1/2 load cycle + 1 ms",
+          "op_ac": "3/2 load cycle + 1 ms",
+          "rel_dc": "1/2 load cycle + 1 ms",
+          "rel_ac": "3/2 load cycle + 1 ms",
+          "drop": "1.8 (RMS)",
+          "leak100": "–",
+          "leak200": "10",
+          "leak400": "20",
+          "diel": "4,000",
+          "screw": "M5 × 12",
+          "rth": "0.45",
+          "depth": "30",
+          "weight": "120",
+          "shock": "300"
+        }
+      },
+      {
+        "model_code": "G3NA-D210B-UTU",
+        "specs": {
+          "load_v": "5–200 VDC",
+          "load_range": "4–220 VDC",
+          "i_hs": "0.1–10",
+          "i_free": "0.1–4",
+          "inrush": "20 (10 ms)",
+          "vdrm": "400 (VCEO)",
+          "zero": "–",
+          "iso_dc": "Photocoupler",
+          "in_dc": "5",
+          "op_dc": "1 ms",
+          "op_ac": "30 ms",
+          "rel_dc": "5 ms",
+          "rel_ac": "30 ms",
+          "drop": "1.5",
+          "leak100": "–",
+          "leak200": "5 (VDC)",
+          "leak400": "–",
+          "diel": "2,500",
+          "screw": "M4 × 8",
+          "rth": "2.62",
+          "depth": "27",
+          "weight": "70",
+          "shock": "300"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "Y92B-N50",
+        "category_en": "Heat sink, DIN track",
+        "category_th": "Heat sink ติดตั้งบนราง DIN",
+        "description_en": "For G3NA-205B-UTU, G3NA-210B-UTU, G3NA-D210B-UTU, G3NA-410B-UTU; Rth 2.8 °C/W, approx. 200 g",
+        "description_th": "สำหรับ G3NA-205B-UTU, G3NA-210B-UTU, G3NA-D210B-UTU, G3NA-410B-UTU; Rth 2.8 °C/W น้ำหนักประมาณ 200 g"
+      },
+      {
+        "model_code": "Y92B-N100",
+        "category_en": "Heat sink, DIN track",
+        "category_th": "Heat sink ติดตั้งบนราง DIN",
+        "description_en": "For G3NA-220B-UTU, G3NA-420B-UTU; Rth 1.63 °C/W, approx. 400 g",
+        "description_th": "สำหรับ G3NA-220B-UTU, G3NA-420B-UTU; Rth 1.63 °C/W น้ำหนักประมาณ 400 g"
+      },
+      {
+        "model_code": "Y92B-N150",
+        "category_en": "Heat sink, DIN track",
+        "category_th": "Heat sink ติดตั้งบนราง DIN",
+        "description_en": "For G3NA-225B-UTU, G3NA-240B-UTU, G3NA-425B-UTU-2, G3NA-440B-UTU-2; Rth 1.38 °C/W, approx. 560 g",
+        "description_th": "สำหรับ G3NA-225B-UTU, G3NA-240B-UTU, G3NA-425B-UTU-2, G3NA-440B-UTU-2; Rth 1.38 °C/W น้ำหนักประมาณ 560 g"
+      },
+      {
+        "model_code": "Y92B-P250",
+        "category_en": "Heat sink, DIN track",
+        "category_th": "Heat sink ติดตั้งบนราง DIN",
+        "description_en": "For G3NA-250B-UTU, G3NA-450B-UTU-2; Rth 0.70 °C/W",
+        "description_th": "สำหรับ G3NA-250B-UTU, G3NA-450B-UTU-2; Rth 0.70 °C/W"
+      },
+      {
+        "model_code": "Y92B-P250NF",
+        "category_en": "Heat sink with fan",
+        "category_th": "Heat sink พร้อมพัดลม",
+        "description_en": "For G3NA-275B-UTU-2, G3NA-290B-UTU-2, G3NA-475B-UTU-2, G3NA-490B-UTU-2; Rth 0.46 °C/W, approx. 2.5 kg; 200 VAC fan, NC thermostat (approx. 90 °C), ambient −30 to 70 °C",
+        "description_th": "สำหรับ G3NA-275B-UTU-2, G3NA-290B-UTU-2, G3NA-475B-UTU-2, G3NA-490B-UTU-2; Rth 0.46 °C/W น้ำหนักประมาณ 2.5 kg; พัดลม 200 VAC, เทอร์โมสตัท NC (ประมาณ 90 °C), อุณหภูมิใช้งาน −30 ถึง 70 °C"
+      },
+      {
+        "model_code": "Y92B-A100",
+        "category_en": "Heat sink, screw mount",
+        "category_th": "Heat sink ยึดด้วยสกรู",
+        "description_en": "For G3NA-205B-UTU, G3NA-210B-UTU, G3NA-D210B-UTU, G3NA-220B-UTU, G3NA-410B-UTU, G3NA-420B-UTU; Rth 1.63 °C/W, approx. 210 g",
+        "description_th": "สำหรับ G3NA-205B-UTU, G3NA-210B-UTU, G3NA-D210B-UTU, G3NA-220B-UTU, G3NA-410B-UTU, G3NA-420B-UTU; Rth 1.63 °C/W น้ำหนักประมาณ 210 g"
+      },
+      {
+        "model_code": "Y92B-A150N",
+        "category_en": "Heat sink, screw mount",
+        "category_th": "Heat sink ยึดด้วยสกรู",
+        "description_en": "For G3NA-225B-UTU, G3NA-240B-UTU, G3NA-425B-UTU-2, G3NA-440B-UTU-2; Rth 1.37 °C/W, approx. 310 g",
+        "description_th": "สำหรับ G3NA-225B-UTU, G3NA-240B-UTU, G3NA-425B-UTU-2, G3NA-440B-UTU-2; Rth 1.37 °C/W น้ำหนักประมาณ 310 g"
+      },
+      {
+        "model_code": "Y92B-A250",
+        "category_en": "Heat sink, screw mount",
+        "category_th": "Heat sink ยึดด้วยสกรู",
+        "description_en": "For G3NA-440B-UTU-2; Rth 1.00 °C/W, approx. 510 g",
+        "description_th": "สำหรับ G3NA-440B-UTU-2; Rth 1.00 °C/W น้ำหนักประมาณ 510 g"
+      },
+      {
+        "model_code": "R99-12 FOR G3NA",
+        "category_en": "One-touch mounting plate",
+        "category_th": "แผ่นยึด One-touch",
+        "description_en": "Mounts any G3NA on DIN track; use within the load current rating without heat sink",
+        "description_th": "ใช้ยึด G3NA ทุกรุ่นบนราง DIN ต้องใช้งานภายในพิกัดกระแสแบบไม่มี heat sink"
+      },
+      {
+        "model_code": "PFP-100N",
+        "category_en": "DIN track",
+        "category_th": "ราง DIN",
+        "description_en": "For the R99-12 FOR G3NA mounting plate",
+        "description_th": "สำหรับแผ่นยึด R99-12 FOR G3NA"
+      },
+      {
+        "model_code": "PFP-100N2",
+        "category_en": "DIN track",
+        "category_th": "ราง DIN",
+        "description_en": "For the R99-12 FOR G3NA mounting plate",
+        "description_th": "สำหรับแผ่นยึด R99-12 FOR G3NA"
+      },
+      {
+        "model_code": "PFP-M",
+        "category_en": "End plate",
+        "category_th": "End plate",
+        "description_en": "Attach to both ends of Y92B-P250NF units on DIN track",
+        "description_th": "ติดที่ปลายทั้งสองด้านของ Y92B-P250NF บนราง DIN"
+      },
+      {
+        "model_code": "R87F-A4A-93HP",
+        "category_en": "Replacement fan",
+        "category_th": "พัดลมสำรอง",
+        "description_en": "200 VAC fan for Y92B-P250NF",
+        "description_th": "พัดลม 200 VAC สำหรับ Y92B-P250NF"
+      },
+      {
+        "model_code": "R87F-PC",
+        "category_en": "Fan power cable",
+        "category_th": "สายไฟพัดลม",
+        "description_en": "1 m plug cable for the Y92B-P250NF fan, UL certified",
+        "description_th": "สายพร้อมปลั๊ก 1 m สำหรับพัดลมของ Y92B-P250NF ผ่านการรับรอง UL"
+      },
+      {
+        "model_code": "R87F-PC-20",
+        "category_en": "Fan power cable",
+        "category_th": "สายไฟพัดลม",
+        "description_en": "2 m plug cable for the Y92B-P250NF fan, UL certified",
+        "description_th": "สายพร้อมปลั๊ก 2 m สำหรับพัดลมของ Y92B-P250NF ผ่านการรับรอง UL"
+      },
+      {
+        "model_code": "R87F-PCJT",
+        "category_en": "Fan power cable",
+        "category_th": "สายไฟพัดลม",
+        "description_en": "1 m plug cable for the Y92B-P250NF fan, complies with the Japanese Electrical Appliance and Material Safety Law",
+        "description_th": "สายพร้อมปลั๊ก 1 m สำหรับพัดลมของ Y92B-P250NF เป็นไปตามกฎหมายความปลอดภัยเครื่องใช้ไฟฟ้าของญี่ปุ่น"
+      },
+      {
+        "model_code": "R87F-PCJT-20",
+        "category_en": "Fan power cable",
+        "category_th": "สายไฟพัดลม",
+        "description_en": "2 m plug cable for the Y92B-P250NF fan, complies with the Japanese Electrical Appliance and Material Safety Law",
+        "description_th": "สายพร้อมปลั๊ก 2 m สำหรับพัดลมของ Y92B-P250NF เป็นไปตามกฎหมายความปลอดภัยเครื่องใช้ไฟฟ้าของญี่ปุ่น"
+      }
+    ]
+  },
+  "_report": {
+    "status": "complete",
+    "comparison_sources": [
+      {
+        "label": "Cat. No. J166-E1-15 p.1 (features, model number legend, order-close notice), p.2 (list of models), p.3 (accessories), p.4 (input and output ratings), p.5 (characteristics), p.6 (load current vs. ambient temperature), p.8 (thermal resistance), p.9-12 (dimensions), p.13-16 (precautions, fan)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/j166_g3na_solid_state_relays_datasheet_en.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / highlights",
+        "text": "Whole text",
+        "why": "Summarized from J166-E1-15 p.1-5, p.9 and p.13."
+      },
+      {
+        "field": "spec_groups",
+        "text": "Whole section",
+        "why": "Summary of the comparison data."
+      },
+      {
+        "field": "key_specs",
+        "text": "5–90 A, 24–480 VAC",
+        "why": "Ranges joined across models: 24–240 VAC and 200–480 VAC are separate model groups; the 480 VAC group starts at 10 A."
+      },
+      {
+        "field": "key_specs / spec_groups derating",
+        "text": "Load current is derated above 40 °C",
+        "why": "Read from the load current curves on p.6."
+      },
+      {
+        "field": "comparison.models",
+        "text": "16 rows",
+        "why": "One row per base model. Each is ordered with DC5-24 or AC100-240 input (32 order codes on p.2); input-dependent values are in separate DC / AC columns or in common."
+      },
+      {
+        "field": "comparison.models load current",
+        "text": "0.1–5 etc.",
+        "why": "Lower limit = minimum load current, upper limit = maximum, both at 40 °C, as printed on p.4."
+      },
+      {
+        "field": "comparison.models depth",
+        "text": "27 / 30 mm",
+        "why": "Largest height in the p.9 drawings; the same drawings also give 25 / 28 mm max. for the lower outline."
+      },
+      {
+        "field": "highlights protective cover",
+        "text": "Covers the charged terminals",
+        "why": "p.1 says only 'Protective cover for greater safety'; terminals taken from the cautions on p.13."
+      },
+      {
+        "field": "common dimensions",
+        "text": "43 mm max. × 58 mm max.",
+        "why": "Same in all p.9 drawings; W × L naming is ours."
+      },
+      {
+        "field": "comparison.accessories",
+        "text": "PFP-100N, PFP-100N2, PFP-M, R87F-…",
+        "why": "Taken from the notes on p.10 and p.15, not from the accessory list on p.3. G3NE models that share the heat sinks are left out."
+      },
+      {
+        "field": "model_prefixes",
+        "text": "G3NA-",
+        "why": "Input voltage is added when ordering (example G3NA-210B-UTU DC5-24), so DB codes may be longer."
+      }
+    ],
+    "review": [
+      {
+        "field": "discontinued models",
+        "text": "Models without -UTU; models with rated input AC 100-120 or AC 200-240",
+        "why": "Marked by Omron as closing orders at the end of March 2020: treated as discontinued and not listed as rows. DB products with these codes need checking.",
+        "source": "J166-E1-15 p.1"
+      },
+      {
+        "field": "applications / application_items",
+        "text": "Empty",
+        "why": "The datasheet has no application list; left empty.",
+        "source": "J166-E1-15 p.1-17"
+      },
+      {
+        "field": "comparison I²t, applicable heater load, approval file numbers",
+        "text": "Not listed",
+        "why": "Not given in the datasheet; no column added.",
+        "source": "J166-E1-15 p.4-5"
+      },
+      {
+        "field": "common ambient temperature",
+        "text": "Operating −30 to 80 °C, storage −30 to 100 °C",
+        "why": "Conflict: p.5 characteristics give these values, but p.14 says do not use outside −20 to 60 °C and do not store outside −30 to 70 °C. p.5 values shown.",
+        "source": "J166-E1-15 p.5 vs p.14"
+      },
+      {
+        "field": "comparison i_hs G3NA-440B-UTU-2",
+        "text": "0.2–40 A at 40 °C",
+        "why": "p.4 gives 40 A at 40 °C with heat sink, but the p.6 curve for Y92B-A150N / Y92B-N150 starts to fall before 40 °C; only the Y92B-A250 (1 °C/W) curve holds 40 A up to 40 °C.",
+        "source": "J166-E1-15 p.4 vs p.6"
+      },
+      {
+        "field": "comparison.accessories Y92B-P250NF Rth",
+        "text": "0.46 °C/W",
+        "why": "p.8 gives 0.46 °C/W; the p.6 curves are labelled 0.6 °C/W (275B / 475B) and 0.3 °C/W (290B / 490B) with heat sink.",
+        "source": "J166-E1-15 p.8 vs p.6"
+      },
+      {
+        "field": "comparison iso_dc",
+        "text": "Phototriac on 200 V models, Photocoupler on 400 V and DC output models",
+        "why": "p.2 has one merged Photocoupler cell from G3NA-290B-UTU-2 AC100-240 down to G3NA-D210B-UTU; read as applying to both inputs of the 400 V and DC output models.",
+        "source": "J166-E1-15 p.2"
+      },
+      {
+        "field": "comparison inrush / vdrm / leak200 G3NA-D210B-UTU",
+        "text": "20 A (10 ms); 400 V VCEO; 5 mA at 200 VDC",
+        "why": "The DC output model uses other conditions than the column header (10 ms instead of 60 Hz 1 cycle, VCEO instead of VDRM, VDC instead of VAC); shown in brackets in the cell.",
+        "source": "J166-E1-15 p.4-5"
+      },
+      {
+        "field": "comparison inrush",
+        "text": "60 to 1,000 A",
+        "why": "Non-repetitive values. For repetitive inrush the lower dotted curves on p.7 apply; no numbers are printed for them.",
+        "source": "J166-E1-15 p.4, p.7"
+      },
+      {
+        "field": "comparison rth",
+        "text": "G3NA-275B / 290B / 475B / 490B-UTU-2: 0.45 °C/W",
+        "why": "p.8 prints these four models without the -2 suffix (G3NA-275B-UTU etc.); read as the -UTU-2 models. Values are headed 'Examples'.",
+        "source": "J166-E1-15 p.8 vs p.2"
+      },
+      {
+        "field": "comparison.accessories Y92B-A150N / Y92B-A100",
+        "text": "For G3NA-425B-UTU-2 / G3NA-D210B-UTU",
+        "why": "p.12 prints G3NA-425B-UTU and G3NA-D210B; p.3 prints G3NA-425B-UTU-2 and G3NA-D210B-UTU. p.3 names used.",
+        "source": "J166-E1-15 p.3 vs p.12"
+      },
+      {
+        "field": "comparison load_v 200 V models",
+        "text": "24–240 VAC",
+        "why": "Loss time increases below 75 VAC (note 2); Omron asks to confirm operation with the actual load.",
+        "source": "J166-E1-15 p.2, p.16"
+      },
+      {
+        "field": "model code suffix -2",
+        "text": "-UTU-2",
+        "why": "The model number legend explains only UTU; the meaning of -2 is not given.",
+        "source": "J166-E1-15 p.1-2"
+      },
+      {
+        "field": "common approvals",
+        "text": "UL, CSA, TÜV",
+        "why": "A CE mark is also shown as a logo on p.1, but the text names only UL, CSA and TÜV; EMC compliance needs external parts (p.16). CE not listed.",
+        "source": "J166-E1-15 p.1, p.2, p.16"
+      },
+      {
+        "field": "comparison rth G3NA-225B-UTU",
+        "text": "1.99 °C/W",
+        "why": "Merged cells in the table: 1.99 is read as covering G3NA-220B and G3NA-225B, 0.45 as covering G3NA-240B to G3NA-490B. No value is printed on the G3NA-225B line itself, so the cell borders need checking in the PDF.",
+        "source": "J166-E1-15 p.8"
+      }
+    ],
+    "needs_manual_download": [],
+    "discontinued": "Order close at the end of March 2020 (p.1): models without -UTU (not certified by TÜV), and models with rated input voltage AC 100-120 or AC 200-240. No individual model codes are listed.",
+    "notes": "Cat. No. J166-E1-15, printed date code 0926 (1206), CSM_2_12."
+  }
+}
