@@ -142,7 +142,7 @@ export default function AdminAboutUsTimelineForm() {
           imageUrl={form.imageUrl}
           value={form.imagePosition}
           aspectRatio={16 / 9}
-          label="จัดตำแหน่งรูป — ส่วนที่จะแสดงเต็มจอในหน้าประวัติบริษัท"
+          label="จัดตำแหน่งรูป — ส่วนที่จะแสดงเต็มจอในหน้าเกี่ยวกับเรา"
           onChange={(pos) => set("imagePosition")(pos || "")}
         />
         <label className="contact-form__field" style={{ marginTop: 16 }}>

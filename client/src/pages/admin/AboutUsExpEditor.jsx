@@ -9,7 +9,7 @@ import { translations } from "../../i18n/translations.js";
 import { InlineInput, ItemTools } from "./AboutUsWhyEditor.jsx";
 
 /**
- * Admin > History: the "Our Experience" slides laid out as on the site
+ * Admin > About Us: the "Our Experience" slides laid out as on the site
  * (WorkSection in components/AboutUsSections.jsx), one slide at a time — the
  * label above them and, per slide, the photo, two title lines, tagline, text,
  * icon labels, an optional button and whether the brand logos show. Stored in
@@ -34,8 +34,8 @@ const parseSlides = (text) => {
  * older per-position photo list, exp_images) gives each slide its photo.
  */
 export function builtInExpSlides(photos = []) {
-  const en = translations.en.history.expSlides;
-  const th = translations.th.history.expSlides;
+  const en = translations.en.aboutUs.expSlides;
+  const th = translations.th.aboutUs.expSlides;
   return en.map((s, i) => ({
     title1_en: s.title[0],
     title1_th: th[i]?.title[0] || "",
@@ -63,7 +63,7 @@ const emptySlide = () => ({
 export default function AboutUsExpEditor({ form, lang, onChange }) {
   const [active, setActive] = useState(0);
   const [picker, setPicker] = useState(null); // feature index whose icon picker is open
-  const t = translations[lang]?.history || translations.en.history;
+  const t = translations[lang]?.aboutUs || translations.en.aboutUs;
   const other = lang === "th" ? "en" : "th";
 
   const slides = parseSlides(form.exp_slides);

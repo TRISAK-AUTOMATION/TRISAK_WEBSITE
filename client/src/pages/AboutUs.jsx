@@ -11,7 +11,7 @@ import { TodaySection, WorkSection, ClosingSection, localizeExpSlides } from "..
 
 export const BRANDS = ["OMRON", "YASKAWA", "NITTO"];
 
-// Company Introduction photo when none is uploaded in Admin > History.
+// Company Introduction photo when none is uploaded in Admin > About Us.
 export const INTRO_IMAGE_DEFAULT = "/images/solutions/smart-factory.webp";
 
 // A stat's unit/suffix attaches directly to symbols ("30+"), but gets a
@@ -105,7 +105,7 @@ export const storyEntries = (items, brands) => {
 export default function AboutUs() {
   const { t, lang } = useLanguage();
   // Timeline / statistics come from the database
-  // (Admin → History). The built-in translations below are only a safety
+  // (Admin → About Us). The built-in translations below are only a safety
   // net for when that request fails, so the page never renders empty.
   // A previous visit (or the header's hover prefetch) may already hold the
   // data; it is shown at once and refreshed in the background.
@@ -158,8 +158,8 @@ export default function AboutUs() {
       icon: s.icon,
     }));
   } else if (aboutUsFailed) {
-    timeline = t("history.milestones").map((m) => ({ id: m.title, ...m, body: m.body, image: null }));
-    stats = t("history.stats").map((s) => ({ id: s.label, num: s.num, unit: "", label: s.label }));
+    timeline = t("aboutUs.milestones").map((m) => ({ id: m.title, ...m, body: m.body, image: null }));
+    stats = t("aboutUs.stats").map((s) => ({ id: s.label, num: s.num, unit: "", label: s.label }));
   }
 
   // Reads `${field}_${lang}` from the admin-editable about_content
@@ -177,12 +177,12 @@ export default function AboutUs() {
 
   return (
     <div className="history-page" ref={pageRef}>
-      <SectionNav rootRef={pageRef} labels={t("history.sectionNav")} />
+      <SectionNav rootRef={pageRef} labels={t("aboutUs.sectionNav")} />
       <AboutUsStory
         photo={loaded ? aboutContent?.intro_image || INTRO_IMAGE_DEFAULT : null}
-        title={ac("intro_title", t("history.introTitle"))}
+        title={ac("intro_title", t("aboutUs.introTitle"))}
         entries={storyEntries(timeline, brands)}
-        labels={t("history.story")}
+        labels={t("aboutUs.story")}
       />
 
       {/* The rest waits for the data: no built-in placeholder copy or default
@@ -191,49 +191,49 @@ export default function AboutUs() {
       {loaded && (
         <>
           <TodaySection
-            eyebrow={t("history.todayEyebrow")}
+            eyebrow={t("aboutUs.todayEyebrow")}
             years={yearsActive}
-            yearsLabel={t("history.factYears")}
-            body={ac("intro_body", t("history.introBody"))}
+            yearsLabel={t("aboutUs.factYears")}
+            body={ac("intro_body", t("aboutUs.introBody"))}
             stats={stats}
             unitSep={unitSep}
             since={
               founded
-                ? { label: t("history.todaySince"), year: lang === "th" ? founded + 543 : founded, today: t("history.todayEyebrow") }
+                ? { label: t("aboutUs.todaySince"), year: lang === "th" ? founded + 543 : founded, today: t("aboutUs.todayEyebrow") }
                 : undefined
             }
           />
 
           <BusinessFields
-            title={ac("biz_title", t("history.bizTitle"))}
-            lede={ac("biz_lede", t("history.bizLede"))}
-            fields={localizeIconList(aboutContent?.biz_fields, lang, t("history.bizFields"))}
+            title={ac("biz_title", t("aboutUs.bizTitle"))}
+            lede={ac("biz_lede", t("aboutUs.bizLede"))}
+            fields={localizeIconList(aboutContent?.biz_fields, lang, t("aboutUs.bizFields"))}
             logos={<PartnerBrands brands={brands} linked={false} />}
           />
 
           <WhyTrisak
-            title={ac("why_title", t("history.whyTitle"))}
-            lede={ac("why_lede", t("history.whyLede"))}
-            reasons={localizeIconList(aboutContent?.why_reasons, lang, t("history.whyReasons"))}
-            processTitle={ac("why_process_title", t("history.whyProcessTitle"))}
-            steps={localizeIconList(aboutContent?.why_steps, lang, t("history.whySteps"))}
+            title={ac("why_title", t("aboutUs.whyTitle"))}
+            lede={ac("why_lede", t("aboutUs.whyLede"))}
+            reasons={localizeIconList(aboutContent?.why_reasons, lang, t("aboutUs.whyReasons"))}
+            processTitle={ac("why_process_title", t("aboutUs.whyProcessTitle"))}
+            steps={localizeIconList(aboutContent?.why_steps, lang, t("aboutUs.whySteps"))}
             bgImage={aboutContent?.why_bg_image}
             bgPosition={aboutContent?.why_bg_position}
-            ctaLabel={t("history.whyCta")}
+            ctaLabel={t("aboutUs.whyCta")}
           />
 
           <WorkSection
-            label={ac("exp_title", t("history.experienceTitle"))}
-            slides={localizeExpSlides(aboutContent?.exp_slides, lang, t("history.expSlides"))}
+            label={ac("exp_title", t("aboutUs.experienceTitle"))}
+            slides={localizeExpSlides(aboutContent?.exp_slides, lang, t("aboutUs.expSlides"))}
             photos={expPhotos(aboutContent)}
-            labels={t("history.expSlider")}
+            labels={t("aboutUs.expSlider")}
             logos={<PartnerBrands brands={brands} />}
           />
 
           <ClosingSection
-            eyebrow={ac("partners_eyebrow", t("history.partnersEyebrow"))}
-            title={t("history.ctaTitle")}
-            sub={t("history.ctaSub")}
+            eyebrow={ac("partners_eyebrow", t("aboutUs.partnersEyebrow"))}
+            title={t("aboutUs.ctaTitle")}
+            sub={t("aboutUs.ctaSub")}
             logos={<PartnerBrands brands={brands} linked={false} />}
             contactLabel={t("common.contactUs")}
             productsLabel={t("common.viewProducts")}

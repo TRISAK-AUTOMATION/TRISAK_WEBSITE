@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Icon } from "./WhyTrisak.jsx";
 import { objectPositionStyle } from "../utils/imagePosition.js";
 
-// Built-in photo per field, used when Admin > History has none for it.
+// Built-in photo per field, used when Admin > About Us has none for it.
 export const FIELD_IMAGES = [
   "/images/solutions/hmi-plc.webp",
   "/images/solutions/robotics.webp",
@@ -16,7 +16,7 @@ const AUTO_MS = 3500; // how long each field stays on the stage when it plays by
 const photo = (f, i) => f.image || FIELD_IMAGES[i % FIELD_IMAGES.length];
 
 /**
- * History page: "Our Business Fields" on a navy band. Desktop: the four
+ * About Us page: "Our Business Fields" on a navy band. Desktop: the four
  * fields as a numbered list (tabs) beside one large photo stage that shows
  * the chosen field — hover, focus, click or ↑/↓ picks one. Small screens:
  * each field opens out under its own row instead. Copy comes from

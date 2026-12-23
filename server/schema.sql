@@ -323,9 +323,9 @@ CREATE TABLE home_content (
 );
 
 -- ============================================================
--- history_timeline / history_stats / history_org_nodes — the History
+-- history_timeline / history_stats / history_org_nodes — the About Us
 -- page's Timeline, Statistics and Organization Structure sections.
--- Managed from Admin > Edit > History (tabs). Each row has _en/_th
+-- Managed from Admin > Edit > About Us (tabs). Each row has _en/_th
 -- text, an is_active flag and a sort_order; org nodes use parent_id
 -- to form the chart (NULL = top level).
 -- ============================================================
@@ -703,7 +703,7 @@ INSERT INTO menu_items (location, label_en, label_th, url, sort_order) VALUES
   ('header', 'Automation Solution', 'โซลูชันระบบอัตโนมัติ', '/automation-solution', 4),
   ('header', 'Contacts', 'ติดต่อเรา', '/contacts', 5),
   ('footer', 'Home', 'หน้าแรก', '/', 1),
-  ('footer', 'History', 'ประวัติบริษัท', '/aboutus', 2),
+  ('footer', 'About Us', 'เกี่ยวกับเรา', '/aboutus', 2),
   ('footer', 'Products', 'สินค้า', '/products', 3),
   ('footer', 'Automation Solution', 'โซลูชันระบบอัตโนมัติ', '/automation-solution', 4),
   ('footer', 'Contacts', 'ติดต่อเรา', '/contacts', 5);
@@ -962,7 +962,7 @@ FROM products a, products b
 WHERE a.slug = 'omron-nx1p2'
   AND b.slug IN ('omron-nx102', 'omron-nx701', 'omron-nx-ecc201', 'omron-nx-ad2203');
 
--- History page: built-in content, so the public page looks unchanged on a fresh install.
+-- About Us page: built-in content, so the public page looks unchanged on a fresh install.
 INSERT INTO history_timeline (year_en, year_th, title_en, title_th, description_en, description_th, sort_order)
 SELECT * FROM (VALUES
   ('Founding', 'ก่อตั้ง',

@@ -22,7 +22,7 @@ TRISAK is an authorized distributor: genuine OMRON, YASKAWA and NITTO products s
 
 ## Capabilities and Constraints
 - Stack: React (Vite) client, Node/Express API, PostgreSQL.
-- Pages: Home, History, Products (category / brand / series / product detail), Automation Solution, Career, Contacts.
+- Pages: Home, About Us, Products (category / brand / series / product detail), Automation Solution, Career, Contacts.
 - Site copy also describes engineering solutions (design, integration, commissioning) and technical support; these exist but are not the confirmed differentiator.
 - Group includes TRISAK, FACCO and HTC (logos in `client/src/assets/logos/`); how much to present the group is undecided.
 
@@ -31,7 +31,7 @@ TRISAK is an authorized distributor: genuine OMRON, YASKAWA and NITTO products s
 - Authorized-distributor relationship with OMRON, YASKAWA, NITTO must be stated accurately.
 
 ## Evidence on Hand
-- Company timeline and brand partnerships in History content (editable in admin).
+- Company timeline and brand partnerships in About Us content (editable in admin).
 - Solution imagery: `client/src/assets/solutions/`.
 - No testimonials, customer names, case studies or figures are confirmed; do not fabricate them.
 

@@ -4,7 +4,7 @@ import { cleanPosition } from "../utils/imagePosition.js";
 import { reorderRow, parseDirection } from "./adminController.js";
 
 /**
- * History page — Timeline, Statistics and Organization Structure.
+ * About Us page — Timeline, Statistics and Organization Structure.
  *
  * All three sections share the same admin behaviour (list / get / create /
  * update / enable-disable / reorder / delete), so the handlers are built by
@@ -119,7 +119,7 @@ function makeHandlers({ table, noun, logLabel, nameCol, fields, scopeColumns = [
         `INSERT INTO ${table} (${cols.join(", ")}) VALUES (${cols.map((_, i) => `$${i + 1}`).join(", ")}) RETURNING *`,
         cols.map((c) => values[c])
       );
-      logActivity("about_updated", `เพิ่ม${logLabel} "${nameFor(rows[0])}" (หน้าประวัติบริษัท)`);
+      logActivity("about_updated", `เพิ่ม${logLabel} "${nameFor(rows[0])}" (หน้าเกี่ยวกับเรา)`);
       res.status(201).json(rows[0]);
     } catch (err) {
       console.error(err);
@@ -145,7 +145,7 @@ function makeHandlers({ table, noun, logLabel, nameCol, fields, scopeColumns = [
          WHERE id = $${cols.length + 1} RETURNING *`,
         [...cols.map((c) => values[c]), req.params.id]
       );
-      logActivity("about_updated", `แก้ไข${logLabel} "${nameFor(rows[0])}" (หน้าประวัติบริษัท)`);
+      logActivity("about_updated", `แก้ไข${logLabel} "${nameFor(rows[0])}" (หน้าเกี่ยวกับเรา)`);
       res.json(rows[0]);
     } catch (err) {
       console.error(err);
@@ -167,7 +167,7 @@ function makeHandlers({ table, noun, logLabel, nameCol, fields, scopeColumns = [
       if (!rows.length) return res.status(404).json({ error: `${noun} not found` });
       logActivity(
         "about_updated",
-        `${isActive ? "เปิด" : "ปิด"}การแสดง${logLabel} "${nameFor(rows[0])}" (หน้าประวัติบริษัท)`
+        `${isActive ? "เปิด" : "ปิด"}การแสดง${logLabel} "${nameFor(rows[0])}" (หน้าเกี่ยวกับเรา)`
       );
       res.json({ id: rows[0].id, is_active: rows[0].is_active });
     } catch (err) {
@@ -200,7 +200,7 @@ function makeHandlers({ table, noun, logLabel, nameCol, fields, scopeColumns = [
         if (problem) return res.status(problem.status || 400).json({ error: problem.error });
       }
       await pool.query(`DELETE FROM ${table} WHERE id = $1`, [req.params.id]);
-      logActivity("about_updated", `ลบ${logLabel} "${nameFor(existing.rows[0])}" (หน้าประวัติบริษัท)`);
+      logActivity("about_updated", `ลบ${logLabel} "${nameFor(existing.rows[0])}" (หน้าเกี่ยวกับเรา)`);
       res.json({ success: true });
     } catch (err) {
       console.error(err);

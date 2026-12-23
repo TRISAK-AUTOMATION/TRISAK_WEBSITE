@@ -457,7 +457,7 @@
 .hero--compact .hero__sub:last-child {
   margin-bottom: 0;
 }
-/* History / Automation Solutions / Contact / Career: text vertically centered
+/* About Us / Automation Solutions / Contact / Career: text vertically centered
    (top padding already includes the header offset, so this centers below it) */
 .hero--centered {
   align-items: center;
@@ -1456,7 +1456,7 @@
 }
 
 /* =========================================================
-   History hero — Company Introduction: plain white ground behind the text,
+   About Us hero — Company Introduction: plain white ground behind the text,
    the photo (true colours) on the right blending into it. Fills the
    viewport below the fixed header, like the Home hero.
    ========================================================= */
@@ -1759,7 +1759,7 @@
 }
 
 /* =========================================================
-   History — company timeline in brand lanes
+   About Us — company timeline in brand lanes
    ========================================================= */
 .lanes {
   --spine: 112px;
@@ -2140,7 +2140,7 @@
 }
 
 /* =========================================================
-   History — Why TRISAK Group: reasons + six-step way of working
+   About Us — Why TRISAK Group: reasons + six-step way of working
    ========================================================= */
 /* fits one screen below the header; content centred when the screen is taller */
 .why {
@@ -2567,7 +2567,7 @@
 }
 
 /* =========================================================
-   History — Our Business Fields: white band, numbered field list beside a
+   About Us — Our Business Fields: white band, numbered field list beside a
    photo stage (components/BusinessFields.jsx)
    ========================================================= */
 .bf {
@@ -3036,7 +3036,7 @@
   }
 }
 
-/* "Our Experience" banner (History page): heading, lede and one statistics
+/* "Our Experience" banner (About Us page): heading, lede and one statistics
    panel on the left; the work photos as a mosaic on the right. Quiet
    white-to-blue wash, no ornaments: the photos carry the section. */
 .exp-banner {
@@ -3165,7 +3165,7 @@
   overflow-wrap: anywhere;
 }
 
-/* History section headings share the deep navy of the intro / Experience
+/* About Us section headings share the deep navy of the intro / Experience
    titles instead of the grey body-text default. */
 .history-section .section-head h2,
 .exp-banner__after .section-head h2 {
@@ -7407,7 +7407,7 @@
 }
 
 /* =========================================================
-   History — scroll story. Pinned: one chapter per timeline entry (year
+   About Us — scroll story. Pinned: one chapter per timeline entry (year
    rolls, text left) over that chapter's photo, full screen and darkened like
    the home hero. The flow version (small screens) keeps the light palette.
    ========================================================= */
@@ -7843,7 +7843,7 @@
   }
 }
 
-/* ---- History, after the story: Today / Our work / Closing ---- */
+/* ---- About Us, after the story: Today / Our work / Closing ---- */
 .today {
   padding: clamp(48px, 6vw, 80px) 0;
   background: linear-gradient(180deg, #f4f7ff 0%, #ffffff 100%);
@@ -7996,7 +7996,7 @@
   text-wrap: balance;
 }
 
-/* Why TRISAK heading in the same navy as the rest of the History page */
+/* Why TRISAK heading in the same navy as the rest of the About Us page */
 .why__intro h2 {
   font-size: clamp(2rem, 4vw, 3.4rem);
   letter-spacing: -0.02em;
@@ -9149,7 +9149,7 @@
   }
 }
 
-/* closing card extras (History): a small line above the title, and the
+/* closing card extras (About Us): a small line above the title, and the
    partner brands in their own colours, each on a white tile */
 .home-closing__eyebrow {
   display: inline-flex;
@@ -11397,7 +11397,7 @@ button.home-closing__btn {
   }
 }
 
-/* History closing card: the white logo boxes share one width (the widest) */
+/* About Us closing card: the white logo boxes share one width (the widest) */
 .home-closing__logos .partner-logos {
   display: grid;
   grid-auto-flow: column;
@@ -11442,7 +11442,7 @@ button.home-closing__btn {
 }
 
 /* =========================================================
-   History story: a year with a product photo. Navy stage with a glow, the
+   About Us story: a year with a product photo. Navy stage with a glow, the
    brand's mark top right, the product (cut-out PNG) standing on a floor
    with its reflection; it slides in when its year arrives. A year marked
    "archive" shows its photo in an old-photo tone.
@@ -11725,7 +11725,7 @@ button.home-closing__btn {
   }
 }
 
-/* History "Today" -> "Our Business Fields": one continuous background.
+/* About Us "Today" -> "Our Business Fields": one continuous background.
    The fields band used to start with a corner glow and a graph-paper grid,
    which showed as a hard-edged block under the statistics. Now it carries
    on from the white end of "Today" into the same flat off-white as the
@@ -11776,7 +11776,7 @@ button.home-closing__btn {
 }
 
 /* =========================================================
-   History story polish
+   About Us story polish
    1. Cut-out products get a light rim + glow so dark parts stay visible;
       a JPG (own white background) shows as a white card.
    2. The faint photo behind a product year steps back (softer, blurred) so
@@ -11866,7 +11866,7 @@ button.home-closing__btn {
   mask-image: linear-gradient(90deg, transparent, #000 8%, #000 86%, transparent);
 }
 
-/* History story on the light wash (PR #140):
+/* About Us story on the light wash (PR #140):
    - the belt clips its own overflow, so the products' blue glow and drop
      shadow were cut off at its edges and read as a pale box. On white the
      glow isn't needed: a soft neutral contact shadow, room below for it,
@@ -11898,7 +11898,7 @@ button.home-closing__btn {
   box-shadow: 0 0 0 3px #f4f7fd, 0 0 0 5px var(--accent-signal), 0 0 16px 3px rgba(13, 41, 151, 0.25);
 }
 
-/* History story opening: until the data is in, the copy waits hidden; then
+/* About Us story opening: until the data is in, the copy waits hidden; then
    the photo eases in from a slight zoom, the year rolls up from 0000, the
    title, text and timeline rise in one after another and the timeline line
    draws across. After that the next year's dot keeps a soft ping. */
@@ -12014,7 +12014,7 @@ button.home-closing__btn {
     filter: saturate(1.08) contrast(1.05);
   }
 
-  /* History: the photo (a white building) is bright already, so less white
+  /* About Us: the photo (a white building) is bright already, so less white
      on top and a little more contrast to give the facade some depth */
   .story__scrim {
     background:

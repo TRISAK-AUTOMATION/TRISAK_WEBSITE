@@ -7,7 +7,7 @@ import { ConfirmModal, useToast } from "./AdminModal.jsx";
 import { AdminEditLayout, AdminLanguageSelect, AdminStatusToggle } from "./AdminEditSidebar.jsx";
 
 /**
- * Shared pieces for the History page's admin editors (Timeline, Statistics).
+ * Shared pieces for the About Us page's admin editors (Timeline, Statistics).
  * Both follow the Industries list + form
  * convention: a management list (status toggle, reorder arrows, edit,
  * delete — each destructive action behind a ConfirmModal) and a dedicated
@@ -24,7 +24,7 @@ const TABS = [
   { to: ABOUT_US_STATS_PATH, label: "สถิติ (Statistics)" },
 ];
 
-/** Tab strip linking the History editors (it lives inside the existing History menu item). */
+/** Tab strip linking the About Us editors (it lives inside the existing About Us menu item). */
 export function AdminAboutUsTabs() {
   return (
     <nav className="admin-edit-tabs" aria-label="About Us sections">
@@ -43,7 +43,7 @@ export function AdminAboutUsTabs() {
 }
 
 /**
- * Breadcrumb + tab strip shown at the top of every History sub-page.
+ * Breadcrumb + tab strip shown at the top of every About Us sub-page.
  * `actions` renders on the right of the tab bar (language, Save button…).
  */
 export function AboutUsPageHeader({ crumbs = [], actions = null }) {

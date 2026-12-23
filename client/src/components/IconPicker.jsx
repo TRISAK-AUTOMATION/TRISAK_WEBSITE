@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { api } from "../api/client.js";
 import { Icon, ICON_NAMES, isIconUrl } from "./WhyTrisak.jsx";
 
-// Shared by Admin > Automation Solution (process steps) and Admin > History
+// Shared by Admin > Automation Solution (process steps) and Admin > About Us
 // ("Why TRISAK Group" reasons and steps). Styles: .sol-admin__picker* in admin.css.
 
 // Thai names for the built-in icons (tooltip in the icon picker).

@@ -450,7 +450,7 @@ export const api = {
   adminUpdatePopupSettings: (payload) =>
     authRequest("/admin/popup", { method: "PUT", body: JSON.stringify(payload) }),
 
-  // ---- History page sections (Timeline / Statistics / Organization) ----
+  // ---- About Us page sections (Timeline / Statistics / Organization) ----
   adminGetAboutUsItems: (section) => authRequest(`/admin/aboutus/${section}`),
   adminGetAboutUsItem: (section, id) => authRequest(`/admin/aboutus/${section}/${id}`),
   adminCreateAboutUsItem: (section, payload) =>

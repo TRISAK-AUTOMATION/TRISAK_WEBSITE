@@ -1,4 +1,4 @@
-// Built-in photos for the "Our Experience" slides when none are uploaded in Admin > History.
+// Built-in photos for the "Our Experience" slides when none are uploaded in Admin > About Us.
 export const EXP_PHOTOS_DEFAULT = [
   "/images/solutions/robotics.webp",
   "/images/solutions/smart-factory.webp",

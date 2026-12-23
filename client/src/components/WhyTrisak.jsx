@@ -3,7 +3,7 @@ import { backgroundPositionStyle } from "../utils/imagePosition.js";
 import { Link } from "react-router-dom";
 
 /**
- * History page: "Why TRISAK Group" — the reasons to choose TRISAK on the
+ * About Us page: "Why TRISAK Group" — the reasons to choose TRISAK on the
  * left, the six-step way of working (consulting → technical support) as a
  * connected chain on the right. Copy comes from translations (history.why*).
  */

@@ -1951,7 +1951,7 @@
 }
 
 /* =========================================================
-   Admin → History editors (Timeline / Statistics / Organization)
+   Admin → About Us editors (Timeline / Statistics / Organization)
    ========================================================= */
 a.admin-edit-tab {
   display: inline-block;
@@ -2951,7 +2951,7 @@ a.admin-edit-tab {
   }
 }
 
-/* ---------- Admin > ประวัติบริษัท (History) > Content: the real History page, edited in place ---------- */
+/* ---------- Admin > เกี่ยวกับเรา (About Us) > Content: the real About Us page, edited in place ---------- */
 /* Sections previewed here but edited elsewhere: a soft frame and a bar with the link. */
 .history-admin__managed {
   position: relative;
@@ -3515,7 +3515,7 @@ a.admin-edit-tab {
 .sol-admin__picker .contact-admin__hint {
   margin: 8px 0 0;
 }
-/* ---- Admin > History: "Why TRISAK Group" edited in place ---- */
+/* ---- Admin > About Us: "Why TRISAK Group" edited in place ---- */
 .why-admin {
   overflow: visible; /* let the icon picker hang below the last item */
 }
@@ -3603,7 +3603,7 @@ a.admin-edit-tab {
   line-height: 1.5;
   color: var(--text-muted);
 }
-/* ---- Admin > History: the public sections, text edited in place ---- */
+/* ---- Admin > About Us: the public sections, text edited in place ---- */
 .history-admin__page textarea.home-admin__input {
   field-sizing: content;
   min-height: 1lh;

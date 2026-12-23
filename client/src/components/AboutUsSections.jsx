@@ -45,7 +45,7 @@ function CountUp({ to, duration = 1400, delay = 0, group = false }) {
  * "Today": closes the scroll story — years in automation as one large
  * number, the intro paragraph, and the key statistics in a single row.
  */
-// `renderStat` lets Admin > History swap a statistic's label + number for edit boxes.
+// `renderStat` lets Admin > About Us swap a statistic's label + number for edit boxes.
 /**
  * A statistic's value: the number counts up (after the years have), anything
  * after it ("+", "%", the unit) stays put, the plus sign in the accent colour.

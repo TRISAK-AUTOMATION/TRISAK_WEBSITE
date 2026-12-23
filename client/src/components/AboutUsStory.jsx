@@ -18,12 +18,12 @@ const SETTLE_DELAY = 140; // ms of quiet before settling
 const NUDGE = 0.12;
 
 /**
- * History opening as one scroll story: each timeline entry is a chapter —
+ * About Us opening as one scroll story: each timeline entry is a chapter —
  * the year rolls to the next one (odometer), its text fades in on the left,
  * over its photo filling the screen. The page continues normally after the
  * last chapter. Small screens get a plain vertical list.
  */
-// `preview` (Admin > History): the same chapter view, standing still — the
+// `preview` (Admin > About Us): the same chapter view, standing still — the
 // years below it switch chapters instead of scrolling the page.
 export default function AboutUsStory({ photo, title, entries, labels, preview = false }) {
   const outerRef = useRef(null);
