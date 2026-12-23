@@ -1,0 +1,1566 @@
+{
+  "name": "G2R Series",
+  "slug": "g2r-series",
+  "tagline": "General-purpose power relay, 1-pole 10 A or 2-pole 5 A, in PCB, quick-connect and slim plug-in versions.",
+  "tagline_th": "รีเลย์กำลังงานทั่วไป 1 ขั้ว 10 A หรือ 2 ขั้ว 5 A มีแบบขา PCB, quick-connect และแบบเสียบซ็อกเก็ตรุ่นบาง",
+  "description": "G2R is Omron's general-purpose power relay, switching 10 A on single-pole and 5 A on double-pole models, with AC or DC coils. A 5,000 VAC dielectric strength and 10,000 V surge resistance between coil and contacts give a safety-oriented design. PCB terminal models come in flux-protected or fully sealed types, plus 16 A high-capacity, bifurcated-contact, high-sensitivity (approx. 0.36 W) and double-winding latching versions, and a 1-pole quick-connect #187 type. The G2R-□-S (S) plug-in relays are slim SPDT/DPDT models with a mechanical operation indicator and nameplate, optional LED, diode and lockable test button, and fit P2RF Push-In Plus, screw and back-mounting sockets.",
+  "description_th": "G2R คือรีเลย์กำลังงานทั่วไปของ Omron สวิตช์ได้ 10 A ในรุ่น 1 ขั้ว และ 5 A ในรุ่น 2 ขั้ว มีคอยล์ AC และ DC ความทนแรงดันระหว่างคอยล์กับหน้าสัมผัส 5,000 VAC และทนแรงดันกระชาก 10,000 V ออกแบบเน้นความปลอดภัย รุ่นขา PCB มีทั้งแบบ flux protection และ fully sealed พร้อมรุ่น high-capacity 16 A, หน้าสัมผัสแบบ bifurcated, high-sensitivity (ประมาณ 0.36 W) และ double-winding latching รวมถึงรุ่น 1 ขั้ว ขั้ว quick-connect #187 ส่วนรุ่นเสียบซ็อกเก็ต G2R-□-S (S) เป็นแบบบาง SPDT/DPDT มีตัวแสดงการทำงานแบบกลไกและป้ายชื่อ เลือกเพิ่ม LED, ไดโอด และปุ่มทดสอบแบบล็อกได้ ใช้กับซ็อกเก็ต P2RF Push-In Plus, ขั้วสกรู และแบบติดหลังแผง",
+  "key_specs": [
+    {
+      "value": "16 A",
+      "label_en": "Max. carry current",
+      "label_th": "กระแสพิกัดสูงสุด",
+      "note_en": "High-capacity; standard 10 A / 5 A",
+      "note_th": "รุ่น high-capacity; มาตรฐาน 10 A / 5 A"
+    },
+    {
+      "value": "5,000 VAC",
+      "label_en": "Dielectric strength",
+      "label_th": "ความทนแรงดัน",
+      "note_en": "Between coil and contacts, 1 min",
+      "note_th": "ระหว่างคอยล์กับหน้าสัมผัส 1 นาที"
+    },
+    {
+      "value": "10,000 V",
+      "label_en": "Surge resistance",
+      "label_th": "ทนแรงดันกระชาก",
+      "note_en": "Between coil and contacts",
+      "note_th": "ระหว่างคอยล์กับหน้าสัมผัส"
+    },
+    {
+      "value": "−40–70°C",
+      "label_en": "Operating temperature",
+      "label_th": "อุณหภูมิใช้งาน",
+      "note_en": "No icing or condensation",
+      "note_th": "ไม่เป็นน้ำแข็งหรือเกิดหยดน้ำ"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "bolt",
+      "title_en": "High switching current",
+      "title_th": "กระแสสวิตช์สูง",
+      "body_en": "1-pole 10 A, 2-pole 5 A, high-capacity 16 A",
+      "body_th": "1 ขั้ว 10 A, 2 ขั้ว 5 A, รุ่น high-capacity 16 A",
+      "note_en": "16 A on G2R-1A-E / G2R-1-E",
+      "note_th": "16 A เฉพาะ G2R-1A-E / G2R-1-E",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "Coil–contact insulation",
+      "title_th": "ฉนวนคอยล์–หน้าสัมผัส",
+      "body_en": "5,000 VAC dielectric and 10,000 V surge resistance",
+      "body_th": "ทนแรงดัน 5,000 VAC และแรงดันกระชาก 10,000 V",
+      "note_en": "8 mm clearance and creepage on PCB models",
+      "note_th": "ระยะ clearance และ creepage 8 mm ในรุ่น PCB",
+      "image": ""
+    },
+    {
+      "icon": "plug",
+      "title_en": "Three terminal styles",
+      "title_th": "ขั้วต่อ 3 แบบ",
+      "body_en": "PCB, quick-connect #187 or slim plug-in",
+      "body_th": "ขา PCB, quick-connect #187 หรือแบบเสียบรุ่นบาง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "stack-2",
+      "title_en": "Many PCB variants",
+      "title_th": "รุ่น PCB หลากหลาย",
+      "body_en": "Sealed, bifurcated, high-sensitivity and latching types",
+      "body_th": "มีแบบ sealed, bifurcated, high-sensitivity และ latching",
+      "note_en": "Also full-wave rectifier and ultrasonically cleanable",
+      "note_th": "มีรุ่น full-wave rectifier และรุ่นล้างด้วย ultrasonic ด้วย",
+      "image": ""
+    },
+    {
+      "icon": "eye",
+      "title_en": "Operation indicator",
+      "title_th": "แสดงสถานะการทำงาน",
+      "body_en": "Plug-in models show contact state mechanically",
+      "body_th": "รุ่นเสียบซ็อกเก็ตแสดงสถานะหน้าสัมผัสแบบกลไก",
+      "note_en": "LED, diode and lockable test button options",
+      "note_th": "เลือกเพิ่ม LED, ไดโอด และปุ่มทดสอบแบบล็อกได้",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "Push-In Plus sockets",
+      "title_th": "ซ็อกเก็ต Push-In Plus",
+      "body_en": "Cuts wiring work by 60% with P2RF sockets",
+      "body_th": "ลดงานเดินสาย 60% เมื่อใช้กับซ็อกเก็ต P2RF",
+      "note_en": "P2RF-□-PU, according to Omron measurements",
+      "note_th": "P2RF-□-PU ตามการวัดของ Omron",
+      "image": ""
+    },
+    {
+      "icon": "temperature",
+      "title_en": "Wide temperature range",
+      "title_th": "ใช้งานได้หลายอุณหภูมิ",
+      "body_en": "Operates from −40 to 70°C",
+      "body_th": "ใช้งานได้ตั้งแต่ −40 ถึง 70°C",
+      "note_en": "No icing or condensation",
+      "note_th": "ไม่เป็นน้ำแข็งหรือเกิดหยดน้ำ",
+      "image": ""
+    },
+    {
+      "icon": "certificate",
+      "title_en": "Global approvals",
+      "title_th": "มาตรฐานสากล",
+      "body_en": "UL, CSA and VDE certified",
+      "body_th": "ผ่านการรับรอง UL, CSA และ VDE",
+      "note_en": "Approval ratings differ from catalog ratings",
+      "note_th": "ค่าพิกัดตามมาตรฐานต่างจากค่าในแคตตาล็อก",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Contacts",
+      "title_th": "หน้าสัมผัส",
+      "rows": [
+        {
+          "label_en": "Contact form",
+          "label_th": "รูปแบบหน้าสัมผัส",
+          "value": "SPST-NO, SPDT, DPST-NO, DPDT (plug-in: SPDT, DPDT)"
+        },
+        {
+          "label_en": "Rated carry current",
+          "label_th": "กระแสพิกัด",
+          "value": "1-pole 10 A, 2-pole 5 A; high-capacity 16 A"
+        },
+        {
+          "label_en": "Max. switching voltage",
+          "label_th": "แรงดันสวิตช์สูงสุด",
+          "value": "380 VAC, 125 VDC (quick-connect and 1-pole plug-in: 440 VAC)"
+        },
+        {
+          "label_en": "Contact material",
+          "label_th": "วัสดุหน้าสัมผัส",
+          "value": "Ag-alloy (Cd free)"
+        }
+      ]
+    },
+    {
+      "title_en": "Coil",
+      "title_th": "คอยล์",
+      "rows": [
+        {
+          "label_en": "PCB coil voltages",
+          "label_th": "แรงดันคอยล์ รุ่น PCB",
+          "value": "12, 24, 100/110, 200/220 VAC; 5, 6, 12, 24, 48, 100 VDC (depending on model)"
+        },
+        {
+          "label_en": "Plug-in coil voltages",
+          "label_th": "แรงดันคอยล์ รุ่นเสียบ",
+          "value": "24, 48, 110, 120, 230, 240 VAC; 6, 12, 24, 48 VDC"
+        },
+        {
+          "label_en": "Power consumption",
+          "label_th": "กำลังไฟคอยล์",
+          "value": "Approx. 0.9 VA (AC, 60 Hz), 0.53 W (DC), 0.36 W (high-sensitivity)"
+        }
+      ]
+    },
+    {
+      "title_en": "Insulation and environment",
+      "title_th": "ฉนวนและสภาพแวดล้อม",
+      "rows": [
+        {
+          "label_en": "Dielectric strength",
+          "label_th": "ความทนแรงดัน",
+          "value": "5,000 VAC for 1 min between coil and contacts"
+        },
+        {
+          "label_en": "Electrical durability",
+          "label_th": "อายุทางไฟฟ้า",
+          "value": "100,000 operations min. at rated load"
+        },
+        {
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิใช้งาน",
+          "value": "−40 to 70°C"
+        }
+      ]
+    }
+  ],
+  "applications_en": "FA equipment\nBA equipment\nIndustrial equipment\nPower supplies",
+  "applications_th": "อุปกรณ์ FA\nอุปกรณ์ BA (ระบบอาคาร)\nอุปกรณ์อุตสาหกรรม\nแหล่งจ่ายไฟ",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "FA equipment",
+      "title_th": "อุปกรณ์ FA"
+    },
+    {
+      "image": "",
+      "title_en": "BA equipment",
+      "title_th": "อุปกรณ์ BA (ระบบอาคาร)"
+    },
+    {
+      "image": "",
+      "title_en": "Industrial equipment",
+      "title_th": "อุปกรณ์อุตสาหกรรม"
+    },
+    {
+      "image": "",
+      "title_en": "Power supplies",
+      "title_th": "แหล่งจ่ายไฟ"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/k013_g2r_pcb_power_relay_datasheet_en.pdf",
+  "model_prefixes": "G2R-",
+  "sources": [
+    {
+      "label": "G2R PCB Power Relay datasheet (Cat. No. K013-E1-24), p.1-14",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/k013_g2r_pcb_power_relay_datasheet_en.pdf"
+    },
+    {
+      "label": "G2R-□-S (S) General-purpose Relay datasheet (Cat. No. J226-E1-14), p.1-12",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/j226_g2r-_-s_(s)_general-purpose_relay_datasheet_en.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Contact material",
+        "label_th": "วัสดุหน้าสัมผัส",
+        "value": "Ag-alloy (Cd free)"
+      },
+      {
+        "label_en": "Rated load, resistive",
+        "label_th": "โหลดพิกัด แบบความต้านทาน",
+        "value": "Equal to rated carry current, at 250 VAC and at 30 VDC"
+      },
+      {
+        "label_en": "Max. switching voltage, DC",
+        "label_th": "แรงดันสวิตช์สูงสุด DC",
+        "value": "125 VDC"
+      },
+      {
+        "label_en": "Operate time",
+        "label_th": "เวลาทำงาน",
+        "value": "15 ms max. (latching: set time 20 ms max.)"
+      },
+      {
+        "label_en": "Must operate / release voltage",
+        "label_th": "แรงดันทำงาน / ปล่อย",
+        "value": "AC: 80% max. / 30% min. of rated; DC: 70% max. / 15% min. of rated (latching set/reset: 70% max.)"
+      },
+      {
+        "label_en": "Dielectric strength, coil–contacts",
+        "label_th": "ความทนแรงดัน คอยล์–หน้าสัมผัส",
+        "value": "5,000 VAC, 50/60 Hz for 1 min"
+      },
+      {
+        "label_en": "Dielectric strength, other",
+        "label_th": "ความทนแรงดัน อื่นๆ",
+        "value": "3,000 VAC between contacts of different polarity; 1,000 VAC between contacts of same polarity (1 min)"
+      },
+      {
+        "label_en": "Insulation distance, coil–contacts",
+        "label_th": "ระยะฉนวน คอยล์–หน้าสัมผัส",
+        "value": "Clearance 8 mm, creepage 8 mm (PCB models)"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "1,000 MΩ min. at 500 VDC"
+      },
+      {
+        "label_en": "Max. operating frequency",
+        "label_th": "ความถี่ทำงานสูงสุด",
+        "value": "Mechanical 18,000 operations/h; electrical 1,800 operations/h"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "10–55–10 Hz, 0.75 mm single amplitude (destruction and malfunction)"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "Destruction 1,000 m/s²; malfunction 200 m/s² energized, 100 m/s² not energized (latching: set 500 m/s², reset 200 m/s²)"
+      },
+      {
+        "label_en": "Mechanical durability",
+        "label_th": "อายุทางกล",
+        "value": "AC coil 10,000,000 operations min.; DC coil 20,000,000 operations min. (latching: 10,000,000)"
+      },
+      {
+        "label_en": "Electrical durability",
+        "label_th": "อายุทางไฟฟ้า",
+        "value": "100,000 operations min. at rated load, 1,800 operations/h"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "−40 to 70°C (no icing or condensation)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นใช้งาน",
+        "value": "5% to 85%"
+      },
+      {
+        "label_en": "Other PCB variants",
+        "label_th": "รุ่น PCB อื่นๆ",
+        "value": "Full-wave rectifier (-Z) and ultrasonically cleanable (-U) types also available"
+      },
+      {
+        "label_en": "Approvals",
+        "label_th": "มาตรฐานที่ผ่านการรับรอง",
+        "value": "UL (File No. E41643), CSA (File No. LR31928), EN/IEC VDE (Certificate No. 40015012)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "type",
+        "label_en": "Type",
+        "label_th": "ประเภท",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "terminal",
+        "label_en": "Terminals",
+        "label_th": "ขั้วต่อ",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "contact_form",
+        "label_en": "Contact form",
+        "label_th": "รูปแบบหน้าสัมผัส",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "enclosure",
+        "label_en": "Enclosure",
+        "label_th": "การปิดผนึก",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "contact",
+        "label_en": "Contact type",
+        "label_th": "ชนิดหน้าสัมผัส",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "options",
+        "label_en": "Indicator / diode",
+        "label_th": "ไฟแสดงผล / ไดโอด",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "coil_ac",
+        "label_en": "Coil voltage, AC",
+        "label_th": "แรงดันคอยล์ AC",
+        "unit": "VAC",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "coil_dc",
+        "label_en": "Coil voltage, DC",
+        "label_th": "แรงดันคอยล์ DC",
+        "unit": "VDC",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "carry",
+        "label_en": "Rated carry current",
+        "label_th": "กระแสพิกัด",
+        "unit": "A",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "ind_ac",
+        "label_en": "Inductive load, 250 VAC",
+        "label_th": "โหลดเหนี่ยวนำ 250 VAC",
+        "unit": "A",
+        "tab": "Ratings",
+        "short_label_en": "Inductive, 250 VAC (A)",
+        "short_label_th": "โหลด L 250 VAC (A)",
+        "align": "right"
+      },
+      {
+        "key": "ind_dc",
+        "label_en": "Inductive load, 30 VDC",
+        "label_th": "โหลดเหนี่ยวนำ 30 VDC",
+        "unit": "A",
+        "tab": "Ratings",
+        "short_label_en": "Inductive, 30 VDC (A)",
+        "short_label_th": "โหลด L 30 VDC (A)",
+        "align": "right"
+      },
+      {
+        "key": "max_v",
+        "label_en": "Max. switching voltage",
+        "label_th": "แรงดันสวิตช์สูงสุด",
+        "unit": "VAC",
+        "tab": "Ratings",
+        "short_label_en": "Max. switching (VAC)",
+        "short_label_th": "แรงดันสวิตช์สูงสุด (VAC)",
+        "align": "right"
+      },
+      {
+        "key": "min_load",
+        "label_en": "Min. load, P level",
+        "label_th": "โหลดต่ำสุด (P level)",
+        "unit": "",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "coil_power",
+        "label_en": "Coil power, approx.",
+        "label_th": "กำลังคอยล์ โดยประมาณ",
+        "unit": "",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "contact_res",
+        "label_en": "Contact resistance",
+        "label_th": "ความต้านทานหน้าสัมผัส",
+        "unit": "mΩ",
+        "tab": "Performance",
+        "short_label_en": "Contact resist. (mΩ)",
+        "short_label_th": "ความต้านทานหน้าสัมผัส (mΩ)",
+        "align": "right"
+      },
+      {
+        "key": "release_ac",
+        "label_en": "Release time, AC",
+        "label_th": "เวลาปล่อย AC",
+        "unit": "ms",
+        "tab": "Performance",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "release_dc",
+        "label_en": "Release time, DC",
+        "label_th": "เวลาปล่อย DC",
+        "unit": "ms",
+        "tab": "Performance",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight, approx.",
+        "label_th": "น้ำหนักโดยประมาณ",
+        "unit": "g",
+        "tab": "Performance",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "G2R-1A",
+        "specs": {
+          "type": "Standard",
+          "terminal": "PCB",
+          "contact_form": "SPST-NO",
+          "enclosure": "Flux protection",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "12, 24, 100/110, 200/220",
+          "coil_dc": "5, 6, 12, 24, 48, 100",
+          "carry": "10",
+          "ind_ac": "7.5",
+          "ind_dc": "5",
+          "max_v": "380",
+          "min_load": "100 mA at 5 VDC",
+          "coil_power": "0.9 VA / 0.53 W",
+          "contact_res": "30",
+          "release_ac": "10",
+          "release_dc": "5",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2R-1",
+        "specs": {
+          "type": "Standard",
+          "terminal": "PCB",
+          "contact_form": "SPDT",
+          "enclosure": "Flux protection",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "12, 24, 100/110, 200/220",
+          "coil_dc": "5, 6, 12, 24, 48, 100",
+          "carry": "10",
+          "ind_ac": "7.5",
+          "ind_dc": "5",
+          "max_v": "380",
+          "min_load": "100 mA at 5 VDC",
+          "coil_power": "0.9 VA / 0.53 W",
+          "contact_res": "30",
+          "release_ac": "10",
+          "release_dc": "5",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2R-2A",
+        "specs": {
+          "type": "Standard",
+          "terminal": "PCB",
+          "contact_form": "DPST-NO",
+          "enclosure": "Flux protection",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "12, 24, 100/110, 200/220",
+          "coil_dc": "5, 6, 12, 24, 48, 100",
+          "carry": "5",
+          "ind_ac": "2",
+          "ind_dc": "3",
+          "max_v": "380",
+          "min_load": "10 mA at 5 VDC",
+          "coil_power": "0.9 VA / 0.53 W",
+          "contact_res": "50",
+          "release_ac": "10",
+          "release_dc": "5",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2R-2",
+        "specs": {
+          "type": "Standard",
+          "terminal": "PCB",
+          "contact_form": "DPDT",
+          "enclosure": "Flux protection",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "12, 24, 100/110, 200/220",
+          "coil_dc": "5, 6, 12, 24, 48, 100",
+          "carry": "5",
+          "ind_ac": "2",
+          "ind_dc": "3",
+          "max_v": "380",
+          "min_load": "10 mA at 5 VDC",
+          "coil_power": "0.9 VA / 0.53 W",
+          "contact_res": "50",
+          "release_ac": "10",
+          "release_dc": "5",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2R-1A4",
+        "specs": {
+          "type": "Standard",
+          "terminal": "PCB",
+          "contact_form": "SPST-NO",
+          "enclosure": "Fully sealed",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "12, 24, 100/110, 200/220",
+          "coil_dc": "5, 6, 12, 24, 48, 100",
+          "carry": "8",
+          "ind_ac": "6",
+          "ind_dc": "4",
+          "max_v": "380",
+          "min_load": "100 mA at 5 VDC",
+          "coil_power": "0.9 VA / 0.53 W",
+          "contact_res": "30",
+          "release_ac": "10",
+          "release_dc": "5",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2R-14",
+        "specs": {
+          "type": "Standard",
+          "terminal": "PCB",
+          "contact_form": "SPDT",
+          "enclosure": "Fully sealed",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "12, 24, 100/110, 200/220",
+          "coil_dc": "5, 6, 12, 24, 48, 100",
+          "carry": "8",
+          "ind_ac": "6",
+          "ind_dc": "4",
+          "max_v": "380",
+          "min_load": "100 mA at 5 VDC",
+          "coil_power": "0.9 VA / 0.53 W",
+          "contact_res": "30",
+          "release_ac": "10",
+          "release_dc": "5",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2R-2A4",
+        "specs": {
+          "type": "Standard",
+          "terminal": "PCB",
+          "contact_form": "DPST-NO",
+          "enclosure": "Fully sealed",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "12, 24, 100/110, 200/220",
+          "coil_dc": "5, 6, 12, 24, 48, 100",
+          "carry": "4",
+          "ind_ac": "1.5",
+          "ind_dc": "2.5",
+          "max_v": "380",
+          "min_load": "10 mA at 5 VDC",
+          "coil_power": "0.9 VA / 0.53 W",
+          "contact_res": "50",
+          "release_ac": "10",
+          "release_dc": "5",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2R-24",
+        "specs": {
+          "type": "Standard",
+          "terminal": "PCB",
+          "contact_form": "DPDT",
+          "enclosure": "Fully sealed",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "12, 24, 100/110, 200/220",
+          "coil_dc": "5, 6, 12, 24, 48, 100",
+          "carry": "4",
+          "ind_ac": "1.5",
+          "ind_dc": "2.5",
+          "max_v": "380",
+          "min_load": "10 mA at 5 VDC",
+          "coil_power": "0.9 VA / 0.53 W",
+          "contact_res": "50",
+          "release_ac": "10",
+          "release_dc": "5",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2R-1A-E",
+        "specs": {
+          "type": "High-capacity",
+          "terminal": "PCB",
+          "contact_form": "SPST-NO",
+          "enclosure": "Flux protection",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "12, 24, 100/110, 200/220",
+          "coil_dc": "5, 6, 12, 24, 48, 100",
+          "carry": "16",
+          "ind_ac": "8",
+          "ind_dc": "8",
+          "max_v": "380",
+          "min_load": "100 mA at 5 VDC",
+          "coil_power": "0.9 VA / 0.53 W",
+          "contact_res": "30",
+          "release_ac": "10",
+          "release_dc": "5",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2R-1-E",
+        "specs": {
+          "type": "High-capacity",
+          "terminal": "PCB",
+          "contact_form": "SPDT",
+          "enclosure": "Flux protection",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "12, 24, 100/110, 200/220",
+          "coil_dc": "5, 6, 12, 24, 48, 100",
+          "carry": "16",
+          "ind_ac": "8",
+          "ind_dc": "8",
+          "max_v": "380",
+          "min_load": "100 mA at 5 VDC",
+          "coil_power": "0.9 VA / 0.53 W",
+          "contact_res": "30",
+          "release_ac": "10",
+          "release_dc": "5",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2R-1AZ",
+        "specs": {
+          "type": "Bifurcated contact",
+          "terminal": "PCB",
+          "contact_form": "SPST-NO",
+          "enclosure": "Flux protection",
+          "contact": "Bifurcated",
+          "options": "–",
+          "coil_ac": "–",
+          "coil_dc": "12, 24, 48, 100",
+          "carry": "5",
+          "ind_ac": "2",
+          "ind_dc": "3",
+          "max_v": "380",
+          "min_load": "1 mA at 5 VDC",
+          "coil_power": "0.53 W",
+          "contact_res": "30",
+          "release_ac": "–",
+          "release_dc": "5",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2R-1Z",
+        "specs": {
+          "type": "Bifurcated contact",
+          "terminal": "PCB",
+          "contact_form": "SPDT",
+          "enclosure": "Flux protection",
+          "contact": "Bifurcated",
+          "options": "–",
+          "coil_ac": "–",
+          "coil_dc": "5, 6, 12, 24, 48, 100",
+          "carry": "5",
+          "ind_ac": "2",
+          "ind_dc": "3",
+          "max_v": "380",
+          "min_load": "1 mA at 5 VDC",
+          "coil_power": "0.53 W",
+          "contact_res": "30",
+          "release_ac": "–",
+          "release_dc": "5",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2R-1AZ4",
+        "specs": {
+          "type": "Bifurcated contact",
+          "terminal": "PCB",
+          "contact_form": "SPST-NO",
+          "enclosure": "Fully sealed",
+          "contact": "Bifurcated",
+          "options": "–",
+          "coil_ac": "–",
+          "coil_dc": "5, 12, 24, 48, 100",
+          "carry": "5",
+          "ind_ac": "2",
+          "ind_dc": "3",
+          "max_v": "380",
+          "min_load": "1 mA at 5 VDC",
+          "coil_power": "0.53 W",
+          "contact_res": "30",
+          "release_ac": "–",
+          "release_dc": "5",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2R-1Z4",
+        "specs": {
+          "type": "Bifurcated contact",
+          "terminal": "PCB",
+          "contact_form": "SPDT",
+          "enclosure": "Fully sealed",
+          "contact": "Bifurcated",
+          "options": "–",
+          "coil_ac": "–",
+          "coil_dc": "5, 12, 24, 48, 100",
+          "carry": "5",
+          "ind_ac": "2",
+          "ind_dc": "3",
+          "max_v": "380",
+          "min_load": "1 mA at 5 VDC",
+          "coil_power": "0.53 W",
+          "contact_res": "30",
+          "release_ac": "–",
+          "release_dc": "5",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2R-1A-H",
+        "specs": {
+          "type": "High-sensitivity",
+          "terminal": "PCB",
+          "contact_form": "SPST-NO",
+          "enclosure": "Flux protection",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "–",
+          "coil_dc": "5, 6, 12, 24, 48",
+          "carry": "5",
+          "ind_ac": "2",
+          "ind_dc": "3",
+          "max_v": "380",
+          "min_load": "100 mA at 5 VDC",
+          "coil_power": "0.36 W",
+          "contact_res": "30",
+          "release_ac": "–",
+          "release_dc": "5",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2R-1-H",
+        "specs": {
+          "type": "High-sensitivity",
+          "terminal": "PCB",
+          "contact_form": "SPDT",
+          "enclosure": "Flux protection",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "–",
+          "coil_dc": "5, 6, 12, 24, 48",
+          "carry": "5",
+          "ind_ac": "2",
+          "ind_dc": "3",
+          "max_v": "380",
+          "min_load": "100 mA at 5 VDC",
+          "coil_power": "0.36 W",
+          "contact_res": "30",
+          "release_ac": "–",
+          "release_dc": "5",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2R-2A-H",
+        "specs": {
+          "type": "High-sensitivity",
+          "terminal": "PCB",
+          "contact_form": "DPST-NO",
+          "enclosure": "Flux protection",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "–",
+          "coil_dc": "5, 6, 12, 24, 48",
+          "carry": "3",
+          "ind_ac": "1",
+          "ind_dc": "1.5",
+          "max_v": "380",
+          "min_load": "10 mA at 5 VDC",
+          "coil_power": "0.36 W",
+          "contact_res": "50",
+          "release_ac": "–",
+          "release_dc": "5",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2R-2-H",
+        "specs": {
+          "type": "High-sensitivity",
+          "terminal": "PCB",
+          "contact_form": "DPDT",
+          "enclosure": "Flux protection",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "–",
+          "coil_dc": "5, 6, 12, 24, 48",
+          "carry": "3",
+          "ind_ac": "1",
+          "ind_dc": "1.5",
+          "max_v": "380",
+          "min_load": "10 mA at 5 VDC",
+          "coil_power": "0.36 W",
+          "contact_res": "50",
+          "release_ac": "–",
+          "release_dc": "5",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2RK-1A",
+        "specs": {
+          "type": "Double-winding latching",
+          "terminal": "PCB",
+          "contact_form": "SPST-NO",
+          "enclosure": "Flux protection",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "–",
+          "coil_dc": "5, 6, 12, 24",
+          "carry": "5",
+          "ind_ac": "3.5",
+          "ind_dc": "2.5",
+          "max_v": "380",
+          "min_load": "100 mA at 5 VDC",
+          "coil_power": "Set 850 mW / reset 600 mW",
+          "contact_res": "30",
+          "release_ac": "–",
+          "release_dc": "20",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2RK-1",
+        "specs": {
+          "type": "Double-winding latching",
+          "terminal": "PCB",
+          "contact_form": "SPDT",
+          "enclosure": "Flux protection",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "–",
+          "coil_dc": "5, 6, 12, 24",
+          "carry": "5",
+          "ind_ac": "3.5",
+          "ind_dc": "2.5",
+          "max_v": "380",
+          "min_load": "100 mA at 5 VDC",
+          "coil_power": "Set 850 mW / reset 600 mW",
+          "contact_res": "30",
+          "release_ac": "–",
+          "release_dc": "20",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2RK-2A",
+        "specs": {
+          "type": "Double-winding latching",
+          "terminal": "PCB",
+          "contact_form": "DPST-NO",
+          "enclosure": "Flux protection",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "–",
+          "coil_dc": "5, 12, 24",
+          "carry": "3",
+          "ind_ac": "1.5",
+          "ind_dc": "2",
+          "max_v": "380",
+          "min_load": "10 mA at 5 VDC",
+          "coil_power": "Set 850 mW / reset 600 mW",
+          "contact_res": "50",
+          "release_ac": "–",
+          "release_dc": "20",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2RK-2",
+        "specs": {
+          "type": "Double-winding latching",
+          "terminal": "PCB",
+          "contact_form": "DPDT",
+          "enclosure": "Flux protection",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "–",
+          "coil_dc": "5, 6, 12, 24",
+          "carry": "3",
+          "ind_ac": "1.5",
+          "ind_dc": "2",
+          "max_v": "380",
+          "min_load": "10 mA at 5 VDC",
+          "coil_power": "Set 850 mW / reset 600 mW",
+          "contact_res": "50",
+          "release_ac": "–",
+          "release_dc": "20",
+          "weight": "17"
+        }
+      },
+      {
+        "model_code": "G2R-1A-T",
+        "specs": {
+          "type": "Standard",
+          "terminal": "Quick-connect #187",
+          "contact_form": "SPST-NO",
+          "enclosure": "Unsealed",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "12, 24, 100/110, 200/220",
+          "coil_dc": "5, 6, 12, 24, 48, 100",
+          "carry": "10",
+          "ind_ac": "7.5",
+          "ind_dc": "5",
+          "max_v": "440",
+          "min_load": "100 mA at 5 VDC",
+          "coil_power": "0.9 VA / 0.53 W",
+          "contact_res": "30",
+          "release_ac": "10",
+          "release_dc": "5",
+          "weight": "20"
+        }
+      },
+      {
+        "model_code": "G2R-1-T",
+        "specs": {
+          "type": "Standard",
+          "terminal": "Quick-connect #187",
+          "contact_form": "SPDT",
+          "enclosure": "Unsealed",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "12, 24, 100/110, 200/220",
+          "coil_dc": "5, 6, 12, 24, 48, 100",
+          "carry": "10",
+          "ind_ac": "7.5",
+          "ind_dc": "5",
+          "max_v": "440",
+          "min_load": "100 mA at 5 VDC",
+          "coil_power": "0.9 VA / 0.53 W",
+          "contact_res": "30",
+          "release_ac": "10",
+          "release_dc": "5",
+          "weight": "20"
+        }
+      },
+      {
+        "model_code": "G2R-1-S (S)",
+        "specs": {
+          "type": "Plug-in",
+          "terminal": "Plug-in",
+          "contact_form": "SPDT",
+          "enclosure": "–",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "24, 48, 110, 120, 230, 240",
+          "coil_dc": "6, 12, 24, 48",
+          "carry": "10",
+          "ind_ac": "7.5",
+          "ind_dc": "5",
+          "max_v": "440",
+          "min_load": "100 mA at 5 VDC",
+          "coil_power": "0.9 VA / 0.53 W",
+          "contact_res": "100",
+          "release_ac": "10",
+          "release_dc": "5",
+          "weight": "20"
+        }
+      },
+      {
+        "model_code": "G2R-1-SN (S)",
+        "specs": {
+          "type": "Plug-in",
+          "terminal": "Plug-in",
+          "contact_form": "SPDT",
+          "enclosure": "–",
+          "contact": "Single",
+          "options": "LED indicator",
+          "coil_ac": "24, 48, 110, 120, 230, 240",
+          "coil_dc": "6, 12, 24, 48",
+          "carry": "10",
+          "ind_ac": "7.5",
+          "ind_dc": "5",
+          "max_v": "440",
+          "min_load": "100 mA at 5 VDC",
+          "coil_power": "0.9 VA / 0.53 W",
+          "contact_res": "100",
+          "release_ac": "10",
+          "release_dc": "5",
+          "weight": "20"
+        }
+      },
+      {
+        "model_code": "G2R-1-SNI (S)",
+        "specs": {
+          "type": "Plug-in",
+          "terminal": "Plug-in",
+          "contact_form": "SPDT",
+          "enclosure": "–",
+          "contact": "Single",
+          "options": "LED indicator, test button",
+          "coil_ac": "24, 48, 110, 120, 230, 240",
+          "coil_dc": "6, 12, 24, 48",
+          "carry": "10",
+          "ind_ac": "7.5",
+          "ind_dc": "5",
+          "max_v": "440",
+          "min_load": "100 mA at 5 VDC",
+          "coil_power": "0.9 VA / 0.53 W",
+          "contact_res": "100",
+          "release_ac": "10",
+          "release_dc": "5",
+          "weight": "20"
+        }
+      },
+      {
+        "model_code": "G2R-1-SD (S)",
+        "specs": {
+          "type": "Plug-in",
+          "terminal": "Plug-in",
+          "contact_form": "SPDT",
+          "enclosure": "–",
+          "contact": "Single",
+          "options": "Diode",
+          "coil_ac": "–",
+          "coil_dc": "6, 12, 24, 48",
+          "carry": "10",
+          "ind_ac": "7.5",
+          "ind_dc": "5",
+          "max_v": "440",
+          "min_load": "100 mA at 5 VDC",
+          "coil_power": "0.53 W",
+          "contact_res": "100",
+          "release_ac": "–",
+          "release_dc": "20",
+          "weight": "20"
+        }
+      },
+      {
+        "model_code": "G2R-1-SND (S)",
+        "specs": {
+          "type": "Plug-in",
+          "terminal": "Plug-in",
+          "contact_form": "SPDT",
+          "enclosure": "–",
+          "contact": "Single",
+          "options": "LED indicator, diode",
+          "coil_ac": "–",
+          "coil_dc": "6, 12, 24, 48",
+          "carry": "10",
+          "ind_ac": "7.5",
+          "ind_dc": "5",
+          "max_v": "440",
+          "min_load": "100 mA at 5 VDC",
+          "coil_power": "0.53 W",
+          "contact_res": "100",
+          "release_ac": "–",
+          "release_dc": "20",
+          "weight": "20"
+        }
+      },
+      {
+        "model_code": "G2R-1-SNDI (S)",
+        "specs": {
+          "type": "Plug-in",
+          "terminal": "Plug-in",
+          "contact_form": "SPDT",
+          "enclosure": "–",
+          "contact": "Single",
+          "options": "LED indicator, diode, test button",
+          "coil_ac": "–",
+          "coil_dc": "6, 12, 24, 48",
+          "carry": "10",
+          "ind_ac": "7.5",
+          "ind_dc": "5",
+          "max_v": "440",
+          "min_load": "100 mA at 5 VDC",
+          "coil_power": "0.53 W",
+          "contact_res": "100",
+          "release_ac": "–",
+          "release_dc": "20",
+          "weight": "20"
+        }
+      },
+      {
+        "model_code": "G2R-2-S (S)",
+        "specs": {
+          "type": "Plug-in",
+          "terminal": "Plug-in",
+          "contact_form": "DPDT",
+          "enclosure": "–",
+          "contact": "Single",
+          "options": "–",
+          "coil_ac": "24, 48, 110, 120, 230, 240",
+          "coil_dc": "6, 12, 24, 48",
+          "carry": "5",
+          "ind_ac": "2",
+          "ind_dc": "3",
+          "max_v": "380",
+          "min_load": "10 mA at 5 VDC",
+          "coil_power": "0.9 VA / 0.53 W",
+          "contact_res": "100",
+          "release_ac": "15",
+          "release_dc": "10",
+          "weight": "20"
+        }
+      },
+      {
+        "model_code": "G2R-2-SN (S)",
+        "specs": {
+          "type": "Plug-in",
+          "terminal": "Plug-in",
+          "contact_form": "DPDT",
+          "enclosure": "–",
+          "contact": "Single",
+          "options": "LED indicator",
+          "coil_ac": "24, 48, 110, 120, 230, 240",
+          "coil_dc": "6, 12, 24, 48",
+          "carry": "5",
+          "ind_ac": "2",
+          "ind_dc": "3",
+          "max_v": "380",
+          "min_load": "10 mA at 5 VDC",
+          "coil_power": "0.9 VA / 0.53 W",
+          "contact_res": "100",
+          "release_ac": "15",
+          "release_dc": "10",
+          "weight": "20"
+        }
+      },
+      {
+        "model_code": "G2R-2-SNI (S)",
+        "specs": {
+          "type": "Plug-in",
+          "terminal": "Plug-in",
+          "contact_form": "DPDT",
+          "enclosure": "–",
+          "contact": "Single",
+          "options": "LED indicator, test button",
+          "coil_ac": "24, 48, 110, 120, 230, 240",
+          "coil_dc": "6, 12, 24, 48",
+          "carry": "5",
+          "ind_ac": "2",
+          "ind_dc": "3",
+          "max_v": "380",
+          "min_load": "10 mA at 5 VDC",
+          "coil_power": "0.9 VA / 0.53 W",
+          "contact_res": "100",
+          "release_ac": "15",
+          "release_dc": "10",
+          "weight": "20"
+        }
+      },
+      {
+        "model_code": "G2R-2-SD (S)",
+        "specs": {
+          "type": "Plug-in",
+          "terminal": "Plug-in",
+          "contact_form": "DPDT",
+          "enclosure": "–",
+          "contact": "Single",
+          "options": "Diode",
+          "coil_ac": "–",
+          "coil_dc": "6, 12, 24, 48",
+          "carry": "5",
+          "ind_ac": "2",
+          "ind_dc": "3",
+          "max_v": "380",
+          "min_load": "10 mA at 5 VDC",
+          "coil_power": "0.53 W",
+          "contact_res": "100",
+          "release_ac": "–",
+          "release_dc": "20",
+          "weight": "20"
+        }
+      },
+      {
+        "model_code": "G2R-2-SND (S)",
+        "specs": {
+          "type": "Plug-in",
+          "terminal": "Plug-in",
+          "contact_form": "DPDT",
+          "enclosure": "–",
+          "contact": "Single",
+          "options": "LED indicator, diode",
+          "coil_ac": "–",
+          "coil_dc": "6, 12, 24, 48",
+          "carry": "5",
+          "ind_ac": "2",
+          "ind_dc": "3",
+          "max_v": "380",
+          "min_load": "10 mA at 5 VDC",
+          "coil_power": "0.53 W",
+          "contact_res": "100",
+          "release_ac": "–",
+          "release_dc": "20",
+          "weight": "20"
+        }
+      },
+      {
+        "model_code": "G2R-2-SNDI (S)",
+        "specs": {
+          "type": "Plug-in",
+          "terminal": "Plug-in",
+          "contact_form": "DPDT",
+          "enclosure": "–",
+          "contact": "Single",
+          "options": "LED indicator, diode, test button",
+          "coil_ac": "–",
+          "coil_dc": "6, 12, 24, 48",
+          "carry": "5",
+          "ind_ac": "2",
+          "ind_dc": "3",
+          "max_v": "380",
+          "min_load": "10 mA at 5 VDC",
+          "coil_power": "0.53 W",
+          "contact_res": "100",
+          "release_ac": "–",
+          "release_dc": "20",
+          "weight": "20"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "P2RF-05-PU",
+        "category_en": "Socket",
+        "category_th": "ซ็อกเก็ต",
+        "description_en": "Push-In Plus terminal, DIN track or screw mounting, for G2R-1-S",
+        "description_th": "ขั้ว Push-In Plus ติดราง DIN หรือขันสกรู สำหรับ G2R-1-S"
+      },
+      {
+        "model_code": "P2RF-08-PU",
+        "category_en": "Socket",
+        "category_th": "ซ็อกเก็ต",
+        "description_en": "Push-In Plus terminal, DIN track or screw mounting, for G2R-2-S",
+        "description_th": "ขั้ว Push-In Plus ติดราง DIN หรือขันสกรู สำหรับ G2R-2-S"
+      },
+      {
+        "model_code": "P2RFZ-05-E",
+        "category_en": "Socket",
+        "category_th": "ซ็อกเก็ต",
+        "description_en": "Screw terminal M3, finger protection, for G2R-1-S",
+        "description_th": "ขั้วสกรู M3 มีฝาป้องกันนิ้ว สำหรับ G2R-1-S"
+      },
+      {
+        "model_code": "P2RFZ-08-E",
+        "category_en": "Socket",
+        "category_th": "ซ็อกเก็ต",
+        "description_en": "Screw terminal M3, finger protection, for G2R-2-S",
+        "description_th": "ขั้วสกรู M3 มีฝาป้องกันนิ้ว สำหรับ G2R-2-S"
+      },
+      {
+        "model_code": "P2RFZ-05",
+        "category_en": "Socket",
+        "category_th": "ซ็อกเก็ต",
+        "description_en": "Screw terminal M3.5, for G2R-1-S",
+        "description_th": "ขั้วสกรู M3.5 สำหรับ G2R-1-S"
+      },
+      {
+        "model_code": "P2RFZ-08",
+        "category_en": "Socket",
+        "category_th": "ซ็อกเก็ต",
+        "description_en": "Screw terminal M3.5, for G2R-2-S",
+        "description_th": "ขั้วสกรู M3.5 สำหรับ G2R-2-S"
+      },
+      {
+        "model_code": "P2R-05P",
+        "category_en": "Back-mounting socket",
+        "category_th": "ซ็อกเก็ตติดหลังแผง",
+        "description_en": "PCB terminals, for G2R-1-S",
+        "description_th": "ขั้ว PCB สำหรับ G2R-1-S"
+      },
+      {
+        "model_code": "P2R-057P",
+        "category_en": "Back-mounting socket",
+        "category_th": "ซ็อกเก็ตติดหลังแผง",
+        "description_en": "PCB terminals, for G2R-1-S",
+        "description_th": "ขั้ว PCB สำหรับ G2R-1-S"
+      },
+      {
+        "model_code": "P2R-05A",
+        "category_en": "Back-mounting socket",
+        "category_th": "ซ็อกเก็ตติดหลังแผง",
+        "description_en": "Solder terminals, for G2R-1-S",
+        "description_th": "ขั้วบัดกรี สำหรับ G2R-1-S"
+      },
+      {
+        "model_code": "P2R-08P",
+        "category_en": "Back-mounting socket",
+        "category_th": "ซ็อกเก็ตติดหลังแผง",
+        "description_en": "PCB terminals, for G2R-2-S",
+        "description_th": "ขั้ว PCB สำหรับ G2R-2-S"
+      },
+      {
+        "model_code": "P2R-087P",
+        "category_en": "Back-mounting socket",
+        "category_th": "ซ็อกเก็ตติดหลังแผง",
+        "description_en": "PCB terminals, for G2R-2-S",
+        "description_th": "ขั้ว PCB สำหรับ G2R-2-S"
+      },
+      {
+        "model_code": "P2R-08A",
+        "category_en": "Back-mounting socket",
+        "category_th": "ซ็อกเก็ตติดหลังแผง",
+        "description_en": "Solder terminals, for G2R-2-S",
+        "description_th": "ขั้วบัดกรี สำหรับ G2R-2-S"
+      },
+      {
+        "model_code": "PYDN-7.75-□",
+        "category_en": "Short bar",
+        "category_th": "Short bar",
+        "description_en": "For P2RF-□-PU, 7.75 mm pitch, common terminals, 20 A",
+        "description_th": "สำหรับ P2RF-□-PU ระยะ 7.75 mm ขั้ว common 20 A"
+      },
+      {
+        "model_code": "PYDN-15.5-080□",
+        "category_en": "Short bar",
+        "category_th": "Short bar",
+        "description_en": "For P2RF-□-PU, 15.5 mm pitch, coil terminals, 20 A",
+        "description_th": "สำหรับ P2RF-□-PU ระยะ 15.5 mm ขั้วคอยล์ 20 A"
+      },
+      {
+        "model_code": "P2CZ-C",
+        "category_en": "Terminal cover",
+        "category_th": "ฝาครอบขั้ว",
+        "description_en": "For P2RFZ-05 and P2RFZ-08",
+        "description_th": "สำหรับ P2RFZ-05 และ P2RFZ-08"
+      },
+      {
+        "model_code": "PFP-100N",
+        "category_en": "Mounting track",
+        "category_th": "รางติดตั้ง",
+        "description_en": "DIN track, 1 m; also PFP-50N 50 cm, PFP-100N2 1 m × 16 mm",
+        "description_th": "ราง DIN ยาว 1 m มี PFP-50N 50 cm และ PFP-100N2 1 m × 16 mm"
+      },
+      {
+        "model_code": "PFP-M",
+        "category_en": "End plate",
+        "category_th": "End plate",
+        "description_en": "Holds sockets on DIN track",
+        "description_th": "ยึดซ็อกเก็ตบนราง DIN"
+      },
+      {
+        "model_code": "PFP-S",
+        "category_en": "Spacer",
+        "category_th": "Spacer",
+        "description_en": "Spacer for DIN-track sockets",
+        "description_th": "ตัวเว้นระยะสำหรับซ็อกเก็ตบนราง DIN"
+      }
+    ]
+  },
+  "_report": {
+    "status": "complete",
+    "comparison_sources": [
+      {
+        "label": "K013-E1-24 p.1 (model configuration), p.2-3 (ordering, coil voltages), p.4 (coil ratings), p.5 (contact ratings), p.6 (characteristics), p.12-13 (approved standards)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/k013_g2r_pcb_power_relay_datasheet_en.pdf"
+      },
+      {
+        "label": "J226-E1-14 p.1 (list of models), p.2-5 (sockets, short bars, tracks), p.6 (coil and contact ratings), p.7 (characteristics, approvals)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/j226_g2r-_-s_(s)_general-purpose_relay_datasheet_en.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / highlights",
+        "text": "Whole text",
+        "why": "Summarized from K013-E1-24 p.1, 5-6, 12 and J226-E1-14 p.1, 6-7."
+      },
+      {
+        "field": "applications / application_items",
+        "text": "FA, BA, industrial equipment, power supplies",
+        "why": "From 'Application Examples' K013-E1-24 p.1; J226 has no list."
+      },
+      {
+        "field": "comparison.models",
+        "text": "36 rows",
+        "why": "Main ordering-table models only. Full-wave rectifier (-Z: G2R-1A-Z, G2R-1-Z, G2R-1A4-Z, G2R-14-Z, G2R-1A-EZ, G2R-1-EZ, G2R-2A-Z, G2R-2-Z, G2R-2A4-Z, G2R-24-Z) and ultrasonically cleanable (-U: G2R-1A4-U, G2R-14-U, G2R-2A4-U, G2R-24-U) variants not listed as rows; noted in common."
+      },
+      {
+        "field": "comparison.models release_dc (G2RK-□)",
+        "text": "20 ms",
+        "why": "Latching relays have reset time 20 ms max. (K013 p.6), put in release DC column; release_ac '–' because latching coils are DC only."
+      },
+      {
+        "field": "comparison.models coil_power (plug-in)",
+        "text": "0.9 VA / 0.53 W",
+        "why": "J226 p.6 gives 0.9 VA (AC) and 0.53 W (DC); D/ND/NDI are DC only so shown as 0.53 W."
+      },
+      {
+        "field": "comparison.models release (plug-in D/ND/NDI)",
+        "text": "DC 20 ms, AC –",
+        "why": "J226 p.7 'w/built-in diode: 20 ms max.'; diode types are DC coil only per p.1."
+      },
+      {
+        "field": "comparison.models contact_res (plug-in)",
+        "text": "100 mΩ",
+        "why": "J226 p.7 lists 100 mΩ max. for both 1-pole and 2-pole; PCB models 30 / 50 mΩ (K013 p.6)."
+      },
+      {
+        "field": "comparison.models enclosure (plug-in)",
+        "text": "–",
+        "why": "J226 does not state enclosure rating."
+      },
+      {
+        "field": "common rated load resistive",
+        "text": "Equal to rated carry current",
+        "why": "In every contact table of K013 p.5 and J226 p.6 resistive rated load at 250 VAC and 30 VDC equals rated carry current; summarized into one row."
+      },
+      {
+        "field": "common shock / insulation distance",
+        "text": "Shock and 8 mm clearance",
+        "why": "Shock values from K013 p.6 and J226 p.7 (same); insulation distance only given in K013 (PCB models)."
+      },
+      {
+        "field": "spec_groups",
+        "text": "Whole section",
+        "why": "Summary of the comparison data."
+      },
+      {
+        "field": "model_prefixes",
+        "text": "G2R-",
+        "why": "Does not match G2RK-□ latching models (prefix G2RK-). Plug-in model codes in the datasheet end with ' (S)' and coil voltage is added when ordering, so DB codes may differ."
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.accessories P2CZ-C",
+        "text": "Terminal cover model: P2CZ-Z (p.2 note *3) vs P2CZ-C (p.5 table)",
+        "why": "Datasheet contradicts itself; P2CZ-C used in accessories from the table on p.5.",
+        "source": "J226-E1-14 p.2 and p.5"
+      },
+      {
+        "field": "comparison.models coil_dc G2R-1AZ / G2R-1Z",
+        "text": "G2R-1AZ: 12, 24, 48, 100 VDC; G2R-1Z: 5, 6, 12, 24, 48, 100 VDC",
+        "why": "Read from pdftotext -raw output of a table that -layout scrambled; check against PDF.",
+        "source": "K013-E1-24 p.2"
+      },
+      {
+        "field": "comparison.models coil_dc G2RK-2A",
+        "text": "5, 12, 24 VDC (G2RK-2: 5, 6, 12, 24 VDC)",
+        "why": "Different voltage lists for NO and NO/NC latching 2-pole; check against PDF.",
+        "source": "K013-E1-24 p.2"
+      },
+      {
+        "field": "approvals",
+        "text": "UL/CSA ratings differ from performance values",
+        "why": "Datasheet says approval ratings differ; UL contact-certified ratings on request.",
+        "source": "K013-E1-24 p.12-13, J226-E1-14 p.7"
+      }
+    ],
+    "needs_manual_download": [],
+    "discontinued": "Neither datasheet marks any model as discontinued.",
+    "notes": "Older K013-E1-20 at omronfs.omron.com (en-g2r.pdf) also downloaded but superseded by K013-E1-24; not used as source."
+  }
+}

@@ -1,0 +1,1267 @@
+{
+  "_report": {
+    "status": "complete",
+    "comparison_sources": [
+      {
+        "label": "LY Bi-power Relays datasheet (CSM_LY_OEE_DS_E_3_1), files.omron.eu: p.1 model structure, p.2 ordering, p.3-5 accessories, p.6 ratings and characteristics",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/ly_series_bi-power_relays_datasheet_en.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description",
+        "text": "Whole text",
+        "why": "Summarized from datasheet CSM_LY_OEE_DS_E_3_1 p.1 and p.6."
+      },
+      {
+        "field": "highlights",
+        "text": "All titles and bodies",
+        "why": "Condensed from features p.1, ratings and characteristics p.6, dimensions notes (indicator colour)."
+      },
+      {
+        "field": "applications / application_items",
+        "text": "Whole list",
+        "why": "Datasheet has no application list; derived from product type (general-purpose power relay)."
+      },
+      {
+        "field": "comparison.models",
+        "text": "Coil voltage per model left out; only AC / DC coil type shown",
+        "why": "Ordering table p.2 is scrambled in pdftotext and voltages cannot be reliably mapped to each model. Coil type derived from model structure notes p.1 (diode = DC only, CR = AC only). Range 6–240 V put in common from the same table."
+      },
+      {
+        "field": "comparison.models temp",
+        "text": "PCB and case-surface standard models (LY1-0, LY2-0, LY2Z-0, LY1F, LY2F, LY2ZF) given −40–55 °C",
+        "why": "p.6 gives −40 to 55 °C for single/double-pole 'standard models and bifurcated contact models' without naming terminal type; applied to all standard 1-/2-pole models."
+      },
+      {
+        "field": "comparison.models",
+        "text": "Variants that differ only by coil voltage, LR/VDE certification or #187 tab terminals (LY1F-T2, LY2F-T2, from US datasheet) not listed as rows",
+        "why": "SPECS rule 12."
+      },
+      {
+        "field": "comparison.models weight",
+        "text": "40 / 50 / 70 g",
+        "why": "p.6: 1-pole and 2-pole 40 g, 3-pole approx. 50 g, 4-pole approx. 70 g; not given per terminal type."
+      },
+      {
+        "field": "comparison.accessories",
+        "text": "Socket / clip applicability",
+        "why": "Accessory tables p.3-4 lose alignment in pdftotext; pairing of hold-down clips (PYC-A1, Y92H-3, PYC-P, PYC-1, PYC-S) and release lever on PTF-08-PU read from row order."
+      },
+      {
+        "field": "key_specs mechanical life",
+        "text": "50M ops",
+        "why": "Abbreviation of 50,000,000 operations min. (AC coil) p.6."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "label": "LY datasheet CSM_LY_DS_E_5_11 (ia.omron.com, 403)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/ly_ds_e_5_11_csm54.pdf?id=949"
+      }
+    ],
+    "review": [
+      {
+        "field": "model_prefixes",
+        "text": "LY1-, LY1N-, LY1F-, LY2-, LY2N-, LY2Z-, LY2ZN-, LY2F-, LY2ZF-, LY3-, LY4-, LY4N-, LY4F-",
+        "why": "Ordering codes are written with a space before the coil voltage in EU/JP style (e.g. 'LY2 AC220/240', 'LY2N-D2 DC24'); prefixes ending in '-' only match US-style codes like 'LY2N-AC220/240' or suffixed codes (LY2-D, LY2N-CR, LY2-0). Standard models with a space (LY2N AC220/240) will not be linked. Also LY2- matches LY2-CR/LY2-D/LY2-0 as intended. Check against products.model / item_no.",
+        "source": "Datasheet CSM_LY_OEE_DS_E_3_1 p.1-2; omron.com US product page LY2N-AC220/240"
+      },
+      {
+        "field": "comparison electrical endurance",
+        "text": "Not shown",
+        "why": "p.6 table: 1-pole 200,000 ops; multi-pole resistive '3-, 4-pole: 200,000 / 2-pole: 500,000', inductive cell shows '50,000' and the same 3/4-pole vs 2-pole text; cell boundaries unclear after extraction.",
+        "source": "Datasheet CSM_LY_OEE_DS_E_3_1 p.6"
+      },
+      {
+        "field": "comparison.models LY3",
+        "text": "Only LY3-0 (PCB) listed",
+        "why": "Model structure p.1 and ordering p.2 list LY3-0 only; the precautions section mentions LY3F, which is not in the ordering tables.",
+        "source": "Datasheet CSM_LY_OEE_DS_E_3_1 p.1, p.2, precautions"
+      },
+      {
+        "field": "comparison.models temp",
+        "text": "Upper limit 40 °C for some LY1/LY2 models; 55 °C (indicator/diode/CR/3-4 pole) or 70 °C (standard) at carry current ≤4 A",
+        "why": "Footnotes p.6; column shows the base rating only.",
+        "source": "Datasheet CSM_LY_OEE_DS_E_3_1 p.6"
+      },
+      {
+        "field": "certifications",
+        "text": "EU datasheet: all table models UL, CSA, IEC (TÜV); US datasheet (CSM_LY_OEE_DS_E_2_5): * models UL/CSA/SEV, ** models UL/CSA only",
+        "why": "Two official datasheets word certification differently; highlight uses UL, CSA, IEC (TÜV).",
+        "source": "files.omron.eu datasheet p.1; assets.omron.com datasheet p.1"
+      }
+    ]
+  },
+  "name": "LY Series",
+  "slug": "ly-series",
+  "model_prefixes": "LY1-, LY1N-, LY1F-, LY2-, LY2N-, LY2Z-, LY2ZN-, LY2F-, LY2ZF-, LY3-, LY4-, LY4N-, LY4F-",
+  "tagline": "Compact general-purpose power relay, 1 to 4 poles, switching up to 15 A.",
+  "tagline_th": "รีเลย์กำลังอเนกประสงค์ขนาดกะทัดรัด 1 ถึง 4 ขั้ว ตัดต่อได้สูงสุด 15 A",
+  "description": "LY is Omron's compact general-purpose power relay with 1, 2, 3 or 4 poles and an arc barrier. It switches up to 15 A (1-pole) or 10 A (2- to 4-pole) and withstands 2,000 VAC between coil and contacts. Plug-in, PCB and case-surface mounting types are available, with options for an operation indicator, built-in diode or CR circuit for coil surge absorption, and bifurcated contacts.",
+  "description_th": "LY คือรีเลย์กำลังอเนกประสงค์ขนาดกะทัดรัดของ Omron มีให้เลือก 1, 2, 3 หรือ 4 ขั้ว พร้อม arc barrier ตัดต่อได้สูงสุด 15 A (1 ขั้ว) หรือ 10 A (2–4 ขั้ว) และทนแรงดัน 2,000 VAC ระหว่างคอยล์กับหน้าสัมผัส มีแบบ plug-in, ขั้ว PCB และแบบยึดตัวเครื่อง พร้อมตัวเลือกไฟแสดงการทำงาน, ไดโอดหรือวงจร CR ดูดซับเสิร์จคอยล์ และหน้าสัมผัสแบบ bifurcated",
+  "highlights": [
+    {
+      "icon": "stack-2",
+      "title_en": "Wide lineup",
+      "title_th": "รุ่นให้เลือกหลากหลาย",
+      "body_en": "1–4 poles, plug-in, PCB or case-surface mounting",
+      "body_th": "1–4 ขั้ว แบบ plug-in, ขั้ว PCB หรือยึดตัวเครื่อง",
+      "note_en": "3-pole in PCB terminal type only",
+      "note_th": "3 ขั้วมีเฉพาะแบบขั้ว PCB",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "Push-In Plus sockets",
+      "title_th": "ซ็อกเก็ต Push-In Plus",
+      "body_en": "Cuts wiring work up to 60% versus screw sockets",
+      "body_th": "ลดงานเดินสายได้ถึง 60% เทียบกับซ็อกเก็ตขั้วสกรู",
+      "note_en": "Omron measurement, November 2015",
+      "note_th": "ผลวัดของ Omron พฤศจิกายน 2015",
+      "image": ""
+    },
+    {
+      "icon": "bolt",
+      "title_en": "Arc barrier",
+      "title_th": "Arc barrier",
+      "body_en": "Built-in barrier helps interrupt switching arcs",
+      "body_th": "มีแผงกั้นในตัวช่วยตัดอาร์กขณะตัดต่อ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "High withstand voltage",
+      "title_th": "ทนแรงดันสูง",
+      "body_en": "Dielectric strength up to 2,000 VAC",
+      "body_th": "ทนแรงดันได้ถึง 2,000 VAC",
+      "note_en": "Between coil and contacts, 1 min",
+      "note_th": "ระหว่างคอยล์กับหน้าสัมผัส 1 นาที",
+      "image": ""
+    },
+    {
+      "icon": "circuit-switch-open",
+      "title_en": "Surge absorption",
+      "title_th": "ดูดซับเสิร์จ",
+      "body_en": "Built-in diode or CR circuit absorbs coil surge",
+      "body_th": "ไดโอดหรือวงจร CR ในตัวดูดซับเสิร์จจากคอยล์",
+      "note_en": "Diode for DC coils, CR for AC coils",
+      "note_th": "ไดโอดสำหรับคอยล์ DC, CR สำหรับคอยล์ AC",
+      "image": ""
+    },
+    {
+      "icon": "bulb",
+      "title_en": "Operation indicator",
+      "title_th": "ไฟแสดงการทำงาน",
+      "body_en": "Shows coil energization, red for AC and green for DC",
+      "body_th": "แสดงสถานะคอยล์ สีแดงสำหรับ AC สีเขียวสำหรับ DC",
+      "note_en": "N models",
+      "note_th": "รุ่น N",
+      "image": ""
+    },
+    {
+      "icon": "git-merge",
+      "title_en": "Bifurcated contacts",
+      "title_th": "หน้าสัมผัสแบบ bifurcated",
+      "body_en": "Reference failure rate down to 10 mA at 5 VDC",
+      "body_th": "อัตราความล้มเหลวอ้างอิงต่ำถึง 10 mA ที่ 5 VDC",
+      "note_en": "LY2Z models",
+      "note_th": "รุ่น LY2Z",
+      "image": ""
+    },
+    {
+      "icon": "certificate",
+      "title_en": "Safety approvals",
+      "title_th": "มาตรฐานความปลอดภัย",
+      "body_en": "UL, CSA and IEC certified models",
+      "body_th": "รุ่นที่ได้รับรอง UL, CSA และ IEC",
+      "note_en": "IEC by TÜV; LR and VDE models available",
+      "note_th": "IEC รับรองโดย TÜV; มีรุ่นที่รับรอง LR และ VDE",
+      "image": ""
+    }
+  ],
+  "key_specs": [
+    {
+      "value": "15 A",
+      "label_en": "Rated carry current",
+      "label_th": "กระแสต่อเนื่องพิกัด",
+      "note_en": "1-pole; 2–4-pole 10 A",
+      "note_th": "1 ขั้ว; 2–4 ขั้ว 10 A"
+    },
+    {
+      "value": "1–4 poles",
+      "label_en": "Poles",
+      "label_th": "จำนวนขั้ว",
+      "note_en": "Bifurcated 2-pole: LY2Z",
+      "note_th": "2 ขั้ว bifurcated: LY2Z"
+    },
+    {
+      "value": "2,000 VAC",
+      "label_en": "Dielectric strength",
+      "label_th": "ความทนแรงดัน",
+      "note_en": "Coil to contacts, 1 min",
+      "note_th": "คอยล์กับหน้าสัมผัส 1 นาที"
+    },
+    {
+      "value": "50M ops",
+      "label_en": "Mechanical life",
+      "label_th": "อายุทางกล",
+      "note_en": "AC coil; DC coil 100M ops",
+      "note_th": "คอยล์ AC; คอยล์ DC 100 ล้านครั้ง"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Contacts",
+      "title_th": "หน้าสัมผัส",
+      "rows": [
+        {
+          "label_en": "Rated load, resistive",
+          "label_th": "โหลดพิกัด resistive",
+          "value": "15 A at 110 VAC (1-pole); 10 A at 110 VAC (2–4-pole); 5 A at 110 VAC (bifurcated)"
+        },
+        {
+          "label_en": "Maximum contact voltage",
+          "label_th": "แรงดันหน้าสัมผัสสูงสุด",
+          "value": "250 VAC, 125 VDC"
+        },
+        {
+          "label_en": "Contact material",
+          "label_th": "วัสดุหน้าสัมผัส",
+          "value": "Ag alloy (single); Ag (bifurcated)"
+        }
+      ]
+    },
+    {
+      "title_en": "Characteristics",
+      "title_th": "คุณลักษณะ",
+      "rows": [
+        {
+          "label_en": "Operate / release time",
+          "label_th": "เวลาทำงาน / ปล่อย",
+          "value": "25 ms max. / 25 ms max."
+        },
+        {
+          "label_en": "Dielectric strength",
+          "label_th": "ความทนแรงดันไฟฟ้า",
+          "value": "2,000 VAC 1 min (coil–contacts)"
+        },
+        {
+          "label_en": "Mechanical endurance",
+          "label_th": "อายุทางกล",
+          "value": "AC: 50,000,000 ops min.; DC: 100,000,000 ops min."
+        },
+        {
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม",
+          "value": "−40–55 °C (standard 1-/2-pole); −40–40 °C (others)"
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Maximum contact voltage",
+        "label_th": "แรงดันหน้าสัมผัสสูงสุด",
+        "value": "250 VAC, 125 VDC"
+      },
+      {
+        "label_en": "Rated load, DC",
+        "label_th": "โหลดพิกัดฝั่ง DC",
+        "value": "Resistive: 15 A (1-pole), 10 A (2–4-pole), 5 A (bifurcated) at 24 VDC; inductive: 7 A, 5 A, 4 A at 24 VDC"
+      },
+      {
+        "label_en": "Rated coil voltages",
+        "label_th": "แรงดันคอยล์พิกัด",
+        "value": "6–240 VAC/VDC depending on model; specify rated voltage when ordering"
+      },
+      {
+        "label_en": "Must-operate voltage",
+        "label_th": "แรงดันที่ทำงาน",
+        "value": "80% max. of rated voltage"
+      },
+      {
+        "label_en": "Must-release voltage",
+        "label_th": "แรงดันที่ปล่อย",
+        "value": "AC: 30% min., DC: 10% min. of rated voltage"
+      },
+      {
+        "label_en": "Maximum coil voltage",
+        "label_th": "แรงดันคอยล์สูงสุด",
+        "value": "110% of rated voltage"
+      },
+      {
+        "label_en": "Contact resistance",
+        "label_th": "ความต้านทานหน้าสัมผัส",
+        "value": "50 mΩ max."
+      },
+      {
+        "label_en": "Operate / release time",
+        "label_th": "เวลาทำงาน / ปล่อย",
+        "value": "25 ms max. / 25 ms max."
+      },
+      {
+        "label_en": "Maximum operating frequency",
+        "label_th": "ความถี่ใช้งานสูงสุด",
+        "value": "Mechanical: 18,000 operations/h; rated load: 1,800 operations/h"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "100 MΩ min. at 500 VDC"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันไฟฟ้า",
+        "value": "2,000 VAC 1 min between coil and contacts and between contacts of different polarity; 1,000 VAC between contacts of the same polarity"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "10–55–10 Hz, 0.5 mm single amplitude (destruction and malfunction)"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "Destruction: 1,000 m/s²; malfunction: 200 m/s²"
+      },
+      {
+        "label_en": "Mechanical endurance",
+        "label_th": "อายุทางกล",
+        "value": "AC: 50,000,000 operations min.; DC: 100,000,000 operations min."
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "5%–85% (no icing or condensation)"
+      },
+      {
+        "label_en": "Indicator colour",
+        "label_th": "สีไฟแสดง",
+        "value": "Red for AC, green for DC; shows coil energization, not contact operation"
+      }
+    ],
+    "columns": [
+      {
+        "key": "poles",
+        "label_en": "Poles",
+        "label_th": "จำนวนขั้ว",
+        "unit": "",
+        "tab": "General",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "contact",
+        "label_en": "Contact type",
+        "label_th": "ชนิดหน้าสัมผัส",
+        "unit": "",
+        "tab": "General",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "terminal",
+        "label_en": "Terminals",
+        "label_th": "ขั้วต่อ",
+        "unit": "",
+        "tab": "General",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "indicator",
+        "label_en": "Operation indicator",
+        "label_th": "ไฟแสดงการทำงาน",
+        "unit": "",
+        "tab": "General",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "surge",
+        "label_en": "Coil surge absorption",
+        "label_th": "วงจรดูดซับเสิร์จคอยล์",
+        "unit": "",
+        "tab": "General",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "coil",
+        "label_en": "Coil",
+        "label_th": "คอยล์",
+        "unit": "",
+        "tab": "General",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "res_ac",
+        "label_en": "Rated load, resistive, 110 VAC",
+        "label_th": "โหลดพิกัด resistive ที่ 110 VAC",
+        "unit": "A",
+        "tab": "Ratings",
+        "short_label_en": "Resistive load (A)",
+        "short_label_th": "โหลด resistive (A)",
+        "align": "right"
+      },
+      {
+        "key": "ind_ac",
+        "label_en": "Rated load, inductive, 110 VAC",
+        "label_th": "โหลดพิกัด inductive ที่ 110 VAC",
+        "unit": "A",
+        "tab": "Ratings",
+        "short_label_en": "Inductive load (A)",
+        "short_label_th": "โหลด inductive (A)",
+        "align": "right"
+      },
+      {
+        "key": "carry",
+        "label_en": "Rated carry current",
+        "label_th": "กระแสต่อเนื่องพิกัด",
+        "unit": "A",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "material",
+        "label_en": "Contact material",
+        "label_th": "วัสดุหน้าสัมผัส",
+        "unit": "",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "temp",
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "unit": "°C",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight, approx.",
+        "label_th": "น้ำหนักโดยประมาณ",
+        "unit": "g",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "p_value",
+        "label_en": "Failure rate P value",
+        "label_th": "อัตราความล้มเหลว P",
+        "unit": "",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "LY1",
+        "base_model": "LY1",
+        "specs": {
+          "poles": "1",
+          "contact": "Single",
+          "terminal": "Plug-in",
+          "indicator": "No",
+          "surge": "None",
+          "coil": "AC, DC",
+          "res_ac": "15",
+          "ind_ac": "10",
+          "carry": "15",
+          "material": "Ag alloy",
+          "temp": "−40–55",
+          "weight": "40",
+          "p_value": "100 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY1N",
+        "base_model": "LY1",
+        "specs": {
+          "poles": "1",
+          "contact": "Single",
+          "terminal": "Plug-in",
+          "indicator": "Yes",
+          "surge": "None",
+          "coil": "AC, DC",
+          "res_ac": "15",
+          "ind_ac": "10",
+          "carry": "15",
+          "material": "Ag alloy",
+          "temp": "−40–40",
+          "weight": "40",
+          "p_value": "100 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY1-D",
+        "base_model": "LY1",
+        "specs": {
+          "poles": "1",
+          "contact": "Single",
+          "terminal": "Plug-in",
+          "indicator": "No",
+          "surge": "Diode",
+          "coil": "DC",
+          "res_ac": "15",
+          "ind_ac": "10",
+          "carry": "15",
+          "material": "Ag alloy",
+          "temp": "−40–40",
+          "weight": "40",
+          "p_value": "100 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY1N-D2",
+        "base_model": "LY1",
+        "specs": {
+          "poles": "1",
+          "contact": "Single",
+          "terminal": "Plug-in",
+          "indicator": "Yes",
+          "surge": "Diode",
+          "coil": "DC",
+          "res_ac": "15",
+          "ind_ac": "10",
+          "carry": "15",
+          "material": "Ag alloy",
+          "temp": "−40–40",
+          "weight": "40",
+          "p_value": "100 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY1-0",
+        "base_model": "LY1",
+        "specs": {
+          "poles": "1",
+          "contact": "Single",
+          "terminal": "PCB",
+          "indicator": "No",
+          "surge": "None",
+          "coil": "AC, DC",
+          "res_ac": "15",
+          "ind_ac": "10",
+          "carry": "15",
+          "material": "Ag alloy",
+          "temp": "−40–55",
+          "weight": "40",
+          "p_value": "100 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY1F",
+        "base_model": "LY1",
+        "specs": {
+          "poles": "1",
+          "contact": "Single",
+          "terminal": "Case-surface",
+          "indicator": "No",
+          "surge": "None",
+          "coil": "AC, DC",
+          "res_ac": "15",
+          "ind_ac": "10",
+          "carry": "15",
+          "material": "Ag alloy",
+          "temp": "−40–55",
+          "weight": "40",
+          "p_value": "100 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY2",
+        "base_model": "LY2",
+        "specs": {
+          "poles": "2",
+          "contact": "Single",
+          "terminal": "Plug-in",
+          "indicator": "No",
+          "surge": "None",
+          "coil": "AC, DC",
+          "res_ac": "10",
+          "ind_ac": "7.5",
+          "carry": "10",
+          "material": "Ag alloy",
+          "temp": "−40–55",
+          "weight": "40",
+          "p_value": "100 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY2N",
+        "base_model": "LY2",
+        "specs": {
+          "poles": "2",
+          "contact": "Single",
+          "terminal": "Plug-in",
+          "indicator": "Yes",
+          "surge": "None",
+          "coil": "AC, DC",
+          "res_ac": "10",
+          "ind_ac": "7.5",
+          "carry": "10",
+          "material": "Ag alloy",
+          "temp": "−40–40",
+          "weight": "40",
+          "p_value": "100 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY2-D",
+        "base_model": "LY2",
+        "specs": {
+          "poles": "2",
+          "contact": "Single",
+          "terminal": "Plug-in",
+          "indicator": "No",
+          "surge": "Diode",
+          "coil": "DC",
+          "res_ac": "10",
+          "ind_ac": "7.5",
+          "carry": "10",
+          "material": "Ag alloy",
+          "temp": "−40–40",
+          "weight": "40",
+          "p_value": "100 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY2N-D2",
+        "base_model": "LY2",
+        "specs": {
+          "poles": "2",
+          "contact": "Single",
+          "terminal": "Plug-in",
+          "indicator": "Yes",
+          "surge": "Diode",
+          "coil": "DC",
+          "res_ac": "10",
+          "ind_ac": "7.5",
+          "carry": "10",
+          "material": "Ag alloy",
+          "temp": "−40–40",
+          "weight": "40",
+          "p_value": "100 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY2-CR",
+        "base_model": "LY2",
+        "specs": {
+          "poles": "2",
+          "contact": "Single",
+          "terminal": "Plug-in",
+          "indicator": "No",
+          "surge": "CR circuit",
+          "coil": "AC",
+          "res_ac": "10",
+          "ind_ac": "7.5",
+          "carry": "10",
+          "material": "Ag alloy",
+          "temp": "−40–40",
+          "weight": "40",
+          "p_value": "100 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY2N-CR",
+        "base_model": "LY2",
+        "specs": {
+          "poles": "2",
+          "contact": "Single",
+          "terminal": "Plug-in",
+          "indicator": "Yes",
+          "surge": "CR circuit",
+          "coil": "AC",
+          "res_ac": "10",
+          "ind_ac": "7.5",
+          "carry": "10",
+          "material": "Ag alloy",
+          "temp": "−40–40",
+          "weight": "40",
+          "p_value": "100 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY2-0",
+        "base_model": "LY2",
+        "specs": {
+          "poles": "2",
+          "contact": "Single",
+          "terminal": "PCB",
+          "indicator": "No",
+          "surge": "None",
+          "coil": "AC, DC",
+          "res_ac": "10",
+          "ind_ac": "7.5",
+          "carry": "10",
+          "material": "Ag alloy",
+          "temp": "−40–55",
+          "weight": "40",
+          "p_value": "100 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY2F",
+        "base_model": "LY2",
+        "specs": {
+          "poles": "2",
+          "contact": "Single",
+          "terminal": "Case-surface",
+          "indicator": "No",
+          "surge": "None",
+          "coil": "AC, DC",
+          "res_ac": "10",
+          "ind_ac": "7.5",
+          "carry": "10",
+          "material": "Ag alloy",
+          "temp": "−40–55",
+          "weight": "40",
+          "p_value": "100 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY2Z",
+        "base_model": "LY2Z",
+        "specs": {
+          "poles": "2",
+          "contact": "Bifurcated",
+          "terminal": "Plug-in",
+          "indicator": "No",
+          "surge": "None",
+          "coil": "AC, DC",
+          "res_ac": "5",
+          "ind_ac": "4",
+          "carry": "7",
+          "material": "Ag",
+          "temp": "−40–55",
+          "weight": "40",
+          "p_value": "10 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY2ZN",
+        "base_model": "LY2Z",
+        "specs": {
+          "poles": "2",
+          "contact": "Bifurcated",
+          "terminal": "Plug-in",
+          "indicator": "Yes",
+          "surge": "None",
+          "coil": "AC, DC",
+          "res_ac": "5",
+          "ind_ac": "4",
+          "carry": "7",
+          "material": "Ag",
+          "temp": "−40–40",
+          "weight": "40",
+          "p_value": "10 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY2Z-D",
+        "base_model": "LY2Z",
+        "specs": {
+          "poles": "2",
+          "contact": "Bifurcated",
+          "terminal": "Plug-in",
+          "indicator": "No",
+          "surge": "Diode",
+          "coil": "DC",
+          "res_ac": "5",
+          "ind_ac": "4",
+          "carry": "7",
+          "material": "Ag",
+          "temp": "−40–40",
+          "weight": "40",
+          "p_value": "10 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY2ZN-D2",
+        "base_model": "LY2Z",
+        "specs": {
+          "poles": "2",
+          "contact": "Bifurcated",
+          "terminal": "Plug-in",
+          "indicator": "Yes",
+          "surge": "Diode",
+          "coil": "DC",
+          "res_ac": "5",
+          "ind_ac": "4",
+          "carry": "7",
+          "material": "Ag",
+          "temp": "−40–40",
+          "weight": "40",
+          "p_value": "10 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY2Z-CR",
+        "base_model": "LY2Z",
+        "specs": {
+          "poles": "2",
+          "contact": "Bifurcated",
+          "terminal": "Plug-in",
+          "indicator": "No",
+          "surge": "CR circuit",
+          "coil": "AC",
+          "res_ac": "5",
+          "ind_ac": "4",
+          "carry": "7",
+          "material": "Ag",
+          "temp": "−40–40",
+          "weight": "40",
+          "p_value": "10 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY2ZN-CR",
+        "base_model": "LY2Z",
+        "specs": {
+          "poles": "2",
+          "contact": "Bifurcated",
+          "terminal": "Plug-in",
+          "indicator": "Yes",
+          "surge": "CR circuit",
+          "coil": "AC",
+          "res_ac": "5",
+          "ind_ac": "4",
+          "carry": "7",
+          "material": "Ag",
+          "temp": "−40–40",
+          "weight": "40",
+          "p_value": "10 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY2Z-0",
+        "base_model": "LY2Z",
+        "specs": {
+          "poles": "2",
+          "contact": "Bifurcated",
+          "terminal": "PCB",
+          "indicator": "No",
+          "surge": "None",
+          "coil": "AC, DC",
+          "res_ac": "5",
+          "ind_ac": "4",
+          "carry": "7",
+          "material": "Ag",
+          "temp": "−40–55",
+          "weight": "40",
+          "p_value": "10 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY2ZF",
+        "base_model": "LY2Z",
+        "specs": {
+          "poles": "2",
+          "contact": "Bifurcated",
+          "terminal": "Case-surface",
+          "indicator": "No",
+          "surge": "None",
+          "coil": "AC, DC",
+          "res_ac": "5",
+          "ind_ac": "4",
+          "carry": "7",
+          "material": "Ag",
+          "temp": "−40–55",
+          "weight": "40",
+          "p_value": "10 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY3-0",
+        "base_model": "LY3",
+        "specs": {
+          "poles": "3",
+          "contact": "Single",
+          "terminal": "PCB",
+          "indicator": "No",
+          "surge": "None",
+          "coil": "AC, DC",
+          "res_ac": "10",
+          "ind_ac": "7.5",
+          "carry": "10",
+          "material": "Ag alloy",
+          "temp": "−40–40",
+          "weight": "50",
+          "p_value": "100 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY4",
+        "base_model": "LY4",
+        "specs": {
+          "poles": "4",
+          "contact": "Single",
+          "terminal": "Plug-in",
+          "indicator": "No",
+          "surge": "None",
+          "coil": "AC, DC",
+          "res_ac": "10",
+          "ind_ac": "7.5",
+          "carry": "10",
+          "material": "Ag alloy",
+          "temp": "−40–40",
+          "weight": "70",
+          "p_value": "100 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY4N",
+        "base_model": "LY4",
+        "specs": {
+          "poles": "4",
+          "contact": "Single",
+          "terminal": "Plug-in",
+          "indicator": "Yes",
+          "surge": "None",
+          "coil": "AC, DC",
+          "res_ac": "10",
+          "ind_ac": "7.5",
+          "carry": "10",
+          "material": "Ag alloy",
+          "temp": "−40–40",
+          "weight": "70",
+          "p_value": "100 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY4-D",
+        "base_model": "LY4",
+        "specs": {
+          "poles": "4",
+          "contact": "Single",
+          "terminal": "Plug-in",
+          "indicator": "No",
+          "surge": "Diode",
+          "coil": "DC",
+          "res_ac": "10",
+          "ind_ac": "7.5",
+          "carry": "10",
+          "material": "Ag alloy",
+          "temp": "−40–40",
+          "weight": "70",
+          "p_value": "100 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY4N-D2",
+        "base_model": "LY4",
+        "specs": {
+          "poles": "4",
+          "contact": "Single",
+          "terminal": "Plug-in",
+          "indicator": "Yes",
+          "surge": "Diode",
+          "coil": "DC",
+          "res_ac": "10",
+          "ind_ac": "7.5",
+          "carry": "10",
+          "material": "Ag alloy",
+          "temp": "−40–40",
+          "weight": "70",
+          "p_value": "100 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY4-0",
+        "base_model": "LY4",
+        "specs": {
+          "poles": "4",
+          "contact": "Single",
+          "terminal": "PCB",
+          "indicator": "No",
+          "surge": "None",
+          "coil": "AC, DC",
+          "res_ac": "10",
+          "ind_ac": "7.5",
+          "carry": "10",
+          "material": "Ag alloy",
+          "temp": "−40–40",
+          "weight": "70",
+          "p_value": "100 mA at 5 VDC"
+        }
+      },
+      {
+        "model_code": "LY4F",
+        "base_model": "LY4",
+        "specs": {
+          "poles": "4",
+          "contact": "Single",
+          "terminal": "Case-surface",
+          "indicator": "No",
+          "surge": "None",
+          "coil": "AC, DC",
+          "res_ac": "10",
+          "ind_ac": "7.5",
+          "carry": "10",
+          "material": "Ag alloy",
+          "temp": "−40–40",
+          "weight": "70",
+          "p_value": "100 mA at 5 VDC"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "PTF-08-PU",
+        "category_en": "Front-mounting socket",
+        "category_th": "ซ็อกเก็ตติดด้านหน้า",
+        "description_en": "Push-In Plus terminals, for LY1/LY2 (not LY2-CR), release lever",
+        "description_th": "ขั้วต่อ Push-In Plus สำหรับ LY1/LY2 (ใช้กับ LY2-CR ไม่ได้) มีคันปลด"
+      },
+      {
+        "model_code": "PTF-08-PU-L",
+        "category_en": "Front-mounting socket",
+        "category_th": "ซ็อกเก็ตติดด้านหน้า",
+        "description_en": "Push-In Plus terminals, for LY1/LY2",
+        "description_th": "ขั้วต่อ Push-In Plus สำหรับ LY1/LY2"
+      },
+      {
+        "model_code": "PTFZ-08-E",
+        "category_en": "Front-mounting socket",
+        "category_th": "ซ็อกเก็ตติดด้านหน้า",
+        "description_en": "M3.5 screw terminals, finger protection, for LY1/LY2",
+        "description_th": "ขั้วสกรู M3.5 มีกันนิ้วสัมผัส สำหรับ LY1/LY2"
+      },
+      {
+        "model_code": "PTF08A",
+        "category_en": "Front-mounting socket",
+        "category_th": "ซ็อกเก็ตติดด้านหน้า",
+        "description_en": "M3.5 screw terminals, for LY1/LY2",
+        "description_th": "ขั้วสกรู M3.5 สำหรับ LY1/LY2"
+      },
+      {
+        "model_code": "PTF-14-PU-L",
+        "category_en": "Front-mounting socket",
+        "category_th": "ซ็อกเก็ตติดด้านหน้า",
+        "description_en": "Push-In Plus terminals, for LY4",
+        "description_th": "ขั้วต่อ Push-In Plus สำหรับ LY4"
+      },
+      {
+        "model_code": "PTFZ-14-E",
+        "category_en": "Front-mounting socket",
+        "category_th": "ซ็อกเก็ตติดด้านหน้า",
+        "description_en": "M3.5 screw terminals, finger protection, for LY4",
+        "description_th": "ขั้วสกรู M3.5 มีกันนิ้วสัมผัส สำหรับ LY4"
+      },
+      {
+        "model_code": "PTF14A",
+        "category_en": "Front-mounting socket",
+        "category_th": "ซ็อกเก็ตติดด้านหน้า",
+        "description_en": "M3.5 screw terminals, for LY4",
+        "description_th": "ขั้วสกรู M3.5 สำหรับ LY4"
+      },
+      {
+        "model_code": "PT08",
+        "category_en": "Back-mounting socket",
+        "category_th": "ซ็อกเก็ตติดด้านหลัง",
+        "description_en": "Solder terminals, for LY1/LY2",
+        "description_th": "ขั้วบัดกรี สำหรับ LY1/LY2"
+      },
+      {
+        "model_code": "PT08QN",
+        "category_en": "Back-mounting socket",
+        "category_th": "ซ็อกเก็ตติดด้านหลัง",
+        "description_en": "Wrapping terminals, for LY1/LY2",
+        "description_th": "ขั้วพันสาย สำหรับ LY1/LY2"
+      },
+      {
+        "model_code": "PT08-0",
+        "category_en": "Back-mounting socket",
+        "category_th": "ซ็อกเก็ตติดด้านหลัง",
+        "description_en": "PCB terminals, for LY1/LY2",
+        "description_th": "ขั้ว PCB สำหรับ LY1/LY2"
+      },
+      {
+        "model_code": "PT14",
+        "category_en": "Back-mounting socket",
+        "category_th": "ซ็อกเก็ตติดด้านหลัง",
+        "description_en": "Solder terminals, for LY4",
+        "description_th": "ขั้วบัดกรี สำหรับ LY4"
+      },
+      {
+        "model_code": "PT14QN",
+        "category_en": "Back-mounting socket",
+        "category_th": "ซ็อกเก็ตติดด้านหลัง",
+        "description_en": "Wrapping terminals, for LY4",
+        "description_th": "ขั้วพันสาย สำหรับ LY4"
+      },
+      {
+        "model_code": "PT14-0",
+        "category_en": "Back-mounting socket",
+        "category_th": "ซ็อกเก็ตติดด้านหลัง",
+        "description_en": "PCB terminals, for LY4",
+        "description_th": "ขั้ว PCB สำหรับ LY4"
+      },
+      {
+        "model_code": "PYC-A1",
+        "category_en": "Hold-down clip",
+        "category_th": "คลิปยึดรีเลย์",
+        "description_en": "For PTFZ-08-E, PTF08A, PTFZ-14-E, PTF14A sockets",
+        "description_th": "สำหรับซ็อกเก็ต PTFZ-08-E, PTF08A, PTFZ-14-E, PTF14A"
+      },
+      {
+        "model_code": "Y92H-3",
+        "category_en": "Hold-down clip",
+        "category_th": "คลิปยึดรีเลย์",
+        "description_en": "For LY2-CR on front-mounting screw sockets",
+        "description_th": "สำหรับ LY2-CR บนซ็อกเก็ตขั้วสกรูติดด้านหน้า"
+      },
+      {
+        "model_code": "PYC-P",
+        "category_en": "Hold-down clip",
+        "category_th": "คลิปยึดรีเลย์",
+        "description_en": "For back-mounting sockets",
+        "description_th": "สำหรับซ็อกเก็ตติดด้านหลัง"
+      },
+      {
+        "model_code": "PYC-1",
+        "category_en": "Hold-down clip",
+        "category_th": "คลิปยึดรีเลย์",
+        "description_en": "For LY2-CR on back-mounting sockets",
+        "description_th": "สำหรับ LY2-CR บนซ็อกเก็ตติดด้านหลัง"
+      },
+      {
+        "model_code": "PYC-S",
+        "category_en": "Hold-down clip",
+        "category_th": "คลิปยึดรีเลย์",
+        "description_en": "Used with socket mounting plate",
+        "description_th": "ใช้กับแผ่นยึดซ็อกเก็ต"
+      },
+      {
+        "model_code": "PYP-1",
+        "category_en": "Socket mounting plate",
+        "category_th": "แผ่นยึดซ็อกเก็ต",
+        "description_en": "1 socket, PT08/PT08QN",
+        "description_th": "1 ซ็อกเก็ต สำหรับ PT08/PT08QN"
+      },
+      {
+        "model_code": "PYP-18",
+        "category_en": "Socket mounting plate",
+        "category_th": "แผ่นยึดซ็อกเก็ต",
+        "description_en": "18 sockets, PT08/PT08QN, can be cut",
+        "description_th": "18 ซ็อกเก็ต สำหรับ PT08/PT08QN ตัดความยาวได้"
+      },
+      {
+        "model_code": "PYP-36",
+        "category_en": "Socket mounting plate",
+        "category_th": "แผ่นยึดซ็อกเก็ต",
+        "description_en": "36 sockets, PT08/PT08QN, can be cut",
+        "description_th": "36 ซ็อกเก็ต สำหรับ PT08/PT08QN ตัดความยาวได้"
+      },
+      {
+        "model_code": "PTP-1",
+        "category_en": "Socket mounting plate",
+        "category_th": "แผ่นยึดซ็อกเก็ต",
+        "description_en": "1 socket, PT14/PT14QN",
+        "description_th": "1 ซ็อกเก็ต สำหรับ PT14/PT14QN"
+      },
+      {
+        "model_code": "PTP-10",
+        "category_en": "Socket mounting plate",
+        "category_th": "แผ่นยึดซ็อกเก็ต",
+        "description_en": "10 sockets, PT14/PT14QN",
+        "description_th": "10 ซ็อกเก็ต สำหรับ PT14/PT14QN"
+      },
+      {
+        "model_code": "PFP-100N",
+        "category_en": "DIN track",
+        "category_th": "ราง DIN",
+        "description_en": "Shallow type, 1 m",
+        "description_th": "แบบตื้น ยาว 1 m"
+      },
+      {
+        "model_code": "PFP-50N",
+        "category_en": "DIN track",
+        "category_th": "ราง DIN",
+        "description_en": "Shallow type, 0.5 m",
+        "description_th": "แบบตื้น ยาว 0.5 m"
+      },
+      {
+        "model_code": "PFP-100N2",
+        "category_en": "DIN track",
+        "category_th": "ราง DIN",
+        "description_en": "Deep type, 1 m",
+        "description_th": "แบบลึก ยาว 1 m"
+      },
+      {
+        "model_code": "PFP-M",
+        "category_en": "DIN track part",
+        "category_th": "อุปกรณ์ราง DIN",
+        "description_en": "End plate",
+        "description_th": "แผ่นปิดท้าย"
+      },
+      {
+        "model_code": "PFP-S",
+        "category_en": "DIN track part",
+        "category_th": "อุปกรณ์ราง DIN",
+        "description_en": "Spacer",
+        "description_th": "ตัวเว้นระยะ"
+      }
+    ]
+  },
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Control panels",
+      "title_th": "ตู้ควบคุม"
+    },
+    {
+      "image": "",
+      "title_en": "Machine control circuits",
+      "title_th": "วงจรควบคุมเครื่องจักร"
+    },
+    {
+      "image": "",
+      "title_en": "Load switching up to 15 A",
+      "title_th": "ตัดต่อโหลดได้ถึง 15 A"
+    }
+  ],
+  "applications_en": "Control panels\nMachine control circuits\nLoad switching up to 15 A",
+  "applications_th": "ตู้ควบคุม\nวงจรควบคุมเครื่องจักร\nตัดต่อโหลดได้ถึง 15 A",
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/ly_series_bi-power_relays_datasheet_en.pdf",
+  "sources": [
+    {
+      "label": "LY Bi-power Relays datasheet, Omron Europe (CSM_LY_OEE_DS_E_3_1)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/ly_series_bi-power_relays_datasheet_en.pdf"
+    },
+    {
+      "label": "LY Bi-power Relays datasheet, Omron Americas (CSM_LY_OEE_DS_E_2_5)",
+      "url": "https://assets.omron.com/m/3e54678f7feeb2fc/original/LY-Electromechanical-Relay-Datasheet.pdf"
+    },
+    {
+      "label": "LY product family page, Omron Automation Americas",
+      "url": "https://automation.omron.com/en/us/products/family/LY"
+    }
+  ],
+  "is_legacy": false,
+  "is_new": false
+}
