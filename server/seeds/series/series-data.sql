@@ -1,4 +1,4 @@
--- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90 exported 2026-12-23T03:12:18.741Z
+-- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91 exported 2026-12-23T03:19:48.117Z
 
 BEGIN;
 
@@ -548,6 +548,14 @@ Elevators and escalators', 'วงจร emergency stop
 ลิฟต์และบันไดเลื่อน', 'https://files.omron.eu/downloads/latest/datasheet/en/j198_g9se_safety_relay_unit_datasheet_en.pdf', false, NULL, 'G9SE-', '[{"url":"https://files.omron.eu/downloads/latest/datasheet/en/j198_g9se_safety_relay_unit_datasheet_en.pdf","label":"G9SE Safety Relay Unit datasheet (Cat. No. J198-E1-06), p.1-16"}]'::jsonb, '[{"image":"","title_en":"Emergency stop circuits","title_th":"วงจร emergency stop"},{"image":"","title_en":"Safety door and guard monitoring","title_th":"ตรวจสอบประตูและ guard นิรภัย"},{"image":"","title_en":"Safety light curtain circuits","title_th":"วงจร safety light curtain"},{"image":"","title_en":"Controlled stop with OFF-delay","title_th":"หยุดเครื่องแบบหน่วงเวลาด้วย OFF-delay"},{"image":"","title_en":"Molding machines and machine tools","title_th":"เครื่องฉีดพลาสติกและเครื่องจักรกล"},{"image":"","title_en":"Elevators and escalators","title_th":"ลิฟต์และบันไดเลื่อน"}]'::jsonb)
 ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
 
+INSERT INTO series (id, brand_id, category_id, name, slug, tagline, description, image_url, is_new, sort_order, is_active, updated_at, tagline_th, description_th, key_specs, highlights, spec_groups, applications_en, applications_th, catalog_url, is_legacy, replaced_by_id, model_prefixes, sources, application_items)
+VALUES (91, 1, 916, 'G7SA Series', 'g7sa-series', 'Omron compact, slim relays with forcibly guided contacts to EN 61810-3, in 4-pole and 6-pole types.', 'The G7SA Series is a line-up of compact, slim relays with forcibly guided contacts conforming to EN 61810-3 and certified by VDE. Used as part of an interlocking circuit, the G7SA helps detect hazardous machine status, and it supports the CE marking of machinery under the Machinery Directive. Five contact configurations are available: the 4-pole G7SA-3A1B (3PST-NO, SPST-NC) and G7SA-2A2B (DPST-NO, DPST-NC), and the 6-pole G7SA-5A1B (5PST-NO, SPST-NC), G7SA-4A2B (4PST-NO, DPST-NC) and G7SA-3A3B (3PST-NO, 3PST-NC), each with coil rated voltages of 12, 18, 21, 24, 48 or 110 VDC. Contacts are rated 250 VAC 6 A and 30 VDC 6 A (resistive load), with reinforced insulation between inputs and outputs and between some poles of different polarity. The relays have PCB terminals for direct PCB mounting, and the terminal arrangement simplifies PCB pattern design. Optional P7SA sockets, sold separately, are available with screw, PCB or Push-In Plus terminals; the Push-In Plus sockets reduce wiring time by 60% compared with traditional screw terminals (according to OMRON measurement data).', NULL, false, 0, true, '2026-12-23T03:19:44.244Z', 'รีเลย์แบบ forcibly guided contacts ของ Omron ขนาดกะทัดรัดและบาง ตาม EN 61810-3 มีแบบ 4 ขั้วและ 6 ขั้ว', 'G7SA Series คือรีเลย์แบบ forcibly guided contacts ขนาดกะทัดรัดและบาง ตามมาตรฐาน EN 61810-3 และได้รับการรับรองจาก VDE เมื่อใช้เป็นส่วนหนึ่งของวงจร interlock จะช่วยตรวจจับสถานะอันตรายของเครื่องจักร และรองรับการทำ CE marking ของเครื่องจักรตาม Machinery Directive มีหน้าสัมผัสให้เลือก 5 แบบ ได้แก่ แบบ 4 ขั้ว G7SA-3A1B (3PST-NO, SPST-NC) และ G7SA-2A2B (DPST-NO, DPST-NC) และแบบ 6 ขั้ว G7SA-5A1B (5PST-NO, SPST-NC), G7SA-4A2B (4PST-NO, DPST-NC) และ G7SA-3A3B (3PST-NO, 3PST-NC) ทุกรุ่นมีแรงดันคอยล์ 12, 18, 21, 24, 48 หรือ 110 VDC หน้าสัมผัสพิกัด 250 VAC 6 A และ 30 VDC 6 A (โหลดความต้านทาน) มีฉนวนแบบ reinforced ระหว่างอินพุตกับเอาต์พุต และระหว่างขั้วต่างขั้วบางคู่ ตัวรีเลย์เป็นขา PCB ติดตั้งบนแผ่นวงจรได้โดยตรง และการจัดขาช่วยให้ออกแบบลายวงจร PCB ได้ง่าย มี socket รุ่น P7SA (ขายแยก) แบบขั้วสกรู ขา PCB หรือ Push-In Plus โดย socket แบบ Push-In Plus ช่วยลดเวลาเดินสายได้ 60% เมื่อเทียบกับขั้วสกรูแบบเดิม (ตามข้อมูลการวัดของ OMRON)', '[{"value":"EN 61810-3","note_en":"VDE certified","note_th":"ได้รับการรับรองจาก VDE","label_en":"Guided contacts","label_th":"Forcibly guided contacts"},{"value":"4 or 6","note_en":"5 NO/NC contact configurations","note_th":"หน้าสัมผัส NO/NC ให้เลือก 5 แบบ","label_en":"Poles","label_th":"จำนวนขั้ว"},{"value":"6 A","note_en":"250 VAC / 30 VDC, resistive load","note_th":"250 VAC / 30 VDC โหลดความต้านทาน","label_en":"Rated load","label_th":"โหลดพิกัด"},{"value":"10 ms","note_en":"Max., including bounce time","note_th":"สูงสุด รวมเวลา bounce","label_en":"Response time","label_th":"เวลาตอบสนอง"}]'::jsonb, '[{"icon":"link","image":"","body_en":"Conforms to EN 61810-3, certified by VDE","body_th":"ตามมาตรฐาน EN 61810-3 รับรองโดย VDE","note_en":"","note_th":"","title_en":"Forcibly guided contacts","title_th":"Forcibly guided contacts"},{"icon":"alert-triangle","image":"","body_en":"Helps detect hazardous machine status in interlocking circuits","body_th":"ช่วยตรวจจับสถานะอันตรายของเครื่องจักรในวงจร interlock","note_en":"","note_th":"","title_en":"Interlock monitoring","title_th":"ตรวจสอบวงจร interlock"},{"icon":"certificate","image":"","body_en":"Helps machinery comply with the Machinery Directive","body_th":"ช่วยให้เครื่องจักรเป็นไปตาม Machinery Directive","note_en":"","note_th":"","title_en":"CE marking support","title_th":"รองรับ CE marking"},{"icon":"layout-grid","image":"","body_en":"4-pole or 6-pole types with five NO/NC combinations","body_th":"มีแบบ 4 ขั้วและ 6 ขั้ว หน้าสัมผัส NO/NC 5 แบบ","note_en":"","note_th":"","title_en":"Pole options","title_th":"แบบ 4 หรือ 6 ขั้ว"},{"icon":"shield-check","image":"","body_en":"Separates inputs from outputs and some contact poles","body_th":"แยกอินพุตออกจากเอาต์พุตและหน้าสัมผัสบางขั้ว","note_en":"Between some poles of different polarity","note_th":"ระหว่างขั้วต่างขั้วบางคู่","title_en":"Reinforced insulation","title_th":"ฉนวนแบบ reinforced"},{"icon":"circuit-switch-open","image":"","body_en":"Terminal arrangement simplifies PCB pattern design","body_th":"การจัดขาช่วยให้ออกแบบลายวงจร PCB ได้ง่าย","note_en":"","note_th":"","title_en":"Easy PCB layout","title_th":"ออกแบบ PCB ง่าย"},{"icon":"plug-connected","image":"","body_en":"Cuts wiring time by 60% versus screw terminals","body_th":"ลดเวลาเดินสายได้ 60% เมื่อเทียบกับขั้วสกรู","note_en":"P7SA-□F-ND-PU, sold separately; OMRON data","note_th":"รุ่น P7SA-□F-ND-PU ขายแยก ตามข้อมูล OMRON","title_en":"Push-In Plus sockets","title_th":"Socket แบบ Push-In Plus"}]'::jsonb, '[{"rows":[{"value":"4 poles, 3PST-NO + SPST-NC","label_en":"G7SA-3A1B","label_th":"G7SA-3A1B"},{"value":"4 poles, DPST-NO + DPST-NC","label_en":"G7SA-2A2B","label_th":"G7SA-2A2B"},{"value":"6 poles, 5PST-NO + SPST-NC","label_en":"G7SA-5A1B","label_th":"G7SA-5A1B"},{"value":"6 poles, 4PST-NO + DPST-NC","label_en":"G7SA-4A2B","label_th":"G7SA-4A2B"},{"value":"6 poles, 3PST-NO + 3PST-NC","label_en":"G7SA-3A3B","label_th":"G7SA-3A3B"}],"title_en":"Models","title_th":"รุ่น"},{"rows":[{"value":"12, 18, 21, 24, 48, 110 VDC","label_en":"Coil rated voltage","label_th":"แรงดันพิกัดคอยล์"},{"value":"250 VAC 6 A, 30 VDC 6 A (resistive load)","label_en":"Contact rated load","label_th":"โหลดพิกัดหน้าสัมผัส"},{"value":"10 ms max.","label_en":"Response time","label_th":"เวลาตอบสนอง"},{"value":"12 to 48 VDC: −40–85°C; 110 VDC: −40–60°C (no icing or condensation)","label_en":"Ambient operating temperature","label_th":"อุณหภูมิใช้งาน"}],"title_en":"General","title_th":"ทั่วไป"},{"rows":[{"value":"EN 61810-3 relays with forcibly guided contacts, EN/IEC 61810-1, EN/IEC 60947-5-1 (VDE certified)","label_en":"Standards","label_th":"มาตรฐาน"}],"title_en":"Safety","title_th":"ความปลอดภัย"}]'::jsonb, 'Machine interlocking circuits
+Detection of hazardous machine status
+Machinery CE marking (Machinery Directive)', 'วงจร interlock ของเครื่องจักร
+ตรวจจับสถานะอันตรายของเครื่องจักร
+การทำ CE marking ของเครื่องจักร (Machinery Directive)', 'https://files.omron.eu/downloads/latest/datasheet/en/j120_g7sa_relays_with_forcibly_guided_contacts_datasheet_en.pdf', false, NULL, 'G7SA-', '[{"url":"https://files.omron.eu/downloads/latest/datasheet/en/j120_g7sa_relays_with_forcibly_guided_contacts_datasheet_en.pdf","label":"G7SA Relays with Forcibly Guided Contacts datasheet (Cat. No. J120-E1-14), p.1-14"}]'::jsonb, '[{"image":"","title_en":"Machine interlocking circuits","title_th":"วงจร interlock ของเครื่องจักร"},{"image":"","title_en":"Detection of hazardous machine status","title_th":"ตรวจจับสถานะอันตรายของเครื่องจักร"},{"image":"","title_en":"Machinery CE marking (Machinery Directive)","title_th":"การทำ CE marking ของเครื่องจักร (Machinery Directive)"}]'::jsonb)
+ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
+
 SELECT setval(pg_get_serial_sequence('series', 'id'), GREATEST((SELECT max(id) FROM series), 1));
 
 UPDATE products SET series_id = 7 WHERE id IN (414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643) AND series_id IS NULL;
@@ -582,7 +590,7 @@ UPDATE products SET series_id = 84 WHERE id IN (1500, 1501, 1502, 1503, 1504, 15
 
 UPDATE products SET series_id = 86 WHERE id IN (1222, 1223, 1224, 1225, 1226) AND series_id IS NULL;
 
-DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90);
+DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91);
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (7, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '12 to 24 VDC ±10%, ripple (p-p) 10% max.', 0);
 
@@ -2226,7 +2234,59 @@ INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_orde
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Certification', 'การรับรอง', 'EN ISO 13849-1:2015, IEC/EN 60947-5-1, IEC/EN 62061, EN 81-1, EN 81-2, EN 81-20, EN 81-50, UL 508, CAN/CSA C22.2 No.14, GB/T 14048.5', 27);
 
-DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90);
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Coil rated voltage', 'แรงดันพิกัดคอยล์', '12, 18, 21, 24, 48, 110 VDC (specify when ordering)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Maximum coil voltage', 'แรงดันคอยล์สูงสุด', '110% of rated voltage (at 23°C ambient max.)', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Terminals / sealing', 'ขา / การซีล', 'PCB terminals, flux-tight', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Contact rated load', 'โหลดพิกัดหน้าสัมผัส', '250 VAC 6 A, 30 VDC 6 A (resistive load)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Inductive load', 'โหลดเหนี่ยวนำ', '240 VAC 2 A (AC15, cosφ = 0.3), 24 VDC 1 A (DC13, L/R = 48 ms)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Rated carry current', 'กระแสพิกัดต่อเนื่อง', '6 A', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Max. switching voltage', 'แรงดันสวิตช์สูงสุด', '250 VAC, 125 VDC', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Max. switching current', 'กระแสสวิตช์สูงสุด', '6 A', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Contact materials', 'วัสดุหน้าสัมผัส', 'Au plating + Ag alloy', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Contact resistance', 'ความต้านทานหน้าสัมผัส', '100 mΩ max.', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Operating time', 'เวลาทำงาน', '20 ms max.', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Response time', 'เวลาตอบสนอง', '10 ms max. (including bounce time)', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Release time', 'เวลาปล่อย', '20 ms max.', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Must operate voltage', 'แรงดันเริ่มทำงาน', '75% max. of rated voltage', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Must release voltage', 'แรงดันปล่อย', '10% min. of rated voltage', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Max. operating frequency', 'ความถี่ทำงานสูงสุด', 'Mechanical 36,000 operations/h, rated load 1,800 operations/h', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Insulation resistance', 'ความต้านทานฉนวน', '1,000 MΩ min. (at 500 VDC)', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Dielectric strength', 'ความทนแรงดันฉนวน', 'Coil–contacts 4,000 VAC; different polarity 4,000 VAC (2,500 VAC for poles 3-4 of 4-pole and poles 3-5, 4-6, 5-6 of 6-pole); same polarity 1,500 VAC; 50/60 Hz for 1 min', 17);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Vibration resistance', 'ทนการสั่นสะเทือน', '10–55–10 Hz, 0.75 mm single amplitude (1.5 mm double amplitude)', 18);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Shock resistance', 'ทนแรงกระแทก', 'Destruction 1,000 m/s², malfunction 100 m/s²', 19);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Durability', 'อายุการใช้งาน', 'Mechanical 10,000,000 operations min., electrical 100,000 operations min. at rated load (50,000 for AC15)', 20);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Failure rate (P level)', 'อัตราความล้มเหลว (P level)', '5 VDC, 1 mA (reference value)', 21);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Ambient operating temperature', 'อุณหภูมิใช้งาน', '12 to 48 VDC: −40–85°C; 110 VDC: −40–60°C (no icing or condensation)', 22);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Ambient operating humidity', 'ความชื้นขณะใช้งาน', '5–85%', 23);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Mounting direction', 'ทิศทางการติดตั้ง', 'Any direction', 24);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Certification', 'การรับรอง', 'EN/IEC 61810-1, EN 61810-3, EN/IEC 60947-5-1 (VDE 125547), UL (E41515), CSA C22.2 No.14 (LR35535), CQC, S-mark (24 VDC only)', 25);
+
+DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91);
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (7, 'method', 'Sensing method', 'วิธีตรวจจับ', '', '', 0, '', '', 'left');
 
@@ -3498,7 +3558,23 @@ INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, 
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (90, 'weight', 'Weight', 'น้ำหนัก', 'g', '', 5, '', '', 'right');
 
-DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90);
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (91, 'poles', 'Poles', 'จำนวนขั้ว', '', '', 0, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (91, 'contacts', 'Contact configuration', 'รูปแบบหน้าสัมผัส', '', '', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (91, 'coil_power', 'Coil power, 12–48 VDC', 'กำลังคอยล์ 12–48 VDC', 'mW', '', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (91, 'coil_power_110', 'Coil power, 110 VDC', 'กำลังคอยล์ 110 VDC', 'mW', '', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (91, 'coil_current_24', 'Coil current, 24 VDC', 'กระแสคอยล์ 24 VDC', 'mA', '', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (91, 'length', 'Length', 'ความยาว', 'mm', '', 5, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (91, 'card_color', 'Card color', 'สีการ์ดภายใน', '', '', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (91, 'weight', 'Weight', 'น้ำหนัก', 'g', '', 7, '', '', 'right');
+
+DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91);
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-T61', '{"light":"Infrared LED (870 nm)","method":"Through-beam","output":"NPN","current":"35","distance":"15,000","response":"1"}'::jsonb, 0, 'E3Z-T61');
 
@@ -6260,7 +6336,17 @@ INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model)
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (90, 'G9SE-221-T30', '{"power":"4","width":"22.5","weight":"180","offdelay_time":"30","safety_contacts":"DPST-NO","offdelay_contacts":"DPST-NO"}'::jsonb, 3, 'G9SE-221');
 
-DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90);
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (91, 'G7SA-3A1B', '{"poles":"4","length":"40","weight":"22","contacts":"3PST-NO, SPST-NC","card_color":"Blue","coil_power":"360","coil_power_110":"420","coil_current_24":"15"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (91, 'G7SA-2A2B', '{"poles":"4","length":"40","weight":"22","contacts":"DPST-NO, DPST-NC","card_color":"White","coil_power":"360","coil_power_110":"420","coil_current_24":"15"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (91, 'G7SA-5A1B', '{"poles":"6","length":"50","weight":"25","contacts":"5PST-NO, SPST-NC","card_color":"Blue","coil_power":"500","coil_power_110":"580","coil_current_24":"20.8"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (91, 'G7SA-4A2B', '{"poles":"6","length":"50","weight":"25","contacts":"4PST-NO, DPST-NC","card_color":"White","coil_power":"500","coil_power_110":"580","coil_current_24":"20.8"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (91, 'G7SA-3A3B', '{"poles":"6","length":"50","weight":"25","contacts":"3PST-NO, 3PST-NC","card_color":"Yellow","coil_power":"500","coil_power_110":"580","coil_current_24":"20.8"}'::jsonb, 4, '');
+
+DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-S65A', 'Slit', 'สลิต', 'Slit 0.5 mm dia., set for emitter and receiver (through-beam)', 'สลิต 0.5 mm dia. ชุดสำหรับตัวส่งและตัวรับ (Through-beam)', 0);
 
@@ -8579,5 +8665,31 @@ INSERT INTO series_accessories (series_id, model_code, category_en, category_th,
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (88, 'SYSMAC-FE001L', 'Software', 'ซอฟต์แวร์', 'Sysmac Studio Safety Edition, 1 license', 'Sysmac Studio Safety Edition, 1 license', 8);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (88, 'SYSMAC-SE200D', 'Software', 'ซอฟต์แวร์', 'Sysmac Studio Standard Edition DVD, media only', 'Sysmac Studio Standard Edition แบบ DVD (เฉพาะสื่อ)', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (91, 'P7SA-10F-ND-PU DC24', 'Socket', 'Socket', 'Front-mounting, Push-In Plus terminals, 4 poles, operation indicator and coil surge diode, 24 VDC', 'ติดด้านหน้า ขั้วต่อ Push-In Plus 4 ขั้ว มีไฟแสดงการทำงานและไดโอดดูดซับ surge คอยล์ 24 VDC', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (91, 'P7SA-14F-ND-PU DC24', 'Socket', 'Socket', 'Front-mounting, Push-In Plus terminals, 6 poles, operation indicator and coil surge diode, 24 VDC', 'ติดด้านหน้า ขั้วต่อ Push-In Plus 6 ขั้ว มีไฟแสดงการทำงานและไดโอดดูดซับ surge คอยล์ 24 VDC', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (91, 'P7SA-10F-ND DC24', 'Socket', 'Socket', 'Front-mounting, screw terminals, 4 poles, operation indicator and coil surge diode, 24 VDC', 'ติดด้านหน้า ขั้วสกรู 4 ขั้ว มีไฟแสดงการทำงานและไดโอดดูดซับ surge คอยล์ 24 VDC', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (91, 'P7SA-14F-ND DC24', 'Socket', 'Socket', 'Front-mounting, screw terminals, 6 poles, operation indicator and coil surge diode, 24 VDC', 'ติดด้านหน้า ขั้วสกรู 6 ขั้ว มีไฟแสดงการทำงานและไดโอดดูดซับ surge คอยล์ 24 VDC', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (91, 'P7SA-10F', 'Socket', 'Socket', 'Front-mounting, screw terminals, 4 poles, no indicator', 'ติดด้านหน้า ขั้วสกรู 4 ขั้ว ไม่มีไฟแสดง', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (91, 'P7SA-14F', 'Socket', 'Socket', 'Front-mounting, screw terminals, 6 poles, no indicator', 'ติดด้านหน้า ขั้วสกรู 6 ขั้ว ไม่มีไฟแสดง', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (91, 'P7SA-10P', 'Socket', 'Socket', 'Back-mounting, PCB terminals, 4 poles', 'ติดด้านหลัง ขา PCB 4 ขั้ว', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (91, 'P7SA-14P', 'Socket', 'Socket', 'Back-mounting, PCB terminals, 6 poles', 'ติดด้านหลัง ขา PCB 6 ขั้ว', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (91, 'XW5S-P2.5-□□', 'Short bar', 'Short bar', 'For P7SA-□F-ND-PU, 5.2 mm pitch, 2–5 poles, red/blue/yellow (5-pole not for P7SA-10F-ND-PU)', 'สำหรับ P7SA-□F-ND-PU ระยะห่าง 5.2 mm 2–5 ขั้ว สีแดง/น้ำเงิน/เหลือง (แบบ 5 ขั้วใช้กับ P7SA-10F-ND-PU ไม่ได้)', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (91, 'PFP-100N', 'DIN track', 'DIN track', 'DIN track, 1 m', 'DIN track ยาว 1 m', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (91, 'PFP-50N', 'DIN track', 'DIN track', 'DIN track, 0.5 m', 'DIN track ยาว 0.5 m', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (91, 'PFP-M', 'End plate', 'End plate', 'End plate for DIN track mounting', 'End plate สำหรับติดตั้งบน DIN track', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (91, 'PFP-S', 'Spacer', 'Spacer', 'Spacer for DIN track mounting', 'Spacer สำหรับติดตั้งบน DIN track', 12);
 
 COMMIT;
