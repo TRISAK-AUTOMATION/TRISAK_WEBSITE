@@ -1772,3 +1772,25 @@ Controlled stop with OFF-delay",Derived from application examples; datasheet has
 2026-12-23,G9SA Series,g9sa-series,ไฟล์ขาด,สถานะเลิกผลิต,,"โหลดไม่ได้: หน้า lineup G9SA (ia.omron.com, HTTP 403) ใช้ตรวจสถานะเลิกผลิตปัจจุบัน",https://www.ia.omron.com/products/family/389/lineup.html,ยังไม่ตรวจ
 2026-12-23,G9SA Series,g9sa-series,ข้อมูลขาด,products.series_id,G9SA-,ไม่มีสินค้า G9SA ในตาราง products ตอนสร้าง series ผูกได้ 0 รายการ,products,ยังไม่ตรวจ
 2026-12-23,G9SA Series,g9sa-series,รูป,image_url,(ว่าง),ยังไม่มีรูป series / highlights / application,,ยังไม่ตรวจ
+2026-12-23,G9SE Series,g9se-series,ไม่แน่ใจ,comparison model line-up,No G9SE-LT/LTC or other expansion units found,"Datasheet J198-E1-06 lists only G9SE-201, G9SE-401, G9SE-221-T05 and G9SE-221-T30; no expansion units in the G9SE Series. Check whether DB products with other G9SE- codes exist.",Datasheet J198-E1-06 p.8,ยังไม่ตรวจ
+2026-12-23,G9SE Series,g9se-series,ไม่แน่ใจ,comparison comparison.models power / weight,4 W max. and approx. 180 g assumed for both G9SE-401 and G9SE-221-T□,Values printed as merged cells in the ratings table; confirm on Omron product page.,Datasheet J198-E1-06 p.9,ยังไม่ตรวจ
+2026-12-23,G9SE Series,g9se-series,ไม่แน่ใจ,comparison dimensions,Only width (17.5 / 22.5 mm) given; height/depth left out,"Dimension drawing text p.12 (111.6, 109, 124, 133±0.3 ...) could not be assigned to axes with confidence.",Datasheet J198-E1-06 p.12,ยังไม่ตรวจ
+2026-12-23,G9SE Series,g9se-series,ไม่แน่ใจ,comparison discontinued status,No G9SE model marked discontinued,"Datasheet ©2015-2024 shows all models current; ia.omron.com lineup/spec pages returned 403, automation.omron.com returned an empty 202.",Datasheet J198-E1-06,ยังไม่ตรวจ
+2026-12-23,G9SE Series,g9se-series,อนุมาน,tagline / description,"Omron compact safety relay units with Push-In Plus terminals and status indicators, up to PLe/Category 4.
+The G9SE Series is a line-up of compact 24 VDC safety relay units for simple safety applications with emergency stop switches, door switches and safety light curtains. Units are only 17.5 or 22.5 mm wide. Push-In Plus terminal blocks on the front of the unit allow tool-free wiring with ferrules, and LED indicators show the status of power, both safety inputs and the safety outputs, blinking to locate input, output or OFF-delay setting errors. Three types are available: the G9SE-201 with DPST-NO safety contacts, the G9SE-401 with 4PST-NO safety contacts, and the G9SE-221-T05/T30 with DPST-NO instantaneous and DPST-NO OFF-delayed safety contacts, settable in 16 steps up to 5 or 30 s. Every unit has one PNP auxiliary output, accepts contact or PNP (OSSD) inputs in 1- or 2-channel wiring, and supports auto or manual reset. The G9SE is certified to EN ISO 13849-1 PLe/Safety Category 4, IEC/EN 62061 SIL3 and EN 81-1/-2/-20/-50.",สรุปจาก datasheet ไม่ได้ยกมาตรง,Datasheet J198-E1-06 p.1-9,ยังไม่ตรวจ
+2026-12-23,G9SE Series,g9se-series,อนุมาน,highlights,Slim design / Push-In Plus terminals / Status indicators / Certified safety / Various input devices / OFF-delay outputs / Lift standards,"ย่อจาก brochure p.2-5, feature p.8 และรายการมาตรฐาน",Datasheet J198-E1-06 p.2-8,ยังไม่ตรวจ
+2026-12-23,G9SE Series,g9se-series,อนุมาน,applications,"Emergency stop circuits
+Safety door and guard monitoring
+Safety light curtain circuits
+Controlled stop with OFF-delay
+Molding machines and machine tools
+Elevators and escalators",สรุปจากหน้า application p.6-7 datasheet ไม่มีรายการ applications,Datasheet J198-E1-06 p.6-7,ยังไม่ตรวจ
+2026-12-23,G9SE Series,g9se-series,อนุมาน,key_specs OFF-delay time,0–30 s,รวมช่วงเวลาของ T05 (0–5 s) และ T30 (0–30 s),Datasheet J198-E1-06 p.8,ยังไม่ตรวจ
+2026-12-23,G9SE Series,g9se-series,อนุมาน,comparison.models width,G9SE-201 17.5 mm; G9SE-401 / G9SE-221-T□ 22.5 mm,อ่านจากแบบมิติ p.12 และ brochure p.2,"Datasheet J198-E1-06 p.2, p.12",ยังไม่ตรวจ
+2026-12-23,G9SE Series,g9se-series,อนุมาน,comparison.common Dielectric strength,เฉพาะค่า input–output,ตัดค่า impulse 6 kV / 4 kV ระหว่างขั้ว output ออก,Datasheet J198-E1-06 p.9,ยังไม่ตรวจ
+2026-12-23,G9SE Series,g9se-series,ข้อมูลขาด,comparison dimensions,,ไม่มีความสูง/ความลึก มีแค่ความกว้าง,Datasheet J198-E1-06 p.12,ยังไม่ตรวจ
+2026-12-23,G9SE Series,g9se-series,ข้อมูลขาด,comparison.accessories,,datasheet ไม่มีรายการอุปกรณ์เสริม,Datasheet J198-E1-06,ยังไม่ตรวจ
+2026-12-23,G9SE Series,g9se-series,ไฟล์ขาด,comparison / spec_groups,,"โหลดไม่ได้: หน้า specification G9SE (ia.omron.com, HTTP 403)",https://www.ia.omron.com/products/family/3419/specification.html,ยังไม่ตรวจ
+2026-12-23,G9SE Series,g9se-series,ไฟล์ขาด,สถานะเลิกผลิต,,"โหลดไม่ได้: หน้า lineup G9SE (ia.omron.com, HTTP 403) ใช้ตรวจสถานะเลิกผลิตปัจจุบัน",https://www.ia.omron.com/products/family/3419/lineup.html,ยังไม่ตรวจ
+2026-12-23,G9SE Series,g9se-series,ข้อมูลขาด,products.series_id,G9SE-,ไม่มีสินค้า G9SE ในตาราง products ตอนสร้าง series ผูกได้ 0 รายการ,products,ยังไม่ตรวจ
+2026-12-23,G9SE Series,g9se-series,รูป,image_url,(ว่าง),ยังไม่มีรูป series / highlights / application,,ยังไม่ตรวจ

@@ -1,4 +1,4 @@
--- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89 exported 2026-12-23T03:08:09.857Z
+-- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90 exported 2026-12-23T03:12:18.741Z
 
 BEGIN;
 
@@ -534,6 +534,20 @@ Two-hand control
 หยุดเครื่องแบบหน่วงเวลาด้วย OFF-delay', 'https://assets.omron.com/m/42efa1660aeb35a5/original/G9SA_datasheet_en_201409__J48I-E-01_Rev9_1-pdf.pdf', false, NULL, 'G9SA-', '[{"url":"https://assets.omron.com/m/42efa1660aeb35a5/original/G9SA_datasheet_en_201409__J48I-E-01_Rev9_1-pdf.pdf","label":"G9SA Safety Relay Unit datasheet (J48I-E-01, © 2014), p.1-16"}]'::jsonb, '[{"image":"","title_en":"Emergency stop circuits","title_th":"วงจร emergency stop"},{"image":"","title_en":"Safety guard and door monitoring","title_th":"ตรวจสอบ safety guard และประตู"},{"image":"","title_en":"Safety light curtain circuits","title_th":"วงจร safety light curtain"},{"image":"","title_en":"Two-hand control","title_th":"Two-hand control"},{"image":"","title_en":"Controlled stop with OFF-delay","title_th":"หยุดเครื่องแบบหน่วงเวลาด้วย OFF-delay"}]'::jsonb)
 ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
 
+INSERT INTO series (id, brand_id, category_id, name, slug, tagline, description, image_url, is_new, sort_order, is_active, updated_at, tagline_th, description_th, key_specs, highlights, spec_groups, applications_en, applications_th, catalog_url, is_legacy, replaced_by_id, model_prefixes, sources, application_items)
+VALUES (90, 1, 915, 'G9SE Series', 'g9se-series', 'Omron compact safety relay units with Push-In Plus terminals and status indicators, up to PLe/Category 4.', 'The G9SE Series is a line-up of compact 24 VDC safety relay units for simple safety applications with emergency stop switches, door switches and safety light curtains. Units are only 17.5 or 22.5 mm wide. Push-In Plus terminal blocks on the front of the unit allow tool-free wiring with ferrules, and LED indicators show the status of power, both safety inputs and the safety outputs, blinking to locate input, output or OFF-delay setting errors. Three types are available: the G9SE-201 with DPST-NO safety contacts, the G9SE-401 with 4PST-NO safety contacts, and the G9SE-221-T05/T30 with DPST-NO instantaneous and DPST-NO OFF-delayed safety contacts, settable in 16 steps up to 5 or 30 s. Every unit has one PNP auxiliary output, accepts contact or PNP (OSSD) inputs in 1- or 2-channel wiring, and supports auto or manual reset. The G9SE is certified to EN ISO 13849-1 PLe/Safety Category 4, IEC/EN 62061 SIL3 and EN 81-1/-2/-20/-50.', NULL, false, 0, true, '2026-12-23T03:12:14.276Z', 'Safety relay unit ขนาดกะทัดรัดของ Omron ขั้วต่อ Push-In Plus พร้อมไฟแสดงสถานะ ได้ถึง PLe/Category 4', 'G9SE Series คือ safety relay unit ขนาดกะทัดรัด ไฟเลี้ยง 24 VDC สำหรับงานความปลอดภัยทั่วไปที่ใช้ emergency stop switch, door switch และ safety light curtain ตัวเครื่องกว้างเพียง 17.5 หรือ 22.5 mm ขั้วต่อ Push-In Plus อยู่ด้านหน้า เดินสายด้วย ferrule ได้โดยไม่ต้องใช้เครื่องมือ มีไฟ LED แสดงสถานะไฟเลี้ยง อินพุต safety ทั้งสองช่อง และเอาต์พุต safety และกะพริบบอกตำแหน่งความผิดปกติของอินพุต เอาต์พุต หรือการตั้งค่า OFF-delay มี 3 แบบ ได้แก่ G9SE-201 มีหน้าสัมผัส safety แบบ DPST-NO, G9SE-401 มีหน้าสัมผัส safety แบบ 4PST-NO และ G9SE-221-T05/T30 มีหน้าสัมผัส safety แบบ instantaneous DPST-NO และแบบ OFF-delay DPST-NO ตั้งเวลาได้ 16 ระดับ สูงสุด 5 หรือ 30 วินาที ทุกรุ่นมีเอาต์พุตช่วยแบบ PNP 1 จุด รับอินพุตแบบหน้าสัมผัสหรือ PNP (OSSD) ต่อแบบ 1 หรือ 2 ช่อง และเลือก auto หรือ manual reset ได้ G9SE ได้รับการรับรองตาม EN ISO 13849-1 PLe/Safety Category 4, IEC/EN 62061 SIL3 และ EN 81-1/-2/-20/-50', '[{"value":"PLe / Cat.4","note_en":"EN ISO 13849-1 · IEC 62061 SIL3","note_th":"EN ISO 13849-1 · IEC 62061 SIL3","label_en":"Safety level","label_th":"ระดับความปลอดภัย"},{"value":"2 or 4 NO","note_en":"250 VAC / 30 VDC, 5 A","note_th":"250 VAC / 30 VDC, 5 A","label_en":"Safety contacts","label_th":"หน้าสัมผัส safety"},{"value":"0–30 s","note_en":"16-step setting, G9SE-221-T□","note_th":"ตั้งได้ 16 ระดับ รุ่น G9SE-221-T□","label_en":"OFF-delay time","label_th":"เวลา OFF-delay"},{"value":"17.5–22.5 mm","note_en":"17.5 or 22.5 mm, depending on model","note_th":"17.5 หรือ 22.5 mm ขึ้นกับรุ่น","label_en":"Unit width","label_th":"ความกว้างยูนิต"}]'::jsonb, '[{"icon":"arrow-autofit-width","image":"","body_en":"17.5 or 22.5 mm width saves panel space","body_th":"กว้าง 17.5 หรือ 22.5 mm ประหยัดพื้นที่ในตู้","note_en":"Depending on model","note_th":"ขึ้นกับรุ่น","title_en":"Slim design","title_th":"ดีไซน์บาง"},{"icon":"plug-connected","image":"","body_en":"Tool-free front wiring, just insert the ferrule","body_th":"เดินสายด้านหน้าโดยไม่ใช้เครื่องมือ แค่เสียบ ferrule","note_en":"","note_th":"","title_en":"Push-In Plus terminals","title_th":"ขั้วต่อ Push-In Plus"},{"icon":"bulb","image":"","body_en":"LEDs show inputs, outputs and blink at errors","body_th":"LED แสดงสถานะอินพุต เอาต์พุต และกะพริบเมื่อผิดปกติ","note_en":"Input, output and OFF-delay setting errors","note_th":"ความผิดปกติของอินพุต เอาต์พุต และการตั้ง OFF-delay","title_en":"Status indicators","title_th":"ไฟแสดงสถานะ"},{"icon":"shield-check","image":"","body_en":"EN ISO 13849-1 PLe/Category 4 and IEC 62061 SIL3","body_th":"ตาม EN ISO 13849-1 PLe/Category 4 และ IEC 62061 SIL3","note_en":"","note_th":"","title_en":"Certified safety","title_th":"ได้รับการรับรอง"},{"icon":"category-2","image":"","body_en":"E-stops, door switches and light curtains with PNP outputs","body_th":"ต่อ E-stop, door switch และ light curtain แบบ PNP","note_en":"1-channel or 2-channel input","note_th":"อินพุตแบบ 1 หรือ 2 ช่อง","title_en":"Various input devices","title_th":"รับอุปกรณ์อินพุตหลากหลาย"},{"icon":"hourglass","image":"","body_en":"16-step delay settings up to 5 or 30 s","body_th":"ตั้งหน่วงเวลาได้ 16 ระดับ สูงสุด 5 หรือ 30 วินาที","note_en":"G9SE-221-T05/T30","note_th":"G9SE-221-T05/T30","title_en":"OFF-delay outputs","title_th":"เอาต์พุต OFF-delay"},{"icon":"elevator","image":"","body_en":"Certified to EN 81-1, -2, -20 and -50","body_th":"ได้รับการรับรองตาม EN 81-1, -2, -20 และ -50","note_en":"","note_th":"","title_en":"Lift standards","title_th":"มาตรฐานลิฟต์"}]'::jsonb, '[{"rows":[{"value":"Emergency-stop unit, DPST-NO safety outputs + 1 PNP auxiliary output","label_en":"G9SE-201","label_th":"G9SE-201"},{"value":"Emergency-stop unit, 4PST-NO safety outputs + 1 PNP auxiliary output","label_en":"G9SE-401","label_th":"G9SE-401"},{"value":"DPST-NO instantaneous + DPST-NO OFF-delayed safety outputs, 5 s max. + 1 PNP auxiliary output","label_en":"G9SE-221-T05","label_th":"G9SE-221-T05"},{"value":"DPST-NO instantaneous + DPST-NO OFF-delayed safety outputs, 30 s max. + 1 PNP auxiliary output","label_en":"G9SE-221-T30","label_th":"G9SE-221-T30"}],"title_en":"Models","title_th":"รุ่น"},{"rows":[{"value":"24 VDC","label_en":"Rated supply voltage","label_th":"แรงดันพิกัด"},{"value":"250 VAC 5 A, 30 VDC 5 A (resistive load)","label_en":"Contact rated load","label_th":"โหลดพิกัดหน้าสัมผัส"},{"value":"15 ms max.","label_en":"Response time","label_th":"เวลาตอบสนอง"},{"value":"−10–55°C (no freezing or condensation)","label_en":"Surrounding air temperature","label_th":"อุณหภูมิใช้งาน"}],"title_en":"General","title_th":"ทั่วไป"},{"rows":[{"value":"EN ISO 13849-1 PLe/Safety Category 4, IEC/EN 62061 SIL3","label_en":"Performance level","label_th":"Performance level"}],"title_en":"Safety","title_th":"ความปลอดภัย"}]'::jsonb, 'Emergency stop circuits
+Safety door and guard monitoring
+Safety light curtain circuits
+Controlled stop with OFF-delay
+Molding machines and machine tools
+Elevators and escalators', 'วงจร emergency stop
+ตรวจสอบประตูและ guard นิรภัย
+วงจร safety light curtain
+หยุดเครื่องแบบหน่วงเวลาด้วย OFF-delay
+เครื่องฉีดพลาสติกและเครื่องจักรกล
+ลิฟต์และบันไดเลื่อน', 'https://files.omron.eu/downloads/latest/datasheet/en/j198_g9se_safety_relay_unit_datasheet_en.pdf', false, NULL, 'G9SE-', '[{"url":"https://files.omron.eu/downloads/latest/datasheet/en/j198_g9se_safety_relay_unit_datasheet_en.pdf","label":"G9SE Safety Relay Unit datasheet (Cat. No. J198-E1-06), p.1-16"}]'::jsonb, '[{"image":"","title_en":"Emergency stop circuits","title_th":"วงจร emergency stop"},{"image":"","title_en":"Safety door and guard monitoring","title_th":"ตรวจสอบประตูและ guard นิรภัย"},{"image":"","title_en":"Safety light curtain circuits","title_th":"วงจร safety light curtain"},{"image":"","title_en":"Controlled stop with OFF-delay","title_th":"หยุดเครื่องแบบหน่วงเวลาด้วย OFF-delay"},{"image":"","title_en":"Molding machines and machine tools","title_th":"เครื่องฉีดพลาสติกและเครื่องจักรกล"},{"image":"","title_en":"Elevators and escalators","title_th":"ลิฟต์และบันไดเลื่อน"}]'::jsonb)
+ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
+
 SELECT setval(pg_get_serial_sequence('series', 'id'), GREATEST((SELECT max(id) FROM series), 1));
 
 UPDATE products SET series_id = 7 WHERE id IN (414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643) AND series_id IS NULL;
@@ -568,7 +582,7 @@ UPDATE products SET series_id = 84 WHERE id IN (1500, 1501, 1502, 1503, 1504, 15
 
 UPDATE products SET series_id = 86 WHERE id IN (1222, 1223, 1224, 1225, 1226) AND series_id IS NULL;
 
-DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89);
+DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90);
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (7, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '12 to 24 VDC ±10%, ripple (p-p) 10% max.', 0);
 
@@ -2156,7 +2170,63 @@ INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_orde
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (89, 'Certification', 'การรับรอง', 'EN 60947-5-1, EN ISO 13849-1, EN ISO 13849-2, GS-ET-20 (DGUV), UL 508, CSA C22.2 No.14, CCC GB14048.5', 22);
 
-DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89);
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Rated supply voltage', 'แรงดันพิกัด', '24 VDC', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Operating voltage range', 'ช่วงแรงดันใช้งาน', '−15% to +10% of rated supply voltage', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Auxiliary output', 'เอาต์พุตช่วย', '1 PNP transistor output, load current 100 mA DC max.', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Contact rated load', 'โหลดพิกัดหน้าสัมผัส', '250 VAC 5 A, 30 VDC 5 A (resistive load); 3 A when units are mounted close together', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Inductive load (IEC/EN 60947-5-1)', 'โหลดเหนี่ยวนำ (IEC/EN 60947-5-1)', 'AC15: 240 VAC 2 A, DC13: 24 VDC 1.5 A', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Minimum applicable load', 'โหลดต่ำสุด', '24 VDC 4 mA', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Conditional short-circuit current', 'กระแสลัดวงจรแบบมีเงื่อนไข', '100 A (with 8 A fuse to IEC 60127 per contact output)', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Contact resistance', 'ความต้านทานหน้าสัมผัส', '100 mΩ max.', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Operating time', 'เวลาทำงาน', '100 ms max. (500 ms max. during self-diagnosis)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Response time', 'เวลาตอบสนอง', '15 ms max. (including bounce time)', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Safety inputs', 'อินพุต safety', 'Input current 5 mA min., ON voltage 11 VDC min., OFF voltage 5 VDC max., OFF current 1 mA max.', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Maximum input cable length', 'ความยาวสายอินพุตสูงสุด', '100 m', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Reset input time', 'เวลาอินพุต reset', '250 ms min.', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Reset mode', 'โหมด reset', 'Auto reset or manual reset (by wiring at T31–T33)', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Durability', 'อายุการใช้งาน', 'Mechanical 5,000,000 operations min., electrical 50,000 operations min.', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Insulation resistance', 'ความต้านทานฉนวน', '100 MΩ', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Dielectric strength', 'ความทนแรงดันฉนวน', '2,200 VDC between input and output; 1,500 VAC between different output poles', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Impulse withstand voltage', 'แรงดันอิมพัลส์ที่ทนได้', '6 kV between input and output (IEC/EN 60947-5-1)', 17);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Vibration resistance', 'ทนการสั่นสะเทือน', '10–55–10 Hz, 0.35 mm half amplitude (0.7 mm double amplitude)', 18);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Shock resistance', 'ทนแรงกระแทก', 'Destruction 300 m/s², malfunction 100 m/s²', 19);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Surrounding air temperature', 'อุณหภูมิใช้งาน', '−10–55°C (no freezing or condensation)', 20);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Ambient humidity', 'ความชื้นขณะใช้งาน', '25–85% RH', 21);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Degree of protection', 'ระดับการป้องกัน', 'IP20 (install in IP54 enclosure or higher)', 22);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Terminals', 'ขั้วต่อ', 'Push-In Plus terminal block; wire AWG24–16 (0.25–1.5 mm²), strip length 8–10 mm', 23);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Mounting', 'การติดตั้ง', 'DIN rail (with PFP-M end plates) or screw mounting with attachment', 24);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'OFF-delay settings', 'การตั้ง OFF-delay', '16 steps: T05 0–5 s, T30 0–30 s; accuracy ±10% of set value', 25);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Performance level', 'Performance level', 'EN ISO 13849-1 PLe/Safety Category 4, IEC/EN 62061 SIL3', 26);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (90, 'Certification', 'การรับรอง', 'EN ISO 13849-1:2015, IEC/EN 60947-5-1, IEC/EN 62061, EN 81-1, EN 81-2, EN 81-20, EN 81-50, UL 508, CAN/CSA C22.2 No.14, GB/T 14048.5', 27);
+
+DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90);
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (7, 'method', 'Sensing method', 'วิธีตรวจจับ', '', '', 0, '', '', 'left');
 
@@ -3416,7 +3486,19 @@ INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, 
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (89, 'weight', 'Weight, 24 VAC/VDC type', 'น้ำหนัก รุ่น 24 VAC/VDC', 'g', 'Electrical', 9, '', '', 'right');
 
-DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89);
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (90, 'safety_contacts', 'Instantaneous safety outputs', 'เอาต์พุต safety แบบ instantaneous', '', '', 0, 'Instantaneous outputs', 'เอาต์พุต instantaneous', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (90, 'offdelay_contacts', 'OFF-delayed safety outputs', 'เอาต์พุต safety แบบ OFF-delay', '', '', 1, 'OFF-delayed outputs', 'เอาต์พุต OFF-delay', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (90, 'offdelay_time', 'Max. OFF-delay time', 'เวลา OFF-delay สูงสุด', 's', '', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (90, 'power', 'Rated power consumption', 'กำลังไฟพิกัด', 'W', '', 3, 'Power consumption (W)', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (90, 'width', 'Width', 'ความกว้าง', 'mm', '', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (90, 'weight', 'Weight', 'น้ำหนัก', 'g', '', 5, '', '', 'right');
+
+DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90);
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-T61', '{"light":"Infrared LED (870 nm)","method":"Through-beam","output":"NPN","current":"35","distance":"15,000","response":"1"}'::jsonb, 0, 'E3Z-T61');
 
@@ -6170,7 +6252,15 @@ INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model)
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (89, 'G9SA-EX031-T30', '{"type":"Expansion unit OFF-delay","width":"17.5","weight":"130","power_24":"–","power_ac":"–","input_current":"–","offdelay_time":"30","input_channels":"–","safety_contacts":"–","offdelay_contacts":"3PST-NO"}'::jsonb, 9, 'G9SA-EX031');
 
-DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89);
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (90, 'G9SE-201', '{"power":"3","width":"17.5","weight":"150","offdelay_time":"–","safety_contacts":"DPST-NO","offdelay_contacts":"–"}'::jsonb, 0, 'G9SE-201');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (90, 'G9SE-401', '{"power":"4","width":"22.5","weight":"180","offdelay_time":"–","safety_contacts":"4PST-NO","offdelay_contacts":"–"}'::jsonb, 1, 'G9SE-401');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (90, 'G9SE-221-T05', '{"power":"4","width":"22.5","weight":"180","offdelay_time":"5","safety_contacts":"DPST-NO","offdelay_contacts":"DPST-NO"}'::jsonb, 2, 'G9SE-221');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (90, 'G9SE-221-T30', '{"power":"4","width":"22.5","weight":"180","offdelay_time":"30","safety_contacts":"DPST-NO","offdelay_contacts":"DPST-NO"}'::jsonb, 3, 'G9SE-221');
+
+DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-S65A', 'Slit', 'สลิต', 'Slit 0.5 mm dia., set for emitter and receiver (through-beam)', 'สลิต 0.5 mm dia. ชุดสำหรับตัวส่งและตัวรับ (Through-beam)', 0);
 
