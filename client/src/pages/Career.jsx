@@ -149,7 +149,7 @@ export default function Career() {
       .catch(() => setPageContent(null));
     // founding year = earliest numeric year on the History timeline
     api
-      .getHistoryContent()
+      .getAboutUsContent()
       .then((h) => {
         const years = (h?.timeline || []).map((m) => parseInt(m.year_en || m.year_th, 10)).filter((n) => n > 1800);
         setFounded(years.length ? Math.min(...years) : null);

@@ -9,7 +9,7 @@ import AdminLayout from "./components/AdminLayout.jsx";
 import PopupModal from "./components/PopupModal.jsx";
 
 import Home from "./pages/Home.jsx";
-import History from "./pages/History.jsx";
+import AboutUs from "./pages/AboutUs.jsx";
 import AutomationSolution from "./pages/AutomationSolution.jsx";
 import SolutionPage from "./pages/SolutionPage.jsx";
 import OurWork from "./pages/OurWork.jsx";
@@ -30,11 +30,11 @@ import AdminDashboard from "./pages/admin/AdminDashboard.jsx";
 import AdminHomeEditor from "./pages/admin/AdminHomeEditor.jsx";
 import AdminHomeAutomation from "./pages/admin/AdminHomeAutomation.jsx";
 import AdminHomeAutomationForm from "./pages/admin/AdminHomeAutomationForm.jsx";
-import AdminHistoryEditor from "./pages/admin/AdminHistoryEditor.jsx";
-import AdminHistoryTimeline from "./pages/admin/AdminHistoryTimeline.jsx";
-import AdminHistoryTimelineForm from "./pages/admin/AdminHistoryTimelineForm.jsx";
-import AdminHistoryStats from "./pages/admin/AdminHistoryStats.jsx";
-import AdminHistoryStatForm from "./pages/admin/AdminHistoryStatForm.jsx";
+import AdminAboutUsEditor from "./pages/admin/AdminAboutUsEditor.jsx";
+import AdminAboutUsTimeline from "./pages/admin/AdminAboutUsTimeline.jsx";
+import AdminAboutUsTimelineForm from "./pages/admin/AdminAboutUsTimelineForm.jsx";
+import AdminAboutUsStats from "./pages/admin/AdminAboutUsStats.jsx";
+import AdminAboutUsStatForm from "./pages/admin/AdminAboutUsStatForm.jsx";
 import AdminProductsPageEditor from "./pages/admin/AdminProductsPageEditor.jsx";
 import AdminContactsPageEditor from "./pages/admin/AdminContactsPageEditor.jsx";
 import AdminCareerJobs from "./pages/admin/AdminCareerJobs.jsx";
@@ -62,10 +62,16 @@ import AdminMenu from "./pages/admin/AdminMenu.jsx";
 import AdminContactRequests from "./pages/admin/AdminContactRequests.jsx";
 import AdminPopup from "./pages/admin/AdminPopup.jsx";
 
-/** Sends bookmarks of the old /admin/about/... editor URLs to /admin/history/... */
+/** Sends bookmarks of the old /admin/about/... and /admin/history/... editor URLs to /admin/aboutus/... */
 function AdminAboutRedirect() {
   const { pathname, search } = useLocation();
-  return <Navigate to={pathname.replace(/^\/admin\/about/, "/admin/history") + search} replace />;
+  return <Navigate to={pathname.replace(/^\/admin\/(about|history)/, "/admin/aboutus") + search} replace />;
+}
+
+/** Sends bookmarks of the old /history page (now About Us) to /aboutus */
+function AboutUsRedirect() {
+  const { search, hash } = useLocation();
+  return <Navigate to={`/aboutus${search}${hash}`} replace />;
 }
 
 /** Sends old /products/guide/:typeSlug links to /products/series/:typeSlug */
@@ -179,7 +185,8 @@ export default function App() {
       {!isAdmin && <PopupModal />}
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/history" element={<History />} />
+        <Route path="/aboutus" element={<AboutUs />} />
+        <Route path="/history" element={<AboutUsRedirect />} />
         <Route path="/automation-solution" element={<AutomationSolution />} />
         <Route path="/automation-solution/:slug" element={<SolutionPage />} />
         {/* project pages were retired: old links land on the all-work page */}
@@ -240,13 +247,13 @@ export default function App() {
           <Route path="home/automation-solutions" element={<AdminHomeAutomation />} />
           <Route path="home/automation-solutions/new" element={<AdminHomeAutomationForm />} />
           <Route path="home/automation-solutions/:id/edit" element={<AdminHomeAutomationForm />} />
-          <Route path="history" element={<AdminHistoryEditor />} />
-          <Route path="history/timeline" element={<AdminHistoryTimeline />} />
-          <Route path="history/timeline/new" element={<AdminHistoryTimelineForm />} />
-          <Route path="history/timeline/:id/edit" element={<AdminHistoryTimelineForm />} />
-          <Route path="history/statistics" element={<AdminHistoryStats />} />
-          <Route path="history/statistics/new" element={<AdminHistoryStatForm />} />
-          <Route path="history/statistics/:id/edit" element={<AdminHistoryStatForm />} />
+          <Route path="aboutus" element={<AdminAboutUsEditor />} />
+          <Route path="aboutus/timeline" element={<AdminAboutUsTimeline />} />
+          <Route path="aboutus/timeline/new" element={<AdminAboutUsTimelineForm />} />
+          <Route path="aboutus/timeline/:id/edit" element={<AdminAboutUsTimelineForm />} />
+          <Route path="aboutus/statistics" element={<AdminAboutUsStats />} />
+          <Route path="aboutus/statistics/new" element={<AdminAboutUsStatForm />} />
+          <Route path="aboutus/statistics/:id/edit" element={<AdminAboutUsStatForm />} />
           {/* Old /admin/about URLs (the History editor's previous path) */}
           <Route path="about/*" element={<AdminAboutRedirect />} />
           <Route path="products-page" element={<AdminProductsPageEditor />} />

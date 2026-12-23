@@ -17,7 +17,7 @@ const NAV_SECTIONS = [
     icon: "✎",
     children: [
       { label: "Home", to: "/admin/home" },
-      { label: "History", to: "/admin/history" },
+      { label: "About Us", to: "/admin/aboutus" },
       { label: "Products", to: "/admin/products-page" },
       { label: "Contact Us", to: "/admin/contact" },
       { label: "Our Work", to: "/admin/our-work" },

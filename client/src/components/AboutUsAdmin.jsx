@@ -14,20 +14,20 @@ import { AdminEditLayout, AdminLanguageSelect, AdminStatusToggle } from "./Admin
  * Add/Edit page with the EN/TH dropdown, status toggle and SuccessModal.
  */
 
-export const HISTORY_ADMIN_BASE = "/admin/history";
-export const HISTORY_TIMELINE_PATH = `${HISTORY_ADMIN_BASE}/timeline`;
-export const HISTORY_STATS_PATH = `${HISTORY_ADMIN_BASE}/statistics`;
+export const ABOUT_US_ADMIN_BASE = "/admin/aboutus";
+export const ABOUT_US_TIMELINE_PATH = `${ABOUT_US_ADMIN_BASE}/timeline`;
+export const ABOUT_US_STATS_PATH = `${ABOUT_US_ADMIN_BASE}/statistics`;
 
 const TABS = [
-  { to: HISTORY_ADMIN_BASE, label: "ข้อความหน้า (Content)", end: true },
-  { to: HISTORY_TIMELINE_PATH, label: "ไทม์ไลน์ (Timeline)" },
-  { to: HISTORY_STATS_PATH, label: "สถิติ (Statistics)" },
+  { to: ABOUT_US_ADMIN_BASE, label: "ข้อความหน้า (Content)", end: true },
+  { to: ABOUT_US_TIMELINE_PATH, label: "ไทม์ไลน์ (Timeline)" },
+  { to: ABOUT_US_STATS_PATH, label: "สถิติ (Statistics)" },
 ];
 
 /** Tab strip linking the History editors (it lives inside the existing History menu item). */
-export function AdminHistoryTabs() {
+export function AdminAboutUsTabs() {
   return (
-    <nav className="admin-edit-tabs" aria-label="History sections">
+    <nav className="admin-edit-tabs" aria-label="About Us sections">
       {TABS.map((t) => (
         <NavLink
           key={t.to}
@@ -46,15 +46,15 @@ export function AdminHistoryTabs() {
  * Breadcrumb + tab strip shown at the top of every History sub-page.
  * `actions` renders on the right of the tab bar (language, Save button…).
  */
-export function HistoryPageHeader({ crumbs = [], actions = null }) {
+export function AboutUsPageHeader({ crumbs = [], actions = null }) {
   const trail = crumbs.length
-    ? [{ label: "ประวัติบริษัท (History)", to: HISTORY_ADMIN_BASE }, ...crumbs]
-    : [{ label: "ประวัติบริษัท (History)" }];
+    ? [{ label: "เกี่ยวกับเรา (About Us)", to: ABOUT_US_ADMIN_BASE }, ...crumbs]
+    : [{ label: "เกี่ยวกับเรา (About Us)" }];
   return (
     <>
       <AdminBreadcrumb items={trail} />
       <div className="admin-edit-tabbar">
-        <AdminHistoryTabs />
+        <AdminAboutUsTabs />
         {actions && <div className="admin-edit-tabbar__actions">{actions}</div>}
       </div>
     </>
@@ -79,7 +79,7 @@ export function HistoryPageHeader({ crumbs = [], actions = null }) {
  *  canMove      optional (row, rows, "up"|"down") => boolean (defaults to list neighbours)
  *  disableNote  optional extra sentence for the disable confirmation
  */
-export function HistoryItemsList({
+export function AboutUsItemsList({
   section,
   tabLabel,
   basePath,
@@ -111,7 +111,7 @@ export function HistoryItemsList({
   const load = () => {
     setLoading(true);
     return api
-      .adminGetHistoryItems(section)
+      .adminGetAboutUsItems(section)
       .then((data) => {
         setRows(data);
         setError("");
@@ -138,8 +138,8 @@ export function HistoryItemsList({
     setMovingId(row.id);
     setError("");
     try {
-      await api.adminReorderHistoryItem(section, row.id, direction);
-      const data = await api.adminGetHistoryItems(section);
+      await api.adminReorderAboutUsItem(section, row.id, direction);
+      const data = await api.adminGetAboutUsItems(section);
       setRows(data);
     } catch (err) {
       setError(err.message || "The order could not be changed. Please try again.");
@@ -154,7 +154,7 @@ export function HistoryItemsList({
     setStatusError("");
     const nextActive = !statusTarget.is_active;
     try {
-      await api.adminToggleHistoryItemStatus(section, statusTarget.id, nextActive);
+      await api.adminToggleAboutUsItemStatus(section, statusTarget.id, nextActive);
       setStatusTarget(null);
       showToast(`${cap} ${nextActive ? "enabled" : "disabled"} successfully.`);
       load();
@@ -170,7 +170,7 @@ export function HistoryItemsList({
     setDeleting(true);
     setDeleteError("");
     try {
-      await api.adminDeleteHistoryItem(section, deleteTarget.id);
+      await api.adminDeleteAboutUsItem(section, deleteTarget.id);
       setDeleteTarget(null);
       showToast(`${cap} deleted successfully.`);
       load();
@@ -186,7 +186,7 @@ export function HistoryItemsList({
 
   return (
     <>
-      <HistoryPageHeader crumbs={[{ label: tabLabel }]} />
+      <AboutUsPageHeader crumbs={[{ label: tabLabel }]} />
 
       <div className="admin-list-toolbar">
         <p className="admin-form__hint" style={{ margin: 0 }}>
@@ -351,7 +351,7 @@ export function HistoryItemsList({
  *               to the language that holds the missing field
  *  getPosition  optional (row, allRows) => { index, total } for the order control
  */
-export function useHistoryItemForm({ section, listPath, noun, emptyForm, rowToForm, validate, getPosition }) {
+export function useAboutUsItemForm({ section, listPath, noun, emptyForm, rowToForm, validate, getPosition }) {
   const { id } = useParams();
   const isEdit = Boolean(id);
   const navigate = useNavigate();
@@ -369,7 +369,7 @@ export function useHistoryItemForm({ section, listPath, noun, emptyForm, rowToFo
   useEffect(() => {
     setLoading(true);
     setLoadFailed(false);
-    Promise.all([isEdit ? api.adminGetHistoryItem(section, id) : null, api.adminGetHistoryItems(section)])
+    Promise.all([isEdit ? api.adminGetAboutUsItem(section, id) : null, api.adminGetAboutUsItems(section)])
       .then(([loaded, all]) => {
         if (loaded) {
           setRow(loaded);
@@ -400,8 +400,8 @@ export function useHistoryItemForm({ section, listPath, noun, emptyForm, rowToFo
   const move = async (direction) => {
     setError("");
     try {
-      await api.adminReorderHistoryItem(section, id, direction);
-      setAllRows(await api.adminGetHistoryItems(section));
+      await api.adminReorderAboutUsItem(section, id, direction);
+      setAllRows(await api.adminGetAboutUsItems(section));
     } catch (err) {
       setError(err.message);
     }
@@ -420,12 +420,12 @@ export function useHistoryItemForm({ section, listPath, noun, emptyForm, rowToFo
     setSuccess(null);
     try {
       if (isEdit) {
-        const updated = await api.adminUpdateHistoryItem(section, id, form);
+        const updated = await api.adminUpdateAboutUsItem(section, id, form);
         setRow(updated);
-        setAllRows(await api.adminGetHistoryItems(section));
+        setAllRows(await api.adminGetAboutUsItems(section));
         setSuccess({ created: false });
       } else {
-        await api.adminCreateHistoryItem(section, form);
+        await api.adminCreateAboutUsItem(section, form);
         setSuccess({ created: true });
       }
     } catch (err) {
@@ -449,7 +449,7 @@ export function useHistoryItemForm({ section, listPath, noun, emptyForm, rowToFo
 }
 
 /** Page chrome shared by the three Add/Edit forms; the page supplies its field panels as children. */
-export function HistoryFormShell({ ctl, tabLabel, itemLabel, listPath, statusText, missingTh = false, orderHint, children }) {
+export function AboutUsFormShell({ ctl, tabLabel, itemLabel, listPath, statusText, missingTh = false, orderHint, children }) {
   const { isEdit, form, set, lang, setLang, loading, loadFailed, saving, error, position, move } = ctl;
 
   if (loading) return <p className="empty-state">กำลังโหลด…</p>;
@@ -459,7 +459,7 @@ export function HistoryFormShell({ ctl, tabLabel, itemLabel, listPath, statusTex
   if (loadFailed) {
     return (
       <>
-        <HistoryPageHeader crumbs={crumbs} />
+        <AboutUsPageHeader crumbs={crumbs} />
         <p className="contact-form__status contact-form__status--error">{error}</p>
         <Link to={listPath} className="btn">
           Back
@@ -470,7 +470,7 @@ export function HistoryFormShell({ ctl, tabLabel, itemLabel, listPath, statusTex
 
   return (
     <>
-      <HistoryPageHeader crumbs={crumbs} />
+      <AboutUsPageHeader crumbs={crumbs} />
 
       <form className="admin-form" onSubmit={ctl.handleSubmit}>
         {error && <p className="contact-form__status contact-form__status--error">{error}</p>}

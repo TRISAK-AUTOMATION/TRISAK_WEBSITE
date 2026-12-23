@@ -53,7 +53,7 @@ export function ItemTools({ index, count, min, onMove, onRemove, label }) {
   );
 }
 
-export default function HistoryWhyEditor({ form, lang, onChange }) {
+export default function AboutUsWhyEditor({ form, lang, onChange }) {
   const [picker, setPicker] = useState(null); // "reasons:2" / "steps:0"
   const t = translations[lang]?.history || translations.en.history;
   const other = lang === "th" ? "en" : "th";

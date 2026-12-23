@@ -2,24 +2,24 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { api } from "../../api/client.js";
 import {
-  HistoryPageHeader,
-  HISTORY_TIMELINE_PATH,
-  HISTORY_STATS_PATH,
-} from "../../components/HistoryAdmin.jsx";
+  AboutUsPageHeader,
+  ABOUT_US_TIMELINE_PATH,
+  ABOUT_US_STATS_PATH,
+} from "../../components/AboutUsAdmin.jsx";
 import { expPhotos, EXP_PHOTOS_DEFAULT } from "../../components/ExpGallery.jsx";
 import SuccessModal from "../../components/SuccessModal.jsx";
 import { parseIconList } from "../../components/WhyTrisak.jsx";
-import HistoryWhyEditor, { builtInWhyList } from "./HistoryWhyEditor.jsx";
-import HistoryBizEditor, { builtInBizFields } from "./HistoryBizEditor.jsx";
-import HistoryExpEditor, { builtInExpSlides } from "./HistoryExpEditor.jsx";
-import { PartnerBrands, foundedYear, storyEntries, unitSep } from "../History.jsx";
-import HistoryStory from "../../components/HistoryStory.jsx";
-import { TodaySection, ClosingSection } from "../../components/HistorySections.jsx";
+import AboutUsWhyEditor, { builtInWhyList } from "./AboutUsWhyEditor.jsx";
+import AboutUsBizEditor, { builtInBizFields } from "./AboutUsBizEditor.jsx";
+import AboutUsExpEditor, { builtInExpSlides } from "./AboutUsExpEditor.jsx";
+import { PartnerBrands, foundedYear, storyEntries, unitSep } from "../AboutUs.jsx";
+import AboutUsStory from "../../components/AboutUsStory.jsx";
+import { TodaySection, ClosingSection } from "../../components/AboutUsSections.jsx";
 import { translations } from "../../i18n/translations.js";
 
 /**
  * Admin > ประวัติบริษัท (History) > Content — built from the same sections as
- * the public History page (pages/History.jsx): opening story, Today, Business
+ * the public History page (pages/AboutUs.jsx): opening story, Today, Business
  * Fields, Why, Our Experience, Closing. Text is edited in place; empty fields fall
  * back to the built-in translation (shown as a faded placeholder), the same
  * rule the public page uses. The opening uses its plain (flow) layout so it
@@ -86,10 +86,10 @@ function ManagedBar({ note, to, linkLabel }) {
   );
 }
 
-export default function AdminHistoryEditor() {
+export default function AdminAboutUsEditor() {
   const [form, setForm] = useState(emptyForm);
   const [savedForm, setSavedForm] = useState(null);
-  const [historyContent, setHistoryContent] = useState(null);
+  const [aboutUsContent, setAboutUsContent] = useState(null);
   const [statRows, setStatRows] = useState([]); // active history_stats rows, edited on the banner
   const [savedStats, setSavedStats] = useState("[]");
   const [lang, setLang] = useState("th"); // which language's fields are shown for editing
@@ -121,14 +121,14 @@ export default function AdminHistoryEditor() {
       .finally(() => setLoading(false));
     // Same data the public page shows (active items only) — preview only.
     api
-      .getHistoryContent()
+      .getAboutUsContent()
       .then((d) => {
-        setHistoryContent(d);
+        setAboutUsContent(d);
         // the banner numbers are edited in place and saved back to history_stats
         setStatRows(d?.stats || []);
         setSavedStats(JSON.stringify(d?.stats || []));
       })
-      .catch(() => setHistoryContent({ timeline: [], stats: [], org: [] }));
+      .catch(() => setAboutUsContent({ timeline: [], stats: [], org: [] }));
   }, []);
 
   const updateStat = (id, patch) => {
@@ -174,7 +174,7 @@ export default function AdminHistoryEditor() {
         setSavedForm(next);
       }
       for (const r of changedStats) {
-        await api.adminUpdateHistoryItem("statistics", r.id, {
+        await api.adminUpdateAboutUsItem("statistics", r.id, {
           value: String(r.value).trim(),
           unitEn: (r.unit_en || "").trim(),
           unitTh: (r.unit_th || "").trim(),
@@ -199,7 +199,7 @@ export default function AdminHistoryEditor() {
 
   // `${base}_${lang}` with English as the fallback for a blank translation (as on the public page).
   const pick = (row, base) => row[`${base}_${lang}`] || row[`${base}_en`] || "";
-  const timeline = (historyContent?.timeline || []).map((m) => ({
+  const timeline = (aboutUsContent?.timeline || []).map((m) => ({
     id: m.id,
     year: pick(m, "year"),
     title: pick(m, "title"),
@@ -253,11 +253,11 @@ export default function AdminHistoryEditor() {
     );
   };
   const founded = foundedYear(timeline);
-  const previewLoading = !historyContent;
+  const previewLoading = !aboutUsContent;
 
   return (
     <form onSubmit={handleSubmit}>
-      <HistoryPageHeader
+      <AboutUsPageHeader
         actions={
           <div className="home-admin__toolbar">
             <label className="career-admin__lang">
@@ -267,7 +267,7 @@ export default function AdminHistoryEditor() {
                 <option value="en">🇬🇧 English</option>
               </select>
             </label>
-            <a className="btn" href="/history" target="_blank" rel="noopener noreferrer">
+            <a className="btn" href="/aboutus" target="_blank" rel="noopener noreferrer">
               ดูหน้าเว็บ ↗
             </a>
             <button type="submit" className="btn btn-primary" disabled={saving || !hasChanges}>
@@ -295,7 +295,7 @@ export default function AdminHistoryEditor() {
             <InlineInput {...bind("intro_title", t.introTitle, "ชื่อหน้า")} />
           </div>
         </div>
-        <HistoryStory preview photo="" title={form[`intro_title_${lang}`] || t.introTitle} entries={storyEntries(timeline, brands)} labels={t.story} />
+        <AboutUsStory preview photo="" title={form[`intro_title_${lang}`] || t.introTitle} entries={storyEntries(timeline, brands)} labels={t.story} />
         <div className="container history-admin__under">
           <ManagedBar
             note={
@@ -305,7 +305,7 @@ export default function AdminHistoryEditor() {
                   ? "กำลังโหลดไทม์ไลน์…"
                   : "ยังไม่มีรายการไทม์ไลน์ที่เปิดใช้งาน"
             }
-            to={HISTORY_TIMELINE_PATH}
+            to={ABOUT_US_TIMELINE_PATH}
             linkLabel="แก้ไขไทม์ไลน์"
           />
         </div>
@@ -327,13 +327,13 @@ export default function AdminHistoryEditor() {
                 ? "แก้ตัวเลขและคำอธิบายได้ด้านบน — เพิ่ม / ลบ / สลับลำดับ / ซ่อน ทำที่แท็บ “สถิติ (Statistics)”"
                 : "ยังไม่มีสถิติที่เปิดใช้งาน"
             }
-            to={HISTORY_STATS_PATH}
+            to={ABOUT_US_STATS_PATH}
             linkLabel="จัดการสถิติ"
           />
         </div>
 
         {/* OUR BUSINESS FIELDS — edited in place */}
-        <HistoryBizEditor
+        <AboutUsBizEditor
           form={form}
           lang={lang}
           onChange={(field, val) => {
@@ -343,7 +343,7 @@ export default function AdminHistoryEditor() {
         />
 
         {/* 3. WHY TRISAK GROUP — edited in place */}
-        <HistoryWhyEditor
+        <AboutUsWhyEditor
           form={form}
           lang={lang}
           onChange={(field, val) => {
@@ -353,7 +353,7 @@ export default function AdminHistoryEditor() {
         />
 
         {/* 5. OUR EXPERIENCE: label + slides, edited as a list */}
-        <HistoryExpEditor
+        <AboutUsExpEditor
           form={form}
           lang={lang}
           onChange={(field, val) => {
