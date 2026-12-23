@@ -1974,3 +1974,5 @@ Access guarding with zone switching for changing work conditions",Datasheet has 
 2026-12-23,OS32C Series,os32c-series,ไฟล์ขาด,sources,https://www.fa.omron.co.jp/data_pdf/cat/os32c_z298-e1_14_8_csm2602.pdf?id=2717,Datasheet Z298-E1-14 โหลดไม่ได้ (403),-,ยังไม่ตรวจ
 2026-12-23,OS32C Series,os32c-series,ข้อมูลขาด,products.series_id,ผูกสินค้าได้ 0 รายการ,ไม่มีสินค้าที่ model/item_no ขึ้นต้น OS32C- ในฐานข้อมูล,-,ยังไม่ตรวจ
 2026-12-23,OS32C Series,os32c-series,รูป,image_url,(ว่าง),ยังไม่มีรูป series,-,ยังไม่ตรวจ
+2026-12-23,E3ZS,e3zs,ไม่แน่ใจ,model_prefixes,E3ZS,prefix ไม่ลงท้าย - เพราะสินค้าที่ผูกอยู่ item_no = E3ZS6001D (ไม่มีขีด) ถ้าเปลี่ยนเป็น E3ZS- จะผูกไม่ได้ จึงคงไว้ตามเดิม,-,ยังไม่ตรวจ
+2026-12-23,E3ZS,e3zs,ไม่แน่ใจ,products.category_id,สินค้า id 708 (E3ZS6001D) ยังอยู่หมวด 35 (General Purpose),series ย้ายไปหมวด 927 (Safety Photoelectric Sensor) แล้ว แต่ไม่ได้ย้ายหมวดของสินค้า (รอบก่อนไม่ได้แตะหมวดสินค้า),-,ยังไม่ตรวจ
