@@ -1927,3 +1927,28 @@ Cleanrooms and battery production where particles must be avoided","Derived from
 2026-12-23,D40Z Series,d40z-series,อนุมาน,key_specs / spec_groups Auxiliary monitoring output,NPN/PNP,"p.3 and p.11 say the auxiliary output supports both PNP and NPN input polarity, while feature bullet p.7 says 'connection to a general-purpose PLC (NPN type)'; bipolar wording used.","D40Z Compact Non-contact Door Switch datasheet (Cat. No. C145-E1-03), p.1-18; D40Z / G9SX-NS / G9SP datasheet, Omron Americas (Cat. No. C227I-E-01); D40Z Series Discontinuation Notice (2024-09)",ยังไม่ตรวจ
 2026-12-23,D40Z Series,d40z-series,ข้อมูลขาด,products.series_id,ผูกสินค้าได้ 0 รายการ,ไม่มีสินค้าที่ model/item_no ขึ้นต้น D40Z- ในฐานข้อมูล,-,ยังไม่ตรวจ
 2026-12-23,D40Z Series,d40z-series,รูป,image_url,(ว่าง),ยังไม่มีรูป series,-,ยังไม่ตรวจ
+2026-12-23,A22E Series,a22e-series,ไม่แน่ใจ,comparison model_prefixes,A22E- does not match lighted models A22EL-M-…,Lighted set models use prefix A22EL- (p.34); decide whether to add a second prefix or a separate series. Prefix A22E- left as instructed.,Datasheet A263I-E3-06 p.34,ยังไม่ตรวจ
+2026-12-23,A22E Series,a22e-series,ไม่แน่ใจ,comparison comparison.columns total_travel / ttf (pull-reset),"TT 5.5±1 mm, TTF 58.8 N max.",Table alignment lost in extraction; confirm pull-reset values in the original.,Datasheet A263I-E3-06 p.40,ยังไม่ตรวจ
+2026-12-23,A22E Series,a22e-series,ไม่แน่ใจ,comparison comparison.accessories A22Z-B201Y,"Control box, yellow, polycarbonate resin",Only A22Z-B101Y is described as 'one hole'; number of holes of A22Z-B201Y not readable in extraction.,Datasheet A263I-E3-06 p.38,ยังไม่ตรวจ
+2026-12-23,A22E Series,a22e-series,ไม่แน่ใจ,comparison comparison.models s_mark,MP (pull-reset) and T1/T2 (voltage-reduction lighting) models have no S-mark note,Read from *2 markers on p.33-34; confirm.,Datasheet A263I-E3-06 p.33-34,ยังไม่ตรวจ
+2026-12-23,A22E Series,a22e-series,อนุมาน,tagline / description,"Omron emergency stop pushbutton switch with screw terminals and removable contact blocks for 22 or 25 mm panel cutouts.
+The A22E is the standard screw-terminal model of Omron's A22 emergency stop pushbutton switches. It installs in a 22.3 mm panel cutout, or a 25 mm cutout with the A22Z-R25 lock ring, on panels 1 to 5 mm thick. Removable switch blocks make the switch easy to assemble, with up to three blocks for 1NC up to 3NC or 2NC/1NO contact configurations, wired with open-type or closed-type crimp terminals on M3.5 screws. NC contacts have a direct opening mechanism (minimum stroke 11 mm, minimum force 45 N) and the switch is certified to EN60947-5-1 and EN60947-5-5. Operator heads come in 30, 40 and 60 mm diameters with turn-reset, plus a 40 mm pull-reset type. Lighted 40 mm turn-reset models have an LED for 6, 12 or 24 VAC/VDC, or a voltage-reduction lighting unit for 100 or 200 VAC. Non-lighted models are oil-resistant to IP65 from the front of the panel, lighted models are IP65. A lock plate is provided as standard so the control box and switch are not easily separated, and versions with an integrated yellow control box and with EMO or EMS markings are available. Contacts are rated 10 A carry current (AC15 3 A at 220 VAC) with 300,000 operations mechanical and electrical durability.",Summarized from datasheet,"Datasheet A263I-E3-06 p.1, p.32-40",ยังไม่ตรวจ
+2026-12-23,A22E Series,a22e-series,อนุมาน,highlights,"Direct opening: NC contacts are forced open, 11 mm stroke
+Removable contact blocks: Up to three switch blocks, 1NC to 3NC
+Lighted models: LED for 6–24 VAC/VDC or 100/200 VAC
+Three head sizes: 30, 40 and 60 mm operator heads
+Panel mounting: Fits 22 or 25 mm panel cutouts
+Oil-resistant sealing: IP65 protection from the panel front
+Lock plate: Keeps control box and switch from separating
+Global approvals: UL, cUL, TÜV, CCC and KOSHA certified","Condensed from features, model list and ratings","Datasheet A263I-E3-06 p.32-34, p.39",ยังไม่ตรวจ
+2026-12-23,A22E Series,a22e-series,อนุมาน,applications_en / application_items,"Emergency stop on machine control panels
+Stand-alone e-stop stations with control box
+Equipment needing EMO or EMS marked buttons
+Lighted e-stop to show stop status","Datasheet has no application list; derived from product type, EMO/EMS label options and control box models",Datasheet A263I-E3-06 p.32-34,ยังไม่ตรวจ
+2026-12-23,A22E Series,a22e-series,อนุมาน,comparison.models,EMO / EMO-RD / EMS / EMS-RD label variants not listed as rows,Differ only by printed label; listed as option in common specs,Datasheet A263I-E3-06 p.33,ยังไม่ตรวจ
+2026-12-23,A22E Series,a22e-series,ไม่แน่ใจ,comparison.accessories switch blocks,A22-10/-01/-20/-02/-11 and S (microload) mapping,Accessories table scrambled in extraction; mapping from row order,Datasheet A263I-E3-06 p.38,ยังไม่ตรวจ
+2026-12-23,A22E Series,a22e-series,ข้อมูลขาด,comparison.common,Return force / weight (ว่าง),Differ by type and not given per model,Datasheet A263I-E3-06 p.39-40,ยังไม่ตรวจ
+2026-12-23,A22E Series,a22e-series,ไฟล์ขาด,sources,https://www.fa.omron.co.jp/data_pdf/cat/a22ne-pd_a22ne-p_a22e_a263-e1_20_19_csm1265.pdf,Catalog A263-E1 โหลดไม่ได้ (403),-,ยังไม่ตรวจ
+2026-12-23,A22E Series,a22e-series,ไฟล์ขาด,sources,https://www.ia.omron.com/products/family/1111/specification.html,Specification page โหลดไม่ได้ (403),-,ยังไม่ตรวจ
+2026-12-23,A22E Series,a22e-series,ข้อมูลขาด,products.series_id,ผูกสินค้าได้ 0 รายการ,ไม่มีสินค้าที่ model/item_no ขึ้นต้น A22E- ในฐานข้อมูล,-,ยังไม่ตรวจ
+2026-12-23,A22E Series,a22e-series,รูป,image_url,(ว่าง),ยังไม่มีรูป series,-,ยังไม่ตรวจ

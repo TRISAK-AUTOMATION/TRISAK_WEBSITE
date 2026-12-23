@@ -1,4 +1,4 @@
--- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97 exported 2026-12-23T04:32:36.231Z
+-- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98 exported 2026-12-23T04:52:25.845Z
 
 BEGIN;
 
@@ -614,6 +614,16 @@ Cleanrooms and battery production where particles must be avoided', 'ตรว�
 ห้องสะอาดและการผลิตแบตเตอรี่ที่ต้องหลีกเลี่ยงฝุ่นอนุภาค', 'https://files.omron.eu/downloads/latest/datasheet/en/c145_d40z_datasheet_en.pdf', true, NULL, 'D40Z-', '[{"url":"https://files.omron.eu/downloads/latest/datasheet/en/c145_d40z_datasheet_en.pdf","label":"D40Z Compact Non-contact Door Switch datasheet (Cat. No. C145-E1-03), p.1-18"},{"url":"https://assets.omron.com/m/199a4bb1785a3d8c/original/D40Z_G9SX-NS_G9SP_Datasheet_en_201502_C227I-E-01_rev7_1-pdf.pdf","label":"D40Z / G9SX-NS / G9SP datasheet, Omron Americas (Cat. No. C227I-E-01)"},{"url":"https://assets.omron.com/m/3ab1c3f2749338e1/original/D40Z-Series-Discontinuation-Notice-202409.pdf","label":"D40Z Series Discontinuation Notice (2024-09)"}]'::jsonb, '[{"image":"","title_en":"Position detection of multi-axis robots","title_th":"ตรวจจับตำแหน่งหุ่นยนต์หลายแกน"},{"image":"","title_en":"Machines with many guard doors on long production lines","title_th":"เครื่องจักรที่มีประตู guard หลายบานในสายการผลิตยาว"},{"image":"","title_en":"Compact food and material processing machines","title_th":"เครื่องจักรแปรรูปอาหารและวัสดุขนาดเล็ก"},{"image":"","title_en":"Cleanrooms and battery production where particles must be avoided","title_th":"ห้องสะอาดและการผลิตแบตเตอรี่ที่ต้องหลีกเลี่ยงฝุ่นอนุภาค"}]'::jsonb)
 ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
 
+INSERT INTO series (id, brand_id, category_id, name, slug, tagline, description, image_url, is_new, sort_order, is_active, updated_at, tagline_th, description_th, key_specs, highlights, spec_groups, applications_en, applications_th, catalog_url, is_legacy, replaced_by_id, model_prefixes, sources, application_items)
+VALUES (98, 1, 924, 'A22E Series', 'a22e-series', 'Omron emergency stop pushbutton switch with screw terminals and removable contact blocks for 22 or 25 mm panel cutouts.', 'The A22E is the standard screw-terminal model of Omron''s A22 emergency stop pushbutton switches. It installs in a 22.3 mm panel cutout, or a 25 mm cutout with the A22Z-R25 lock ring, on panels 1 to 5 mm thick. Removable switch blocks make the switch easy to assemble, with up to three blocks for 1NC up to 3NC or 2NC/1NO contact configurations, wired with open-type or closed-type crimp terminals on M3.5 screws. NC contacts have a direct opening mechanism (minimum stroke 11 mm, minimum force 45 N) and the switch is certified to EN60947-5-1 and EN60947-5-5. Operator heads come in 30, 40 and 60 mm diameters with turn-reset, plus a 40 mm pull-reset type. Lighted 40 mm turn-reset models have an LED for 6, 12 or 24 VAC/VDC, or a voltage-reduction lighting unit for 100 or 200 VAC. Non-lighted models are oil-resistant to IP65 from the front of the panel, lighted models are IP65. A lock plate is provided as standard so the control box and switch are not easily separated, and versions with an integrated yellow control box and with EMO or EMS markings are available. Contacts are rated 10 A carry current (AC15 3 A at 220 VAC) with 300,000 operations mechanical and electrical durability.', NULL, false, 0, true, '2026-12-23T04:51:57.002Z', 'สวิตช์ปุ่มกดหยุดฉุกเฉิน (Emergency stop) ของ Omron แบบขั้วต่อสกรู contact block ถอดได้ ติดตั้งในรูเจาะแผง 22 หรือ 25 mm', 'A22E คือรุ่นมาตรฐานแบบขั้วต่อสกรูของสวิตช์ปุ่มกดหยุดฉุกเฉินตระกูล A22 ของ Omron ติดตั้งในรูเจาะแผงขนาด 22.3 mm หรือรูขนาด 25 mm เมื่อใช้ lock ring รุ่น A22Z-R25 ความหนาแผง 1–5 mm switch block แบบถอดได้ช่วยให้ประกอบสวิตช์ได้ง่าย ใส่ได้สูงสุด 3 block ได้หน้าสัมผัสตั้งแต่ 1NC ถึง 3NC หรือ 2NC/1NO เดินสายด้วยหางปลาแบบเปิดหรือแบบกลมกับสกรู M3.5 หน้าสัมผัส NC มีกลไก direct opening (ระยะกดขั้นต่ำ 11 mm แรงขั้นต่ำ 45 N) และได้รับการรับรองตาม EN60947-5-1 และ EN60947-5-5 หัวปุ่มมีขนาด 30, 40 และ 60 mm แบบหมุนคืน (turn-reset) และขนาด 40 mm แบบดึงคืน (pull-reset) รุ่นมีไฟขนาด 40 mm แบบ turn-reset ใช้ LED 6, 12 หรือ 24 VAC/VDC หรือ lighting unit แบบลดแรงดันสำหรับ 100 หรือ 200 VAC รุ่นไม่มีไฟกันน้ำมันระดับ IP65 ด้านหน้าแผง รุ่นมีไฟระดับ IP65 มี lock plate เป็นอุปกรณ์มาตรฐานเพื่อไม่ให้กล่องควบคุมและสวิตช์แยกออกจากกันง่าย และมีรุ่นที่รวมกล่องควบคุมสีเหลืองและรุ่นที่พิมพ์ EMO หรือ EMS หน้าสัมผัสทนกระแสต่อเนื่อง 10 A (AC15 3 A ที่ 220 VAC) อายุการใช้งานเชิงกลและทางไฟฟ้า 300,000 ครั้ง', '[{"value":"22 / 25 mm","note_en":"25 mm with A22Z-R25 lock ring","note_th":"รู 25 mm ใช้ lock ring A22Z-R25","label_en":"Panel cutout","label_th":"รูเจาะแผง"},{"value":"10 A","note_en":"AC15 3 A at 220 VAC","note_th":"AC15 3 A ที่ 220 VAC","label_en":"Rated carry current","label_th":"กระแสต่อเนื่อง"},{"value":"IP65","note_en":"Non-lighted models oil-resistant","note_th":"รุ่นไม่มีไฟกันน้ำมันได้","label_en":"Degree of protection","label_th":"ระดับการป้องกัน"},{"value":"300,000 ops","note_en":"Mechanical and electrical","note_th":"เชิงกลและทางไฟฟ้า","label_en":"Durability","label_th":"อายุการใช้งาน"}]'::jsonb, '[{"icon":"hand-stop","image":"","body_en":"NC contacts are forced open, 11 mm stroke","body_th":"หน้าสัมผัส NC ถูกบังคับให้เปิด ระยะกด 11 mm","note_en":"EN60947-5-1, 45 N min. force","note_th":"EN60947-5-1 แรงกดขั้นต่ำ 45 N","title_en":"Direct opening","title_th":"Direct opening"},{"icon":"stack-2","image":"","body_en":"Up to three switch blocks, 1NC to 3NC","body_th":"ใส่ switch block ได้สูงสุด 3 ตัว ตั้งแต่ 1NC ถึง 3NC","note_en":"Screw terminals, M3.5","note_th":"ขั้วต่อสกรู M3.5","title_en":"Removable contact blocks","title_th":"Contact block ถอดได้"},{"icon":"bulb","image":"","body_en":"LED for 6–24 VAC/VDC or 100/200 VAC","body_th":"LED สำหรับ 6–24 VAC/VDC หรือ 100/200 VAC","note_en":"40 mm turn-reset head only","note_th":"เฉพาะหัวปุ่ม 40 mm แบบ turn-reset","title_en":"Lighted models","title_th":"รุ่นมีไฟ"},{"icon":"arrows-maximize","image":"","body_en":"30, 40 and 60 mm operator heads","body_th":"หัวปุ่มขนาด 30, 40 และ 60 mm","note_en":"Turn-reset; 40 mm also pull-reset","note_th":"แบบ turn-reset และ 40 mm มีแบบ pull-reset","title_en":"Three head sizes","title_th":"หัวปุ่ม 3 ขนาด"},{"icon":"tool","image":"","body_en":"Fits 22 or 25 mm panel cutouts","body_th":"ใช้กับรูเจาะแผงขนาด 22 หรือ 25 mm","note_en":"25 mm with A22Z-R25 lock ring","note_th":"รู 25 mm ใช้ lock ring A22Z-R25","title_en":"Panel mounting","title_th":"ติดตั้งบนแผง"},{"icon":"droplet","image":"","body_en":"IP65 protection from the panel front","body_th":"ระดับการป้องกัน IP65 ด้านหน้าแผง","note_en":"Non-lighted models oil-resistant","note_th":"รุ่นไม่มีไฟกันน้ำมันได้","title_en":"Oil-resistant sealing","title_th":"กันน้ำมัน"},{"icon":"lock","image":"","body_en":"Keeps control box and switch from separating","body_th":"ป้องกันกล่องควบคุมและสวิตช์แยกออกจากกัน","note_en":"Standard feature","note_th":"อุปกรณ์มาตรฐาน","title_en":"Lock plate","title_th":"Lock plate"},{"icon":"certificate","image":"","body_en":"UL, cUL, TÜV, CCC and KOSHA certified","body_th":"ได้รับการรับรอง UL, cUL, TÜV, CCC และ KOSHA","note_en":"KOSHA on some models","note_th":"KOSHA เฉพาะบางรุ่น","title_en":"Global approvals","title_th":"การรับรองสากล"}]'::jsonb, '[{"rows":[{"value":"22.3 mm dia. (+0.4/0); 25 mm dia. (+0.5/0) with A22Z-R25 lock ring","label_en":"Panel cutout","label_th":"รูเจาะแผง"},{"value":"30, 40, 60 mm dia. turn-reset; 40 mm dia. pull-reset","label_en":"Operator head","label_th":"หัวปุ่ม"},{"value":"1NC, 1NC/1NO, 2NC, 2NC/1NO, 3NC","label_en":"Contacts","label_th":"หน้าสัมผัส"},{"value":"10 A","label_en":"Rated carry current","label_th":"กระแสต่อเนื่อง"},{"value":"IP65 oil-resistant (non-lighted), IP65 (lighted)","label_en":"Degree of protection","label_th":"ระดับการป้องกัน"},{"value":"−20–70°C (lighted: −20–55°C), no icing or condensation","label_en":"Ambient operating temperature","label_th":"อุณหภูมิใช้งาน"}],"title_en":"General","title_th":"ทั่วไป"},{"rows":[{"value":"NC contacts, min. stroke 11 mm, min. force 45 N","label_en":"Direct opening","label_th":"Direct opening"},{"value":"UL508, C22.2 No.14 (E41515); EN60947-5-1, EN60947-5-5 (TÜV SÜD); GB14048.5 (CCC); KOSHA (some models)","label_en":"Standards","label_th":"มาตรฐาน"}],"title_en":"Safety","title_th":"ความปลอดภัย"}]'::jsonb, 'Emergency stop on machine control panels
+Stand-alone e-stop stations with control box
+Equipment needing EMO or EMS marked buttons
+Lighted e-stop to show stop status', 'ปุ่มหยุดฉุกเฉินบนแผงควบคุมเครื่องจักร
+จุดหยุดฉุกเฉินแบบติดตั้งแยกพร้อมกล่องควบคุม
+อุปกรณ์ที่ต้องใช้ปุ่มพิมพ์ EMO หรือ EMS
+ปุ่มหยุดฉุกเฉินแบบมีไฟแสดงสถานะ', 'https://assets.omron.com/m/2308f6a01e7c8efc/original/A22E-A22NE-P-Datasheet.pdf', false, NULL, 'A22E-', '[{"url":"https://assets.omron.com/m/2308f6a01e7c8efc/original/A22E-A22NE-P-Datasheet.pdf","label":"A22NE-PD/A22NE-P/A22E Emergency Stop Pushbutton Switches datasheet, Omron Americas (Cat. No. A263I-E3-06), A22E section p.32-40"},{"url":"https://assets.omron.com/m/292df1597ed894d0/original/A22E-A22NE-P-A22NE-PD-Series-Brochure.pdf","label":"A22E/A22NE-P/A22NE-PD Series brochure, Omron Americas (Cat. No. A263I-E5-05)"}]'::jsonb, '[{"image":"","title_en":"Emergency stop on machine control panels","title_th":"ปุ่มหยุดฉุกเฉินบนแผงควบคุมเครื่องจักร"},{"image":"","title_en":"Stand-alone e-stop stations with control box","title_th":"จุดหยุดฉุกเฉินแบบติดตั้งแยกพร้อมกล่องควบคุม"},{"image":"","title_en":"Equipment needing EMO or EMS marked buttons","title_th":"อุปกรณ์ที่ต้องใช้ปุ่มพิมพ์ EMO หรือ EMS"},{"image":"","title_en":"Lighted e-stop to show stop status","title_th":"ปุ่มหยุดฉุกเฉินแบบมีไฟแสดงสถานะ"}]'::jsonb)
+ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
+
 SELECT setval(pg_get_serial_sequence('series', 'id'), GREATEST((SELECT max(id) FROM series), 1));
 
 UPDATE products SET series_id = 7 WHERE id IN (414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643) AND series_id IS NULL;
@@ -648,7 +658,7 @@ UPDATE products SET series_id = 84 WHERE id IN (1500, 1501, 1502, 1503, 1504, 15
 
 UPDATE products SET series_id = 86 WHERE id IN (1222, 1223, 1224, 1225, 1226) AND series_id IS NULL;
 
-DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97);
+DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98);
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (7, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '12 to 24 VDC ±10%, ripple (p-p) 10% max.', 0);
 
@@ -2626,7 +2636,65 @@ INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_orde
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (96, 'Standards', 'มาตรฐาน', 'EN ISO 13849-1 PLd/Safety Category 3, EN 61508 SIL 3, EN 60947-5-3 (PDF-M) (with G9SX-NS); EN1088, UL 508, CAN/CSA C22.2 No.14', 22);
 
-DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97);
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Terminals', 'ขั้วต่อ', 'M3.5 screw terminals, open-type or closed-type crimp terminals', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Panel cutout', 'รูเจาะแผง', '22.3 mm dia. (+0.4/0); 25 mm dia. (+0.5/0) with A22Z-R25 lock ring', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Panel thickness', 'ความหนาแผง', '1–5 mm', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Tightening torque', 'แรงบิดขันนัต', '1.0–2.0 N·m (tightening nut)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Label options', 'ตัวเลือกป้าย', '40 mm turn-reset non-lighted models also with EMO, EMO-RD, EMS or EMS-RD marking (suffix -EMO, -EMO-RD, -EMS, -EMS-RD)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Rated carry current', 'กระแสต่อเนื่อง', '10 A', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Rated current AC15', 'กระแสพิกัด AC15', '10 A at 24 VAC, 5 A at 110 VAC, 3 A at 220 VAC, 2 A at 380 VAC, 1 A at 440 VAC', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Rated current AC12', 'กระแสพิกัด AC12', '10 A at 24 VAC, 10 A at 110 VAC, 6 A at 220 VAC, 3 A at 380 VAC, 2 A at 440 VAC', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Rated current DC13', 'กระแสพิกัด DC13', '1.5 A at 24 VDC, 0.5 A at 110 VDC, 0.2 A at 220 VDC, 0.1 A at 380 VDC', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Rated current DC12', 'กระแสพิกัด DC12', '10 A at 24 VDC, 2 A at 110 VDC, 0.6 A at 220 VDC, 0.2 A at 380 VDC', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Minimum applicable load', 'โหลดต่ำสุด', '10 mA at 5 VDC', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Certified ratings', 'พิกัดที่ได้รับการรับรอง', 'UL/cUL: 6 A at 220 VAC, 10 A at 110 VAC; TÜV: 3 A at 220 VAC; CCC: 3 A at 240 VAC, 1.5 A at 24 VDC', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'LED current', 'กระแส LED', 'Approx. 8 mA', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Allowable operating frequency', 'ความถี่การกดที่ยอมรับได้', '30 operations/min (mechanical and electrical)', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Insulation resistance', 'ความต้านทานฉนวน', '100 MΩ min. (at 500 VDC)', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Contact resistance', 'ความต้านทานหน้าสัมผัส', '100 mΩ max. (initial value)', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Dielectric strength', 'ความทนแรงดันไฟฟ้า', '2,500 VAC, 50/60 Hz for 1 min (between terminals of same polarity and between each terminal and ground)', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Vibration resistance', 'ทนการสั่นสะเทือน', '10–55 Hz, 1.5 mm double amplitude (contact separation within 1 ms)', 17);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Shock resistance', 'ทนแรงกระแทก', 'Destruction: 1,000 m/s²; malfunction: 250 m/s² max. (contact separation within 1 ms)', 18);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Durability', 'อายุการใช้งาน', 'Mechanical and electrical: 300,000 operations min.', 19);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Ambient operating humidity', 'ความชื้นขณะใช้งาน', '35–85% RH', 20);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Ambient storage temperature', 'อุณหภูมิเก็บรักษา', '−40–70°C', 21);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Electric shock protection class', 'ระดับป้องกันไฟฟ้าดูด', 'Class II', 22);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'PTI (tracking characteristic)', 'PTI (tracking)', '175', 23);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Pollution degree', 'ระดับมลภาวะ', '3 (EN60947-5-1)', 24);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Minimum direct opening stroke', 'ระยะ direct opening ขั้นต่ำ', '11 mm', 25);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Minimum direct opening force', 'แรง direct opening ขั้นต่ำ', '45 N', 26);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Conditional short-circuit current', 'กระแสลัดวงจรแบบมีเงื่อนไข', '100 A (EN 60947-5-1)', 27);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (98, 'Standards', 'มาตรฐาน', 'UL508, C22.2 No.14 (UL, E41515); EN60947-5-1 (certified direct opening), EN60947-5-5 (TÜV SÜD); GB14048.5 (CQC/CCC); EN60947-5-1 (KOSHA, some models)', 28);
+
+DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98);
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (7, 'method', 'Sensing method', 'วิธีตรวจจับ', '', '', 0, '', '', 'left');
 
@@ -3998,7 +4066,29 @@ INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, 
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (96, 'weight', 'Weight, switch / actuator', 'น้ำหนัก สวิตช์ / actuator', 'g', '', 3, '', '', 'right');
 
-DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97);
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (98, 'head', 'Head diameter', 'ขนาดหัวปุ่ม', 'mm', 'General', 0, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (98, 'reset', 'Reset', 'การคืนตำแหน่ง', '', 'General', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (98, 'contacts', 'Contacts', 'หน้าสัมผัส', '', 'General', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (98, 'blocks', 'Switch blocks', 'จำนวน switch block', '', 'General', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (98, 'lighting', 'Lighting', 'ไฟแสดง', '', 'General', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (98, 'configuration', 'Configuration', 'รูปแบบ', '', 'General', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (98, 'protection', 'Degree of protection', 'ระดับการป้องกัน', '', 'Characteristics', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (98, 'temp', 'Operating temperature', 'อุณหภูมิใช้งาน', '°C', 'Characteristics', 7, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (98, 'ttf', 'Total travel force, max.', 'แรงกดสุดระยะ สูงสุด', 'N', 'Characteristics', 8, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (98, 'total_travel', 'Total travel', 'ระยะกดทั้งหมด', 'mm', 'Characteristics', 9, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (98, 's_mark', 'Korean S-mark', 'การรับรอง S-mark เกาหลี', '', 'Characteristics', 10, '', '', 'left');
+
+DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98);
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-T61', '{"light":"Infrared LED (870 nm)","method":"Through-beam","output":"NPN","current":"35","distance":"15,000","response":"1"}'::jsonb, 0, 'E3Z-T61');
 
@@ -6952,7 +7042,75 @@ INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model)
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (96, 'D40A-1C5', '{"kosha":"Yes","weight":"–","connection":"Pre-wired cable","cable_length":"5"}'::jsonb, 2, '');
 
-DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97);
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22E-S-01', '{"ttf":"44.1","head":"30","temp":"−20–70","reset":"Turn-reset","blocks":"1","s_mark":"Yes","contacts":"1NC","lighting":"None","protection":"IP65 oil-resistant","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22E-S-11', '{"ttf":"44.1","head":"30","temp":"−20–70","reset":"Turn-reset","blocks":"2","s_mark":"Yes","contacts":"1NC/1NO","lighting":"None","protection":"IP65 oil-resistant","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22E-S-02', '{"ttf":"44.1","head":"30","temp":"−20–70","reset":"Turn-reset","blocks":"2","s_mark":"Yes","contacts":"2NC","lighting":"None","protection":"IP65 oil-resistant","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22E-S-12', '{"ttf":"44.1","head":"30","temp":"−20–70","reset":"Turn-reset","blocks":"3","s_mark":"Yes","contacts":"2NC/1NO","lighting":"None","protection":"IP65 oil-resistant","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22E-S-03', '{"ttf":"44.1","head":"30","temp":"−20–70","reset":"Turn-reset","blocks":"3","s_mark":"Yes","contacts":"3NC","lighting":"None","protection":"IP65 oil-resistant","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22E-M-01', '{"ttf":"44.1","head":"40","temp":"−20–70","reset":"Turn-reset","blocks":"1","s_mark":"Yes","contacts":"1NC","lighting":"None","protection":"IP65 oil-resistant","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22E-M-11', '{"ttf":"44.1","head":"40","temp":"−20–70","reset":"Turn-reset","blocks":"2","s_mark":"Yes","contacts":"1NC/1NO","lighting":"None","protection":"IP65 oil-resistant","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22E-M-02', '{"ttf":"44.1","head":"40","temp":"−20–70","reset":"Turn-reset","blocks":"2","s_mark":"Yes","contacts":"2NC","lighting":"None","protection":"IP65 oil-resistant","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22E-M-12', '{"ttf":"44.1","head":"40","temp":"−20–70","reset":"Turn-reset","blocks":"3","s_mark":"Yes","contacts":"2NC/1NO","lighting":"None","protection":"IP65 oil-resistant","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22E-M-03', '{"ttf":"44.1","head":"40","temp":"−20–70","reset":"Turn-reset","blocks":"3","s_mark":"Yes","contacts":"3NC","lighting":"None","protection":"IP65 oil-resistant","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22E-M-01B', '{"ttf":"44.1","head":"40","temp":"−20–70","reset":"Turn-reset","blocks":"1","s_mark":"Yes","contacts":"1NC","lighting":"None","protection":"IP65","total_travel":"10±1","configuration":"Integrated control box"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22E-M-11B', '{"ttf":"44.1","head":"40","temp":"−20–70","reset":"Turn-reset","blocks":"2","s_mark":"Yes","contacts":"1NC/1NO","lighting":"None","protection":"IP65","total_travel":"10±1","configuration":"Integrated control box"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22E-M-02B', '{"ttf":"44.1","head":"40","temp":"−20–70","reset":"Turn-reset","blocks":"2","s_mark":"Yes","contacts":"2NC","lighting":"None","protection":"IP65","total_travel":"10±1","configuration":"Integrated control box"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22E-MP-01', '{"ttf":"58.8","head":"40","temp":"−20–70","reset":"Pull-reset","blocks":"1","s_mark":"No","contacts":"1NC","lighting":"None","protection":"IP65 oil-resistant","total_travel":"5.5±1","configuration":"Switch only"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22E-MP-11', '{"ttf":"58.8","head":"40","temp":"−20–70","reset":"Pull-reset","blocks":"2","s_mark":"No","contacts":"1NC/1NO","lighting":"None","protection":"IP65 oil-resistant","total_travel":"5.5±1","configuration":"Switch only"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22E-MP-02', '{"ttf":"58.8","head":"40","temp":"−20–70","reset":"Pull-reset","blocks":"2","s_mark":"No","contacts":"2NC","lighting":"None","protection":"IP65 oil-resistant","total_travel":"5.5±1","configuration":"Switch only"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22E-L-01', '{"ttf":"44.1","head":"60","temp":"−20–70","reset":"Turn-reset","blocks":"1","s_mark":"Yes","contacts":"1NC","lighting":"None","protection":"IP65 oil-resistant","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22E-L-11', '{"ttf":"44.1","head":"60","temp":"−20–70","reset":"Turn-reset","blocks":"2","s_mark":"Yes","contacts":"1NC/1NO","lighting":"None","protection":"IP65 oil-resistant","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22E-L-02', '{"ttf":"44.1","head":"60","temp":"−20–70","reset":"Turn-reset","blocks":"2","s_mark":"Yes","contacts":"2NC","lighting":"None","protection":"IP65 oil-resistant","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 18, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22EL-M-6A-01', '{"ttf":"44.1","head":"40","temp":"−20–55","reset":"Turn-reset","blocks":"1","s_mark":"Yes","contacts":"1NC","lighting":"LED 6 VAC/VDC","protection":"IP65","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 19, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22EL-M-6A-11', '{"ttf":"44.1","head":"40","temp":"−20–55","reset":"Turn-reset","blocks":"2","s_mark":"Yes","contacts":"1NC/1NO","lighting":"LED 6 VAC/VDC","protection":"IP65","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 20, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22EL-M-6A-02', '{"ttf":"44.1","head":"40","temp":"−20–55","reset":"Turn-reset","blocks":"2","s_mark":"Yes","contacts":"2NC","lighting":"LED 6 VAC/VDC","protection":"IP65","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 21, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22EL-M-12A-01', '{"ttf":"44.1","head":"40","temp":"−20–55","reset":"Turn-reset","blocks":"1","s_mark":"Yes","contacts":"1NC","lighting":"LED 12 VAC/VDC","protection":"IP65","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 22, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22EL-M-12A-11', '{"ttf":"44.1","head":"40","temp":"−20–55","reset":"Turn-reset","blocks":"2","s_mark":"Yes","contacts":"1NC/1NO","lighting":"LED 12 VAC/VDC","protection":"IP65","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 23, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22EL-M-12A-02', '{"ttf":"44.1","head":"40","temp":"−20–55","reset":"Turn-reset","blocks":"2","s_mark":"Yes","contacts":"2NC","lighting":"LED 12 VAC/VDC","protection":"IP65","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 24, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22EL-M-24A-01', '{"ttf":"44.1","head":"40","temp":"−20–55","reset":"Turn-reset","blocks":"1","s_mark":"Yes","contacts":"1NC","lighting":"LED 24 VAC/VDC","protection":"IP65","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 25, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22EL-M-24A-11', '{"ttf":"44.1","head":"40","temp":"−20–55","reset":"Turn-reset","blocks":"2","s_mark":"Yes","contacts":"1NC/1NO","lighting":"LED 24 VAC/VDC","protection":"IP65","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 26, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22EL-M-24A-02', '{"ttf":"44.1","head":"40","temp":"−20–55","reset":"Turn-reset","blocks":"2","s_mark":"Yes","contacts":"2NC","lighting":"LED 24 VAC/VDC","protection":"IP65","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 27, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22EL-M-T1-01', '{"ttf":"44.1","head":"40","temp":"−20–55","reset":"Turn-reset","blocks":"1","s_mark":"No","contacts":"1NC","lighting":"LED, 100 VAC voltage-reduction","protection":"IP65","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 28, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22EL-M-T1-11', '{"ttf":"44.1","head":"40","temp":"−20–55","reset":"Turn-reset","blocks":"2","s_mark":"No","contacts":"1NC/1NO","lighting":"LED, 100 VAC voltage-reduction","protection":"IP65","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 29, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22EL-M-T1-02', '{"ttf":"44.1","head":"40","temp":"−20–55","reset":"Turn-reset","blocks":"2","s_mark":"No","contacts":"2NC","lighting":"LED, 100 VAC voltage-reduction","protection":"IP65","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 30, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22EL-M-T2-01', '{"ttf":"44.1","head":"40","temp":"−20–55","reset":"Turn-reset","blocks":"1","s_mark":"No","contacts":"1NC","lighting":"LED, 200 VAC voltage-reduction","protection":"IP65","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 31, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22EL-M-T2-11', '{"ttf":"44.1","head":"40","temp":"−20–55","reset":"Turn-reset","blocks":"2","s_mark":"No","contacts":"1NC/1NO","lighting":"LED, 200 VAC voltage-reduction","protection":"IP65","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 32, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (98, 'A22EL-M-T2-02', '{"ttf":"44.1","head":"40","temp":"−20–55","reset":"Turn-reset","blocks":"2","s_mark":"No","contacts":"2NC","lighting":"LED, 200 VAC voltage-reduction","protection":"IP65","total_travel":"10±1","configuration":"Switch only"}'::jsonb, 33, '');
+
+DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-S65A', 'Slit', 'สลิต', 'Slit 0.5 mm dia., set for emitter and receiver (through-beam)', 'สลิต 0.5 mm dia. ชุดสำหรับตัวส่งและตัวรับ (Through-beam)', 0);
 
@@ -9415,5 +9573,49 @@ INSERT INTO series_accessories (series_id, model_code, category_en, category_th,
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (96, 'XS2F-D521-□G0-A', 'Connector cable', 'สายขั้วต่อ', 'Single-end cable for D40A-1C015-F, 2/5/10/15/20 m', 'สายขั้วต่อปลายเดียว สำหรับ D40A-1C015-F ยาว 2/5/10/15/20 m', 11);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (96, 'XS2W-D521-□G1-A', 'Connector cable', 'สายขั้วต่อ', 'Double-end cable for D40A-1C015-F, 2/5/10/15/20 m', 'สายขั้วต่อสองปลาย สำหรับ D40A-1C015-F ยาว 2/5/10/15/20 m', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22-10', 'Switch block', 'Switch block', '1NO, black, standard load', '1NO สีดำ โหลดมาตรฐาน', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22-10S', 'Switch block', 'Switch block', '1NO, black, microload', '1NO สีดำ ไมโครโหลด', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22-01', 'Switch block', 'Switch block', '1NC, red, standard load', '1NC สีแดง โหลดมาตรฐาน', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22-01S', 'Switch block', 'Switch block', '1NC, red, microload', '1NC สีแดง ไมโครโหลด', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22-20', 'Switch block', 'Switch block', '2NO, black, standard load', '2NO สีดำ โหลดมาตรฐาน', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22-20S', 'Switch block', 'Switch block', '2NO, black, microload', '2NO สีดำ ไมโครโหลด', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22-02', 'Switch block', 'Switch block', '2NC, red, standard load', '2NC สีแดง โหลดมาตรฐาน', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22-02S', 'Switch block', 'Switch block', '2NC, red, microload', '2NC สีแดง ไมโครโหลด', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22-11', 'Switch block', 'Switch block', '1NC + 1NO, black/red, standard load', '1NC + 1NO สีดำ/แดง โหลดมาตรฐาน', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22-11S', 'Switch block', 'Switch block', '1NC + 1NO, black/red, microload', '1NC + 1NO สีดำ/แดง ไมโครโหลด', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22-TN', 'Lighting unit', 'Lighting unit', 'Direct lighting', 'แบบจ่ายไฟตรง', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22-T1', 'Lighting unit', 'Lighting unit', 'Voltage-reduction lighting, 100 VAC', 'แบบลดแรงดัน 100 VAC', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22-T2', 'Lighting unit', 'Lighting unit', 'Voltage-reduction lighting, 200 VAC', 'แบบลดแรงดัน 200 VAC', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22-6AR', 'LED lamp', 'หลอด LED', 'Red LED, 6 VAC/VDC', 'LED สีแดง 6 VAC/VDC', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22-12AR', 'LED lamp', 'หลอด LED', 'Red LED, 12 VAC/VDC', 'LED สีแดง 12 VAC/VDC', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22-24AR', 'LED lamp', 'หลอด LED', 'Red LED, 24 VAC/VDC; also used with voltage-reduction lighting unit', 'LED สีแดง 24 VAC/VDC ใช้กับ lighting unit แบบลดแรงดันด้วย', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22-3200', 'Mounting latch', 'ตัวล็อกยึด', 'Fixes the lever on the switch; for separately purchased switch blocks or lighting units', 'ยึดคันโยกบนสวิตช์ ใช้เมื่อซื้อ switch block หรือ lighting unit แยก', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22Z-3380', 'Lock plate', 'Lock plate', 'Keeps control box and switch from separating (provided as standard)', 'ป้องกันกล่องควบคุมและสวิตช์แยกออกจากกัน (ให้มาเป็นมาตรฐาน)', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22Z-B101Y', 'Control box', 'กล่องควบคุม', 'One hole, yellow, polycarbonate resin', '1 รู สีเหลือง เรซิน polycarbonate', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22Z-B201Y', 'Control box', 'กล่องควบคุม', 'Yellow, polycarbonate resin', 'สีเหลือง เรซิน polycarbonate', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22Z-R25', 'Lock ring', 'Lock ring', 'For 25 mm dia. panel cutout, required to keep IP65', 'สำหรับรูเจาะแผง 25 mm ต้องใช้เพื่อคงระดับ IP65', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (98, 'A22Z-A30', 'Attachment', 'อะแดปเตอร์', 'Resin attachment for 30 mm dia. panel cutout', 'อะแดปเตอร์เรซินสำหรับรูเจาะแผง 30 mm', 21);
 
 COMMIT;
