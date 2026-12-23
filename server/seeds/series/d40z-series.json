@@ -1,0 +1,331 @@
+{
+  "name": "D40Z Series",
+  "slug": "d40z-series",
+  "tagline": "Omron compact non-contact door switch using electromagnetic induction, reaching PLe/Safety Category 4 with up to 30 switches in series.",
+  "tagline_th": "Non-contact door switch ขนาดเล็กของ Omron ใช้หลักการเหนี่ยวนำแม่เหล็กไฟฟ้า ได้ระดับ PLe/Safety Category 4 ต่ออนุกรมได้สูงสุด 30 ตัว",
+  "description": "The D40Z is a compact non-contact door switch (switch and actuator set) that uses OMRON's electromagnetic induction method. Used with the G9SP Safety Controller or the G9SX-NS□ Non-contact Door Switch Controller, it supports ISO 13849-1 PLe/Safety Category 4. A self-diagnostic function detects external wiring errors, and redundant internal circuits use mutual checking by double CPUs. Up to 30 switches can be connected in series to one controller (G9SP: 15 per channel) while keeping PLe/Category 4, with a total wiring length of 100 m max. The operating distance is 5 mm min. (OFF to ON) and 15 mm max. (ON to OFF); detection stays stable even when the door closes slowly, and no permanent magnets are used, so iron particles are not attracted. LED patterns show door closed, door open, error and series status, and a photocoupler auxiliary monitoring output (24 VDC, 10 mA) supports both NPN and PNP PLC inputs. The switch measures 48 × 48 × 25 mm and the actuator 48 × 48 × 17 mm, both in PBT resin, rated IP67, mountable from either side and mounting-compatible with the D40A. Ambient operating temperature is −10 to 65°C. Models are available with 2 m or 5 m cables. The series is discontinued (final order end of April 2026); recommended replacements are the D41D, D40A and D40A-2 Series.",
+  "description_th": "D40Z คือ non-contact door switch ขนาดเล็ก (ชุด switch และ actuator) ที่ใช้หลักการเหนี่ยวนำแม่เหล็กไฟฟ้าของ OMRON เมื่อใช้ร่วมกับ Safety Controller G9SP หรือ Non-contact Door Switch Controller G9SX-NS□ จะรองรับ ISO 13849-1 ระดับ PLe/Safety Category 4 มีฟังก์ชันวินิจฉัยตัวเองที่ตรวจจับการเดินสายภายนอกผิดพลาด และวงจรภายในแบบซ้ำซ้อนที่ใช้ CPU สองตัวตรวจสอบซึ่งกันและกัน ต่ออนุกรมได้สูงสุด 30 ตัวต่อ controller หนึ่งตัว (G9SP: 15 ตัวต่อ channel) โดยยังคงระดับ PLe/Category 4 ความยาวสายรวมไม่เกิน 100 m ระยะทำงาน 5 mm ขึ้นไป (OFF เป็น ON) และไม่เกิน 15 mm (ON เป็น OFF) ตรวจจับได้เสถียรแม้ปิดประตูช้า และไม่ใช้แม่เหล็กถาวร จึงไม่ดูดเศษเหล็ก ไฟ LED แสดงสถานะประตูปิด ประตูเปิด ความผิดพลาด และสถานะการต่ออนุกรม มีเอาต์พุต auxiliary monitoring แบบ photocoupler (24 VDC, 10 mA) ต่อกับอินพุต PLC ได้ทั้ง NPN และ PNP ตัว switch ขนาด 48 × 48 × 25 mm และ actuator ขนาด 48 × 48 × 17 mm ทำจากเรซิน PBT กันน้ำกันฝุ่นระดับ IP67 ติดตั้งได้ทั้งสองด้าน และติดตั้งแทน D40A ได้ อุณหภูมิใช้งาน −10 ถึง 65°C มีรุ่นสาย 2 m และ 5 m ซีรีส์นี้เลิกผลิตแล้ว (สั่งซื้อครั้งสุดท้ายสิ้นเดือนเมษายน 2026) รุ่นทดแทนที่แนะนำคือ D41D, D40A และ D40A-2 Series",
+  "key_specs": [
+    {
+      "value": "PLe / Cat. 4",
+      "label_en": "Safety level",
+      "label_th": "ระดับความปลอดภัย",
+      "note_en": "ISO 13849-1, with G9SP or G9SX-NS□",
+      "note_th": "ISO 13849-1 ใช้กับ G9SP หรือ G9SX-NS□"
+    },
+    {
+      "value": "15 mm",
+      "label_en": "Operating distance",
+      "label_th": "ระยะทำงาน",
+      "note_en": "ON to OFF max.; OFF to ON 5 mm min.",
+      "note_th": "ON เป็น OFF สูงสุด; OFF เป็น ON 5 mm"
+    },
+    {
+      "value": "30 units",
+      "label_en": "Series connection",
+      "label_th": "ต่ออนุกรม",
+      "note_en": "Max., total wiring length 100 m",
+      "note_th": "สูงสุด สายรวมไม่เกิน 100 m"
+    },
+    {
+      "value": "IP67",
+      "label_en": "Degree of protection",
+      "label_th": "ระดับการป้องกัน",
+      "note_en": "PBT resin, −10 to 65°C",
+      "note_th": "เรซิน PBT, −10 ถึง 65°C"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "certificate",
+      "title_en": "Highest safety level",
+      "title_th": "ความปลอดภัยสูงสุด",
+      "body_en": "Reaches ISO 13849-1 PLe/Safety Category 4",
+      "body_th": "ได้ระดับ ISO 13849-1 PLe/Safety Category 4",
+      "note_en": "With G9SP or G9SX-NS□ controller",
+      "note_th": "ใช้ร่วมกับ controller G9SP หรือ G9SX-NS□",
+      "image": ""
+    },
+    {
+      "icon": "link",
+      "title_en": "Series connection",
+      "title_th": "ต่ออนุกรม",
+      "body_en": "Up to 30 switches on one controller",
+      "body_th": "ต่อ switch ได้สูงสุด 30 ตัวต่อ controller",
+      "note_en": "G9SP: 15 per channel; total wiring 100 m max",
+      "note_th": "G9SP: 15 ตัวต่อ channel; สายรวมไม่เกิน 100 m",
+      "image": ""
+    },
+    {
+      "icon": "cpu",
+      "title_en": "Self-diagnostics",
+      "title_th": "วินิจฉัยตัวเอง",
+      "body_en": "Double CPUs detect external wiring errors and shorts",
+      "body_th": "CPU สองตัวตรวจจับการเดินสายผิดและลัดวงจร",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "magnet",
+      "title_en": "Electromagnetic induction",
+      "title_th": "Electromagnetic induction",
+      "body_en": "Stable detection, no magnets attracting iron particles",
+      "body_th": "ตรวจจับเสถียร ไม่มีแม่เหล็กดูดเศษเหล็ก",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "bulb",
+      "title_en": "LED diagnostics",
+      "title_th": "LED บอกสถานะ",
+      "body_en": "Indicator patterns show door state and error location",
+      "body_th": "รูปแบบไฟบอกสถานะประตูและจุดที่ผิดพลาด",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "arrows-exchange",
+      "title_en": "NPN/PNP monitor output",
+      "title_th": "เอาต์พุต NPN/PNP",
+      "body_en": "Photocoupler auxiliary output connects to any PLC",
+      "body_th": "เอาต์พุต auxiliary แบบ photocoupler ต่อกับ PLC ได้ทุกแบบ",
+      "note_en": "24 VDC, load current 10 mA max",
+      "note_th": "24 VDC, กระแสโหลดไม่เกิน 10 mA",
+      "image": ""
+    },
+    {
+      "icon": "dimensions",
+      "title_en": "Compact body",
+      "title_th": "ตัวเล็ก",
+      "body_en": "Fits narrow spaces and mounts from either side",
+      "body_th": "ติดตั้งในที่แคบได้ และติดตั้งได้ทั้งสองด้าน",
+      "note_en": "Switch 48 × 48 × 25 mm, actuator 48 × 48 × 17 mm",
+      "note_th": "Switch 48 × 48 × 25 mm, actuator 48 × 48 × 17 mm",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "General",
+      "title_th": "ทั่วไป",
+      "rows": [
+        {
+          "label_en": "Models",
+          "label_th": "รุ่น",
+          "value": "D40Z-1C2 (2 m cable), D40Z-1C5 (5 m cable); switch/actuator set"
+        },
+        {
+          "label_en": "Sensing method",
+          "label_th": "หลักการตรวจจับ",
+          "value": "Electromagnetic induction"
+        },
+        {
+          "label_en": "Operating distance (OFF to ON)",
+          "label_th": "ระยะทำงาน (OFF เป็น ON)",
+          "value": "5 mm min."
+        },
+        {
+          "label_en": "Operating distance (ON to OFF)",
+          "label_th": "ระยะทำงาน (ON เป็น OFF)",
+          "value": "15 mm max."
+        },
+        {
+          "label_en": "Differential travel",
+          "label_th": "ระยะ differential",
+          "value": "20% or less of operating distance at 23°C (max. 2.5 mm)"
+        },
+        {
+          "label_en": "Repeat accuracy",
+          "label_th": "ความแม่นยำซ้ำ",
+          "value": "±10% of operating distance at 23°C"
+        },
+        {
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง",
+          "value": "24 VDC +10%/−15%"
+        },
+        {
+          "label_en": "Power consumption",
+          "label_th": "กำลังไฟที่ใช้",
+          "value": "0.5 W max. (excluding load)"
+        },
+        {
+          "label_en": "Auxiliary monitoring output",
+          "label_th": "เอาต์พุต auxiliary monitoring",
+          "value": "Photocoupler output, 24 VDC, load current 10 mA (NPN/PNP)"
+        },
+        {
+          "label_en": "Number of connectable switches",
+          "label_th": "จำนวน switch ที่ต่อได้",
+          "value": "30 max. (wiring length 100 m max.)"
+        },
+        {
+          "label_en": "Connectable controllers",
+          "label_th": "Controller ที่ใช้ร่วมได้",
+          "value": "G9SX-NS202-□, G9SX-NSA222-T03-□, G9SP Series"
+        },
+        {
+          "label_en": "Ambient operating temperature",
+          "label_th": "อุณหภูมิใช้งาน",
+          "value": "−10–65°C (with no icing or condensation)"
+        },
+        {
+          "label_en": "Ambient operating humidity",
+          "label_th": "ความชื้นใช้งาน",
+          "value": "25%–85%"
+        },
+        {
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน",
+          "value": "IP67"
+        },
+        {
+          "label_en": "Material",
+          "label_th": "วัสดุ",
+          "value": "PBT resin"
+        },
+        {
+          "label_en": "Mounting method",
+          "label_th": "วิธีติดตั้ง",
+          "value": "M4 screws"
+        },
+        {
+          "label_en": "Weight",
+          "label_th": "น้ำหนัก",
+          "value": "Switch approx. 175 g, actuator approx. 20 g (D40Z-1C5)"
+        }
+      ]
+    },
+    {
+      "title_en": "Safety",
+      "title_th": "ความปลอดภัย",
+      "rows": [
+        {
+          "label_en": "Interlock type",
+          "label_th": "ประเภท interlock",
+          "value": "Type 4 (EN ISO 14119)"
+        },
+        {
+          "label_en": "Coding level",
+          "label_th": "ระดับการเข้ารหัส",
+          "value": "Low level coded (EN ISO 14119)"
+        },
+        {
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน",
+          "value": "EN ISO 13849-1 PLe/Safety Category 4, IEC/EN 61508 SIL 3, IEC/EN 60947-5-3, EN ISO 14119 (with G9SX-NS□); UL 508, CAN/CSA C22.2 No.14"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Position detection of multi-axis robots\nMachines with many guard doors on long production lines\nCompact food and material processing machines\nCleanrooms and battery production where particles must be avoided",
+  "applications_th": "ตรวจจับตำแหน่งหุ่นยนต์หลายแกน\nเครื่องจักรที่มีประตู guard หลายบานในสายการผลิตยาว\nเครื่องจักรแปรรูปอาหารและวัสดุขนาดเล็ก\nห้องสะอาดและการผลิตแบตเตอรี่ที่ต้องหลีกเลี่ยงฝุ่นอนุภาค",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Position detection of multi-axis robots",
+      "title_th": "ตรวจจับตำแหน่งหุ่นยนต์หลายแกน"
+    },
+    {
+      "image": "",
+      "title_en": "Machines with many guard doors on long production lines",
+      "title_th": "เครื่องจักรที่มีประตู guard หลายบานในสายการผลิตยาว"
+    },
+    {
+      "image": "",
+      "title_en": "Compact food and material processing machines",
+      "title_th": "เครื่องจักรแปรรูปอาหารและวัสดุขนาดเล็ก"
+    },
+    {
+      "image": "",
+      "title_en": "Cleanrooms and battery production where particles must be avoided",
+      "title_th": "ห้องสะอาดและการผลิตแบตเตอรี่ที่ต้องหลีกเลี่ยงฝุ่นอนุภาค"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/c145_d40z_datasheet_en.pdf",
+  "model_prefixes": "D40Z-",
+  "sources": [
+    {
+      "label": "D40Z Compact Non-contact Door Switch datasheet (Cat. No. C145-E1-03), p.1-18",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/c145_d40z_datasheet_en.pdf"
+    },
+    {
+      "label": "D40Z / G9SX-NS / G9SP datasheet, Omron Americas (Cat. No. C227I-E-01)",
+      "url": "https://assets.omron.com/m/199a4bb1785a3d8c/original/D40Z_G9SX-NS_G9SP_Datasheet_en_201502_C227I-E-01_rev7_1-pdf.pdf"
+    },
+    {
+      "label": "D40Z Series Discontinuation Notice (2024-09)",
+      "url": "https://assets.omron.com/m/3ab1c3f2749338e1/original/D40Z-Series-Discontinuation-Notice-202409.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": true,
+  "_report": {
+    "status": "complete",
+    "comparison_sources": [],
+    "comparison_skip": "Only two models, D40Z-1C2 and D40Z-1C5, differing only in cable length (2 m / 5 m); per SPECS.md rule 12 they collapse to one row, so spec_groups is used instead of comparison. Connectable controllers (G9SX-NS□, G9SP) are separate series and listed in spec_groups only.",
+    "inferred": [
+      {
+        "field": "tagline / description",
+        "text": "Whole text",
+        "why": "Summarized from datasheet C145-E1-03 p.1-9, p.18 and discontinuation notice 2024-09."
+      },
+      {
+        "field": "highlights",
+        "text": "All titles and bodies",
+        "why": "Condensed from feature pages p.2-3, p.5 and feature bullets p.7."
+      },
+      {
+        "field": "applications / application_items",
+        "text": "Whole list",
+        "why": "Derived from application examples p.4-5 (multi-axis robot, FPD long lines, food/material processing, automotive parts, secondary batteries, cleanrooms)."
+      },
+      {
+        "field": "description dimensions",
+        "text": "Switch 48 × 48 × 25 mm, actuator 48 × 48 × 17 mm",
+        "why": "Taken from application text p.5, not from the dimension drawing (p.12 drawing scrambled by pdftotext)."
+      },
+      {
+        "field": "key_specs / spec_groups Auxiliary monitoring output",
+        "text": "NPN/PNP",
+        "why": "p.3 and p.11 say the auxiliary output supports both PNP and NPN input polarity, while feature bullet p.7 says 'connection to a general-purpose PLC (NPN type)'; bipolar wording used."
+      }
+    ],
+    "review": [
+      {
+        "field": "is_legacy",
+        "text": "Discontinued: final order end of April 2026, last shipment end of June 2026",
+        "why": "Discontinuation notice lists D40Z-1C2 and D40Z-1C5; recommended replacements D41D (switch D41D-1CD-N1 / D41D-2CD-025N2 + actuator D41D-A1/A2/A3), D40A (D40A-1C2/-1C5, D40A-1C015-F) and D40A-2 (D40A-2C2/-2C5, D40A-2C015-F, D40A-2D2).",
+        "source": "D40Z Series Discontinuation Notice 202409 (assets.omron.com) p.1-2"
+      },
+      {
+        "field": "spec_groups Insulation resistance",
+        "text": "Not included",
+        "why": "Datasheet p.9 prints '50 M max. (at 500 VDC)'; 'max.' for insulation resistance looks like a typo for min. and Ω is lost in extraction, so the value was left out.",
+        "source": "Datasheet C145-E1-03 p.9"
+      },
+      {
+        "field": "spec_groups Electromagnetic compatibility",
+        "text": "Not included",
+        "why": "Datasheet p.9 prints 'IEC/EN 60497-5-3 compliant' (likely typo for 60947-5-3, which appears in Approved Standards p.18); left out to avoid choosing.",
+        "source": "Datasheet C145-E1-03 p.9, p.18"
+      },
+      {
+        "field": "spec_groups Weight",
+        "text": "Approx. 175 g switch / 20 g actuator given for D40Z-1C5 only",
+        "why": "No weight stated for D40Z-1C2.",
+        "source": "Datasheet C145-E1-03 p.9"
+      },
+      {
+        "field": "model_prefixes",
+        "text": "D40Z-",
+        "why": "Check DB that no D40A/D41D products are linked; prefix only matches D40Z-1C2/-1C5.",
+        "source": "Datasheet C145-E1-03 p.8"
+      }
+    ],
+    "needs_manual_download": []
+  }
+}
