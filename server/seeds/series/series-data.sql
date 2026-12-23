@@ -1,4 +1,4 @@
--- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91 exported 2026-12-23T03:19:48.117Z
+-- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92 exported 2026-12-23T03:28:27.365Z
 
 BEGIN;
 
@@ -556,6 +556,16 @@ Machinery CE marking (Machinery Directive)', 'วงจร interlock ของ�
 การทำ CE marking ของเครื่องจักร (Machinery Directive)', 'https://files.omron.eu/downloads/latest/datasheet/en/j120_g7sa_relays_with_forcibly_guided_contacts_datasheet_en.pdf', false, NULL, 'G7SA-', '[{"url":"https://files.omron.eu/downloads/latest/datasheet/en/j120_g7sa_relays_with_forcibly_guided_contacts_datasheet_en.pdf","label":"G7SA Relays with Forcibly Guided Contacts datasheet (Cat. No. J120-E1-14), p.1-14"}]'::jsonb, '[{"image":"","title_en":"Machine interlocking circuits","title_th":"วงจร interlock ของเครื่องจักร"},{"image":"","title_en":"Detection of hazardous machine status","title_th":"ตรวจจับสถานะอันตรายของเครื่องจักร"},{"image":"","title_en":"Machinery CE marking (Machinery Directive)","title_th":"การทำ CE marking ของเครื่องจักร (Machinery Directive)"}]'::jsonb)
 ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
 
+INSERT INTO series (id, brand_id, category_id, name, slug, tagline, description, image_url, is_new, sort_order, is_active, updated_at, tagline_th, description_th, key_specs, highlights, spec_groups, applications_en, applications_th, catalog_url, is_legacy, replaced_by_id, model_prefixes, sources, application_items)
+VALUES (92, 1, 918, 'F3SG Series', 'f3sg-series', 'Omron Type 4 safety light curtains and safety multi-light beams, from finger to body protection, ready for IoT.', 'The F3SG Series covers Omron''s F3SG-SR safety light curtains and F3SG-PG safety multi-light beams, all Type 4 ESPE to IEC 61496-1 with PL e/Category 4 (EN ISO 13849-1) and SIL 3 (IEC 61508). The F3SG-SR is available as the Advanced F3SG-4SRA and the Standard F3SG-4SRB, with detection capabilities of 14 mm (finger, 160 to 2,000 mm protective height), 25 mm (hand, 160 to 2,480 mm), 45 mm (arm/leg, 240 to 1,520 mm) and 85 mm (body, 280 to 920 mm). Flexible height models (-F) are available in 40 mm increments up to 1 m for finger and hand protection. The F3SG-PG multi-light beams (F3SG-4PGA) offer 2, 3 or 4 beams for perimeter access guarding up to 20 m, long-range perimeter guarding up to 70 m and passive mirror types. Housings are aluminum alloy with IP65, IP67 and IP67G protection, and the F3SG-SR-K model (F3SG-4SRB-K, 14 or 25 mm) adds IP69K for high-pressure wash-down applications. Safety outputs are two PNP or NPN transistor outputs selectable by wiring, with functions such as interlock, EDM, pre-reset, PSDI, blanking, reduced resolution and muting/override. Up to 3 F3SG-SR segments can be cascaded (255 beams max.). With the F39-SGIT-IL3 Intelligent Tap, settings and monitoring are available from the SD Manager 3 PC software or mobile app, and sensor information can be passed to external devices via IO-Link.', NULL, false, 0, true, '2026-12-23T03:28:23.278Z', 'Safety light curtain และ safety multi-light beam ของ Omron ระดับ Type 4 ตั้งแต่ป้องกันนิ้วถึงป้องกันลำตัว พร้อมรองรับ IoT', 'F3SG Series ประกอบด้วย safety light curtain รุ่น F3SG-SR และ safety multi-light beam รุ่น F3SG-PG ของ Omron ทุกรุ่นเป็น ESPE Type 4 ตาม IEC 61496-1 ระดับ PL e/Category 4 (EN ISO 13849-1) และ SIL 3 (IEC 61508) F3SG-SR มีแบบ Advanced (F3SG-4SRA) และแบบ Standard (F3SG-4SRB) ความสามารถในการตรวจจับ 14 mm (ป้องกันนิ้ว ความสูงป้องกัน 160 ถึง 2,000 mm), 25 mm (ป้องกันมือ 160 ถึง 2,480 mm), 45 mm (ป้องกันแขน/ขา 240 ถึง 1,520 mm) และ 85 mm (ป้องกันลำตัว 280 ถึง 920 mm) มีรุ่น Flexible height (-F) ปรับความสูงทีละ 40 mm สูงสุดถึง 1 m สำหรับการป้องกันนิ้วและมือ ส่วน F3SG-PG (F3SG-4PGA) มี 2, 3 หรือ 4 ลำแสง สำหรับ perimeter access guarding ระยะถึง 20 m, perimeter guarding ระยะไกลถึง 70 m และแบบ passive mirror ตัวเครื่องเป็นอะลูมิเนียมอัลลอย ป้องกันระดับ IP65, IP67 และ IP67G และรุ่น F3SG-SR-K (F3SG-4SRB-K ขนาด 14 หรือ 25 mm) ได้ระดับ IP69K สำหรับงานล้างด้วยน้ำแรงดันสูง เอาต์พุตความปลอดภัยเป็นทรานซิสเตอร์ 2 ช่อง เลือก PNP หรือ NPN ได้ด้วยการเดินสาย มีฟังก์ชัน interlock, EDM, pre-reset, PSDI, blanking, reduced resolution และ muting/override ต่อ F3SG-SR แบบ cascade ได้สูงสุด 3 ชุด (รวมไม่เกิน 255 ลำแสง) เมื่อใช้ร่วมกับ Intelligent Tap รุ่น F39-SGIT-IL3 สามารถตั้งค่าและตรวจสอบสถานะผ่านซอฟต์แวร์ SD Manager 3 บน PC หรือแอปมือถือ และส่งข้อมูลเซนเซอร์ไปยังอุปกรณ์ภายนอกผ่าน IO-Link', '[{"value":"Type 4","note_en":"PL e/Category 4, SIL 3","note_th":"PL e/Category 4, SIL 3","label_en":"ESPE type","label_th":"ประเภท ESPE"},{"value":"14–85 mm","note_en":"F3SG-SR, finger to body protection","note_th":"F3SG-SR ป้องกันนิ้วถึงลำตัว","label_en":"Detection capability","label_th":"ความสามารถตรวจจับ"},{"value":"70 m","note_en":"F3SG-PG long range; F3SG-SR 20 m","note_th":"F3SG-PG ระยะไกล; F3SG-SR 20 m","label_en":"Operating range","label_th":"ระยะทำงาน"},{"value":"IP69K","note_en":"F3SG-SR-K; other models IP67/IP67G","note_th":"รุ่น F3SG-SR-K; รุ่นอื่น IP67/IP67G","label_en":"Protection","label_th":"ระดับการป้องกัน"}]'::jsonb, '[{"icon":"shield-check","image":"","body_en":"PL e/Category 4 and SIL 3 to IEC 61508","body_th":"ระดับ PL e/Category 4 และ SIL 3 ตาม IEC 61508","note_en":"","note_th":"","title_en":"Type 4 safety","title_th":"ความปลอดภัย Type 4"},{"icon":"hand-stop","image":"","body_en":"Detection capability options of 14, 25, 45 and 85 mm","body_th":"ความสามารถตรวจจับ 14, 25, 45 และ 85 mm","note_en":"F3SG-SR","note_th":"F3SG-SR","title_en":"Finger to body","title_th":"ป้องกันนิ้วถึงลำตัว"},{"icon":"droplet","image":"","body_en":"IP65, IP67 and IP67G for harsh environments","body_th":"ป้องกันระดับ IP65, IP67 และ IP67G สำหรับสภาพแวดล้อมที่รุนแรง","note_en":"IP69K with F3SG-SR-K model","note_th":"IP69K ในรุ่น F3SG-SR-K","title_en":"Rugged housing","title_th":"ตัวเครื่องทนทาน"},{"icon":"resize","image":"","body_en":"Protective heights in 40 mm steps up to 1 m","body_th":"เลือกความสูงป้องกันทีละ 40 mm สูงสุดถึง 1 m","note_en":"-F models, finger and hand protection","note_th":"รุ่น -F สำหรับป้องกันนิ้วและมือ","title_en":"Flexible height","title_th":"Flexible height"},{"icon":"network","image":"","body_en":"Passes sensor status to external devices via IO-Link","body_th":"ส่งข้อมูลสถานะเซนเซอร์ไปยังอุปกรณ์ภายนอกผ่าน IO-Link","note_en":"With F39-SGIT-IL3 Intelligent Tap","note_th":"ใช้ร่วมกับ Intelligent Tap รุ่น F39-SGIT-IL3","title_en":"IoT ready","title_th":"พร้อมสำหรับ IoT"},{"icon":"device-mobile","image":"","body_en":"Set up and monitor from PC or smartphone","body_th":"ตั้งค่าและตรวจสอบสถานะจาก PC หรือสมาร์ตโฟน","note_en":"Requires F39-SGIT-IL3 Intelligent Tap","note_th":"ต้องใช้ Intelligent Tap รุ่น F39-SGIT-IL3","title_en":"SD Manager 3","title_th":"SD Manager 3"},{"icon":"arrows-left-right","image":"","body_en":"Multi-light beam, 2 to 4 beams, 70 m reach","body_th":"Multi-light beam 2 ถึง 4 ลำแสง ระยะสูงสุด 70 m","note_en":"F3SG-PG; 70 m with long range type","note_th":"F3SG-PG; 70 m เฉพาะแบบ long range","title_en":"Perimeter guarding","title_th":"Perimeter guarding"},{"icon":"replace","image":"","body_en":"Adapter brackets and cables for F3SJ, F3SG-RE, MS4800","body_th":"มี bracket และสายแปลงสำหรับแทน F3SJ, F3SG-RE, MS4800","note_en":"Sold separately","note_th":"ขายแยก","title_en":"Easy retrofit","title_th":"เปลี่ยนรุ่นเดิมได้ง่าย"}]'::jsonb, '[{"rows":[{"value":"Safety light curtain, Advanced, 14/25/45/85 mm detection capability","label_en":"F3SG-4SRA","label_th":"F3SG-4SRA"},{"value":"Safety light curtain, Standard, 14/25/45/85 mm detection capability","label_en":"F3SG-4SRB","label_th":"F3SG-4SRB"},{"value":"Safety light curtain, IP69K model, 14/25 mm detection capability","label_en":"F3SG-4SRB-K","label_th":"F3SG-4SRB-K"},{"value":"Safety multi-light beam, 2/3/4 beams, perimeter access, long range or passive mirror","label_en":"F3SG-4PGA","label_th":"F3SG-4PGA"}],"title_en":"Models","title_th":"รุ่น"},{"rows":[{"value":"SELV/PELV 24 VDC ±20% (ripple p-p 10% max.)","label_en":"Power supply voltage","label_th":"แรงดันไฟเลี้ยง"},{"value":"Two PNP or NPN transistor outputs, 300 mA max.","label_en":"Safety outputs (OSSD)","label_th":"เอาต์พุตความปลอดภัย (OSSD)"},{"value":"F3SG-SR 0.3–20 m, F3SG-PG up to 70 m (depending on model)","label_en":"Operating range","label_th":"ระยะทำงาน"},{"value":"−30–55°C (non-icing)","label_en":"Ambient operating temperature","label_th":"อุณหภูมิใช้งาน"}],"title_en":"General","title_th":"ทั่วไป"},{"rows":[{"value":"Type 4 (IEC 61496-1)","label_en":"Type of ESPE","label_th":"ประเภท ESPE"},{"value":"PL e/Category 4 (EN ISO 13849-1:2015)","label_en":"PL / Safety category","label_th":"PL / Safety category"},{"value":"SIL 3 (IEC 61508)","label_en":"SIL","label_th":"SIL"}],"title_en":"Safety","title_th":"ความปลอดภัย"}]'::jsonb, 'Point-of-operation guarding (finger and hand protection)
+Access and area guarding (arm/leg and body protection)
+Perimeter access guarding with multi-light beams
+High-pressure wash-down applications (IP69K model)', 'ป้องกันจุดทำงานของเครื่องจักร (ป้องกันนิ้วและมือ)
+ป้องกันการเข้าพื้นที่อันตราย (ป้องกันแขน/ขาและลำตัว)
+ป้องกันการเข้าพื้นที่รอบเครื่องจักรด้วย multi-light beam
+งานที่ล้างด้วยน้ำแรงดันสูง (รุ่น IP69K)', 'https://assets.omron.com/m/14f3c5635b2c7832/original/F3SG-SR-PG-Series-Datasheet.pdf', false, NULL, 'F3SG-', '[{"url":"https://assets.omron.com/m/14f3c5635b2c7832/original/F3SG-SR-PG-Series-Datasheet.pdf","label":"F3SG-SR/PG Safety Light Curtain/Safety Multi-Light Beam datasheet (Cat. No. F1055I-E3-07A), p.1-108"},{"url":"https://files.omron.eu/downloads/latest/discontinuation_notice/en/20260708_f3sg-ra_re_safety_light_curtains_discontinuation_notice_en.pdf","label":"F3SG-RA/RE Safety Light Curtains discontinuation notice (July 8, 2026)"}]'::jsonb, '[{"image":"","title_en":"Point-of-operation guarding (finger and hand protection)","title_th":"ป้องกันจุดทำงานของเครื่องจักร (ป้องกันนิ้วและมือ)"},{"image":"","title_en":"Access and area guarding (arm/leg and body protection)","title_th":"ป้องกันการเข้าพื้นที่อันตราย (ป้องกันแขน/ขาและลำตัว)"},{"image":"","title_en":"Perimeter access guarding with multi-light beams","title_th":"ป้องกันการเข้าพื้นที่รอบเครื่องจักรด้วย multi-light beam"},{"image":"","title_en":"High-pressure wash-down applications (IP69K model)","title_th":"งานที่ล้างด้วยน้ำแรงดันสูง (รุ่น IP69K)"}]'::jsonb)
+ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
+
 SELECT setval(pg_get_serial_sequence('series', 'id'), GREATEST((SELECT max(id) FROM series), 1));
 
 UPDATE products SET series_id = 7 WHERE id IN (414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643) AND series_id IS NULL;
@@ -590,7 +600,7 @@ UPDATE products SET series_id = 84 WHERE id IN (1500, 1501, 1502, 1503, 1504, 15
 
 UPDATE products SET series_id = 86 WHERE id IN (1222, 1223, 1224, 1225, 1226) AND series_id IS NULL;
 
-DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91);
+DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92);
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (7, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '12 to 24 VDC ±10%, ripple (p-p) 10% max.', 0);
 
@@ -2286,7 +2296,59 @@ INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_orde
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (91, 'Certification', 'การรับรอง', 'EN/IEC 61810-1, EN 61810-3, EN/IEC 60947-5-1 (VDE 125547), UL (E41515), CSA C22.2 No.14 (LR35535), CQC, S-mark (24 VDC only)', 25);
 
-DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91);
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Light source', 'แหล่งกำเนิดแสง', 'Infrared LEDs, 870 nm', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Effective aperture angle (EAA)', 'มุมรับแสงใช้งาน (EAA)', '±2.5° max. at operating range of 3 m or greater (IEC 61496-2)', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Startup waiting time', 'เวลารอเริ่มทำงาน', '3 s max.', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Power supply voltage', 'แรงดันไฟเลี้ยง', 'SELV/PELV 24 VDC ±20% (ripple p-p 10% max.)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Safety outputs (OSSD)', 'เอาต์พุตความปลอดภัย (OSSD)', 'Two PNP or NPN transistor outputs (selectable by power supply wiring), load current 300 mA max., residual voltage 2 V max., capacitive load 1 µF max., inductive load 2.2 H max.', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Auxiliary output', 'เอาต์พุตเสริม', 'One PNP or NPN transistor output, load current 100 mA max., residual voltage 2 V max.', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Output operation mode', 'โหมดการทำงานของเอาต์พุต', 'Safety output: Light-ON; auxiliary output: inverted safety output signal (default, configurable by SD Manager 3)', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Protective circuit', 'วงจรป้องกัน', 'Output short-circuit protection', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Insulation resistance', 'ความต้านทานฉนวน', '20 MΩ min. (500 VDC megger)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Dielectric strength', 'ความทนแรงดันฉนวน', '1,000 VAC, 50/60 Hz, 1 min', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Test function', 'ฟังก์ชันทดสอบ', 'Self-test (at power-on and during operation)', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Response time adjustment', 'การปรับเวลาตอบสนอง', 'Normal, ×2, ×4 and ×8 slow modes (selectable by SD Manager 3)', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Ambient temperature', 'อุณหภูมิแวดล้อม', 'Operating −30–55°C (non-icing), storage −30–70°C', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Ambient humidity', 'ความชื้นแวดล้อม', 'Operating 35–85% (non-condensing), storage 35–95%', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Ambient illuminance', 'ความสว่างแวดล้อม', 'Incandescent lamp 3,000 lx max., sunlight 10,000 lx max. on receiver surface', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Vibration resistance', 'ทนการสั่นสะเทือน', '10–55 Hz, multiple amplitude 0.7 mm, 20 sweeps for all 3 axes (IEC 61496-1)', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Shock resistance', 'ทนแรงกระแทก', '100 m/s², 1,000 shocks for all 3 axes (IEC 61496-1)', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Pollution degree', 'ระดับมลภาวะ', '3 (IEC 60664-1)', 17);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Overvoltage category', 'Overvoltage category', 'II (IEC 60664-1)', 18);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Type of ESPE', 'ประเภท ESPE', 'Type 4 (IEC 61496-1)', 19);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'PL / Safety category', 'PL / Safety category', 'PL e/Category 4 (EN ISO 13849-1:2015)', 20);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'PFHd', 'PFHd', '1.1×10⁻⁸ max. (IEC 61508)', 21);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Proof test interval', 'ช่วงเวลา proof test', 'Every 20 years (IEC 61508)', 22);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'SFF / HFT', 'SFF / HFT', 'SFF 99%, HFT 1, Type B (IEC 61508)', 23);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'SIL', 'SIL', 'SIL 3 (IEC 61508)', 24);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (92, 'Root cable extension', 'ความยาวสายเพิ่มสูงสุด', '100 m max. between power supply and sensor', 25);
+
+DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92);
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (7, 'method', 'Sensing method', 'วิธีตรวจจับ', '', '', 0, '', '', 'left');
 
@@ -3574,7 +3636,33 @@ INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, 
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (91, 'weight', 'Weight', 'น้ำหนัก', 'g', '', 7, '', '', 'right');
 
-DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91);
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (92, 'type', 'Type', 'ประเภท', '', 'Detection', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (92, 'resolution', 'Detection capability', 'ความสามารถตรวจจับ', 'mm', 'Detection', 1, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (92, 'beam_gap', 'Beam gap', 'ระยะห่างลำแสง', 'mm', 'Detection', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (92, 'beams', 'Number of beams', 'จำนวนลำแสง', '', 'Detection', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (92, 'height', 'Protective height / length', 'ความสูงป้องกัน / ความยาว', 'mm', 'Detection', 4, 'Height / length (mm)', 'ความสูง / ความยาว (mm)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (92, 'range_long', 'Operating range, Long', 'ระยะทำงาน Long', 'm', 'Detection', 5, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (92, 'range_short', 'Operating range, Short', 'ระยะทำงาน Short', 'm', 'Detection', 6, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (92, 'response', 'Response time ON to OFF', 'เวลาตอบสนอง ON→OFF', 'ms', 'General', 7, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (92, 'protection', 'Degree of protection', 'ระดับการป้องกัน', '', 'General', 8, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (92, 'housing', 'Housing material', 'วัสดุตัวเครื่อง', '', 'General', 9, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (92, 'cascade', 'Cascade connection', 'การต่อแบบ cascade', '', 'General', 10, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (92, 'interference', 'Mutual interference prevention', 'ป้องกันการรบกวนกันเอง', '', 'General', 11, 'Interference prevention', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (92, 'connection', 'Connection', 'การต่อสาย', '', 'General', 12, '', '', 'left');
+
+DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92);
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-T61', '{"light":"Infrared LED (870 nm)","method":"Through-beam","output":"NPN","current":"35","distance":"15,000","response":"1"}'::jsonb, 0, 'E3Z-T61');
 
@@ -6346,7 +6434,49 @@ INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model)
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (91, 'G7SA-3A3B', '{"poles":"6","length":"50","weight":"25","contacts":"3PST-NO, 3PST-NC","card_color":"Yellow","coil_power":"500","coil_power_110":"580","coil_current_24":"20.8"}'::jsonb, 4, '');
 
-DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91);
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4SRA□□□□-14', '{"type":"Advanced, finger protection","beams":"15–199","height":"160–2,000","cascade":"Up to 3 segments","housing":"Aluminum alloy","beam_gap":"10","response":"8–18","connection":"Dedicated connector, cable sold separately","protection":"IP65 / IP67 / IP67G","range_long":"0.3–10","resolution":"14","range_short":"0.3–3","interference":"Scan code: 2 sets; wired sync: 3 sets"}'::jsonb, 0, 'F3SG-4SRA');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4SRA□□□□-25', '{"type":"Advanced, hand protection","beams":"8–124","height":"160–2,480","cascade":"Up to 3 segments","housing":"Aluminum alloy","beam_gap":"20","response":"8–13","connection":"Dedicated connector, cable sold separately","protection":"IP65 / IP67 / IP67G","range_long":"0.3–20","resolution":"25","range_short":"0.3–7","interference":"Scan code: 2 sets; wired sync: 3 sets"}'::jsonb, 1, 'F3SG-4SRA');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4SRA□□□□-45', '{"type":"Advanced, arm/leg protection","beams":"6–38","height":"240–1,520","cascade":"Up to 3 segments","housing":"Aluminum alloy","beam_gap":"40","response":"8","connection":"Dedicated connector, cable sold separately","protection":"IP65 / IP67 / IP67G","range_long":"0.3–20","resolution":"45","range_short":"0.3–7","interference":"Scan code: 2 sets; wired sync: 3 sets"}'::jsonb, 2, 'F3SG-4SRA');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4SRA□□□□-85', '{"type":"Advanced, body protection","beams":"4–12","height":"280–920","cascade":"Up to 3 segments","housing":"Aluminum alloy","beam_gap":"80","response":"8","connection":"Dedicated connector, cable sold separately","protection":"IP65 / IP67 / IP67G","range_long":"0.3–20","resolution":"85","range_short":"0.3–7","interference":"Scan code: 2 sets; wired sync: 3 sets"}'::jsonb, 3, 'F3SG-4SRA');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4SRB□□□□-14', '{"type":"Standard, finger protection","beams":"15–199","height":"160–2,000","cascade":"Up to 3 segments","housing":"Aluminum alloy","beam_gap":"10","response":"8–18","connection":"Dedicated connector, cable sold separately","protection":"IP65 / IP67 / IP67G","range_long":"0.3–10","resolution":"14","range_short":"0.3–3","interference":"Scan code: 2 sets; wired sync: 3 sets"}'::jsonb, 4, 'F3SG-4SRB');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4SRB□□□□-25', '{"type":"Standard, hand protection","beams":"8–124","height":"160–2,480","cascade":"Up to 3 segments","housing":"Aluminum alloy","beam_gap":"20","response":"8–13","connection":"Dedicated connector, cable sold separately","protection":"IP65 / IP67 / IP67G","range_long":"0.3–20","resolution":"25","range_short":"0.3–7","interference":"Scan code: 2 sets; wired sync: 3 sets"}'::jsonb, 5, 'F3SG-4SRB');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4SRB□□□□-45', '{"type":"Standard, arm/leg protection","beams":"6–38","height":"240–1,520","cascade":"Up to 3 segments","housing":"Aluminum alloy","beam_gap":"40","response":"8","connection":"Dedicated connector, cable sold separately","protection":"IP65 / IP67 / IP67G","range_long":"0.3–20","resolution":"45","range_short":"0.3–7","interference":"Scan code: 2 sets; wired sync: 3 sets"}'::jsonb, 6, 'F3SG-4SRB');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4SRB□□□□-85', '{"type":"Standard, body protection","beams":"4–12","height":"280–920","cascade":"Up to 3 segments","housing":"Aluminum alloy","beam_gap":"80","response":"8","connection":"Dedicated connector, cable sold separately","protection":"IP65 / IP67 / IP67G","range_long":"0.3–20","resolution":"85","range_short":"0.3–7","interference":"Scan code: 2 sets; wired sync: 3 sets"}'::jsonb, 7, 'F3SG-4SRB');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4SRB□□□□-14-K', '{"type":"Standard, finger protection","beams":"31–179","height":"320–1,800","cascade":"Not available","housing":"Acrylic resin pipe with SUS316L cap","beam_gap":"10","response":"8–18","connection":"Integrated open-ended cable, 15 m","protection":"IP65 / IP67 / IP69K","range_long":"0.3–8","resolution":"14","range_short":"0.3–2.4","interference":"Scan code fixed to Code A; wired sync: 3 sets"}'::jsonb, 8, 'F3SG-4SRB-K');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4SRB□□□□-25-K', '{"type":"Standard, hand protection","beams":"16–92","height":"320–1,840","cascade":"Not available","housing":"Acrylic resin pipe with SUS316L cap","beam_gap":"20","response":"8–13","connection":"Integrated open-ended cable, 15 m","protection":"IP65 / IP67 / IP69K","range_long":"0.3–16","resolution":"25","range_short":"0.3–5.6","interference":"Scan code fixed to Code A; wired sync: 3 sets"}'::jsonb, 9, 'F3SG-4SRB-K');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4PGA0670-2A', '{"type":"Perimeter access guarding","beams":"2","height":"670","cascade":"Not available","housing":"Aluminum alloy","beam_gap":"500","response":"8","connection":"Dedicated connector, cable sold separately","protection":"IP65 / IP67","range_long":"0.5–20","resolution":"30","range_short":"–","interference":"Scan code: 2 sets; wired sync: 3 sets"}'::jsonb, 10, 'F3SG-4PGA-A');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4PGA0970-3A', '{"type":"Perimeter access guarding","beams":"3","height":"970","cascade":"Not available","housing":"Aluminum alloy","beam_gap":"400","response":"8","connection":"Dedicated connector, cable sold separately","protection":"IP65 / IP67","range_long":"0.5–20","resolution":"30","range_short":"–","interference":"Scan code: 2 sets; wired sync: 3 sets"}'::jsonb, 11, 'F3SG-4PGA-A');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4PGA1070-4A', '{"type":"Perimeter access guarding","beams":"4","height":"1,070","cascade":"Not available","housing":"Aluminum alloy","beam_gap":"300","response":"8","connection":"Dedicated connector, cable sold separately","protection":"IP65 / IP67","range_long":"0.5–20","resolution":"30","range_short":"–","interference":"Scan code: 2 sets; wired sync: 3 sets"}'::jsonb, 12, 'F3SG-4PGA-A');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4PGA1370-4A', '{"type":"Perimeter access guarding","beams":"4","height":"1,370","cascade":"Not available","housing":"Aluminum alloy","beam_gap":"400","response":"8","connection":"Dedicated connector, cable sold separately","protection":"IP65 / IP67","range_long":"0.5–20","resolution":"30","range_short":"–","interference":"Scan code: 2 sets; wired sync: 3 sets"}'::jsonb, 13, 'F3SG-4PGA-A');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4PGA0670-2L', '{"type":"Perimeter guarding long range","beams":"2","height":"670","cascade":"Not available","housing":"Aluminum alloy","beam_gap":"500","response":"8","connection":"Dedicated connector, cable sold separately","protection":"IP65 / IP67","range_long":"20–70","resolution":"30","range_short":"0.5–20","interference":"Scan code: 2 sets; wired sync: 3 sets"}'::jsonb, 14, 'F3SG-4PGA-L');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4PGA0970-3L', '{"type":"Perimeter guarding long range","beams":"3","height":"970","cascade":"Not available","housing":"Aluminum alloy","beam_gap":"400","response":"8","connection":"Dedicated connector, cable sold separately","protection":"IP65 / IP67","range_long":"20–70","resolution":"30","range_short":"0.5–20","interference":"Scan code: 2 sets; wired sync: 3 sets"}'::jsonb, 15, 'F3SG-4PGA-L');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4PGA1070-4L', '{"type":"Perimeter guarding long range","beams":"4","height":"1,070","cascade":"Not available","housing":"Aluminum alloy","beam_gap":"300","response":"8","connection":"Dedicated connector, cable sold separately","protection":"IP65 / IP67","range_long":"20–70","resolution":"30","range_short":"0.5–20","interference":"Scan code: 2 sets; wired sync: 3 sets"}'::jsonb, 16, 'F3SG-4PGA-L');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4PGA1370-4L', '{"type":"Perimeter guarding long range","beams":"4","height":"1,370","cascade":"Not available","housing":"Aluminum alloy","beam_gap":"400","response":"8","connection":"Dedicated connector, cable sold separately","protection":"IP65 / IP67","range_long":"20–70","resolution":"30","range_short":"0.5–20","interference":"Scan code: 2 sets; wired sync: 3 sets"}'::jsonb, 17, 'F3SG-4PGA-L');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4PGA0670-2C', '{"type":"Perimeter guarding passive mirror","beams":"2","height":"670","cascade":"Not available","housing":"Aluminum alloy","beam_gap":"500","response":"8","connection":"Dedicated connector, cable sold separately","protection":"IP65 / IP67","range_long":"0.5–5","resolution":"30","range_short":"–","interference":"Scan code: 2 sets; wired sync: 3 sets"}'::jsonb, 18, 'F3SG-4PGA-C');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4PGA1070-4C', '{"type":"Perimeter guarding passive mirror","beams":"4","height":"1,070","cascade":"Not available","housing":"Aluminum alloy","beam_gap":"300","response":"8","connection":"Dedicated connector, cable sold separately","protection":"IP65 / IP67","range_long":"0.5–5","resolution":"30","range_short":"–","interference":"Scan code: 2 sets; wired sync: 3 sets"}'::jsonb, 19, 'F3SG-4PGA-C');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (92, 'F3SG-4PGA1370-4C', '{"type":"Perimeter guarding passive mirror","beams":"4","height":"1,370","cascade":"Not available","housing":"Aluminum alloy","beam_gap":"400","response":"8","connection":"Dedicated connector, cable sold separately","protection":"IP65 / IP67","range_long":"0.5–5","resolution":"30","range_short":"–","interference":"Scan code: 2 sets; wired sync: 3 sets"}'::jsonb, 20, 'F3SG-4PGA-C');
+
+DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-S65A', 'Slit', 'สลิต', 'Slit 0.5 mm dia., set for emitter and receiver (through-beam)', 'สลิต 0.5 mm dia. ชุดสำหรับตัวส่งและตัวรับ (Through-beam)', 0);
 
@@ -8691,5 +8821,57 @@ INSERT INTO series_accessories (series_id, model_code, category_en, category_th,
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (91, 'PFP-M', 'End plate', 'End plate', 'End plate for DIN track mounting', 'End plate สำหรับติดตั้งบน DIN track', 11);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (91, 'PFP-S', 'Spacer', 'Spacer', 'Spacer for DIN track mounting', 'Spacer สำหรับติดตั้งบน DIN track', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-LSGF', 'Bracket', 'Bracket', 'Standard bracket (intermediate), side or back mounting, no beam alignment after mounting, 2 per set', 'Bracket มาตรฐาน (ตัวกลาง) ติดด้านข้างหรือด้านหลัง ปรับแนวลำแสงหลังติดตั้งไม่ได้ 2 ชิ้นต่อชุด', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-LSGA', 'Bracket', 'Bracket', 'Adjustable side-mount bracket (intermediate), ±15° adjustment, 2 per set', 'Bracket ติดด้านข้างแบบปรับมุมได้ (ตัวกลาง) ปรับได้ ±15° 2 ชิ้นต่อชุด', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-LSGTB-SJ', 'Bracket', 'Bracket', 'Adjustable top/bottom bracket, ±22.5°, adapter for replacing F3SJ or F3SN', 'Bracket บน/ล่างแบบปรับมุมได้ ±22.5° สำหรับแทน F3SJ หรือ F3SN', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-LSGTB-RE', 'Bracket', 'Bracket', 'Adjustable top/bottom bracket, ±22.5°, adapter for replacing F3SG-RA/RE', 'Bracket บน/ล่างแบบปรับมุมได้ ±22.5° สำหรับแทน F3SG-RA/RE', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-LSGTB-MS', 'Bracket', 'Bracket', 'Adjustable top/bottom bracket, ±22.5°, adapter for replacing MS4800 or F3SR', 'Bracket บน/ล่างแบบปรับมุมได้ ±22.5° สำหรับแทน MS4800 หรือ F3SR', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-LSGTB-K', 'Bracket', 'Bracket', 'Top/bottom bracket for F3SG-SR-K IP69K model, 360° mounting, 2 per set', 'Bracket บน/ล่างสำหรับรุ่น IP69K F3SG-SR-K ติดตั้งได้รอบทิศ 360° 2 ชิ้นต่อชุด', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-JG□C-L', 'Cable', 'สายเคเบิล', 'Root-straight cable for emitter, open-ended 5 wires, 3/7/10 m', 'สาย root-straight สำหรับตัวส่ง ปลายเปลือย 5 เส้น ยาว 3/7/10 m', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-JG□C-D', 'Cable', 'สายเคเบิล', 'Root-straight cable for receiver or F3SG-PG emitter/receiver/passive mirror, open-ended 8 wires, 3/7/10 m', 'สาย root-straight สำหรับตัวรับ หรือตัวส่ง/รับ/passive mirror ของ F3SG-PG ปลายเปลือย 8 เส้น ยาว 3/7/10 m', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-JGR3K-L/-D', 'Cable', 'สายเคเบิล', 'Root-plug cable for extended, M12 connector, emitter (-L) / receiver (-D)', 'สาย root-plug สำหรับต่อเพิ่ม หัว M12 ตัวส่ง (-L) / ตัวรับ (-D)', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-JG□A-L/-D', 'Cable', 'สายเคเบิล', 'Extended socket-straight cable, M12 socket to open end, 3/10 m', 'สายต่อเพิ่มแบบ socket-straight หัว M12 ถึงปลายเปลือย ยาว 3/10 m', 9);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-JG□B-L/-D', 'Cable', 'สายเคเบิล', 'Extended plug-socket cable, M12 on both ends, 0.5–20 m', 'สายต่อเพิ่มแบบ plug-socket หัว M12 ทั้งสองด้าน ยาว 0.5–20 m', 10);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-JGR12L', 'Cascading cable', 'สาย cascade', 'Side-by-side cascading cable, 12 cm, one each for emitter and receiver', 'สาย cascade แบบติดข้างกัน ยาว 12 cm ชุดละ 2 เส้นสำหรับตัวส่งและตัวรับ', 11);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-JGR3W', 'Cascading cable', 'สาย cascade', 'Cascading cable for extended, 0.3 m, used with F39-JGR3K', 'สาย cascade สำหรับต่อเพิ่ม ยาว 0.3 m ใช้ร่วมกับ F39-JGR3K', 12);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-JGR3K-SJ', 'Conversion cable', 'สายแปลง', 'Converts wiring of existing F3SJ-B/A, F3SR-B or F3SN, 0.3 m', 'แปลงการเดินสายจาก F3SJ-B/A, F3SR-B หรือ F3SN เดิม ยาว 0.3 m', 13);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-JGR3K-RE', 'Conversion cable', 'สายแปลง', 'Converts wiring of existing F3SG-RE, 0.3 m', 'แปลงการเดินสายจาก F3SG-RE เดิม ยาว 0.3 m', 14);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-JGR3K-MS', 'Conversion cable', 'สายแปลง', 'Converts wiring of existing MS4800, 0.3 m', 'แปลงการเดินสายจาก MS4800 เดิม ยาว 0.3 m', 15);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-SGIT-IL3', 'Intelligent Tap', 'Intelligent Tap', 'Connects F3SG-SR/PG to SD Manager 3 and to external devices via IO-Link', 'เชื่อม F3SG-SR/PG กับ SD Manager 3 และอุปกรณ์ภายนอกผ่าน IO-Link', 16);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-SGBT', 'Communication unit', 'หน่วยสื่อสาร', 'Bluetooth communication unit mounted on the Intelligent Tap', 'หน่วยสื่อสาร Bluetooth ติดบน Intelligent Tap', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-LITF1', 'Bracket', 'Bracket', 'Intelligent Tap bracket for DIN track in panel', 'Bracket สำหรับติด Intelligent Tap บน DIN track ในตู้', 18);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-GCNY2', 'Connector', 'ขั้วต่อ', 'Y-joint plug/socket connector, 0.5 m', 'ขั้วต่อ Y-joint plug/socket ยาว 0.5 m', 19);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-GCNY3', 'Connector', 'ขั้วต่อ', 'Reset switch connector, 0.5 m', 'ขั้วต่อสำหรับสวิตช์ reset ยาว 0.5 m', 20);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-GCN5', 'Muting', 'Muting', 'Muting sensor connection box, PNP/NPN selection, 0.5 m', 'กล่องต่อเซนเซอร์ muting เลือก PNP/NPN ได้ ยาว 0.5 m', 21);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-LMAF1', 'Muting', 'Muting', 'Muting sensor arm mounter bracket for F3SG-SR/PG, 280 mm length min.', 'Bracket ติดแขนเซนเซอร์ muting สำหรับ F3SG-SR/PG ความยาวตัวเครื่อง 280 mm ขึ้นไป', 22);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-FMA□□□T/R', 'Muting', 'Muting', 'Muting sensor arm mounter, 150 or 400 mm, through-beam (T) or retroreflective (R)', 'แขนติดเซนเซอร์ muting ยาว 150 หรือ 400 mm แบบ through-beam (T) หรือ retroreflective (R)', 23);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-ST□□□□', 'Floor mount column', 'เสาตั้งพื้น', 'Floor mount column, 990–2,270 mm', 'เสาตั้งพื้น ความสูง 990–2,270 mm', 24);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (92, 'F39-SML□□□□', 'Mirror column', 'เสากระจก', 'Mirror column, 990–1,950 mm', 'เสากระจก ความสูง 990–1,950 mm', 25);
 
 COMMIT;
