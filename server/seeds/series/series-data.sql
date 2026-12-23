@@ -1,4 +1,4 @@
--- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87 exported 2026-12-23T02:46:11.262Z
+-- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88 exported 2026-12-23T03:01:15.342Z
 
 BEGIN;
 
@@ -514,6 +514,14 @@ Light curtain muting and two-hand control', 'เครื่องจักร�
 Muting ของ light curtain และ two-hand control', 'https://assets.omron.com/m/388aaee440133edf/original/G9SP-Safety-Controller-Datasheet.pdf', false, NULL, 'G9SP-', '[{"url":"https://assets.omron.com/m/388aaee440133edf/original/G9SP-Safety-Controller-Datasheet.pdf","label":"G9SP Safety Controller datasheet (F42I-E-05, © 2020), p.1-9"},{"url":"https://files.omron.eu/downloads/latest/manual/en/z922_g9sp_series_safety_controller_operation_manual_en.pdf?v=1","label":"G9SP Series Safety Controller Operation Manual (Z922-E1-11), section 1"}]'::jsonb, '[{"image":"","title_en":"Small and mid-sized machinery","title_th":"เครื่องจักรขนาดเล็กถึงกลาง"},{"image":"","title_en":"Emergency stop and safety door circuits","title_th":"วงจร emergency stop และ safety door"},{"image":"","title_en":"Light curtain muting and two-hand control","title_th":"Muting ของ light curtain และ two-hand control"}]'::jsonb)
 ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
 
+INSERT INTO series (id, brand_id, category_id, name, slug, tagline, description, image_url, is_new, sort_order, is_active, updated_at, tagline_th, description_th, key_specs, highlights, spec_groups, applications_en, applications_th, catalog_url, is_legacy, replaced_by_id, model_prefixes, sources, application_items)
+VALUES (88, 1, 912, 'NX Safety Series', 'nx-safety-series', 'Omron NX-series Safety Control Units that build safety into machine automation, PLe/Category 4 and SIL3 certified.', 'The NX Safety Series is a set of Safety CPU Units and Safety I/O Units that mount on the NX bus next to standard NX I/O, certified to EN ISO 13849-1 PLe/Category 4 and IEC 61508 SIL3. The NX-SL3300 and NX-SL3500 Safety CPU Units sit on an NX-series EtherCAT Coupler and talk to the safety I/O over Safety over EtherCAT (FSoE), handling up to 256 or 1,024 safety I/O points. The NX-SL5500 and NX-SL5700 mount on an NX-CSG320 Communication Control Unit or NX102 CPU Unit and add CIP Safety on EtherNet/IP, with up to 2,032 safety I/O points and 254 safety I/O connections. Safety Input Units come with 4 or 8 inputs; the 4-point NX-SIH400 connects Omron non-contact door switches, single-beam safety sensors, safety mats and safety edges directly. Safety Output Units come with 2 outputs at 2.0 A per point or 4 outputs at 0.5 A per point. Safety programs are written in Sysmac Studio to IEC 61131-3, with POUs that can be reused across machines.', NULL, false, 0, true, '2026-12-23T03:00:47.966Z', 'Safety Control Unit ตระกูล NX ของ Omron รวมระบบความปลอดภัยเข้ากับระบบควบคุมเครื่องจักร ได้รับการรับรอง PLe/Category 4 และ SIL3', 'NX Safety Series คือชุด Safety CPU Unit และ Safety I/O Unit ที่ติดตั้งบน NX bus ร่วมกับ NX I/O ทั่วไป ได้รับการรับรองตาม EN ISO 13849-1 PLe/Category 4 และ IEC 61508 SIL3 รุ่น NX-SL3300 และ NX-SL3500 ติดตั้งบน EtherCAT Coupler ของ NX และสื่อสารกับ safety I/O ผ่าน Safety over EtherCAT (FSoE) รองรับ safety I/O ได้ 256 หรือ 1,024 จุด ส่วนรุ่น NX-SL5500 และ NX-SL5700 ติดตั้งบน Communication Control Unit NX-CSG320 หรือ CPU Unit NX102 และรองรับ CIP Safety บน EtherNet/IP รองรับ safety I/O ได้สูงสุด 2,032 จุด และ safety I/O connection 254 ช่อง Safety Input Unit มีแบบ 4 และ 8 จุด รุ่น NX-SIH400 แบบ 4 จุดต่อ non-contact door switch, single-beam safety sensor, safety mat และ safety edge ของ Omron ได้โดยตรง Safety Output Unit มีแบบ 2 จุด 2.0 A ต่อจุด และแบบ 4 จุด 0.5 A ต่อจุด เขียนโปรแกรมความปลอดภัยใน Sysmac Studio ตามมาตรฐาน IEC 61131-3 และใช้ POU ซ้ำกับเครื่องอื่นได้', '[{"value":"PLe / SIL3","note_en":"EN ISO 13849-1 Cat.4 · IEC 61508","note_th":"EN ISO 13849-1 Cat.4 · IEC 61508","label_en":"Safety level","label_th":"ระดับความปลอดภัย"},{"value":"256–2,032","note_en":"Max., depending on Safety CPU Unit","note_th":"สูงสุด ขึ้นกับรุ่น Safety CPU Unit","label_en":"Safety I/O points","label_th":"จำนวน safety I/O"},{"value":"4,096 KB","note_en":"Max., NX-SL5700","note_th":"สูงสุด รุ่น NX-SL5700","label_en":"Program capacity","label_th":"ความจุโปรแกรม"},{"value":"FSoE · CIP","note_en":"EtherCAT FSoE · CIP Safety on NX-SL5","note_th":"EtherCAT FSoE · CIP Safety รุ่น NX-SL5","label_en":"Safety networks","label_th":"เครือข่าย safety"}]'::jsonb, '[{"icon":"cpu","image":"","body_en":"NX-SL3 for EtherCAT, NX-SL5 for EtherNet/IP","body_th":"NX-SL3 สำหรับ EtherCAT, NX-SL5 สำหรับ EtherNet/IP","note_en":"NX-SL3300, NX-SL3500, NX-SL5500, NX-SL5700","note_th":"NX-SL3300, NX-SL3500, NX-SL5500, NX-SL5700","title_en":"Two CPU families","title_th":"CPU 2 ตระกูล"},{"icon":"certificate","image":"","body_en":"EN ISO 13849-1 PLe/Category 4 and IEC 61508 SIL3","body_th":"EN ISO 13849-1 PLe/Category 4 และ IEC 61508 SIL3","note_en":"","note_th":"","title_en":"Certified safety","title_th":"ได้รับการรับรอง"},{"icon":"network","image":"","body_en":"Up to 254 safety connections over EtherNet/IP","body_th":"Safety connection สูงสุด 254 ช่องผ่าน EtherNet/IP","note_en":"NX-SL5700 with NX-CSG320 or NX102","note_th":"NX-SL5700 ร่วมกับ NX-CSG320 หรือ NX102","title_en":"CIP Safety","title_th":"CIP Safety"},{"icon":"stack-2","image":"","body_en":"Safety Units mount in any order beside standard units","body_th":"ติดตั้ง Safety Unit สลับกับยูนิตทั่วไปได้ทุกตำแหน่ง","note_en":"","note_th":"","title_en":"NX I/O mixing","title_th":"ใช้ร่วมกับ NX I/O"},{"icon":"plug-connected","image":"","body_en":"Non-contact switches, safety mats and single-beam sensors wire directly","body_th":"ต่อ non-contact switch, safety mat และ single-beam sensor ได้โดยตรง","note_en":"NX-SIH400 · E3ZS, D40A/D40Z, UM, SGE","note_th":"NX-SIH400 · E3ZS, D40A/D40Z, UM, SGE","title_en":"Direct device connection","title_th":"ต่ออุปกรณ์ได้โดยตรง"},{"icon":"bolt","image":"","body_en":"2.0 A per point for direct load switching","body_th":"2.0 A ต่อจุดสำหรับสั่งโหลดโดยตรง","note_en":"NX-SOH200 · depends on orientation and temperature","note_th":"NX-SOH200 · ขึ้นกับทิศการติดตั้งและอุณหภูมิ","title_en":"High-current outputs","title_th":"เอาต์พุตกระแสสูง"},{"icon":"code","image":"","body_en":"IEC 61131-3 POUs built in Sysmac Studio","body_th":"สร้าง POU ตาม IEC 61131-3 ใน Sysmac Studio","note_en":"","note_th":"","title_en":"Reusable programs","title_th":"โปรแกรมใช้ซ้ำได้"}]'::jsonb, '[{"rows":[{"value":"256 safety I/O points, 512 KB, 32 safety master connections","label_en":"NX-SL3300","label_th":"NX-SL3300"},{"value":"1,024 safety I/O points, 2,048 KB, 128 safety master connections","label_en":"NX-SL3500","label_th":"NX-SL3500"},{"value":"1,024 safety I/O points, 2,048 KB, 128 safety I/O connections","label_en":"NX-SL5500","label_th":"NX-SL5500"},{"value":"2,032 safety I/O points, 4,096 KB, 254 safety I/O connections","label_en":"NX-SL5700","label_th":"NX-SL5700"}],"title_en":"Safety CPU Units","title_th":"Safety CPU Unit"},{"rows":[{"value":"4 safety inputs, 2 test outputs, Omron special safety input devices","label_en":"NX-SIH400","label_th":"NX-SIH400"},{"value":"8 safety inputs, 2 test outputs","label_en":"NX-SID800","label_th":"NX-SID800"},{"value":"2 safety outputs, 2.0 A/point","label_en":"NX-SOH200","label_th":"NX-SOH200"},{"value":"4 safety outputs, 0.5 A/point, 2.0 A/Unit","label_en":"NX-SOD400","label_th":"NX-SOD400"}],"title_en":"Safety I/O Units","title_th":"Safety I/O Unit"},{"rows":[{"value":"0–55°C","label_en":"Ambient operating temperature","label_th":"อุณหภูมิใช้งาน"},{"value":"DIN track (IEC 60715 TH35-7.5/TH35-15)","label_en":"Mounting","label_th":"การติดตั้ง"},{"value":"EN ISO 13849-1 PLe/Category 4, IEC 61508 SIL3, EN 62061 SIL CL3","label_en":"Certification","label_th":"การรับรอง"}],"title_en":"General","title_th":"ทั่วไป"}]'::jsonb, 'Machine automation with integrated safety
+Production lines with CIP Safety on EtherNet/IP
+Emergency stop, safety door and safety mat circuits', 'ระบบควบคุมเครื่องจักรที่รวมระบบความปลอดภัย
+สายการผลิตที่ใช้ CIP Safety บน EtherNet/IP
+วงจร emergency stop, safety door และ safety mat', 'https://assets.omron.com/m/07a8aa86133551e8/original/NX-Series-Safety-Control-Units-NX-SL-NX-SI-NX-SO-Datasheet.pdf', false, NULL, NULL, '[{"url":"https://assets.omron.com/m/07a8aa86133551e8/original/NX-Series-Safety-Control-Units-NX-SL-NX-SI-NX-SO-Datasheet.pdf","label":"NX-series Safety Control Units NX-SL/SI/SO datasheet (F96I-E-02, CSM_NX-SL_SI_SO_E_4_3, © 2017), p.1-14"},{"url":"https://assets.omron.com/m/739729a82dd0f391/original/NX-SL5-CIP-Safety-Controller-Datasheet.pdf","label":"NX-CSG/SL5/SI/SO CIP Safety controller datasheet (S73I-E-01, © 2018), p.1-14"}]'::jsonb, '[{"image":"","title_en":"Machine automation with integrated safety","title_th":"ระบบควบคุมเครื่องจักรที่รวมระบบความปลอดภัย"},{"image":"","title_en":"Production lines with CIP Safety on EtherNet/IP","title_th":"สายการผลิตที่ใช้ CIP Safety บน EtherNet/IP"},{"image":"","title_en":"Emergency stop, safety door and safety mat circuits","title_th":"วงจร emergency stop, safety door และ safety mat"}]'::jsonb)
+ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
+
 SELECT setval(pg_get_serial_sequence('series', 'id'), GREATEST((SELECT max(id) FROM series), 1));
 
 UPDATE products SET series_id = 7 WHERE id IN (414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643) AND series_id IS NULL;
@@ -548,7 +556,7 @@ UPDATE products SET series_id = 84 WHERE id IN (1500, 1501, 1502, 1503, 1504, 15
 
 UPDATE products SET series_id = 86 WHERE id IN (1222, 1223, 1224, 1225, 1226) AND series_id IS NULL;
 
-DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87);
+DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88);
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (7, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '12 to 24 VDC ±10%, ripple (p-p) 10% max.', 0);
 
@@ -2058,7 +2066,39 @@ INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_orde
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (87, 'Unit version', 'Unit version', 'Ver.2.0', 16);
 
-DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87);
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (88, 'Height × depth', 'สูง × ลึก', '100 × 71 mm', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (88, 'I/O refreshing method', 'วิธี I/O refreshing', 'Free-Run refreshing', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (88, 'Safety I/O Units: rated voltage', 'Safety I/O Unit: แรงดันพิกัด', '24 VDC (20.4–28.8 VDC)', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (88, 'Safety I/O Units: safety slave connections', 'Safety I/O Unit: safety slave connection', '1 per Unit', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (88, 'Safety input type', 'ชนิด safety input', 'Sinking inputs (PNP), OFF 5 VDC max., 1 mA max.', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (88, 'Safety output type', 'ชนิด safety output', 'Sourcing outputs (PNP), ON residual 1.2 V max., leakage 0.1 mA max.', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (88, 'External connection terminals', 'ขั้วต่อภายนอก', 'Safety I/O Units: screwless clamping terminal block; Safety CPU Units: none', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (88, 'Ambient operating temperature', 'อุณหภูมิใช้งาน', '0–55°C (upper limit restricted by installation orientation)', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (88, 'Ambient operating humidity', 'ความชื้นขณะใช้งาน', '10–95% (no condensation or icing)', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (88, 'Ambient storage temperature', 'อุณหภูมิเก็บรักษา', '−25–70°C (no condensation or icing)', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (88, 'Altitude', 'ความสูงจากระดับน้ำทะเล', '2,000 m max.', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (88, 'Vibration resistance', 'ทนการสั่นสะเทือน', '5–8.4 Hz: 3.5 mm, 8.4–150 Hz: 9.8 m/s² (IEC 60068-2-6)', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (88, 'Shock resistance', 'ทนแรงกระแทก', '147 m/s², 3 times each in X, Y, Z (IEC 60068-2-27)', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (88, 'Mounting', 'การติดตั้ง', 'DIN track (IEC 60715 TH35-7.5/TH35-15)', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (88, 'Certification', 'การรับรอง', 'EN ISO 13849-1 PLe/Category 4, IEC 61508 SIL3, IEC/EN 62061, IEC/EN 61131-2, cULus', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (88, 'Programming software', 'ซอฟต์แวร์เขียนโปรแกรม', 'Sysmac Studio, IEC 61131-3', 15);
+
+DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88);
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (7, 'method', 'Sensing method', 'วิธีตรวจจับ', '', '', 0, '', '', 'left');
 
@@ -3258,7 +3298,47 @@ INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, 
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (87, 'weight', 'Weight', 'น้ำหนัก', 'g', '', 7, '', '', 'right');
 
-DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87);
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (88, 'unit_type', 'Unit type', 'ชนิดยูนิต', '', 'Capacity', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (88, 'safety_network', 'Safety network', 'เครือข่าย safety', '', 'Capacity', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (88, 'max_io', 'Max. safety I/O points', 'จำนวน safety I/O สูงสุด', '', 'Capacity', 2, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (88, 'program', 'Program capacity', 'ความจุโปรแกรม', 'KB', 'Capacity', 3, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (88, 'connections', 'Safety connections', 'Safety connection', '', 'Capacity', 4, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (88, 'unit_version', 'Unit version', 'Unit version', '', 'Capacity', 5, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (88, 'safety_inputs', 'Safety inputs', 'Safety input', '', 'I/O', 6, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (88, 'test_outputs', 'Test outputs', 'Test output', '', 'I/O', 7, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (88, 'input_current', 'Safety input current', 'กระแส safety input', 'mA', 'I/O', 8, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (88, 'input_on_voltage', 'Input ON voltage, min.', 'แรงดัน ON ต่ำสุด', 'VDC', 'I/O', 9, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (88, 'special_devices', 'Omron special safety devices', 'อุปกรณ์ safety พิเศษของ Omron', '', 'I/O', 10, 'Special safety devices', 'อุปกรณ์ safety พิเศษ', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (88, 'safety_outputs', 'Safety outputs', 'Safety output', '', 'I/O', 11, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (88, 'load_point', 'Max. load current per point', 'กระแสโหลดสูงสุดต่อจุด', 'A', 'I/O', 12, 'Load per point (A)', 'โหลดต่อจุด (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (88, 'load_unit', 'Max. load current per Unit', 'กระแสโหลดสูงสุดต่อยูนิต', 'A', 'I/O', 13, 'Load per Unit (A)', 'โหลดต่อยูนิต (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (88, 'width', 'Width', 'ความกว้าง', 'mm', 'General', 14, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (88, 'weight', 'Weight, max.', 'น้ำหนักสูงสุด', 'g', 'General', 15, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (88, 'power_coupler', 'NX Unit power, on Coupler Unit', 'กำลังไฟ NX Unit บน Coupler', 'W', 'General', 16, 'Power, Coupler (W)', 'กำลังไฟ Coupler (W)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (88, 'power_cpu', 'NX Unit power, on CPU/CCU', 'กำลังไฟ NX Unit บน CPU/CCU', 'W', 'General', 17, 'Power, CPU/CCU (W)', 'กำลังไฟ CPU/CCU (W)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (88, 'io_current', 'Current from I/O power supply', 'กระแสจากไฟเลี้ยง I/O', 'mA', 'General', 18, 'I/O supply current (mA)', 'กระแสไฟ I/O (mA)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (88, 'orientation', 'Installation orientation', 'ทิศการติดตั้ง', '', 'General', 19, '', '', 'left');
+
+DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88);
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-T61', '{"light":"Infrared LED (870 nm)","method":"Through-beam","output":"NPN","current":"35","distance":"15,000","response":"1"}'::jsonb, 0, 'E3Z-T61');
 
@@ -5976,7 +6056,23 @@ INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model)
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (87, 'G9SP-N20S', '{"weight":"430","current":"500","dimensions":"130×110×85","output_total":"1.6","test_outputs":"6","safety_inputs":"20","safety_outputs":"8","standard_outputs":"0"}'::jsonb, 2, '');
 
-DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87);
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (88, 'NX-SL3300', '{"width":"30","max_io":"256","weight":"75","program":"512","load_unit":"–","power_cpu":"–","unit_type":"Safety CPU Unit","io_current":"0","load_point":"–","connections":"32","orientation":"6 orientations","test_outputs":"–","unit_version":"1.1","input_current":"–","power_coupler":"0.90","safety_inputs":"–","safety_network":"FSoE","safety_outputs":"–","special_devices":"–","input_on_voltage":"–"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (88, 'NX-SL3500', '{"width":"30","max_io":"1,024","weight":"75","program":"2,048","load_unit":"–","power_cpu":"–","unit_type":"Safety CPU Unit","io_current":"0","load_point":"–","connections":"128","orientation":"6 orientations","test_outputs":"–","unit_version":"1.1","input_current":"–","power_coupler":"0.90","safety_inputs":"–","safety_network":"FSoE","safety_outputs":"–","special_devices":"–","input_on_voltage":"–"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (88, 'NX-SL5500', '{"width":"30","max_io":"1,024","weight":"130","program":"2,048","load_unit":"–","power_cpu":"3.35","unit_type":"Safety CPU Unit","io_current":"0","load_point":"–","connections":"128","orientation":"Upright","test_outputs":"–","unit_version":"1.3","input_current":"–","power_coupler":"–","safety_inputs":"–","safety_network":"CIP Safety, FSoE","safety_outputs":"–","special_devices":"–","input_on_voltage":"–"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (88, 'NX-SL5700', '{"width":"30","max_io":"2,032","weight":"130","program":"4,096","load_unit":"–","power_cpu":"3.35","unit_type":"Safety CPU Unit","io_current":"0","load_point":"–","connections":"254","orientation":"Upright","test_outputs":"–","unit_version":"1.3","input_current":"–","power_coupler":"–","safety_inputs":"–","safety_network":"CIP Safety, FSoE","safety_outputs":"–","special_devices":"–","input_on_voltage":"–"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (88, 'NX-SIH400', '{"width":"12","max_io":"–","weight":"70","program":"–","load_unit":"–","power_cpu":"1.10","unit_type":"Safety Input Unit","io_current":"20","load_point":"–","connections":"–","orientation":"6 orientations on Coupler, upright on CPU/CCU","test_outputs":"2","unit_version":"1.1","input_current":"4.5","power_coupler":"0.70","safety_inputs":"4","safety_network":"–","safety_outputs":"–","special_devices":"Can be connected","input_on_voltage":"11"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (88, 'NX-SID800', '{"width":"12","max_io":"–","weight":"70","program":"–","load_unit":"–","power_cpu":"1.10","unit_type":"Safety Input Unit","io_current":"20","load_point":"–","connections":"–","orientation":"6 orientations on Coupler, upright on CPU/CCU","test_outputs":"2","unit_version":"1.0","input_current":"3.0","power_coupler":"0.75","safety_inputs":"8","safety_network":"–","safety_outputs":"–","special_devices":"Cannot be connected","input_on_voltage":"15"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (88, 'NX-SOH200', '{"width":"12","max_io":"–","weight":"65","program":"–","load_unit":"4.0 at 40°C, 2.5 at 55°C","power_cpu":"1.05","unit_type":"Safety Output Unit","io_current":"40","load_point":"2.0","connections":"–","orientation":"6 orientations on Coupler, upright on CPU/CCU","test_outputs":"–","unit_version":"1.0","input_current":"–","power_coupler":"0.70","safety_inputs":"–","safety_network":"–","safety_outputs":"2","special_devices":"–","input_on_voltage":"–"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (88, 'NX-SOD400', '{"width":"12","max_io":"–","weight":"65","program":"–","load_unit":"2.0","power_cpu":"1.10","unit_type":"Safety Output Unit","io_current":"60","load_point":"0.5","connections":"–","orientation":"6 orientations on Coupler, upright on CPU/CCU","test_outputs":"–","unit_version":"1.0","input_current":"–","power_coupler":"0.75","safety_inputs":"–","safety_network":"–","safety_outputs":"4","special_devices":"–","input_on_voltage":"–"}'::jsonb, 7, '');
+
+DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-S65A', 'Slit', 'สลิต', 'Slit 0.5 mm dia., set for emitter and receiver (through-beam)', 'สลิต 0.5 mm dia. ชุดสำหรับตัวส่งและตัวรับ (Through-beam)', 0);
 
@@ -8275,5 +8371,25 @@ INSERT INTO series_accessories (series_id, model_code, category_en, category_th,
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (87, 'WS02-G9SP□-V2', 'Software', 'ซอฟต์แวร์', 'G9SP Configurator, 1, 10, 50 or site licenses', 'G9SP Configurator แบบ 1, 10, 50 license หรือ site license', 6);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (87, 'NB3Q / NB5Q / NB7W / NB10W', 'Programmable terminal', 'จอ HMI', 'NB Series, NB-Designer 1.32 or later', 'NB Series ใช้ NB-Designer 1.32 ขึ้นไป', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (88, 'NX-CSG320', 'Communication Control Unit', 'Communication Control Unit', 'For NX-SL5, EtherNet/IP with CIP Safety routing, 3 ports, up to 32 NX Units', 'สำหรับ NX-SL5, EtherNet/IP พร้อม CIP Safety routing, 3 พอร์ต, ต่อ NX Unit ได้สูงสุด 32 ยูนิต', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (88, 'NX-ECC201 / NX-ECC202', 'EtherCAT Coupler Unit', 'EtherCAT Coupler Unit', 'For NX-SL3, EtherCAT Slave Terminal with NJ/NX-series CPU Unit', 'สำหรับ NX-SL3, EtherCAT Slave Terminal ร่วมกับ CPU Unit ตระกูล NJ/NX', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (88, 'NX-EIC202', 'EtherNet/IP Coupler Unit', 'EtherNet/IP Coupler Unit', 'Listed in NX-SL3 version table, Sysmac Studio 1.10 or later', 'ระบุในตารางเวอร์ชันของ NX-SL3, Sysmac Studio 1.10 ขึ้นไป', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (88, 'NX-TBA082', 'Terminal block', 'เทอร์มินัลบล็อก', '8 terminals, for NX-SIH400, NX-SOH200, NX-SOD400', '8 ขั้ว สำหรับ NX-SIH400, NX-SOH200, NX-SOD400', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (88, 'NX-TBA162', 'Terminal block', 'เทอร์มินัลบล็อก', '16 terminals, for NX-SID800', '16 ขั้ว สำหรับ NX-SID800', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (88, 'NX-TBC082', 'Terminal block', 'เทอร์มินัลบล็อก', '8 terminals with ground terminal mark, for NX-CSG320', '8 ขั้ว มีขั้วกราวด์ สำหรับ NX-CSG320', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (88, 'NX-AUX02', 'Coding pins', 'Coding pin', 'Unit/terminal block coding pins for 10 Units', 'Coding pin ของยูนิต/เทอร์มินัลบล็อก สำหรับ 10 ยูนิต', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (88, 'HMC-SD291 / HMC-SD491', 'Memory card', 'เมมโมรีการ์ด', 'SD memory card 2 GB / 4 GB, for NX-CSG320', 'SD memory card 2 GB / 4 GB สำหรับ NX-CSG320', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (88, 'SYSMAC-FE001L', 'Software', 'ซอฟต์แวร์', 'Sysmac Studio Safety Edition, 1 license', 'Sysmac Studio Safety Edition, 1 license', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (88, 'SYSMAC-SE200D', 'Software', 'ซอฟต์แวร์', 'Sysmac Studio Standard Edition DVD, media only', 'Sysmac Studio Standard Edition แบบ DVD (เฉพาะสื่อ)', 9);
 
 COMMIT;
