@@ -1,13 +1,13 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { useLanguage } from "../i18n/LanguageContext.jsx";
-import { cachedHistoryData, loadHistoryData } from "../api/historyData.js";
+import { cachedAboutUsData, loadAboutUsData } from "../api/aboutUsData.js";
 import WhyTrisak, { localizeIconList } from "../components/WhyTrisak.jsx";
 import BusinessFields from "../components/BusinessFields.jsx";
 import { expPhotos } from "../components/ExpGallery.jsx";
-import HistoryStory from "../components/HistoryStory.jsx";
+import AboutUsStory from "../components/AboutUsStory.jsx";
 import SectionNav from "../components/SectionNav.jsx";
-import { TodaySection, WorkSection, ClosingSection, localizeExpSlides } from "../components/HistorySections.jsx";
+import { TodaySection, WorkSection, ClosingSection, localizeExpSlides } from "../components/AboutUsSections.jsx";
 
 export const BRANDS = ["OMRON", "YASKAWA", "NITTO"];
 
@@ -102,27 +102,27 @@ export const storyEntries = (items, brands) => {
     .sort((a, b) => yearNum(a.year) - yearNum(b.year));
 };
 
-export default function History() {
+export default function AboutUs() {
   const { t, lang } = useLanguage();
   // Timeline / statistics come from the database
   // (Admin → History). The built-in translations below are only a safety
   // net for when that request fails, so the page never renders empty.
   // A previous visit (or the header's hover prefetch) may already hold the
   // data; it is shown at once and refreshed in the background.
-  const [data, setData] = useState(cachedHistoryData);
+  const [data, setData] = useState(cachedAboutUsData);
   const pageRef = useRef(null);
   const loaded = data !== null;
   const aboutContent = data?.about ?? null;
-  const historyContent = data?.history ?? null;
-  const historyFailed = data?.historyFailed ?? false;
+  const aboutUsContent = data?.history ?? null;
+  const aboutUsFailed = data?.aboutUsFailed ?? false;
   const brands = data?.brands ?? null;
 
   useEffect(() => {
     let alive = true;
-    loadHistoryData().then((fresh) => {
+    loadAboutUsData().then((fresh) => {
       if (!alive) return;
       // a failed refresh never replaces good data already on screen
-      setData((prev) => (prev && fresh.historyFailed ? prev : fresh));
+      setData((prev) => (prev && fresh.aboutUsFailed ? prev : fresh));
     });
     return () => {
       alive = false;
@@ -134,8 +134,8 @@ export default function History() {
 
   let timeline = [];
   let stats = [];
-  if (historyContent) {
-    timeline = historyContent.timeline.map((m) => ({
+  if (aboutUsContent) {
+    timeline = aboutUsContent.timeline.map((m) => ({
       id: m.id,
       year: pick(m, "year"),
       title: pick(m, "title"),
@@ -150,14 +150,14 @@ export default function History() {
         .map((x) => x.trim())
         .filter(Boolean),
     }));
-    stats = historyContent.stats.map((s) => ({
+    stats = aboutUsContent.stats.map((s) => ({
       id: s.id,
       num: s.value,
       unit: pick(s, "unit"),
       label: pick(s, "label"),
       icon: s.icon,
     }));
-  } else if (historyFailed) {
+  } else if (aboutUsFailed) {
     timeline = t("history.milestones").map((m) => ({ id: m.title, ...m, body: m.body, image: null }));
     stats = t("history.stats").map((s) => ({ id: s.label, num: s.num, unit: "", label: s.label }));
   }
@@ -178,7 +178,7 @@ export default function History() {
   return (
     <div className="history-page" ref={pageRef}>
       <SectionNav rootRef={pageRef} labels={t("history.sectionNav")} />
-      <HistoryStory
+      <AboutUsStory
         photo={loaded ? aboutContent?.intro_image || INTRO_IMAGE_DEFAULT : null}
         title={ac("intro_title", t("history.introTitle"))}
         entries={storyEntries(timeline, brands)}

@@ -348,7 +348,7 @@ export const orgAdmin = makeHandlers({
 
 // ---- Public: enabled content only, trimmed to what the page renders ----
 
-export async function getHistoryContent(req, res) {
+export async function getAboutUsContent(req, res) {
   try {
     const [timeline, stats, org] = await Promise.all([
       pool.query(

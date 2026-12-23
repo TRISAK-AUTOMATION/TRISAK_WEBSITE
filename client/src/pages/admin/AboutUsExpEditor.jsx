@@ -6,11 +6,11 @@ import IconPicker from "../../components/IconPicker.jsx";
 import { Icon } from "../../components/WhyTrisak.jsx";
 import { EXP_PHOTOS_DEFAULT } from "../../components/ExpGallery.jsx";
 import { translations } from "../../i18n/translations.js";
-import { InlineInput, ItemTools } from "./HistoryWhyEditor.jsx";
+import { InlineInput, ItemTools } from "./AboutUsWhyEditor.jsx";
 
 /**
  * Admin > History: the "Our Experience" slides laid out as on the site
- * (WorkSection in components/HistorySections.jsx), one slide at a time — the
+ * (WorkSection in components/AboutUsSections.jsx), one slide at a time — the
  * label above them and, per slide, the photo, two title lines, tagline, text,
  * icon labels, an optional button and whether the brand logos show. Stored in
  * about_content.exp_slides as JSON text (see migration 063); empty = the
@@ -60,7 +60,7 @@ const emptySlide = () => ({
   features: [], cta_label_en: "", cta_label_th: "", cta_to: "", brands: false, image: "",
 });
 
-export default function HistoryExpEditor({ form, lang, onChange }) {
+export default function AboutUsExpEditor({ form, lang, onChange }) {
   const [active, setActive] = useState(0);
   const [picker, setPicker] = useState(null); // feature index whose icon picker is open
   const t = translations[lang]?.history || translations.en.history;

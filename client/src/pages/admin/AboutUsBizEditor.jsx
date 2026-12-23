@@ -6,7 +6,7 @@ import IconPicker from "../../components/IconPicker.jsx";
 import { Icon, parseIconList } from "../../components/WhyTrisak.jsx";
 import { FIELD_IMAGES } from "../../components/BusinessFields.jsx";
 import { translations } from "../../i18n/translations.js";
-import { InlineInput, ItemTools, builtInWhyList } from "./HistoryWhyEditor.jsx";
+import { InlineInput, ItemTools, builtInWhyList } from "./AboutUsWhyEditor.jsx";
 
 /**
  * Admin > History: the "Our Business Fields" section laid out as on the site
@@ -24,7 +24,7 @@ const pad = (n) => String(n).padStart(2, "0");
 /** The built-in fields in both languages, as stored in the DB (no photos). */
 export const builtInBizFields = () => builtInWhyList("bizFields").map((f) => ({ ...f, image: "" }));
 
-export default function HistoryBizEditor({ form, lang, onChange }) {
+export default function AboutUsBizEditor({ form, lang, onChange }) {
   const [active, setActive] = useState(0);
   const [picker, setPicker] = useState(null); // index whose icon picker is open
   const t = translations[lang]?.history || translations.en.history;

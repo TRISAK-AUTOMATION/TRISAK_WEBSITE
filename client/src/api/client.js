@@ -152,7 +152,7 @@ export const api = {
   getMenu: () => request("/menu"),
   getActivePopup: () => request("/popups/active"),
   getAboutContent: () => request("/about-content"),
-  getHistoryContent: () => request("/history-content"),
+  getAboutUsContent: () => request("/aboutus-content"),
   getProductsPageContent: () => request("/products-page-content"),
   getContactsPageContent: () => request("/contacts-page-content"),
   getCareerPageContent: () => request("/career-page-content"),
@@ -451,24 +451,24 @@ export const api = {
     authRequest("/admin/popup", { method: "PUT", body: JSON.stringify(payload) }),
 
   // ---- History page sections (Timeline / Statistics / Organization) ----
-  adminGetHistoryItems: (section) => authRequest(`/admin/history/${section}`),
-  adminGetHistoryItem: (section, id) => authRequest(`/admin/history/${section}/${id}`),
-  adminCreateHistoryItem: (section, payload) =>
-    authRequest(`/admin/history/${section}`, { method: "POST", body: JSON.stringify(payload) }),
-  adminUpdateHistoryItem: (section, id, payload) =>
-    authRequest(`/admin/history/${section}/${id}`, { method: "PUT", body: JSON.stringify(payload) }),
-  adminToggleHistoryItemStatus: (section, id, isActive) =>
-    authRequest(`/admin/history/${section}/${id}/status`, {
+  adminGetAboutUsItems: (section) => authRequest(`/admin/aboutus/${section}`),
+  adminGetAboutUsItem: (section, id) => authRequest(`/admin/aboutus/${section}/${id}`),
+  adminCreateAboutUsItem: (section, payload) =>
+    authRequest(`/admin/aboutus/${section}`, { method: "POST", body: JSON.stringify(payload) }),
+  adminUpdateAboutUsItem: (section, id, payload) =>
+    authRequest(`/admin/aboutus/${section}/${id}`, { method: "PUT", body: JSON.stringify(payload) }),
+  adminToggleAboutUsItemStatus: (section, id, isActive) =>
+    authRequest(`/admin/aboutus/${section}/${id}/status`, {
       method: "PATCH",
       body: JSON.stringify({ isActive }),
     }),
-  adminReorderHistoryItem: (section, id, direction) =>
-    authRequest(`/admin/history/${section}/${id}/reorder`, {
+  adminReorderAboutUsItem: (section, id, direction) =>
+    authRequest(`/admin/aboutus/${section}/${id}/reorder`, {
       method: "POST",
       body: JSON.stringify({ direction }),
     }),
-  adminDeleteHistoryItem: (section, id) =>
-    authRequest(`/admin/history/${section}/${id}`, { method: "DELETE" }),
+  adminDeleteAboutUsItem: (section, id) =>
+    authRequest(`/admin/aboutus/${section}/${id}`, { method: "DELETE" }),
 
   adminGetAboutContent: () => authRequest("/admin/about-content"),
   adminUpdateAboutContent: (payload) =>

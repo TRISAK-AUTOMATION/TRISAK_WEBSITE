@@ -25,7 +25,7 @@ const NUDGE = 0.12;
  */
 // `preview` (Admin > History): the same chapter view, standing still — the
 // years below it switch chapters instead of scrolling the page.
-export default function HistoryStory({ photo, title, entries, labels, preview = false }) {
+export default function AboutUsStory({ photo, title, entries, labels, preview = false }) {
   const outerRef = useRef(null);
   const stickyRef = useRef(null);
   const geo = useRef({ h: 0 });

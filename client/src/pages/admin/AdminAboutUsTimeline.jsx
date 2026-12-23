@@ -1,4 +1,4 @@
-import { HistoryItemsList, HISTORY_ADMIN_BASE } from "../../components/HistoryAdmin.jsx";
+import { AboutUsItemsList, ABOUT_US_ADMIN_BASE } from "../../components/AboutUsAdmin.jsx";
 
 const rowLabel = (r) => `${r.year_en} — ${r.title_en}`;
 
@@ -33,14 +33,14 @@ const columns = [
 ];
 
 /** History → Timeline management list (add / edit / enable / reorder / delete). */
-export default function AdminHistoryTimeline() {
+export default function AdminAboutUsTimeline() {
   return (
-    <HistoryItemsList
+    <AboutUsItemsList
       section="timeline"
       tabLabel="ไทม์ไลน์ (Timeline)"
-      basePath={`${HISTORY_ADMIN_BASE}/timeline`}
+      basePath={`${ABOUT_US_ADMIN_BASE}/timeline`}
       noun="entry"
-      hint="Shown on the History page's Company History timeline, top to bottom in this order. Disabled entries are hidden from the public page."
+      hint="Shown on the About Us page's Company History timeline, top to bottom in this order. Disabled entries are hidden from the public page."
       addLabel="+ Add Entry"
       columns={columns}
       rowLabel={rowLabel}

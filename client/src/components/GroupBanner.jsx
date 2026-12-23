@@ -20,7 +20,7 @@ const SWIPE_PX = 50;
  * labels: { eyebrow, title: [line1, line2], sub, learnMore, prev, next, certificate, represents }
  * next: the following section's heading, shown at the bottom of the band
  */
-export default function GroupBanner({ slides, labels, moreHref = "/history", photo, next }) {
+export default function GroupBanner({ slides, labels, moreHref = "/aboutus", photo, next }) {
   const n = slides.length;
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);

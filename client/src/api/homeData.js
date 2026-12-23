@@ -3,7 +3,7 @@ import { isVideoUrl } from "../components/HeroBgMedia.jsx";
 
 /**
  * Everything the Home page needs from the API, loaded together and kept for
- * the session (same idea as historyData.js): the hero waits for this once,
+ * the session (same idea as aboutUsData.js): the hero waits for this once,
  * then shows the admin's real text in one go instead of swapping the
  * built-in defaults for it, and returning to Home renders from memory.
  *
@@ -36,7 +36,7 @@ export function loadHomeData() {
   if (!inflight) {
     inflight = Promise.allSettled([
       api.getHomeContent(),
-      api.getHistoryContent(),
+      api.getAboutUsContent(),
       api.getBrands(),
       api.getCustomers(),
       api.getIndustries(),

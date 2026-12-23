@@ -1,9 +1,9 @@
 import ImageUploadField from "../../components/ImageUploadField.jsx";
 import ImageListField from "../../components/ImageListField.jsx";
 import PhotoPositionField from "../../components/PhotoPositionField.jsx";
-import { HISTORY_ADMIN_BASE, HistoryFormShell, useHistoryItemForm } from "../../components/HistoryAdmin.jsx";
+import { ABOUT_US_ADMIN_BASE, AboutUsFormShell, useAboutUsItemForm } from "../../components/AboutUsAdmin.jsx";
 
-const LIST_PATH = `${HISTORY_ADMIN_BASE}/timeline`;
+const LIST_PATH = `${ABOUT_US_ADMIN_BASE}/timeline`;
 
 const emptyForm = {
   yearEn: "",
@@ -48,8 +48,8 @@ function validate(f) {
 }
 
 /** Add / Edit one timeline entry. */
-export default function AdminHistoryTimelineForm() {
-  const ctl = useHistoryItemForm({
+export default function AdminAboutUsTimelineForm() {
+  const ctl = useAboutUsItemForm({
     section: "timeline",
     listPath: LIST_PATH,
     noun: "timeline entry",
@@ -62,12 +62,12 @@ export default function AdminHistoryTimelineForm() {
   const missingTh = !form.yearTh.trim() || !form.titleTh.trim() || !form.descriptionTh.trim();
 
   return (
-    <HistoryFormShell
+    <AboutUsFormShell
       ctl={ctl}
       tabLabel="ไทม์ไลน์ (Timeline)"
       itemLabel="Timeline Entry"
       listPath={LIST_PATH}
-      statusText="Active (shown on the History page)"
+      statusText="Active (shown on the About Us page)"
       missingTh={missingTh}
     >
       <div className="admin-form__section panel">
@@ -163,6 +163,6 @@ export default function AdminHistoryTimelineForm() {
         <p className="contact-admin__hint">ใส่ได้หลายสินค้า (สูงสุด 12) — สินค้าจะเลื่อนจากขวาไปซ้ายตามลำดับที่เห็น</p>
         <ImageListField value={form.productImages} onChange={set("productImages")} max={12} addLabel="+ เพิ่มสินค้า" />
       </div>
-    </HistoryFormShell>
+    </AboutUsFormShell>
   );
 }

@@ -3,10 +3,10 @@ import AdminBreadcrumb from "./AdminBreadcrumb.jsx";
 
 /**
  * Shared pieces for the Home page's admin editors (/admin/home).
- * Same structure as the History editors (components/HistoryAdmin.jsx):
+ * Same structure as the History editors (components/AboutUsAdmin.jsx):
  * a tab strip inside the existing "Home" menu item, with the Save button
  * on the right-hand side of the tab bar. The language selector lives in the right sidebar,
- * exactly like /admin/history.
+ * exactly like /admin/aboutus.
  */
 
 export const HOME_ADMIN_BASE = "/admin/home";

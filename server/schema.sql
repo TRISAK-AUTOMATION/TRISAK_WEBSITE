@@ -698,12 +698,12 @@ CREATE TABLE menu_items (
 
 INSERT INTO menu_items (location, label_en, label_th, url, sort_order) VALUES
   ('header', 'Home', 'หน้าแรก', '/', 1),
-  ('header', 'History', 'ประวัติบริษัท', '/history', 2),
+  ('header', 'About Us', 'เกี่ยวกับเรา', '/aboutus', 2),
   ('header', 'Products', 'สินค้า', '/products', 3),
   ('header', 'Automation Solution', 'โซลูชันระบบอัตโนมัติ', '/automation-solution', 4),
   ('header', 'Contacts', 'ติดต่อเรา', '/contacts', 5),
   ('footer', 'Home', 'หน้าแรก', '/', 1),
-  ('footer', 'History', 'ประวัติบริษัท', '/history', 2),
+  ('footer', 'History', 'ประวัติบริษัท', '/aboutus', 2),
   ('footer', 'Products', 'สินค้า', '/products', 3),
   ('footer', 'Automation Solution', 'โซลูชันระบบอัตโนมัติ', '/automation-solution', 4),
   ('footer', 'Contacts', 'ติดต่อเรา', '/contacts', 5);

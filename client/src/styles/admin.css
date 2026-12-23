@@ -4027,7 +4027,7 @@ a.admin-edit-tab {
   flex: 1;
 }
 
-/* ---- Admin > History: "Our Business Fields" laid out as on the site (pages/admin/HistoryBizEditor.jsx) ---- */
+/* ---- Admin > About Us: "Our Business Fields" laid out as on the site (pages/admin/AboutUsBizEditor.jsx) ---- */
 .biz-admin__row {
   display: flex;
   align-items: center;
@@ -4082,7 +4082,7 @@ a.admin-edit-tab {
   }
 }
 
-/* ---- Admin > History: "Our Experience" laid out as on the site, one slide at a time (pages/admin/HistoryExpEditor.jsx) ---- */
+/* ---- Admin > About Us: "Our Experience" laid out as on the site, one slide at a time (pages/admin/AboutUsExpEditor.jsx) ---- */
 .exp-admin {
   min-height: 0;
   padding: 0 0 clamp(32px, 4vw, 48px);

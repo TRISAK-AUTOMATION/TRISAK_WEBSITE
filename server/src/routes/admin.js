@@ -133,7 +133,7 @@ import {
   getCareerPageContent,
   updateCareerPageContent,
 } from "../controllers/pageContentController.js";
-import { timelineAdmin, statsAdmin, orgAdmin } from "../controllers/historyContentController.js";
+import { timelineAdmin, statsAdmin, orgAdmin } from "../controllers/aboutUsContentController.js";
 
 const router = Router();
 
@@ -186,13 +186,13 @@ router.put("/admin/popup", updatePopupSettings);
 router.get("/admin/about-content", getAboutContent);
 router.put("/admin/about-content", updateAboutContent);
 
-// History page sections (Timeline / Statistics / Organization Structure)
+// About Us page sections (Timeline / Statistics / Organization Structure)
 for (const [segment, h] of [
   ["timeline", timelineAdmin],
   ["statistics", statsAdmin],
   ["organization", orgAdmin],
 ]) {
-  const base = `/admin/history/${segment}`;
+  const base = `/admin/aboutus/${segment}`;
   router.get(base, h.list);
   router.post(base, h.create);
   router.get(`${base}/:id`, h.get);

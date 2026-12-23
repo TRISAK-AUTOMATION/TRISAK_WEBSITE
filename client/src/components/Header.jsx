@@ -5,12 +5,12 @@ import { useSiteSettings } from "../contexts/SiteSettingsContext.jsx";
 import { useMenu } from "../contexts/MenuContext.jsx";
 import MenuLink from "./MenuLink.jsx";
 import GlobalSearch from "./GlobalSearch.jsx";
-import { prefetchHistory } from "../api/historyData.js";
+import { prefetchAboutUs } from "../api/aboutUsData.js";
 import { cachedGuide, loadGuide, seriesHref, typeHref, typeName } from "../utils/guide.js";
 
-// Pointer, keyboard focus or a touch reaching a menu link to /history starts
+// Pointer, keyboard focus or a touch reaching a menu link to /aboutus starts
 // loading that page's data and opening photo before the click lands.
-const PREFETCH = { "/history": prefetchHistory };
+const PREFETCH = { "/aboutus": prefetchAboutUs };
 function prefetchFromEvent(e) {
   const href = e.target.closest?.("a")?.getAttribute("href");
   PREFETCH[href]?.();
@@ -26,7 +26,7 @@ const prefetchProps = {
 // all. Matches the default items seeded into menu_items.
 const FALLBACK_NAV_ITEMS = [
   { id: "home", label_en: "Home", label_th: "หน้าแรก", url: "/" },
-  { id: "history", label_en: "History", label_th: "ประวัติบริษัท", url: "/history" },
+  { id: "history", label_en: "About Us", label_th: "เกี่ยวกับเรา", url: "/aboutus" },
   { id: "products", label_en: "Products", label_th: "สินค้า", url: "/products" },
   {
     id: "automationSolution",

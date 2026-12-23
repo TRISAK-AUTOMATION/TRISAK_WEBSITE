@@ -4,7 +4,7 @@ import { cachedHomeData, loadHomeData } from "../api/homeData.js";
 import SectionLabel from "../components/SectionLabel.jsx";
 import BrandShowcase from "../components/BrandShowcase.jsx";
 import Reveal from "../components/Reveal.jsx";
-import { unitSep } from "./History.jsx";
+import { unitSep } from "./AboutUs.jsx";
 import SolutionPillars from "../components/SolutionPillars.jsx";
 import GroupBanner from "../components/GroupBanner.jsx";
 import HomeClosing from "../components/HomeClosing.jsx";

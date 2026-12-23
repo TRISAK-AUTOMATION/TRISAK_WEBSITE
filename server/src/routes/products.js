@@ -34,7 +34,7 @@ import {
   getAutomationSolutionContent,
   getCareerPageContent,
 } from "../controllers/pageContentController.js";
-import { getHistoryContent } from "../controllers/historyContentController.js";
+import { getAboutUsContent } from "../controllers/aboutUsContentController.js";
 
 const router = Router();
 
@@ -44,7 +44,7 @@ router.get("/site-settings", getSiteSettings);
 router.get("/menu", getMenu);
 router.get("/popups/active", getActivePopup);
 router.get("/about-content", getAboutContent);
-router.get("/history-content", getHistoryContent);
+router.get("/aboutus-content", getAboutUsContent);
 router.get("/products-page-content", getProductsPageContent);
 router.get("/contacts-page-content", getContactsPageContent);
 router.get("/career-page-content", getCareerPageContent);

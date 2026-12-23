@@ -1,6 +1,6 @@
-import { HISTORY_ADMIN_BASE, HistoryFormShell, useHistoryItemForm } from "../../components/HistoryAdmin.jsx";
+import { ABOUT_US_ADMIN_BASE, AboutUsFormShell, useAboutUsItemForm } from "../../components/AboutUsAdmin.jsx";
 
-const LIST_PATH = `${HISTORY_ADMIN_BASE}/statistics`;
+const LIST_PATH = `${ABOUT_US_ADMIN_BASE}/statistics`;
 
 const emptyForm = { labelEn: "", labelTh: "", value: "", unitEn: "", unitTh: "", isActive: true };
 
@@ -20,8 +20,8 @@ function validate(f) {
 }
 
 /** Add / Edit one statistic. */
-export default function AdminHistoryStatForm() {
-  const ctl = useHistoryItemForm({
+export default function AdminAboutUsStatForm() {
+  const ctl = useAboutUsItemForm({
     section: "statistics",
     listPath: LIST_PATH,
     noun: "statistic",
@@ -34,12 +34,12 @@ export default function AdminHistoryStatForm() {
   const missingTh = !form.labelTh.trim();
 
   return (
-    <HistoryFormShell
+    <AboutUsFormShell
       ctl={ctl}
       tabLabel="สถิติ (Statistics)"
       itemLabel="Statistic"
       listPath={LIST_PATH}
-      statusText="Active (shown on the History page)"
+      statusText="Active (shown on the About Us page)"
       missingTh={missingTh}
     >
       <div className="admin-form__section panel">
@@ -84,6 +84,6 @@ export default function AdminHistoryStatForm() {
           Same for both languages. A unit/suffix is shown right after the value, in the language being viewed.
         </p>
       </div>
-    </HistoryFormShell>
+    </AboutUsFormShell>
   );
 }
