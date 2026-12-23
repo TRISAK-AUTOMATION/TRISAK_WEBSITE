@@ -1,0 +1,830 @@
+{
+  "name": "G7J Series",
+  "slug": "g7j-series",
+  "tagline": "Multi-pole power relay used like a contactor: 25 A NO and 8 A NC contacts, with PCB, screw or quick-connect terminals.",
+  "tagline_th": "รีเลย์กำลังหลายขั้วที่ใช้งานได้แบบคอนแทคเตอร์ หน้าสัมผัส NO 25 A และ NC 8 A มีขั้ว PCB, สกรู และ quick-connect",
+  "description": "G7J is Omron's high-capacity, high-dielectric-strength power relay, a 4-pole type used like a contactor for motor, resistive and inductive loads. NO contacts are rated 25 A and NC contacts 8 A at 220 VAC or 30 VDC, in 4PST-NO, 3PST-NO/SPST-NC and DPST-NO/DPST-NC forms. It withstands 4,000 VAC between coil and contacts and between contacts of different polarity, and does not chatter at momentary voltage drops of up to 50% of rated voltage. PCB terminal models mount on the board; screw and quick-connect (#250) models mount with a W-bracket, sold separately. Bifurcated-contact (-Z) models provide one pole for small loads.",
+  "description_th": "G7J คือรีเลย์กำลังของ Omron ที่รับกระแสสูงและทนแรงดันสูง มี 4 ขั้ว ใช้งานได้แบบคอนแทคเตอร์กับโหลดมอเตอร์ โหลดความต้านทาน และโหลดเหนี่ยวนำ หน้าสัมผัส NO พิกัด 25 A และ NC พิกัด 8 A ที่ 220 VAC หรือ 30 VDC มีรูปแบบ 4PST-NO, 3PST-NO/SPST-NC และ DPST-NO/DPST-NC ทนแรงดัน 4,000 VAC ระหว่างคอยล์กับหน้าสัมผัส และระหว่างหน้าสัมผัสต่างขั้ว หน้าสัมผัสไม่สั่นเมื่อแรงดันตกชั่วขณะไม่เกิน 50% ของพิกัด รุ่นขา PCB ติดตั้งบนแผงวงจร ส่วนรุ่นขั้วสกรูและ quick-connect (#250) ติดตั้งด้วย W-bracket ซึ่งจำหน่ายแยก และมีรุ่นหน้าสัมผัสแบบ bifurcated (-Z) ที่มี 1 ขั้วสำหรับโหลดขนาดเล็ก",
+  "key_specs": [
+    {
+      "value": "25 A",
+      "label_en": "Rated load, NO",
+      "label_th": "โหลดพิกัด NO",
+      "note_en": "220 VAC / 30 VDC; NC contact 8 A",
+      "note_th": "220 VAC / 30 VDC; หน้าสัมผัส NC 8 A"
+    },
+    {
+      "value": "4,000 VAC",
+      "label_en": "Dielectric strength",
+      "label_th": "ความทนแรงดัน",
+      "note_en": "Between coil and contacts, 1 min",
+      "note_th": "ระหว่างคอยล์กับหน้าสัมผัส 1 นาที"
+    },
+    {
+      "value": "4 poles",
+      "label_en": "Contact configuration",
+      "label_th": "จำนวนขั้ว",
+      "note_en": "4 NO, 3 NO + 1 NC or 2 NO + 2 NC",
+      "note_th": "4 NO, 3 NO + 1 NC หรือ 2 NO + 2 NC"
+    },
+    {
+      "value": "−25–60°C",
+      "label_en": "Operating temperature",
+      "label_th": "อุณหภูมิใช้งาน",
+      "note_en": "No icing or condensation",
+      "note_th": "ไม่เป็นน้ำแข็งหรือเกิดหยดน้ำ"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "bolt",
+      "title_en": "High switching current",
+      "title_th": "กระแสสวิตช์สูง",
+      "body_en": "NO contacts 25 A, NC contacts 8 A",
+      "body_th": "หน้าสัมผัส NO 25 A, NC 8 A",
+      "note_en": "At 220 VAC or 30 VDC; bifurcated contact 1 A at 220 VAC",
+      "note_th": "ที่ 220 VAC หรือ 30 VDC; หน้าสัมผัส bifurcated 1 A ที่ 220 VAC",
+      "image": ""
+    },
+    {
+      "icon": "circuit-motor",
+      "title_en": "Motor load switching",
+      "title_th": "สวิตช์โหลดมอเตอร์",
+      "body_en": "Switches 3-phase 220 VAC, 2.7 kW motor loads",
+      "body_th": "สวิตช์มอเตอร์ 3 เฟส 220 VAC ขนาด 2.7 kW",
+      "note_en": "Single-contact 4PST-NO and 3PST-NO/SPST-NC models",
+      "note_th": "รุ่นหน้าสัมผัสเดี่ยว 4PST-NO และ 3PST-NO/SPST-NC",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "High dielectric strength",
+      "title_th": "ทนแรงดันสูง",
+      "body_en": "4,000 VAC between coil and contacts, 10,000 V impulse",
+      "body_th": "4,000 VAC ระหว่างคอยล์กับหน้าสัมผัส, อิมพัลส์ 10,000 V",
+      "note_en": "4,000 VAC also between contacts of different polarity",
+      "note_th": "ระหว่างหน้าสัมผัสต่างขั้วก็ทนได้ 4,000 VAC",
+      "image": ""
+    },
+    {
+      "icon": "wave-sine",
+      "title_en": "Voltage-drop tolerance",
+      "title_th": "ทนแรงดันตกชั่วขณะ",
+      "body_en": "No contact chattering during momentary drops up to 50%",
+      "body_th": "หน้าสัมผัสไม่สั่นเมื่อแรงดันตกชั่วขณะไม่เกิน 50%",
+      "note_en": "Percentage of rated voltage",
+      "note_th": "คิดเป็นเปอร์เซ็นต์ของแรงดันพิกัด",
+      "image": ""
+    },
+    {
+      "icon": "plug",
+      "title_en": "Three terminal shapes",
+      "title_th": "ขั้วต่อ 3 แบบ",
+      "body_en": "PCB, screw or quick-connect #250 terminals",
+      "body_th": "ขา PCB, ขั้วสกรู หรือ quick-connect #250",
+      "note_en": "Screw and quick-connect models need a W-bracket, sold separately",
+      "note_th": "รุ่นสกรูและ quick-connect ต้องใช้ W-bracket ซึ่งจำหน่ายแยก",
+      "image": ""
+    },
+    {
+      "icon": "circuit-switch-open",
+      "title_en": "Bifurcated contact option",
+      "title_th": "เลือกหน้าสัมผัส bifurcated",
+      "body_en": "One pole handles small loads from 10 mA",
+      "body_th": "มี 1 ขั้วสำหรับโหลดขนาดเล็กตั้งแต่ 10 mA",
+      "note_en": "-Z models, at 24 VDC",
+      "note_th": "รุ่น -Z ที่ 24 VDC",
+      "image": ""
+    },
+    {
+      "icon": "flame",
+      "title_en": "Flame-resistant insulation",
+      "title_th": "ฉนวนทนการลามไฟ",
+      "body_en": "All insulation materials qualify for UL94 V-0",
+      "body_th": "วัสดุฉนวนทั้งหมดผ่านเกณฑ์ UL94 V-0",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "certificate",
+      "title_en": "UL and CSA",
+      "title_th": "มาตรฐาน UL และ CSA",
+      "body_en": "Standard models approved to UL508 and CSA C22.2 No. 14",
+      "body_th": "รุ่นมาตรฐานผ่านการรับรอง UL508 และ CSA C22.2 No. 14",
+      "note_en": "VDE and KEMA ratings apply to -KM models",
+      "note_th": "พิกัด VDE และ KEMA ใช้กับรุ่น -KM",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Contacts",
+      "title_th": "หน้าสัมผัส",
+      "rows": [
+        {
+          "label_en": "Contact form",
+          "label_th": "รูปแบบหน้าสัมผัส",
+          "value": "4PST-NO, 3PST-NO/SPST-NC, DPST-NO/DPST-NC"
+        },
+        {
+          "label_en": "Rated load",
+          "label_th": "โหลดพิกัด",
+          "value": "NO 25 A, NC 8 A at 220 VAC and 30 VDC; bifurcated contact 1 A at 220 VAC"
+        },
+        {
+          "label_en": "Max. switching voltage",
+          "label_th": "แรงดันสวิตช์สูงสุด",
+          "value": "250 VAC, 125 VDC"
+        },
+        {
+          "label_en": "Contact mechanism / material",
+          "label_th": "กลไก / วัสดุหน้าสัมผัส",
+          "value": "Double break, Ag alloy"
+        }
+      ]
+    },
+    {
+      "title_en": "Coil",
+      "title_th": "คอยล์",
+      "rows": [
+        {
+          "label_en": "Coil voltages",
+          "label_th": "แรงดันคอยล์",
+          "value": "24, 50, 100/120, 200/240 VAC; 12, 24, 48, 100 VDC (depending on model)"
+        },
+        {
+          "label_en": "Power consumption",
+          "label_th": "กำลังไฟคอยล์",
+          "value": "Approx. 1.8 to 2.6 VA (AC), approx. 2.0 W (DC)"
+        },
+        {
+          "label_en": "Operate / release time",
+          "label_th": "เวลาทำงาน / ปล่อย",
+          "value": "50 ms max. / 50 ms max."
+        }
+      ]
+    },
+    {
+      "title_en": "Insulation and environment",
+      "title_th": "ฉนวนและสภาพแวดล้อม",
+      "rows": [
+        {
+          "label_en": "Dielectric strength",
+          "label_th": "ความทนแรงดัน",
+          "value": "4,000 VAC for 1 min between coil and contacts"
+        },
+        {
+          "label_en": "Electrical durability",
+          "label_th": "อายุทางไฟฟ้า",
+          "value": "100,000 operations min."
+        },
+        {
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิใช้งาน",
+          "value": "−25 to 60°C"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Air-conditioner compressors\nHeater switching controllers\nPower tools and motors\nOffice equipment\nPackers and food processing equipment\nInverter power controllers",
+  "applications_th": "คอมเพรสเซอร์เครื่องปรับอากาศ\nชุดควบคุมสวิตช์ฮีตเตอร์\nเครื่องมือไฟฟ้าและมอเตอร์\nอุปกรณ์สำนักงาน (เครื่องถ่ายเอกสาร, โทรสาร)\nเครื่องบรรจุและเครื่องแปรรูปอาหาร\nชุดควบคุมกำลังไฟของอินเวอร์เตอร์",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Air-conditioner compressors",
+      "title_th": "คอมเพรสเซอร์เครื่องปรับอากาศ"
+    },
+    {
+      "image": "",
+      "title_en": "Heater switching controllers",
+      "title_th": "ชุดควบคุมสวิตช์ฮีตเตอร์"
+    },
+    {
+      "image": "",
+      "title_en": "Power tools and motors",
+      "title_th": "เครื่องมือไฟฟ้าและมอเตอร์"
+    },
+    {
+      "image": "",
+      "title_en": "Office equipment",
+      "title_th": "อุปกรณ์สำนักงาน (เครื่องถ่ายเอกสาร, โทรสาร)"
+    },
+    {
+      "image": "",
+      "title_en": "Packers and food processing equipment",
+      "title_th": "เครื่องบรรจุและเครื่องแปรรูปอาหาร"
+    },
+    {
+      "image": "",
+      "title_en": "Inverter power controllers",
+      "title_th": "ชุดควบคุมกำลังไฟของอินเวอร์เตอร์"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/j088_g7j_power_relay_datasheet_en.pdf",
+  "model_prefixes": "G7J-",
+  "sources": [
+    {
+      "label": "G7J Power Relay datasheet (CSM_G7J_DS_E_6_6), p.1-9",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/j088_g7j_power_relay_datasheet_en.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Rated load, NO contact",
+        "label_th": "โหลดพิกัด หน้าสัมผัส NO",
+        "value": "25 A at 220 VAC (resistive cosφ = 1 and inductive cosφ = 0.4); 25 A at 30 VDC (resistive); single contacts"
+      },
+      {
+        "label_en": "Rated carry current",
+        "label_th": "กระแสพิกัด",
+        "value": "NO 25 A, NC 8 A; bifurcated contact 1 A"
+      },
+      {
+        "label_en": "Max. switching current",
+        "label_th": "กระแสสวิตช์สูงสุด",
+        "value": "NO 25 A, NC 8 A; bifurcated contact 1 A"
+      },
+      {
+        "label_en": "Max. switching voltage",
+        "label_th": "แรงดันสวิตช์สูงสุด",
+        "value": "250 VAC, 125 VDC"
+      },
+      {
+        "label_en": "Bifurcated contact (-Z)",
+        "label_th": "หน้าสัมผัส bifurcated (-Z)",
+        "value": "One pole only: 1 NO on 4PST-NO types, 1 NC on 3PST-NO/SPST-NC types"
+      },
+      {
+        "label_en": "Contact mechanism / material",
+        "label_th": "กลไก / วัสดุหน้าสัมผัส",
+        "value": "Double break, Ag alloy"
+      },
+      {
+        "label_en": "Coil power consumption",
+        "label_th": "กำลังไฟคอยล์",
+        "value": "AC: approx. 1.8 to 2.6 VA; DC: approx. 2.0 W"
+      },
+      {
+        "label_en": "Rated coil current, AC",
+        "label_th": "กระแสคอยล์ AC",
+        "value": "24 V: 75 mA; 50 V: 36 mA; 100 to 120 V: 18 to 21.6 mA; 200 to 240 V: 9 to 10.8 mA"
+      },
+      {
+        "label_en": "Rated coil current / resistance, DC",
+        "label_th": "กระแส / ความต้านทานคอยล์ DC",
+        "value": "12 V: 167 mA / 72 Ω; 24 V: 83 mA / 288 Ω; 48 V: 42 mA / 1,150 Ω; 100 V: 20 mA / 5,000 Ω"
+      },
+      {
+        "label_en": "Must operate / release voltage",
+        "label_th": "แรงดันทำงาน / ปล่อย",
+        "value": "AC: 75% max. / 15% min. of rated; DC: 75% max. / 10% min. of rated"
+      },
+      {
+        "label_en": "Max. coil voltage",
+        "label_th": "แรงดันคอยล์สูงสุด",
+        "value": "110% of rated voltage (at 23°C)"
+      },
+      {
+        "label_en": "Contact resistance",
+        "label_th": "ความต้านทานหน้าสัมผัส",
+        "value": "100 mΩ max."
+      },
+      {
+        "label_en": "Operate time",
+        "label_th": "เวลาทำงาน",
+        "value": "50 ms max."
+      },
+      {
+        "label_en": "Release time",
+        "label_th": "เวลาปล่อย",
+        "value": "50 ms max."
+      },
+      {
+        "label_en": "Max. operating frequency",
+        "label_th": "ความถี่ทำงานสูงสุด",
+        "value": "Mechanical 1,800 operations/h; electrical 1,800 operations/h"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "1,000 MΩ min. at 500 VDC"
+      },
+      {
+        "label_en": "Dielectric strength, coil–contacts",
+        "label_th": "ความทนแรงดัน คอยล์–หน้าสัมผัส",
+        "value": "4,000 VAC, 50/60 Hz for 1 min"
+      },
+      {
+        "label_en": "Dielectric strength, other",
+        "label_th": "ความทนแรงดัน อื่นๆ",
+        "value": "4,000 VAC between contacts of different polarity; 2,000 VAC between contacts of same polarity (1 min)"
+      },
+      {
+        "label_en": "Impulse withstand voltage",
+        "label_th": "ทนแรงดันอิมพัลส์",
+        "value": "10,000 V between coil and contact (1.2 × 50 µs impulse wave)"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "Destruction and NO malfunction: 10–55–10 Hz, 0.75 mm single amplitude; NC malfunction: 10–26–10 Hz, 0.75 mm single amplitude"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "Destruction 1,000 m/s²; malfunction NO 100 m/s², NC 20 m/s²"
+      },
+      {
+        "label_en": "Mechanical durability",
+        "label_th": "อายุทางกล",
+        "value": "1,000,000 operations min. at 1,800 operations/h"
+      },
+      {
+        "label_en": "Electrical durability",
+        "label_th": "อายุทางไฟฟ้า",
+        "value": "100,000 operations min. at 1,800 operations/h"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "−25 to 60°C (no icing or condensation)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นใช้งาน",
+        "value": "5% to 85%"
+      },
+      {
+        "label_en": "Coil construction",
+        "label_th": "โครงสร้างคอยล์",
+        "value": "No polarity; AC coil has a built-in full-wave rectifier"
+      },
+      {
+        "label_en": "Approvals",
+        "label_th": "มาตรฐานที่ผ่านการรับรอง",
+        "value": "UL508 (File No. E41643), CSA C22.2 No. 14 (File No. LR35535); -KM models: VDE (File No. 5381UG), KEMA (File No. 2001291.02)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "terminal",
+        "label_en": "Terminals",
+        "label_th": "ขั้วต่อ",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "mounting",
+        "label_en": "Mounting",
+        "label_th": "การติดตั้ง",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "contact_form",
+        "label_en": "Contact form",
+        "label_th": "รูปแบบหน้าสัมผัส",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "contact",
+        "label_en": "Contact type",
+        "label_th": "ชนิดหน้าสัมผัส",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "coil_ac",
+        "label_en": "Coil voltage, AC",
+        "label_th": "แรงดันคอยล์ AC",
+        "unit": "VAC",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "coil_dc",
+        "label_en": "Coil voltage, DC",
+        "label_th": "แรงดันคอยล์ DC",
+        "unit": "VDC",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "nc_load",
+        "label_en": "NC rated load, 220 VAC / 30 VDC",
+        "label_th": "โหลดพิกัด NC 220 VAC / 30 VDC",
+        "unit": "A",
+        "tab": "Ratings",
+        "short_label_en": "NC, 220 VAC / 30 VDC (A)",
+        "short_label_th": "NC 220 VAC / 30 VDC (A)",
+        "align": "right"
+      },
+      {
+        "key": "bif_load",
+        "label_en": "Bifurcated pole rated load, 220 VAC",
+        "label_th": "โหลดพิกัดขั้ว bifurcated 220 VAC",
+        "unit": "A",
+        "tab": "Ratings",
+        "short_label_en": "Bifurcated, 220 VAC (A)",
+        "short_label_th": "ขั้ว bifurcated 220 VAC (A)",
+        "align": "right"
+      },
+      {
+        "key": "min_load",
+        "label_en": "Min. load at 24 VDC",
+        "label_th": "โหลดต่ำสุดที่ 24 VDC",
+        "unit": "mA",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "motor",
+        "label_en": "Motor load, 3-phase 220 VAC",
+        "label_th": "โหลดมอเตอร์ 3 เฟส 220 VAC",
+        "unit": "kW",
+        "tab": "Ratings",
+        "short_label_en": "Motor, 3-ph 220 VAC (kW)",
+        "short_label_th": "มอเตอร์ 3 เฟส 220 VAC (kW)",
+        "align": "right"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight, approx.",
+        "label_th": "น้ำหนักโดยประมาณ",
+        "unit": "g",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "G7J-4A-P",
+        "specs": {
+          "terminal": "PCB",
+          "mounting": "PCB",
+          "contact_form": "4PST-NO",
+          "contact": "Single",
+          "coil_ac": "24, 50, 100/120, 200/240",
+          "coil_dc": "12, 24, 48, 100",
+          "nc_load": "–",
+          "bif_load": "–",
+          "min_load": "100",
+          "motor": "2.7",
+          "weight": "140"
+        }
+      },
+      {
+        "model_code": "G7J-4A-PZ",
+        "specs": {
+          "terminal": "PCB",
+          "mounting": "PCB",
+          "contact_form": "4PST-NO",
+          "contact": "Bifurcated",
+          "coil_ac": "200/240",
+          "coil_dc": "24",
+          "nc_load": "–",
+          "bif_load": "1 (NO)",
+          "min_load": "10",
+          "motor": "–",
+          "weight": "140"
+        }
+      },
+      {
+        "model_code": "G7J-3A1B-P",
+        "specs": {
+          "terminal": "PCB",
+          "mounting": "PCB",
+          "contact_form": "3PST-NO/SPST-NC",
+          "contact": "Single",
+          "coil_ac": "24, 50, 100/120, 200/240",
+          "coil_dc": "12, 24, 48, 100",
+          "nc_load": "8",
+          "bif_load": "–",
+          "min_load": "100",
+          "motor": "2.7",
+          "weight": "140"
+        }
+      },
+      {
+        "model_code": "G7J-3A1B-PZ",
+        "specs": {
+          "terminal": "PCB",
+          "mounting": "PCB",
+          "contact_form": "3PST-NO/SPST-NC",
+          "contact": "Bifurcated",
+          "coil_ac": "200/240",
+          "coil_dc": "12, 24",
+          "nc_load": "–",
+          "bif_load": "1 (NC)",
+          "min_load": "10",
+          "motor": "–",
+          "weight": "140"
+        }
+      },
+      {
+        "model_code": "G7J-2A2B-P",
+        "specs": {
+          "terminal": "PCB",
+          "mounting": "PCB",
+          "contact_form": "DPST-NO/DPST-NC",
+          "contact": "Single",
+          "coil_ac": "24, 50, 100/120, 200/240",
+          "coil_dc": "12, 24, 48, 100",
+          "nc_load": "8",
+          "bif_load": "–",
+          "min_load": "100",
+          "motor": "–",
+          "weight": "140"
+        }
+      },
+      {
+        "model_code": "G7J-4A-B",
+        "specs": {
+          "terminal": "Screw (M3.5)",
+          "mounting": "W-bracket",
+          "contact_form": "4PST-NO",
+          "contact": "Single",
+          "coil_ac": "24, 50, 100/120, 200/240",
+          "coil_dc": "12, 24, 48, 100",
+          "nc_load": "–",
+          "bif_load": "–",
+          "min_load": "100",
+          "motor": "2.7",
+          "weight": "165"
+        }
+      },
+      {
+        "model_code": "G7J-3A1B-B",
+        "specs": {
+          "terminal": "Screw (M3.5)",
+          "mounting": "W-bracket",
+          "contact_form": "3PST-NO/SPST-NC",
+          "contact": "Single",
+          "coil_ac": "24, 50, 100/120, 200/240",
+          "coil_dc": "12, 24, 48, 100",
+          "nc_load": "8",
+          "bif_load": "–",
+          "min_load": "100",
+          "motor": "2.7",
+          "weight": "165"
+        }
+      },
+      {
+        "model_code": "G7J-3A1B-BZ",
+        "specs": {
+          "terminal": "Screw (M3.5)",
+          "mounting": "W-bracket",
+          "contact_form": "3PST-NO/SPST-NC",
+          "contact": "Bifurcated",
+          "coil_ac": "200/240",
+          "coil_dc": "12, 24",
+          "nc_load": "–",
+          "bif_load": "1 (NC)",
+          "min_load": "10",
+          "motor": "–",
+          "weight": "165"
+        }
+      },
+      {
+        "model_code": "G7J-2A2B-B",
+        "specs": {
+          "terminal": "Screw (M3.5)",
+          "mounting": "W-bracket",
+          "contact_form": "DPST-NO/DPST-NC",
+          "contact": "Single",
+          "coil_ac": "24, 50, 100/120, 200/240",
+          "coil_dc": "12, 24, 48, 100",
+          "nc_load": "8",
+          "bif_load": "–",
+          "min_load": "100",
+          "motor": "–",
+          "weight": "165"
+        }
+      },
+      {
+        "model_code": "G7J-4A-T",
+        "specs": {
+          "terminal": "Quick-connect #250",
+          "mounting": "W-bracket",
+          "contact_form": "4PST-NO",
+          "contact": "Single",
+          "coil_ac": "24, 50, 100/120, 200/240",
+          "coil_dc": "12, 24, 48, 100",
+          "nc_load": "–",
+          "bif_load": "–",
+          "min_load": "100",
+          "motor": "2.7",
+          "weight": "140"
+        }
+      },
+      {
+        "model_code": "G7J-4A-TZ",
+        "specs": {
+          "terminal": "Quick-connect #250",
+          "mounting": "W-bracket",
+          "contact_form": "4PST-NO",
+          "contact": "Bifurcated",
+          "coil_ac": "200/240",
+          "coil_dc": "–",
+          "nc_load": "–",
+          "bif_load": "1 (NO)",
+          "min_load": "10",
+          "motor": "–",
+          "weight": "140"
+        }
+      },
+      {
+        "model_code": "G7J-3A1B-T",
+        "specs": {
+          "terminal": "Quick-connect #250",
+          "mounting": "W-bracket",
+          "contact_form": "3PST-NO/SPST-NC",
+          "contact": "Single",
+          "coil_ac": "24, 50, 100/120, 200/240",
+          "coil_dc": "12, 24, 48, 100",
+          "nc_load": "8",
+          "bif_load": "–",
+          "min_load": "100",
+          "motor": "2.7",
+          "weight": "140"
+        }
+      },
+      {
+        "model_code": "G7J-3A1B-TZ",
+        "specs": {
+          "terminal": "Quick-connect #250",
+          "mounting": "W-bracket",
+          "contact_form": "3PST-NO/SPST-NC",
+          "contact": "Bifurcated",
+          "coil_ac": "–",
+          "coil_dc": "–",
+          "nc_load": "–",
+          "bif_load": "1 (NC)",
+          "min_load": "10",
+          "motor": "–",
+          "weight": "140"
+        }
+      },
+      {
+        "model_code": "G7J-2A2B-T",
+        "specs": {
+          "terminal": "Quick-connect #250",
+          "mounting": "W-bracket",
+          "contact_form": "DPST-NO/DPST-NC",
+          "contact": "Single",
+          "coil_ac": "24, 50, 100/120, 200/240",
+          "coil_dc": "12, 24, 48, 100",
+          "nc_load": "8",
+          "bif_load": "–",
+          "min_load": "100",
+          "motor": "–",
+          "weight": "140"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "R99-04 for G5F",
+        "category_en": "W-bracket",
+        "category_th": "W-bracket",
+        "description_en": "Mounting bracket for screw and quick-connect terminal models, sold separately",
+        "description_th": "ขายึดสำหรับรุ่นขั้วสกรูและ quick-connect จำหน่ายแยก"
+      }
+    ]
+  },
+  "_report": {
+    "status": "complete",
+    "comparison_sources": [
+      {
+        "label": "CSM_G7J_DS_E_6_6 p.1 (list of models), p.2 (coil voltages, accessories, applications), p.3 (coil and contact ratings, characteristics), p.4-5 (approved standards), p.6 (motor load), p.7-8 (dimensions, terminal arrangement), p.9 (precautions)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/j088_g7j_power_relay_datasheet_en.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / highlights",
+        "text": "Whole text",
+        "why": "Summarized from CSM_G7J_DS_E_6_6 p.1-6."
+      },
+      {
+        "field": "applications / application_items",
+        "text": "6 items",
+        "why": "Shortened from 'Application Examples' p.2."
+      },
+      {
+        "field": "spec_groups",
+        "text": "Whole section",
+        "why": "Summary of the comparison data."
+      },
+      {
+        "field": "key_specs",
+        "text": "4 poles",
+        "why": "Counted from the contact forms 4PST-NO, 3PST-NO/SPST-NC, DPST-NO/DPST-NC."
+      },
+      {
+        "field": "comparison.models",
+        "text": "14 rows",
+        "why": "All models in the list on p.1. -KM (VDE / KEMA) models appear only in the approval tables on p.4-5 without coil voltages, so they are noted in common, not listed as rows."
+      },
+      {
+        "field": "comparison.models motor",
+        "text": "2.7 kW, others –",
+        "why": "p.6 lists the motor load only for 4A and 3A1B single-contact models (P, B, T); inrush 78 A, breaking 13 A, 100,000 operations min."
+      },
+      {
+        "field": "comparison.models weight",
+        "text": "140 / 165 / 140 g",
+        "why": "p.3 gives weight by terminal shape only; whether the W-bracket is included is not stated."
+      },
+      {
+        "field": "model_prefixes",
+        "text": "G7J-",
+        "why": "Coil voltage is added when ordering (example G7J-4A-P 240 VAC), so DB codes may be longer."
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models G7J-3A1B-TZ",
+        "text": "Coil voltage –",
+        "why": "Model is in the list on p.1 but missing from the coil voltage tables (p.2), the W-bracket applicable-relay list (p.2) and the quick-connect dimensions list; availability to be confirmed.",
+        "source": "CSM_G7J_DS_E_6_6 p.1, p.2, p.7"
+      },
+      {
+        "field": "comparison.models coil_dc G7J-4A-TZ",
+        "text": "– (200/240 VAC only)",
+        "why": "p.2 lists only 200/240 VAC for this model, while G7J-4A-PZ also has 24 VDC.",
+        "source": "CSM_G7J_DS_E_6_6 p.2"
+      },
+      {
+        "field": "common rated coil current, AC",
+        "text": "200 to 240 V: 9 to 10.8 mA",
+        "why": "Coil table prints '200 to 240 VDC' inside the AC group; ordering tables say 200/240 VAC. Treated as VAC.",
+        "source": "CSM_G7J_DS_E_6_6 p.3 vs p.2"
+      },
+      {
+        "field": "comparison bif_load / nc_load (-Z models)",
+        "text": "1 A bifurcated pole; NC 8 A shown as – on 3A1B -Z models",
+        "why": "Parentheses in the contact ratings are bifurcated-contact values (1 A at 220 VAC; no 30 VDC value given). p.1 and p.9 say only 1 NO or 1 NC is bifurcated, so the NO rating of the other poles is read as 25 A.",
+        "source": "CSM_G7J_DS_E_6_6 p.1, p.3, p.9"
+      },
+      {
+        "field": "comparison -Z terminals",
+        "text": "Bifurcated terminals 43-44 (4A) and 41-42 (3A1B)",
+        "why": "Note on p.8 names G7J-4A-P(T) and G7J-3A1B-P(B) without the Z suffix; read as applying to the -Z models.",
+        "source": "CSM_G7J_DS_E_6_6 p.8"
+      },
+      {
+        "field": "comparison min_load",
+        "text": "100 mA at 24 VDC (bifurcated: 10 mA at 24 VDC)",
+        "why": "Datasheet calls this row 'Error rate', measured at 60 operations/min; shown as min. load. On -Z models 10 mA applies only to the bifurcated pole.",
+        "source": "CSM_G7J_DS_E_6_6 p.3-4"
+      },
+      {
+        "field": "common rated load inductive",
+        "text": "25 A NO / 8 A NC at cosφ = 0.4",
+        "why": "Rated load at 220 VAC is one cell read as spanning the resistive (cosφ = 1) and inductive (cosφ = 0.4) columns; the VDE table gives the same currents for both at 240 VAC. The DC rating is resistive only. PDF could not be rendered, read from text.",
+        "source": "CSM_G7J_DS_E_6_6 p.3, p.4"
+      },
+      {
+        "field": "max. switching voltage vs approvals",
+        "text": "250 VAC (ratings) vs 277 VAC (UL/CSA) and 380 to 480 VAC (KEMA AC1 11.5 A, AC3 8.5 A)",
+        "why": "Approval ratings exceed the catalog max. switching voltage; catalog value 250 VAC used.",
+        "source": "CSM_G7J_DS_E_6_6 p.3 vs p.4-5"
+      },
+      {
+        "field": "approvals",
+        "text": "UL, CSA; VDE and KEMA for -KM",
+        "why": "p.4 says approval for some markings is still pending; VDE / KEMA tables name only -KM models and say to ask Omron for details.",
+        "source": "CSM_G7J_DS_E_6_6 p.4-5"
+      }
+    ],
+    "needs_manual_download": [],
+    "discontinued": "The datasheet does not mark any model as discontinued.",
+    "notes": "No Cat. No. is printed in the PDF, only CSM_G7J_DS_E_6_6 (2024.11)."
+  }
+}

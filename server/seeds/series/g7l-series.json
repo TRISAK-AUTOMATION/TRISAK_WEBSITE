@@ -1,0 +1,995 @@
+{
+  "name": "G7L Series",
+  "slug": "g7l-series",
+  "tagline": "High-capacity power relay, 1-pole 30 A or 2-pole 25 A, with quick-connect, screw or PCB terminals.",
+  "tagline_th": "รีเลย์กำลังงานกระแสสูง 1 ขั้ว 30 A หรือ 2 ขั้ว 25 A มีขั้ว quick-connect, ขั้วสกรู และขา PCB",
+  "description": "G7L is Omron's high-capacity, high-dielectric-strength power relay for motor, transformer, solenoid, lamp and heater loads. Quick-connect and screw terminal models switch 30 A (1-pole, SPST-NO) or 25 A (2-pole, DPST-NO) at 220 VAC resistive; PCB terminal models switch 20 A. The 3 mm contact gap and 4,000 VAC dielectric strength between coil and contacts support safety-oriented design. The contacts do not chatter during momentary voltage drops of up to 50% of rated voltage, and one AC coil covers 100 to 120 VAC or 200 to 240 VAC at 50 or 60 Hz. Models mount by E-bracket, upper bracket or PCB, and bracket models are also available with a test button.",
+  "description_th": "G7L คือรีเลย์กำลังงานกระแสสูงของ Omron ที่มีความทนแรงดันสูง สำหรับโหลดมอเตอร์ หม้อแปลง โซลินอยด์ หลอดไฟ และฮีตเตอร์ รุ่นขั้ว quick-connect และขั้วสกรูสวิตช์ได้ 30 A (1 ขั้ว, SPST-NO) หรือ 25 A (2 ขั้ว, DPST-NO) ที่ 220 VAC โหลดความต้านทาน ส่วนรุ่นขา PCB สวิตช์ได้ 20 A ระยะห่างหน้าสัมผัส 3 mm และความทนแรงดันระหว่างคอยล์กับหน้าสัมผัส 4,000 VAC ช่วยเรื่องการออกแบบด้านความปลอดภัย หน้าสัมผัสไม่สั่นเมื่อแรงดันตกชั่วขณะไม่เกิน 50% ของแรงดันพิกัด และคอยล์ AC ตัวเดียวใช้ได้ทั้งช่วง 100 ถึง 120 VAC หรือ 200 ถึง 240 VAC ที่ 50 หรือ 60 Hz ติดตั้งด้วย E-bracket, upper bracket หรือบนแผ่น PCB และรุ่นที่ใช้ bracket มีแบบมีปุ่มทดสอบให้เลือก",
+  "key_specs": [
+    {
+      "value": "30 A",
+      "label_en": "Max. rated load",
+      "label_th": "โหลดพิกัดสูงสุด",
+      "note_en": "1-pole, 220 VAC resistive; 2-pole 25 A",
+      "note_th": "1 ขั้ว 220 VAC โหลด R; 2 ขั้ว 25 A"
+    },
+    {
+      "value": "4,000 VAC",
+      "label_en": "Dielectric strength",
+      "label_th": "ความทนแรงดัน",
+      "note_en": "Between coil and contacts, 1 min",
+      "note_th": "ระหว่างคอยล์กับหน้าสัมผัส 1 นาที"
+    },
+    {
+      "value": "10,000 V",
+      "label_en": "Impulse withstand voltage",
+      "label_th": "ทนแรงดันอิมพัลส์",
+      "note_en": "Between coil and contacts",
+      "note_th": "ระหว่างคอยล์กับหน้าสัมผัส"
+    },
+    {
+      "value": "3 mm",
+      "label_en": "Contact gap",
+      "label_th": "ระยะห่างหน้าสัมผัส",
+      "note_en": "",
+      "note_th": ""
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "bolt",
+      "title_en": "High switching capacity",
+      "title_th": "สวิตช์กระแสสูง",
+      "body_en": "1-pole 30 A, 2-pole 25 A, PCB models 20 A",
+      "body_th": "1 ขั้ว 30 A, 2 ขั้ว 25 A, รุ่น PCB 20 A",
+      "note_en": "Resistive load at 220 VAC",
+      "note_th": "โหลดความต้านทานที่ 220 VAC",
+      "image": ""
+    },
+    {
+      "icon": "activity",
+      "title_en": "Voltage drop tolerance",
+      "title_th": "ทนแรงดันตกชั่วขณะ",
+      "body_en": "No contact chattering during drops up to 50%",
+      "body_th": "หน้าสัมผัสไม่สั่นเมื่อแรงดันตกไม่เกิน 50%",
+      "note_en": "Momentary drop, relative to rated voltage",
+      "note_th": "แรงดันตกชั่วขณะ เทียบกับแรงดันพิกัด",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "Safety-oriented insulation",
+      "title_th": "ฉนวนเน้นความปลอดภัย",
+      "body_en": "3 mm contact gap and 4,000 VAC dielectric strength",
+      "body_th": "ระยะห่างหน้าสัมผัส 3 mm และทนแรงดัน 4,000 VAC",
+      "note_en": "Dielectric strength between coil and contacts, 1 min",
+      "note_th": "ความทนแรงดันระหว่างคอยล์กับหน้าสัมผัส 1 นาที",
+      "image": ""
+    },
+    {
+      "icon": "wave-sine",
+      "title_en": "Wide-range AC coil",
+      "title_th": "คอยล์ AC ช่วงกว้าง",
+      "body_en": "Covers 100–120 or 200–240 VAC at 50/60 Hz",
+      "body_th": "ใช้ได้กับ 100–120 หรือ 200–240 VAC ที่ 50/60 Hz",
+      "note_en": "DC coils from 6 to 100 VDC, depending on model",
+      "note_th": "มีคอยล์ DC 6 ถึง 100 VDC ขึ้นอยู่กับรุ่น",
+      "image": ""
+    },
+    {
+      "icon": "plug",
+      "title_en": "Three terminal types",
+      "title_th": "ขั้วต่อ 3 แบบ",
+      "body_en": "Quick-connect #250, screw or PCB terminals",
+      "body_th": "ขั้ว quick-connect #250, ขั้วสกรู หรือขา PCB",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "hand-click",
+      "title_en": "Test button models",
+      "title_th": "รุ่นมีปุ่มทดสอบ",
+      "body_en": "For relay circuit tests such as circuit continuity",
+      "body_th": "ใช้ทดสอบวงจรรีเลย์ เช่น ความต่อเนื่องของวงจร",
+      "note_en": "Models ending in J; not for switching the load",
+      "note_th": "รุ่นที่ลงท้ายด้วย J ห้ามใช้สวิตช์โหลด",
+      "image": ""
+    },
+    {
+      "icon": "flame",
+      "title_en": "Flame-resistant materials",
+      "title_th": "วัสดุทนไฟ",
+      "body_en": "UL94 V-0 qualifying material for all insulation",
+      "body_th": "ฉนวนทุกส่วนใช้วัสดุตามเกณฑ์ UL94 V-0",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "certificate",
+      "title_en": "Global approvals",
+      "title_th": "มาตรฐานสากล",
+      "body_en": "UL, CSA and TÜV certified",
+      "body_th": "ผ่านการรับรอง UL, CSA และ TÜV",
+      "note_en": "Approval ratings differ from catalog ratings",
+      "note_th": "ค่าพิกัดตามมาตรฐานต่างจากค่าในแคตตาล็อก",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Contacts",
+      "title_th": "หน้าสัมผัส",
+      "rows": [
+        {
+          "label_en": "Contact form",
+          "label_th": "รูปแบบหน้าสัมผัส",
+          "value": "SPST-NO (1-pole), DPST-NO (2-pole), double break"
+        },
+        {
+          "label_en": "Rated load, resistive",
+          "label_th": "โหลดพิกัด แบบความต้านทาน",
+          "value": "At 220 VAC: 1-pole 30 A, 2-pole 25 A; PCB terminals 20 A"
+        },
+        {
+          "label_en": "Rated load, inductive (cos φ = 0.4)",
+          "label_th": "โหลดพิกัด แบบเหนี่ยวนำ (cos φ = 0.4)",
+          "value": "At 220 VAC: 25 A; PCB terminals 20 A"
+        },
+        {
+          "label_en": "Max. switching voltage",
+          "label_th": "แรงดันสวิตช์สูงสุด",
+          "value": "250 VAC"
+        },
+        {
+          "label_en": "Contact material",
+          "label_th": "วัสดุหน้าสัมผัส",
+          "value": "Ag alloy"
+        }
+      ]
+    },
+    {
+      "title_en": "Coil",
+      "title_th": "คอยล์",
+      "rows": [
+        {
+          "label_en": "Coil voltage",
+          "label_th": "แรงดันคอยล์",
+          "value": "12, 24, 50, 100/120, 200/240 VAC; 6, 12, 24, 48, 100 VDC (depending on model)"
+        },
+        {
+          "label_en": "Power consumption",
+          "label_th": "กำลังไฟคอยล์",
+          "value": "AC approx. 1.7 to 2.5 VA; DC approx. 1.9 W"
+        }
+      ]
+    },
+    {
+      "title_en": "Insulation and environment",
+      "title_th": "ฉนวนและสภาพแวดล้อม",
+      "rows": [
+        {
+          "label_en": "Dielectric strength",
+          "label_th": "ความทนแรงดัน",
+          "value": "4,000 VAC min. for 1 min between coil and contacts"
+        },
+        {
+          "label_en": "Electrical durability",
+          "label_th": "อายุทางไฟฟ้า",
+          "value": "100,000 operations min. at rated load"
+        },
+        {
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิใช้งาน",
+          "value": "−25 to 60°C"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Air-conditioner compressors and heater switching\nPower tools and motors\nWater heaters\nDryers\nCopiers, facsimiles and office equipment\nLighting control\nPackers and food processing equipment\nMagnetron control in microwaves\nUninterruptible power supplies (UPS)",
+  "applications_th": "คอมเพรสเซอร์เครื่องปรับอากาศและการสวิตช์ฮีตเตอร์\nเครื่องมือไฟฟ้าและมอเตอร์\nเครื่องทำน้ำร้อน\nเครื่องอบแห้ง\nเครื่องถ่ายเอกสาร แฟกซ์ และอุปกรณ์สำนักงาน\nควบคุมแสงสว่าง\nเครื่องบรรจุและอุปกรณ์แปรรูปอาหาร\nควบคุมแมกนีตรอนในไมโครเวฟ\nเครื่องสำรองไฟ (UPS)",
+  "application_items": [
+    {
+      "title_en": "Air-conditioner compressors and heater switching",
+      "title_th": "คอมเพรสเซอร์เครื่องปรับอากาศและการสวิตช์ฮีตเตอร์",
+      "image": ""
+    },
+    {
+      "title_en": "Power tools and motors",
+      "title_th": "เครื่องมือไฟฟ้าและมอเตอร์",
+      "image": ""
+    },
+    {
+      "title_en": "Water heaters",
+      "title_th": "เครื่องทำน้ำร้อน",
+      "image": ""
+    },
+    {
+      "title_en": "Dryers",
+      "title_th": "เครื่องอบแห้ง",
+      "image": ""
+    },
+    {
+      "title_en": "Copiers, facsimiles and office equipment",
+      "title_th": "เครื่องถ่ายเอกสาร แฟกซ์ และอุปกรณ์สำนักงาน",
+      "image": ""
+    },
+    {
+      "title_en": "Lighting control",
+      "title_th": "ควบคุมแสงสว่าง",
+      "image": ""
+    },
+    {
+      "title_en": "Packers and food processing equipment",
+      "title_th": "เครื่องบรรจุและอุปกรณ์แปรรูปอาหาร",
+      "image": ""
+    },
+    {
+      "title_en": "Magnetron control in microwaves",
+      "title_th": "ควบคุมแมกนีตรอนในไมโครเวฟ",
+      "image": ""
+    },
+    {
+      "title_en": "Uninterruptible power supplies (UPS)",
+      "title_th": "เครื่องสำรองไฟ (UPS)",
+      "image": ""
+    }
+  ],
+  "catalog_url": "https://assets.omron.com/m/174e816c78be0fba/original/G7L-Datasheet.pdf",
+  "model_prefixes": "G7L-",
+  "sources": [
+    {
+      "label": "G7L Power Relay datasheet (Cat. No. J055-E1-16), p.1-12",
+      "url": "https://assets.omron.com/m/174e816c78be0fba/original/G7L-Datasheet.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Contact type / material",
+        "label_th": "ชนิด / วัสดุหน้าสัมผัส",
+        "value": "Double break / Ag alloy"
+      },
+      {
+        "label_en": "Contact gap",
+        "label_th": "ระยะห่างหน้าสัมผัส",
+        "value": "3 mm"
+      },
+      {
+        "label_en": "Max. switching voltage",
+        "label_th": "แรงดันสวิตช์สูงสุด",
+        "value": "250 VAC"
+      },
+      {
+        "label_en": "Min. load, P level (reference)",
+        "label_th": "โหลดต่ำสุด P level (ค่าอ้างอิง)",
+        "value": "100 mA at 5 VDC (not for micro loads such as signals)"
+      },
+      {
+        "label_en": "Contact resistance",
+        "label_th": "ความต้านทานหน้าสัมผัส",
+        "value": "50 mΩ max."
+      },
+      {
+        "label_en": "Coil power consumption",
+        "label_th": "กำลังไฟคอยล์",
+        "value": "AC: approx. 1.7 to 2.5 VA; DC: approx. 1.9 W"
+      },
+      {
+        "label_en": "Must operate / release voltage",
+        "label_th": "แรงดันทำงาน / ปล่อย",
+        "value": "75% max. / 15% min. of rated; 100 to 120 VAC: 75 V max. / 18 V min.; 200 to 240 VAC: 150 V max. / 36 V min."
+      },
+      {
+        "label_en": "Max. permissible coil voltage",
+        "label_th": "แรงดันคอยล์สูงสุดที่ยอมรับได้",
+        "value": "110% of rated; 100 to 120 VAC: 132 V; 200 to 240 VAC: 264 V (at 23°C)"
+      },
+      {
+        "label_en": "Operate time",
+        "label_th": "เวลาทำงาน",
+        "value": "30 ms max."
+      },
+      {
+        "label_en": "Release time",
+        "label_th": "เวลาปล่อย",
+        "value": "30 ms max."
+      },
+      {
+        "label_en": "Dielectric strength, coil–contacts",
+        "label_th": "ความทนแรงดัน คอยล์–หน้าสัมผัส",
+        "value": "4,000 VAC min., 50/60 Hz for 1 min"
+      },
+      {
+        "label_en": "Dielectric strength, other",
+        "label_th": "ความทนแรงดัน อื่นๆ",
+        "value": "2,000 VAC, 50/60 Hz for 1 min between contacts of same polarity and of different polarity (2-pole)"
+      },
+      {
+        "label_en": "Impulse withstand voltage",
+        "label_th": "ทนแรงดันอิมพัลส์",
+        "value": "10,000 V between coil and contacts (1.2 × 50 µs)"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "1,000 MΩ min. at 500 VDC"
+      },
+      {
+        "label_en": "Max. operating frequency",
+        "label_th": "ความถี่ทำงานสูงสุด",
+        "value": "1,800 operations/h (mechanical and at rated load)"
+      },
+      {
+        "label_en": "Mechanical durability",
+        "label_th": "อายุทางกล",
+        "value": "1,000,000 operations min. at 1,800 operations/h"
+      },
+      {
+        "label_en": "Electrical durability",
+        "label_th": "อายุทางไฟฟ้า",
+        "value": "100,000 operations min. at rated load, 1,800 operations/h"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "10–55–10 Hz, 0.75 mm single amplitude (destruction and malfunction)"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "Destruction 1,000 m/s²; malfunction 100 m/s²"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "−25 to 60°C (no icing or condensation)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นใช้งาน",
+        "value": "5% to 85%"
+      },
+      {
+        "label_en": "Enclosure",
+        "label_th": "การปิดผนึก",
+        "value": "Not airtight; do not wash the entire relay"
+      },
+      {
+        "label_en": "Approvals",
+        "label_th": "มาตรฐานที่ผ่านการรับรอง",
+        "value": "UL (File No. E41643), CSA (File No. LR31928), EN/IEC TÜV (Certificate No. R50059083)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "contact_form",
+        "label_en": "Contact form",
+        "label_th": "รูปแบบหน้าสัมผัส",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "terminal",
+        "label_en": "Terminals",
+        "label_th": "ขั้วต่อ",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "mounting",
+        "label_en": "Mounting",
+        "label_th": "การติดตั้ง",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "test_button",
+        "label_en": "Test button",
+        "label_th": "ปุ่มทดสอบ",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "coil_ac",
+        "label_en": "Coil voltage, AC",
+        "label_th": "แรงดันคอยล์ AC",
+        "unit": "VAC",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "coil_dc",
+        "label_en": "Coil voltage, DC",
+        "label_th": "แรงดันคอยล์ DC",
+        "unit": "VDC",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "mount_acc",
+        "label_en": "Mounting accessories",
+        "label_th": "อุปกรณ์ติดตั้งที่ใช้ได้",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "load_res",
+        "label_en": "Resistive load, 220 VAC",
+        "label_th": "โหลดความต้านทาน 220 VAC",
+        "unit": "A",
+        "tab": "Ratings",
+        "short_label_en": "Resistive, 220 VAC (A)",
+        "short_label_th": "โหลด R 220 VAC (A)",
+        "align": "right"
+      },
+      {
+        "key": "load_ind",
+        "label_en": "Inductive load, 220 VAC, cos φ = 0.4",
+        "label_th": "โหลดเหนี่ยวนำ 220 VAC, cos φ = 0.4",
+        "unit": "A",
+        "tab": "Ratings",
+        "short_label_en": "220 VAC, cos φ = 0.4 (A)",
+        "short_label_th": "220 VAC, cos φ = 0.4 (A)",
+        "align": "right"
+      },
+      {
+        "key": "carry",
+        "label_en": "Rated carry current",
+        "label_th": "กระแสพิกัด",
+        "unit": "A",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "max_i",
+        "label_en": "Max. switching current",
+        "label_th": "กระแสสวิตช์สูงสุด",
+        "unit": "A",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "limit",
+        "label_en": "Wiring current limit",
+        "label_th": "ข้อจำกัดกระแสที่ขั้ว",
+        "unit": "",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight, approx.",
+        "label_th": "น้ำหนักโดยประมาณ",
+        "unit": "g",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "G7L-1A-T",
+        "specs": {
+          "contact_form": "SPST-NO",
+          "terminal": "Quick-connect #250",
+          "mounting": "E-bracket",
+          "test_button": "No",
+          "coil_ac": "12, 24, 100/120, 200/240",
+          "coil_dc": "6, 12, 24, 48, 100",
+          "mount_acc": "E-bracket, adapter, socket",
+          "load_res": "30",
+          "load_ind": "25",
+          "carry": "30",
+          "max_i": "30",
+          "limit": "25 A with receptacle terminals",
+          "weight": "90"
+        }
+      },
+      {
+        "model_code": "G7L-2A-T",
+        "specs": {
+          "contact_form": "DPST-NO",
+          "terminal": "Quick-connect #250",
+          "mounting": "E-bracket",
+          "test_button": "No",
+          "coil_ac": "12, 24, 50, 100/120, 200/240",
+          "coil_dc": "6, 12, 24, 48, 100",
+          "mount_acc": "E-bracket, adapter, socket",
+          "load_res": "25",
+          "load_ind": "25",
+          "carry": "25",
+          "max_i": "25",
+          "limit": "25 A with receptacle terminals",
+          "weight": "90"
+        }
+      },
+      {
+        "model_code": "G7L-1A-TJ",
+        "specs": {
+          "contact_form": "SPST-NO",
+          "terminal": "Quick-connect #250",
+          "mounting": "E-bracket",
+          "test_button": "Yes",
+          "coil_ac": "24, 100/120, 200/240",
+          "coil_dc": "12, 24, 48, 100",
+          "mount_acc": "E-bracket, adapter, socket",
+          "load_res": "30",
+          "load_ind": "25",
+          "carry": "30",
+          "max_i": "30",
+          "limit": "25 A with receptacle terminals",
+          "weight": "90"
+        }
+      },
+      {
+        "model_code": "G7L-2A-TJ",
+        "specs": {
+          "contact_form": "DPST-NO",
+          "terminal": "Quick-connect #250",
+          "mounting": "E-bracket",
+          "test_button": "Yes",
+          "coil_ac": "24, 100/120, 200/240",
+          "coil_dc": "6, 12, 24, 48, 100",
+          "mount_acc": "E-bracket, adapter, socket",
+          "load_res": "25",
+          "load_ind": "25",
+          "carry": "25",
+          "max_i": "25",
+          "limit": "25 A with receptacle terminals",
+          "weight": "90"
+        }
+      },
+      {
+        "model_code": "G7L-1A-TUB",
+        "specs": {
+          "contact_form": "SPST-NO",
+          "terminal": "Quick-connect #250",
+          "mounting": "Upper bracket",
+          "test_button": "No",
+          "coil_ac": "12, 24, 100/120, 200/240",
+          "coil_dc": "6, 12, 24, 48, 100",
+          "mount_acc": "–",
+          "load_res": "30",
+          "load_ind": "25",
+          "carry": "30",
+          "max_i": "30",
+          "limit": "25 A with receptacle terminals",
+          "weight": "90"
+        }
+      },
+      {
+        "model_code": "G7L-2A-TUB",
+        "specs": {
+          "contact_form": "DPST-NO",
+          "terminal": "Quick-connect #250",
+          "mounting": "Upper bracket",
+          "test_button": "No",
+          "coil_ac": "12, 24, 50, 100/120, 200/240",
+          "coil_dc": "6, 12, 24, 48, 100",
+          "mount_acc": "–",
+          "load_res": "25",
+          "load_ind": "25",
+          "carry": "25",
+          "max_i": "25",
+          "limit": "25 A with receptacle terminals",
+          "weight": "90"
+        }
+      },
+      {
+        "model_code": "G7L-1A-TUBJ",
+        "specs": {
+          "contact_form": "SPST-NO",
+          "terminal": "Quick-connect #250",
+          "mounting": "Upper bracket",
+          "test_button": "Yes",
+          "coil_ac": "24, 100/120, 200/240",
+          "coil_dc": "6, 12, 24, 48, 100",
+          "mount_acc": "–",
+          "load_res": "30",
+          "load_ind": "25",
+          "carry": "30",
+          "max_i": "30",
+          "limit": "25 A with receptacle terminals",
+          "weight": "90"
+        }
+      },
+      {
+        "model_code": "G7L-2A-TUBJ",
+        "specs": {
+          "contact_form": "DPST-NO",
+          "terminal": "Quick-connect #250",
+          "mounting": "Upper bracket",
+          "test_button": "Yes",
+          "coil_ac": "12, 24, 50, 100/120, 200/240",
+          "coil_dc": "6, 12, 24, 48, 100",
+          "mount_acc": "–",
+          "load_res": "25",
+          "load_ind": "25",
+          "carry": "25",
+          "max_i": "25",
+          "limit": "25 A with receptacle terminals",
+          "weight": "90"
+        }
+      },
+      {
+        "model_code": "G7L-1A-B",
+        "specs": {
+          "contact_form": "SPST-NO",
+          "terminal": "Screw",
+          "mounting": "E-bracket",
+          "test_button": "No",
+          "coil_ac": "12, 24, 100/120, 200/240",
+          "coil_dc": "6, 12, 24, 48, 100",
+          "mount_acc": "E-bracket, adapter",
+          "load_res": "30",
+          "load_ind": "25",
+          "carry": "30",
+          "max_i": "30",
+          "limit": "20 A or less (JET standard)",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "G7L-2A-B",
+        "specs": {
+          "contact_form": "DPST-NO",
+          "terminal": "Screw",
+          "mounting": "E-bracket",
+          "test_button": "No",
+          "coil_ac": "12, 24, 100/120, 200/240",
+          "coil_dc": "12, 24, 48, 100",
+          "mount_acc": "E-bracket, adapter",
+          "load_res": "25",
+          "load_ind": "25",
+          "carry": "25",
+          "max_i": "25",
+          "limit": "20 A or less (JET standard)",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "G7L-1A-BJ",
+        "specs": {
+          "contact_form": "SPST-NO",
+          "terminal": "Screw",
+          "mounting": "E-bracket",
+          "test_button": "Yes",
+          "coil_ac": "12, 24, 100/120, 200/240",
+          "coil_dc": "12, 24",
+          "mount_acc": "E-bracket, adapter",
+          "load_res": "30",
+          "load_ind": "25",
+          "carry": "30",
+          "max_i": "30",
+          "limit": "20 A or less (JET standard)",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "G7L-2A-BJ",
+        "specs": {
+          "contact_form": "DPST-NO",
+          "terminal": "Screw",
+          "mounting": "E-bracket",
+          "test_button": "Yes",
+          "coil_ac": "24, 100/120, 200/240",
+          "coil_dc": "12, 24, 48, 100",
+          "mount_acc": "E-bracket, adapter",
+          "load_res": "25",
+          "load_ind": "25",
+          "carry": "25",
+          "max_i": "25",
+          "limit": "20 A or less (JET standard)",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "G7L-1A-BUB",
+        "specs": {
+          "contact_form": "SPST-NO",
+          "terminal": "Screw",
+          "mounting": "Upper bracket",
+          "test_button": "No",
+          "coil_ac": "24, 100/120, 200/240",
+          "coil_dc": "6, 12, 24, 48, 100",
+          "mount_acc": "–",
+          "load_res": "30",
+          "load_ind": "25",
+          "carry": "30",
+          "max_i": "30",
+          "limit": "20 A or less (JET standard)",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "G7L-2A-BUB",
+        "specs": {
+          "contact_form": "DPST-NO",
+          "terminal": "Screw",
+          "mounting": "Upper bracket",
+          "test_button": "No",
+          "coil_ac": "12, 24, 50, 100/120, 200/240",
+          "coil_dc": "6, 12, 24, 48, 100",
+          "mount_acc": "–",
+          "load_res": "25",
+          "load_ind": "25",
+          "carry": "25",
+          "max_i": "25",
+          "limit": "20 A or less (JET standard)",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "G7L-1A-BUBJ",
+        "specs": {
+          "contact_form": "SPST-NO",
+          "terminal": "Screw",
+          "mounting": "Upper bracket",
+          "test_button": "Yes",
+          "coil_ac": "24, 100/120, 200/240",
+          "coil_dc": "6, 12, 24, 48",
+          "mount_acc": "–",
+          "load_res": "30",
+          "load_ind": "25",
+          "carry": "30",
+          "max_i": "30",
+          "limit": "20 A or less (JET standard)",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "G7L-2A-BUBJ",
+        "specs": {
+          "contact_form": "DPST-NO",
+          "terminal": "Screw",
+          "mounting": "Upper bracket",
+          "test_button": "Yes",
+          "coil_ac": "24, 100/120, 200/240",
+          "coil_dc": "6, 12, 24, 48, 100",
+          "mount_acc": "–",
+          "load_res": "25",
+          "load_ind": "25",
+          "carry": "25",
+          "max_i": "25",
+          "limit": "20 A or less (JET standard)",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "G7L-1A-P",
+        "specs": {
+          "contact_form": "SPST-NO",
+          "terminal": "PCB",
+          "mounting": "PCB",
+          "test_button": "No",
+          "coil_ac": "100/120, 200/240",
+          "coil_dc": "12, 24, 48, 100",
+          "mount_acc": "–",
+          "load_res": "20",
+          "load_ind": "20",
+          "carry": "20",
+          "max_i": "20",
+          "limit": "–",
+          "weight": "100"
+        }
+      },
+      {
+        "model_code": "G7L-2A-P",
+        "specs": {
+          "contact_form": "DPST-NO",
+          "terminal": "PCB",
+          "mounting": "PCB",
+          "test_button": "No",
+          "coil_ac": "24, 100/120, 200/240",
+          "coil_dc": "6, 12, 24, 48, 100",
+          "mount_acc": "–",
+          "load_res": "20",
+          "load_ind": "20",
+          "carry": "20",
+          "max_i": "20",
+          "limit": "–",
+          "weight": "100"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "R99-07",
+        "category_en": "E-bracket",
+        "category_th": "E-bracket",
+        "description_en": "For E-bracket mounting models, quick-connect and screw terminals",
+        "description_th": "สำหรับรุ่นติดตั้งด้วย E-bracket ทั้งขั้ว quick-connect และขั้วสกรู"
+      },
+      {
+        "model_code": "P7LF-D",
+        "category_en": "Adapter",
+        "category_th": "อะแดปเตอร์",
+        "description_en": "DIN track or screw mounting, for E-bracket mounting models",
+        "description_th": "ติดราง DIN หรือขันสกรู สำหรับรุ่นติดตั้งด้วย E-bracket"
+      },
+      {
+        "model_code": "P7LF-06",
+        "category_en": "Front-connecting socket",
+        "category_th": "ซ็อกเก็ตต่อสายด้านหน้า",
+        "description_en": "DIN track or screw mounting, for quick-connect E-bracket mounting models",
+        "description_th": "ติดราง DIN หรือขันสกรู สำหรับรุ่นขั้ว quick-connect ที่ติดตั้งด้วย E-bracket"
+      },
+      {
+        "model_code": "P7LF-C",
+        "category_en": "Cover",
+        "category_th": "ฝาครอบ",
+        "description_en": "Protects against electric shock, for screw terminal models",
+        "description_th": "ป้องกันไฟฟ้าช็อต สำหรับรุ่นขั้วสกรู"
+      },
+      {
+        "model_code": "PFP-100N",
+        "category_en": "DIN track",
+        "category_th": "ราง DIN",
+        "description_en": "For adapter and front-connecting socket",
+        "description_th": "สำหรับอะแดปเตอร์และซ็อกเก็ตต่อสายด้านหน้า"
+      },
+      {
+        "model_code": "PFP-50N",
+        "category_en": "DIN track",
+        "category_th": "ราง DIN",
+        "description_en": "For adapter and front-connecting socket",
+        "description_th": "สำหรับอะแดปเตอร์และซ็อกเก็ตต่อสายด้านหน้า"
+      },
+      {
+        "model_code": "PFP-100N2",
+        "category_en": "DIN track",
+        "category_th": "ราง DIN",
+        "description_en": "For adapter and front-connecting socket",
+        "description_th": "สำหรับอะแดปเตอร์และซ็อกเก็ตต่อสายด้านหน้า"
+      },
+      {
+        "model_code": "PFP-M",
+        "category_en": "End plate",
+        "category_th": "End plate",
+        "description_en": "Holds adapter or socket on DIN track",
+        "description_th": "ยึดอะแดปเตอร์หรือซ็อกเก็ตบนราง DIN"
+      },
+      {
+        "model_code": "PFP-S",
+        "category_en": "Spacer",
+        "category_th": "Spacer",
+        "description_en": "Spacer for DIN-track mounting",
+        "description_th": "ตัวเว้นระยะสำหรับติดตั้งบนราง DIN"
+      }
+    ]
+  },
+  "_report": {
+    "status": "complete",
+    "comparison_sources": [
+      {
+        "label": "G7L Power Relay datasheet (Cat. No. J055-E1-16), p.1 (features, model configuration, mounting accessories), p.2 (ordering, coil voltages, accessories), p.3 (ratings, characteristics), p.11 (approved standards), p.12 (precautions)",
+        "url": "https://assets.omron.com/m/174e816c78be0fba/original/G7L-Datasheet.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / highlights",
+        "text": "Whole text",
+        "why": "Summarized from J055-E1-16 p.1-3, 11-12."
+      },
+      {
+        "field": "applications / application_items",
+        "text": "9 items",
+        "why": "Shortened from 'Application Examples' p.1."
+      },
+      {
+        "field": "comparison.models test_button",
+        "text": "No",
+        "why": "Models without suffix J have no test button (p.1 legend)."
+      },
+      {
+        "field": "comparison.models mount_acc",
+        "text": "– on upper bracket and PCB models",
+        "why": "List of E-bracket Mounting Models p.1 and accessory table p.2 cover only E-bracket models. Cover for screw models (incl. upper bracket) is described in accessories only."
+      },
+      {
+        "field": "comparison.common Coil power",
+        "text": "VA for AC, W for DC",
+        "why": "Table header p.3 is 'Power consumption (VA-W)'."
+      },
+      {
+        "field": "comparison.common Enclosure",
+        "text": "Not airtight",
+        "why": "From precaution p.12 (no airtight construction); datasheet gives no enclosure rating and no sealed variant."
+      },
+      {
+        "field": "spec_groups",
+        "text": "Whole section",
+        "why": "Summary of the comparison data."
+      }
+    ],
+    "review": [
+      {
+        "field": "model_prefixes",
+        "text": "G7L-",
+        "why": "Also catches G7L-2A-X (G7L-X, DC power relay) and G7L-PV type codes, which are separate Omron series; check linked products and exclude them.",
+        "source": "J055-E1-16 p.1 (legend covers -T/-B/-P only)"
+      },
+      {
+        "field": "comparison.models load_res / load_ind",
+        "text": "2-pole T/B: 25 A resistive and 25 A inductive; PCB 1-pole and 2-pole: 20 A for both",
+        "why": "One value is printed centered across the resistive and inductive columns (merged cell), read as applying to both. Pages could not be rendered as images; check against PDF.",
+        "source": "J055-E1-16 p.3 Contacts"
+      },
+      {
+        "field": "comparison.models limit (screw terminals)",
+        "text": "Rated load 30 A / 25 A vs contact current 20 A or less under JET standard (M4 screw)",
+        "why": "Datasheet gives both values; rated load kept in load columns, JET limit in its own column.",
+        "source": "J055-E1-16 p.3 Contacts and Note"
+      },
+      {
+        "field": "comparison.models limit (quick-connect)",
+        "text": "1-pole rated 30 A vs 25 A when using receptacle terminals",
+        "why": "Datasheet gives both values; limit shown in its own column.",
+        "source": "J055-E1-16 p.3 Contacts, p.12 Note"
+      },
+      {
+        "field": "approvals",
+        "text": "Catalog rated load 30 A (1-pole T), 20 A (PCB) at 220 VAC vs TÜV 25 A at 277 VAC for 1-pole T and for PCB; UL/CSA 30 A at 277 VAC includes G7L-2A-P",
+        "why": "Approval ratings differ from catalog ratings; only catalog ratings used on the page.",
+        "source": "J055-E1-16 p.3 Contacts, p.11 Approved Standards"
+      },
+      {
+        "field": "comparison.models coil voltages",
+        "text": "Approvals list 110, 200, 220 VDC coils; ordering table lists 6, 12, 24, 48, 100 VDC",
+        "why": "Ordering table used.",
+        "source": "J055-E1-16 p.2 Ordering Information, p.11 Approved Standards"
+      },
+      {
+        "field": "comparison.models coil voltages (product marking)",
+        "text": "Order example is G7L-1A-T AC12, but the note says case and packing are marked '@@ VDC'",
+        "why": "Note as printed looks valid for DC coils only; not used on the page.",
+        "source": "J055-E1-16 p.2 Note 1"
+      },
+      {
+        "field": "comparison.common Dielectric strength, other",
+        "text": "2,000 VAC between contacts of different polarity (2-pole)",
+        "why": "Only one 2,000 VAC value is printed for the same-polarity and different-polarity rows; read as a merged cell. Check against PDF.",
+        "source": "J055-E1-16 p.3 Characteristics"
+      },
+      {
+        "field": "comparison (dimensions)",
+        "text": "Not included",
+        "why": "Outline drawings give max. sizes without a clear width/height/depth assignment in the extracted text.",
+        "source": "J055-E1-16 p.5-10 Dimensions"
+      }
+    ],
+    "needs_manual_download": [],
+    "discontinued": "Datasheet does not mark any model as discontinued."
+  }
+}

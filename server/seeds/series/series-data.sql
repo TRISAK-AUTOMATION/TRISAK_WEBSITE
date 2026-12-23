@@ -1,4 +1,4 @@
--- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102 exported 2026-12-23T07:34:13.342Z
+-- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104 exported 2026-12-23T08:36:34.393Z
 
 BEGIN;
 
@@ -662,6 +662,40 @@ Power supplies', 'อุปกรณ์ FA
 แหล่งจ่ายไฟ', 'https://files.omron.eu/downloads/latest/datasheet/en/k013_g2r_pcb_power_relay_datasheet_en.pdf', false, NULL, 'G2R-', '[{"url":"https://files.omron.eu/downloads/latest/datasheet/en/k013_g2r_pcb_power_relay_datasheet_en.pdf","label":"G2R PCB Power Relay datasheet (Cat. No. K013-E1-24), p.1-14"},{"url":"https://files.omron.eu/downloads/latest/datasheet/en/j226_g2r-_-s_(s)_general-purpose_relay_datasheet_en.pdf","label":"G2R-□-S (S) General-purpose Relay datasheet (Cat. No. J226-E1-14), p.1-12"}]'::jsonb, '[{"image":"","title_en":"FA equipment","title_th":"อุปกรณ์ FA"},{"image":"","title_en":"BA equipment","title_th":"อุปกรณ์ BA (ระบบอาคาร)"},{"image":"","title_en":"Industrial equipment","title_th":"อุปกรณ์อุตสาหกรรม"},{"image":"","title_en":"Power supplies","title_th":"แหล่งจ่ายไฟ"}]'::jsonb)
 ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
 
+INSERT INTO series (id, brand_id, category_id, name, slug, tagline, description, image_url, is_new, sort_order, is_active, updated_at, tagline_th, description_th, key_specs, highlights, spec_groups, applications_en, applications_th, catalog_url, is_legacy, replaced_by_id, model_prefixes, sources, application_items)
+VALUES (103, 1, 941, 'G7L Series', 'g7l-series', 'High-capacity power relay, 1-pole 30 A or 2-pole 25 A, with quick-connect, screw or PCB terminals.', 'G7L is Omron''s high-capacity, high-dielectric-strength power relay for motor, transformer, solenoid, lamp and heater loads. Quick-connect and screw terminal models switch 30 A (1-pole, SPST-NO) or 25 A (2-pole, DPST-NO) at 220 VAC resistive; PCB terminal models switch 20 A. The 3 mm contact gap and 4,000 VAC dielectric strength between coil and contacts support safety-oriented design. The contacts do not chatter during momentary voltage drops of up to 50% of rated voltage, and one AC coil covers 100 to 120 VAC or 200 to 240 VAC at 50 or 60 Hz. Models mount by E-bracket, upper bracket or PCB, and bracket models are also available with a test button.', NULL, false, 0, true, '2026-12-23T08:36:33.723Z', 'รีเลย์กำลังงานกระแสสูง 1 ขั้ว 30 A หรือ 2 ขั้ว 25 A มีขั้ว quick-connect, ขั้วสกรู และขา PCB', 'G7L คือรีเลย์กำลังงานกระแสสูงของ Omron ที่มีความทนแรงดันสูง สำหรับโหลดมอเตอร์ หม้อแปลง โซลินอยด์ หลอดไฟ และฮีตเตอร์ รุ่นขั้ว quick-connect และขั้วสกรูสวิตช์ได้ 30 A (1 ขั้ว, SPST-NO) หรือ 25 A (2 ขั้ว, DPST-NO) ที่ 220 VAC โหลดความต้านทาน ส่วนรุ่นขา PCB สวิตช์ได้ 20 A ระยะห่างหน้าสัมผัส 3 mm และความทนแรงดันระหว่างคอยล์กับหน้าสัมผัส 4,000 VAC ช่วยเรื่องการออกแบบด้านความปลอดภัย หน้าสัมผัสไม่สั่นเมื่อแรงดันตกชั่วขณะไม่เกิน 50% ของแรงดันพิกัด และคอยล์ AC ตัวเดียวใช้ได้ทั้งช่วง 100 ถึง 120 VAC หรือ 200 ถึง 240 VAC ที่ 50 หรือ 60 Hz ติดตั้งด้วย E-bracket, upper bracket หรือบนแผ่น PCB และรุ่นที่ใช้ bracket มีแบบมีปุ่มทดสอบให้เลือก', '[{"value":"30 A","note_en":"1-pole, 220 VAC resistive; 2-pole 25 A","note_th":"1 ขั้ว 220 VAC โหลด R; 2 ขั้ว 25 A","label_en":"Max. rated load","label_th":"โหลดพิกัดสูงสุด"},{"value":"4,000 VAC","note_en":"Between coil and contacts, 1 min","note_th":"ระหว่างคอยล์กับหน้าสัมผัส 1 นาที","label_en":"Dielectric strength","label_th":"ความทนแรงดัน"},{"value":"10,000 V","note_en":"Between coil and contacts","note_th":"ระหว่างคอยล์กับหน้าสัมผัส","label_en":"Impulse withstand voltage","label_th":"ทนแรงดันอิมพัลส์"},{"value":"3 mm","note_en":"","note_th":"","label_en":"Contact gap","label_th":"ระยะห่างหน้าสัมผัส"}]'::jsonb, '[{"icon":"bolt","image":"","body_en":"1-pole 30 A, 2-pole 25 A, PCB models 20 A","body_th":"1 ขั้ว 30 A, 2 ขั้ว 25 A, รุ่น PCB 20 A","note_en":"Resistive load at 220 VAC","note_th":"โหลดความต้านทานที่ 220 VAC","title_en":"High switching capacity","title_th":"สวิตช์กระแสสูง"},{"icon":"activity","image":"","body_en":"No contact chattering during drops up to 50%","body_th":"หน้าสัมผัสไม่สั่นเมื่อแรงดันตกไม่เกิน 50%","note_en":"Momentary drop, relative to rated voltage","note_th":"แรงดันตกชั่วขณะ เทียบกับแรงดันพิกัด","title_en":"Voltage drop tolerance","title_th":"ทนแรงดันตกชั่วขณะ"},{"icon":"shield-check","image":"","body_en":"3 mm contact gap and 4,000 VAC dielectric strength","body_th":"ระยะห่างหน้าสัมผัส 3 mm และทนแรงดัน 4,000 VAC","note_en":"Dielectric strength between coil and contacts, 1 min","note_th":"ความทนแรงดันระหว่างคอยล์กับหน้าสัมผัส 1 นาที","title_en":"Safety-oriented insulation","title_th":"ฉนวนเน้นความปลอดภัย"},{"icon":"wave-sine","image":"","body_en":"Covers 100–120 or 200–240 VAC at 50/60 Hz","body_th":"ใช้ได้กับ 100–120 หรือ 200–240 VAC ที่ 50/60 Hz","note_en":"DC coils from 6 to 100 VDC, depending on model","note_th":"มีคอยล์ DC 6 ถึง 100 VDC ขึ้นอยู่กับรุ่น","title_en":"Wide-range AC coil","title_th":"คอยล์ AC ช่วงกว้าง"},{"icon":"plug","image":"","body_en":"Quick-connect #250, screw or PCB terminals","body_th":"ขั้ว quick-connect #250, ขั้วสกรู หรือขา PCB","note_en":"","note_th":"","title_en":"Three terminal types","title_th":"ขั้วต่อ 3 แบบ"},{"icon":"hand-click","image":"","body_en":"For relay circuit tests such as circuit continuity","body_th":"ใช้ทดสอบวงจรรีเลย์ เช่น ความต่อเนื่องของวงจร","note_en":"Models ending in J; not for switching the load","note_th":"รุ่นที่ลงท้ายด้วย J ห้ามใช้สวิตช์โหลด","title_en":"Test button models","title_th":"รุ่นมีปุ่มทดสอบ"},{"icon":"flame","image":"","body_en":"UL94 V-0 qualifying material for all insulation","body_th":"ฉนวนทุกส่วนใช้วัสดุตามเกณฑ์ UL94 V-0","note_en":"","note_th":"","title_en":"Flame-resistant materials","title_th":"วัสดุทนไฟ"},{"icon":"certificate","image":"","body_en":"UL, CSA and TÜV certified","body_th":"ผ่านการรับรอง UL, CSA และ TÜV","note_en":"Approval ratings differ from catalog ratings","note_th":"ค่าพิกัดตามมาตรฐานต่างจากค่าในแคตตาล็อก","title_en":"Global approvals","title_th":"มาตรฐานสากล"}]'::jsonb, '[{"rows":[{"value":"SPST-NO (1-pole), DPST-NO (2-pole), double break","label_en":"Contact form","label_th":"รูปแบบหน้าสัมผัส"},{"value":"At 220 VAC: 1-pole 30 A, 2-pole 25 A; PCB terminals 20 A","label_en":"Rated load, resistive","label_th":"โหลดพิกัด แบบความต้านทาน"},{"value":"At 220 VAC: 25 A; PCB terminals 20 A","label_en":"Rated load, inductive (cos φ = 0.4)","label_th":"โหลดพิกัด แบบเหนี่ยวนำ (cos φ = 0.4)"},{"value":"250 VAC","label_en":"Max. switching voltage","label_th":"แรงดันสวิตช์สูงสุด"},{"value":"Ag alloy","label_en":"Contact material","label_th":"วัสดุหน้าสัมผัส"}],"title_en":"Contacts","title_th":"หน้าสัมผัส"},{"rows":[{"value":"12, 24, 50, 100/120, 200/240 VAC; 6, 12, 24, 48, 100 VDC (depending on model)","label_en":"Coil voltage","label_th":"แรงดันคอยล์"},{"value":"AC approx. 1.7 to 2.5 VA; DC approx. 1.9 W","label_en":"Power consumption","label_th":"กำลังไฟคอยล์"}],"title_en":"Coil","title_th":"คอยล์"},{"rows":[{"value":"4,000 VAC min. for 1 min between coil and contacts","label_en":"Dielectric strength","label_th":"ความทนแรงดัน"},{"value":"100,000 operations min. at rated load","label_en":"Electrical durability","label_th":"อายุทางไฟฟ้า"},{"value":"−25 to 60°C","label_en":"Ambient temperature","label_th":"อุณหภูมิใช้งาน"}],"title_en":"Insulation and environment","title_th":"ฉนวนและสภาพแวดล้อม"}]'::jsonb, 'Air-conditioner compressors and heater switching
+Power tools and motors
+Water heaters
+Dryers
+Copiers, facsimiles and office equipment
+Lighting control
+Packers and food processing equipment
+Magnetron control in microwaves
+Uninterruptible power supplies (UPS)', 'คอมเพรสเซอร์เครื่องปรับอากาศและการสวิตช์ฮีตเตอร์
+เครื่องมือไฟฟ้าและมอเตอร์
+เครื่องทำน้ำร้อน
+เครื่องอบแห้ง
+เครื่องถ่ายเอกสาร แฟกซ์ และอุปกรณ์สำนักงาน
+ควบคุมแสงสว่าง
+เครื่องบรรจุและอุปกรณ์แปรรูปอาหาร
+ควบคุมแมกนีตรอนในไมโครเวฟ
+เครื่องสำรองไฟ (UPS)', 'https://assets.omron.com/m/174e816c78be0fba/original/G7L-Datasheet.pdf', false, NULL, 'G7L-', '[{"url":"https://assets.omron.com/m/174e816c78be0fba/original/G7L-Datasheet.pdf","label":"G7L Power Relay datasheet (Cat. No. J055-E1-16), p.1-12"}]'::jsonb, '[{"image":"","title_en":"Air-conditioner compressors and heater switching","title_th":"คอมเพรสเซอร์เครื่องปรับอากาศและการสวิตช์ฮีตเตอร์"},{"image":"","title_en":"Power tools and motors","title_th":"เครื่องมือไฟฟ้าและมอเตอร์"},{"image":"","title_en":"Water heaters","title_th":"เครื่องทำน้ำร้อน"},{"image":"","title_en":"Dryers","title_th":"เครื่องอบแห้ง"},{"image":"","title_en":"Copiers, facsimiles and office equipment","title_th":"เครื่องถ่ายเอกสาร แฟกซ์ และอุปกรณ์สำนักงาน"},{"image":"","title_en":"Lighting control","title_th":"ควบคุมแสงสว่าง"},{"image":"","title_en":"Packers and food processing equipment","title_th":"เครื่องบรรจุและอุปกรณ์แปรรูปอาหาร"},{"image":"","title_en":"Magnetron control in microwaves","title_th":"ควบคุมแมกนีตรอนในไมโครเวฟ"},{"image":"","title_en":"Uninterruptible power supplies (UPS)","title_th":"เครื่องสำรองไฟ (UPS)"}]'::jsonb)
+ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
+
+INSERT INTO series (id, brand_id, category_id, name, slug, tagline, description, image_url, is_new, sort_order, is_active, updated_at, tagline_th, description_th, key_specs, highlights, spec_groups, applications_en, applications_th, catalog_url, is_legacy, replaced_by_id, model_prefixes, sources, application_items)
+VALUES (104, 1, 941, 'G7J Series', 'g7j-series', 'Multi-pole power relay used like a contactor: 25 A NO and 8 A NC contacts, with PCB, screw or quick-connect terminals.', 'G7J is Omron''s high-capacity, high-dielectric-strength power relay, a 4-pole type used like a contactor for motor, resistive and inductive loads. NO contacts are rated 25 A and NC contacts 8 A at 220 VAC or 30 VDC, in 4PST-NO, 3PST-NO/SPST-NC and DPST-NO/DPST-NC forms. It withstands 4,000 VAC between coil and contacts and between contacts of different polarity, and does not chatter at momentary voltage drops of up to 50% of rated voltage. PCB terminal models mount on the board; screw and quick-connect (#250) models mount with a W-bracket, sold separately. Bifurcated-contact (-Z) models provide one pole for small loads.', NULL, false, 0, true, '2026-12-23T08:36:33.723Z', 'รีเลย์กำลังหลายขั้วที่ใช้งานได้แบบคอนแทคเตอร์ หน้าสัมผัส NO 25 A และ NC 8 A มีขั้ว PCB, สกรู และ quick-connect', 'G7J คือรีเลย์กำลังของ Omron ที่รับกระแสสูงและทนแรงดันสูง มี 4 ขั้ว ใช้งานได้แบบคอนแทคเตอร์กับโหลดมอเตอร์ โหลดความต้านทาน และโหลดเหนี่ยวนำ หน้าสัมผัส NO พิกัด 25 A และ NC พิกัด 8 A ที่ 220 VAC หรือ 30 VDC มีรูปแบบ 4PST-NO, 3PST-NO/SPST-NC และ DPST-NO/DPST-NC ทนแรงดัน 4,000 VAC ระหว่างคอยล์กับหน้าสัมผัส และระหว่างหน้าสัมผัสต่างขั้ว หน้าสัมผัสไม่สั่นเมื่อแรงดันตกชั่วขณะไม่เกิน 50% ของพิกัด รุ่นขา PCB ติดตั้งบนแผงวงจร ส่วนรุ่นขั้วสกรูและ quick-connect (#250) ติดตั้งด้วย W-bracket ซึ่งจำหน่ายแยก และมีรุ่นหน้าสัมผัสแบบ bifurcated (-Z) ที่มี 1 ขั้วสำหรับโหลดขนาดเล็ก', '[{"value":"25 A","note_en":"220 VAC / 30 VDC; NC contact 8 A","note_th":"220 VAC / 30 VDC; หน้าสัมผัส NC 8 A","label_en":"Rated load, NO","label_th":"โหลดพิกัด NO"},{"value":"4,000 VAC","note_en":"Between coil and contacts, 1 min","note_th":"ระหว่างคอยล์กับหน้าสัมผัส 1 นาที","label_en":"Dielectric strength","label_th":"ความทนแรงดัน"},{"value":"4 poles","note_en":"4 NO, 3 NO + 1 NC or 2 NO + 2 NC","note_th":"4 NO, 3 NO + 1 NC หรือ 2 NO + 2 NC","label_en":"Contact configuration","label_th":"จำนวนขั้ว"},{"value":"−25–60°C","note_en":"No icing or condensation","note_th":"ไม่เป็นน้ำแข็งหรือเกิดหยดน้ำ","label_en":"Operating temperature","label_th":"อุณหภูมิใช้งาน"}]'::jsonb, '[{"icon":"bolt","image":"","body_en":"NO contacts 25 A, NC contacts 8 A","body_th":"หน้าสัมผัส NO 25 A, NC 8 A","note_en":"At 220 VAC or 30 VDC; bifurcated contact 1 A at 220 VAC","note_th":"ที่ 220 VAC หรือ 30 VDC; หน้าสัมผัส bifurcated 1 A ที่ 220 VAC","title_en":"High switching current","title_th":"กระแสสวิตช์สูง"},{"icon":"circuit-motor","image":"","body_en":"Switches 3-phase 220 VAC, 2.7 kW motor loads","body_th":"สวิตช์มอเตอร์ 3 เฟส 220 VAC ขนาด 2.7 kW","note_en":"Single-contact 4PST-NO and 3PST-NO/SPST-NC models","note_th":"รุ่นหน้าสัมผัสเดี่ยว 4PST-NO และ 3PST-NO/SPST-NC","title_en":"Motor load switching","title_th":"สวิตช์โหลดมอเตอร์"},{"icon":"shield-check","image":"","body_en":"4,000 VAC between coil and contacts, 10,000 V impulse","body_th":"4,000 VAC ระหว่างคอยล์กับหน้าสัมผัส, อิมพัลส์ 10,000 V","note_en":"4,000 VAC also between contacts of different polarity","note_th":"ระหว่างหน้าสัมผัสต่างขั้วก็ทนได้ 4,000 VAC","title_en":"High dielectric strength","title_th":"ทนแรงดันสูง"},{"icon":"wave-sine","image":"","body_en":"No contact chattering during momentary drops up to 50%","body_th":"หน้าสัมผัสไม่สั่นเมื่อแรงดันตกชั่วขณะไม่เกิน 50%","note_en":"Percentage of rated voltage","note_th":"คิดเป็นเปอร์เซ็นต์ของแรงดันพิกัด","title_en":"Voltage-drop tolerance","title_th":"ทนแรงดันตกชั่วขณะ"},{"icon":"plug","image":"","body_en":"PCB, screw or quick-connect #250 terminals","body_th":"ขา PCB, ขั้วสกรู หรือ quick-connect #250","note_en":"Screw and quick-connect models need a W-bracket, sold separately","note_th":"รุ่นสกรูและ quick-connect ต้องใช้ W-bracket ซึ่งจำหน่ายแยก","title_en":"Three terminal shapes","title_th":"ขั้วต่อ 3 แบบ"},{"icon":"circuit-switch-open","image":"","body_en":"One pole handles small loads from 10 mA","body_th":"มี 1 ขั้วสำหรับโหลดขนาดเล็กตั้งแต่ 10 mA","note_en":"-Z models, at 24 VDC","note_th":"รุ่น -Z ที่ 24 VDC","title_en":"Bifurcated contact option","title_th":"เลือกหน้าสัมผัส bifurcated"},{"icon":"flame","image":"","body_en":"All insulation materials qualify for UL94 V-0","body_th":"วัสดุฉนวนทั้งหมดผ่านเกณฑ์ UL94 V-0","note_en":"","note_th":"","title_en":"Flame-resistant insulation","title_th":"ฉนวนทนการลามไฟ"},{"icon":"certificate","image":"","body_en":"Standard models approved to UL508 and CSA C22.2 No. 14","body_th":"รุ่นมาตรฐานผ่านการรับรอง UL508 และ CSA C22.2 No. 14","note_en":"VDE and KEMA ratings apply to -KM models","note_th":"พิกัด VDE และ KEMA ใช้กับรุ่น -KM","title_en":"UL and CSA","title_th":"มาตรฐาน UL และ CSA"}]'::jsonb, '[{"rows":[{"value":"4PST-NO, 3PST-NO/SPST-NC, DPST-NO/DPST-NC","label_en":"Contact form","label_th":"รูปแบบหน้าสัมผัส"},{"value":"NO 25 A, NC 8 A at 220 VAC and 30 VDC; bifurcated contact 1 A at 220 VAC","label_en":"Rated load","label_th":"โหลดพิกัด"},{"value":"250 VAC, 125 VDC","label_en":"Max. switching voltage","label_th":"แรงดันสวิตช์สูงสุด"},{"value":"Double break, Ag alloy","label_en":"Contact mechanism / material","label_th":"กลไก / วัสดุหน้าสัมผัส"}],"title_en":"Contacts","title_th":"หน้าสัมผัส"},{"rows":[{"value":"24, 50, 100/120, 200/240 VAC; 12, 24, 48, 100 VDC (depending on model)","label_en":"Coil voltages","label_th":"แรงดันคอยล์"},{"value":"Approx. 1.8 to 2.6 VA (AC), approx. 2.0 W (DC)","label_en":"Power consumption","label_th":"กำลังไฟคอยล์"},{"value":"50 ms max. / 50 ms max.","label_en":"Operate / release time","label_th":"เวลาทำงาน / ปล่อย"}],"title_en":"Coil","title_th":"คอยล์"},{"rows":[{"value":"4,000 VAC for 1 min between coil and contacts","label_en":"Dielectric strength","label_th":"ความทนแรงดัน"},{"value":"100,000 operations min.","label_en":"Electrical durability","label_th":"อายุทางไฟฟ้า"},{"value":"−25 to 60°C","label_en":"Ambient temperature","label_th":"อุณหภูมิใช้งาน"}],"title_en":"Insulation and environment","title_th":"ฉนวนและสภาพแวดล้อม"}]'::jsonb, 'Air-conditioner compressors
+Heater switching controllers
+Power tools and motors
+Office equipment
+Packers and food processing equipment
+Inverter power controllers', 'คอมเพรสเซอร์เครื่องปรับอากาศ
+ชุดควบคุมสวิตช์ฮีตเตอร์
+เครื่องมือไฟฟ้าและมอเตอร์
+อุปกรณ์สำนักงาน (เครื่องถ่ายเอกสาร, โทรสาร)
+เครื่องบรรจุและเครื่องแปรรูปอาหาร
+ชุดควบคุมกำลังไฟของอินเวอร์เตอร์', 'https://files.omron.eu/downloads/latest/datasheet/en/j088_g7j_power_relay_datasheet_en.pdf', false, NULL, 'G7J-', '[{"url":"https://files.omron.eu/downloads/latest/datasheet/en/j088_g7j_power_relay_datasheet_en.pdf","label":"G7J Power Relay datasheet (CSM_G7J_DS_E_6_6), p.1-9"}]'::jsonb, '[{"image":"","title_en":"Air-conditioner compressors","title_th":"คอมเพรสเซอร์เครื่องปรับอากาศ"},{"image":"","title_en":"Heater switching controllers","title_th":"ชุดควบคุมสวิตช์ฮีตเตอร์"},{"image":"","title_en":"Power tools and motors","title_th":"เครื่องมือไฟฟ้าและมอเตอร์"},{"image":"","title_en":"Office equipment","title_th":"อุปกรณ์สำนักงาน (เครื่องถ่ายเอกสาร, โทรสาร)"},{"image":"","title_en":"Packers and food processing equipment","title_th":"เครื่องบรรจุและเครื่องแปรรูปอาหาร"},{"image":"","title_en":"Inverter power controllers","title_th":"ชุดควบคุมกำลังไฟของอินเวอร์เตอร์"}]'::jsonb)
+ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
+
 SELECT setval(pg_get_serial_sequence('series', 'id'), GREATEST((SELECT max(id) FROM series), 1));
 
 UPDATE products SET series_id = 7 WHERE id IN (414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643) AND series_id IS NULL;
@@ -696,7 +730,7 @@ UPDATE products SET series_id = 84 WHERE id IN (1500, 1501, 1502, 1503, 1504, 15
 
 UPDATE products SET series_id = 86 WHERE id IN (1222, 1223, 1224, 1225, 1226) AND series_id IS NULL;
 
-DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102);
+DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104);
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (7, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '12 to 24 VDC ±10%, ripple (p-p) 10% max.', 0);
 
@@ -2920,7 +2954,107 @@ INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_orde
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (102, 'Approvals', 'มาตรฐานที่ผ่านการรับรอง', 'UL (File No. E41643), CSA (File No. LR31928), EN/IEC VDE (Certificate No. 40015012)', 17);
 
-DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102);
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Contact type / material', 'ชนิด / วัสดุหน้าสัมผัส', 'Double break / Ag alloy', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Contact gap', 'ระยะห่างหน้าสัมผัส', '3 mm', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Max. switching voltage', 'แรงดันสวิตช์สูงสุด', '250 VAC', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Min. load, P level (reference)', 'โหลดต่ำสุด P level (ค่าอ้างอิง)', '100 mA at 5 VDC (not for micro loads such as signals)', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Contact resistance', 'ความต้านทานหน้าสัมผัส', '50 mΩ max.', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Coil power consumption', 'กำลังไฟคอยล์', 'AC: approx. 1.7 to 2.5 VA; DC: approx. 1.9 W', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Must operate / release voltage', 'แรงดันทำงาน / ปล่อย', '75% max. / 15% min. of rated; 100 to 120 VAC: 75 V max. / 18 V min.; 200 to 240 VAC: 150 V max. / 36 V min.', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Max. permissible coil voltage', 'แรงดันคอยล์สูงสุดที่ยอมรับได้', '110% of rated; 100 to 120 VAC: 132 V; 200 to 240 VAC: 264 V (at 23°C)', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Operate time', 'เวลาทำงาน', '30 ms max.', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Release time', 'เวลาปล่อย', '30 ms max.', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Dielectric strength, coil–contacts', 'ความทนแรงดัน คอยล์–หน้าสัมผัส', '4,000 VAC min., 50/60 Hz for 1 min', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Dielectric strength, other', 'ความทนแรงดัน อื่นๆ', '2,000 VAC, 50/60 Hz for 1 min between contacts of same polarity and of different polarity (2-pole)', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Impulse withstand voltage', 'ทนแรงดันอิมพัลส์', '10,000 V between coil and contacts (1.2 × 50 µs)', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Insulation resistance', 'ความต้านทานฉนวน', '1,000 MΩ min. at 500 VDC', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Max. operating frequency', 'ความถี่ทำงานสูงสุด', '1,800 operations/h (mechanical and at rated load)', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Mechanical durability', 'อายุทางกล', '1,000,000 operations min. at 1,800 operations/h', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Electrical durability', 'อายุทางไฟฟ้า', '100,000 operations min. at rated load, 1,800 operations/h', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Vibration resistance', 'ทนการสั่นสะเทือน', '10–55–10 Hz, 0.75 mm single amplitude (destruction and malfunction)', 17);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Shock resistance', 'ทนแรงกระแทก', 'Destruction 1,000 m/s²; malfunction 100 m/s²', 18);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Ambient temperature', 'อุณหภูมิใช้งาน', '−25 to 60°C (no icing or condensation)', 19);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Ambient humidity', 'ความชื้นใช้งาน', '5% to 85%', 20);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Enclosure', 'การปิดผนึก', 'Not airtight; do not wash the entire relay', 21);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (103, 'Approvals', 'มาตรฐานที่ผ่านการรับรอง', 'UL (File No. E41643), CSA (File No. LR31928), EN/IEC TÜV (Certificate No. R50059083)', 22);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Rated load, NO contact', 'โหลดพิกัด หน้าสัมผัส NO', '25 A at 220 VAC (resistive cosφ = 1 and inductive cosφ = 0.4); 25 A at 30 VDC (resistive); single contacts', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Rated carry current', 'กระแสพิกัด', 'NO 25 A, NC 8 A; bifurcated contact 1 A', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Max. switching current', 'กระแสสวิตช์สูงสุด', 'NO 25 A, NC 8 A; bifurcated contact 1 A', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Max. switching voltage', 'แรงดันสวิตช์สูงสุด', '250 VAC, 125 VDC', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Bifurcated contact (-Z)', 'หน้าสัมผัส bifurcated (-Z)', 'One pole only: 1 NO on 4PST-NO types, 1 NC on 3PST-NO/SPST-NC types', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Contact mechanism / material', 'กลไก / วัสดุหน้าสัมผัส', 'Double break, Ag alloy', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Coil power consumption', 'กำลังไฟคอยล์', 'AC: approx. 1.8 to 2.6 VA; DC: approx. 2.0 W', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Rated coil current, AC', 'กระแสคอยล์ AC', '24 V: 75 mA; 50 V: 36 mA; 100 to 120 V: 18 to 21.6 mA; 200 to 240 V: 9 to 10.8 mA', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Rated coil current / resistance, DC', 'กระแส / ความต้านทานคอยล์ DC', '12 V: 167 mA / 72 Ω; 24 V: 83 mA / 288 Ω; 48 V: 42 mA / 1,150 Ω; 100 V: 20 mA / 5,000 Ω', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Must operate / release voltage', 'แรงดันทำงาน / ปล่อย', 'AC: 75% max. / 15% min. of rated; DC: 75% max. / 10% min. of rated', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Max. coil voltage', 'แรงดันคอยล์สูงสุด', '110% of rated voltage (at 23°C)', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Contact resistance', 'ความต้านทานหน้าสัมผัส', '100 mΩ max.', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Operate time', 'เวลาทำงาน', '50 ms max.', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Release time', 'เวลาปล่อย', '50 ms max.', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Max. operating frequency', 'ความถี่ทำงานสูงสุด', 'Mechanical 1,800 operations/h; electrical 1,800 operations/h', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Insulation resistance', 'ความต้านทานฉนวน', '1,000 MΩ min. at 500 VDC', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Dielectric strength, coil–contacts', 'ความทนแรงดัน คอยล์–หน้าสัมผัส', '4,000 VAC, 50/60 Hz for 1 min', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Dielectric strength, other', 'ความทนแรงดัน อื่นๆ', '4,000 VAC between contacts of different polarity; 2,000 VAC between contacts of same polarity (1 min)', 17);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Impulse withstand voltage', 'ทนแรงดันอิมพัลส์', '10,000 V between coil and contact (1.2 × 50 µs impulse wave)', 18);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Vibration resistance', 'ทนการสั่นสะเทือน', 'Destruction and NO malfunction: 10–55–10 Hz, 0.75 mm single amplitude; NC malfunction: 10–26–10 Hz, 0.75 mm single amplitude', 19);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Shock resistance', 'ทนแรงกระแทก', 'Destruction 1,000 m/s²; malfunction NO 100 m/s², NC 20 m/s²', 20);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Mechanical durability', 'อายุทางกล', '1,000,000 operations min. at 1,800 operations/h', 21);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Electrical durability', 'อายุทางไฟฟ้า', '100,000 operations min. at 1,800 operations/h', 22);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Ambient temperature', 'อุณหภูมิใช้งาน', '−25 to 60°C (no icing or condensation)', 23);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Ambient humidity', 'ความชื้นใช้งาน', '5% to 85%', 24);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Coil construction', 'โครงสร้างคอยล์', 'No polarity; AC coil has a built-in full-wave rectifier', 25);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (104, 'Approvals', 'มาตรฐานที่ผ่านการรับรอง', 'UL508 (File No. E41643), CSA C22.2 No. 14 (File No. LR35535); -KM models: VDE (File No. 5381UG), KEMA (File No. 2001291.02)', 26);
+
+DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104);
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (7, 'method', 'Sensing method', 'วิธีตรวจจับ', '', '', 0, '', '', 'left');
 
@@ -4408,7 +4542,55 @@ INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, 
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (102, 'weight', 'Weight, approx.', 'น้ำหนักโดยประมาณ', 'g', 'Performance', 17, '', '', 'right');
 
-DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102);
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (103, 'contact_form', 'Contact form', 'รูปแบบหน้าสัมผัส', '', 'Configuration', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (103, 'terminal', 'Terminals', 'ขั้วต่อ', '', 'Configuration', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (103, 'mounting', 'Mounting', 'การติดตั้ง', '', 'Configuration', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (103, 'test_button', 'Test button', 'ปุ่มทดสอบ', '', 'Configuration', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (103, 'coil_ac', 'Coil voltage, AC', 'แรงดันคอยล์ AC', 'VAC', 'Configuration', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (103, 'coil_dc', 'Coil voltage, DC', 'แรงดันคอยล์ DC', 'VDC', 'Configuration', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (103, 'mount_acc', 'Mounting accessories', 'อุปกรณ์ติดตั้งที่ใช้ได้', '', 'Configuration', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (103, 'load_res', 'Resistive load, 220 VAC', 'โหลดความต้านทาน 220 VAC', 'A', 'Ratings', 7, 'Resistive, 220 VAC (A)', 'โหลด R 220 VAC (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (103, 'load_ind', 'Inductive load, 220 VAC, cos φ = 0.4', 'โหลดเหนี่ยวนำ 220 VAC, cos φ = 0.4', 'A', 'Ratings', 8, '220 VAC, cos φ = 0.4 (A)', '220 VAC, cos φ = 0.4 (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (103, 'carry', 'Rated carry current', 'กระแสพิกัด', 'A', 'Ratings', 9, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (103, 'max_i', 'Max. switching current', 'กระแสสวิตช์สูงสุด', 'A', 'Ratings', 10, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (103, 'limit', 'Wiring current limit', 'ข้อจำกัดกระแสที่ขั้ว', '', 'Ratings', 11, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (103, 'weight', 'Weight, approx.', 'น้ำหนักโดยประมาณ', 'g', 'Ratings', 12, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (104, 'terminal', 'Terminals', 'ขั้วต่อ', '', 'Configuration', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (104, 'mounting', 'Mounting', 'การติดตั้ง', '', 'Configuration', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (104, 'contact_form', 'Contact form', 'รูปแบบหน้าสัมผัส', '', 'Configuration', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (104, 'contact', 'Contact type', 'ชนิดหน้าสัมผัส', '', 'Configuration', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (104, 'coil_ac', 'Coil voltage, AC', 'แรงดันคอยล์ AC', 'VAC', 'Configuration', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (104, 'coil_dc', 'Coil voltage, DC', 'แรงดันคอยล์ DC', 'VDC', 'Configuration', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (104, 'nc_load', 'NC rated load, 220 VAC / 30 VDC', 'โหลดพิกัด NC 220 VAC / 30 VDC', 'A', 'Ratings', 6, 'NC, 220 VAC / 30 VDC (A)', 'NC 220 VAC / 30 VDC (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (104, 'bif_load', 'Bifurcated pole rated load, 220 VAC', 'โหลดพิกัดขั้ว bifurcated 220 VAC', 'A', 'Ratings', 7, 'Bifurcated, 220 VAC (A)', 'ขั้ว bifurcated 220 VAC (A)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (104, 'min_load', 'Min. load at 24 VDC', 'โหลดต่ำสุดที่ 24 VDC', 'mA', 'Ratings', 8, '', '', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (104, 'motor', 'Motor load, 3-phase 220 VAC', 'โหลดมอเตอร์ 3 เฟส 220 VAC', 'kW', 'Ratings', 9, 'Motor, 3-ph 220 VAC (kW)', 'มอเตอร์ 3 เฟส 220 VAC (kW)', 'right');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (104, 'weight', 'Weight, approx.', 'น้ำหนักโดยประมาณ', 'g', 'Ratings', 10, '', '', 'right');
+
+DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104);
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-T61', '{"light":"Infrared LED (870 nm)","method":"Through-beam","output":"NPN","current":"35","distance":"15,000","response":"1"}'::jsonb, 0, 'E3Z-T61');
 
@@ -7612,7 +7794,71 @@ INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model)
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (102, 'G2R-2-SNDI (S)', '{"type":"Plug-in","carry":"5","max_v":"380","ind_ac":"2","ind_dc":"3","weight":"20","coil_ac":"–","coil_dc":"6, 12, 24, 48","contact":"Single","options":"LED indicator, diode, test button","min_load":"10 mA at 5 VDC","terminal":"Plug-in","enclosure":"–","coil_power":"0.53 W","release_ac":"–","release_dc":"20","contact_res":"100","contact_form":"DPDT"}'::jsonb, 35, '');
 
-DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102);
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (103, 'G7L-1A-T', '{"carry":"30","limit":"25 A with receptacle terminals","max_i":"30","weight":"90","coil_ac":"12, 24, 100/120, 200/240","coil_dc":"6, 12, 24, 48, 100","load_ind":"25","load_res":"30","mounting":"E-bracket","terminal":"Quick-connect #250","mount_acc":"E-bracket, adapter, socket","test_button":"No","contact_form":"SPST-NO"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (103, 'G7L-2A-T', '{"carry":"25","limit":"25 A with receptacle terminals","max_i":"25","weight":"90","coil_ac":"12, 24, 50, 100/120, 200/240","coil_dc":"6, 12, 24, 48, 100","load_ind":"25","load_res":"25","mounting":"E-bracket","terminal":"Quick-connect #250","mount_acc":"E-bracket, adapter, socket","test_button":"No","contact_form":"DPST-NO"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (103, 'G7L-1A-TJ', '{"carry":"30","limit":"25 A with receptacle terminals","max_i":"30","weight":"90","coil_ac":"24, 100/120, 200/240","coil_dc":"12, 24, 48, 100","load_ind":"25","load_res":"30","mounting":"E-bracket","terminal":"Quick-connect #250","mount_acc":"E-bracket, adapter, socket","test_button":"Yes","contact_form":"SPST-NO"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (103, 'G7L-2A-TJ', '{"carry":"25","limit":"25 A with receptacle terminals","max_i":"25","weight":"90","coil_ac":"24, 100/120, 200/240","coil_dc":"6, 12, 24, 48, 100","load_ind":"25","load_res":"25","mounting":"E-bracket","terminal":"Quick-connect #250","mount_acc":"E-bracket, adapter, socket","test_button":"Yes","contact_form":"DPST-NO"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (103, 'G7L-1A-TUB', '{"carry":"30","limit":"25 A with receptacle terminals","max_i":"30","weight":"90","coil_ac":"12, 24, 100/120, 200/240","coil_dc":"6, 12, 24, 48, 100","load_ind":"25","load_res":"30","mounting":"Upper bracket","terminal":"Quick-connect #250","mount_acc":"–","test_button":"No","contact_form":"SPST-NO"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (103, 'G7L-2A-TUB', '{"carry":"25","limit":"25 A with receptacle terminals","max_i":"25","weight":"90","coil_ac":"12, 24, 50, 100/120, 200/240","coil_dc":"6, 12, 24, 48, 100","load_ind":"25","load_res":"25","mounting":"Upper bracket","terminal":"Quick-connect #250","mount_acc":"–","test_button":"No","contact_form":"DPST-NO"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (103, 'G7L-1A-TUBJ', '{"carry":"30","limit":"25 A with receptacle terminals","max_i":"30","weight":"90","coil_ac":"24, 100/120, 200/240","coil_dc":"6, 12, 24, 48, 100","load_ind":"25","load_res":"30","mounting":"Upper bracket","terminal":"Quick-connect #250","mount_acc":"–","test_button":"Yes","contact_form":"SPST-NO"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (103, 'G7L-2A-TUBJ', '{"carry":"25","limit":"25 A with receptacle terminals","max_i":"25","weight":"90","coil_ac":"12, 24, 50, 100/120, 200/240","coil_dc":"6, 12, 24, 48, 100","load_ind":"25","load_res":"25","mounting":"Upper bracket","terminal":"Quick-connect #250","mount_acc":"–","test_button":"Yes","contact_form":"DPST-NO"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (103, 'G7L-1A-B', '{"carry":"30","limit":"20 A or less (JET standard)","max_i":"30","weight":"120","coil_ac":"12, 24, 100/120, 200/240","coil_dc":"6, 12, 24, 48, 100","load_ind":"25","load_res":"30","mounting":"E-bracket","terminal":"Screw","mount_acc":"E-bracket, adapter","test_button":"No","contact_form":"SPST-NO"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (103, 'G7L-2A-B', '{"carry":"25","limit":"20 A or less (JET standard)","max_i":"25","weight":"120","coil_ac":"12, 24, 100/120, 200/240","coil_dc":"12, 24, 48, 100","load_ind":"25","load_res":"25","mounting":"E-bracket","terminal":"Screw","mount_acc":"E-bracket, adapter","test_button":"No","contact_form":"DPST-NO"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (103, 'G7L-1A-BJ', '{"carry":"30","limit":"20 A or less (JET standard)","max_i":"30","weight":"120","coil_ac":"12, 24, 100/120, 200/240","coil_dc":"12, 24","load_ind":"25","load_res":"30","mounting":"E-bracket","terminal":"Screw","mount_acc":"E-bracket, adapter","test_button":"Yes","contact_form":"SPST-NO"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (103, 'G7L-2A-BJ', '{"carry":"25","limit":"20 A or less (JET standard)","max_i":"25","weight":"120","coil_ac":"24, 100/120, 200/240","coil_dc":"12, 24, 48, 100","load_ind":"25","load_res":"25","mounting":"E-bracket","terminal":"Screw","mount_acc":"E-bracket, adapter","test_button":"Yes","contact_form":"DPST-NO"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (103, 'G7L-1A-BUB', '{"carry":"30","limit":"20 A or less (JET standard)","max_i":"30","weight":"120","coil_ac":"24, 100/120, 200/240","coil_dc":"6, 12, 24, 48, 100","load_ind":"25","load_res":"30","mounting":"Upper bracket","terminal":"Screw","mount_acc":"–","test_button":"No","contact_form":"SPST-NO"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (103, 'G7L-2A-BUB', '{"carry":"25","limit":"20 A or less (JET standard)","max_i":"25","weight":"120","coil_ac":"12, 24, 50, 100/120, 200/240","coil_dc":"6, 12, 24, 48, 100","load_ind":"25","load_res":"25","mounting":"Upper bracket","terminal":"Screw","mount_acc":"–","test_button":"No","contact_form":"DPST-NO"}'::jsonb, 13, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (103, 'G7L-1A-BUBJ', '{"carry":"30","limit":"20 A or less (JET standard)","max_i":"30","weight":"120","coil_ac":"24, 100/120, 200/240","coil_dc":"6, 12, 24, 48","load_ind":"25","load_res":"30","mounting":"Upper bracket","terminal":"Screw","mount_acc":"–","test_button":"Yes","contact_form":"SPST-NO"}'::jsonb, 14, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (103, 'G7L-2A-BUBJ', '{"carry":"25","limit":"20 A or less (JET standard)","max_i":"25","weight":"120","coil_ac":"24, 100/120, 200/240","coil_dc":"6, 12, 24, 48, 100","load_ind":"25","load_res":"25","mounting":"Upper bracket","terminal":"Screw","mount_acc":"–","test_button":"Yes","contact_form":"DPST-NO"}'::jsonb, 15, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (103, 'G7L-1A-P', '{"carry":"20","limit":"–","max_i":"20","weight":"100","coil_ac":"100/120, 200/240","coil_dc":"12, 24, 48, 100","load_ind":"20","load_res":"20","mounting":"PCB","terminal":"PCB","mount_acc":"–","test_button":"No","contact_form":"SPST-NO"}'::jsonb, 16, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (103, 'G7L-2A-P', '{"carry":"20","limit":"–","max_i":"20","weight":"100","coil_ac":"24, 100/120, 200/240","coil_dc":"6, 12, 24, 48, 100","load_ind":"20","load_res":"20","mounting":"PCB","terminal":"PCB","mount_acc":"–","test_button":"No","contact_form":"DPST-NO"}'::jsonb, 17, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (104, 'G7J-4A-P', '{"motor":"2.7","weight":"140","coil_ac":"24, 50, 100/120, 200/240","coil_dc":"12, 24, 48, 100","contact":"Single","nc_load":"–","bif_load":"–","min_load":"100","mounting":"PCB","terminal":"PCB","contact_form":"4PST-NO"}'::jsonb, 0, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (104, 'G7J-4A-PZ', '{"motor":"–","weight":"140","coil_ac":"200/240","coil_dc":"24","contact":"Bifurcated","nc_load":"–","bif_load":"1 (NO)","min_load":"10","mounting":"PCB","terminal":"PCB","contact_form":"4PST-NO"}'::jsonb, 1, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (104, 'G7J-3A1B-P', '{"motor":"2.7","weight":"140","coil_ac":"24, 50, 100/120, 200/240","coil_dc":"12, 24, 48, 100","contact":"Single","nc_load":"8","bif_load":"–","min_load":"100","mounting":"PCB","terminal":"PCB","contact_form":"3PST-NO/SPST-NC"}'::jsonb, 2, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (104, 'G7J-3A1B-PZ', '{"motor":"–","weight":"140","coil_ac":"200/240","coil_dc":"12, 24","contact":"Bifurcated","nc_load":"–","bif_load":"1 (NC)","min_load":"10","mounting":"PCB","terminal":"PCB","contact_form":"3PST-NO/SPST-NC"}'::jsonb, 3, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (104, 'G7J-2A2B-P', '{"motor":"–","weight":"140","coil_ac":"24, 50, 100/120, 200/240","coil_dc":"12, 24, 48, 100","contact":"Single","nc_load":"8","bif_load":"–","min_load":"100","mounting":"PCB","terminal":"PCB","contact_form":"DPST-NO/DPST-NC"}'::jsonb, 4, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (104, 'G7J-4A-B', '{"motor":"2.7","weight":"165","coil_ac":"24, 50, 100/120, 200/240","coil_dc":"12, 24, 48, 100","contact":"Single","nc_load":"–","bif_load":"–","min_load":"100","mounting":"W-bracket","terminal":"Screw (M3.5)","contact_form":"4PST-NO"}'::jsonb, 5, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (104, 'G7J-3A1B-B', '{"motor":"2.7","weight":"165","coil_ac":"24, 50, 100/120, 200/240","coil_dc":"12, 24, 48, 100","contact":"Single","nc_load":"8","bif_load":"–","min_load":"100","mounting":"W-bracket","terminal":"Screw (M3.5)","contact_form":"3PST-NO/SPST-NC"}'::jsonb, 6, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (104, 'G7J-3A1B-BZ', '{"motor":"–","weight":"165","coil_ac":"200/240","coil_dc":"12, 24","contact":"Bifurcated","nc_load":"–","bif_load":"1 (NC)","min_load":"10","mounting":"W-bracket","terminal":"Screw (M3.5)","contact_form":"3PST-NO/SPST-NC"}'::jsonb, 7, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (104, 'G7J-2A2B-B', '{"motor":"–","weight":"165","coil_ac":"24, 50, 100/120, 200/240","coil_dc":"12, 24, 48, 100","contact":"Single","nc_load":"8","bif_load":"–","min_load":"100","mounting":"W-bracket","terminal":"Screw (M3.5)","contact_form":"DPST-NO/DPST-NC"}'::jsonb, 8, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (104, 'G7J-4A-T', '{"motor":"2.7","weight":"140","coil_ac":"24, 50, 100/120, 200/240","coil_dc":"12, 24, 48, 100","contact":"Single","nc_load":"–","bif_load":"–","min_load":"100","mounting":"W-bracket","terminal":"Quick-connect #250","contact_form":"4PST-NO"}'::jsonb, 9, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (104, 'G7J-4A-TZ', '{"motor":"–","weight":"140","coil_ac":"200/240","coil_dc":"–","contact":"Bifurcated","nc_load":"–","bif_load":"1 (NO)","min_load":"10","mounting":"W-bracket","terminal":"Quick-connect #250","contact_form":"4PST-NO"}'::jsonb, 10, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (104, 'G7J-3A1B-T', '{"motor":"2.7","weight":"140","coil_ac":"24, 50, 100/120, 200/240","coil_dc":"12, 24, 48, 100","contact":"Single","nc_load":"8","bif_load":"–","min_load":"100","mounting":"W-bracket","terminal":"Quick-connect #250","contact_form":"3PST-NO/SPST-NC"}'::jsonb, 11, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (104, 'G7J-3A1B-TZ', '{"motor":"–","weight":"140","coil_ac":"–","coil_dc":"–","contact":"Bifurcated","nc_load":"–","bif_load":"1 (NC)","min_load":"10","mounting":"W-bracket","terminal":"Quick-connect #250","contact_form":"3PST-NO/SPST-NC"}'::jsonb, 12, '');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (104, 'G7J-2A2B-T', '{"motor":"–","weight":"140","coil_ac":"24, 50, 100/120, 200/240","coil_dc":"12, 24, 48, 100","contact":"Single","nc_load":"8","bif_load":"–","min_load":"100","mounting":"W-bracket","terminal":"Quick-connect #250","contact_form":"DPST-NO/DPST-NC"}'::jsonb, 13, '');
+
+DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-S65A', 'Slit', 'สลิต', 'Slit 0.5 mm dia., set for emitter and receiver (through-beam)', 'สลิต 0.5 mm dia. ชุดสำหรับตัวส่งและตัวรับ (Through-beam)', 0);
 
@@ -10271,5 +10517,25 @@ INSERT INTO series_accessories (series_id, model_code, category_en, category_th,
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (102, 'PFP-M', 'End plate', 'End plate', 'Holds sockets on DIN track', 'ยึดซ็อกเก็ตบนราง DIN', 16);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (102, 'PFP-S', 'Spacer', 'Spacer', 'Spacer for DIN-track sockets', 'ตัวเว้นระยะสำหรับซ็อกเก็ตบนราง DIN', 17);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (103, 'R99-07', 'E-bracket', 'E-bracket', 'For E-bracket mounting models, quick-connect and screw terminals', 'สำหรับรุ่นติดตั้งด้วย E-bracket ทั้งขั้ว quick-connect และขั้วสกรู', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (103, 'P7LF-D', 'Adapter', 'อะแดปเตอร์', 'DIN track or screw mounting, for E-bracket mounting models', 'ติดราง DIN หรือขันสกรู สำหรับรุ่นติดตั้งด้วย E-bracket', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (103, 'P7LF-06', 'Front-connecting socket', 'ซ็อกเก็ตต่อสายด้านหน้า', 'DIN track or screw mounting, for quick-connect E-bracket mounting models', 'ติดราง DIN หรือขันสกรู สำหรับรุ่นขั้ว quick-connect ที่ติดตั้งด้วย E-bracket', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (103, 'P7LF-C', 'Cover', 'ฝาครอบ', 'Protects against electric shock, for screw terminal models', 'ป้องกันไฟฟ้าช็อต สำหรับรุ่นขั้วสกรู', 3);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (103, 'PFP-100N', 'DIN track', 'ราง DIN', 'For adapter and front-connecting socket', 'สำหรับอะแดปเตอร์และซ็อกเก็ตต่อสายด้านหน้า', 4);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (103, 'PFP-50N', 'DIN track', 'ราง DIN', 'For adapter and front-connecting socket', 'สำหรับอะแดปเตอร์และซ็อกเก็ตต่อสายด้านหน้า', 5);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (103, 'PFP-100N2', 'DIN track', 'ราง DIN', 'For adapter and front-connecting socket', 'สำหรับอะแดปเตอร์และซ็อกเก็ตต่อสายด้านหน้า', 6);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (103, 'PFP-M', 'End plate', 'End plate', 'Holds adapter or socket on DIN track', 'ยึดอะแดปเตอร์หรือซ็อกเก็ตบนราง DIN', 7);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (103, 'PFP-S', 'Spacer', 'Spacer', 'Spacer for DIN-track mounting', 'ตัวเว้นระยะสำหรับติดตั้งบนราง DIN', 8);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (104, 'R99-04 for G5F', 'W-bracket', 'W-bracket', 'Mounting bracket for screw and quick-connect terminal models, sold separately', 'ขายึดสำหรับรุ่นขั้วสกรูและ quick-connect จำหน่ายแยก', 0);
 
 COMMIT;
