@@ -1,0 +1,249 @@
+{
+  "name": "G7SA Series",
+  "slug": "g7sa-series",
+  "tagline": "Omron compact, slim relays with forcibly guided contacts to EN 61810-3, in 4-pole and 6-pole types.",
+  "tagline_th": "รีเลย์แบบ forcibly guided contacts ของ Omron ขนาดกะทัดรัดและบาง ตาม EN 61810-3 มีแบบ 4 ขั้วและ 6 ขั้ว",
+  "description": "The G7SA Series is a line-up of compact, slim relays with forcibly guided contacts conforming to EN 61810-3 and certified by VDE. Used as part of an interlocking circuit, the G7SA helps detect hazardous machine status, and it supports the CE marking of machinery under the Machinery Directive. Five contact configurations are available: the 4-pole G7SA-3A1B (3PST-NO, SPST-NC) and G7SA-2A2B (DPST-NO, DPST-NC), and the 6-pole G7SA-5A1B (5PST-NO, SPST-NC), G7SA-4A2B (4PST-NO, DPST-NC) and G7SA-3A3B (3PST-NO, 3PST-NC), each with coil rated voltages of 12, 18, 21, 24, 48 or 110 VDC. Contacts are rated 250 VAC 6 A and 30 VDC 6 A (resistive load), with reinforced insulation between inputs and outputs and between some poles of different polarity. The relays have PCB terminals for direct PCB mounting, and the terminal arrangement simplifies PCB pattern design. Optional P7SA sockets, sold separately, are available with screw, PCB or Push-In Plus terminals; the Push-In Plus sockets reduce wiring time by 60% compared with traditional screw terminals (according to OMRON measurement data).",
+  "description_th": "G7SA Series คือรีเลย์แบบ forcibly guided contacts ขนาดกะทัดรัดและบาง ตามมาตรฐาน EN 61810-3 และได้รับการรับรองจาก VDE เมื่อใช้เป็นส่วนหนึ่งของวงจร interlock จะช่วยตรวจจับสถานะอันตรายของเครื่องจักร และรองรับการทำ CE marking ของเครื่องจักรตาม Machinery Directive มีหน้าสัมผัสให้เลือก 5 แบบ ได้แก่ แบบ 4 ขั้ว G7SA-3A1B (3PST-NO, SPST-NC) และ G7SA-2A2B (DPST-NO, DPST-NC) และแบบ 6 ขั้ว G7SA-5A1B (5PST-NO, SPST-NC), G7SA-4A2B (4PST-NO, DPST-NC) และ G7SA-3A3B (3PST-NO, 3PST-NC) ทุกรุ่นมีแรงดันคอยล์ 12, 18, 21, 24, 48 หรือ 110 VDC หน้าสัมผัสพิกัด 250 VAC 6 A และ 30 VDC 6 A (โหลดความต้านทาน) มีฉนวนแบบ reinforced ระหว่างอินพุตกับเอาต์พุต และระหว่างขั้วต่างขั้วบางคู่ ตัวรีเลย์เป็นขา PCB ติดตั้งบนแผ่นวงจรได้โดยตรง และการจัดขาช่วยให้ออกแบบลายวงจร PCB ได้ง่าย มี socket รุ่น P7SA (ขายแยก) แบบขั้วสกรู ขา PCB หรือ Push-In Plus โดย socket แบบ Push-In Plus ช่วยลดเวลาเดินสายได้ 60% เมื่อเทียบกับขั้วสกรูแบบเดิม (ตามข้อมูลการวัดของ OMRON)",
+  "key_specs": [
+    {
+      "value": "EN 61810-3",
+      "label_en": "Guided contacts",
+      "label_th": "Forcibly guided contacts",
+      "note_en": "VDE certified",
+      "note_th": "ได้รับการรับรองจาก VDE"
+    },
+    {
+      "value": "4 or 6",
+      "label_en": "Poles",
+      "label_th": "จำนวนขั้ว",
+      "note_en": "5 NO/NC contact configurations",
+      "note_th": "หน้าสัมผัส NO/NC ให้เลือก 5 แบบ"
+    },
+    {
+      "value": "6 A",
+      "label_en": "Rated load",
+      "label_th": "โหลดพิกัด",
+      "note_en": "250 VAC / 30 VDC, resistive load",
+      "note_th": "250 VAC / 30 VDC โหลดความต้านทาน"
+    },
+    {
+      "value": "10 ms",
+      "label_en": "Response time",
+      "label_th": "เวลาตอบสนอง",
+      "note_en": "Max., including bounce time",
+      "note_th": "สูงสุด รวมเวลา bounce"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "link",
+      "title_en": "Forcibly guided contacts",
+      "title_th": "Forcibly guided contacts",
+      "body_en": "Conforms to EN 61810-3, certified by VDE",
+      "body_th": "ตามมาตรฐาน EN 61810-3 รับรองโดย VDE",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "alert-triangle",
+      "title_en": "Interlock monitoring",
+      "title_th": "ตรวจสอบวงจร interlock",
+      "body_en": "Helps detect hazardous machine status in interlocking circuits",
+      "body_th": "ช่วยตรวจจับสถานะอันตรายของเครื่องจักรในวงจร interlock",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "certificate",
+      "title_en": "CE marking support",
+      "title_th": "รองรับ CE marking",
+      "body_en": "Helps machinery comply with the Machinery Directive",
+      "body_th": "ช่วยให้เครื่องจักรเป็นไปตาม Machinery Directive",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "layout-grid",
+      "title_en": "Pole options",
+      "title_th": "แบบ 4 หรือ 6 ขั้ว",
+      "body_en": "4-pole or 6-pole types with five NO/NC combinations",
+      "body_th": "มีแบบ 4 ขั้วและ 6 ขั้ว หน้าสัมผัส NO/NC 5 แบบ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "Reinforced insulation",
+      "title_th": "ฉนวนแบบ reinforced",
+      "body_en": "Separates inputs from outputs and some contact poles",
+      "body_th": "แยกอินพุตออกจากเอาต์พุตและหน้าสัมผัสบางขั้ว",
+      "note_en": "Between some poles of different polarity",
+      "note_th": "ระหว่างขั้วต่างขั้วบางคู่",
+      "image": ""
+    },
+    {
+      "icon": "circuit-switch-open",
+      "title_en": "Easy PCB layout",
+      "title_th": "ออกแบบ PCB ง่าย",
+      "body_en": "Terminal arrangement simplifies PCB pattern design",
+      "body_th": "การจัดขาช่วยให้ออกแบบลายวงจร PCB ได้ง่าย",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "Push-In Plus sockets",
+      "title_th": "Socket แบบ Push-In Plus",
+      "body_en": "Cuts wiring time by 60% versus screw terminals",
+      "body_th": "ลดเวลาเดินสายได้ 60% เมื่อเทียบกับขั้วสกรู",
+      "note_en": "P7SA-□F-ND-PU, sold separately; OMRON data",
+      "note_th": "รุ่น P7SA-□F-ND-PU ขายแยก ตามข้อมูล OMRON",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Models",
+      "title_th": "รุ่น",
+      "rows": [
+        { "label_en": "G7SA-3A1B", "label_th": "G7SA-3A1B", "value": "4 poles, 3PST-NO + SPST-NC" },
+        { "label_en": "G7SA-2A2B", "label_th": "G7SA-2A2B", "value": "4 poles, DPST-NO + DPST-NC" },
+        { "label_en": "G7SA-5A1B", "label_th": "G7SA-5A1B", "value": "6 poles, 5PST-NO + SPST-NC" },
+        { "label_en": "G7SA-4A2B", "label_th": "G7SA-4A2B", "value": "6 poles, 4PST-NO + DPST-NC" },
+        { "label_en": "G7SA-3A3B", "label_th": "G7SA-3A3B", "value": "6 poles, 3PST-NO + 3PST-NC" }
+      ]
+    },
+    {
+      "title_en": "General",
+      "title_th": "ทั่วไป",
+      "rows": [
+        { "label_en": "Coil rated voltage", "label_th": "แรงดันพิกัดคอยล์", "value": "12, 18, 21, 24, 48, 110 VDC" },
+        { "label_en": "Contact rated load", "label_th": "โหลดพิกัดหน้าสัมผัส", "value": "250 VAC 6 A, 30 VDC 6 A (resistive load)" },
+        { "label_en": "Response time", "label_th": "เวลาตอบสนอง", "value": "10 ms max." },
+        { "label_en": "Ambient operating temperature", "label_th": "อุณหภูมิใช้งาน", "value": "12 to 48 VDC: −40–85°C; 110 VDC: −40–60°C (no icing or condensation)" }
+      ]
+    },
+    {
+      "title_en": "Safety",
+      "title_th": "ความปลอดภัย",
+      "rows": [
+        { "label_en": "Standards", "label_th": "มาตรฐาน", "value": "EN 61810-3 relays with forcibly guided contacts, EN/IEC 61810-1, EN/IEC 60947-5-1 (VDE certified)" }
+      ]
+    }
+  ],
+  "applications_en": "Machine interlocking circuits\nDetection of hazardous machine status\nMachinery CE marking (Machinery Directive)",
+  "applications_th": "วงจร interlock ของเครื่องจักร\nตรวจจับสถานะอันตรายของเครื่องจักร\nการทำ CE marking ของเครื่องจักร (Machinery Directive)",
+  "application_items": [
+    { "image": "", "title_en": "Machine interlocking circuits", "title_th": "วงจร interlock ของเครื่องจักร" },
+    { "image": "", "title_en": "Detection of hazardous machine status", "title_th": "ตรวจจับสถานะอันตรายของเครื่องจักร" },
+    { "image": "", "title_en": "Machinery CE marking (Machinery Directive)", "title_th": "การทำ CE marking ของเครื่องจักร (Machinery Directive)" }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/j120_g7sa_relays_with_forcibly_guided_contacts_datasheet_en.pdf",
+  "model_prefixes": "G7SA-",
+  "sources": [
+    {
+      "label": "G7SA Relays with Forcibly Guided Contacts datasheet (Cat. No. J120-E1-14), p.1-14",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/j120_g7sa_relays_with_forcibly_guided_contacts_datasheet_en.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      { "label_en": "Coil rated voltage", "label_th": "แรงดันพิกัดคอยล์", "value": "12, 18, 21, 24, 48, 110 VDC (specify when ordering)" },
+      { "label_en": "Maximum coil voltage", "label_th": "แรงดันคอยล์สูงสุด", "value": "110% of rated voltage (at 23°C ambient max.)" },
+      { "label_en": "Terminals / sealing", "label_th": "ขา / การซีล", "value": "PCB terminals, flux-tight" },
+      { "label_en": "Contact rated load", "label_th": "โหลดพิกัดหน้าสัมผัส", "value": "250 VAC 6 A, 30 VDC 6 A (resistive load)" },
+      { "label_en": "Inductive load", "label_th": "โหลดเหนี่ยวนำ", "value": "240 VAC 2 A (AC15, cosφ = 0.3), 24 VDC 1 A (DC13, L/R = 48 ms)" },
+      { "label_en": "Rated carry current", "label_th": "กระแสพิกัดต่อเนื่อง", "value": "6 A" },
+      { "label_en": "Max. switching voltage", "label_th": "แรงดันสวิตช์สูงสุด", "value": "250 VAC, 125 VDC" },
+      { "label_en": "Max. switching current", "label_th": "กระแสสวิตช์สูงสุด", "value": "6 A" },
+      { "label_en": "Contact materials", "label_th": "วัสดุหน้าสัมผัส", "value": "Au plating + Ag alloy" },
+      { "label_en": "Contact resistance", "label_th": "ความต้านทานหน้าสัมผัส", "value": "100 mΩ max." },
+      { "label_en": "Operating time", "label_th": "เวลาทำงาน", "value": "20 ms max." },
+      { "label_en": "Response time", "label_th": "เวลาตอบสนอง", "value": "10 ms max. (including bounce time)" },
+      { "label_en": "Release time", "label_th": "เวลาปล่อย", "value": "20 ms max." },
+      { "label_en": "Must operate voltage", "label_th": "แรงดันเริ่มทำงาน", "value": "75% max. of rated voltage" },
+      { "label_en": "Must release voltage", "label_th": "แรงดันปล่อย", "value": "10% min. of rated voltage" },
+      { "label_en": "Max. operating frequency", "label_th": "ความถี่ทำงานสูงสุด", "value": "Mechanical 36,000 operations/h, rated load 1,800 operations/h" },
+      { "label_en": "Insulation resistance", "label_th": "ความต้านทานฉนวน", "value": "1,000 MΩ min. (at 500 VDC)" },
+      { "label_en": "Dielectric strength", "label_th": "ความทนแรงดันฉนวน", "value": "Coil–contacts 4,000 VAC; different polarity 4,000 VAC (2,500 VAC for poles 3-4 of 4-pole and poles 3-5, 4-6, 5-6 of 6-pole); same polarity 1,500 VAC; 50/60 Hz for 1 min" },
+      { "label_en": "Vibration resistance", "label_th": "ทนการสั่นสะเทือน", "value": "10–55–10 Hz, 0.75 mm single amplitude (1.5 mm double amplitude)" },
+      { "label_en": "Shock resistance", "label_th": "ทนแรงกระแทก", "value": "Destruction 1,000 m/s², malfunction 100 m/s²" },
+      { "label_en": "Durability", "label_th": "อายุการใช้งาน", "value": "Mechanical 10,000,000 operations min., electrical 100,000 operations min. at rated load (50,000 for AC15)" },
+      { "label_en": "Failure rate (P level)", "label_th": "อัตราความล้มเหลว (P level)", "value": "5 VDC, 1 mA (reference value)" },
+      { "label_en": "Ambient operating temperature", "label_th": "อุณหภูมิใช้งาน", "value": "12 to 48 VDC: −40–85°C; 110 VDC: −40–60°C (no icing or condensation)" },
+      { "label_en": "Ambient operating humidity", "label_th": "ความชื้นขณะใช้งาน", "value": "5–85%" },
+      { "label_en": "Mounting direction", "label_th": "ทิศทางการติดตั้ง", "value": "Any direction" },
+      { "label_en": "Certification", "label_th": "การรับรอง", "value": "EN/IEC 61810-1, EN 61810-3, EN/IEC 60947-5-1 (VDE 125547), UL (E41515), CSA C22.2 No.14 (LR35535), CQC, S-mark (24 VDC only)" }
+    ],
+    "columns": [
+      { "key": "poles", "label_en": "Poles", "label_th": "จำนวนขั้ว", "unit": "", "tab": "", "short_label_en": "", "short_label_th": "", "align": "right" },
+      { "key": "contacts", "label_en": "Contact configuration", "label_th": "รูปแบบหน้าสัมผัส", "unit": "", "tab": "", "short_label_en": "", "short_label_th": "", "align": "left" },
+      { "key": "coil_power", "label_en": "Coil power, 12–48 VDC", "label_th": "กำลังคอยล์ 12–48 VDC", "unit": "mW", "tab": "", "short_label_en": "", "short_label_th": "", "align": "right" },
+      { "key": "coil_power_110", "label_en": "Coil power, 110 VDC", "label_th": "กำลังคอยล์ 110 VDC", "unit": "mW", "tab": "", "short_label_en": "", "short_label_th": "", "align": "right" },
+      { "key": "coil_current_24", "label_en": "Coil current, 24 VDC", "label_th": "กระแสคอยล์ 24 VDC", "unit": "mA", "tab": "", "short_label_en": "", "short_label_th": "", "align": "right" },
+      { "key": "length", "label_en": "Length", "label_th": "ความยาว", "unit": "mm", "tab": "", "short_label_en": "", "short_label_th": "", "align": "right" },
+      { "key": "card_color", "label_en": "Card color", "label_th": "สีการ์ดภายใน", "unit": "", "tab": "", "short_label_en": "", "short_label_th": "", "align": "left" },
+      { "key": "weight", "label_en": "Weight", "label_th": "น้ำหนัก", "unit": "g", "tab": "", "short_label_en": "", "short_label_th": "", "align": "right" }
+    ],
+    "models": [
+      { "model_code": "G7SA-3A1B", "specs": { "poles": "4", "contacts": "3PST-NO, SPST-NC", "coil_power": "360", "coil_power_110": "420", "coil_current_24": "15", "length": "40", "card_color": "Blue", "weight": "22" } },
+      { "model_code": "G7SA-2A2B", "specs": { "poles": "4", "contacts": "DPST-NO, DPST-NC", "coil_power": "360", "coil_power_110": "420", "coil_current_24": "15", "length": "40", "card_color": "White", "weight": "22" } },
+      { "model_code": "G7SA-5A1B", "specs": { "poles": "6", "contacts": "5PST-NO, SPST-NC", "coil_power": "500", "coil_power_110": "580", "coil_current_24": "20.8", "length": "50", "card_color": "Blue", "weight": "25" } },
+      { "model_code": "G7SA-4A2B", "specs": { "poles": "6", "contacts": "4PST-NO, DPST-NC", "coil_power": "500", "coil_power_110": "580", "coil_current_24": "20.8", "length": "50", "card_color": "White", "weight": "25" } },
+      { "model_code": "G7SA-3A3B", "specs": { "poles": "6", "contacts": "3PST-NO, 3PST-NC", "coil_power": "500", "coil_power_110": "580", "coil_current_24": "20.8", "length": "50", "card_color": "Yellow", "weight": "25" } }
+    ],
+    "accessories": [
+      { "model_code": "P7SA-10F-ND-PU DC24", "category_en": "Socket", "category_th": "Socket", "description_en": "Front-mounting, Push-In Plus terminals, 4 poles, operation indicator and coil surge diode, 24 VDC", "description_th": "ติดด้านหน้า ขั้วต่อ Push-In Plus 4 ขั้ว มีไฟแสดงการทำงานและไดโอดดูดซับ surge คอยล์ 24 VDC" },
+      { "model_code": "P7SA-14F-ND-PU DC24", "category_en": "Socket", "category_th": "Socket", "description_en": "Front-mounting, Push-In Plus terminals, 6 poles, operation indicator and coil surge diode, 24 VDC", "description_th": "ติดด้านหน้า ขั้วต่อ Push-In Plus 6 ขั้ว มีไฟแสดงการทำงานและไดโอดดูดซับ surge คอยล์ 24 VDC" },
+      { "model_code": "P7SA-10F-ND DC24", "category_en": "Socket", "category_th": "Socket", "description_en": "Front-mounting, screw terminals, 4 poles, operation indicator and coil surge diode, 24 VDC", "description_th": "ติดด้านหน้า ขั้วสกรู 4 ขั้ว มีไฟแสดงการทำงานและไดโอดดูดซับ surge คอยล์ 24 VDC" },
+      { "model_code": "P7SA-14F-ND DC24", "category_en": "Socket", "category_th": "Socket", "description_en": "Front-mounting, screw terminals, 6 poles, operation indicator and coil surge diode, 24 VDC", "description_th": "ติดด้านหน้า ขั้วสกรู 6 ขั้ว มีไฟแสดงการทำงานและไดโอดดูดซับ surge คอยล์ 24 VDC" },
+      { "model_code": "P7SA-10F", "category_en": "Socket", "category_th": "Socket", "description_en": "Front-mounting, screw terminals, 4 poles, no indicator", "description_th": "ติดด้านหน้า ขั้วสกรู 4 ขั้ว ไม่มีไฟแสดง" },
+      { "model_code": "P7SA-14F", "category_en": "Socket", "category_th": "Socket", "description_en": "Front-mounting, screw terminals, 6 poles, no indicator", "description_th": "ติดด้านหน้า ขั้วสกรู 6 ขั้ว ไม่มีไฟแสดง" },
+      { "model_code": "P7SA-10P", "category_en": "Socket", "category_th": "Socket", "description_en": "Back-mounting, PCB terminals, 4 poles", "description_th": "ติดด้านหลัง ขา PCB 4 ขั้ว" },
+      { "model_code": "P7SA-14P", "category_en": "Socket", "category_th": "Socket", "description_en": "Back-mounting, PCB terminals, 6 poles", "description_th": "ติดด้านหลัง ขา PCB 6 ขั้ว" },
+      { "model_code": "XW5S-P2.5-□□", "category_en": "Short bar", "category_th": "Short bar", "description_en": "For P7SA-□F-ND-PU, 5.2 mm pitch, 2–5 poles, red/blue/yellow (5-pole not for P7SA-10F-ND-PU)", "description_th": "สำหรับ P7SA-□F-ND-PU ระยะห่าง 5.2 mm 2–5 ขั้ว สีแดง/น้ำเงิน/เหลือง (แบบ 5 ขั้วใช้กับ P7SA-10F-ND-PU ไม่ได้)" },
+      { "model_code": "PFP-100N", "category_en": "DIN track", "category_th": "DIN track", "description_en": "DIN track, 1 m", "description_th": "DIN track ยาว 1 m" },
+      { "model_code": "PFP-50N", "category_en": "DIN track", "category_th": "DIN track", "description_en": "DIN track, 0.5 m", "description_th": "DIN track ยาว 0.5 m" },
+      { "model_code": "PFP-M", "category_en": "End plate", "category_th": "End plate", "description_en": "End plate for DIN track mounting", "description_th": "End plate สำหรับติดตั้งบน DIN track" },
+      { "model_code": "PFP-S", "category_en": "Spacer", "category_th": "Spacer", "description_en": "Spacer for DIN track mounting", "description_th": "Spacer สำหรับติดตั้งบน DIN track" }
+    ]
+  },
+  "_report": {
+    "status": "success",
+    "comparison_sources": [
+      {
+        "label": "G7SA Relays with Forcibly Guided Contacts datasheet (Cat. No. J120-E1-14), p.2 (ordering), p.3 (socket accessories), p.4 (ratings, characteristics), p.5-6 (sockets, standards), p.8 (dimensions)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/j120_g7sa_relays_with_forcibly_guided_contacts_datasheet_en.pdf"
+      }
+    ],
+    "inferred": [
+      { "field": "tagline / description", "text": "Whole text", "why": "Summarized from datasheet J120-E1-14 p.1-5 (features, ordering, ratings)." },
+      { "field": "highlights", "text": "All titles and bodies", "why": "Condensed from feature bullets on p.1." },
+      { "field": "applications / application_items", "text": "Whole list", "why": "Datasheet has no applications page; derived from feature bullets p.1 (interlocking circuit, hazardous machine status, CE marking/Machinery Directive)." },
+      { "field": "comparison.common (characteristics)", "text": "Contact resistance … weight", "why": "pdftotext of the Characteristics table p.4 separates labels from values; values were matched to labels in printed order (100 mΩ, 20 ms, 10 ms, 20 ms, 75%, 10%, 36,000/1,800 ops/h, 1,000 MΩ, 4,000/4,000/1,500 VAC, 0.75 mm, 1,000/100 m/s², 10,000,000/100,000 ops, 5 VDC 1 mA, temps, 5-85%, 22/25 g)." },
+      { "field": "comparison.models coil_power / coil_power_110", "text": "4-pole 360/420 mW, 6-pole 500/580 mW", "why": "Coil tables p.4 print 'Approx. 360'/'Approx. 420' (4-pole) and 'Approx. 500'/'Approx. 580' (6-pole) as merged cells; split by voltage checked against rated current × voltage (24 V × 15 mA = 360 mW, 110 V × 3.8 mA ≈ 420 mW; 24 V × 20.8 mA ≈ 500 mW, 110 V × 5.3 mA ≈ 580 mW)." },
+      { "field": "comparison.models length", "text": "40 mm (4-pole), 50 mm (6-pole)", "why": "Read from dimension drawing p.8 (40 / 50 with 13 max. and 24 max.); axis naming 'Length' is my interpretation." },
+      { "field": "comparison.common Dielectric strength", "text": "Merged into one line", "why": "From characteristics p.4 incl. pole exceptions; note *6: with P7SA socket coil–contact / different polarity is 2,500 VAC." },
+      { "field": "accessories", "text": "P7SA sockets listed as accessories only", "why": "Datasheet p.2-3 lists P7SA sockets, XW5S short bars and PFP DIN parts as options sold separately; P7SA- not added to model_prefixes as instructed." }
+    ],
+    "review": [
+      { "field": "comparison.common characteristics", "text": "Values matched to labels by order", "why": "Text extraction of the Characteristics table separated columns; confirm values against the PDF table.", "source": "Datasheet J120-E1-14 p.4" },
+      { "field": "comparison.models coil_power", "text": "360 mW (12–48 VDC) vs 420 mW (110 VDC); 500 vs 580 mW", "why": "Merged cells in the coil tables; assignment checked by calculation only.", "source": "Datasheet J120-E1-14 p.4" },
+      { "field": "comparison.models length / dimensions", "text": "40 / 50 mm; 13 max. and 24 max. not used", "why": "Dimension drawing axes not labelled in extracted text; only the 40/50 mm dimension kept.", "source": "Datasheet J120-E1-14 p.8" },
+      { "field": "accessories P7SA-□F-ND sockets", "text": "Ordering table pairing of indicator/no-indicator models", "why": "Ordering table p.2 layout is scrambled in text extraction; pairing (-ND = with indicator, plain F = without) taken from model legend p.1 and sockets spec table p.5.", "source": "Datasheet J120-E1-14 p.1-2, p.5" },
+      { "field": "accessories DIN track", "text": "PFP-100N2 shown in dimensions but not in ordering table", "why": "Only PFP-100N, PFP-50N, PFP-M, PFP-S listed in ordering p.3; PFP-100N2 appears only on dimension page p.11, left out.", "source": "Datasheet J120-E1-14 p.3, p.11" },
+      { "field": "discontinued status", "text": "No G7SA model marked discontinued", "why": "Datasheet J120-E1-14 (©2000-2026) lists all five models as current.", "source": "Datasheet J120-E1-14 p.2" }
+    ],
+    "needs_manual_download": [
+      { "label": "G7SA datasheet J120-E1 (fa.omron.co.jp, 403)", "url": "https://www.fa.omron.co.jp/data_pdf/cat/g7sa_j120-e1_12_11_csm1269.pdf" }
+    ]
+  }
+}

@@ -1,0 +1,1390 @@
+{
+  "name": "G6B Series",
+  "slug": "g6b-series",
+  "tagline": "Compact output relay for control equipment: 5 A or 8 A contacts, 1 or 2 poles, mounted on a PCB or in a P6B socket.",
+  "tagline_th": "รีเลย์เอาต์พุตขนาดเล็กสำหรับอุปกรณ์ควบคุม หน้าสัมผัส 5 A หรือ 8 A แบบ 1 หรือ 2 ขั้ว ติดตั้งบน PCB หรือเสียบซ็อกเก็ต P6B",
+  "description": "G6B is Omron's miniature power relay for the output circuits of control equipment. One-pole models switch 5 A, or 8 A in the high-capacity type, and two-pole models switch 5 A at 250 VAC or 30 VDC (resistive load), in SPST-NO, SPST-NO + SPST-NC, DPST-NO and DPST-NC forms. The coil and contacts are insulated for 3,000 VAC (2,000 VAC on double-winding latching models), and the standard coil uses about 200 mW. Latching models, AgSnIn-contact (-FD) models for loads that generate surge voltage, and -ND models with a built-in operation indicator and surge absorption diode are also available. Relays with -P6B in the model number plug into P6B sockets. Omron also offers the G6B-4 Terminal Relay series with 4-point output.",
+  "description_th": "G6B คือรีเลย์กำลังขนาดเล็กของ Omron สำหรับวงจรเอาต์พุตของอุปกรณ์ควบคุม รุ่น 1 ขั้วสวิตช์ได้ 5 A หรือ 8 A ในรุ่น high-capacity ส่วนรุ่น 2 ขั้วสวิตช์ได้ 5 A ที่ 250 VAC หรือ 30 VDC (โหลดความต้านทาน) มีรูปแบบ SPST-NO, SPST-NO + SPST-NC, DPST-NO และ DPST-NC ฉนวนระหว่างคอยล์กับหน้าสัมผัสทนได้ 3,000 VAC (รุ่น double-winding latching 2,000 VAC) คอยล์มาตรฐานใช้กำลังไฟประมาณ 200 mW มีรุ่น latching, รุ่นหน้าสัมผัส AgSnIn (-FD) สำหรับโหลดที่ทำให้เกิดแรงดันเสิร์จ และรุ่น -ND ที่มีไฟแสดงการทำงานกับไดโอดดูดซับเสิร์จในตัว รุ่นที่มี -P6B ในชื่อรุ่นใช้เสียบกับซ็อกเก็ต P6B นอกจากนี้ Omron ยังมี Terminal Relay ตระกูล G6B-4 แบบเอาต์พุต 4 จุด",
+  "applications_en": "Output circuits of control equipment",
+  "applications_th": "วงจรเอาต์พุตของอุปกรณ์ควบคุม",
+  "catalog_url": "https://omronfs.omron.com/en_US/ecb/products/pdf/en-g6b.pdf",
+  "model_prefixes": "G6B-,G6BU-,G6BK-",
+  "key_specs": [
+    {
+      "value": "5 / 8 A",
+      "label_en": "Rated load",
+      "label_th": "โหลดพิกัด",
+      "note_en": "250 VAC / 30 VDC, resistive",
+      "note_th": "250 VAC / 30 VDC โหลดความต้านทาน"
+    },
+    {
+      "value": "3,000 VAC",
+      "label_en": "Dielectric strength",
+      "label_th": "ความทนแรงดัน",
+      "note_en": "Double-winding latching: 2,000 VAC",
+      "note_th": "รุ่น double-winding latching 2,000 VAC"
+    },
+    {
+      "value": "200 mW",
+      "label_en": "Coil power",
+      "label_th": "กำลังไฟคอยล์",
+      "note_en": "Approx., 1-pole single-side stable",
+      "note_th": "โดยประมาณ รุ่น 1 ขั้ว single-side stable"
+    },
+    {
+      "value": "−25–70°C",
+      "label_en": "Operating temperature",
+      "label_th": "อุณหภูมิใช้งาน",
+      "note_en": "No icing or condensation",
+      "note_th": "ไม่เป็นน้ำแข็งหรือเกิดหยดน้ำ"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "bolt",
+      "title_en": "High switching current",
+      "title_th": "กระแสสวิตช์สูง",
+      "body_en": "High-capacity models switch 8 A resistive loads",
+      "body_th": "รุ่น high-capacity สวิตช์โหลดความต้านทานได้ 8 A",
+      "note_en": "At 250 VAC or 30 VDC; -FD models 3 A or 5 A",
+      "note_th": "ที่ 250 VAC หรือ 30 VDC; รุ่น -FD 3 A หรือ 5 A",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "High insulation",
+      "title_th": "ฉนวนทนแรงดันสูง",
+      "body_en": "3,000 VAC between coil and contacts, 6 kV impulse",
+      "body_th": "3,000 VAC ระหว่างคอยล์กับหน้าสัมผัส, อิมพัลส์ 6 kV",
+      "note_en": "Lower on latching models",
+      "note_th": "รุ่น latching มีค่าต่ำกว่า",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "Socket mounting",
+      "title_th": "ติดตั้งบนซ็อกเก็ต",
+      "body_en": "P6B sockets let relays be plugged in",
+      "body_th": "ใช้ซ็อกเก็ต P6B เพื่อเสียบรีเลย์ได้",
+      "note_en": "Only for relays with -P6B in the model number",
+      "note_th": "เฉพาะรีเลย์ที่มี -P6B ในชื่อรุ่น",
+      "image": ""
+    },
+    {
+      "icon": "bulb",
+      "title_en": "Indicator and diode",
+      "title_th": "ไฟแสดงและไดโอด",
+      "body_en": "LED and coil surge absorption diode built in",
+      "body_th": "มี LED และไดโอดดูดซับเสิร์จของคอยล์ในตัว",
+      "note_en": "G6B-1177 -ND models",
+      "note_th": "รุ่น G6B-1177 -ND",
+      "image": ""
+    },
+    {
+      "icon": "lock",
+      "title_en": "Latching models",
+      "title_th": "รุ่น latching",
+      "body_en": "Single-winding or double-winding set and reset coils",
+      "body_th": "เลือกคอยล์ set/reset แบบ single หรือ double winding",
+      "note_en": "G6BU and G6BK models",
+      "note_th": "รุ่น G6BU และ G6BK",
+      "image": ""
+    },
+    {
+      "icon": "wave-sine",
+      "title_en": "AgSnIn contacts",
+      "title_th": "หน้าสัมผัส AgSnIn",
+      "body_en": "Resist welding under inductive and inrush loads",
+      "body_th": "ทนการเชื่อมติดเมื่อใช้โหลดเหนี่ยวนำและกระแสกระชาก",
+      "note_en": "-FD models",
+      "note_th": "รุ่น -FD",
+      "image": ""
+    },
+    {
+      "icon": "certificate",
+      "title_en": "Safety approvals",
+      "title_th": "มาตรฐานความปลอดภัย",
+      "body_en": "UL and CSA certified, with EN/IEC TÜV ratings",
+      "body_th": "ผ่าน UL และ CSA พร้อมพิกัด EN/IEC จาก TÜV",
+      "note_en": "Depending on model",
+      "note_th": "ขึ้นอยู่กับรุ่น",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Contacts",
+      "title_th": "หน้าสัมผัส",
+      "rows": [
+        {
+          "label_en": "Contact form",
+          "label_th": "รูปแบบหน้าสัมผัส",
+          "value": "SPST-NO, SPST-NO + SPST-NC, DPST-NO, DPST-NC"
+        },
+        {
+          "label_en": "Rated load, resistive",
+          "label_th": "โหลดพิกัด ความต้านทาน",
+          "value": "2 A, 5 A or 8 A at 250 VAC / 30 VDC (-FD models 3 A or 5 A)"
+        },
+        {
+          "label_en": "Max. switching voltage",
+          "label_th": "แรงดันสวิตช์สูงสุด",
+          "value": "380 VAC, 125 VDC"
+        }
+      ]
+    },
+    {
+      "title_en": "Coil",
+      "title_th": "คอยล์",
+      "rows": [
+        {
+          "label_en": "Rated voltage",
+          "label_th": "แรงดันพิกัด",
+          "value": "5, 6, 12, 24 VDC (depending on model)"
+        },
+        {
+          "label_en": "Power consumption",
+          "label_th": "กำลังไฟคอยล์",
+          "value": "Approx. 200 to 300 mW (depending on model)"
+        },
+        {
+          "label_en": "Operate / release time",
+          "label_th": "เวลาทำงาน / ปล่อย",
+          "value": "10 ms max. / 10 ms max."
+        }
+      ]
+    },
+    {
+      "title_en": "Insulation and environment",
+      "title_th": "ฉนวนและสภาพแวดล้อม",
+      "rows": [
+        {
+          "label_en": "Dielectric strength",
+          "label_th": "ความทนแรงดัน",
+          "value": "3,000 VAC for 1 min between coil and contacts (double-winding latching 2,000 VAC)"
+        },
+        {
+          "label_en": "Electrical durability",
+          "label_th": "อายุทางไฟฟ้า",
+          "value": "100,000 operations min."
+        },
+        {
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิใช้งาน",
+          "value": "−25 to 70°C"
+        }
+      ]
+    }
+  ],
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Output circuits of control equipment",
+      "title_th": "วงจรเอาต์พุตของอุปกรณ์ควบคุม"
+    }
+  ],
+  "sources": [
+    {
+      "label": "G6B PCB Power Relay datasheet (Cat. No. K021-E1-16), p.1-12",
+      "url": "https://omronfs.omron.com/en_US/ecb/products/pdf/en-g6b.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Rated load conditions",
+        "label_th": "เงื่อนไขโหลดพิกัด",
+        "value": "250 VAC or 30 VDC; inductive load cosφ = 0.4, L/R = 7 ms"
+      },
+      {
+        "label_en": "Max. switching voltage",
+        "label_th": "แรงดันสวิตช์สูงสุด",
+        "value": "380 VAC, 125 VDC"
+      },
+      {
+        "label_en": "Coil current / resistance, 1-pole and single-winding latching",
+        "label_th": "กระแส / ความต้านทานคอยล์ รุ่น 1 ขั้ว และ single-winding latching",
+        "value": "5 V: 40 mA / 125 Ω; 6 V: 33.3 mA / 180 Ω; 12 V: 16.7 mA / 720 Ω; 24 V: 8.3 mA / 2,880 Ω"
+      },
+      {
+        "label_en": "Coil current / resistance, 2-pole",
+        "label_th": "กระแส / ความต้านทานคอยล์ รุ่น 2 ขั้ว",
+        "value": "5 V: 60 mA / 83.3 Ω; 6 V: 50 mA / 120 Ω; 12 V: 25 mA / 480 Ω; 24 V: 12.5 mA / 1,920 Ω"
+      },
+      {
+        "label_en": "Coil current / resistance, double-winding latching",
+        "label_th": "กระแส / ความต้านทานคอยล์ double-winding latching",
+        "value": "Set and reset coils: 5 V: 56 mA / 89.2 Ω; 6 V: 46.8 mA / 128.5 Ω; 12 V: 23.3 mA / 515 Ω; 24 V: 11.7 mA / 2,060 Ω"
+      },
+      {
+        "label_en": "Coil current / resistance, -ND models",
+        "label_th": "กระแส / ความต้านทานคอยล์ รุ่น -ND",
+        "value": "5 V: 43 mA / 116 Ω; 12 V: 19.7 mA / 610 Ω; 24 V: 11.3 mA / 2,120 Ω"
+      },
+      {
+        "label_en": "Operate (set) time",
+        "label_th": "เวลาทำงาน (set)",
+        "value": "10 ms max."
+      },
+      {
+        "label_en": "Release (reset) time",
+        "label_th": "เวลาปล่อย (reset)",
+        "value": "10 ms max."
+      },
+      {
+        "label_en": "Min. set / reset pulse width",
+        "label_th": "ความกว้างพัลส์ set / reset ต่ำสุด",
+        "value": "Latching models: 15 ms at 23°C"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "1,000 MΩ min. at 500 VDC"
+      },
+      {
+        "label_en": "Dielectric strength, other",
+        "label_th": "ความทนแรงดัน อื่นๆ",
+        "value": "1,000 VAC between contacts of same polarity; 2,000 VAC between contacts of different polarity (2-pole); 250 VAC between set and reset coils (double-winding latching); 1 min"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "10–55–10 Hz, 0.75 mm single amplitude (destruction and malfunction)"
+      },
+      {
+        "label_en": "Shock resistance, destruction",
+        "label_th": "ทนแรงกระแทก (เสียหาย)",
+        "value": "1,000 m/s²"
+      },
+      {
+        "label_en": "Mechanical durability",
+        "label_th": "อายุทางกล",
+        "value": "50,000,000 operations min. at 18,000 operations/h"
+      },
+      {
+        "label_en": "Electrical durability",
+        "label_th": "อายุทางไฟฟ้า",
+        "value": "100,000 operations min. at 1,800 operations/h under rated load"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "−25 to 70°C (no icing or condensation)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นใช้งาน",
+        "value": "5% to 85%"
+      },
+      {
+        "label_en": "Enclosure",
+        "label_th": "โครงสร้างตัวเรือน",
+        "value": "Fully sealed; G6B-1177 -ND models are flux-resistant (do not wash)"
+      },
+      {
+        "label_en": "Coil polarity",
+        "label_th": "ขั้วคอยล์",
+        "value": "Terminals 5, 6 (+) and 1, 2 (−); reverse-polarity models have -1 in the model number"
+      },
+      {
+        "label_en": "Washable option",
+        "label_th": "ตัวเลือกล้างด้วยอัลตราโซนิก",
+        "value": "-U models are ultrasonically cleanable (selected models)"
+      },
+      {
+        "label_en": "Approvals",
+        "label_th": "มาตรฐานที่ผ่านการรับรอง",
+        "value": "UL (File No. E41643), CSA (File No. LR31928), EN/IEC TÜV (Reg. No. R50158246); covered models depend on the standard"
+      }
+    ],
+    "columns": [
+      {
+        "key": "form",
+        "label_en": "Contact form",
+        "label_th": "รูปแบบหน้าสัมผัส",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "func",
+        "label_en": "Relay function",
+        "label_th": "ชนิดรีเลย์",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "term",
+        "label_en": "Terminals",
+        "label_th": "ขั้วต่อ",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "mat",
+        "label_en": "Contact material",
+        "label_th": "วัสดุหน้าสัมผัส",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "coil",
+        "label_en": "Coil voltage",
+        "label_th": "แรงดันคอยล์",
+        "unit": "VDC",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "socket",
+        "label_en": "Socket for -P6B version",
+        "label_th": "ซ็อกเก็ตสำหรับรุ่น -P6B",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "res",
+        "label_en": "Resistive load",
+        "label_th": "โหลดความต้านทาน",
+        "unit": "A",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "ind",
+        "label_en": "Inductive load",
+        "label_th": "โหลดเหนี่ยวนำ",
+        "unit": "A",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "carry",
+        "label_en": "Carry / max. switching current",
+        "label_th": "กระแสพิกัด / สวิตช์สูงสุด",
+        "unit": "A",
+        "tab": "Ratings",
+        "short_label_en": "Carry / switching (A)",
+        "short_label_th": "พิกัด / สวิตช์สูงสุด (A)",
+        "align": "right"
+      },
+      {
+        "key": "min",
+        "label_en": "Min. load, P level",
+        "label_th": "โหลดต่ำสุด P level",
+        "unit": "",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "cr",
+        "label_en": "Contact resistance, max.",
+        "label_th": "ความต้านทานหน้าสัมผัสสูงสุด",
+        "unit": "mΩ",
+        "tab": "Ratings",
+        "short_label_en": "Contact res., max. (mΩ)",
+        "short_label_th": "ต้านทานหน้าสัมผัส (mΩ)",
+        "align": "right"
+      },
+      {
+        "key": "dim",
+        "label_en": "Dimensions (L × W × H), max.",
+        "label_th": "ขนาดสูงสุด (ย × ก × ส)",
+        "unit": "mm",
+        "tab": "Ratings",
+        "short_label_en": "L × W × H, max. (mm)",
+        "short_label_th": "ย × ก × ส สูงสุด (mm)",
+        "align": "left"
+      },
+      {
+        "key": "wt",
+        "label_en": "Weight, approx.",
+        "label_th": "น้ำหนักโดยประมาณ",
+        "unit": "g",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "pw",
+        "label_en": "Coil power, approx.",
+        "label_th": "กำลังไฟคอยล์โดยประมาณ",
+        "unit": "mW",
+        "tab": "Coil and insulation",
+        "short_label_en": "",
+        "short_label_th": "กำลังไฟคอยล์ (mW)",
+        "align": "right"
+      },
+      {
+        "key": "op",
+        "label_en": "Must operate / release voltage",
+        "label_th": "แรงดันทำงาน / ปล่อย",
+        "unit": "% of rated",
+        "tab": "Coil and insulation",
+        "short_label_en": "Operate / release (%)",
+        "short_label_th": "ทำงาน / ปล่อย (%)",
+        "align": "right"
+      },
+      {
+        "key": "mx",
+        "label_en": "Max. coil voltage at 23°C",
+        "label_th": "แรงดันคอยล์สูงสุดที่ 23°C",
+        "unit": "%",
+        "tab": "Coil and insulation",
+        "short_label_en": "Max. coil voltage (%)",
+        "short_label_th": "แรงดันคอยล์สูงสุด (%)",
+        "align": "right"
+      },
+      {
+        "key": "di",
+        "label_en": "Dielectric, coil–contacts",
+        "label_th": "ทนแรงดัน คอยล์–หน้าสัมผัส",
+        "unit": "VAC",
+        "tab": "Coil and insulation",
+        "short_label_en": "Coil–contacts (VAC)",
+        "short_label_th": "คอยล์–หน้าสัมผัส (VAC)",
+        "align": "right"
+      },
+      {
+        "key": "im",
+        "label_en": "Impulse withstand",
+        "label_th": "ทนแรงดันอิมพัลส์",
+        "unit": "kV",
+        "tab": "Coil and insulation",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "sh",
+        "label_en": "Shock, malfunction",
+        "label_th": "ทนแรงกระแทก (ทำงานผิดพลาด)",
+        "unit": "m/s²",
+        "tab": "Coil and insulation",
+        "short_label_en": "",
+        "short_label_th": "ทนแรงกระแทก (m/s²)",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "G6B-1184P-US",
+        "specs": {
+          "form": "SPST-NO",
+          "func": "Single-side stable",
+          "term": "Straight PCB",
+          "mat": "Au alloy + Ag",
+          "coil": "5, 12, 24",
+          "socket": "–",
+          "res": "2",
+          "ind": "0.5",
+          "carry": "2",
+          "min": "1 mA at 1 VDC",
+          "cr": "50",
+          "dim": "20 × 10 × 10",
+          "wt": "3.5",
+          "pw": "200",
+          "op": "70 / 10",
+          "mx": "160",
+          "di": "3,000",
+          "im": "–",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-1114P-US",
+        "specs": {
+          "form": "SPST-NO",
+          "func": "Single-side stable",
+          "term": "Straight PCB",
+          "mat": "Standard (Ag alloy)",
+          "coil": "5, 6, 12, 24",
+          "socket": "P6B-04P",
+          "res": "5",
+          "ind": "2",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 10 × 10",
+          "wt": "3.5–4.6",
+          "pw": "200",
+          "op": "70 / 10",
+          "mx": "160",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-1114P-FD-US",
+        "specs": {
+          "form": "SPST-NO",
+          "func": "Single-side stable",
+          "term": "Straight PCB",
+          "mat": "AgSnIn",
+          "coil": "5, 6, 12, 24",
+          "socket": "P6B-04P",
+          "res": "3",
+          "ind": "2",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 10 × 10",
+          "wt": "3.5–4.6",
+          "pw": "200",
+          "op": "70 / 10",
+          "mx": "160",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-1114C-US",
+        "specs": {
+          "form": "SPST-NO",
+          "func": "Single-side stable",
+          "term": "Self-clinching PCB",
+          "mat": "Standard (Ag alloy)",
+          "coil": "5, 6, 12, 24",
+          "socket": "–",
+          "res": "5",
+          "ind": "2",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 10 × 10",
+          "wt": "3.5–4.6",
+          "pw": "200",
+          "op": "70 / 10",
+          "mx": "160",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-1114C-FD-US",
+        "specs": {
+          "form": "SPST-NO",
+          "func": "Single-side stable",
+          "term": "Self-clinching PCB",
+          "mat": "AgSnIn",
+          "coil": "12, 24",
+          "socket": "–",
+          "res": "3",
+          "ind": "2",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 10 × 10",
+          "wt": "3.5–4.6",
+          "pw": "200",
+          "op": "70 / 10",
+          "mx": "160",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-1174P-US",
+        "specs": {
+          "form": "SPST-NO",
+          "func": "Single-side stable",
+          "term": "Straight PCB",
+          "mat": "Standard (Ag alloy)",
+          "coil": "5, 6, 12, 24",
+          "socket": "P6B-04P",
+          "res": "8",
+          "ind": "2",
+          "carry": "8",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20.2 × 10 × 12.5",
+          "wt": "3.5–4.6",
+          "pw": "200",
+          "op": "70 / 10",
+          "mx": "160",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-1174P-FD-US",
+        "specs": {
+          "form": "SPST-NO",
+          "func": "Single-side stable",
+          "term": "Straight PCB",
+          "mat": "AgSnIn",
+          "coil": "5, 6, 12, 24",
+          "socket": "P6B-04P",
+          "res": "5",
+          "ind": "2",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20.2 × 10 × 12.5",
+          "wt": "3.5–4.6",
+          "pw": "200",
+          "op": "70 / 10",
+          "mx": "160",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-1174C-US",
+        "specs": {
+          "form": "SPST-NO",
+          "func": "Single-side stable",
+          "term": "Self-clinching PCB",
+          "mat": "Standard (Ag alloy)",
+          "coil": "5, 12, 24",
+          "socket": "–",
+          "res": "8",
+          "ind": "2",
+          "carry": "8",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20.2 × 10 × 12.5",
+          "wt": "3.5–4.6",
+          "pw": "200",
+          "op": "70 / 10",
+          "mx": "160",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-1174C-FD-US",
+        "specs": {
+          "form": "SPST-NO",
+          "func": "Single-side stable",
+          "term": "Self-clinching PCB",
+          "mat": "AgSnIn",
+          "coil": "5, 12, 24",
+          "socket": "–",
+          "res": "5",
+          "ind": "2",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20.2 × 10 × 12.5",
+          "wt": "3.5–4.6",
+          "pw": "200",
+          "op": "70 / 10",
+          "mx": "160",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-1177P-ND-US",
+        "specs": {
+          "form": "SPST-NO",
+          "func": "Single-side stable, LED + diode",
+          "term": "Straight PCB",
+          "mat": "Standard (Ag alloy)",
+          "coil": "5, 12, 24",
+          "socket": "P6B-04P",
+          "res": "8",
+          "ind": "2",
+          "carry": "8",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20.2 × 10 × 15",
+          "wt": "5.4",
+          "pw": "200–275",
+          "op": "70 / 10",
+          "mx": "130",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-1177P-FD-ND-US",
+        "specs": {
+          "form": "SPST-NO",
+          "func": "Single-side stable, LED + diode",
+          "term": "Straight PCB",
+          "mat": "AgSnIn",
+          "coil": "5, 12, 24",
+          "socket": "P6B-04P",
+          "res": "5",
+          "ind": "2",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20.2 × 10 × 15",
+          "wt": "5.4",
+          "pw": "200–275",
+          "op": "70 / 10",
+          "mx": "130",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-1177C-ND-US",
+        "specs": {
+          "form": "SPST-NO",
+          "func": "Single-side stable, LED + diode",
+          "term": "Self-clinching PCB",
+          "mat": "Standard (Ag alloy)",
+          "coil": "5, 12, 24",
+          "socket": "–",
+          "res": "8",
+          "ind": "2",
+          "carry": "8",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20.2 × 10 × 15",
+          "wt": "5.4",
+          "pw": "200–275",
+          "op": "70 / 10",
+          "mx": "130",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-1177C-FD-ND-US",
+        "specs": {
+          "form": "SPST-NO",
+          "func": "Single-side stable, LED + diode",
+          "term": "Self-clinching PCB",
+          "mat": "AgSnIn",
+          "coil": "12, 24",
+          "socket": "–",
+          "res": "5",
+          "ind": "2",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20.2 × 10 × 15",
+          "wt": "5.4",
+          "pw": "200–275",
+          "op": "70 / 10",
+          "mx": "130",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6BU-1114P-US",
+        "specs": {
+          "form": "SPST-NO",
+          "func": "Single-winding latching",
+          "term": "Straight PCB",
+          "mat": "Standard (Ag alloy)",
+          "coil": "5, 6, 12, 24",
+          "socket": "P6B-04P",
+          "res": "5",
+          "ind": "2",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 10 × 10",
+          "wt": "3.5",
+          "pw": "200",
+          "op": "70 / 70",
+          "mx": "160",
+          "di": "3,000",
+          "im": "4.5",
+          "sh": "300"
+        }
+      },
+      {
+        "model_code": "G6BU-1114P-FD-US",
+        "specs": {
+          "form": "SPST-NO",
+          "func": "Single-winding latching",
+          "term": "Straight PCB",
+          "mat": "AgSnIn",
+          "coil": "5, 12, 24",
+          "socket": "–",
+          "res": "3",
+          "ind": "2",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 10 × 10",
+          "wt": "3.5",
+          "pw": "200",
+          "op": "70 / 70",
+          "mx": "160",
+          "di": "3,000",
+          "im": "4.5",
+          "sh": "300"
+        }
+      },
+      {
+        "model_code": "G6BU-1114C-US",
+        "specs": {
+          "form": "SPST-NO",
+          "func": "Single-winding latching",
+          "term": "Self-clinching PCB",
+          "mat": "Standard (Ag alloy)",
+          "coil": "12",
+          "socket": "–",
+          "res": "5",
+          "ind": "2",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 10 × 10",
+          "wt": "3.5",
+          "pw": "200",
+          "op": "70 / 70",
+          "mx": "160",
+          "di": "3,000",
+          "im": "4.5",
+          "sh": "300"
+        }
+      },
+      {
+        "model_code": "G6BK-1114P-US",
+        "specs": {
+          "form": "SPST-NO",
+          "func": "Double-winding latching",
+          "term": "Straight PCB",
+          "mat": "Standard (Ag alloy)",
+          "coil": "5, 6, 12, 24",
+          "socket": "P6B-06P",
+          "res": "5",
+          "ind": "2",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 10 × 10",
+          "wt": "3.7",
+          "pw": "280",
+          "op": "70 / 70",
+          "mx": "130",
+          "di": "2,000",
+          "im": "4.5",
+          "sh": "300"
+        }
+      },
+      {
+        "model_code": "G6BK-1114P-FD-US",
+        "specs": {
+          "form": "SPST-NO",
+          "func": "Double-winding latching",
+          "term": "Straight PCB",
+          "mat": "AgSnIn",
+          "coil": "5, 6, 12, 24",
+          "socket": "–",
+          "res": "3",
+          "ind": "2",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 10 × 10",
+          "wt": "3.7",
+          "pw": "280",
+          "op": "70 / 70",
+          "mx": "130",
+          "di": "2,000",
+          "im": "4.5",
+          "sh": "300"
+        }
+      },
+      {
+        "model_code": "G6BK-1114C-US",
+        "specs": {
+          "form": "SPST-NO",
+          "func": "Double-winding latching",
+          "term": "Self-clinching PCB",
+          "mat": "Standard (Ag alloy)",
+          "coil": "5, 6, 12, 24",
+          "socket": "–",
+          "res": "5",
+          "ind": "2",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 10 × 10",
+          "wt": "3.7",
+          "pw": "280",
+          "op": "70 / 70",
+          "mx": "130",
+          "di": "2,000",
+          "im": "4.5",
+          "sh": "300"
+        }
+      },
+      {
+        "model_code": "G6BK-1114C-FD-US",
+        "specs": {
+          "form": "SPST-NO",
+          "func": "Double-winding latching",
+          "term": "Self-clinching PCB",
+          "mat": "AgSnIn",
+          "coil": "24",
+          "socket": "–",
+          "res": "3",
+          "ind": "2",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 10 × 10",
+          "wt": "3.7",
+          "pw": "280",
+          "op": "70 / 70",
+          "mx": "130",
+          "di": "2,000",
+          "im": "4.5",
+          "sh": "300"
+        }
+      },
+      {
+        "model_code": "G6B-2114P-US",
+        "specs": {
+          "form": "SPST-NO + SPST-NC",
+          "func": "Single-side stable",
+          "term": "Straight PCB",
+          "mat": "Standard (Ag alloy)",
+          "coil": "5, 6, 12, 24",
+          "socket": "P6B-26P",
+          "res": "5",
+          "ind": "1.5",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 11 × 11",
+          "wt": "4.5",
+          "pw": "300",
+          "op": "80 / 10",
+          "mx": "140",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-2114P-FD-US",
+        "specs": {
+          "form": "SPST-NO + SPST-NC",
+          "func": "Single-side stable",
+          "term": "Straight PCB",
+          "mat": "AgSnIn",
+          "coil": "5, 6, 12, 24",
+          "socket": "–",
+          "res": "3",
+          "ind": "1.5",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 11 × 11",
+          "wt": "4.5",
+          "pw": "300",
+          "op": "80 / 10",
+          "mx": "140",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-2114C-US",
+        "specs": {
+          "form": "SPST-NO + SPST-NC",
+          "func": "Single-side stable",
+          "term": "Self-clinching PCB",
+          "mat": "Standard (Ag alloy)",
+          "coil": "5, 12, 24",
+          "socket": "–",
+          "res": "5",
+          "ind": "1.5",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 11 × 11",
+          "wt": "4.5",
+          "pw": "300",
+          "op": "80 / 10",
+          "mx": "140",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-2114C-FD-US",
+        "specs": {
+          "form": "SPST-NO + SPST-NC",
+          "func": "Single-side stable",
+          "term": "Self-clinching PCB",
+          "mat": "AgSnIn",
+          "coil": "5, 12",
+          "socket": "–",
+          "res": "3",
+          "ind": "1.5",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 11 × 11",
+          "wt": "4.5",
+          "pw": "300",
+          "op": "80 / 10",
+          "mx": "140",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-2214P-US",
+        "specs": {
+          "form": "DPST-NO",
+          "func": "Single-side stable",
+          "term": "Straight PCB",
+          "mat": "Standard (Ag alloy)",
+          "coil": "5, 6, 12, 24",
+          "socket": "P6B-26P",
+          "res": "5",
+          "ind": "1.5",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 11 × 11",
+          "wt": "4.5",
+          "pw": "300",
+          "op": "80 / 10",
+          "mx": "140",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-2214P-FD-US",
+        "specs": {
+          "form": "DPST-NO",
+          "func": "Single-side stable",
+          "term": "Straight PCB",
+          "mat": "AgSnIn",
+          "coil": "5, 6, 12, 24",
+          "socket": "–",
+          "res": "3",
+          "ind": "1.5",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 11 × 11",
+          "wt": "4.5",
+          "pw": "300",
+          "op": "80 / 10",
+          "mx": "140",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-2214C-US",
+        "specs": {
+          "form": "DPST-NO",
+          "func": "Single-side stable",
+          "term": "Self-clinching PCB",
+          "mat": "Standard (Ag alloy)",
+          "coil": "5, 12, 24",
+          "socket": "–",
+          "res": "5",
+          "ind": "1.5",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 11 × 11",
+          "wt": "4.5",
+          "pw": "300",
+          "op": "80 / 10",
+          "mx": "140",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-2214C-FD-US",
+        "specs": {
+          "form": "DPST-NO",
+          "func": "Single-side stable",
+          "term": "Self-clinching PCB",
+          "mat": "AgSnIn",
+          "coil": "5, 12, 24",
+          "socket": "–",
+          "res": "3",
+          "ind": "1.5",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 11 × 11",
+          "wt": "4.5",
+          "pw": "300",
+          "op": "80 / 10",
+          "mx": "140",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-2014P-US",
+        "specs": {
+          "form": "DPST-NC",
+          "func": "Single-side stable",
+          "term": "Straight PCB",
+          "mat": "Standard (Ag alloy)",
+          "coil": "5, 6, 12, 24",
+          "socket": "P6B-26P",
+          "res": "5",
+          "ind": "1.5",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 11 × 11",
+          "wt": "4.5",
+          "pw": "300",
+          "op": "80 / 10",
+          "mx": "140",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-2014P-FD-US",
+        "specs": {
+          "form": "DPST-NC",
+          "func": "Single-side stable",
+          "term": "Straight PCB",
+          "mat": "AgSnIn",
+          "coil": "5, 6, 12, 24",
+          "socket": "–",
+          "res": "3",
+          "ind": "1.5",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 11 × 11",
+          "wt": "4.5",
+          "pw": "300",
+          "op": "80 / 10",
+          "mx": "140",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-2014C-US",
+        "specs": {
+          "form": "DPST-NC",
+          "func": "Single-side stable",
+          "term": "Self-clinching PCB",
+          "mat": "Standard (Ag alloy)",
+          "coil": "5, 6, 12, 24",
+          "socket": "–",
+          "res": "5",
+          "ind": "1.5",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 11 × 11",
+          "wt": "4.5",
+          "pw": "300",
+          "op": "80 / 10",
+          "mx": "140",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      },
+      {
+        "model_code": "G6B-2014C-FD-US",
+        "specs": {
+          "form": "DPST-NC",
+          "func": "Single-side stable",
+          "term": "Self-clinching PCB",
+          "mat": "AgSnIn",
+          "coil": "12, 24",
+          "socket": "–",
+          "res": "3",
+          "ind": "1.5",
+          "carry": "5",
+          "min": "10 mA at 5 VDC",
+          "cr": "30",
+          "dim": "20 × 11 × 11",
+          "wt": "4.5",
+          "pw": "300",
+          "op": "80 / 10",
+          "mx": "140",
+          "di": "3,000",
+          "im": "6",
+          "sh": "100"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "P6B-04P",
+        "category_en": "Socket",
+        "category_th": "ซ็อกเก็ต",
+        "description_en": "For 1-pole single-side stable and single-winding latching -P6B relays; 8 A models are derated to 5 A",
+        "description_th": "สำหรับรีเลย์ -P6B 1 ขั้ว single-side stable และ single-winding latching; รุ่น 8 A ลดพิกัดเหลือ 5 A"
+      },
+      {
+        "model_code": "P6B-06P",
+        "category_en": "Socket",
+        "category_th": "ซ็อกเก็ต",
+        "description_en": "For G6BK-1114P-US-P6B (double-winding latching)",
+        "description_th": "สำหรับ G6BK-1114P-US-P6B (double-winding latching)"
+      },
+      {
+        "model_code": "P6B-26P",
+        "category_en": "Socket",
+        "category_th": "ซ็อกเก็ต",
+        "description_en": "For 2-pole -P6B relays",
+        "description_th": "สำหรับรีเลย์ -P6B 2 ขั้ว"
+      },
+      {
+        "model_code": "P6B-Y1",
+        "category_en": "Removal tool",
+        "category_th": "เครื่องมือถอด",
+        "description_en": "Not suitable for G6B-1177P models",
+        "description_th": "ใช้กับรุ่น G6B-1177P ไม่ได้"
+      },
+      {
+        "model_code": "P6B-C2",
+        "category_en": "Hold-down clip",
+        "category_th": "คลิปยึด",
+        "description_en": "Not suitable for G6B-1174P and G6B-1177P models",
+        "description_th": "ใช้กับรุ่น G6B-1174P และ G6B-1177P ไม่ได้"
+      }
+    ]
+  },
+  "_report": {
+    "status": "partial",
+    "comparison_sources": [
+      {
+        "label": "K021-E1-16 p.1-12",
+        "url": "https://omronfs.omron.com/en_US/ecb/products/pdf/en-g6b.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / highlights",
+        "text": "Whole text",
+        "why": "Summarized from K021-E1-16 p.1-12."
+      },
+      {
+        "field": "spec_groups",
+        "text": "Whole section",
+        "why": "Summary of the comparison data."
+      },
+      {
+        "field": "model_prefixes",
+        "text": "G6B-,G6BU-,G6BK-",
+        "why": "G6B- also matches G6B-4 terminal relays (G6B-4BND etc.), whose datasheet is not yet included."
+      },
+      {
+        "field": "comparison.models",
+        "text": "32 rows",
+        "why": "All standard models on p.2. Reverse-polarity (-1) and ultrasonically cleanable (-U) variants are noted in common, not listed as rows; their coil voltages differ from the base models (p.2-3)."
+      }
+    ],
+    "review": [
+      {
+        "field": "G6B-4 terminal relays",
+        "text": "No rows for G6B-4BND, G6B-47BND, G6B-48BND, G6B-4CB",
+        "why": "Series is placed in Interface Relay, but the readable datasheet covers only the PCB relay; it names the G6B-4 Terminal Relay series as a related product. Terminal relay datasheets returned 403.",
+        "source": "K021-E1-16 p.1, p.10"
+      },
+      {
+        "field": "comparison.models min",
+        "text": "10 mA at 5 VDC (G6B-1184P-US: 1 mA at 1 VDC)",
+        "why": "Datasheet calls this row 'Failure rate (P level), reference value', measured at 120 operations/min; shown as min. load. p.12 also says not to switch loads under 10 mA, with no exception named for G6B-1184P.",
+        "source": "K021-E1-16 p.5, p.12"
+      },
+      {
+        "field": "comparison.models im / sh, latching",
+        "text": "4.5 kV, 300 m/s² for G6BU and G6BK",
+        "why": "Values are read as spanning both latching columns, from text positions; the PDF could not be rendered as an image.",
+        "source": "K021-E1-16 p.5"
+      },
+      {
+        "field": "comparison.models im G6B-1184P-US",
+        "text": "–",
+        "why": "Datasheet prints '−' for the impulse withstand voltage of this model.",
+        "source": "K021-E1-16 p.5"
+      },
+      {
+        "field": "comparison.models socket",
+        "text": "– for G6BU, G6BK and 2-pole -FD models",
+        "why": "The socket table lists -P6B relays without (-FD) for these types; 1-pole single-side stable types include (-FD).",
+        "source": "K021-E1-16 p.3"
+      },
+      {
+        "field": "comparison.models dim",
+        "text": "L × W × H max.",
+        "why": "Assigned from dimension drawings by text only; the drawings could not be viewed.",
+        "source": "K021-E1-16 p.7-9"
+      },
+      {
+        "field": "comparison.models pw G6B-1177 -ND",
+        "text": "200–275 mW",
+        "why": "Approx. 200 mW at 5 VDC, 240 mW at 12 VDC, 275 mW at 24 VDC.",
+        "source": "K021-E1-16 p.4"
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "label": "G6B-4@@ND / G3S4 terminal relay datasheet (CSM_G6B-4__ND_G3S4_DS_E_5_1)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/g6b-4__nd_g3s4_ds_e_5_1_csm1057979.pdf?id=901",
+        "why": "403"
+      },
+      {
+        "label": "Terminal relay options (CSM_TerminalRelay_OP_E_2_2)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/terminalrelay_op_e_2_2_csm37.pdf?id=901",
+        "why": "403"
+      }
+    ],
+    "discontinued": "The datasheet does not mark any model as discontinued."
+  }
+}

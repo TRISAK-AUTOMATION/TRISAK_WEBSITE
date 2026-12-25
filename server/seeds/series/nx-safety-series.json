@@ -1,0 +1,895 @@
+{
+  "name": "NX Safety Series",
+  "slug": "nx-safety-series",
+  "tagline": "Omron NX-series Safety Control Units that build safety into machine automation, PLe/Category 4 and SIL3 certified.",
+  "tagline_th": "Safety Control Unit ตระกูล NX ของ Omron รวมระบบความปลอดภัยเข้ากับระบบควบคุมเครื่องจักร ได้รับการรับรอง PLe/Category 4 และ SIL3",
+  "description": "The NX Safety Series is a set of Safety CPU Units and Safety I/O Units that mount on the NX bus next to standard NX I/O, certified to EN ISO 13849-1 PLe/Category 4 and IEC 61508 SIL3. The NX-SL3300 and NX-SL3500 Safety CPU Units sit on an NX-series EtherCAT Coupler and talk to the safety I/O over Safety over EtherCAT (FSoE), handling up to 256 or 1,024 safety I/O points. The NX-SL5500 and NX-SL5700 mount on an NX-CSG320 Communication Control Unit or NX102 CPU Unit and add CIP Safety on EtherNet/IP, with up to 2,032 safety I/O points and 254 safety I/O connections. Safety Input Units come with 4 or 8 inputs; the 4-point NX-SIH400 connects Omron non-contact door switches, single-beam safety sensors, safety mats and safety edges directly. Safety Output Units come with 2 outputs at 2.0 A per point or 4 outputs at 0.5 A per point. Safety programs are written in Sysmac Studio to IEC 61131-3, with POUs that can be reused across machines.",
+  "description_th": "NX Safety Series คือชุด Safety CPU Unit และ Safety I/O Unit ที่ติดตั้งบน NX bus ร่วมกับ NX I/O ทั่วไป ได้รับการรับรองตาม EN ISO 13849-1 PLe/Category 4 และ IEC 61508 SIL3 รุ่น NX-SL3300 และ NX-SL3500 ติดตั้งบน EtherCAT Coupler ของ NX และสื่อสารกับ safety I/O ผ่าน Safety over EtherCAT (FSoE) รองรับ safety I/O ได้ 256 หรือ 1,024 จุด ส่วนรุ่น NX-SL5500 และ NX-SL5700 ติดตั้งบน Communication Control Unit NX-CSG320 หรือ CPU Unit NX102 และรองรับ CIP Safety บน EtherNet/IP รองรับ safety I/O ได้สูงสุด 2,032 จุด และ safety I/O connection 254 ช่อง Safety Input Unit มีแบบ 4 และ 8 จุด รุ่น NX-SIH400 แบบ 4 จุดต่อ non-contact door switch, single-beam safety sensor, safety mat และ safety edge ของ Omron ได้โดยตรง Safety Output Unit มีแบบ 2 จุด 2.0 A ต่อจุด และแบบ 4 จุด 0.5 A ต่อจุด เขียนโปรแกรมความปลอดภัยใน Sysmac Studio ตามมาตรฐาน IEC 61131-3 และใช้ POU ซ้ำกับเครื่องอื่นได้",
+  "key_specs": [
+    {
+      "value": "PLe / SIL3",
+      "label_en": "Safety level",
+      "label_th": "ระดับความปลอดภัย",
+      "note_en": "EN ISO 13849-1 Cat.4 · IEC 61508",
+      "note_th": "EN ISO 13849-1 Cat.4 · IEC 61508"
+    },
+    {
+      "value": "256–2,032",
+      "label_en": "Safety I/O points",
+      "label_th": "จำนวน safety I/O",
+      "note_en": "Max., depending on Safety CPU Unit",
+      "note_th": "สูงสุด ขึ้นกับรุ่น Safety CPU Unit"
+    },
+    {
+      "value": "4,096 KB",
+      "label_en": "Program capacity",
+      "label_th": "ความจุโปรแกรม",
+      "note_en": "Max., NX-SL5700",
+      "note_th": "สูงสุด รุ่น NX-SL5700"
+    },
+    {
+      "value": "FSoE · CIP",
+      "label_en": "Safety networks",
+      "label_th": "เครือข่าย safety",
+      "note_en": "EtherCAT FSoE · CIP Safety on NX-SL5",
+      "note_th": "EtherCAT FSoE · CIP Safety รุ่น NX-SL5"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "cpu",
+      "title_en": "Two CPU families",
+      "title_th": "CPU 2 ตระกูล",
+      "body_en": "NX-SL3 for EtherCAT, NX-SL5 for EtherNet/IP",
+      "body_th": "NX-SL3 สำหรับ EtherCAT, NX-SL5 สำหรับ EtherNet/IP",
+      "note_en": "NX-SL3300, NX-SL3500, NX-SL5500, NX-SL5700",
+      "note_th": "NX-SL3300, NX-SL3500, NX-SL5500, NX-SL5700",
+      "image": ""
+    },
+    {
+      "icon": "certificate",
+      "title_en": "Certified safety",
+      "title_th": "ได้รับการรับรอง",
+      "body_en": "EN ISO 13849-1 PLe/Category 4 and IEC 61508 SIL3",
+      "body_th": "EN ISO 13849-1 PLe/Category 4 และ IEC 61508 SIL3",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "network",
+      "title_en": "CIP Safety",
+      "title_th": "CIP Safety",
+      "body_en": "Up to 254 safety connections over EtherNet/IP",
+      "body_th": "Safety connection สูงสุด 254 ช่องผ่าน EtherNet/IP",
+      "note_en": "NX-SL5700 with NX-CSG320 or NX102",
+      "note_th": "NX-SL5700 ร่วมกับ NX-CSG320 หรือ NX102",
+      "image": ""
+    },
+    {
+      "icon": "stack-2",
+      "title_en": "NX I/O mixing",
+      "title_th": "ใช้ร่วมกับ NX I/O",
+      "body_en": "Safety Units mount in any order beside standard units",
+      "body_th": "ติดตั้ง Safety Unit สลับกับยูนิตทั่วไปได้ทุกตำแหน่ง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "Direct device connection",
+      "title_th": "ต่ออุปกรณ์ได้โดยตรง",
+      "body_en": "Non-contact switches, safety mats and single-beam sensors wire directly",
+      "body_th": "ต่อ non-contact switch, safety mat และ single-beam sensor ได้โดยตรง",
+      "note_en": "NX-SIH400 · E3ZS, D40A/D40Z, UM, SGE",
+      "note_th": "NX-SIH400 · E3ZS, D40A/D40Z, UM, SGE",
+      "image": ""
+    },
+    {
+      "icon": "bolt",
+      "title_en": "High-current outputs",
+      "title_th": "เอาต์พุตกระแสสูง",
+      "body_en": "2.0 A per point for direct load switching",
+      "body_th": "2.0 A ต่อจุดสำหรับสั่งโหลดโดยตรง",
+      "note_en": "NX-SOH200 · depends on orientation and temperature",
+      "note_th": "NX-SOH200 · ขึ้นกับทิศการติดตั้งและอุณหภูมิ",
+      "image": ""
+    },
+    {
+      "icon": "code",
+      "title_en": "Reusable programs",
+      "title_th": "โปรแกรมใช้ซ้ำได้",
+      "body_en": "IEC 61131-3 POUs built in Sysmac Studio",
+      "body_th": "สร้าง POU ตาม IEC 61131-3 ใน Sysmac Studio",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Safety CPU Units",
+      "title_th": "Safety CPU Unit",
+      "rows": [
+        {
+          "label_en": "NX-SL3300",
+          "label_th": "NX-SL3300",
+          "value": "256 safety I/O points, 512 KB, 32 safety master connections"
+        },
+        {
+          "label_en": "NX-SL3500",
+          "label_th": "NX-SL3500",
+          "value": "1,024 safety I/O points, 2,048 KB, 128 safety master connections"
+        },
+        {
+          "label_en": "NX-SL5500",
+          "label_th": "NX-SL5500",
+          "value": "1,024 safety I/O points, 2,048 KB, 128 safety I/O connections"
+        },
+        {
+          "label_en": "NX-SL5700",
+          "label_th": "NX-SL5700",
+          "value": "2,032 safety I/O points, 4,096 KB, 254 safety I/O connections"
+        }
+      ]
+    },
+    {
+      "title_en": "Safety I/O Units",
+      "title_th": "Safety I/O Unit",
+      "rows": [
+        {
+          "label_en": "NX-SIH400",
+          "label_th": "NX-SIH400",
+          "value": "4 safety inputs, 2 test outputs, Omron special safety input devices"
+        },
+        {
+          "label_en": "NX-SID800",
+          "label_th": "NX-SID800",
+          "value": "8 safety inputs, 2 test outputs"
+        },
+        {
+          "label_en": "NX-SOH200",
+          "label_th": "NX-SOH200",
+          "value": "2 safety outputs, 2.0 A/point"
+        },
+        {
+          "label_en": "NX-SOD400",
+          "label_th": "NX-SOD400",
+          "value": "4 safety outputs, 0.5 A/point, 2.0 A/Unit"
+        }
+      ]
+    },
+    {
+      "title_en": "General",
+      "title_th": "ทั่วไป",
+      "rows": [
+        {
+          "label_en": "Ambient operating temperature",
+          "label_th": "อุณหภูมิใช้งาน",
+          "value": "0–55°C"
+        },
+        {
+          "label_en": "Mounting",
+          "label_th": "การติดตั้ง",
+          "value": "DIN track (IEC 60715 TH35-7.5/TH35-15)"
+        },
+        {
+          "label_en": "Certification",
+          "label_th": "การรับรอง",
+          "value": "EN ISO 13849-1 PLe/Category 4, IEC 61508 SIL3, EN 62061 SIL CL3"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Machine automation with integrated safety\nProduction lines with CIP Safety on EtherNet/IP\nEmergency stop, safety door and safety mat circuits",
+  "applications_th": "ระบบควบคุมเครื่องจักรที่รวมระบบความปลอดภัย\nสายการผลิตที่ใช้ CIP Safety บน EtherNet/IP\nวงจร emergency stop, safety door และ safety mat",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Machine automation with integrated safety",
+      "title_th": "ระบบควบคุมเครื่องจักรที่รวมระบบความปลอดภัย"
+    },
+    {
+      "image": "",
+      "title_en": "Production lines with CIP Safety on EtherNet/IP",
+      "title_th": "สายการผลิตที่ใช้ CIP Safety บน EtherNet/IP"
+    },
+    {
+      "image": "",
+      "title_en": "Emergency stop, safety door and safety mat circuits",
+      "title_th": "วงจร emergency stop, safety door และ safety mat"
+    }
+  ],
+  "catalog_url": "https://assets.omron.com/m/07a8aa86133551e8/original/NX-Series-Safety-Control-Units-NX-SL-NX-SI-NX-SO-Datasheet.pdf",
+  "model_prefixes": "",
+  "sources": [
+    {
+      "label": "NX-series Safety Control Units NX-SL/SI/SO datasheet (F96I-E-02, CSM_NX-SL_SI_SO_E_4_3, © 2017), p.1-14",
+      "url": "https://assets.omron.com/m/07a8aa86133551e8/original/NX-Series-Safety-Control-Units-NX-SL-NX-SI-NX-SO-Datasheet.pdf"
+    },
+    {
+      "label": "NX-CSG/SL5/SI/SO CIP Safety controller datasheet (S73I-E-01, © 2018), p.1-14",
+      "url": "https://assets.omron.com/m/739729a82dd0f391/original/NX-SL5-CIP-Safety-Controller-Datasheet.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Height × depth",
+        "label_th": "สูง × ลึก",
+        "value": "100 × 71 mm"
+      },
+      {
+        "label_en": "I/O refreshing method",
+        "label_th": "วิธี I/O refreshing",
+        "value": "Free-Run refreshing"
+      },
+      {
+        "label_en": "Safety I/O Units: rated voltage",
+        "label_th": "Safety I/O Unit: แรงดันพิกัด",
+        "value": "24 VDC (20.4–28.8 VDC)"
+      },
+      {
+        "label_en": "Safety I/O Units: safety slave connections",
+        "label_th": "Safety I/O Unit: safety slave connection",
+        "value": "1 per Unit"
+      },
+      {
+        "label_en": "Safety input type",
+        "label_th": "ชนิด safety input",
+        "value": "Sinking inputs (PNP), OFF 5 VDC max., 1 mA max."
+      },
+      {
+        "label_en": "Safety output type",
+        "label_th": "ชนิด safety output",
+        "value": "Sourcing outputs (PNP), ON residual 1.2 V max., leakage 0.1 mA max."
+      },
+      {
+        "label_en": "External connection terminals",
+        "label_th": "ขั้วต่อภายนอก",
+        "value": "Safety I/O Units: screwless clamping terminal block; Safety CPU Units: none"
+      },
+      {
+        "label_en": "Ambient operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "0–55°C (upper limit restricted by installation orientation)"
+      },
+      {
+        "label_en": "Ambient operating humidity",
+        "label_th": "ความชื้นขณะใช้งาน",
+        "value": "10–95% (no condensation or icing)"
+      },
+      {
+        "label_en": "Ambient storage temperature",
+        "label_th": "อุณหภูมิเก็บรักษา",
+        "value": "−25–70°C (no condensation or icing)"
+      },
+      {
+        "label_en": "Altitude",
+        "label_th": "ความสูงจากระดับน้ำทะเล",
+        "value": "2,000 m max."
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "5–8.4 Hz: 3.5 mm, 8.4–150 Hz: 9.8 m/s² (IEC 60068-2-6)"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "147 m/s², 3 times each in X, Y, Z (IEC 60068-2-27)"
+      },
+      {
+        "label_en": "Mounting",
+        "label_th": "การติดตั้ง",
+        "value": "DIN track (IEC 60715 TH35-7.5/TH35-15)"
+      },
+      {
+        "label_en": "Certification",
+        "label_th": "การรับรอง",
+        "value": "EN ISO 13849-1 PLe/Category 4, IEC 61508 SIL3, IEC/EN 62061, IEC/EN 61131-2, cULus"
+      },
+      {
+        "label_en": "Programming software",
+        "label_th": "ซอฟต์แวร์เขียนโปรแกรม",
+        "value": "Sysmac Studio, IEC 61131-3"
+      }
+    ],
+    "columns": [
+      {
+        "key": "unit_type",
+        "label_en": "Unit type",
+        "label_th": "ชนิดยูนิต",
+        "unit": "",
+        "tab": "Capacity",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "safety_network",
+        "label_en": "Safety network",
+        "label_th": "เครือข่าย safety",
+        "unit": "",
+        "tab": "Capacity",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "max_io",
+        "label_en": "Max. safety I/O points",
+        "label_th": "จำนวน safety I/O สูงสุด",
+        "unit": "",
+        "tab": "Capacity",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "program",
+        "label_en": "Program capacity",
+        "label_th": "ความจุโปรแกรม",
+        "unit": "KB",
+        "tab": "Capacity",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "connections",
+        "label_en": "Safety connections",
+        "label_th": "Safety connection",
+        "unit": "",
+        "tab": "Capacity",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "unit_version",
+        "label_en": "Unit version",
+        "label_th": "Unit version",
+        "unit": "",
+        "tab": "Capacity",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "safety_inputs",
+        "label_en": "Safety inputs",
+        "label_th": "Safety input",
+        "unit": "",
+        "tab": "I/O",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "test_outputs",
+        "label_en": "Test outputs",
+        "label_th": "Test output",
+        "unit": "",
+        "tab": "I/O",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "input_current",
+        "label_en": "Safety input current",
+        "label_th": "กระแส safety input",
+        "unit": "mA",
+        "tab": "I/O",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "input_on_voltage",
+        "label_en": "Input ON voltage, min.",
+        "label_th": "แรงดัน ON ต่ำสุด",
+        "unit": "VDC",
+        "tab": "I/O",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "special_devices",
+        "label_en": "Omron special safety devices",
+        "label_th": "อุปกรณ์ safety พิเศษของ Omron",
+        "unit": "",
+        "tab": "I/O",
+        "short_label_en": "Special safety devices",
+        "short_label_th": "อุปกรณ์ safety พิเศษ",
+        "align": "left"
+      },
+      {
+        "key": "safety_outputs",
+        "label_en": "Safety outputs",
+        "label_th": "Safety output",
+        "unit": "",
+        "tab": "I/O",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "load_point",
+        "label_en": "Max. load current per point",
+        "label_th": "กระแสโหลดสูงสุดต่อจุด",
+        "unit": "A",
+        "tab": "I/O",
+        "short_label_en": "Load per point (A)",
+        "short_label_th": "โหลดต่อจุด (A)",
+        "align": "right"
+      },
+      {
+        "key": "load_unit",
+        "label_en": "Max. load current per Unit",
+        "label_th": "กระแสโหลดสูงสุดต่อยูนิต",
+        "unit": "A",
+        "tab": "I/O",
+        "short_label_en": "Load per Unit (A)",
+        "short_label_th": "โหลดต่อยูนิต (A)",
+        "align": "right"
+      },
+      {
+        "key": "width",
+        "label_en": "Width",
+        "label_th": "ความกว้าง",
+        "unit": "mm",
+        "tab": "General",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight, max.",
+        "label_th": "น้ำหนักสูงสุด",
+        "unit": "g",
+        "tab": "General",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "power_coupler",
+        "label_en": "NX Unit power, on Coupler Unit",
+        "label_th": "กำลังไฟ NX Unit บน Coupler",
+        "unit": "W",
+        "tab": "General",
+        "short_label_en": "Power, Coupler (W)",
+        "short_label_th": "กำลังไฟ Coupler (W)",
+        "align": "right"
+      },
+      {
+        "key": "power_cpu",
+        "label_en": "NX Unit power, on CPU/CCU",
+        "label_th": "กำลังไฟ NX Unit บน CPU/CCU",
+        "unit": "W",
+        "tab": "General",
+        "short_label_en": "Power, CPU/CCU (W)",
+        "short_label_th": "กำลังไฟ CPU/CCU (W)",
+        "align": "right"
+      },
+      {
+        "key": "io_current",
+        "label_en": "Current from I/O power supply",
+        "label_th": "กระแสจากไฟเลี้ยง I/O",
+        "unit": "mA",
+        "tab": "General",
+        "short_label_en": "I/O supply current (mA)",
+        "short_label_th": "กระแสไฟ I/O (mA)",
+        "align": "right"
+      },
+      {
+        "key": "orientation",
+        "label_en": "Installation orientation",
+        "label_th": "ทิศการติดตั้ง",
+        "unit": "",
+        "tab": "General",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "NX-SL3300",
+        "specs": {
+          "unit_type": "Safety CPU Unit",
+          "safety_network": "FSoE",
+          "max_io": "256",
+          "program": "512",
+          "connections": "32",
+          "unit_version": "1.1",
+          "safety_inputs": "–",
+          "test_outputs": "–",
+          "input_current": "–",
+          "input_on_voltage": "–",
+          "special_devices": "–",
+          "safety_outputs": "–",
+          "load_point": "–",
+          "load_unit": "–",
+          "width": "30",
+          "weight": "75",
+          "power_coupler": "0.90",
+          "power_cpu": "–",
+          "io_current": "0",
+          "orientation": "6 orientations"
+        }
+      },
+      {
+        "model_code": "NX-SL3500",
+        "specs": {
+          "unit_type": "Safety CPU Unit",
+          "safety_network": "FSoE",
+          "max_io": "1,024",
+          "program": "2,048",
+          "connections": "128",
+          "unit_version": "1.1",
+          "safety_inputs": "–",
+          "test_outputs": "–",
+          "input_current": "–",
+          "input_on_voltage": "–",
+          "special_devices": "–",
+          "safety_outputs": "–",
+          "load_point": "–",
+          "load_unit": "–",
+          "width": "30",
+          "weight": "75",
+          "power_coupler": "0.90",
+          "power_cpu": "–",
+          "io_current": "0",
+          "orientation": "6 orientations"
+        }
+      },
+      {
+        "model_code": "NX-SL5500",
+        "specs": {
+          "unit_type": "Safety CPU Unit",
+          "safety_network": "CIP Safety, FSoE",
+          "max_io": "1,024",
+          "program": "2,048",
+          "connections": "128",
+          "unit_version": "1.3",
+          "safety_inputs": "–",
+          "test_outputs": "–",
+          "input_current": "–",
+          "input_on_voltage": "–",
+          "special_devices": "–",
+          "safety_outputs": "–",
+          "load_point": "–",
+          "load_unit": "–",
+          "width": "30",
+          "weight": "130",
+          "power_coupler": "–",
+          "power_cpu": "3.35",
+          "io_current": "0",
+          "orientation": "Upright"
+        }
+      },
+      {
+        "model_code": "NX-SL5700",
+        "specs": {
+          "unit_type": "Safety CPU Unit",
+          "safety_network": "CIP Safety, FSoE",
+          "max_io": "2,032",
+          "program": "4,096",
+          "connections": "254",
+          "unit_version": "1.3",
+          "safety_inputs": "–",
+          "test_outputs": "–",
+          "input_current": "–",
+          "input_on_voltage": "–",
+          "special_devices": "–",
+          "safety_outputs": "–",
+          "load_point": "–",
+          "load_unit": "–",
+          "width": "30",
+          "weight": "130",
+          "power_coupler": "–",
+          "power_cpu": "3.35",
+          "io_current": "0",
+          "orientation": "Upright"
+        }
+      },
+      {
+        "model_code": "NX-SIH400",
+        "specs": {
+          "unit_type": "Safety Input Unit",
+          "safety_network": "–",
+          "max_io": "–",
+          "program": "–",
+          "connections": "–",
+          "unit_version": "1.1",
+          "safety_inputs": "4",
+          "test_outputs": "2",
+          "input_current": "4.5",
+          "input_on_voltage": "11",
+          "special_devices": "Can be connected",
+          "safety_outputs": "–",
+          "load_point": "–",
+          "load_unit": "–",
+          "width": "12",
+          "weight": "70",
+          "power_coupler": "0.70",
+          "power_cpu": "1.10",
+          "io_current": "20",
+          "orientation": "6 orientations on Coupler, upright on CPU/CCU"
+        }
+      },
+      {
+        "model_code": "NX-SID800",
+        "specs": {
+          "unit_type": "Safety Input Unit",
+          "safety_network": "–",
+          "max_io": "–",
+          "program": "–",
+          "connections": "–",
+          "unit_version": "1.0",
+          "safety_inputs": "8",
+          "test_outputs": "2",
+          "input_current": "3.0",
+          "input_on_voltage": "15",
+          "special_devices": "Cannot be connected",
+          "safety_outputs": "–",
+          "load_point": "–",
+          "load_unit": "–",
+          "width": "12",
+          "weight": "70",
+          "power_coupler": "0.75",
+          "power_cpu": "1.10",
+          "io_current": "20",
+          "orientation": "6 orientations on Coupler, upright on CPU/CCU"
+        }
+      },
+      {
+        "model_code": "NX-SOH200",
+        "specs": {
+          "unit_type": "Safety Output Unit",
+          "safety_network": "–",
+          "max_io": "–",
+          "program": "–",
+          "connections": "–",
+          "unit_version": "1.0",
+          "safety_inputs": "–",
+          "test_outputs": "–",
+          "input_current": "–",
+          "input_on_voltage": "–",
+          "special_devices": "–",
+          "safety_outputs": "2",
+          "load_point": "2.0",
+          "load_unit": "4.0 at 40°C, 2.5 at 55°C",
+          "width": "12",
+          "weight": "65",
+          "power_coupler": "0.70",
+          "power_cpu": "1.05",
+          "io_current": "40",
+          "orientation": "6 orientations on Coupler, upright on CPU/CCU"
+        }
+      },
+      {
+        "model_code": "NX-SOD400",
+        "specs": {
+          "unit_type": "Safety Output Unit",
+          "safety_network": "–",
+          "max_io": "–",
+          "program": "–",
+          "connections": "–",
+          "unit_version": "1.0",
+          "safety_inputs": "–",
+          "test_outputs": "–",
+          "input_current": "–",
+          "input_on_voltage": "–",
+          "special_devices": "–",
+          "safety_outputs": "4",
+          "load_point": "0.5",
+          "load_unit": "2.0",
+          "width": "12",
+          "weight": "65",
+          "power_coupler": "0.75",
+          "power_cpu": "1.10",
+          "io_current": "60",
+          "orientation": "6 orientations on Coupler, upright on CPU/CCU"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "NX-CSG320",
+        "category_en": "Communication Control Unit",
+        "category_th": "Communication Control Unit",
+        "description_en": "For NX-SL5, EtherNet/IP with CIP Safety routing, 3 ports, up to 32 NX Units",
+        "description_th": "สำหรับ NX-SL5, EtherNet/IP พร้อม CIP Safety routing, 3 พอร์ต, ต่อ NX Unit ได้สูงสุด 32 ยูนิต"
+      },
+      {
+        "model_code": "NX-ECC201 / NX-ECC202",
+        "category_en": "EtherCAT Coupler Unit",
+        "category_th": "EtherCAT Coupler Unit",
+        "description_en": "For NX-SL3, EtherCAT Slave Terminal with NJ/NX-series CPU Unit",
+        "description_th": "สำหรับ NX-SL3, EtherCAT Slave Terminal ร่วมกับ CPU Unit ตระกูล NJ/NX"
+      },
+      {
+        "model_code": "NX-EIC202",
+        "category_en": "EtherNet/IP Coupler Unit",
+        "category_th": "EtherNet/IP Coupler Unit",
+        "description_en": "Listed in NX-SL3 version table, Sysmac Studio 1.10 or later",
+        "description_th": "ระบุในตารางเวอร์ชันของ NX-SL3, Sysmac Studio 1.10 ขึ้นไป"
+      },
+      {
+        "model_code": "NX-TBA082",
+        "category_en": "Terminal block",
+        "category_th": "เทอร์มินัลบล็อก",
+        "description_en": "8 terminals, for NX-SIH400, NX-SOH200, NX-SOD400",
+        "description_th": "8 ขั้ว สำหรับ NX-SIH400, NX-SOH200, NX-SOD400"
+      },
+      {
+        "model_code": "NX-TBA162",
+        "category_en": "Terminal block",
+        "category_th": "เทอร์มินัลบล็อก",
+        "description_en": "16 terminals, for NX-SID800",
+        "description_th": "16 ขั้ว สำหรับ NX-SID800"
+      },
+      {
+        "model_code": "NX-TBC082",
+        "category_en": "Terminal block",
+        "category_th": "เทอร์มินัลบล็อก",
+        "description_en": "8 terminals with ground terminal mark, for NX-CSG320",
+        "description_th": "8 ขั้ว มีขั้วกราวด์ สำหรับ NX-CSG320"
+      },
+      {
+        "model_code": "NX-AUX02",
+        "category_en": "Coding pins",
+        "category_th": "Coding pin",
+        "description_en": "Unit/terminal block coding pins for 10 Units",
+        "description_th": "Coding pin ของยูนิต/เทอร์มินัลบล็อก สำหรับ 10 ยูนิต"
+      },
+      {
+        "model_code": "HMC-SD291 / HMC-SD491",
+        "category_en": "Memory card",
+        "category_th": "เมมโมรีการ์ด",
+        "description_en": "SD memory card 2 GB / 4 GB, for NX-CSG320",
+        "description_th": "SD memory card 2 GB / 4 GB สำหรับ NX-CSG320"
+      },
+      {
+        "model_code": "SYSMAC-FE001L",
+        "category_en": "Software",
+        "category_th": "ซอฟต์แวร์",
+        "description_en": "Sysmac Studio Safety Edition, 1 license",
+        "description_th": "Sysmac Studio Safety Edition, 1 license"
+      },
+      {
+        "model_code": "SYSMAC-SE200D",
+        "category_en": "Software",
+        "category_th": "ซอฟต์แวร์",
+        "description_en": "Sysmac Studio Standard Edition DVD, media only",
+        "description_th": "Sysmac Studio Standard Edition แบบ DVD (เฉพาะสื่อ)"
+      }
+    ]
+  },
+  "_report": {
+    "status": "partial",
+    "comparison_sources": [
+      {
+        "label": "NX-SL/SI/SO datasheet (F96I-E-02), p.3-8 (ordering, unit specs, version table)",
+        "url": "https://assets.omron.com/m/07a8aa86133551e8/original/NX-Series-Safety-Control-Units-NX-SL-NX-SI-NX-SO-Datasheet.pdf"
+      },
+      {
+        "label": "NX-CSG/SL5/SI/SO datasheet (S73I-E-01), p.3-13 (ordering, NX-SL5 specs, power when mounted on CPU/CCU)",
+        "url": "https://assets.omron.com/m/739729a82dd0f391/original/NX-SL5-CIP-Safety-Controller-Datasheet.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description",
+        "text": "Whole text",
+        "why": "Summarized from both datasheets (features p.1, system configuration p.2, ordering p.3)."
+      },
+      {
+        "field": "highlights",
+        "text": "All titles and bodies",
+        "why": "Condensed from datasheet feature bullets (F96I-E-02 p.1, S73I-E-01 p.1) and ordering tables."
+      },
+      {
+        "field": "key_specs 'Safety I/O points' / 'Safety networks'",
+        "text": "256–2,032 / FSoE · CIP",
+        "why": "Min and max across the four Safety CPU Units; network summary from the two datasheets."
+      },
+      {
+        "field": "applications / application_items",
+        "text": "All three items",
+        "why": "Datasheets only say 'integration of safety into machine automation' and 'integrate safety into production lines'; the circuit item is derived from the connectable device list (E3ZS, D40A/D40Z, UM, SGE)."
+      },
+      {
+        "field": "comparison.models safety_network",
+        "text": "NX-SL3: FSoE; NX-SL5: CIP Safety, FSoE",
+        "why": "NX-SL3 from F96I-E-02 p.1; NX-SL5 lists CIP Safety originator/target and FSoE master connections (S73I-E-01 p.8). '–' for I/O Units (safety slaves, 1 connection each)."
+      },
+      {
+        "field": "comparison.models connections",
+        "text": "Safety connections column",
+        "why": "NX-SL3 value is 'Number of safety master connections'; NX-SL5 value is 'Number of safety master connections *1 = total CIP Safety originator + target + FSoE master connections'. Merged into one column."
+      },
+      {
+        "field": "comparison.models io_current",
+        "text": "0 for Safety CPU Units",
+        "why": "Datasheets say 'No consumption'."
+      },
+      {
+        "field": "comparison.models weight / io_current for I/O Units",
+        "text": "NX-SIH400 & NX-SID800 70 g, 20 mA; NX-SOH200 & NX-SOD400 65 g",
+        "why": "Datasheet tables print a single value spanning both columns; taken as applying to both models."
+      },
+      {
+        "field": "comparison.models power_coupler / power_cpu",
+        "text": "I/O Units: coupler values 0.70/0.75 W; CPU/CCU values 1.10/1.05 W",
+        "why": "From S73I-E-01 p.9, 11 (two mounting cases). NX-SL3 0.90 W listed without mounting condition in F96I-E-02 p.5; NX-SL3 is mounted on an EtherCAT Coupler (system configuration p.2), so put in the Coupler column. NX-SL5 3.35 W mounts on CPU/CCU only."
+      },
+      {
+        "field": "comparison.models orientation",
+        "text": "Installation orientation column",
+        "why": "Shortened from datasheet text; I/O Units on Coupler also have max. 50°C for non-upright orientation (input) or load derating (output)."
+      },
+      {
+        "field": "comparison.common ambient storage temperature",
+        "text": "−25–70°C",
+        "why": "S73I-E-01 p.5 reads -25 to 70°C; F96I-E-02 p.4 text extraction lost the minus sign."
+      },
+      {
+        "field": "scope",
+        "text": "8 models only",
+        "why": "Only these Safety CPU / I/O Units appear in the two official datasheets; no other current NX-S* safety models found in the docs used. NX-CSG320 is listed as accessory (it is a Communication Control Unit, not a safety unit)."
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models special_devices (NX-SIH400)",
+        "text": "F96I-E-02 p.3: 'Can be connected'; S73I-E-01 p.3 ordering table text reads 'Cannot be connected' on the NX-SIH400 row but p.9 spec table reads 'Can be connected'",
+        "why": "Likely a layout/extraction issue in the S73I ordering table; set 'Can be connected' per both spec tables. Please check PDF visually.",
+        "source": "F96I-E-02 p.3, S73I-E-01 p.3 and p.9"
+      },
+      {
+        "field": "highlights 'Direct device connection'",
+        "text": "F96I-E-02 lists E3ZS and E3FS, UM; S73I-E-01 lists E3ZS only and UM, UMA",
+        "why": "Docs differ on single-beam sensors and safety mats; E3FS omitted (not in newer datasheet), UMA not added to note.",
+        "source": "F96I-E-02 p.3, S73I-E-01 p.3"
+      },
+      {
+        "field": "comparison.common Certification",
+        "text": "IEC 61131-6 and FSPC apply to NX-SL5500/5700 only",
+        "why": "Left out of common; only certifications shared by all units listed.",
+        "source": "S73I-E-01 p.5 note *2"
+      },
+      {
+        "field": "comparison.models unit_version",
+        "text": "NX-SL3300/3500 Ver.1.1, NX-SL5500/5700 Ver.1.3, NX-SIH400 Ver.1.1, others Ver.1.0",
+        "why": "Unit versions from ordering tables; datasheets are 2017/2018, newer versions may exist.",
+        "source": "F96I-E-02 p.3, S73I-E-01 p.3"
+      },
+      {
+        "field": "discontinued",
+        "text": "None found",
+        "why": "Neither datasheet marks any model as discontinued.",
+        "source": "F96I-E-02, S73I-E-01"
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "label": "NX-SL3 catalog F109-E1 (fa.omron.co.jp, 403)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/nx-sl3____f109-e1_1_7_csm1105361.pdf?id=3243"
+      },
+      {
+        "label": "NX-SL5 catalog F124-E1 (fa.omron.co.jp, 403)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/nx-sl5_f124-e1_5_1_csm1124265.pdf"
+      }
+    ]
+  }
+}

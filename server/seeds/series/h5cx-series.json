@@ -1,0 +1,1152 @@
+{
+  "name": "H5CX Series",
+  "slug": "h5cx-series",
+  "tagline": "DIN 48 × 48 mm digital timers with 15 operating modes, a 4-digit LCD and twin timer function.",
+  "tagline_th": "ไทม์เมอร์ดิจิทัลขนาด DIN 48 × 48 mm มี 15 โหมดการทำงาน จอ LCD 4 หลัก และฟังก์ชันทวินไทม์เมอร์",
+  "description": "The H5CX is Omron's DIN 48 × 48 mm digital timer series. The standard H5CX-A and economy H5CX-L8 models work as a timer or a twin timer, with 15 operating modes and times from 0.001 s to 9,999 h. H5CX-A models have screw terminals and a present value display in red, green or orange; H5CX-A11 and H5CX-L8 models plug into 11-pin and 8-pin sockets. H5CX-L8E models add an instantaneous contact output and have six modes and no inputs. The 6-digit H5CX-BWSD-N has 2-stage setting and forecast output for tracking the operating hours of machines and tools. Outputs are 5 A relay contacts or a 100 mA transistor. The series is discontinued: Omron took final orders at the end of September 2025 and recommends the H5CC series as the replacement.",
+  "description_th": "H5CX คือไทม์เมอร์ดิจิทัลขนาด DIN 48 × 48 mm ของ Omron รุ่นมาตรฐาน H5CX-A และรุ่นประหยัด H5CX-L8 ใช้เป็นไทม์เมอร์หรือทวินไทม์เมอร์ได้ มี 15 โหมดการทำงาน ตั้งเวลาได้ 0.001 s ถึง 9,999 h รุ่น H5CX-A ใช้ขั้วสกรูและเลือกสีค่าปัจจุบันได้เป็นแดง เขียว หรือส้ม ส่วน H5CX-A11 และ H5CX-L8 เสียบกับซ็อกเก็ต 11 ขาและ 8 ขา รุ่น H5CX-L8E เพิ่มหน้าสัมผัสแบบทำงานทันที มี 6 โหมดและไม่มีอินพุต รุ่น 6 หลัก H5CX-BWSD-N ตั้งค่าได้ 2 ระดับและมีเอาต์พุตแจ้งล่วงหน้า ใช้ติดตามชั่วโมงทำงานของเครื่องจักรและเครื่องมือ เอาต์พุตเป็นหน้าสัมผัสรีเลย์ 5 A หรือทรานซิสเตอร์ 100 mA ซีรีส์นี้เลิกผลิตแล้ว Omron ปิดรับคำสั่งซื้อสิ้นเดือนกันยายน 2025 และแนะนำ H5CC series เป็นรุ่นทดแทน",
+  "key_specs": [
+    {
+      "value": "15",
+      "label_en": "Operating modes",
+      "label_th": "โหมดการทำงาน",
+      "note_en": "11 timer + 4 twin; depends on model",
+      "note_th": "ไทม์เมอร์ 11 + ทวิน 4; ขึ้นกับรุ่น"
+    },
+    {
+      "value": "48 × 48 mm",
+      "label_en": "Front size",
+      "label_th": "ขนาดหน้า",
+      "note_en": "DIN size",
+      "note_th": "ขนาดมาตรฐาน DIN"
+    },
+    {
+      "value": "12 mm",
+      "label_en": "Character height",
+      "label_th": "ความสูงตัวเลข",
+      "note_en": "4-digit models; 10 mm on 6-digit",
+      "note_th": "รุ่น 4 หลัก; รุ่น 6 หลัก 10 mm"
+    },
+    {
+      "value": "IP66",
+      "label_en": "Panel protection",
+      "label_th": "การป้องกันหน้าตู้",
+      "note_en": "With Y92S-29 waterproof packing",
+      "note_th": "เมื่อใช้ปะเก็นกันน้ำ Y92S-29"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "clock",
+      "title_en": "Wide time range",
+      "title_th": "ช่วงเวลากว้าง",
+      "body_en": "Set times from 0.001 s up to 9,999 h",
+      "body_th": "ตั้งเวลาได้ตั้งแต่ 0.001 s ถึง 9,999 h",
+      "note_en": "4-digit models",
+      "note_th": "รุ่น 4 หลัก",
+      "image": ""
+    },
+    {
+      "icon": "repeat",
+      "title_en": "Twin timer function",
+      "title_th": "ฟังก์ชันทวินไทม์เมอร์",
+      "body_en": "Separate ON and OFF times make cyclic control easy",
+      "body_th": "ตั้งเวลา ON และ OFF แยกกัน ควบคุมแบบวนรอบได้ง่าย",
+      "note_en": "Except H5CX-BWSD-N",
+      "note_th": "ยกเว้น H5CX-BWSD-N",
+      "image": ""
+    },
+    {
+      "icon": "palette",
+      "title_en": "Color-change display",
+      "title_th": "จอเปลี่ยนสีได้",
+      "body_en": "Red, green or orange shows output status from afar",
+      "body_th": "สีแดง เขียว หรือส้ม บอกสถานะเอาต์พุตได้จากระยะไกล",
+      "note_en": "H5CX-A models with screw terminals",
+      "note_th": "รุ่น H5CX-A แบบขั้วสกรู",
+      "image": ""
+    },
+    {
+      "icon": "ruler-2",
+      "title_en": "Short body",
+      "title_th": "ตัวเครื่องสั้น",
+      "body_en": "Body depth from 59 mm suits thinner control panels",
+      "body_th": "ตัวเครื่องลึกเริ่มต้น 59 mm เหมาะกับตู้ควบคุมที่บาง",
+      "note_en": "24 VAC/12 to 24 VDC models with screw terminals",
+      "note_th": "รุ่น 24 VAC/12 ถึง 24 VDC แบบขั้วสกรู",
+      "image": ""
+    },
+    {
+      "icon": "lock",
+      "title_en": "Setting protection",
+      "title_th": "ป้องกันการตั้งค่า",
+      "body_en": "Key protection and set value limit prevent setting mistakes",
+      "body_th": "ล็อกปุ่มและจำกัดค่าตั้ง ช่วยป้องกันการตั้งผิด",
+      "note_en": "Set value limit on 4-digit models",
+      "note_th": "การจำกัดค่าตั้งมีในรุ่น 4 หลัก",
+      "image": ""
+    },
+    {
+      "icon": "chart-bar",
+      "title_en": "Output counter",
+      "title_th": "ตัวนับเอาต์พุต",
+      "body_en": "Counts output operations to help plan replacement",
+      "body_th": "นับจำนวนครั้งที่เอาต์พุตทำงาน ช่วยวางแผนเปลี่ยนอุปกรณ์",
+      "note_en": "Counted in units of 1,000 operations",
+      "note_th": "นับเป็นหน่วย 1,000 ครั้ง",
+      "image": ""
+    },
+    {
+      "icon": "history",
+      "title_en": "Maintenance forecast",
+      "title_th": "แจ้งเตือนบำรุงรักษา",
+      "body_en": "Forecast output signals before the set time is reached",
+      "body_th": "เอาต์พุตแจ้งล่วงหน้าก่อนถึงเวลาที่ตั้งไว้",
+      "note_en": "H5CX-BWSD-N",
+      "note_th": "รุ่น H5CX-BWSD-N",
+      "image": ""
+    },
+    {
+      "icon": "droplet",
+      "title_en": "Water-resistant front",
+      "title_th": "หน้าเครื่องกันน้ำ",
+      "body_en": "IP66 and UL508 Type 4X on the panel surface",
+      "body_th": "หน้าตู้ได้ระดับ IP66 และ UL508 Type 4X",
+      "note_en": "With Y92S-29 waterproof packing",
+      "note_th": "เมื่อใช้ปะเก็นกันน้ำ Y92S-29",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Timing and display",
+      "title_th": "การจับเวลาและการแสดงผล",
+      "rows": [
+        {
+          "label_en": "Time range",
+          "label_th": "ช่วงเวลา",
+          "value": "0.001 s to 9,999 h (4-digit models), 0.01 s to 99,999.9 h (H5CX-BWSD-N)"
+        },
+        {
+          "label_en": "Operating modes",
+          "label_th": "โหมดการทำงาน",
+          "value": "11 timer + 4 twin timer modes (H5CX-A, -L8), 4 + 2 modes (H5CX-L8E), 2 modes (H5CX-BWSD-N)"
+        },
+        {
+          "label_en": "Display",
+          "label_th": "การแสดงผล",
+          "value": "Negative transmissive LCD, 4 or 6 digits"
+        }
+      ]
+    },
+    {
+      "title_en": "Power supply and output",
+      "title_th": "ไฟเลี้ยงและเอาต์พุต",
+      "rows": [
+        {
+          "label_en": "Rated supply voltage",
+          "label_th": "แรงดันไฟเลี้ยงพิกัด",
+          "value": "100 to 240 VAC or 24 VAC/12 to 24 VDC; 12 to 24 VDC only on H5CX-BWSD-N"
+        },
+        {
+          "label_en": "Contact output",
+          "label_th": "เอาต์พุตหน้าสัมผัส",
+          "value": "5 A at 250 VAC/30 VDC, resistive load"
+        },
+        {
+          "label_en": "Transistor output",
+          "label_th": "เอาต์พุตทรานซิสเตอร์",
+          "value": "NPN open collector, 100 mA max. at 30 VDC max."
+        }
+      ]
+    },
+    {
+      "title_en": "Construction and environment",
+      "title_th": "โครงสร้างและสภาพแวดล้อม",
+      "rows": [
+        {
+          "label_en": "Front size",
+          "label_th": "ขนาดหน้า",
+          "value": "48 × 48 mm (DIN)"
+        },
+        {
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม",
+          "value": "Operating −10 to 55 °C, storage −25 to 70 °C (no icing or condensation)"
+        },
+        {
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน",
+          "value": "IP66, UL508 Type 4X indoors (panel surface, with Y92S-29 packing)"
+        },
+        {
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน",
+          "value": "UL508, CSA C22.2 No. 14, EN 61812-1"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Tracking operating hours of machinery and tools for maintenance, cyclic ON/OFF control, self-holding circuits, replacing analog timers",
+  "applications_th": "ติดตามชั่วโมงทำงานของเครื่องจักรและเครื่องมือเพื่อบำรุงรักษา การควบคุม ON/OFF แบบวนรอบ วงจรค้างตัวเอง การใช้แทนไทม์เมอร์อนาล็อก",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Machine and tool maintenance",
+      "title_th": "บำรุงรักษาเครื่องจักรและเครื่องมือ"
+    },
+    {
+      "image": "",
+      "title_en": "Cyclic ON/OFF control",
+      "title_th": "ควบคุม ON/OFF แบบวนรอบ"
+    },
+    {
+      "image": "",
+      "title_en": "Self-holding circuits",
+      "title_th": "วงจรค้างตัวเอง"
+    },
+    {
+      "image": "",
+      "title_en": "Replacing analog timers",
+      "title_th": "ใช้แทนไทม์เมอร์อนาล็อก"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/l111_h5cx-_-n_digital_timer_datasheet_en.pdf?v=1",
+  "model_prefixes": "H5CX-",
+  "sources": [
+    {
+      "label": "H5CX-□-N Digital Timer datasheet (Cat. No. L111-E1-04), p.1-42",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/l111_h5cx-_-n_digital_timer_datasheet_en.pdf?v=1"
+    },
+    {
+      "label": "Omron Japan discontinuation notice No. 2023087C(2), 1 October 2024",
+      "url": "https://www.fa.omron.co.jp/data_pdf/closed/2023087c_2.pdf"
+    },
+    {
+      "label": "Omron Japan H5CX-□-N to H5CC replacement guide",
+      "url": "https://www.fa.omron.co.jp/product/tool/replacement_digital-timers/h5cx/"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": true,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Front size",
+        "label_th": "ขนาดหน้า",
+        "value": "48 × 48 mm (DIN)"
+      },
+      {
+        "label_en": "Panel cutout",
+        "label_th": "ขนาดช่องเจาะหน้าตู้",
+        "value": "45 × 45 mm (+0.6/0), panel thickness 1 to 5 mm"
+      },
+      {
+        "label_en": "Timer modes, 11-mode models",
+        "label_th": "โหมดไทม์เมอร์ รุ่น 11 โหมด",
+        "value": "A: Signal ON-delay 1, A-1: Signal ON-delay 2, A-2: Power ON-delay 1, A-3: Power ON-delay 2, b: Repeat cycle 1, b-1: Repeat cycle 2, d: Signal OFF-delay, E: Interval, F: Cumulative, Z: ON/OFF-duty-adjustable flicker, S: Stopwatch"
+      },
+      {
+        "label_en": "Twin timer modes, 4-mode models",
+        "label_th": "โหมดทวินไทม์เมอร์ รุ่น 4 โหมด",
+        "value": "toff: Flicker OFF start 1, ton: Flicker ON start 1, toff-1: Flicker OFF start 2, ton-1: Flicker ON start 2"
+      },
+      {
+        "label_en": "Modes, instantaneous contact models",
+        "label_th": "โหมด รุ่นหน้าสัมผัสทำงานทันที",
+        "value": "A-2, b, E, Z, toff, ton; output can also be used as time-limit DPDT"
+      },
+      {
+        "label_en": "Modes, 6-digit model",
+        "label_th": "โหมด รุ่น 6 หลัก",
+        "value": "A: Signal ON-delay 1, F-1: Cumulative"
+      },
+      {
+        "label_en": "Allowable supply voltage",
+        "label_th": "ช่วงแรงดันไฟเลี้ยงที่ยอมรับได้",
+        "value": "85 to 110% of rated voltage (90 to 110% at 12 to 24 VDC)"
+      },
+      {
+        "label_en": "Power-ON start accuracy",
+        "label_th": "ความแม่นยำเมื่อเริ่มด้วยการจ่ายไฟ",
+        "value": "±0.01% ±50 ms max."
+      },
+      {
+        "label_en": "Minimum input signal width",
+        "label_th": "ความกว้างสัญญาณอินพุตขั้นต่ำ",
+        "value": "1 or 20 ms, selectable (models with inputs)"
+      },
+      {
+        "label_en": "Set value display",
+        "label_th": "การแสดงค่าตั้ง",
+        "value": "6 mm high, green"
+      },
+      {
+        "label_en": "Memory backup",
+        "label_th": "การสำรองข้อมูล",
+        "value": "EEPROM, 100,000 overwrites min., 10 years min."
+      },
+      {
+        "label_en": "Vibration resistance (malfunction)",
+        "label_th": "ความทนต่อการสั่นสะเทือน (ทำงานผิดพลาด)",
+        "value": "0.35 mm single amplitude, 10 to 55 Hz"
+      },
+      {
+        "label_en": "Shock resistance (malfunction)",
+        "label_th": "ความทนต่อแรงกระแทก (ทำงานผิดพลาด)",
+        "value": "100 m/s²"
+      },
+      {
+        "label_en": "Operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "−10 to 55 °C, or −10 to 50 °C when mounted side by side (no icing or condensation)"
+      },
+      {
+        "label_en": "Storage temperature",
+        "label_th": "อุณหภูมิเก็บรักษา",
+        "value": "−25 to 70 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Operating humidity",
+        "label_th": "ความชื้นใช้งาน",
+        "value": "25 to 85%"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP66, UL508 Type 4X indoors (panel surface, with waterproof packing)"
+      },
+      {
+        "label_en": "Standards",
+        "label_th": "มาตรฐาน",
+        "value": "UL508, CSA C22.2 No. 14, EN 61812-1"
+      },
+      {
+        "label_en": "Case color",
+        "label_th": "สีตัวเครื่อง",
+        "value": "Black (N1.5)"
+      },
+      {
+        "label_en": "Availability",
+        "label_th": "สถานะการจำหน่าย",
+        "value": "Discontinued: final orders end of September 2025, final shipments end of December 2025"
+      }
+    ],
+    "columns": [
+      {
+        "key": "func",
+        "label_en": "Function",
+        "label_th": "ฟังก์ชัน",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "op",
+        "label_en": "Operating modes",
+        "label_th": "โหมดการทำงาน",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "sig",
+        "label_en": "Input signals",
+        "label_th": "สัญญาณอินพุต",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "itype",
+        "label_en": "Input type",
+        "label_th": "ชนิดอินพุต",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "output",
+        "label_en": "Output",
+        "label_th": "เอาต์พุต",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "conn",
+        "label_en": "External connection",
+        "label_th": "การต่อสาย",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "supply",
+        "label_en": "Supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "mount",
+        "label_en": "Mounting",
+        "label_th": "การติดตั้ง",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "range",
+        "label_en": "Time range",
+        "label_th": "ช่วงเวลา",
+        "unit": "",
+        "tab": "Time and display",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "dir",
+        "label_en": "Timing direction",
+        "label_th": "ทิศทางการจับเวลา",
+        "unit": "",
+        "tab": "Time and display",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "acc",
+        "label_en": "Signal start accuracy",
+        "label_th": "ความแม่นยำเมื่อเริ่มด้วยสัญญาณ",
+        "unit": "",
+        "tab": "Time and display",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "digits",
+        "label_en": "Digits",
+        "label_th": "จำนวนหลัก",
+        "unit": "",
+        "tab": "Time and display",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "color",
+        "label_en": "Present value color",
+        "label_th": "สีค่าปัจจุบัน",
+        "unit": "",
+        "tab": "Time and display",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "height",
+        "label_en": "Present value height",
+        "label_th": "ความสูงตัวเลขค่าปัจจุบัน",
+        "unit": "mm",
+        "tab": "Time and display",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "dip",
+        "label_en": "DIP switch",
+        "label_th": "สวิตช์ DIP",
+        "unit": "",
+        "tab": "Time and display",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "rating",
+        "label_en": "Output rating",
+        "label_th": "พิกัดเอาต์พุต",
+        "unit": "",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "va",
+        "label_en": "Power consumption, AC",
+        "label_th": "กำลังไฟที่ใช้ AC",
+        "unit": "VA",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "w",
+        "label_en": "Power consumption, DC",
+        "label_th": "กำลังไฟที่ใช้ DC",
+        "unit": "W",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "depth",
+        "label_en": "Body depth",
+        "label_th": "ความลึกตัวเครื่อง",
+        "unit": "mm",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "unit": "g",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "H5CX-A-N",
+        "specs": {
+          "func": "Timer or twin timer",
+          "op": "11 timer + 4 twin timer",
+          "sig": "Signal, reset, gate",
+          "itype": "NPN/PNP",
+          "output": "Relay, SPDT",
+          "conn": "Screw terminals",
+          "supply": "100–240 VAC",
+          "mount": "Flush",
+          "range": "0.001 s–9,999 h",
+          "dir": "Up or down",
+          "acc": "±0.005% ±30 ms",
+          "digits": "4",
+          "color": "Red, green or orange",
+          "height": "12",
+          "dip": "Yes",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "6.2",
+          "w": "–",
+          "depth": "78",
+          "weight": "115"
+        }
+      },
+      {
+        "model_code": "H5CX-AD-N",
+        "specs": {
+          "func": "Timer or twin timer",
+          "op": "11 timer + 4 twin timer",
+          "sig": "Signal, reset, gate",
+          "itype": "NPN/PNP",
+          "output": "Relay, SPDT",
+          "conn": "Screw terminals",
+          "supply": "24 VAC/12–24 VDC",
+          "mount": "Flush",
+          "range": "0.001 s–9,999 h",
+          "dir": "Up or down",
+          "acc": "±0.005% ±30 ms",
+          "digits": "4",
+          "color": "Red, green or orange",
+          "height": "12",
+          "dip": "Yes",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "5.1",
+          "w": "2.4",
+          "depth": "59",
+          "weight": "115"
+        }
+      },
+      {
+        "model_code": "H5CX-AS-N",
+        "specs": {
+          "func": "Timer or twin timer",
+          "op": "11 timer + 4 twin timer",
+          "sig": "Signal, reset, gate",
+          "itype": "NPN/PNP",
+          "output": "Transistor, SPST",
+          "conn": "Screw terminals",
+          "supply": "100–240 VAC",
+          "mount": "Flush",
+          "range": "0.001 s–9,999 h",
+          "dir": "Up or down",
+          "acc": "±0.005% ±3 ms",
+          "digits": "4",
+          "color": "Red, green or orange",
+          "height": "12",
+          "dip": "Yes",
+          "rating": "100 mA max., 30 VDC max.",
+          "va": "6.2",
+          "w": "–",
+          "depth": "78",
+          "weight": "115"
+        }
+      },
+      {
+        "model_code": "H5CX-ASD-N",
+        "specs": {
+          "func": "Timer or twin timer",
+          "op": "11 timer + 4 twin timer",
+          "sig": "Signal, reset, gate",
+          "itype": "NPN/PNP",
+          "output": "Transistor, SPST",
+          "conn": "Screw terminals",
+          "supply": "24 VAC/12–24 VDC",
+          "mount": "Flush",
+          "range": "0.001 s–9,999 h",
+          "dir": "Up or down",
+          "acc": "±0.005% ±3 ms",
+          "digits": "4",
+          "color": "Red, green or orange",
+          "height": "12",
+          "dip": "Yes",
+          "rating": "100 mA max., 30 VDC max.",
+          "va": "5.1",
+          "w": "2.4",
+          "depth": "59",
+          "weight": "115"
+        }
+      },
+      {
+        "model_code": "H5CX-A11-N",
+        "specs": {
+          "func": "Timer or twin timer",
+          "op": "11 timer + 4 twin timer",
+          "sig": "Signal, reset, gate",
+          "itype": "NPN/PNP",
+          "output": "Relay, SPDT",
+          "conn": "11-pin socket",
+          "supply": "100–240 VAC",
+          "mount": "Flush, surface or DIN track",
+          "range": "0.001 s–9,999 h",
+          "dir": "Up or down",
+          "acc": "±0.005% ±30 ms",
+          "digits": "4",
+          "color": "Red",
+          "height": "12",
+          "dip": "Yes",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "6.2",
+          "w": "–",
+          "depth": "63.7",
+          "weight": "115"
+        }
+      },
+      {
+        "model_code": "H5CX-A11D-N",
+        "specs": {
+          "func": "Timer or twin timer",
+          "op": "11 timer + 4 twin timer",
+          "sig": "Signal, reset, gate",
+          "itype": "NPN/PNP",
+          "output": "Relay, SPDT",
+          "conn": "11-pin socket",
+          "supply": "24 VAC/12–24 VDC",
+          "mount": "Flush, surface or DIN track",
+          "range": "0.001 s–9,999 h",
+          "dir": "Up or down",
+          "acc": "±0.005% ±30 ms",
+          "digits": "4",
+          "color": "Red",
+          "height": "12",
+          "dip": "Yes",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "5.1",
+          "w": "2.4",
+          "depth": "63.7",
+          "weight": "115"
+        }
+      },
+      {
+        "model_code": "H5CX-A11S-N",
+        "specs": {
+          "func": "Timer or twin timer",
+          "op": "11 timer + 4 twin timer",
+          "sig": "Signal, reset, gate",
+          "itype": "NPN/PNP",
+          "output": "Transistor, SPST",
+          "conn": "11-pin socket",
+          "supply": "100–240 VAC",
+          "mount": "Flush, surface or DIN track",
+          "range": "0.001 s–9,999 h",
+          "dir": "Up or down",
+          "acc": "±0.005% ±3 ms",
+          "digits": "4",
+          "color": "Red",
+          "height": "12",
+          "dip": "Yes",
+          "rating": "100 mA max., 30 VDC max.",
+          "va": "6.2",
+          "w": "–",
+          "depth": "63.7",
+          "weight": "115"
+        }
+      },
+      {
+        "model_code": "H5CX-A11SD-N",
+        "specs": {
+          "func": "Timer or twin timer",
+          "op": "11 timer + 4 twin timer",
+          "sig": "Signal, reset, gate",
+          "itype": "NPN/PNP",
+          "output": "Transistor, SPST",
+          "conn": "11-pin socket",
+          "supply": "24 VAC/12–24 VDC",
+          "mount": "Flush, surface or DIN track",
+          "range": "0.001 s–9,999 h",
+          "dir": "Up or down",
+          "acc": "±0.005% ±3 ms",
+          "digits": "4",
+          "color": "Red",
+          "height": "12",
+          "dip": "Yes",
+          "rating": "100 mA max., 30 VDC max.",
+          "va": "5.1",
+          "w": "2.4",
+          "depth": "63.7",
+          "weight": "115"
+        }
+      },
+      {
+        "model_code": "H5CX-L8-N",
+        "specs": {
+          "func": "Timer or twin timer",
+          "op": "11 timer + 4 twin timer",
+          "sig": "Signal, reset",
+          "itype": "NPN",
+          "output": "Relay, SPDT",
+          "conn": "8-pin socket",
+          "supply": "100–240 VAC",
+          "mount": "Flush, surface or DIN track",
+          "range": "0.001 s–9,999 h",
+          "dir": "Up or down",
+          "acc": "±0.005% ±30 ms",
+          "digits": "4",
+          "color": "Red",
+          "height": "12",
+          "dip": "No",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "6.2",
+          "w": "–",
+          "depth": "63.7",
+          "weight": "115"
+        }
+      },
+      {
+        "model_code": "H5CX-L8D-N",
+        "specs": {
+          "func": "Timer or twin timer",
+          "op": "11 timer + 4 twin timer",
+          "sig": "Signal, reset",
+          "itype": "NPN",
+          "output": "Relay, SPDT",
+          "conn": "8-pin socket",
+          "supply": "24 VAC/12–24 VDC",
+          "mount": "Flush, surface or DIN track",
+          "range": "0.001 s–9,999 h",
+          "dir": "Up or down",
+          "acc": "±0.005% ±30 ms",
+          "digits": "4",
+          "color": "Red",
+          "height": "12",
+          "dip": "No",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "5.1",
+          "w": "2.4",
+          "depth": "63.7",
+          "weight": "115"
+        }
+      },
+      {
+        "model_code": "H5CX-L8S-N",
+        "specs": {
+          "func": "Timer or twin timer",
+          "op": "11 timer + 4 twin timer",
+          "sig": "Signal, reset",
+          "itype": "NPN",
+          "output": "Transistor, SPST",
+          "conn": "8-pin socket",
+          "supply": "100–240 VAC",
+          "mount": "Flush, surface or DIN track",
+          "range": "0.001 s–9,999 h",
+          "dir": "Up or down",
+          "acc": "±0.005% ±3 ms",
+          "digits": "4",
+          "color": "Red",
+          "height": "12",
+          "dip": "No",
+          "rating": "100 mA max., 30 VDC max.",
+          "va": "6.2",
+          "w": "–",
+          "depth": "63.7",
+          "weight": "115"
+        }
+      },
+      {
+        "model_code": "H5CX-L8SD-N",
+        "specs": {
+          "func": "Timer or twin timer",
+          "op": "11 timer + 4 twin timer",
+          "sig": "Signal, reset",
+          "itype": "NPN",
+          "output": "Transistor, SPST",
+          "conn": "8-pin socket",
+          "supply": "24 VAC/12–24 VDC",
+          "mount": "Flush, surface or DIN track",
+          "range": "0.001 s–9,999 h",
+          "dir": "Up or down",
+          "acc": "±0.005% ±3 ms",
+          "digits": "4",
+          "color": "Red",
+          "height": "12",
+          "dip": "No",
+          "rating": "100 mA max., 30 VDC max.",
+          "va": "5.1",
+          "w": "2.4",
+          "depth": "63.7",
+          "weight": "115"
+        }
+      },
+      {
+        "model_code": "H5CX-L8E-N",
+        "specs": {
+          "func": "Timer or twin timer",
+          "op": "4 timer + 2 twin timer",
+          "sig": "None",
+          "itype": "None",
+          "output": "Relay, SPDT + instantaneous SPDT",
+          "conn": "8-pin socket",
+          "supply": "100–240 VAC",
+          "mount": "Flush, surface or DIN track",
+          "range": "0.001 s–9,999 h",
+          "dir": "Up or down",
+          "acc": "–",
+          "digits": "4",
+          "color": "Red",
+          "height": "12",
+          "dip": "No",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "6.2",
+          "w": "–",
+          "depth": "63.7",
+          "weight": "115"
+        }
+      },
+      {
+        "model_code": "H5CX-L8ED-N",
+        "specs": {
+          "func": "Timer or twin timer",
+          "op": "4 timer + 2 twin timer",
+          "sig": "None",
+          "itype": "None",
+          "output": "Relay, SPDT + instantaneous SPDT",
+          "conn": "8-pin socket",
+          "supply": "24 VAC/12–24 VDC",
+          "mount": "Flush, surface or DIN track",
+          "range": "0.001 s–9,999 h",
+          "dir": "Up or down",
+          "acc": "–",
+          "digits": "4",
+          "color": "Red",
+          "height": "12",
+          "dip": "No",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "5.1",
+          "w": "2.4",
+          "depth": "63.7",
+          "weight": "115"
+        }
+      },
+      {
+        "model_code": "H5CX-BWSD-N",
+        "specs": {
+          "func": "2-stage timer with forecast output",
+          "op": "2 timer",
+          "sig": "Signal, reset, gate",
+          "itype": "NPN/PNP",
+          "output": "Transistor, DPST",
+          "conn": "Screw terminals",
+          "supply": "12–24 VDC",
+          "mount": "Flush",
+          "range": "0.01 s–99,999.9 h",
+          "dir": "Up",
+          "acc": "±0.005% ±3 ms",
+          "digits": "6",
+          "color": "Red",
+          "height": "10",
+          "dip": "Yes",
+          "rating": "100 mA max., 30 VDC max.",
+          "va": "–",
+          "w": "2.3",
+          "depth": "59",
+          "weight": "105"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "P2CF-08",
+        "category_en": "Front connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหน้า",
+        "description_en": "8-pin, for H5CX-L8 models",
+        "description_th": "8 ขา สำหรับรุ่น H5CX-L8"
+      },
+      {
+        "model_code": "P2CF-08-E",
+        "category_en": "Front connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหน้า",
+        "description_en": "8-pin, finger-safe, for H5CX-L8 models",
+        "description_th": "8 ขา แบบ finger-safe สำหรับรุ่น H5CX-L8"
+      },
+      {
+        "model_code": "P2CF-11",
+        "category_en": "Front connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหน้า",
+        "description_en": "11-pin, for H5CX-A11 models",
+        "description_th": "11 ขา สำหรับรุ่น H5CX-A11"
+      },
+      {
+        "model_code": "P2CF-11-E",
+        "category_en": "Front connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหน้า",
+        "description_en": "11-pin, finger-safe, for H5CX-A11 models",
+        "description_th": "11 ขา แบบ finger-safe สำหรับรุ่น H5CX-A11"
+      },
+      {
+        "model_code": "P3G-08",
+        "category_en": "Back connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหลัง",
+        "description_en": "8-pin, for H5CX-L8 models",
+        "description_th": "8 ขา สำหรับรุ่น H5CX-L8"
+      },
+      {
+        "model_code": "P3GA-11",
+        "category_en": "Back connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหลัง",
+        "description_en": "11-pin, for H5CX-A11 models",
+        "description_th": "11 ขา สำหรับรุ่น H5CX-A11"
+      },
+      {
+        "model_code": "Y92A-48G",
+        "category_en": "Terminal cover",
+        "category_th": "ฝาครอบขั้วต่อ",
+        "description_en": "Finger-safe cover for P3G-08 and P3GA-11",
+        "description_th": "ฝาครอบ finger-safe สำหรับ P3G-08 และ P3GA-11"
+      },
+      {
+        "model_code": "Y92F-30",
+        "category_en": "Flush mounting adapter",
+        "category_th": "อะแดปเตอร์ติดตั้งหน้าตู้",
+        "description_en": "Included with screw terminal models",
+        "description_th": "มีมาให้กับรุ่นขั้วสกรู"
+      },
+      {
+        "model_code": "Y92F-45",
+        "category_en": "Flush mounting adapter",
+        "category_th": "อะแดปเตอร์ติดตั้งหน้าตู้",
+        "description_en": "For cutouts made for DIN 72 × 72 mm devices",
+        "description_th": "สำหรับช่องเจาะเดิมของอุปกรณ์ DIN 72 × 72 mm"
+      },
+      {
+        "model_code": "Y92F-38",
+        "category_en": "Flush mounting adapter",
+        "category_th": "อะแดปเตอร์ติดตั้งหน้าตู้",
+        "description_en": "For replacing devices with an 81 mm diameter hole (H3AM)",
+        "description_th": "สำหรับแทนอุปกรณ์ที่ใช้รูเจาะเส้นผ่านศูนย์กลาง 81 mm (H3AM)"
+      },
+      {
+        "model_code": "Y92S-29",
+        "category_en": "Waterproof packing",
+        "category_th": "ปะเก็นกันน้ำ",
+        "description_en": "For IP66; included with screw terminal models",
+        "description_th": "สำหรับ IP66; มีมาให้กับรุ่นขั้วสกรู"
+      },
+      {
+        "model_code": "Y92S-35",
+        "category_en": "Waterproof packing",
+        "category_th": "ปะเก็นกันน้ำ",
+        "description_en": "For the Y92F-38 adapter, IP65",
+        "description_th": "สำหรับอะแดปเตอร์ Y92F-38 ระดับ IP65"
+      },
+      {
+        "model_code": "Y92A-48F1",
+        "category_en": "Soft cover",
+        "category_th": "ฝาครอบแบบนิ่ม",
+        "description_en": "Protects against oil, equivalent to IP54",
+        "description_th": "ป้องกันน้ำมัน เทียบเท่า IP54"
+      },
+      {
+        "model_code": "Y92A-48",
+        "category_en": "Hard cover",
+        "category_th": "ฝาครอบแบบแข็ง",
+        "description_en": "Front cover",
+        "description_th": "ฝาครอบด้านหน้า"
+      },
+      {
+        "model_code": "Y92P-CXT4G",
+        "category_en": "Front panel",
+        "category_th": "แผงหน้า",
+        "description_en": "Light gray, for 4-digit models",
+        "description_th": "สีเทาอ่อน สำหรับรุ่น 4 หลัก"
+      },
+      {
+        "model_code": "Y92P-CXT4S",
+        "category_en": "Front panel",
+        "category_th": "แผงหน้า",
+        "description_en": "White, for 4-digit models",
+        "description_th": "สีขาว สำหรับรุ่น 4 หลัก"
+      },
+      {
+        "model_code": "Y92P-CXT4B",
+        "category_en": "Front panel",
+        "category_th": "แผงหน้า",
+        "description_en": "Black, for 4-digit models",
+        "description_th": "สีดำ สำหรับรุ่น 4 หลัก"
+      },
+      {
+        "model_code": "PFP-50N",
+        "category_en": "Mounting track",
+        "category_th": "ราง DIN",
+        "description_en": "50 cm × 7.3 mm (length × height)",
+        "description_th": "50 cm × 7.3 mm (ยาว × สูง)"
+      },
+      {
+        "model_code": "PFP-100N",
+        "category_en": "Mounting track",
+        "category_th": "ราง DIN",
+        "description_en": "1 m × 7.3 mm (length × height)",
+        "description_th": "1 m × 7.3 mm (ยาว × สูง)"
+      },
+      {
+        "model_code": "PFP-100N2",
+        "category_en": "Mounting track",
+        "category_th": "ราง DIN",
+        "description_en": "1 m × 16 mm (length × height)",
+        "description_th": "1 m × 16 mm (ยาว × สูง)"
+      },
+      {
+        "model_code": "PFP-M",
+        "category_en": "End plate",
+        "category_th": "แผ่นปิดท้ายราง",
+        "description_en": "For DIN track",
+        "description_th": "สำหรับราง DIN"
+      },
+      {
+        "model_code": "PFP-S",
+        "category_en": "Spacer",
+        "category_th": "ตัวคั่น",
+        "description_en": "For DIN track",
+        "description_th": "สำหรับราง DIN"
+      }
+    ]
+  },
+  "_report": {
+    "status": "complete",
+    "comparison_sources": [
+      {
+        "label": "Cat. No. L111-E1-04 p.1-7, 10-14 (H5CX-A/-L), p.33-36 (H5CX-BWSD-N)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/l111_h5cx-_-n_digital_timer_datasheet_en.pdf?v=1"
+      },
+      {
+        "label": "Discontinuation notice No. 2023087C(2) p.1-2",
+        "url": "https://www.fa.omron.co.jp/data_pdf/closed/2023087c_2.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / highlights",
+        "text": "Whole text",
+        "why": "Summarized from L111-E1-04 p.1-5, 33 and the discontinuation notice."
+      },
+      {
+        "field": "spec_groups",
+        "text": "Whole section",
+        "why": "Summary of the comparison data."
+      },
+      {
+        "field": "applications",
+        "text": "Four items",
+        "why": "The datasheet has no application list; taken from feature text on p.2, 5 and 33."
+      },
+      {
+        "field": "comparison.models",
+        "text": "15 rows",
+        "why": "One row per ordering code on p.3."
+      }
+    ],
+    "review": [
+      {
+        "field": "is_legacy",
+        "text": "Final orders end of September 2025, final shipments end of December 2025",
+        "why": "Series is discontinued. The notice names H5CC as the replacement; H5CC is not a series on the site yet, so replaced_by is empty.",
+        "source": "Omron Japan notice No. 2023087C(2) p.1-2"
+      },
+      {
+        "field": "accessories Y92P-CXT4G/-CXT4S/-CXT4B, Y92S-29",
+        "text": "Still listed as accessories",
+        "why": "Discontinued in the same notice. Y92S-29 is replaced by Y92S-P6; the front panels have no replacement.",
+        "source": "Omron Japan notice No. 2023087C(2) p.1-2"
+      },
+      {
+        "field": "acc H5CX-BWSD-N",
+        "text": "±0.005% ±3 ms",
+        "why": "p.34 prints ±0.03 ms for signal start and ±3 ms for transistor output models; the ±0.03 ms looks like a misprint of ±30 ms. The transistor value is shown because the model has a transistor output.",
+        "source": "L111-E1-04 p.34 vs p.6"
+      },
+      {
+        "field": "weight",
+        "text": "115 g",
+        "why": "One value is printed for all H5CX-A and H5CX-L models. Omron Japan's replacement guide gives about 110 g for the H5CX-A-N.",
+        "source": "L111-E1-04 p.6 vs fa.omron.co.jp H5CX replacement guide"
+      },
+      {
+        "field": "depth",
+        "text": "78 / 59 / 63.7 mm",
+        "why": "Case depth behind the panel flange, from the drawings. The front adds 6 mm and socket pins add 14.2 or 14.4 mm.",
+        "source": "L111-E1-04 p.1, 10, 36"
+      },
+      {
+        "field": "supply H5CX-BWSD-N",
+        "text": "12–24 VDC",
+        "why": "The legend uses D for 12 to 24 VDC/24 VAC, but its note limits the H5CX-BWSD-N to 12 to 24 VDC.",
+        "source": "L111-E1-04 p.3, 33"
+      },
+      {
+        "field": "standards CCC",
+        "text": "UL508, CSA C22.2 No. 14, EN 61812-1",
+        "why": "CCC is left out because it does not apply to every model: the H5CX-ASD-N, -A11SD-N and -L8SD-N are excluded and the H5CX-BWSD-N page does not list it.",
+        "source": "L111-E1-04 p.7, 34"
+      }
+    ],
+    "needs_manual_download": [],
+    "notes": ""
+  }
+}

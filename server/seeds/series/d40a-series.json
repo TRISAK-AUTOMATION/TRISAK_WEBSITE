@@ -1,0 +1,575 @@
+{
+  "name": "D40A Series",
+  "slug": "d40a-series",
+  "tagline": "Omron compact non-contact door switch with electronic detection, red/yellow indicators, auxiliary output and up to 30 switches per controller.",
+  "tagline_th": "Non-contact door switch ขนาดเล็กของ Omron ตรวจจับแบบอิเล็กทรอนิกส์ มีไฟแสดงสถานะสีแดง/เหลือง auxiliary output และต่อได้สูงสุด 30 ตัวต่อ controller",
+  "description": "The D40A is a compact non-contact door switch made up of a switch and a small actuator. Instead of reed switches it uses an electronic detection mechanism, so doors that close slowly, whether sliding or swinging, are detected stably. Red and yellow LED indicators show at a glance whether the actuator is detected, and a PNP open-collector auxiliary output (24 VDC, 10 mA) tells which door is open in multi-door applications. The operating distance is 5 mm min. (OFF to ON) and 15 mm max. (ON to OFF). Models with a 2 m or 5 m cable and a connector model with a 0.15 m cable are available; the connector model works with XS2F/XS2W cables so only the required lengths need to be purchased. The switch mounts from either side, is rated IP67 and runs on 24 VDC. The D40A must be used with a G9SX-NS/G9SX-NSA non-contact door switch controller or a G9SP safety controller; up to 30 switches can be connected to one G9SX-NS controller (wiring length 100 m max.). Used with the G9SX-NS, it complies with EN ISO 13849-1 PLd/Safety Category 3.",
+  "description_th": "D40A คือ non-contact door switch ขนาดเล็ก ประกอบด้วยตัวสวิตช์และ actuator ขนาดเล็ก ใช้กลไกตรวจจับแบบอิเล็กทรอนิกส์แทน reed switch จึงตรวจจับประตูที่ปิดช้าได้อย่างเสถียร ทั้งประตูบานเลื่อนและบานเปิด ไฟ LED สีแดงและเหลืองแสดงสถานะการตรวจจับ actuator ได้ในทันที และมี auxiliary output แบบ PNP open-collector (24 VDC, 10 mA) บอกได้ว่าประตูบานใดเปิดอยู่ในงานที่มีหลายประตู ระยะทำงาน 5 mm ขึ้นไป (OFF เป็น ON) และไม่เกิน 15 mm (ON เป็น OFF) มีรุ่นสายยาว 2 m หรือ 5 m และรุ่นขั้วต่อสาย 0.15 m ซึ่งใช้ร่วมกับสาย XS2F/XS2W ทำให้ซื้อสายเฉพาะความยาวที่ต้องการได้ ติดตั้งได้ทั้งสองด้าน ระดับการป้องกัน IP67 ใช้ไฟ 24 VDC ต้องใช้ร่วมกับ non-contact door switch controller รุ่น G9SX-NS/G9SX-NSA หรือ safety controller รุ่น G9SP ต่อสวิตช์ได้สูงสุด 30 ตัวต่อ G9SX-NS หนึ่งตัว (ความยาวสายรวมไม่เกิน 100 m) เมื่อใช้ร่วมกับ G9SX-NS เป็นไปตาม EN ISO 13849-1 PLd/Safety Category 3",
+  "key_specs": [
+    {
+      "value": "5 mm",
+      "label_en": "Operating distance",
+      "label_th": "ระยะทำงาน",
+      "note_en": "OFF→ON min., ON→OFF 15 mm max.",
+      "note_th": "OFF→ON ขั้นต่ำ, ON→OFF ไม่เกิน 15 mm"
+    },
+    {
+      "value": "PLd / Cat. 3",
+      "label_en": "Safety level",
+      "label_th": "ระดับความปลอดภัย",
+      "note_en": "EN ISO 13849-1, with G9SX-NS",
+      "note_th": "EN ISO 13849-1 ใช้กับ G9SX-NS"
+    },
+    {
+      "value": "30 switches",
+      "label_en": "Per controller",
+      "label_th": "ต่อ controller",
+      "note_en": "G9SX-NS, wiring 100 m max.",
+      "note_th": "G9SX-NS ความยาวสายไม่เกิน 100 m"
+    },
+    {
+      "value": "IP67",
+      "label_en": "Degree of protection",
+      "label_th": "ระดับการป้องกัน",
+      "note_en": "PBT resin housing",
+      "note_th": "ตัวเรือนเรซิน PBT"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "scan",
+      "title_en": "Electronic detection",
+      "title_th": "ตรวจจับแบบอิเล็กทรอนิกส์",
+      "body_en": "No reed switches, stable even when doors close slowly",
+      "body_th": "ไม่ใช้ reed switch ตรวจจับได้เสถียรแม้ปิดประตูช้า",
+      "note_en": "Sliding and swinging doors",
+      "note_th": "ประตูบานเลื่อนและบานเปิด",
+      "image": ""
+    },
+    {
+      "icon": "bulb",
+      "title_en": "2-color indicators",
+      "title_th": "ไฟแสดงสถานะ 2 สี",
+      "body_en": "Red for open, yellow for closed door",
+      "body_th": "สีแดงเมื่อประตูเปิด สีเหลืองเมื่อประตูปิด",
+      "note_en": "Not lit: power OFF or failure",
+      "note_th": "ไฟดับ: ไม่มีไฟเลี้ยงหรือเกิดความผิดปกติ",
+      "image": ""
+    },
+    {
+      "icon": "list-check",
+      "title_en": "Auxiliary output",
+      "title_th": "Auxiliary output",
+      "body_en": "Shows which door is open in multi-door systems",
+      "body_th": "บอกได้ว่าประตูบานใดเปิดในระบบหลายประตู",
+      "note_en": "PNP open-collector, 24 VDC, 10 mA",
+      "note_th": "PNP open-collector, 24 VDC, 10 mA",
+      "image": ""
+    },
+    {
+      "icon": "topology-star-3",
+      "title_en": "30 switches",
+      "title_th": "ต่อได้ 30 ตัว",
+      "body_en": "Up to 30 switches on one controller",
+      "body_th": "ต่อสวิตช์ได้สูงสุด 30 ตัวต่อ controller หนึ่งตัว",
+      "note_en": "G9SX-NS, total wiring up to 100 m",
+      "note_th": "G9SX-NS ความยาวสายรวมไม่เกิน 100 m",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "Connector model",
+      "title_th": "รุ่นขั้วต่อ",
+      "body_en": "Buy only the cable lengths you need",
+      "body_th": "ซื้อสายเฉพาะความยาวที่ต้องการ",
+      "note_en": "D40A-1C015-F with XS2F/XS2W cables",
+      "note_th": "D40A-1C015-F ใช้กับสาย XS2F/XS2W",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "Safety rated",
+      "title_th": "รองรับงาน safety",
+      "body_en": "PLd/Safety Category 3 to EN ISO 13849-1",
+      "body_th": "PLd/Safety Category 3 ตาม EN ISO 13849-1",
+      "note_en": "When used with G9SX-NS controller",
+      "note_th": "เมื่อใช้ร่วมกับ controller G9SX-NS",
+      "image": ""
+    },
+    {
+      "icon": "switch-horizontal",
+      "title_en": "Mount either side",
+      "title_th": "ติดตั้งได้สองด้าน",
+      "body_en": "Choose the side with the easiest wiring path",
+      "body_th": "เลือกด้านที่เดินสายได้สะดวกที่สุด",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "droplet",
+      "title_en": "Sealed housing",
+      "title_th": "ตัวเรือนกันน้ำ",
+      "body_en": "IP67 PBT resin switch and actuator",
+      "body_th": "สวิตช์และ actuator เรซิน PBT ระดับ IP67",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "General",
+      "title_th": "ทั่วไป",
+      "rows": [
+        {
+          "label_en": "Operating distance",
+          "label_th": "ระยะทำงาน",
+          "value": "OFF→ON: 5 mm min.; ON→OFF: 15 mm max."
+        },
+        {
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง",
+          "value": "24 VDC +10%/−15%"
+        },
+        {
+          "label_en": "Auxiliary output",
+          "label_th": "Auxiliary output",
+          "value": "24 VDC, 10 mA (PNP open-collector)"
+        },
+        {
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน",
+          "value": "IP67"
+        },
+        {
+          "label_en": "Ambient operating temperature",
+          "label_th": "อุณหภูมิใช้งาน",
+          "value": "−10–55°C (no icing or condensation)"
+        }
+      ]
+    },
+    {
+      "title_en": "Safety",
+      "title_th": "ความปลอดภัย",
+      "rows": [
+        {
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน",
+          "value": "EN ISO 13849-1 PLd/Safety Category 3, EN 61508 SIL 3, EN 60947-5-3 (PDF-M) (with G9SX-NS); EN1088, UL 508, CAN/CSA C22.2 No.14"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Interlocking of machine safety doors\nSliding and swinging doors closed slowly\nMachines with multiple doors on one controller\nDoors where a compact actuator saves space",
+  "applications_th": "Interlock ประตูนิรภัยของเครื่องจักร\nประตูบานเลื่อนและบานเปิดที่ปิดช้า\nเครื่องจักรที่มีหลายประตูต่อกับ controller ตัวเดียว\nประตูที่ต้องการ actuator ขนาดเล็กเพื่อประหยัดพื้นที่",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Interlocking of machine safety doors",
+      "title_th": "Interlock ประตูนิรภัยของเครื่องจักร"
+    },
+    {
+      "image": "",
+      "title_en": "Sliding and swinging doors closed slowly",
+      "title_th": "ประตูบานเลื่อนและบานเปิดที่ปิดช้า"
+    },
+    {
+      "image": "",
+      "title_en": "Machines with multiple doors on one controller",
+      "title_th": "เครื่องจักรที่มีหลายประตูต่อกับ controller ตัวเดียว"
+    },
+    {
+      "image": "",
+      "title_en": "Doors where a compact actuator saves space",
+      "title_th": "ประตูที่ต้องการ actuator ขนาดเล็กเพื่อประหยัดพื้นที่"
+    }
+  ],
+  "catalog_url": "https://assets.omron.com/m/6a37cdba2c7cdad5/original/D40A-G9SX-NS-Series-Datasheet.pdf",
+  "model_prefixes": "D40A-",
+  "sources": [
+    {
+      "label": "D40A/G9SX-NS Compact Non-Contact Door Switch / Controller datasheet, Omron Americas (Cat. No. C44I-E-01), p.1-29",
+      "url": "https://assets.omron.com/m/6a37cdba2c7cdad5/original/D40A-G9SX-NS-Series-Datasheet.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Auxiliary output",
+        "label_th": "Auxiliary output",
+        "value": "1NO, 24 VDC, 10 mA (PNP open-collector), ON when actuator approaches"
+      },
+      {
+        "label_en": "Operating distance OFF→ON",
+        "label_th": "ระยะทำงาน OFF→ON",
+        "value": "5 mm min."
+      },
+      {
+        "label_en": "Operating distance ON→OFF",
+        "label_th": "ระยะทำงาน ON→OFF",
+        "value": "15 mm max."
+      },
+      {
+        "label_en": "Differential travel",
+        "label_th": "ระยะ differential",
+        "value": "20% or less of operating distance at 23°C (2.5 mm max.)"
+      },
+      {
+        "label_en": "Influence of temperature",
+        "label_th": "ผลของอุณหภูมิ",
+        "value": "±20% max. of operating distance at 23°C, within −10–55°C"
+      },
+      {
+        "label_en": "Repeat accuracy",
+        "label_th": "ความแม่นยำซ้ำ",
+        "value": "±10% or less of operating distance at 23°C"
+      },
+      {
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "24 VDC +10%/−15%"
+      },
+      {
+        "label_en": "Power consumption",
+        "label_th": "การใช้พลังงาน",
+        "value": "0.6 W max."
+      },
+      {
+        "label_en": "LED indicators",
+        "label_th": "ไฟแสดงสถานะ",
+        "value": "Actuator not detected: red; actuator detected: yellow"
+      },
+      {
+        "label_en": "Connectable switches",
+        "label_th": "จำนวนสวิตช์ที่ต่อได้",
+        "value": "30 max. (wiring length 100 m max.)"
+      },
+      {
+        "label_en": "Connectable controllers",
+        "label_th": "Controller ที่ใช้ร่วมได้",
+        "value": "G9SX-NS202, G9SX-NSA222-T03, G9SP"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "50 MΩ (at 500 VDC), between charged parts and case"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันไฟฟ้า",
+        "value": "1,000 VAC for 1 min, between charged parts and case"
+      },
+      {
+        "label_en": "Pollution degree",
+        "label_th": "ระดับมลภาวะ",
+        "value": "3"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "10–55–10 Hz, 0.75 mm single amplitude (1.5 mm double amplitude)"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "300 m/s² min."
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP67"
+      },
+      {
+        "label_en": "Material",
+        "label_th": "วัสดุ",
+        "value": "PBT resin"
+      },
+      {
+        "label_en": "Mounting method",
+        "label_th": "วิธีติดตั้ง",
+        "value": "M4 screws, tightening torque 1 N·m"
+      },
+      {
+        "label_en": "Cable",
+        "label_th": "สาย",
+        "value": "Vinyl-insulated round cable, 4 mm dia., 5-wire (0.2 mm²)"
+      },
+      {
+        "label_en": "Ambient operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "−10–55°C (no icing or condensation)"
+      },
+      {
+        "label_en": "Ambient operating humidity",
+        "label_th": "ความชื้นขณะใช้งาน",
+        "value": "25–85%"
+      },
+      {
+        "label_en": "Standards",
+        "label_th": "มาตรฐาน",
+        "value": "EN ISO 13849-1 PLd/Safety Category 3, EN 61508 SIL 3, EN 60947-5-3 (PDF-M) (with G9SX-NS); EN1088, UL 508, CAN/CSA C22.2 No.14"
+      }
+    ],
+    "columns": [
+      {
+        "key": "connection",
+        "label_en": "Connection method",
+        "label_th": "วิธีต่อสาย",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "cable_length",
+        "label_en": "Cable length",
+        "label_th": "ความยาวสาย",
+        "unit": "m",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "kosha",
+        "label_en": "KOSHA certification",
+        "label_th": "การรับรอง KOSHA",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight, switch / actuator",
+        "label_th": "น้ำหนัก สวิตช์ / actuator",
+        "unit": "g",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "D40A-1C015-F",
+        "specs": {
+          "connection": "Connector (M12)",
+          "cable_length": "0.15",
+          "kosha": "No",
+          "weight": "–"
+        }
+      },
+      {
+        "model_code": "D40A-1C2",
+        "specs": {
+          "connection": "Pre-wired cable",
+          "cable_length": "2",
+          "kosha": "Yes",
+          "weight": "145 / 20"
+        }
+      },
+      {
+        "model_code": "D40A-1C5",
+        "specs": {
+          "connection": "Pre-wired cable",
+          "cable_length": "5",
+          "kosha": "Yes",
+          "weight": "–"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "G9SX-NS202-RT",
+        "category_en": "Controller",
+        "category_th": "Controller",
+        "description_en": "Non-contact door switch controller, 2 instantaneous safety outputs, screw terminals",
+        "description_th": "Non-contact door switch controller เอาต์พุต safety แบบ instantaneous 2 จุด ขั้วต่อแบบสกรู"
+      },
+      {
+        "model_code": "G9SX-NS202-RC",
+        "category_en": "Controller",
+        "category_th": "Controller",
+        "description_en": "Non-contact door switch controller, 2 instantaneous safety outputs, spring-cage terminals",
+        "description_th": "Non-contact door switch controller เอาต์พุต safety แบบ instantaneous 2 จุด ขั้วต่อแบบ spring-cage"
+      },
+      {
+        "model_code": "G9SX-NSA222-T03-RT",
+        "category_en": "Controller",
+        "category_th": "Controller",
+        "description_en": "Also accepts mechanical safety door switch input; 2 instantaneous + 2 OFF-delayed (3 s max.) outputs, screw terminals",
+        "description_th": "รับอินพุต safety door switch แบบกลไกได้ด้วย เอาต์พุต instantaneous 2 จุด + OFF-delay 2 จุด (สูงสุด 3 s) ขั้วต่อแบบสกรู"
+      },
+      {
+        "model_code": "G9SX-NSA222-T03-RC",
+        "category_en": "Controller",
+        "category_th": "Controller",
+        "description_en": "Also accepts mechanical safety door switch input; 2 instantaneous + 2 OFF-delayed (3 s max.) outputs, spring-cage terminals",
+        "description_th": "รับอินพุต safety door switch แบบกลไกได้ด้วย เอาต์พุต instantaneous 2 จุด + OFF-delay 2 จุด (สูงสุด 3 s) ขั้วต่อแบบ spring-cage"
+      },
+      {
+        "model_code": "G9SX-EX401-RT",
+        "category_en": "Expansion unit",
+        "category_th": "ยูนิตขยาย",
+        "description_en": "4PST-NO instantaneous safety outputs, screw terminals",
+        "description_th": "เอาต์พุต safety แบบ instantaneous 4PST-NO ขั้วต่อแบบสกรู"
+      },
+      {
+        "model_code": "G9SX-EX401-RC",
+        "category_en": "Expansion unit",
+        "category_th": "ยูนิตขยาย",
+        "description_en": "4PST-NO instantaneous safety outputs, spring-cage terminals",
+        "description_th": "เอาต์พุต safety แบบ instantaneous 4PST-NO ขั้วต่อแบบ spring-cage"
+      },
+      {
+        "model_code": "G9SX-EX041-T-RT",
+        "category_en": "Expansion unit",
+        "category_th": "ยูนิตขยาย",
+        "description_en": "4PST-NO OFF-delayed safety outputs, synchronized to G9SX-NSA222-T03, screw terminals",
+        "description_th": "เอาต์พุต safety แบบ OFF-delay 4PST-NO ซิงก์กับ G9SX-NSA222-T03 ขั้วต่อแบบสกรู"
+      },
+      {
+        "model_code": "G9SX-EX041-T-RC",
+        "category_en": "Expansion unit",
+        "category_th": "ยูนิตขยาย",
+        "description_en": "4PST-NO OFF-delayed safety outputs, synchronized to G9SX-NSA222-T03, spring-cage terminals",
+        "description_th": "เอาต์พุต safety แบบ OFF-delay 4PST-NO ซิงก์กับ G9SX-NSA222-T03 ขั้วต่อแบบ spring-cage"
+      },
+      {
+        "model_code": "G9SP-N10S",
+        "category_en": "Safety controller",
+        "category_th": "Safety controller",
+        "description_en": "Up to 15 D40A switches × 1 system",
+        "description_th": "ต่อ D40A ได้สูงสุด 15 ตัว × 1 ระบบ"
+      },
+      {
+        "model_code": "G9SP-N10D",
+        "category_en": "Safety controller",
+        "category_th": "Safety controller",
+        "description_en": "Up to 15 D40A switches × 2 systems",
+        "description_th": "ต่อ D40A ได้สูงสุด 15 ตัว × 2 ระบบ"
+      },
+      {
+        "model_code": "G9SP-N20S",
+        "category_en": "Safety controller",
+        "category_th": "Safety controller",
+        "description_en": "Up to 15 D40A switches × 2 systems",
+        "description_th": "ต่อ D40A ได้สูงสุด 15 ตัว × 2 ระบบ"
+      },
+      {
+        "model_code": "XS2F-D521-□G0-A",
+        "category_en": "Connector cable",
+        "category_th": "สายขั้วต่อ",
+        "description_en": "Single-end cable for D40A-1C015-F, 2/5/10/15/20 m",
+        "description_th": "สายขั้วต่อปลายเดียว สำหรับ D40A-1C015-F ยาว 2/5/10/15/20 m"
+      },
+      {
+        "model_code": "XS2W-D521-□G1-A",
+        "category_en": "Connector cable",
+        "category_th": "สายขั้วต่อ",
+        "description_en": "Double-end cable for D40A-1C015-F, 2/5/10/15/20 m",
+        "description_th": "สายขั้วต่อสองปลาย สำหรับ D40A-1C015-F ยาว 2/5/10/15/20 m"
+      }
+    ]
+  },
+  "_report": {
+    "status": "partial",
+    "comparison_sources": [
+      {
+        "label": "D40A/G9SX-NS datasheet (Cat. No. C44I-E-01), p.1 (G9SP connection), p.5 (model legend), p.6 (list of models, cables, controllers, expansion units), p.7 (D40A ratings), p.10 (connector cable), p.13 (approved standards), p.14 (dimensions)",
+        "url": "https://assets.omron.com/m/6a37cdba2c7cdad5/original/D40A-G9SX-NS-Series-Datasheet.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description",
+        "text": "Whole text",
+        "why": "Summarized from datasheet C44I-E-01 p.1-2, p.6-7, p.13."
+      },
+      {
+        "field": "highlights",
+        "text": "All titles and bodies",
+        "why": "Condensed from feature pages p.1-2 and ratings p.7."
+      },
+      {
+        "field": "applications / application_items",
+        "text": "Whole list",
+        "why": "Datasheet has no application list; derived from features p.1-2 (sliding/swinging doors, multi-door, small actuator)."
+      },
+      {
+        "field": "comparison.models",
+        "text": "3 rows kept although models differ only by cable/connector",
+        "why": "SPECS rule 12 would merge them, but KOSHA certification differs (connector model not KOSHA certified, p.6 note *2), so rows kept separate."
+      },
+      {
+        "field": "comparison.models connection",
+        "text": "Connector (M12)",
+        "why": "M12 read from dimension drawing p.14."
+      },
+      {
+        "field": "comparison.common Insulation resistance",
+        "text": "50 MΩ",
+        "why": "Datasheet prints '50 M max. (at 500 VDC)' (Ω lost in extraction); 'max.' looks like a typo for 'min.' so written without min./max."
+      },
+      {
+        "field": "comparison.accessories XS2F/XS2W",
+        "text": "Model codes with □ for length code",
+        "why": "Cable table p.6 scrambled by pdftotext: 5 codes (DG0/GG0/JG0/KG0/LG0) vs lengths 2/5/10/15/20 m do not align reliably, so per-length codes not assigned."
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.accessories XS2F/XS2W cable length codes",
+        "text": "XS2F-D521-DG0-A, -GG0-A, -JG0-A, -KG0-A, -LG0-A (single-end); XS2W-D521-DG1-A, -GG1-A, -JG1-A, -KG1-A, -LG1-A (double-end)",
+        "why": "Lengths shown 2, 5, 10, 15, 20 m but row alignment lost in extraction; confirm which code is which length before listing individually.",
+        "source": "Datasheet C44I-E-01 p.6 (Cable with connector)"
+      },
+      {
+        "field": "comparison.common Insulation resistance",
+        "text": "50 M max. (at 500 VDC)",
+        "why": "Printed as 'max.', likely 'min.'; check original.",
+        "source": "Datasheet C44I-E-01 p.7"
+      },
+      {
+        "field": "comparison.common Standards",
+        "text": "EMC written as 'IEC/EN 60497-5-3' on p.7, 'EN 60947-5-3' on p.13",
+        "why": "p.7 value looks like a typo; used EN 60947-5-3 from approved standards p.13.",
+        "source": "Datasheet C44I-E-01 p.7, p.13"
+      },
+      {
+        "field": "comparison.models weight",
+        "text": "Only D40A-1C2 weight given (switch approx. 145 g, actuator approx. 20 g)",
+        "why": "Weights for D40A-1C5 and D40A-1C015-F not stated; left as –.",
+        "source": "Datasheet C44I-E-01 p.7"
+      },
+      {
+        "field": "model_prefixes",
+        "text": "D40A- also matches D40A-2 (newer non-contact safety door switch, PLe/Cat. 4)",
+        "why": "D40A-2 has its own catalog (F133/F134) that could not be downloaded (403); decide whether D40A-2 belongs to this series or a separate one before applying.",
+        "source": "fa.omron.co.jp d40a-2_f133-e1 (403)"
+      },
+      {
+        "field": "is_legacy / catalog revision",
+        "text": "Datasheet dated 02/14 (C44I-E-01), no discontinuation stated",
+        "why": "Only Americas 2014 datasheet available; no files.omron.eu or newer ia.omron.com catalog checked. D40A-2 may be the successor; status not confirmed.",
+        "source": "Datasheet C44I-E-01 back page"
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "label": "D40A-2 Non-contact Safety Door Switch catalog F133-E1 (fa.omron.co.jp, 403)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/d40a-2_f133-e1_2_2_csm1129085.pdf"
+      },
+      {
+        "label": "D40A-2 catalog F134-E1 (ia.omron.com, not tried, likely 403)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/d40a-2_f134-e1_2_2_csm1129087.pdf"
+      }
+    ]
+  }
+}

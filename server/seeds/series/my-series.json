@@ -1,0 +1,912 @@
+{
+  "_report": {
+    "status": "complete",
+    "comparison_sources": [
+      {
+        "label": "Miniature Power Relays MY-GS-R / MY(S) / MYK / MYQ·MYH datasheet (J268), p.4-6 (features, model legend, list of models, ordering information), p.7-8 (ratings, characteristics, certified ratings), p.40-41 (sockets)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/j268_my-gs-r_my(s)_myk_myq_myh_miniature_power_relays_datasheet_en.pdf?v=6"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description",
+        "text": "Whole text",
+        "why": "Summarized from datasheet J268 p.1, p.4-8 and MY-GS-R product guide flyer p.1."
+      },
+      {
+        "field": "highlights",
+        "text": "All titles and bodies",
+        "why": "Condensed from features p.1 and p.4, characteristics p.8 and certifications p.8 of J268."
+      },
+      {
+        "field": "comparison.models",
+        "text": "Rows limited to the 18 MY-GS-R plug-in models; coil voltages merged per row",
+        "why": "SPECS rule 12: models differ only by coil voltage. Other MY (MY2Z, MY3, MY4Z, MY4Z-CBG, PCB -02, case-surface F), MYK latching and MYQ/MYH sealed relays in the same datasheet were left out: their tables are scrambled in pdftotext and they are separate sub-families."
+      },
+      {
+        "field": "comparison.columns temp",
+        "text": "-55–70 °C for models without LED, -40–70 °C for models with LED",
+        "why": "Datasheet p.8 gives 'Standard models' and 'Models with LED operation indicators'; mapped MY2-GS-R / MY4-GS-R (no LED) to the first and all N / IN models to the second."
+      },
+      {
+        "field": "comparison.accessories",
+        "text": "Socket to relay mapping (8-pin for MY2, 14-pin for MY4) and PYC-A1 hold-down clip",
+        "why": "Socket table p.40-41 is partly scrambled in pdftotext; mapping read from 'Applicable relay model' rows MY2@ and MY4@."
+      },
+      {
+        "field": "applications / application_items",
+        "text": "Whole list",
+        "why": "Taken from the MY-GS-R product guide flyer (assets.omron.com) Applications list; J268 has no application list."
+      },
+      {
+        "field": "source file size",
+        "text": "J268 datasheet PDF is ~21 MB",
+        "why": "Larger than the 10 MB guideline but it downloaded fine from files.omron.eu, so it was used directly."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "label": "MY-GS datasheet ds_e_10_2 (ia.omron.com, 403)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/my-gs_ds_e_10_2.pdf?id=3440"
+      },
+      {
+        "label": "MY-GS datasheet ds_e_8_1 (ia.omron.com, 403)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/my-gs_ds_e_8_1_csm1051922.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "model_prefixes",
+        "text": "MY2-,MY2N-,MY2IN-,MY4-,MY4N-,MY4IN-",
+        "why": "Matches MY2N-GS DC24, MY2N-GS-R DC24, MY2N-D2-GS-R etc. Does not match Other MY codes without a dash after the pole digit (MY2Z, MY3, MY3N, MY4Z, MY4ZN, MY4Z-CBG) or MY2F/MY4F. MY2- and MY4- also catch PCB models MY2-02 / MY4-02. Also check DB item_no format (may lack the dash).",
+        "source": "Datasheet J268 p.3, p.5, p.26-28"
+      },
+      {
+        "field": "comparison.models naming",
+        "text": "Current models carry the -GS-R suffix (e.g. MY2N-GS-R); DB may still hold MY2N-GS items",
+        "why": "Flyer says MY-GS-R replaces the earlier version; certification tables p.8 still list 'MY-GS'. Confirm whether -GS items are discontinued.",
+        "source": "MY-GS-R product guide flyer p.1; J268 p.8"
+      },
+      {
+        "field": "comparison.columns carry (4 poles)",
+        "text": "6 A",
+        "why": "6 A is at 50 °C ambient; 3 A at 70 °C (note *2 p.7).",
+        "source": "Datasheet J268 p.7"
+      },
+      {
+        "field": "comparison.common Certifications",
+        "text": "UL, CSA, VDE, CQC, LR",
+        "why": "UL/CSA/VDE/CQC tables p.8 are headed 'MY-GS'; LR table headed 'MY-GS-R'. Datasheet says to check Omron website for latest certified models.",
+        "source": "Datasheet J268 p.1, p.8"
+      },
+      {
+        "field": "comparison.columns load / elec",
+        "text": "2-pole 10 A → 100,000 operations; 4-pole 6 A → 30,000 operations",
+        "why": "Contacts table p.7 also lists 5 A at 220 VAC (500,000 ops, 2-pole) and 3 A at 220 VAC (200,000 ops, 4-pole) under resistive load; read column pairing from pdftotext layout, confirm in original.",
+        "source": "Datasheet J268 p.7"
+      }
+    ]
+  },
+  "name": "MY Series",
+  "slug": "my-series",
+  "model_prefixes": "MY2-,MY2N-,MY2IN-,MY4-,MY4N-,MY4IN-",
+  "tagline": "Omron general-purpose plug-in relay in 2-pole 10 A and 4-pole 6 A versions, with a mechanical indicator on every model.",
+  "tagline_th": "รีเลย์อเนกประสงค์แบบเสียบซ็อกเก็ตของ Omron มีรุ่น 2 ขั้ว 10 A และ 4 ขั้ว 6 A พร้อมตัวแสดงสถานะแบบกลไกทุกรุ่น",
+  "description": "The MY is Omron's best-selling miniature power relay for general-purpose use. The current MY-GS-R models plug into 8-pin (2-pole, DPDT, 10 A) or 14-pin (4-pole, 4PDT, 6 A) sockets and have a mechanical operation indicator as standard, so the contact status can be checked on every model. N models add an LED that is red for AC coils and green for DC coils, and IN models add a latching lever for checking relay sequence circuits. Versions with a built-in diode or CR circuit absorb coil surge. Coils are available from 6 to 220 VDC and 12 to 240 VAC, mechanical endurance is 50,000,000 operations, and combined with PYF-□-PU Push-In Plus sockets the wiring work can be cut by up to 60%. The relays are certified to UL, CSA, VDE, CQC and Lloyd's Register.",
+  "description_th": "MY คือรีเลย์กำลังขนาดเล็ก (miniature power relay) สำหรับงานทั่วไปที่ขายดีที่สุดของ Omron รุ่นปัจจุบัน MY-GS-R เสียบกับซ็อกเก็ต 8 ขา (2 ขั้ว DPDT 10 A) หรือ 14 ขา (4 ขั้ว 4PDT 6 A) และมีตัวแสดงสถานะแบบกลไก (mechanical indicator) เป็นมาตรฐาน ตรวจสถานะหน้าสัมผัสได้ทุกรุ่น รุ่น N เพิ่ม LED สีแดงสำหรับคอยล์ AC และสีเขียวสำหรับคอยล์ DC รุ่น IN เพิ่มก้าน latching lever สำหรับตรวจวงจร relay sequence มีรุ่นที่มีไดโอดหรือวงจร CR ในตัวเพื่อดูดซับแรงดันกระชากจากคอยล์ แรงดันคอยล์มีตั้งแต่ 6–220 VDC และ 12–240 VAC อายุการใช้งานเชิงกล 50,000,000 ครั้ง เมื่อใช้กับซ็อกเก็ต Push-In Plus รุ่น PYF-□-PU ลดเวลาเดินสายได้สูงสุด 60% ได้รับการรับรอง UL, CSA, VDE, CQC และ Lloyd's Register",
+  "key_specs": [
+    {
+      "value": "10 A",
+      "label_en": "Rated carry current",
+      "label_th": "กระแสพิกัด",
+      "note_en": "2-pole · 4-pole: 6 A",
+      "note_th": "2 ขั้ว · 4 ขั้ว: 6 A"
+    },
+    {
+      "value": "2 or 4",
+      "label_en": "Poles",
+      "label_th": "จำนวนขั้ว",
+      "note_en": "DPDT 8-pin · 4PDT 14-pin",
+      "note_th": "DPDT 8 ขา · 4PDT 14 ขา"
+    },
+    {
+      "value": "6–240 V",
+      "label_en": "Coil voltage",
+      "label_th": "แรงดันคอยล์",
+      "note_en": "6–220 VDC · 12–240 VAC",
+      "note_th": "6–220 VDC · 12–240 VAC"
+    },
+    {
+      "value": "50,000,000",
+      "label_en": "Mechanical endurance",
+      "label_th": "อายุเชิงกล",
+      "note_en": "Operations, at 18,000 operations/h",
+      "note_th": "ครั้ง ที่ 18,000 ครั้งต่อชั่วโมง"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "eye",
+      "title_en": "Mechanical indicator",
+      "title_th": "ตัวแสดงสถานะแบบกลไก",
+      "body_en": "Shows contact status on every model",
+      "body_th": "แสดงสถานะหน้าสัมผัสได้ทุกรุ่น",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "bulb",
+      "title_en": "Color-coded LED",
+      "title_th": "LED แยกสี",
+      "body_en": "Red for AC coils, green for DC coils",
+      "body_th": "สีแดงสำหรับคอยล์ AC สีเขียวสำหรับคอยล์ DC",
+      "note_en": "N and IN models",
+      "note_th": "รุ่น N และ IN",
+      "image": ""
+    },
+    {
+      "icon": "lock",
+      "title_en": "Latching lever",
+      "title_th": "Latching lever",
+      "body_en": "Locks contacts operated for sequence circuit checks",
+      "body_th": "ล็อกหน้าสัมผัสค้างไว้เพื่อตรวจวงจร sequence",
+      "note_en": "IN models",
+      "note_th": "รุ่น IN",
+      "image": ""
+    },
+    {
+      "icon": "plug",
+      "title_en": "Push-In Plus wiring",
+      "title_th": "เดินสายแบบ Push-In Plus",
+      "body_en": "Cuts wiring work by up to 60%",
+      "body_th": "ลดงานเดินสายได้สูงสุด 60%",
+      "note_en": "With PYF-□-PU sockets, Omron measurement",
+      "note_th": "เมื่อใช้ซ็อกเก็ต PYF-□-PU ตามการวัดของ Omron",
+      "image": ""
+    },
+    {
+      "icon": "circuit-capacitor",
+      "title_en": "Coil surge absorption",
+      "title_th": "ดูดซับแรงดันกระชาก",
+      "body_en": "Built-in diode or CR circuit versions",
+      "body_th": "มีรุ่นที่มีไดโอดหรือวงจร CR ในตัว",
+      "note_en": "D1, D2 and CR models",
+      "note_th": "รุ่น D1, D2 และ CR",
+      "image": ""
+    },
+    {
+      "icon": "clock",
+      "title_en": "Long mechanical life",
+      "title_th": "อายุเชิงกลยาวนาน",
+      "body_en": "50,000,000 operations mechanical endurance",
+      "body_th": "ใช้งานเชิงกลได้ 50,000,000 ครั้ง",
+      "note_en": "At 18,000 operations/h",
+      "note_th": "ที่ 18,000 ครั้งต่อชั่วโมง",
+      "image": ""
+    },
+    {
+      "icon": "certificate",
+      "title_en": "Global approvals",
+      "title_th": "มาตรฐานสากล",
+      "body_en": "UL, CSA, VDE, CQC and Lloyd's Register",
+      "body_th": "รับรอง UL, CSA, VDE, CQC และ Lloyd's Register",
+      "note_en": "Check Omron website for certified models",
+      "note_th": "ตรวจรุ่นที่ได้รับการรับรองบนเว็บไซต์ Omron",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Contacts",
+      "title_th": "หน้าสัมผัส",
+      "rows": [
+        {
+          "label_en": "Contact configuration",
+          "label_th": "รูปแบบหน้าสัมผัส",
+          "value": "DPDT (2 poles), 4PDT (4 poles)"
+        },
+        {
+          "label_en": "Rated carry current",
+          "label_th": "กระแสพิกัด",
+          "value": "10 A (2 poles), 6 A (4 poles, 50 °C)"
+        },
+        {
+          "label_en": "Max. contact voltage",
+          "label_th": "แรงดันหน้าสัมผัสสูงสุด",
+          "value": "250 VAC, 220 VDC"
+        },
+        {
+          "label_en": "Contact material",
+          "label_th": "วัสดุหน้าสัมผัส",
+          "value": "Ag"
+        }
+      ]
+    },
+    {
+      "title_en": "Coil",
+      "title_th": "คอยล์",
+      "rows": [
+        {
+          "label_en": "Rated voltage",
+          "label_th": "แรงดันพิกัด",
+          "value": "12–240 VAC, 6–220 VDC (depending on model)"
+        },
+        {
+          "label_en": "Power consumption",
+          "label_th": "การใช้พลังงาน",
+          "value": "AC approx. 0.9–1.3 VA (60 Hz), DC approx. 0.9 W"
+        }
+      ]
+    },
+    {
+      "title_en": "Characteristics",
+      "title_th": "คุณลักษณะ",
+      "rows": [
+        {
+          "label_en": "Mechanical endurance",
+          "label_th": "อายุเชิงกล",
+          "value": "50,000,000 operations"
+        },
+        {
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิใช้งาน",
+          "value": "-55 to 70 °C (with LED: -40 to 70 °C)"
+        },
+        {
+          "label_en": "Weight",
+          "label_th": "น้ำหนัก",
+          "value": "Approx. 35 g"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Food processing\nPackaging\nPalletizing\nAssembly lines\nInjection molding",
+  "applications_th": "อุตสาหกรรมแปรรูปอาหาร\nเครื่องบรรจุภัณฑ์\nระบบจัดเรียงพาเลท\nสายการประกอบ\nเครื่องฉีดพลาสติก",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Food processing",
+      "title_th": "อุตสาหกรรมแปรรูปอาหาร"
+    },
+    {
+      "image": "",
+      "title_en": "Packaging",
+      "title_th": "เครื่องบรรจุภัณฑ์"
+    },
+    {
+      "image": "",
+      "title_en": "Palletizing",
+      "title_th": "ระบบจัดเรียงพาเลท"
+    },
+    {
+      "image": "",
+      "title_en": "Assembly lines",
+      "title_th": "สายการประกอบ"
+    },
+    {
+      "image": "",
+      "title_en": "Injection molding",
+      "title_th": "เครื่องฉีดพลาสติก"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/j268_my-gs-r_my(s)_myk_myq_myh_miniature_power_relays_datasheet_en.pdf?v=6",
+  "sources": [
+    {
+      "label": "Miniature Power Relays MY-GS-R / MY(S) / MYK / MYQ·MYH datasheet (J268), p.1-8, 40-41",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/j268_my-gs-r_my(s)_myk_myq_myh_miniature_power_relays_datasheet_en.pdf?v=6"
+    },
+    {
+      "label": "MY-GS-R product guide flyer (2023), p.1",
+      "url": "https://assets.omron.com/m/1b37a619ccbf9fa2/original/My-GS-R-relay-product-guide-flyer-202305.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Contact structure",
+        "label_th": "โครงสร้างหน้าสัมผัส",
+        "value": "Single"
+      },
+      {
+        "label_en": "Contact material",
+        "label_th": "วัสดุหน้าสัมผัส",
+        "value": "Ag"
+      },
+      {
+        "label_en": "Max. contact voltage",
+        "label_th": "แรงดันหน้าสัมผัสสูงสุด",
+        "value": "250 VAC, 220 VDC"
+      },
+      {
+        "label_en": "Minimum load",
+        "label_th": "โหลดต่ำสุด",
+        "value": "1 mA at 5 VDC (reference value)"
+      },
+      {
+        "label_en": "Coil power consumption",
+        "label_th": "การใช้พลังงานคอยล์",
+        "value": "AC approx. 0.9–1.3 VA at 60 Hz; DC approx. 0.9 W (220 VDC approx. 0.8 W)"
+      },
+      {
+        "label_en": "Must-operate voltage",
+        "label_th": "แรงดันทำงาน",
+        "value": "80% max. of rated voltage"
+      },
+      {
+        "label_en": "Must-release voltage",
+        "label_th": "แรงดันปล่อย",
+        "value": "AC 30% min., DC 10% min. of rated voltage"
+      },
+      {
+        "label_en": "Maximum coil voltage",
+        "label_th": "แรงดันคอยล์สูงสุด",
+        "value": "110% of rated voltage"
+      },
+      {
+        "label_en": "Contact resistance",
+        "label_th": "ความต้านทานหน้าสัมผัส",
+        "value": "100 mΩ max."
+      },
+      {
+        "label_en": "Operate / release time",
+        "label_th": "เวลาทำงาน / ปล่อย",
+        "value": "20 ms max. / 20 ms max."
+      },
+      {
+        "label_en": "Max. operating frequency",
+        "label_th": "ความถี่การทำงานสูงสุด",
+        "value": "Mechanical 18,000 operations/h, rated load 2,400 operations/h"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "1,000 MΩ min. at 500 VDC"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันฉนวน",
+        "value": "2,000 VAC 1 min between coil and contacts and between contacts of different polarity; 1,000 VAC 1 min between contacts of same polarity"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ความทนการสั่นสะเทือน",
+        "value": "10–55–10 Hz, 1.0 mm double amplitude (destruction and malfunction)"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ความทนแรงกระแทก",
+        "value": "Destruction 1,000 m/s², malfunction 200 m/s²"
+      },
+      {
+        "label_en": "Mechanical endurance",
+        "label_th": "อายุเชิงกล",
+        "value": "50,000,000 operations (18,000 operations/h)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นใช้งาน",
+        "value": "5–85%"
+      },
+      {
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "value": "Approx. 35 g"
+      },
+      {
+        "label_en": "LED color",
+        "label_th": "สี LED",
+        "value": "Red for AC coil, green for DC coil (models with LED)"
+      },
+      {
+        "label_en": "Certifications",
+        "label_th": "การรับรอง",
+        "value": "UL508, CSA C22.2 No.14, EN 61810-1 (VDE), CQC, Lloyd's Register"
+      }
+    ],
+    "columns": [
+      {
+        "key": "poles",
+        "label_en": "Number of poles",
+        "label_th": "จำนวนขั้ว",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "pins",
+        "label_en": "Socket pins",
+        "label_th": "จำนวนขาซ็อกเก็ต",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "led",
+        "label_en": "LED indicator",
+        "label_th": "ไฟ LED แสดงสถานะ",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "lever",
+        "label_en": "Latching lever",
+        "label_th": "Latching lever",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "surge",
+        "label_en": "Coil surge absorption",
+        "label_th": "ดูดซับแรงดันกระชาก",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "temp",
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "unit": "°C",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "carry",
+        "label_en": "Rated carry current",
+        "label_th": "กระแสพิกัด",
+        "unit": "A",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "load",
+        "label_en": "Rated load, resistive",
+        "label_th": "โหลดพิกัด โหลดความต้านทาน",
+        "unit": "",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "capacity",
+        "label_en": "Max. switching capacity",
+        "label_th": "กำลังสวิตชิงสูงสุด",
+        "unit": "",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "elec",
+        "label_en": "Electrical endurance",
+        "label_th": "อายุทางไฟฟ้า",
+        "unit": "operations",
+        "tab": "Ratings",
+        "short_label_en": "Elec. endurance (operations)",
+        "short_label_th": "อายุไฟฟ้า (ครั้ง)",
+        "align": "right"
+      },
+      {
+        "key": "ac",
+        "label_en": "AC coil voltages",
+        "label_th": "แรงดันคอยล์ AC",
+        "unit": "VAC",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "dc",
+        "label_en": "DC coil voltages",
+        "label_th": "แรงดันคอยล์ DC",
+        "unit": "VDC",
+        "tab": "Ratings",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "MY2-GS-R",
+        "specs": {
+          "poles": "2",
+          "pins": "8",
+          "led": "No",
+          "lever": "No",
+          "surge": "None",
+          "temp": "-55–70",
+          "carry": "10",
+          "load": "10 A at 250 VAC / 30 VDC",
+          "capacity": "2,500 VA, 300 W",
+          "elec": "100,000",
+          "ac": "12, 24, 48, 100/110, 110/120, 200/220, 220/240",
+          "dc": "6, 12, 24, 48, 100/110"
+        }
+      },
+      {
+        "model_code": "MY4-GS-R",
+        "specs": {
+          "poles": "4",
+          "pins": "14",
+          "led": "No",
+          "lever": "No",
+          "surge": "None",
+          "temp": "-55–70",
+          "carry": "6",
+          "load": "6 A at 250 VAC / 30 VDC",
+          "capacity": "1,500 VA, 180 W",
+          "elec": "30,000",
+          "ac": "12, 24, 48, 100/110, 110/120, 200/220, 220/240",
+          "dc": "6, 12, 24, 48, 100/110"
+        }
+      },
+      {
+        "model_code": "MY2N-GS-R",
+        "specs": {
+          "poles": "2",
+          "pins": "8",
+          "led": "Yes",
+          "lever": "No",
+          "surge": "None",
+          "temp": "-40–70",
+          "carry": "10",
+          "load": "10 A at 250 VAC / 30 VDC",
+          "capacity": "2,500 VA, 300 W",
+          "elec": "100,000",
+          "ac": "12, 24, 48, 100/110, 110/120, 200/220, 220/240",
+          "dc": "6, 12, 24, 48, 100/110, 220"
+        }
+      },
+      {
+        "model_code": "MY4N-GS-R",
+        "specs": {
+          "poles": "4",
+          "pins": "14",
+          "led": "Yes",
+          "lever": "No",
+          "surge": "None",
+          "temp": "-40–70",
+          "carry": "6",
+          "load": "6 A at 250 VAC / 30 VDC",
+          "capacity": "1,500 VA, 180 W",
+          "elec": "30,000",
+          "ac": "12, 24, 48, 100/110, 110/120, 200/220, 220/240",
+          "dc": "6, 12, 24, 48, 100/110, 220"
+        }
+      },
+      {
+        "model_code": "MY2IN-GS-R",
+        "specs": {
+          "poles": "2",
+          "pins": "8",
+          "led": "Yes",
+          "lever": "Yes",
+          "surge": "None",
+          "temp": "-40–70",
+          "carry": "10",
+          "load": "10 A at 250 VAC / 30 VDC",
+          "capacity": "2,500 VA, 300 W",
+          "elec": "100,000",
+          "ac": "12, 24, 48, 100/110, 110/120, 200/220, 220/240",
+          "dc": "6, 12, 24, 48, 100/110, 220"
+        }
+      },
+      {
+        "model_code": "MY4IN-GS-R",
+        "specs": {
+          "poles": "4",
+          "pins": "14",
+          "led": "Yes",
+          "lever": "Yes",
+          "surge": "None",
+          "temp": "-40–70",
+          "carry": "6",
+          "load": "6 A at 250 VAC / 30 VDC",
+          "capacity": "1,500 VA, 180 W",
+          "elec": "30,000",
+          "ac": "12, 24, 48, 100/110, 110/120, 200/220, 220/240",
+          "dc": "6, 12, 24, 48, 100/110, 220"
+        }
+      },
+      {
+        "model_code": "MY2N-D2-GS-R",
+        "specs": {
+          "poles": "2",
+          "pins": "8",
+          "led": "Yes",
+          "lever": "No",
+          "surge": "Diode (14: +)",
+          "temp": "-40–70",
+          "carry": "10",
+          "load": "10 A at 250 VAC / 30 VDC",
+          "capacity": "2,500 VA, 300 W",
+          "elec": "100,000",
+          "ac": "–",
+          "dc": "12, 24, 48, 100/110, 220"
+        }
+      },
+      {
+        "model_code": "MY4N-D2-GS-R",
+        "specs": {
+          "poles": "4",
+          "pins": "14",
+          "led": "Yes",
+          "lever": "No",
+          "surge": "Diode (14: +)",
+          "temp": "-40–70",
+          "carry": "6",
+          "load": "6 A at 250 VAC / 30 VDC",
+          "capacity": "1,500 VA, 180 W",
+          "elec": "30,000",
+          "ac": "–",
+          "dc": "12, 24, 48, 100/110, 220"
+        }
+      },
+      {
+        "model_code": "MY2N-D1-GS-R",
+        "specs": {
+          "poles": "2",
+          "pins": "8",
+          "led": "Yes",
+          "lever": "No",
+          "surge": "Diode (13: +)",
+          "temp": "-40–70",
+          "carry": "10",
+          "load": "10 A at 250 VAC / 30 VDC",
+          "capacity": "2,500 VA, 300 W",
+          "elec": "100,000",
+          "ac": "–",
+          "dc": "12, 24, 48, 100/110"
+        }
+      },
+      {
+        "model_code": "MY4N-D1-GS-R",
+        "specs": {
+          "poles": "4",
+          "pins": "14",
+          "led": "Yes",
+          "lever": "No",
+          "surge": "Diode (13: +)",
+          "temp": "-40–70",
+          "carry": "6",
+          "load": "6 A at 250 VAC / 30 VDC",
+          "capacity": "1,500 VA, 180 W",
+          "elec": "30,000",
+          "ac": "–",
+          "dc": "12, 24, 48, 100/110"
+        }
+      },
+      {
+        "model_code": "MY2IN-D2-GS-R",
+        "specs": {
+          "poles": "2",
+          "pins": "8",
+          "led": "Yes",
+          "lever": "Yes",
+          "surge": "Diode (14: +)",
+          "temp": "-40–70",
+          "carry": "10",
+          "load": "10 A at 250 VAC / 30 VDC",
+          "capacity": "2,500 VA, 300 W",
+          "elec": "100,000",
+          "ac": "–",
+          "dc": "12, 24, 48, 100/110, 220"
+        }
+      },
+      {
+        "model_code": "MY4IN-D2-GS-R",
+        "specs": {
+          "poles": "4",
+          "pins": "14",
+          "led": "Yes",
+          "lever": "Yes",
+          "surge": "Diode (14: +)",
+          "temp": "-40–70",
+          "carry": "6",
+          "load": "6 A at 250 VAC / 30 VDC",
+          "capacity": "1,500 VA, 180 W",
+          "elec": "30,000",
+          "ac": "–",
+          "dc": "12, 24, 48, 100/110, 220"
+        }
+      },
+      {
+        "model_code": "MY2IN-D1-GS-R",
+        "specs": {
+          "poles": "2",
+          "pins": "8",
+          "led": "Yes",
+          "lever": "Yes",
+          "surge": "Diode (13: +)",
+          "temp": "-40–70",
+          "carry": "10",
+          "load": "10 A at 250 VAC / 30 VDC",
+          "capacity": "2,500 VA, 300 W",
+          "elec": "100,000",
+          "ac": "–",
+          "dc": "12, 24, 48, 100/110"
+        }
+      },
+      {
+        "model_code": "MY4IN-D1-GS-R",
+        "specs": {
+          "poles": "4",
+          "pins": "14",
+          "led": "Yes",
+          "lever": "Yes",
+          "surge": "Diode (13: +)",
+          "temp": "-40–70",
+          "carry": "6",
+          "load": "6 A at 250 VAC / 30 VDC",
+          "capacity": "1,500 VA, 180 W",
+          "elec": "30,000",
+          "ac": "–",
+          "dc": "12, 24, 48, 100/110"
+        }
+      },
+      {
+        "model_code": "MY2N-CR-GS-R",
+        "specs": {
+          "poles": "2",
+          "pins": "8",
+          "led": "Yes",
+          "lever": "No",
+          "surge": "CR circuit",
+          "temp": "-40–70",
+          "carry": "10",
+          "load": "10 A at 250 VAC / 30 VDC",
+          "capacity": "2,500 VA, 300 W",
+          "elec": "100,000",
+          "ac": "100/110, 110/120, 200/220, 220/240",
+          "dc": "–"
+        }
+      },
+      {
+        "model_code": "MY4N-CR-GS-R",
+        "specs": {
+          "poles": "4",
+          "pins": "14",
+          "led": "Yes",
+          "lever": "No",
+          "surge": "CR circuit",
+          "temp": "-40–70",
+          "carry": "6",
+          "load": "6 A at 250 VAC / 30 VDC",
+          "capacity": "1,500 VA, 180 W",
+          "elec": "30,000",
+          "ac": "100/110, 110/120, 200/220, 220/240",
+          "dc": "–"
+        }
+      },
+      {
+        "model_code": "MY2IN-CR-GS-R",
+        "specs": {
+          "poles": "2",
+          "pins": "8",
+          "led": "Yes",
+          "lever": "Yes",
+          "surge": "CR circuit",
+          "temp": "-40–70",
+          "carry": "10",
+          "load": "10 A at 250 VAC / 30 VDC",
+          "capacity": "2,500 VA, 300 W",
+          "elec": "100,000",
+          "ac": "100/110, 110/120, 200/220, 220/240",
+          "dc": "–"
+        }
+      },
+      {
+        "model_code": "MY4IN-CR-GS-R",
+        "specs": {
+          "poles": "4",
+          "pins": "14",
+          "led": "Yes",
+          "lever": "Yes",
+          "surge": "CR circuit",
+          "temp": "-40–70",
+          "carry": "6",
+          "load": "6 A at 250 VAC / 30 VDC",
+          "capacity": "1,500 VA, 180 W",
+          "elec": "30,000",
+          "ac": "100/110, 110/120, 200/220, 220/240",
+          "dc": "–"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "PYF-08-PU",
+        "category_en": "Socket, 8-pin (MY2)",
+        "category_th": "ซ็อกเก็ต 8 ขา (MY2)",
+        "description_en": "Front-mounting, Push-In Plus terminals, DIN track or screw mounting",
+        "description_th": "ติดตั้งด้านหน้า ขั้วต่อ Push-In Plus ติดราง DIN หรือยึดสกรู"
+      },
+      {
+        "model_code": "PYF-08-PU-L",
+        "category_en": "Socket, 8-pin (MY2)",
+        "category_th": "ซ็อกเก็ต 8 ขา (MY2)",
+        "description_en": "Front-mounting, Push-In Plus terminals, with release lever",
+        "description_th": "ติดตั้งด้านหน้า ขั้วต่อ Push-In Plus มีก้านปลดรีเลย์"
+      },
+      {
+        "model_code": "PYF08A-N",
+        "category_en": "Socket, 8-pin (MY2)",
+        "category_th": "ซ็อกเก็ต 8 ขา (MY2)",
+        "description_en": "Front-mounting, M3 screw terminals",
+        "description_th": "ติดตั้งด้านหน้า ขั้วต่อสกรู M3"
+      },
+      {
+        "model_code": "PYFZ-08",
+        "category_en": "Socket, 8-pin (MY2)",
+        "category_th": "ซ็อกเก็ต 8 ขา (MY2)",
+        "description_en": "Front-mounting, M3 screw terminals, terminal cover PYCZ-C08 optional",
+        "description_th": "ติดตั้งด้านหน้า ขั้วต่อสกรู M3 ฝาครอบ PYCZ-C08 สั่งแยก"
+      },
+      {
+        "model_code": "PYF08S",
+        "category_en": "Socket, 8-pin (MY2)",
+        "category_th": "ซ็อกเก็ต 8 ขา (MY2)",
+        "description_en": "Front-mounting, screwless clamp terminals",
+        "description_th": "ติดตั้งด้านหน้า ขั้วต่อแบบไม่ใช้สกรู"
+      },
+      {
+        "model_code": "PYF-14-PU",
+        "category_en": "Socket, 14-pin (MY4)",
+        "category_th": "ซ็อกเก็ต 14 ขา (MY4)",
+        "description_en": "Front-mounting, Push-In Plus terminals, DIN track or screw mounting",
+        "description_th": "ติดตั้งด้านหน้า ขั้วต่อ Push-In Plus ติดราง DIN หรือยึดสกรู"
+      },
+      {
+        "model_code": "PYF-14-PU-L",
+        "category_en": "Socket, 14-pin (MY4)",
+        "category_th": "ซ็อกเก็ต 14 ขา (MY4)",
+        "description_en": "Front-mounting, Push-In Plus terminals, with release lever",
+        "description_th": "ติดตั้งด้านหน้า ขั้วต่อ Push-In Plus มีก้านปลดรีเลย์"
+      },
+      {
+        "model_code": "PYF14A-N",
+        "category_en": "Socket, 14-pin (MY4)",
+        "category_th": "ซ็อกเก็ต 14 ขา (MY4)",
+        "description_en": "Front-mounting, M3 screw terminals",
+        "description_th": "ติดตั้งด้านหน้า ขั้วต่อสกรู M3"
+      },
+      {
+        "model_code": "PYFZ-14",
+        "category_en": "Socket, 14-pin (MY4)",
+        "category_th": "ซ็อกเก็ต 14 ขา (MY4)",
+        "description_en": "Front-mounting, M3 screw terminals, terminal cover PYCZ-C14 optional",
+        "description_th": "ติดตั้งด้านหน้า ขั้วต่อสกรู M3 ฝาครอบ PYCZ-C14 สั่งแยก"
+      },
+      {
+        "model_code": "PYC-A1",
+        "category_en": "Hold-down clip",
+        "category_th": "คลิปยึดรีเลย์",
+        "description_en": "For PYF screw terminal sockets, used as a set of two",
+        "description_th": "สำหรับซ็อกเก็ตขั้วสกรู PYF ใช้เป็นชุด 2 ชิ้น"
+      }
+    ]
+  }
+}

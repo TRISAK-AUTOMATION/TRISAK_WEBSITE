@@ -1,0 +1,1262 @@
+{
+  "_report": {
+    "status": "complete",
+    "comparison_sources": [
+      {
+        "label": "A22NE-PD/A22NE-P/A22E datasheet (Cat. No. A263I-E3-06), A22E section p.32 (model legend), p.33-34 (list of models), p.35-38 (sub-assemblies, accessories), p.39 (ratings, characteristics), p.40 (operating characteristics)",
+        "url": "https://assets.omron.com/m/2308f6a01e7c8efc/original/A22E-A22NE-P-Datasheet.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description",
+        "text": "Whole text",
+        "why": "Summarized from datasheet A263I-E3-06 p.1, p.32-40."
+      },
+      {
+        "field": "highlights",
+        "text": "All titles and bodies",
+        "why": "Condensed from features p.32, model list p.33-34, ratings and characteristics p.39."
+      },
+      {
+        "field": "applications / application_items",
+        "text": "Whole list",
+        "why": "Datasheet has no application list; derived from product type (emergency stop pushbutton), EMO/EMS label options p.32-33 and integrated control box models p.34."
+      },
+      {
+        "field": "comparison.models",
+        "text": "EMO / EMO-RD / EMS / EMS-RD label variants of A22E-M-01/11/02/12/03 not listed as rows",
+        "why": "SPECS rule 12: they differ only by printed label (p.33); listed as an option in comparison.common instead."
+      },
+      {
+        "field": "comparison.columns total_travel / ttf",
+        "text": "Pull-reset TT 5.5±1 mm, TTF 58.8 N max.",
+        "why": "Operating characteristics table p.40 is misaligned in pdftotext; pull-reset values read from the column shifted one row up."
+      },
+      {
+        "field": "comparison.common",
+        "text": "Return force and weight left out",
+        "why": "Return force (turn-reset 0.25 N·m max. rotation torque, pull-reset 58.8 N max.) and weight (40-dia. 1NC/1NO operation unit only: approx. 65 g turn-reset, 80 g lighted, 100 g pull-reset) differ by type and are not given per model (p.39-40)."
+      },
+      {
+        "field": "comparison.accessories switch blocks",
+        "text": "Mapping of A22-10/-01/-20/-02/-11 and S (microload) suffix to contact type",
+        "why": "Accessories table p.38 is scrambled in pdftotext; mapping taken from the order of the rows (standard load / microload alternate)."
+      },
+      {
+        "field": "source file size",
+        "text": "Datasheet PDF is ~19 MB",
+        "why": "Larger than the 10 MB guideline but it downloaded fine from assets.omron.com, so it was used directly."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "label": "A22NE-PD/A22NE-P/A22E catalog A263-E1 (fa.omron.co.jp, 403)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/a22ne-pd_a22ne-p_a22e_a263-e1_20_19_csm1265.pdf"
+      },
+      {
+        "label": "A22E specification page (ia.omron.com, 403)",
+        "url": "https://www.ia.omron.com/products/family/1111/specification.html"
+      }
+    ],
+    "review": [
+      {
+        "field": "model_prefixes",
+        "text": "A22E- does not match lighted models A22EL-M-…",
+        "why": "Lighted set models use prefix A22EL- (p.34); decide whether to add a second prefix or a separate series. Prefix A22E- left as instructed.",
+        "source": "Datasheet A263I-E3-06 p.34"
+      },
+      {
+        "field": "comparison.columns total_travel / ttf (pull-reset)",
+        "text": "TT 5.5±1 mm, TTF 58.8 N max.",
+        "why": "Table alignment lost in extraction; confirm pull-reset values in the original.",
+        "source": "Datasheet A263I-E3-06 p.40"
+      },
+      {
+        "field": "comparison.accessories A22Z-B201Y",
+        "text": "Control box, yellow, polycarbonate resin",
+        "why": "Only A22Z-B101Y is described as 'one hole'; number of holes of A22Z-B201Y not readable in extraction.",
+        "source": "Datasheet A263I-E3-06 p.38"
+      },
+      {
+        "field": "comparison.models s_mark",
+        "text": "MP (pull-reset) and T1/T2 (voltage-reduction lighting) models have no S-mark note",
+        "why": "Read from *2 markers on p.33-34; confirm.",
+        "source": "Datasheet A263I-E3-06 p.33-34"
+      }
+    ]
+  },
+  "name": "A22E Series",
+  "slug": "a22e-series",
+  "model_prefixes": "A22E-",
+  "tagline": "Omron emergency stop pushbutton switch with screw terminals and removable contact blocks for 22 or 25 mm panel cutouts.",
+  "tagline_th": "สวิตช์ปุ่มกดหยุดฉุกเฉิน (Emergency stop) ของ Omron แบบขั้วต่อสกรู contact block ถอดได้ ติดตั้งในรูเจาะแผง 22 หรือ 25 mm",
+  "description": "The A22E is the standard screw-terminal model of Omron's A22 emergency stop pushbutton switches. It installs in a 22.3 mm panel cutout, or a 25 mm cutout with the A22Z-R25 lock ring, on panels 1 to 5 mm thick. Removable switch blocks make the switch easy to assemble, with up to three blocks for 1NC up to 3NC or 2NC/1NO contact configurations, wired with open-type or closed-type crimp terminals on M3.5 screws. NC contacts have a direct opening mechanism (minimum stroke 11 mm, minimum force 45 N) and the switch is certified to EN60947-5-1 and EN60947-5-5. Operator heads come in 30, 40 and 60 mm diameters with turn-reset, plus a 40 mm pull-reset type. Lighted 40 mm turn-reset models have an LED for 6, 12 or 24 VAC/VDC, or a voltage-reduction lighting unit for 100 or 200 VAC. Non-lighted models are oil-resistant to IP65 from the front of the panel, lighted models are IP65. A lock plate is provided as standard so the control box and switch are not easily separated, and versions with an integrated yellow control box and with EMO or EMS markings are available. Contacts are rated 10 A carry current (AC15 3 A at 220 VAC) with 300,000 operations mechanical and electrical durability.",
+  "description_th": "A22E คือรุ่นมาตรฐานแบบขั้วต่อสกรูของสวิตช์ปุ่มกดหยุดฉุกเฉินตระกูล A22 ของ Omron ติดตั้งในรูเจาะแผงขนาด 22.3 mm หรือรูขนาด 25 mm เมื่อใช้ lock ring รุ่น A22Z-R25 ความหนาแผง 1–5 mm switch block แบบถอดได้ช่วยให้ประกอบสวิตช์ได้ง่าย ใส่ได้สูงสุด 3 block ได้หน้าสัมผัสตั้งแต่ 1NC ถึง 3NC หรือ 2NC/1NO เดินสายด้วยหางปลาแบบเปิดหรือแบบกลมกับสกรู M3.5 หน้าสัมผัส NC มีกลไก direct opening (ระยะกดขั้นต่ำ 11 mm แรงขั้นต่ำ 45 N) และได้รับการรับรองตาม EN60947-5-1 และ EN60947-5-5 หัวปุ่มมีขนาด 30, 40 และ 60 mm แบบหมุนคืน (turn-reset) และขนาด 40 mm แบบดึงคืน (pull-reset) รุ่นมีไฟขนาด 40 mm แบบ turn-reset ใช้ LED 6, 12 หรือ 24 VAC/VDC หรือ lighting unit แบบลดแรงดันสำหรับ 100 หรือ 200 VAC รุ่นไม่มีไฟกันน้ำมันระดับ IP65 ด้านหน้าแผง รุ่นมีไฟระดับ IP65 มี lock plate เป็นอุปกรณ์มาตรฐานเพื่อไม่ให้กล่องควบคุมและสวิตช์แยกออกจากกันง่าย และมีรุ่นที่รวมกล่องควบคุมสีเหลืองและรุ่นที่พิมพ์ EMO หรือ EMS หน้าสัมผัสทนกระแสต่อเนื่อง 10 A (AC15 3 A ที่ 220 VAC) อายุการใช้งานเชิงกลและทางไฟฟ้า 300,000 ครั้ง",
+  "highlights": [
+    {
+      "icon": "hand-stop",
+      "title_en": "Direct opening",
+      "title_th": "Direct opening",
+      "body_en": "NC contacts are forced open, 11 mm stroke",
+      "body_th": "หน้าสัมผัส NC ถูกบังคับให้เปิด ระยะกด 11 mm",
+      "note_en": "EN60947-5-1, 45 N min. force",
+      "note_th": "EN60947-5-1 แรงกดขั้นต่ำ 45 N",
+      "image": ""
+    },
+    {
+      "icon": "stack-2",
+      "title_en": "Removable contact blocks",
+      "title_th": "Contact block ถอดได้",
+      "body_en": "Up to three switch blocks, 1NC to 3NC",
+      "body_th": "ใส่ switch block ได้สูงสุด 3 ตัว ตั้งแต่ 1NC ถึง 3NC",
+      "note_en": "Screw terminals, M3.5",
+      "note_th": "ขั้วต่อสกรู M3.5",
+      "image": ""
+    },
+    {
+      "icon": "bulb",
+      "title_en": "Lighted models",
+      "title_th": "รุ่นมีไฟ",
+      "body_en": "LED for 6–24 VAC/VDC or 100/200 VAC",
+      "body_th": "LED สำหรับ 6–24 VAC/VDC หรือ 100/200 VAC",
+      "note_en": "40 mm turn-reset head only",
+      "note_th": "เฉพาะหัวปุ่ม 40 mm แบบ turn-reset",
+      "image": ""
+    },
+    {
+      "icon": "arrows-maximize",
+      "title_en": "Three head sizes",
+      "title_th": "หัวปุ่ม 3 ขนาด",
+      "body_en": "30, 40 and 60 mm operator heads",
+      "body_th": "หัวปุ่มขนาด 30, 40 และ 60 mm",
+      "note_en": "Turn-reset; 40 mm also pull-reset",
+      "note_th": "แบบ turn-reset และ 40 mm มีแบบ pull-reset",
+      "image": ""
+    },
+    {
+      "icon": "tool",
+      "title_en": "Panel mounting",
+      "title_th": "ติดตั้งบนแผง",
+      "body_en": "Fits 22 or 25 mm panel cutouts",
+      "body_th": "ใช้กับรูเจาะแผงขนาด 22 หรือ 25 mm",
+      "note_en": "25 mm with A22Z-R25 lock ring",
+      "note_th": "รู 25 mm ใช้ lock ring A22Z-R25",
+      "image": ""
+    },
+    {
+      "icon": "droplet",
+      "title_en": "Oil-resistant sealing",
+      "title_th": "กันน้ำมัน",
+      "body_en": "IP65 protection from the panel front",
+      "body_th": "ระดับการป้องกัน IP65 ด้านหน้าแผง",
+      "note_en": "Non-lighted models oil-resistant",
+      "note_th": "รุ่นไม่มีไฟกันน้ำมันได้",
+      "image": ""
+    },
+    {
+      "icon": "lock",
+      "title_en": "Lock plate",
+      "title_th": "Lock plate",
+      "body_en": "Keeps control box and switch from separating",
+      "body_th": "ป้องกันกล่องควบคุมและสวิตช์แยกออกจากกัน",
+      "note_en": "Standard feature",
+      "note_th": "อุปกรณ์มาตรฐาน",
+      "image": ""
+    },
+    {
+      "icon": "certificate",
+      "title_en": "Global approvals",
+      "title_th": "การรับรองสากล",
+      "body_en": "UL, cUL, TÜV, CCC and KOSHA certified",
+      "body_th": "ได้รับการรับรอง UL, cUL, TÜV, CCC และ KOSHA",
+      "note_en": "KOSHA on some models",
+      "note_th": "KOSHA เฉพาะบางรุ่น",
+      "image": ""
+    }
+  ],
+  "key_specs": [
+    {
+      "value": "22 / 25 mm",
+      "label_en": "Panel cutout",
+      "label_th": "รูเจาะแผง",
+      "note_en": "25 mm with A22Z-R25 lock ring",
+      "note_th": "รู 25 mm ใช้ lock ring A22Z-R25"
+    },
+    {
+      "value": "10 A",
+      "label_en": "Rated carry current",
+      "label_th": "กระแสต่อเนื่อง",
+      "note_en": "AC15 3 A at 220 VAC",
+      "note_th": "AC15 3 A ที่ 220 VAC"
+    },
+    {
+      "value": "IP65",
+      "label_en": "Degree of protection",
+      "label_th": "ระดับการป้องกัน",
+      "note_en": "Non-lighted models oil-resistant",
+      "note_th": "รุ่นไม่มีไฟกันน้ำมันได้"
+    },
+    {
+      "value": "300,000 ops",
+      "label_en": "Durability",
+      "label_th": "อายุการใช้งาน",
+      "note_en": "Mechanical and electrical",
+      "note_th": "เชิงกลและทางไฟฟ้า"
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "General",
+      "title_th": "ทั่วไป",
+      "rows": [
+        {
+          "label_en": "Panel cutout",
+          "label_th": "รูเจาะแผง",
+          "value": "22.3 mm dia. (+0.4/0); 25 mm dia. (+0.5/0) with A22Z-R25 lock ring"
+        },
+        {
+          "label_en": "Operator head",
+          "label_th": "หัวปุ่ม",
+          "value": "30, 40, 60 mm dia. turn-reset; 40 mm dia. pull-reset"
+        },
+        {
+          "label_en": "Contacts",
+          "label_th": "หน้าสัมผัส",
+          "value": "1NC, 1NC/1NO, 2NC, 2NC/1NO, 3NC"
+        },
+        {
+          "label_en": "Rated carry current",
+          "label_th": "กระแสต่อเนื่อง",
+          "value": "10 A"
+        },
+        {
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน",
+          "value": "IP65 oil-resistant (non-lighted), IP65 (lighted)"
+        },
+        {
+          "label_en": "Ambient operating temperature",
+          "label_th": "อุณหภูมิใช้งาน",
+          "value": "−20–70°C (lighted: −20–55°C), no icing or condensation"
+        }
+      ]
+    },
+    {
+      "title_en": "Safety",
+      "title_th": "ความปลอดภัย",
+      "rows": [
+        {
+          "label_en": "Direct opening",
+          "label_th": "Direct opening",
+          "value": "NC contacts, min. stroke 11 mm, min. force 45 N"
+        },
+        {
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน",
+          "value": "UL508, C22.2 No.14 (E41515); EN60947-5-1, EN60947-5-5 (TÜV SÜD); GB14048.5 (CCC); KOSHA (some models)"
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Terminals",
+        "label_th": "ขั้วต่อ",
+        "value": "M3.5 screw terminals, open-type or closed-type crimp terminals"
+      },
+      {
+        "label_en": "Panel cutout",
+        "label_th": "รูเจาะแผง",
+        "value": "22.3 mm dia. (+0.4/0); 25 mm dia. (+0.5/0) with A22Z-R25 lock ring"
+      },
+      {
+        "label_en": "Panel thickness",
+        "label_th": "ความหนาแผง",
+        "value": "1–5 mm"
+      },
+      {
+        "label_en": "Tightening torque",
+        "label_th": "แรงบิดขันนัต",
+        "value": "1.0–2.0 N·m (tightening nut)"
+      },
+      {
+        "label_en": "Label options",
+        "label_th": "ตัวเลือกป้าย",
+        "value": "40 mm turn-reset non-lighted models also with EMO, EMO-RD, EMS or EMS-RD marking (suffix -EMO, -EMO-RD, -EMS, -EMS-RD)"
+      },
+      {
+        "label_en": "Rated carry current",
+        "label_th": "กระแสต่อเนื่อง",
+        "value": "10 A"
+      },
+      {
+        "label_en": "Rated current AC15",
+        "label_th": "กระแสพิกัด AC15",
+        "value": "10 A at 24 VAC, 5 A at 110 VAC, 3 A at 220 VAC, 2 A at 380 VAC, 1 A at 440 VAC"
+      },
+      {
+        "label_en": "Rated current AC12",
+        "label_th": "กระแสพิกัด AC12",
+        "value": "10 A at 24 VAC, 10 A at 110 VAC, 6 A at 220 VAC, 3 A at 380 VAC, 2 A at 440 VAC"
+      },
+      {
+        "label_en": "Rated current DC13",
+        "label_th": "กระแสพิกัด DC13",
+        "value": "1.5 A at 24 VDC, 0.5 A at 110 VDC, 0.2 A at 220 VDC, 0.1 A at 380 VDC"
+      },
+      {
+        "label_en": "Rated current DC12",
+        "label_th": "กระแสพิกัด DC12",
+        "value": "10 A at 24 VDC, 2 A at 110 VDC, 0.6 A at 220 VDC, 0.2 A at 380 VDC"
+      },
+      {
+        "label_en": "Minimum applicable load",
+        "label_th": "โหลดต่ำสุด",
+        "value": "10 mA at 5 VDC"
+      },
+      {
+        "label_en": "Certified ratings",
+        "label_th": "พิกัดที่ได้รับการรับรอง",
+        "value": "UL/cUL: 6 A at 220 VAC, 10 A at 110 VAC; TÜV: 3 A at 220 VAC; CCC: 3 A at 240 VAC, 1.5 A at 24 VDC"
+      },
+      {
+        "label_en": "LED current",
+        "label_th": "กระแส LED",
+        "value": "Approx. 8 mA"
+      },
+      {
+        "label_en": "Allowable operating frequency",
+        "label_th": "ความถี่การกดที่ยอมรับได้",
+        "value": "30 operations/min (mechanical and electrical)"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "100 MΩ min. (at 500 VDC)"
+      },
+      {
+        "label_en": "Contact resistance",
+        "label_th": "ความต้านทานหน้าสัมผัส",
+        "value": "100 mΩ max. (initial value)"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันไฟฟ้า",
+        "value": "2,500 VAC, 50/60 Hz for 1 min (between terminals of same polarity and between each terminal and ground)"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "10–55 Hz, 1.5 mm double amplitude (contact separation within 1 ms)"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "Destruction: 1,000 m/s²; malfunction: 250 m/s² max. (contact separation within 1 ms)"
+      },
+      {
+        "label_en": "Durability",
+        "label_th": "อายุการใช้งาน",
+        "value": "Mechanical and electrical: 300,000 operations min."
+      },
+      {
+        "label_en": "Ambient operating humidity",
+        "label_th": "ความชื้นขณะใช้งาน",
+        "value": "35–85% RH"
+      },
+      {
+        "label_en": "Ambient storage temperature",
+        "label_th": "อุณหภูมิเก็บรักษา",
+        "value": "−40–70°C"
+      },
+      {
+        "label_en": "Electric shock protection class",
+        "label_th": "ระดับป้องกันไฟฟ้าดูด",
+        "value": "Class II"
+      },
+      {
+        "label_en": "PTI (tracking characteristic)",
+        "label_th": "PTI (tracking)",
+        "value": "175"
+      },
+      {
+        "label_en": "Pollution degree",
+        "label_th": "ระดับมลภาวะ",
+        "value": "3 (EN60947-5-1)"
+      },
+      {
+        "label_en": "Minimum direct opening stroke",
+        "label_th": "ระยะ direct opening ขั้นต่ำ",
+        "value": "11 mm"
+      },
+      {
+        "label_en": "Minimum direct opening force",
+        "label_th": "แรง direct opening ขั้นต่ำ",
+        "value": "45 N"
+      },
+      {
+        "label_en": "Conditional short-circuit current",
+        "label_th": "กระแสลัดวงจรแบบมีเงื่อนไข",
+        "value": "100 A (EN 60947-5-1)"
+      },
+      {
+        "label_en": "Standards",
+        "label_th": "มาตรฐาน",
+        "value": "UL508, C22.2 No.14 (UL, E41515); EN60947-5-1 (certified direct opening), EN60947-5-5 (TÜV SÜD); GB14048.5 (CQC/CCC); EN60947-5-1 (KOSHA, some models)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "head",
+        "label_en": "Head diameter",
+        "label_th": "ขนาดหัวปุ่ม",
+        "unit": "mm",
+        "tab": "General",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "reset",
+        "label_en": "Reset",
+        "label_th": "การคืนตำแหน่ง",
+        "unit": "",
+        "tab": "General",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "contacts",
+        "label_en": "Contacts",
+        "label_th": "หน้าสัมผัส",
+        "unit": "",
+        "tab": "General",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "blocks",
+        "label_en": "Switch blocks",
+        "label_th": "จำนวน switch block",
+        "unit": "",
+        "tab": "General",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "lighting",
+        "label_en": "Lighting",
+        "label_th": "ไฟแสดง",
+        "unit": "",
+        "tab": "General",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "configuration",
+        "label_en": "Configuration",
+        "label_th": "รูปแบบ",
+        "unit": "",
+        "tab": "General",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "protection",
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "unit": "",
+        "tab": "Characteristics",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "temp",
+        "label_en": "Operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "unit": "°C",
+        "tab": "Characteristics",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "ttf",
+        "label_en": "Total travel force, max.",
+        "label_th": "แรงกดสุดระยะ สูงสุด",
+        "unit": "N",
+        "tab": "Characteristics",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "total_travel",
+        "label_en": "Total travel",
+        "label_th": "ระยะกดทั้งหมด",
+        "unit": "mm",
+        "tab": "Characteristics",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "s_mark",
+        "label_en": "Korean S-mark",
+        "label_th": "การรับรอง S-mark เกาหลี",
+        "unit": "",
+        "tab": "Characteristics",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "A22E-S-01",
+        "specs": {
+          "head": "30",
+          "reset": "Turn-reset",
+          "contacts": "1NC",
+          "blocks": "1",
+          "lighting": "None",
+          "configuration": "Switch only",
+          "protection": "IP65 oil-resistant",
+          "temp": "−20–70",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22E-S-11",
+        "specs": {
+          "head": "30",
+          "reset": "Turn-reset",
+          "contacts": "1NC/1NO",
+          "blocks": "2",
+          "lighting": "None",
+          "configuration": "Switch only",
+          "protection": "IP65 oil-resistant",
+          "temp": "−20–70",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22E-S-02",
+        "specs": {
+          "head": "30",
+          "reset": "Turn-reset",
+          "contacts": "2NC",
+          "blocks": "2",
+          "lighting": "None",
+          "configuration": "Switch only",
+          "protection": "IP65 oil-resistant",
+          "temp": "−20–70",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22E-S-12",
+        "specs": {
+          "head": "30",
+          "reset": "Turn-reset",
+          "contacts": "2NC/1NO",
+          "blocks": "3",
+          "lighting": "None",
+          "configuration": "Switch only",
+          "protection": "IP65 oil-resistant",
+          "temp": "−20–70",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22E-S-03",
+        "specs": {
+          "head": "30",
+          "reset": "Turn-reset",
+          "contacts": "3NC",
+          "blocks": "3",
+          "lighting": "None",
+          "configuration": "Switch only",
+          "protection": "IP65 oil-resistant",
+          "temp": "−20–70",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22E-M-01",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "1NC",
+          "blocks": "1",
+          "lighting": "None",
+          "configuration": "Switch only",
+          "protection": "IP65 oil-resistant",
+          "temp": "−20–70",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22E-M-11",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "1NC/1NO",
+          "blocks": "2",
+          "lighting": "None",
+          "configuration": "Switch only",
+          "protection": "IP65 oil-resistant",
+          "temp": "−20–70",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22E-M-02",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "2NC",
+          "blocks": "2",
+          "lighting": "None",
+          "configuration": "Switch only",
+          "protection": "IP65 oil-resistant",
+          "temp": "−20–70",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22E-M-12",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "2NC/1NO",
+          "blocks": "3",
+          "lighting": "None",
+          "configuration": "Switch only",
+          "protection": "IP65 oil-resistant",
+          "temp": "−20–70",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22E-M-03",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "3NC",
+          "blocks": "3",
+          "lighting": "None",
+          "configuration": "Switch only",
+          "protection": "IP65 oil-resistant",
+          "temp": "−20–70",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22E-M-01B",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "1NC",
+          "blocks": "1",
+          "lighting": "None",
+          "configuration": "Integrated control box",
+          "protection": "IP65",
+          "temp": "−20–70",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22E-M-11B",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "1NC/1NO",
+          "blocks": "2",
+          "lighting": "None",
+          "configuration": "Integrated control box",
+          "protection": "IP65",
+          "temp": "−20–70",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22E-M-02B",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "2NC",
+          "blocks": "2",
+          "lighting": "None",
+          "configuration": "Integrated control box",
+          "protection": "IP65",
+          "temp": "−20–70",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22E-MP-01",
+        "specs": {
+          "head": "40",
+          "reset": "Pull-reset",
+          "contacts": "1NC",
+          "blocks": "1",
+          "lighting": "None",
+          "configuration": "Switch only",
+          "protection": "IP65 oil-resistant",
+          "temp": "−20–70",
+          "ttf": "58.8",
+          "total_travel": "5.5±1",
+          "s_mark": "No"
+        }
+      },
+      {
+        "model_code": "A22E-MP-11",
+        "specs": {
+          "head": "40",
+          "reset": "Pull-reset",
+          "contacts": "1NC/1NO",
+          "blocks": "2",
+          "lighting": "None",
+          "configuration": "Switch only",
+          "protection": "IP65 oil-resistant",
+          "temp": "−20–70",
+          "ttf": "58.8",
+          "total_travel": "5.5±1",
+          "s_mark": "No"
+        }
+      },
+      {
+        "model_code": "A22E-MP-02",
+        "specs": {
+          "head": "40",
+          "reset": "Pull-reset",
+          "contacts": "2NC",
+          "blocks": "2",
+          "lighting": "None",
+          "configuration": "Switch only",
+          "protection": "IP65 oil-resistant",
+          "temp": "−20–70",
+          "ttf": "58.8",
+          "total_travel": "5.5±1",
+          "s_mark": "No"
+        }
+      },
+      {
+        "model_code": "A22E-L-01",
+        "specs": {
+          "head": "60",
+          "reset": "Turn-reset",
+          "contacts": "1NC",
+          "blocks": "1",
+          "lighting": "None",
+          "configuration": "Switch only",
+          "protection": "IP65 oil-resistant",
+          "temp": "−20–70",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22E-L-11",
+        "specs": {
+          "head": "60",
+          "reset": "Turn-reset",
+          "contacts": "1NC/1NO",
+          "blocks": "2",
+          "lighting": "None",
+          "configuration": "Switch only",
+          "protection": "IP65 oil-resistant",
+          "temp": "−20–70",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22E-L-02",
+        "specs": {
+          "head": "60",
+          "reset": "Turn-reset",
+          "contacts": "2NC",
+          "blocks": "2",
+          "lighting": "None",
+          "configuration": "Switch only",
+          "protection": "IP65 oil-resistant",
+          "temp": "−20–70",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22EL-M-6A-01",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "1NC",
+          "blocks": "1",
+          "lighting": "LED 6 VAC/VDC",
+          "configuration": "Switch only",
+          "protection": "IP65",
+          "temp": "−20–55",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22EL-M-6A-11",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "1NC/1NO",
+          "blocks": "2",
+          "lighting": "LED 6 VAC/VDC",
+          "configuration": "Switch only",
+          "protection": "IP65",
+          "temp": "−20–55",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22EL-M-6A-02",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "2NC",
+          "blocks": "2",
+          "lighting": "LED 6 VAC/VDC",
+          "configuration": "Switch only",
+          "protection": "IP65",
+          "temp": "−20–55",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22EL-M-12A-01",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "1NC",
+          "blocks": "1",
+          "lighting": "LED 12 VAC/VDC",
+          "configuration": "Switch only",
+          "protection": "IP65",
+          "temp": "−20–55",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22EL-M-12A-11",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "1NC/1NO",
+          "blocks": "2",
+          "lighting": "LED 12 VAC/VDC",
+          "configuration": "Switch only",
+          "protection": "IP65",
+          "temp": "−20–55",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22EL-M-12A-02",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "2NC",
+          "blocks": "2",
+          "lighting": "LED 12 VAC/VDC",
+          "configuration": "Switch only",
+          "protection": "IP65",
+          "temp": "−20–55",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22EL-M-24A-01",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "1NC",
+          "blocks": "1",
+          "lighting": "LED 24 VAC/VDC",
+          "configuration": "Switch only",
+          "protection": "IP65",
+          "temp": "−20–55",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22EL-M-24A-11",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "1NC/1NO",
+          "blocks": "2",
+          "lighting": "LED 24 VAC/VDC",
+          "configuration": "Switch only",
+          "protection": "IP65",
+          "temp": "−20–55",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22EL-M-24A-02",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "2NC",
+          "blocks": "2",
+          "lighting": "LED 24 VAC/VDC",
+          "configuration": "Switch only",
+          "protection": "IP65",
+          "temp": "−20–55",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "Yes"
+        }
+      },
+      {
+        "model_code": "A22EL-M-T1-01",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "1NC",
+          "blocks": "1",
+          "lighting": "LED, 100 VAC voltage-reduction",
+          "configuration": "Switch only",
+          "protection": "IP65",
+          "temp": "−20–55",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "No"
+        }
+      },
+      {
+        "model_code": "A22EL-M-T1-11",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "1NC/1NO",
+          "blocks": "2",
+          "lighting": "LED, 100 VAC voltage-reduction",
+          "configuration": "Switch only",
+          "protection": "IP65",
+          "temp": "−20–55",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "No"
+        }
+      },
+      {
+        "model_code": "A22EL-M-T1-02",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "2NC",
+          "blocks": "2",
+          "lighting": "LED, 100 VAC voltage-reduction",
+          "configuration": "Switch only",
+          "protection": "IP65",
+          "temp": "−20–55",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "No"
+        }
+      },
+      {
+        "model_code": "A22EL-M-T2-01",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "1NC",
+          "blocks": "1",
+          "lighting": "LED, 200 VAC voltage-reduction",
+          "configuration": "Switch only",
+          "protection": "IP65",
+          "temp": "−20–55",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "No"
+        }
+      },
+      {
+        "model_code": "A22EL-M-T2-11",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "1NC/1NO",
+          "blocks": "2",
+          "lighting": "LED, 200 VAC voltage-reduction",
+          "configuration": "Switch only",
+          "protection": "IP65",
+          "temp": "−20–55",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "No"
+        }
+      },
+      {
+        "model_code": "A22EL-M-T2-02",
+        "specs": {
+          "head": "40",
+          "reset": "Turn-reset",
+          "contacts": "2NC",
+          "blocks": "2",
+          "lighting": "LED, 200 VAC voltage-reduction",
+          "configuration": "Switch only",
+          "protection": "IP65",
+          "temp": "−20–55",
+          "ttf": "44.1",
+          "total_travel": "10±1",
+          "s_mark": "No"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "A22-10",
+        "category_en": "Switch block",
+        "category_th": "Switch block",
+        "description_en": "1NO, black, standard load",
+        "description_th": "1NO สีดำ โหลดมาตรฐาน"
+      },
+      {
+        "model_code": "A22-10S",
+        "category_en": "Switch block",
+        "category_th": "Switch block",
+        "description_en": "1NO, black, microload",
+        "description_th": "1NO สีดำ ไมโครโหลด"
+      },
+      {
+        "model_code": "A22-01",
+        "category_en": "Switch block",
+        "category_th": "Switch block",
+        "description_en": "1NC, red, standard load",
+        "description_th": "1NC สีแดง โหลดมาตรฐาน"
+      },
+      {
+        "model_code": "A22-01S",
+        "category_en": "Switch block",
+        "category_th": "Switch block",
+        "description_en": "1NC, red, microload",
+        "description_th": "1NC สีแดง ไมโครโหลด"
+      },
+      {
+        "model_code": "A22-20",
+        "category_en": "Switch block",
+        "category_th": "Switch block",
+        "description_en": "2NO, black, standard load",
+        "description_th": "2NO สีดำ โหลดมาตรฐาน"
+      },
+      {
+        "model_code": "A22-20S",
+        "category_en": "Switch block",
+        "category_th": "Switch block",
+        "description_en": "2NO, black, microload",
+        "description_th": "2NO สีดำ ไมโครโหลด"
+      },
+      {
+        "model_code": "A22-02",
+        "category_en": "Switch block",
+        "category_th": "Switch block",
+        "description_en": "2NC, red, standard load",
+        "description_th": "2NC สีแดง โหลดมาตรฐาน"
+      },
+      {
+        "model_code": "A22-02S",
+        "category_en": "Switch block",
+        "category_th": "Switch block",
+        "description_en": "2NC, red, microload",
+        "description_th": "2NC สีแดง ไมโครโหลด"
+      },
+      {
+        "model_code": "A22-11",
+        "category_en": "Switch block",
+        "category_th": "Switch block",
+        "description_en": "1NC + 1NO, black/red, standard load",
+        "description_th": "1NC + 1NO สีดำ/แดง โหลดมาตรฐาน"
+      },
+      {
+        "model_code": "A22-11S",
+        "category_en": "Switch block",
+        "category_th": "Switch block",
+        "description_en": "1NC + 1NO, black/red, microload",
+        "description_th": "1NC + 1NO สีดำ/แดง ไมโครโหลด"
+      },
+      {
+        "model_code": "A22-TN",
+        "category_en": "Lighting unit",
+        "category_th": "Lighting unit",
+        "description_en": "Direct lighting",
+        "description_th": "แบบจ่ายไฟตรง"
+      },
+      {
+        "model_code": "A22-T1",
+        "category_en": "Lighting unit",
+        "category_th": "Lighting unit",
+        "description_en": "Voltage-reduction lighting, 100 VAC",
+        "description_th": "แบบลดแรงดัน 100 VAC"
+      },
+      {
+        "model_code": "A22-T2",
+        "category_en": "Lighting unit",
+        "category_th": "Lighting unit",
+        "description_en": "Voltage-reduction lighting, 200 VAC",
+        "description_th": "แบบลดแรงดัน 200 VAC"
+      },
+      {
+        "model_code": "A22-6AR",
+        "category_en": "LED lamp",
+        "category_th": "หลอด LED",
+        "description_en": "Red LED, 6 VAC/VDC",
+        "description_th": "LED สีแดง 6 VAC/VDC"
+      },
+      {
+        "model_code": "A22-12AR",
+        "category_en": "LED lamp",
+        "category_th": "หลอด LED",
+        "description_en": "Red LED, 12 VAC/VDC",
+        "description_th": "LED สีแดง 12 VAC/VDC"
+      },
+      {
+        "model_code": "A22-24AR",
+        "category_en": "LED lamp",
+        "category_th": "หลอด LED",
+        "description_en": "Red LED, 24 VAC/VDC; also used with voltage-reduction lighting unit",
+        "description_th": "LED สีแดง 24 VAC/VDC ใช้กับ lighting unit แบบลดแรงดันด้วย"
+      },
+      {
+        "model_code": "A22-3200",
+        "category_en": "Mounting latch",
+        "category_th": "ตัวล็อกยึด",
+        "description_en": "Fixes the lever on the switch; for separately purchased switch blocks or lighting units",
+        "description_th": "ยึดคันโยกบนสวิตช์ ใช้เมื่อซื้อ switch block หรือ lighting unit แยก"
+      },
+      {
+        "model_code": "A22Z-3380",
+        "category_en": "Lock plate",
+        "category_th": "Lock plate",
+        "description_en": "Keeps control box and switch from separating (provided as standard)",
+        "description_th": "ป้องกันกล่องควบคุมและสวิตช์แยกออกจากกัน (ให้มาเป็นมาตรฐาน)"
+      },
+      {
+        "model_code": "A22Z-B101Y",
+        "category_en": "Control box",
+        "category_th": "กล่องควบคุม",
+        "description_en": "One hole, yellow, polycarbonate resin",
+        "description_th": "1 รู สีเหลือง เรซิน polycarbonate"
+      },
+      {
+        "model_code": "A22Z-B201Y",
+        "category_en": "Control box",
+        "category_th": "กล่องควบคุม",
+        "description_en": "Yellow, polycarbonate resin",
+        "description_th": "สีเหลือง เรซิน polycarbonate"
+      },
+      {
+        "model_code": "A22Z-R25",
+        "category_en": "Lock ring",
+        "category_th": "Lock ring",
+        "description_en": "For 25 mm dia. panel cutout, required to keep IP65",
+        "description_th": "สำหรับรูเจาะแผง 25 mm ต้องใช้เพื่อคงระดับ IP65"
+      },
+      {
+        "model_code": "A22Z-A30",
+        "category_en": "Attachment",
+        "category_th": "อะแดปเตอร์",
+        "description_en": "Resin attachment for 30 mm dia. panel cutout",
+        "description_th": "อะแดปเตอร์เรซินสำหรับรูเจาะแผง 30 mm"
+      }
+    ]
+  },
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Emergency stop on machine control panels",
+      "title_th": "ปุ่มหยุดฉุกเฉินบนแผงควบคุมเครื่องจักร"
+    },
+    {
+      "image": "",
+      "title_en": "Stand-alone e-stop stations with control box",
+      "title_th": "จุดหยุดฉุกเฉินแบบติดตั้งแยกพร้อมกล่องควบคุม"
+    },
+    {
+      "image": "",
+      "title_en": "Equipment needing EMO or EMS marked buttons",
+      "title_th": "อุปกรณ์ที่ต้องใช้ปุ่มพิมพ์ EMO หรือ EMS"
+    },
+    {
+      "image": "",
+      "title_en": "Lighted e-stop to show stop status",
+      "title_th": "ปุ่มหยุดฉุกเฉินแบบมีไฟแสดงสถานะ"
+    }
+  ],
+  "applications_en": "Emergency stop on machine control panels\nStand-alone e-stop stations with control box\nEquipment needing EMO or EMS marked buttons\nLighted e-stop to show stop status",
+  "applications_th": "ปุ่มหยุดฉุกเฉินบนแผงควบคุมเครื่องจักร\nจุดหยุดฉุกเฉินแบบติดตั้งแยกพร้อมกล่องควบคุม\nอุปกรณ์ที่ต้องใช้ปุ่มพิมพ์ EMO หรือ EMS\nปุ่มหยุดฉุกเฉินแบบมีไฟแสดงสถานะ",
+  "catalog_url": "https://assets.omron.com/m/2308f6a01e7c8efc/original/A22E-A22NE-P-Datasheet.pdf",
+  "sources": [
+    {
+      "label": "A22NE-PD/A22NE-P/A22E Emergency Stop Pushbutton Switches datasheet, Omron Americas (Cat. No. A263I-E3-06), A22E section p.32-40",
+      "url": "https://assets.omron.com/m/2308f6a01e7c8efc/original/A22E-A22NE-P-Datasheet.pdf"
+    },
+    {
+      "label": "A22E/A22NE-P/A22NE-PD Series brochure, Omron Americas (Cat. No. A263I-E5-05)",
+      "url": "https://assets.omron.com/m/292df1597ed894d0/original/A22E-A22NE-P-A22NE-PD-Series-Brochure.pdf"
+    }
+  ],
+  "is_legacy": false,
+  "is_new": false
+}

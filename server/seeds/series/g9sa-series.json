@@ -1,0 +1,709 @@
+{
+  "name": "G9SA Series",
+  "slug": "g9sa-series",
+  "tagline": "Omron modular safety relay units for emergency stop, OFF-delay and two-hand control, up to PLe/Category 4.",
+  "tagline_th": "Safety relay unit แบบโมดูลาร์ของ Omron สำหรับ emergency stop, OFF-delay และ two-hand control ได้ถึง PLe/Category 4",
+  "description": "The G9SA Series is a line-up of compact safety relay units that meet EN ISO 13849-1 PLe/Safety Category 4 when used as shown in Omron's application examples. Four 45-mm wide base units are available: the G9SA-301 emergency-stop unit with 3PST-NO safety contacts, the G9SA-501 with 5PST-NO safety contacts, the G9SA-321-T□ with 3PST-NO instantaneous and DPST-NO OFF-delay contacts, and the G9SA-TH301 two-hand controller. Every base unit has an SPST-NC auxiliary contact and comes in 24 VAC/VDC or 100–240 VAC versions. 17.5-mm wide expansion units add three more safety contacts by a simple connector cable: the G9SA-EX301 with instantaneous contacts and the G9SA-EX031-T□ with OFF-delay contacts. OFF-delay models offer 15-step settings up to 7.5, 15 or 30 s; their OFF-delay outputs conform to PLd/Category 3. Emergency-stop units accept 1-channel or 2-channel inputs, switch between manual and auto reset at terminals A–B, and mount on DIN track or with screws.",
+  "description_th": "G9SA Series คือ safety relay unit ขนาดกะทัดรัด เป็นไปตาม EN ISO 13849-1 PLe/Safety Category 4 เมื่อใช้งานตามตัวอย่างวงจรของ Omron มียูนิตหลักกว้าง 45 mm 4 รุ่น ได้แก่ G9SA-301 สำหรับ emergency stop มีหน้าสัมผัส safety แบบ 3PST-NO, G9SA-501 มีหน้าสัมผัส safety แบบ 5PST-NO, G9SA-321-T□ มีหน้าสัมผัสแบบ instantaneous 3PST-NO และแบบ OFF-delay DPST-NO และ G9SA-TH301 สำหรับ two-hand control ยูนิตหลักทุกรุ่นมีหน้าสัมผัสช่วย SPST-NC และมีให้เลือกไฟเลี้ยง 24 VAC/VDC หรือ 100–240 VAC เพิ่มหน้าสัมผัส safety ได้อีก 3 ชุดด้วย expansion unit กว้าง 17.5 mm ที่ต่อด้วยสายขั้วต่อ ได้แก่ G9SA-EX301 แบบ instantaneous และ G9SA-EX031-T□ แบบ OFF-delay รุ่น OFF-delay ตั้งเวลาได้ 15 ระดับ สูงสุด 7.5, 15 หรือ 30 วินาที โดยเอาต์พุต OFF-delay เป็นไปตาม PLd/Category 3 ยูนิต emergency stop รับอินพุตได้ทั้ง 1 และ 2 ช่อง เลือก manual หรือ auto reset ที่ขั้ว A–B และติดตั้งบนราง DIN หรือยึดด้วยสกรูได้",
+  "key_specs": [
+    {
+      "value": "PLe / Cat.4",
+      "label_en": "Safety level",
+      "label_th": "ระดับความปลอดภัย",
+      "note_en": "EN ISO 13849-1 · OFF-delay PLd/Cat.3",
+      "note_th": "EN ISO 13849-1 · OFF-delay PLd/Cat.3"
+    },
+    {
+      "value": "3 or 5 NO",
+      "label_en": "Safety contacts",
+      "label_th": "หน้าสัมผัส safety",
+      "note_en": "250 VAC / 30 VDC, 5 A",
+      "note_th": "250 VAC / 30 VDC, 5 A"
+    },
+    {
+      "value": "0.5–30 s",
+      "label_en": "OFF-delay time",
+      "label_th": "เวลา OFF-delay",
+      "note_en": "15-step setting, depending on model",
+      "note_th": "ตั้งได้ 15 ระดับ ขึ้นกับรุ่น"
+    },
+    {
+      "value": "45 / 17.5 mm",
+      "label_en": "Unit width",
+      "label_th": "ความกว้างยูนิต",
+      "note_en": "Base unit / expansion unit",
+      "note_th": "ยูนิตหลัก / expansion unit"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "category-2",
+      "title_en": "Complete line-up",
+      "title_th": "ครบทุกแบบ",
+      "body_en": "Emergency-stop, OFF-delay, two-hand and expansion units",
+      "body_th": "มียูนิต emergency stop, OFF-delay, two-hand และ expansion",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "Certified safety",
+      "title_th": "ได้รับการรับรอง",
+      "body_en": "EN ISO 13849-1 PLe/Category 4 safety circuits",
+      "body_th": "วงจรความปลอดภัยตาม EN ISO 13849-1 PLe/Category 4",
+      "note_en": "OFF-delay outputs PLd/Category 3",
+      "note_th": "เอาต์พุต OFF-delay เป็น PLd/Category 3",
+      "image": ""
+    },
+    {
+      "icon": "hourglass",
+      "title_en": "OFF-delay outputs",
+      "title_th": "เอาต์พุต OFF-delay",
+      "body_en": "15-step delay settings up to 7.5, 15 or 30 s",
+      "body_th": "ตั้งหน่วงเวลาได้ 15 ระดับ สูงสุด 7.5, 15 หรือ 30 วินาที",
+      "note_en": "G9SA-321-T□ and G9SA-EX031-T□",
+      "note_th": "G9SA-321-T□ และ G9SA-EX031-T□",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "Simple expansion",
+      "title_th": "ขยายได้ง่าย",
+      "body_en": "Add three safety contacts with a connector cable",
+      "body_th": "เพิ่มหน้าสัมผัส safety 3 ชุดด้วยสายขั้วต่อ",
+      "note_en": "G9SA-EX301, G9SA-EX031-T□ · 17.5 mm wide",
+      "note_th": "G9SA-EX301, G9SA-EX031-T□ · กว้าง 17.5 mm",
+      "image": ""
+    },
+    {
+      "icon": "hand-click",
+      "title_en": "Two-hand control",
+      "title_th": "Two-hand control",
+      "body_en": "Two-hand controller certified to EN 574",
+      "body_th": "ตัวควบคุม two-hand ได้รับการรับรองตาม EN 574",
+      "note_en": "G9SA-TH301 · 0.5 s max. input time difference",
+      "note_th": "G9SA-TH301 · อินพุตต่างกันได้ไม่เกิน 0.5 วินาที",
+      "image": ""
+    },
+    {
+      "icon": "refresh",
+      "title_en": "Selectable reset",
+      "title_th": "เลือกโหมด reset",
+      "body_en": "Manual or auto reset set at terminals A–B",
+      "body_th": "เลือก manual หรือ auto reset ที่ขั้ว A–B",
+      "note_en": "Emergency-stop units",
+      "note_th": "ยูนิต emergency stop",
+      "image": ""
+    },
+    {
+      "icon": "plug",
+      "title_en": "Two supply versions",
+      "title_th": "ไฟเลี้ยง 2 แบบ",
+      "body_en": "24 VAC/VDC or 100–240 VAC base units",
+      "body_th": "ยูนิตหลักมีแบบ 24 VAC/VDC หรือ 100–240 VAC",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "tool",
+      "title_en": "Flexible mounting",
+      "title_th": "ติดตั้งได้หลายแบบ",
+      "body_en": "DIN track or screw mounting in any direction",
+      "body_th": "ติดตั้งบนราง DIN หรือยึดสกรู ได้ทุกทิศทาง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Models",
+      "title_th": "รุ่น",
+      "rows": [
+        {
+          "label_en": "G9SA-301",
+          "label_th": "G9SA-301",
+          "value": "Emergency-stop unit, 3PST-NO + SPST-NC"
+        },
+        {
+          "label_en": "G9SA-501",
+          "label_th": "G9SA-501",
+          "value": "Emergency-stop unit, 5PST-NO + SPST-NC"
+        },
+        {
+          "label_en": "G9SA-321-T□",
+          "label_th": "G9SA-321-T□",
+          "value": "Emergency-stop OFF-delay unit, 3PST-NO + DPST-NO OFF-delay + SPST-NC, 7.5/15/30 s"
+        },
+        {
+          "label_en": "G9SA-TH301",
+          "label_th": "G9SA-TH301",
+          "value": "Two-hand controller, 3PST-NO + SPST-NC"
+        },
+        {
+          "label_en": "G9SA-EX301",
+          "label_th": "G9SA-EX301",
+          "value": "Expansion unit, 3PST-NO + SPST-NC"
+        },
+        {
+          "label_en": "G9SA-EX031-T□",
+          "label_th": "G9SA-EX031-T□",
+          "value": "Expansion unit with OFF-delay, 3PST-NO + SPST-NC, 7.5/15/30 s"
+        }
+      ]
+    },
+    {
+      "title_en": "General",
+      "title_th": "ทั่วไป",
+      "rows": [
+        {
+          "label_en": "Rated voltage",
+          "label_th": "แรงดันพิกัด",
+          "value": "24 VAC/VDC or 100–240 VAC, 50/60 Hz"
+        },
+        {
+          "label_en": "Contact rated load",
+          "label_th": "โหลดพิกัดหน้าสัมผัส",
+          "value": "250 VAC 5 A, 30 VDC 5 A (resistive load)"
+        },
+        {
+          "label_en": "Response time",
+          "label_th": "เวลาตอบสนอง",
+          "value": "10 ms max."
+        },
+        {
+          "label_en": "Ambient operating temperature",
+          "label_th": "อุณหภูมิใช้งาน",
+          "value": "−25–55°C (no icing or condensation)"
+        }
+      ]
+    },
+    {
+      "title_en": "Safety",
+      "title_th": "ความปลอดภัย",
+      "rows": [
+        {
+          "label_en": "Performance level",
+          "label_th": "Performance level",
+          "value": "EN ISO 13849-1 PLe/Category 4; OFF-delay outputs PLd/Category 3"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Emergency stop circuits\nSafety guard and door monitoring\nSafety light curtain circuits\nTwo-hand control\nControlled stop with OFF-delay",
+  "applications_th": "วงจร emergency stop\nตรวจสอบ safety guard และประตู\nวงจร safety light curtain\nTwo-hand control\nหยุดเครื่องแบบหน่วงเวลาด้วย OFF-delay",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Emergency stop circuits",
+      "title_th": "วงจร emergency stop"
+    },
+    {
+      "image": "",
+      "title_en": "Safety guard and door monitoring",
+      "title_th": "ตรวจสอบ safety guard และประตู"
+    },
+    {
+      "image": "",
+      "title_en": "Safety light curtain circuits",
+      "title_th": "วงจร safety light curtain"
+    },
+    {
+      "image": "",
+      "title_en": "Two-hand control",
+      "title_th": "Two-hand control"
+    },
+    {
+      "image": "",
+      "title_en": "Controlled stop with OFF-delay",
+      "title_th": "หยุดเครื่องแบบหน่วงเวลาด้วย OFF-delay"
+    }
+  ],
+  "catalog_url": "https://assets.omron.com/m/42efa1660aeb35a5/original/G9SA_datasheet_en_201409__J48I-E-01_Rev9_1-pdf.pdf",
+  "model_prefixes": "G9SA-",
+  "sources": [
+    {
+      "label": "G9SA Safety Relay Unit datasheet (J48I-E-01, © 2014), p.1-16",
+      "url": "https://assets.omron.com/m/42efa1660aeb35a5/original/G9SA_datasheet_en_201409__J48I-E-01_Rev9_1-pdf.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Rated voltage",
+        "label_th": "แรงดันพิกัด",
+        "value": "24 VAC/VDC (24 VAC 50/60 Hz or 24 VDC) or 100–240 VAC 50/60 Hz"
+      },
+      {
+        "label_en": "Operating voltage range",
+        "label_th": "ช่วงแรงดันใช้งาน",
+        "value": "85–110% of rated power supply voltage"
+      },
+      {
+        "label_en": "With expansion unit",
+        "label_th": "เมื่อต่อ expansion unit",
+        "value": "Power consumption +2 VA/2 W max., input current +30 mA max."
+      },
+      {
+        "label_en": "Auxiliary contact",
+        "label_th": "หน้าสัมผัสช่วย",
+        "value": "SPST-NC"
+      },
+      {
+        "label_en": "Contact rated load",
+        "label_th": "โหลดพิกัดหน้าสัมผัส",
+        "value": "250 VAC 5 A, 30 VDC 5 A (resistive load)"
+      },
+      {
+        "label_en": "Rated carry current",
+        "label_th": "กระแสพิกัดต่อเนื่อง",
+        "value": "5 A (3 A when units are mounted close together)"
+      },
+      {
+        "label_en": "Contact resistance",
+        "label_th": "ความต้านทานหน้าสัมผัส",
+        "value": "100 mΩ"
+      },
+      {
+        "label_en": "Operating time",
+        "label_th": "เวลาทำงาน",
+        "value": "30 ms max. (not including bounce time)"
+      },
+      {
+        "label_en": "Response time",
+        "label_th": "เวลาตอบสนอง",
+        "value": "10 ms max. (including bounce time)"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "100 MΩ min. (at 500 VDC)"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันฉนวน",
+        "value": "2,500 VAC, 50/60 Hz for 1 min"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "10–55–10 Hz, 0.375 mm single amplitude (0.75 mm double amplitude)"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "Destruction 300 m/s², malfunction 100 m/s²"
+      },
+      {
+        "label_en": "Durability",
+        "label_th": "อายุการใช้งาน",
+        "value": "Mechanical 5,000,000 operations min., electrical 100,000 operations min."
+      },
+      {
+        "label_en": "Failure rate (P level)",
+        "label_th": "อัตราความล้มเหลว (P level)",
+        "value": "5 VDC, 1 mA (reference value)"
+      },
+      {
+        "label_en": "Ambient operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "−25–55°C (no icing or condensation)"
+      },
+      {
+        "label_en": "Ambient operating humidity",
+        "label_th": "ความชื้นขณะใช้งาน",
+        "value": "35–85%"
+      },
+      {
+        "label_en": "Terminal tightening torque",
+        "label_th": "แรงบิดขันขั้วต่อ",
+        "value": "0.98 N·m"
+      },
+      {
+        "label_en": "Applicable wire",
+        "label_th": "สายไฟที่ใช้ได้",
+        "value": "Stranded 0.75–1.5 mm², solid 1.0–1.5 mm²"
+      },
+      {
+        "label_en": "Mounting",
+        "label_th": "การติดตั้ง",
+        "value": "DIN track or screw mounting, any direction"
+      },
+      {
+        "label_en": "OFF-delay settings",
+        "label_th": "การตั้ง OFF-delay",
+        "value": "15 steps: T075 0.5–7.5 s (0.5 s), T15 1–15 s (1 s), T30 2–30 s (2 s); factory set to max."
+      },
+      {
+        "label_en": "Performance level",
+        "label_th": "Performance level",
+        "value": "EN ISO 13849-1 PLe/Category 4; OFF-delay outputs PLd/Category 3"
+      },
+      {
+        "label_en": "Certification",
+        "label_th": "การรับรอง",
+        "value": "EN 60947-5-1, EN ISO 13849-1, EN ISO 13849-2, GS-ET-20 (DGUV), UL 508, CSA C22.2 No.14, CCC GB14048.5"
+      }
+    ],
+    "columns": [
+      {
+        "key": "type",
+        "label_en": "Unit type",
+        "label_th": "ชนิดยูนิต",
+        "unit": "",
+        "tab": "Function",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "safety_contacts",
+        "label_en": "Safety contacts",
+        "label_th": "หน้าสัมผัส safety",
+        "unit": "",
+        "tab": "Function",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "offdelay_contacts",
+        "label_en": "OFF-delay contacts",
+        "label_th": "หน้าสัมผัส OFF-delay",
+        "unit": "",
+        "tab": "Function",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "offdelay_time",
+        "label_en": "Max. OFF-delay time",
+        "label_th": "เวลา OFF-delay สูงสุด",
+        "unit": "s",
+        "tab": "Function",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "input_channels",
+        "label_en": "Input channels",
+        "label_th": "จำนวนช่องอินพุต",
+        "unit": "",
+        "tab": "Function",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "power_24",
+        "label_en": "Power consumption, 24 VAC/VDC",
+        "label_th": "กำลังไฟที่ใช้ 24 VAC/VDC",
+        "unit": "",
+        "tab": "Electrical",
+        "short_label_en": "Power, 24 V",
+        "short_label_th": "กำลังไฟ 24 V",
+        "align": "right"
+      },
+      {
+        "key": "power_ac",
+        "label_en": "Power consumption, 100–240 VAC",
+        "label_th": "กำลังไฟที่ใช้ 100–240 VAC",
+        "unit": "VA",
+        "tab": "Electrical",
+        "short_label_en": "Power, 100–240 V (VA)",
+        "short_label_th": "กำลังไฟ 100–240 V (VA)",
+        "align": "right"
+      },
+      {
+        "key": "input_current",
+        "label_en": "Input current",
+        "label_th": "กระแสอินพุต",
+        "unit": "mA",
+        "tab": "Electrical",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "width",
+        "label_en": "Width",
+        "label_th": "ความกว้าง",
+        "unit": "mm",
+        "tab": "Electrical",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight, 24 VAC/VDC type",
+        "label_th": "น้ำหนัก รุ่น 24 VAC/VDC",
+        "unit": "g",
+        "tab": "Electrical",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "G9SA-301",
+        "base_model": "G9SA-301",
+        "specs": {
+          "type": "Emergency stop",
+          "safety_contacts": "3PST-NO",
+          "offdelay_contacts": "–",
+          "offdelay_time": "–",
+          "input_channels": "1 or 2",
+          "power_24": "1.8 VA / 1.7 W",
+          "power_ac": "9",
+          "input_current": "40",
+          "width": "45",
+          "weight": "210"
+        }
+      },
+      {
+        "model_code": "G9SA-501",
+        "base_model": "G9SA-501",
+        "specs": {
+          "type": "Emergency stop",
+          "safety_contacts": "5PST-NO",
+          "offdelay_contacts": "–",
+          "offdelay_time": "–",
+          "input_channels": "1 or 2",
+          "power_24": "2.8 VA / 2.6 W",
+          "power_ac": "11",
+          "input_current": "60",
+          "width": "45",
+          "weight": "270"
+        }
+      },
+      {
+        "model_code": "G9SA-321-T075",
+        "base_model": "G9SA-321",
+        "specs": {
+          "type": "Emergency stop OFF-delay",
+          "safety_contacts": "3PST-NO",
+          "offdelay_contacts": "DPST-NO",
+          "offdelay_time": "7.5",
+          "input_channels": "1 or 2",
+          "power_24": "3.5 VA / 3.3 W",
+          "power_ac": "12.5",
+          "input_current": "40",
+          "width": "45",
+          "weight": "270"
+        }
+      },
+      {
+        "model_code": "G9SA-321-T15",
+        "base_model": "G9SA-321",
+        "specs": {
+          "type": "Emergency stop OFF-delay",
+          "safety_contacts": "3PST-NO",
+          "offdelay_contacts": "DPST-NO",
+          "offdelay_time": "15",
+          "input_channels": "1 or 2",
+          "power_24": "3.5 VA / 3.3 W",
+          "power_ac": "12.5",
+          "input_current": "40",
+          "width": "45",
+          "weight": "270"
+        }
+      },
+      {
+        "model_code": "G9SA-321-T30",
+        "base_model": "G9SA-321",
+        "specs": {
+          "type": "Emergency stop OFF-delay",
+          "safety_contacts": "3PST-NO",
+          "offdelay_contacts": "DPST-NO",
+          "offdelay_time": "30",
+          "input_channels": "1 or 2",
+          "power_24": "3.5 VA / 3.3 W",
+          "power_ac": "12.5",
+          "input_current": "40",
+          "width": "45",
+          "weight": "270"
+        }
+      },
+      {
+        "model_code": "G9SA-TH301",
+        "base_model": "G9SA-TH301",
+        "specs": {
+          "type": "Two-hand controller",
+          "safety_contacts": "3PST-NO",
+          "offdelay_contacts": "–",
+          "offdelay_time": "–",
+          "input_channels": "2",
+          "power_24": "1.8 VA / 1.7 W",
+          "power_ac": "9",
+          "input_current": "40",
+          "width": "45",
+          "weight": "210"
+        }
+      },
+      {
+        "model_code": "G9SA-EX301",
+        "base_model": "G9SA-EX301",
+        "specs": {
+          "type": "Expansion unit",
+          "safety_contacts": "3PST-NO",
+          "offdelay_contacts": "–",
+          "offdelay_time": "–",
+          "input_channels": "–",
+          "power_24": "–",
+          "power_ac": "–",
+          "input_current": "–",
+          "width": "17.5",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "G9SA-EX031-T075",
+        "base_model": "G9SA-EX031",
+        "specs": {
+          "type": "Expansion unit OFF-delay",
+          "safety_contacts": "–",
+          "offdelay_contacts": "3PST-NO",
+          "offdelay_time": "7.5",
+          "input_channels": "–",
+          "power_24": "–",
+          "power_ac": "–",
+          "input_current": "–",
+          "width": "17.5",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "G9SA-EX031-T15",
+        "base_model": "G9SA-EX031",
+        "specs": {
+          "type": "Expansion unit OFF-delay",
+          "safety_contacts": "–",
+          "offdelay_contacts": "3PST-NO",
+          "offdelay_time": "15",
+          "input_channels": "–",
+          "power_24": "–",
+          "power_ac": "–",
+          "input_current": "–",
+          "width": "17.5",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "G9SA-EX031-T30",
+        "base_model": "G9SA-EX031",
+        "specs": {
+          "type": "Expansion unit OFF-delay",
+          "safety_contacts": "–",
+          "offdelay_contacts": "3PST-NO",
+          "offdelay_time": "30",
+          "input_channels": "–",
+          "power_24": "–",
+          "power_ac": "–",
+          "input_current": "–",
+          "width": "17.5",
+          "weight": "130"
+        }
+      }
+    ],
+    "accessories": []
+  },
+  "_report": {
+    "comparison_sources": [
+      {
+        "label": "G9SA Safety Relay Unit datasheet (J48I-E-01), p.1-3 (ordering, ratings, characteristics), p.16 (certified standards, PL)",
+        "url": "https://assets.omron.com/m/42efa1660aeb35a5/original/G9SA_datasheet_en_201409__J48I-E-01_Rev9_1-pdf.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description",
+        "text": "Whole text",
+        "why": "Summarized from datasheet J48I-E-01 p.1-3 and p.16."
+      },
+      {
+        "field": "highlights",
+        "text": "All titles and bodies",
+        "why": "Condensed from datasheet feature bullets (p.1), ordering info (p.2), wiring notes (p.5), application example (p.14) and safety precautions (p.16)."
+      },
+      {
+        "field": "applications / application_items",
+        "text": "Whole list",
+        "why": "Derived from application examples p.7-15 (limit switch guard, emergency stop switch, F3SJ light curtain, two-hand, OFF-delay stop category 1); datasheet has no applications list."
+      },
+      {
+        "field": "key_specs 'Unit width'",
+        "text": "45 / 17.5 mm",
+        "why": "From feature text p.1 ('45-mm wide Units', '17.5-mm wide Expansion Units'); full W×H×D not extracted because the dimension drawing text (p.6) is garbled."
+      },
+      {
+        "field": "comparison.models",
+        "text": "One row per model code; 24 VAC/VDC and 100–240 VAC versions merged",
+        "why": "Ordering table p.2 lists both rated voltages under the same model code; voltage options moved to common, power consumption split into two columns."
+      },
+      {
+        "field": "comparison.models safety_contacts / offdelay_contacts for G9SA-EX031-T□",
+        "text": "Safety contacts '–', OFF-delay contacts 3PST-NO",
+        "why": "Model number legend p.1 (EX031 = safety output 0: none, OFF-delay output 3: 3PST-NO); ordering table p.2 lists it as 'Main contact form 3PST-NO' under 'Expansion Units with OFF-delay Outputs'."
+      },
+      {
+        "field": "comparison.models power / input current for expansion units",
+        "text": "'–'",
+        "why": "Datasheet gives no own values for EX units, only the increase added to the base unit (+2 VA/2 W, +30 mA), placed in common."
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.common Terminal tightening torque",
+        "text": "0.98 N·m (characteristics table) vs 0.78–1.18 N·m (safety precautions)",
+        "why": "Two values in the same datasheet; characteristics value used in common.",
+        "source": "Datasheet J48I-E-01 p.3 and p.16"
+      },
+      {
+        "field": "comparison (expansion compatibility)",
+        "text": "G9SA-EX301 connects to G9SA-301/501/321/TH301; G9SA-EX031-T□ connects to G9SA-301/501/321 only (not TH301)",
+        "why": "Compatibility not shown as a column; check if it should be mentioned on the site.",
+        "source": "Datasheet J48I-E-01 p.2"
+      },
+      {
+        "field": "discontinued status",
+        "text": "No G9SA model is marked discontinued in the datasheet",
+        "why": "Only source is a 2014 US datasheet (J48I-E-01); current Omron status pages (ia.omron.com, fa.omron.co.jp) returned 403, so present status could not be checked.",
+        "source": "Datasheet J48I-E-01"
+      },
+      {
+        "field": "dimensions",
+        "text": "Only width (45 / 17.5 mm) given; height/depth left out",
+        "why": "Dimension drawing text extracted from p.6 is garbled; values like 111 max., 76 max. could not be assigned to axes with confidence.",
+        "source": "Datasheet J48I-E-01 p.6"
+      },
+      {
+        "field": "comparison.common Certification",
+        "text": "EN 574 (G9SA-TH301 only) left out of common",
+        "why": "Applies to one model only; shown in highlight Two-hand control instead.",
+        "source": "Datasheet J48I-E-01 p.16"
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "label": "G9SA datasheet CSM_G9SA_DS_E_11_15 (fa.omron.co.jp, 403)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/g9sa_ds_e_11_15_csm1281.pdf?id=389"
+      },
+      {
+        "label": "G9SA datasheet Japanese g9sa_ds_j_11_18 (fa.omron.co.jp, 403)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/g9sa_ds_j_11_18.pdf"
+      },
+      {
+        "label": "G9SA lineup page (ia.omron.com, 403)",
+        "url": "https://www.ia.omron.com/products/family/389/lineup.html"
+      }
+    ]
+  }
+}

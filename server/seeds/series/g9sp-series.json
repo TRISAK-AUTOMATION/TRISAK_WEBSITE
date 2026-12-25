@@ -1,0 +1,553 @@
+{
+  "name": "G9SP Series",
+  "slug": "g9sp-series",
+  "tagline": "Omron standalone safety controller for small and mid-sized machinery, PLe/Category 4 and SIL3 certified.",
+  "tagline_th": "Safety controller แบบ standalone ของ Omron สำหรับเครื่องจักรขนาดเล็กถึงกลาง ได้รับการรับรอง PLe/Category 4 และ SIL3",
+  "description": "The G9SP Series is a standalone safety controller for small and mid-sized machinery, certified to ISO 13849-1 PLe/Category 4 and IEC 61508 SIL3. Three CPU models cover different I/O sizes: G9SP-N10S with 10 safety inputs, 4 safety outputs, 4 test outputs and 4 standard outputs; G9SP-N10D with 10 safety inputs and 16 safety outputs; and G9SP-N20S with 20 safety inputs and 8 safety outputs. Safety logic is built from up to 128 function blocks in the G9SP Configurator software, with ready-made blocks for emergency stops, safety gates, light curtains, muting, two-hand control and enable switches. Omron non-contact door switches, single-beam safety sensors, safety mats and safety edges connect directly to the controller. Up to two CP1W Expansion I/O Units add standard signals, and an RS-232C or Ethernet option board lets a standard PLC or NB programmable terminal monitor status and errors. A CP1W-ME05M Memory Cassette backs up the configuration for controller replacement.",
+  "description_th": "G9SP Series คือ safety controller แบบ standalone สำหรับเครื่องจักรขนาดเล็กถึงกลาง ได้รับการรับรองตาม ISO 13849-1 PLe/Category 4 และ IEC 61508 SIL3 มี CPU 3 รุ่นตามจำนวน I/O ได้แก่ G9SP-N10S มี safety input 10 จุด, safety output 4 จุด, test output 4 จุด และ standard output 4 จุด, G9SP-N10D มี safety input 10 จุด และ safety output 16 จุด และ G9SP-N20S มี safety input 20 จุด และ safety output 8 จุด เขียนลอจิกความปลอดภัยด้วย function block สูงสุด 128 บล็อกในซอฟต์แวร์ G9SP Configurator ซึ่งมีบล็อกสำเร็จรูปสำหรับ emergency stop, safety gate, light curtain, muting, two-hand control และ enable switch ต่อ non-contact door switch, single-beam safety sensor, safety mat และ safety edge ของ Omron เข้ากับคอนโทรลเลอร์ได้โดยตรง เพิ่ม CP1W Expansion I/O Unit ได้สูงสุด 2 ยูนิตสำหรับสัญญาณทั่วไป และใช้ option board แบบ RS-232C หรือ Ethernet ให้ PLC หรือจอ NB ตรวจสถานะและข้อผิดพลาดได้ สำรองข้อมูลการตั้งค่าด้วย Memory Cassette CP1W-ME05M เพื่อเปลี่ยนคอนโทรลเลอร์ได้สะดวก",
+  "key_specs": [
+    {
+      "value": "PLe / SIL3",
+      "label_en": "Safety level",
+      "label_th": "ระดับความปลอดภัย",
+      "note_en": "ISO 13849-1 Cat.4 · IEC 61508",
+      "note_th": "ISO 13849-1 Cat.4 · IEC 61508"
+    },
+    {
+      "value": "10–20",
+      "label_en": "Safety inputs",
+      "label_th": "Safety input",
+      "note_en": "Depending on CPU model",
+      "note_th": "ขึ้นกับรุ่น CPU"
+    },
+    {
+      "value": "4–16",
+      "label_en": "Safety outputs",
+      "label_th": "Safety output",
+      "note_en": "Solid-state PNP, 0.8 A per output",
+      "note_th": "โซลิดสเตต PNP, 0.8 A ต่อจุด"
+    },
+    {
+      "value": "128",
+      "label_en": "Function blocks",
+      "label_th": "Function block",
+      "note_en": "Max. program size",
+      "note_th": "ขนาดโปรแกรมสูงสุด"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "cpu",
+      "title_en": "Three CPU types",
+      "title_th": "CPU 3 รุ่น",
+      "body_en": "10 or 20 safety inputs, 4 to 16 safety outputs",
+      "body_th": "Safety input 10 หรือ 20 จุด, safety output 4 ถึง 16 จุด",
+      "note_en": "G9SP-N10S, G9SP-N10D, G9SP-N20S",
+      "note_th": "G9SP-N10S, G9SP-N10D, G9SP-N20S",
+      "image": ""
+    },
+    {
+      "icon": "certificate",
+      "title_en": "Certified safety",
+      "title_th": "ได้รับการรับรอง",
+      "body_en": "ISO 13849-1 PLe/Category 4 and IEC 61508 SIL3",
+      "body_th": "ISO 13849-1 PLe/Category 4 และ IEC 61508 SIL3",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "puzzle",
+      "title_en": "Function block programming",
+      "title_th": "เขียนด้วย function block",
+      "body_en": "Up to 128 blocks built in G9SP Configurator",
+      "body_th": "สร้างได้สูงสุด 128 บล็อกใน G9SP Configurator",
+      "note_en": "WS02-G9SP□-V2 software",
+      "note_th": "ซอฟต์แวร์ WS02-G9SP□-V2",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "Direct device connection",
+      "title_th": "ต่ออุปกรณ์ได้โดยตรง",
+      "body_en": "Non-contact switches, safety mats and single-beam sensors wire directly",
+      "body_th": "ต่อ non-contact switch, safety mat และ single-beam sensor ได้โดยตรง",
+      "note_en": "D40A/D40Z, E3ZS, UM, SGE · quantity depends on unit version",
+      "note_th": "D40A/D40Z, E3ZS, UM, SGE · จำนวนขึ้นกับ unit version",
+      "image": ""
+    },
+    {
+      "icon": "stack-2",
+      "title_en": "Expansion I/O",
+      "title_th": "ขยาย I/O",
+      "body_en": "Add up to 2 CP1W units for standard signals",
+      "body_th": "เพิ่ม CP1W ได้สูงสุด 2 ยูนิตสำหรับสัญญาณทั่วไป",
+      "note_en": "CP1W-20EDT/EDT1, CP1W-32ET/ET1",
+      "note_th": "CP1W-20EDT/EDT1, CP1W-32ET/ET1",
+      "image": ""
+    },
+    {
+      "icon": "network",
+      "title_en": "PLC monitoring",
+      "title_th": "ตรวจสถานะจาก PLC",
+      "body_en": "Status and error data via RS-232C or Ethernet",
+      "body_th": "อ่านสถานะและข้อผิดพลาดผ่าน RS-232C หรือ Ethernet",
+      "note_en": "Option board · Ethernet needs unit Ver.2.0",
+      "note_th": "ผ่าน option board · Ethernet ต้องเป็น unit Ver.2.0",
+      "image": ""
+    },
+    {
+      "icon": "device-sd-card",
+      "title_en": "Memory cassette backup",
+      "title_th": "สำรองด้วย Memory Cassette",
+      "body_en": "Copies configuration data for quick controller replacement",
+      "body_th": "คัดลอกข้อมูลการตั้งค่าเพื่อเปลี่ยนคอนโทรลเลอร์ได้เร็ว",
+      "note_en": "CP1W-ME05M",
+      "note_th": "CP1W-ME05M",
+      "image": ""
+    },
+    {
+      "icon": "lock",
+      "title_en": "Password protection",
+      "title_th": "ป้องกันด้วยรหัสผ่าน",
+      "body_en": "Device and parameter passwords block unintended changes",
+      "body_th": "รหัสผ่านอุปกรณ์และพารามิเตอร์ป้องกันการแก้ไขโดยไม่ตั้งใจ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "CPU models",
+      "title_th": "รุ่น CPU",
+      "rows": [
+        {
+          "label_en": "G9SP-N10S",
+          "label_th": "G9SP-N10S",
+          "value": "10 safety inputs, 4 safety outputs, 4 test outputs, 4 standard outputs"
+        },
+        {
+          "label_en": "G9SP-N10D",
+          "label_th": "G9SP-N10D",
+          "value": "10 safety inputs, 16 safety outputs, 6 test outputs"
+        },
+        {
+          "label_en": "G9SP-N20S",
+          "label_th": "G9SP-N20S",
+          "value": "20 safety inputs, 8 safety outputs, 6 test outputs"
+        }
+      ]
+    },
+    {
+      "title_en": "General",
+      "title_th": "ทั่วไป",
+      "rows": [
+        {
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง",
+          "value": "24 VDC (20.4–26.4 VDC)"
+        },
+        {
+          "label_en": "Program size",
+          "label_th": "ขนาดโปรแกรม",
+          "value": "128 function blocks max."
+        },
+        {
+          "label_en": "Expansion I/O Units",
+          "label_th": "Expansion I/O Unit",
+          "value": "Up to 2 units"
+        },
+        {
+          "label_en": "Ambient operating temperature",
+          "label_th": "อุณหภูมิใช้งาน",
+          "value": "0–55°C"
+        },
+        {
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน",
+          "value": "IP20 except terminal blocks"
+        }
+      ]
+    },
+    {
+      "title_en": "Safety",
+      "title_th": "ความปลอดภัย",
+      "rows": [
+        {
+          "label_en": "Certification",
+          "label_th": "การรับรอง",
+          "value": "ISO 13849-1 PLe/Category 4, IEC 61508 SIL3"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Small and mid-sized machinery\nEmergency stop and safety door circuits\nLight curtain muting and two-hand control",
+  "applications_th": "เครื่องจักรขนาดเล็กถึงกลาง\nวงจร emergency stop และ safety door\nMuting ของ light curtain และ two-hand control",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Small and mid-sized machinery",
+      "title_th": "เครื่องจักรขนาดเล็กถึงกลาง"
+    },
+    {
+      "image": "",
+      "title_en": "Emergency stop and safety door circuits",
+      "title_th": "วงจร emergency stop และ safety door"
+    },
+    {
+      "image": "",
+      "title_en": "Light curtain muting and two-hand control",
+      "title_th": "Muting ของ light curtain และ two-hand control"
+    }
+  ],
+  "catalog_url": "https://assets.omron.com/m/388aaee440133edf/original/G9SP-Safety-Controller-Datasheet.pdf",
+  "model_prefixes": "G9SP-",
+  "sources": [
+    {
+      "label": "G9SP Safety Controller datasheet (F42I-E-05, © 2020), p.1-9",
+      "url": "https://assets.omron.com/m/388aaee440133edf/original/G9SP-Safety-Controller-Datasheet.pdf"
+    },
+    {
+      "label": "G9SP Series Safety Controller Operation Manual (Z922-E1-11), section 1",
+      "url": "https://files.omron.eu/downloads/latest/manual/en/z922_g9sp_series_safety_controller_operation_manual_en.pdf?v=1"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "24 VDC (20.4–26.4 VDC)"
+      },
+      {
+        "label_en": "Program size",
+        "label_th": "ขนาดโปรแกรม",
+        "value": "128 function blocks max."
+      },
+      {
+        "label_en": "Expansion I/O Units",
+        "label_th": "Expansion I/O Unit",
+        "value": "Up to 2 units (CP1W-20EDT/EDT1, CP1W-32ET/ET1)"
+      },
+      {
+        "label_en": "Option Board",
+        "label_th": "Option Board",
+        "value": "1 board: RS-232C (CP1W-CIF01) or Ethernet (CP1W-CIF41, unit Ver.2.0 or later)"
+      },
+      {
+        "label_en": "Memory Cassette",
+        "label_th": "Memory Cassette",
+        "value": "Supported (CP1W-ME05M)"
+      },
+      {
+        "label_en": "Safety input type",
+        "label_th": "ชนิด safety input",
+        "value": "Sinking inputs (PNP), 6 mA, ON 11 VDC min., OFF 5 VDC max."
+      },
+      {
+        "label_en": "Safety output type",
+        "label_th": "ชนิด safety output",
+        "value": "Sourcing outputs (PNP), solid-state, 0.8 A max. per output"
+      },
+      {
+        "label_en": "Serial communications",
+        "label_th": "การสื่อสารแบบอนุกรม",
+        "value": "No-protocol, 9,600 bps or 115,200 bps (unit Ver.2.0)"
+      },
+      {
+        "label_en": "Ambient operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "0–55°C"
+      },
+      {
+        "label_en": "Ambient operating humidity",
+        "label_th": "ความชื้นขณะใช้งาน",
+        "value": "10–90% (no condensation)"
+      },
+      {
+        "label_en": "Ambient storage temperature",
+        "label_th": "อุณหภูมิเก็บรักษา",
+        "value": "−20–75°C"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "5–8.4 Hz: 3.5 mm, 8.4–150 Hz: 9.8 m/s²"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "147 m/s², 11 ms"
+      },
+      {
+        "label_en": "Mounting",
+        "label_th": "การติดตั้ง",
+        "value": "DIN track (IEC 60715 TH35-7.5/TH35-15) or M4 screws"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP20 except terminal blocks"
+      },
+      {
+        "label_en": "Certification",
+        "label_th": "การรับรอง",
+        "value": "ISO 13849-1 PLe/Category 4, IEC 61508 SIL3, EN 62061, UL 508, CSA C22.2 No.142, KOSHA S Mark"
+      },
+      {
+        "label_en": "Unit version",
+        "label_th": "Unit version",
+        "value": "Ver.2.0"
+      }
+    ],
+    "columns": [
+      {
+        "key": "safety_inputs",
+        "label_en": "Safety inputs",
+        "label_th": "Safety input",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "safety_outputs",
+        "label_en": "Safety outputs",
+        "label_th": "Safety output",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "test_outputs",
+        "label_en": "Test outputs",
+        "label_th": "Test output",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "standard_outputs",
+        "label_en": "Standard outputs",
+        "label_th": "Standard output",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "output_total",
+        "label_en": "Safety output total current",
+        "label_th": "กระแสรวม safety output",
+        "unit": "A",
+        "tab": "",
+        "short_label_en": "Output total (A)",
+        "short_label_th": "กระแสรวม (A)",
+        "align": "right"
+      },
+      {
+        "key": "current",
+        "label_en": "Current consumption",
+        "label_th": "กระแสที่ใช้",
+        "unit": "mA",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "dimensions",
+        "label_en": "Dimensions W×H×D",
+        "label_th": "ขนาด กว้าง×สูง×ลึก",
+        "unit": "mm",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "unit": "g",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "G9SP-N10S",
+        "specs": {
+          "safety_inputs": "10",
+          "safety_outputs": "4",
+          "test_outputs": "4",
+          "standard_outputs": "4",
+          "output_total": "1.6",
+          "current": "400",
+          "dimensions": "66×110×65",
+          "weight": "290"
+        }
+      },
+      {
+        "model_code": "G9SP-N10D",
+        "specs": {
+          "safety_inputs": "10",
+          "safety_outputs": "16",
+          "test_outputs": "6",
+          "standard_outputs": "0",
+          "output_total": "1.2",
+          "current": "500",
+          "dimensions": "130×110×85",
+          "weight": "440"
+        }
+      },
+      {
+        "model_code": "G9SP-N20S",
+        "specs": {
+          "safety_inputs": "20",
+          "safety_outputs": "8",
+          "test_outputs": "6",
+          "standard_outputs": "0",
+          "output_total": "1.6",
+          "current": "500",
+          "dimensions": "130×110×85",
+          "weight": "430"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "CP1W-20EDT / CP1W-20EDT1",
+        "category_en": "Expansion I/O Unit",
+        "category_th": "Expansion I/O Unit",
+        "description_en": "12 inputs, 8 transistor outputs, sinking / sourcing",
+        "description_th": "Input 12 จุด, output ทรานซิสเตอร์ 8 จุด แบบ sinking / sourcing"
+      },
+      {
+        "model_code": "CP1W-32ET / CP1W-32ET1",
+        "category_en": "Expansion I/O Unit",
+        "category_th": "Expansion I/O Unit",
+        "description_en": "32 transistor outputs, sinking / sourcing",
+        "description_th": "Output ทรานซิสเตอร์ 32 จุด แบบ sinking / sourcing"
+      },
+      {
+        "model_code": "CP1W-CN811",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "I/O Connecting Cable, 80 cm, for distant Expansion I/O Units",
+        "description_th": "สาย I/O Connecting ยาว 80 cm สำหรับ Expansion I/O Unit ที่ติดตั้งห่างกัน"
+      },
+      {
+        "model_code": "CP1W-CIF01",
+        "category_en": "Option Board",
+        "category_th": "Option Board",
+        "description_en": "RS-232C, D-SUB 9-pin",
+        "description_th": "RS-232C ขั้วต่อ D-SUB 9 พิน"
+      },
+      {
+        "model_code": "CP1W-CIF41",
+        "category_en": "Option Board",
+        "category_th": "Option Board",
+        "description_en": "Ethernet 100BASE-TX, unit Ver.2.0 or later",
+        "description_th": "Ethernet 100BASE-TX, unit Ver.2.0 ขึ้นไป"
+      },
+      {
+        "model_code": "CP1W-ME05M",
+        "category_en": "Memory Cassette",
+        "category_th": "Memory Cassette",
+        "description_en": "Configuration data backup and restore",
+        "description_th": "สำรองและกู้คืนข้อมูลการตั้งค่า"
+      },
+      {
+        "model_code": "WS02-G9SP□-V2",
+        "category_en": "Software",
+        "category_th": "ซอฟต์แวร์",
+        "description_en": "G9SP Configurator, 1, 10, 50 or site licenses",
+        "description_th": "G9SP Configurator แบบ 1, 10, 50 license หรือ site license"
+      },
+      {
+        "model_code": "NB3Q / NB5Q / NB7W / NB10W",
+        "category_en": "Programmable terminal",
+        "category_th": "จอ HMI",
+        "description_en": "NB Series, NB-Designer 1.32 or later",
+        "description_th": "NB Series ใช้ NB-Designer 1.32 ขึ้นไป"
+      }
+    ]
+  },
+  "_report": {
+    "comparison_sources": [
+      {
+        "label": "G9SP Safety Controller datasheet (F42I-E-05), p.2-4",
+        "url": "https://assets.omron.com/m/388aaee440133edf/original/G9SP-Safety-Controller-Datasheet.pdf"
+      },
+      {
+        "label": "G9SP Operation Manual (Z922-E1-11), section 1-1 (dimensions, program size)",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/z922_g9sp_series_safety_controller_operation_manual_en.pdf?v=1"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description",
+        "text": "Whole text",
+        "why": "Summarized from datasheet F42I-E-05 p.1-9 and Z922 section 1-1."
+      },
+      {
+        "field": "highlights",
+        "text": "All titles and bodies",
+        "why": "Condensed from datasheet feature bullets (p.1), function blocks (p.8-9) and Z922 section 1 (passwords, memory cassette)."
+      },
+      {
+        "field": "applications / application_items",
+        "text": "Emergency stop and safety door circuits; Light curtain muting and two-hand control",
+        "why": "Derived from the safety device function block list (datasheet p.9); datasheet itself only says 'small and mid-sized machinery'."
+      },
+      {
+        "field": "comparison.models standard_outputs",
+        "text": "0 for G9SP-N10D and G9SP-N20S",
+        "why": "Datasheet shows '-' and Z922 says 'None' for these models."
+      },
+      {
+        "field": "key_specs 'Safety inputs' / 'Safety outputs'",
+        "text": "10–20 / 4–16",
+        "why": "Min and max across the three CPU models (datasheet p.2)."
+      }
+    ],
+    "review": [
+      {
+        "field": "accessories / prompt",
+        "text": "No G9SP-EX expansion units exist in the docs",
+        "why": "Expansion I/O for G9SP are CP1W-20EDT/20EDT1/32ET/32ET1 (CP1H family); they will not match prefix G9SP-.",
+        "source": "Datasheet F42I-E-05 p.2"
+      },
+      {
+        "field": "highlights 'Direct device connection'",
+        "text": "E3FS single-beam sensor discontinued end of August 2016; UM safety mat discontinued end of June 2019",
+        "why": "Connected devices listed in datasheet are discontinued; G9SP itself not marked discontinued.",
+        "source": "Datasheet F42I-E-05 p.3, p.9"
+      },
+      {
+        "field": "comparison.models test_outputs",
+        "text": "N10S 4, N10D 6, N20S 6",
+        "why": "Taken from datasheet table p.4; Z922 section 1-1 table text layout is garbled (columns shifted).",
+        "source": "Datasheet F42I-E-05 p.4"
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "label": "G9SP catalog F090-E1 (fa.omron.co.jp, 403)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/g9sp_f090-e1_12_9_csm2603.pdf?id=2937"
+      }
+    ]
+  }
+}

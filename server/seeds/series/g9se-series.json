@@ -1,0 +1,269 @@
+{
+  "name": "G9SE Series",
+  "slug": "g9se-series",
+  "tagline": "Omron compact safety relay units with Push-In Plus terminals and status indicators, up to PLe/Category 4.",
+  "tagline_th": "Safety relay unit ขนาดกะทัดรัดของ Omron ขั้วต่อ Push-In Plus พร้อมไฟแสดงสถานะ ได้ถึง PLe/Category 4",
+  "description": "The G9SE Series is a line-up of compact 24 VDC safety relay units for simple safety applications with emergency stop switches, door switches and safety light curtains. Units are only 17.5 or 22.5 mm wide. Push-In Plus terminal blocks on the front of the unit allow tool-free wiring with ferrules, and LED indicators show the status of power, both safety inputs and the safety outputs, blinking to locate input, output or OFF-delay setting errors. Three types are available: the G9SE-201 with DPST-NO safety contacts, the G9SE-401 with 4PST-NO safety contacts, and the G9SE-221-T05/T30 with DPST-NO instantaneous and DPST-NO OFF-delayed safety contacts, settable in 16 steps up to 5 or 30 s. Every unit has one PNP auxiliary output, accepts contact or PNP (OSSD) inputs in 1- or 2-channel wiring, and supports auto or manual reset. The G9SE is certified to EN ISO 13849-1 PLe/Safety Category 4, IEC/EN 62061 SIL3 and EN 81-1/-2/-20/-50.",
+  "description_th": "G9SE Series คือ safety relay unit ขนาดกะทัดรัด ไฟเลี้ยง 24 VDC สำหรับงานความปลอดภัยทั่วไปที่ใช้ emergency stop switch, door switch และ safety light curtain ตัวเครื่องกว้างเพียง 17.5 หรือ 22.5 mm ขั้วต่อ Push-In Plus อยู่ด้านหน้า เดินสายด้วย ferrule ได้โดยไม่ต้องใช้เครื่องมือ มีไฟ LED แสดงสถานะไฟเลี้ยง อินพุต safety ทั้งสองช่อง และเอาต์พุต safety และกะพริบบอกตำแหน่งความผิดปกติของอินพุต เอาต์พุต หรือการตั้งค่า OFF-delay มี 3 แบบ ได้แก่ G9SE-201 มีหน้าสัมผัส safety แบบ DPST-NO, G9SE-401 มีหน้าสัมผัส safety แบบ 4PST-NO และ G9SE-221-T05/T30 มีหน้าสัมผัส safety แบบ instantaneous DPST-NO และแบบ OFF-delay DPST-NO ตั้งเวลาได้ 16 ระดับ สูงสุด 5 หรือ 30 วินาที ทุกรุ่นมีเอาต์พุตช่วยแบบ PNP 1 จุด รับอินพุตแบบหน้าสัมผัสหรือ PNP (OSSD) ต่อแบบ 1 หรือ 2 ช่อง และเลือก auto หรือ manual reset ได้ G9SE ได้รับการรับรองตาม EN ISO 13849-1 PLe/Safety Category 4, IEC/EN 62061 SIL3 และ EN 81-1/-2/-20/-50",
+  "key_specs": [
+    {
+      "value": "PLe / Cat.4",
+      "label_en": "Safety level",
+      "label_th": "ระดับความปลอดภัย",
+      "note_en": "EN ISO 13849-1 · IEC 62061 SIL3",
+      "note_th": "EN ISO 13849-1 · IEC 62061 SIL3"
+    },
+    {
+      "value": "2 or 4 NO",
+      "label_en": "Safety contacts",
+      "label_th": "หน้าสัมผัส safety",
+      "note_en": "250 VAC / 30 VDC, 5 A",
+      "note_th": "250 VAC / 30 VDC, 5 A"
+    },
+    {
+      "value": "0–30 s",
+      "label_en": "OFF-delay time",
+      "label_th": "เวลา OFF-delay",
+      "note_en": "16-step setting, G9SE-221-T□",
+      "note_th": "ตั้งได้ 16 ระดับ รุ่น G9SE-221-T□"
+    },
+    {
+      "value": "17.5–22.5 mm",
+      "label_en": "Unit width",
+      "label_th": "ความกว้างยูนิต",
+      "note_en": "17.5 or 22.5 mm, depending on model",
+      "note_th": "17.5 หรือ 22.5 mm ขึ้นกับรุ่น"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "arrow-autofit-width",
+      "title_en": "Slim design",
+      "title_th": "ดีไซน์บาง",
+      "body_en": "17.5 or 22.5 mm width saves panel space",
+      "body_th": "กว้าง 17.5 หรือ 22.5 mm ประหยัดพื้นที่ในตู้",
+      "note_en": "Depending on model",
+      "note_th": "ขึ้นกับรุ่น",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "Push-In Plus terminals",
+      "title_th": "ขั้วต่อ Push-In Plus",
+      "body_en": "Tool-free front wiring, just insert the ferrule",
+      "body_th": "เดินสายด้านหน้าโดยไม่ใช้เครื่องมือ แค่เสียบ ferrule",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "bulb",
+      "title_en": "Status indicators",
+      "title_th": "ไฟแสดงสถานะ",
+      "body_en": "LEDs show inputs, outputs and blink at errors",
+      "body_th": "LED แสดงสถานะอินพุต เอาต์พุต และกะพริบเมื่อผิดปกติ",
+      "note_en": "Input, output and OFF-delay setting errors",
+      "note_th": "ความผิดปกติของอินพุต เอาต์พุต และการตั้ง OFF-delay",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "Certified safety",
+      "title_th": "ได้รับการรับรอง",
+      "body_en": "EN ISO 13849-1 PLe/Category 4 and IEC 62061 SIL3",
+      "body_th": "ตาม EN ISO 13849-1 PLe/Category 4 และ IEC 62061 SIL3",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "category-2",
+      "title_en": "Various input devices",
+      "title_th": "รับอุปกรณ์อินพุตหลากหลาย",
+      "body_en": "E-stops, door switches and light curtains with PNP outputs",
+      "body_th": "ต่อ E-stop, door switch และ light curtain แบบ PNP",
+      "note_en": "1-channel or 2-channel input",
+      "note_th": "อินพุตแบบ 1 หรือ 2 ช่อง",
+      "image": ""
+    },
+    {
+      "icon": "hourglass",
+      "title_en": "OFF-delay outputs",
+      "title_th": "เอาต์พุต OFF-delay",
+      "body_en": "16-step delay settings up to 5 or 30 s",
+      "body_th": "ตั้งหน่วงเวลาได้ 16 ระดับ สูงสุด 5 หรือ 30 วินาที",
+      "note_en": "G9SE-221-T05/T30",
+      "note_th": "G9SE-221-T05/T30",
+      "image": ""
+    },
+    {
+      "icon": "elevator",
+      "title_en": "Lift standards",
+      "title_th": "มาตรฐานลิฟต์",
+      "body_en": "Certified to EN 81-1, -2, -20 and -50",
+      "body_th": "ได้รับการรับรองตาม EN 81-1, -2, -20 และ -50",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Models",
+      "title_th": "รุ่น",
+      "rows": [
+        {
+          "label_en": "G9SE-201",
+          "label_th": "G9SE-201",
+          "value": "Emergency-stop unit, DPST-NO safety outputs + 1 PNP auxiliary output"
+        },
+        {
+          "label_en": "G9SE-401",
+          "label_th": "G9SE-401",
+          "value": "Emergency-stop unit, 4PST-NO safety outputs + 1 PNP auxiliary output"
+        },
+        {
+          "label_en": "G9SE-221-T05",
+          "label_th": "G9SE-221-T05",
+          "value": "DPST-NO instantaneous + DPST-NO OFF-delayed safety outputs, 5 s max. + 1 PNP auxiliary output"
+        },
+        {
+          "label_en": "G9SE-221-T30",
+          "label_th": "G9SE-221-T30",
+          "value": "DPST-NO instantaneous + DPST-NO OFF-delayed safety outputs, 30 s max. + 1 PNP auxiliary output"
+        }
+      ]
+    },
+    {
+      "title_en": "General",
+      "title_th": "ทั่วไป",
+      "rows": [
+        {
+          "label_en": "Rated supply voltage",
+          "label_th": "แรงดันพิกัด",
+          "value": "24 VDC"
+        },
+        {
+          "label_en": "Contact rated load",
+          "label_th": "โหลดพิกัดหน้าสัมผัส",
+          "value": "250 VAC 5 A, 30 VDC 5 A (resistive load)"
+        },
+        {
+          "label_en": "Response time",
+          "label_th": "เวลาตอบสนอง",
+          "value": "15 ms max."
+        },
+        {
+          "label_en": "Surrounding air temperature",
+          "label_th": "อุณหภูมิใช้งาน",
+          "value": "−10–55°C (no freezing or condensation)"
+        }
+      ]
+    },
+    {
+      "title_en": "Safety",
+      "title_th": "ความปลอดภัย",
+      "rows": [
+        {
+          "label_en": "Performance level",
+          "label_th": "Performance level",
+          "value": "EN ISO 13849-1 PLe/Safety Category 4, IEC/EN 62061 SIL3"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Emergency stop circuits\nSafety door and guard monitoring\nSafety light curtain circuits\nControlled stop with OFF-delay\nMolding machines and machine tools\nElevators and escalators",
+  "applications_th": "วงจร emergency stop\nตรวจสอบประตูและ guard นิรภัย\nวงจร safety light curtain\nหยุดเครื่องแบบหน่วงเวลาด้วย OFF-delay\nเครื่องฉีดพลาสติกและเครื่องจักรกล\nลิฟต์และบันไดเลื่อน",
+  "application_items": [
+    { "image": "", "title_en": "Emergency stop circuits", "title_th": "วงจร emergency stop" },
+    { "image": "", "title_en": "Safety door and guard monitoring", "title_th": "ตรวจสอบประตูและ guard นิรภัย" },
+    { "image": "", "title_en": "Safety light curtain circuits", "title_th": "วงจร safety light curtain" },
+    { "image": "", "title_en": "Controlled stop with OFF-delay", "title_th": "หยุดเครื่องแบบหน่วงเวลาด้วย OFF-delay" },
+    { "image": "", "title_en": "Molding machines and machine tools", "title_th": "เครื่องฉีดพลาสติกและเครื่องจักรกล" },
+    { "image": "", "title_en": "Elevators and escalators", "title_th": "ลิฟต์และบันไดเลื่อน" }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/j198_g9se_safety_relay_unit_datasheet_en.pdf",
+  "model_prefixes": "G9SE-",
+  "sources": [
+    {
+      "label": "G9SE Safety Relay Unit datasheet (Cat. No. J198-E1-06), p.1-16",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/j198_g9se_safety_relay_unit_datasheet_en.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      { "label_en": "Rated supply voltage", "label_th": "แรงดันพิกัด", "value": "24 VDC" },
+      { "label_en": "Operating voltage range", "label_th": "ช่วงแรงดันใช้งาน", "value": "−15% to +10% of rated supply voltage" },
+      { "label_en": "Auxiliary output", "label_th": "เอาต์พุตช่วย", "value": "1 PNP transistor output, load current 100 mA DC max." },
+      { "label_en": "Contact rated load", "label_th": "โหลดพิกัดหน้าสัมผัส", "value": "250 VAC 5 A, 30 VDC 5 A (resistive load); 3 A when units are mounted close together" },
+      { "label_en": "Inductive load (IEC/EN 60947-5-1)", "label_th": "โหลดเหนี่ยวนำ (IEC/EN 60947-5-1)", "value": "AC15: 240 VAC 2 A, DC13: 24 VDC 1.5 A" },
+      { "label_en": "Minimum applicable load", "label_th": "โหลดต่ำสุด", "value": "24 VDC 4 mA" },
+      { "label_en": "Conditional short-circuit current", "label_th": "กระแสลัดวงจรแบบมีเงื่อนไข", "value": "100 A (with 8 A fuse to IEC 60127 per contact output)" },
+      { "label_en": "Contact resistance", "label_th": "ความต้านทานหน้าสัมผัส", "value": "100 mΩ max." },
+      { "label_en": "Operating time", "label_th": "เวลาทำงาน", "value": "100 ms max. (500 ms max. during self-diagnosis)" },
+      { "label_en": "Response time", "label_th": "เวลาตอบสนอง", "value": "15 ms max. (including bounce time)" },
+      { "label_en": "Safety inputs", "label_th": "อินพุต safety", "value": "Input current 5 mA min., ON voltage 11 VDC min., OFF voltage 5 VDC max., OFF current 1 mA max." },
+      { "label_en": "Maximum input cable length", "label_th": "ความยาวสายอินพุตสูงสุด", "value": "100 m" },
+      { "label_en": "Reset input time", "label_th": "เวลาอินพุต reset", "value": "250 ms min." },
+      { "label_en": "Reset mode", "label_th": "โหมด reset", "value": "Auto reset or manual reset (by wiring at T31–T33)" },
+      { "label_en": "Durability", "label_th": "อายุการใช้งาน", "value": "Mechanical 5,000,000 operations min., electrical 50,000 operations min." },
+      { "label_en": "Insulation resistance", "label_th": "ความต้านทานฉนวน", "value": "100 MΩ" },
+      { "label_en": "Dielectric strength", "label_th": "ความทนแรงดันฉนวน", "value": "2,200 VDC between input and output; 1,500 VAC between different output poles" },
+      { "label_en": "Impulse withstand voltage", "label_th": "แรงดันอิมพัลส์ที่ทนได้", "value": "6 kV between input and output (IEC/EN 60947-5-1)" },
+      { "label_en": "Vibration resistance", "label_th": "ทนการสั่นสะเทือน", "value": "10–55–10 Hz, 0.35 mm half amplitude (0.7 mm double amplitude)" },
+      { "label_en": "Shock resistance", "label_th": "ทนแรงกระแทก", "value": "Destruction 300 m/s², malfunction 100 m/s²" },
+      { "label_en": "Surrounding air temperature", "label_th": "อุณหภูมิใช้งาน", "value": "−10–55°C (no freezing or condensation)" },
+      { "label_en": "Ambient humidity", "label_th": "ความชื้นขณะใช้งาน", "value": "25–85% RH" },
+      { "label_en": "Degree of protection", "label_th": "ระดับการป้องกัน", "value": "IP20 (install in IP54 enclosure or higher)" },
+      { "label_en": "Terminals", "label_th": "ขั้วต่อ", "value": "Push-In Plus terminal block; wire AWG24–16 (0.25–1.5 mm²), strip length 8–10 mm" },
+      { "label_en": "Mounting", "label_th": "การติดตั้ง", "value": "DIN rail (with PFP-M end plates) or screw mounting with attachment" },
+      { "label_en": "OFF-delay settings", "label_th": "การตั้ง OFF-delay", "value": "16 steps: T05 0–5 s, T30 0–30 s; accuracy ±10% of set value" },
+      { "label_en": "Performance level", "label_th": "Performance level", "value": "EN ISO 13849-1 PLe/Safety Category 4, IEC/EN 62061 SIL3" },
+      { "label_en": "Certification", "label_th": "การรับรอง", "value": "EN ISO 13849-1:2015, IEC/EN 60947-5-1, IEC/EN 62061, EN 81-1, EN 81-2, EN 81-20, EN 81-50, UL 508, CAN/CSA C22.2 No.14, GB/T 14048.5" }
+    ],
+    "columns": [
+      { "key": "safety_contacts", "label_en": "Instantaneous safety outputs", "label_th": "เอาต์พุต safety แบบ instantaneous", "unit": "", "tab": "", "short_label_en": "Instantaneous outputs", "short_label_th": "เอาต์พุต instantaneous", "align": "left" },
+      { "key": "offdelay_contacts", "label_en": "OFF-delayed safety outputs", "label_th": "เอาต์พุต safety แบบ OFF-delay", "unit": "", "tab": "", "short_label_en": "OFF-delayed outputs", "short_label_th": "เอาต์พุต OFF-delay", "align": "left" },
+      { "key": "offdelay_time", "label_en": "Max. OFF-delay time", "label_th": "เวลา OFF-delay สูงสุด", "unit": "s", "tab": "", "short_label_en": "", "short_label_th": "", "align": "right" },
+      { "key": "power", "label_en": "Rated power consumption", "label_th": "กำลังไฟพิกัด", "unit": "W", "tab": "", "short_label_en": "Power consumption (W)", "short_label_th": "", "align": "right" },
+      { "key": "width", "label_en": "Width", "label_th": "ความกว้าง", "unit": "mm", "tab": "", "short_label_en": "", "short_label_th": "", "align": "right" },
+      { "key": "weight", "label_en": "Weight", "label_th": "น้ำหนัก", "unit": "g", "tab": "", "short_label_en": "", "short_label_th": "", "align": "right" }
+    ],
+    "models": [
+      { "model_code": "G9SE-201", "base_model": "G9SE-201", "specs": { "safety_contacts": "DPST-NO", "offdelay_contacts": "–", "offdelay_time": "–", "power": "3", "width": "17.5", "weight": "150" } },
+      { "model_code": "G9SE-401", "base_model": "G9SE-401", "specs": { "safety_contacts": "4PST-NO", "offdelay_contacts": "–", "offdelay_time": "–", "power": "4", "width": "22.5", "weight": "180" } },
+      { "model_code": "G9SE-221-T05", "base_model": "G9SE-221", "specs": { "safety_contacts": "DPST-NO", "offdelay_contacts": "DPST-NO", "offdelay_time": "5", "power": "4", "width": "22.5", "weight": "180" } },
+      { "model_code": "G9SE-221-T30", "base_model": "G9SE-221", "specs": { "safety_contacts": "DPST-NO", "offdelay_contacts": "DPST-NO", "offdelay_time": "30", "power": "4", "width": "22.5", "weight": "180" } }
+    ],
+    "accessories": []
+  },
+  "_report": {
+    "comparison_sources": [
+      {
+        "label": "G9SE Safety Relay Unit datasheet (Cat. No. J198-E1-06), p.8 (ordering), p.9 (ratings, characteristics), p.12 (dimensions), p.15-16 (wiring, standards)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/j198_g9se_safety_relay_unit_datasheet_en.pdf"
+      }
+    ],
+    "inferred": [
+      { "field": "tagline / description", "text": "Whole text", "why": "Summarized from datasheet J198-E1-06 p.1-9 and standards section." },
+      { "field": "highlights", "text": "All titles and bodies", "why": "Condensed from brochure part (p.2-5), feature bullets (p.8) and certified standards list." },
+      { "field": "applications / application_items", "text": "Whole list", "why": "Derived from application pages p.6-7 (molding machine, machine tool, shrink-wrap machine, elevator/escalator) and application examples (E-stop, light curtain, guard lock with OFF-delay)." },
+      { "field": "key_specs 'OFF-delay time'", "text": "0–30 s", "why": "Range combines T05 (0–5 s) and T30 (0–30 s) setting tables, p.8 note *1." },
+      { "field": "comparison.models power / weight", "text": "G9SE-201 3 W / 150 g; G9SE-401 and G9SE-221-T□ 4 W / 180 g", "why": "Ratings table p.9 shows 3 W max. and approx. 150 g under the G9SE-201 column and 4 W max. / approx. 180 g as a merged cell across G9SE-401 and G9SE-221-T@; assignment read from table layout." },
+      { "field": "comparison.models width", "text": "G9SE-201 17.5 mm; G9SE-401 and G9SE-221-T□ 22.5 mm", "why": "Dimension drawing p.12 labels 17.5 for Type G9SE-201 and 22.5 for G9SE-401/G9SE-221-T@; brochure p.2 shows 17.5 mm / 22.5 mm / 22.5 mm units." },
+      { "field": "comparison.common Dielectric strength / Impulse withstand voltage", "text": "Simplified", "why": "Datasheet also gives 6 kV / 4 kV impulse values between specific output poles; only the input–output value kept." }
+    ],
+    "review": [
+      { "field": "model line-up", "text": "No G9SE-LT/LTC or other expansion units found", "why": "Datasheet J198-E1-06 lists only G9SE-201, G9SE-401, G9SE-221-T05 and G9SE-221-T30; no expansion units in the G9SE Series. Check whether DB products with other G9SE- codes exist.", "source": "Datasheet J198-E1-06 p.8" },
+      { "field": "comparison.models power / weight", "text": "4 W max. and approx. 180 g assumed for both G9SE-401 and G9SE-221-T□", "why": "Values printed as merged cells in the ratings table; confirm on Omron product page.", "source": "Datasheet J198-E1-06 p.9" },
+      { "field": "dimensions", "text": "Only width (17.5 / 22.5 mm) given; height/depth left out", "why": "Dimension drawing text p.12 (111.6, 109, 124, 133±0.3 ...) could not be assigned to axes with confidence.", "source": "Datasheet J198-E1-06 p.12" },
+      { "field": "discontinued status", "text": "No G9SE model marked discontinued", "why": "Datasheet ©2015-2024 shows all models current; ia.omron.com lineup/spec pages returned 403, automation.omron.com returned an empty 202.", "source": "Datasheet J198-E1-06" }
+    ],
+    "needs_manual_download": [
+      { "label": "G9SE specification page (ia.omron.com, 403)", "url": "https://www.ia.omron.com/products/family/3419/specification.html" },
+      { "label": "G9SE lineup page (ia.omron.com, 403)", "url": "https://www.ia.omron.com/products/family/3419/lineup.html" }
+    ]
+  }
+}

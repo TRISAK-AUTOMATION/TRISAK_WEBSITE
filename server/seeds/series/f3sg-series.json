@@ -1,0 +1,1196 @@
+{
+  "name": "F3SG Series",
+  "slug": "f3sg-series",
+  "tagline": "Omron Type 4 safety light curtains and safety multi-light beams, from finger to body protection, ready for IoT.",
+  "tagline_th": "Safety light curtain และ safety multi-light beam ของ Omron ระดับ Type 4 ตั้งแต่ป้องกันนิ้วถึงป้องกันลำตัว พร้อมรองรับ IoT",
+  "description": "The F3SG Series covers Omron's F3SG-SR safety light curtains and F3SG-PG safety multi-light beams, all Type 4 ESPE to IEC 61496-1 with PL e/Category 4 (EN ISO 13849-1) and SIL 3 (IEC 61508). The F3SG-SR is available as the Advanced F3SG-4SRA and the Standard F3SG-4SRB, with detection capabilities of 14 mm (finger, 160 to 2,000 mm protective height), 25 mm (hand, 160 to 2,480 mm), 45 mm (arm/leg, 240 to 1,520 mm) and 85 mm (body, 280 to 920 mm). Flexible height models (-F) are available in 40 mm increments up to 1 m for finger and hand protection. The F3SG-PG multi-light beams (F3SG-4PGA) offer 2, 3 or 4 beams for perimeter access guarding up to 20 m, long-range perimeter guarding up to 70 m and passive mirror types. Housings are aluminum alloy with IP65, IP67 and IP67G protection, and the F3SG-SR-K model (F3SG-4SRB-K, 14 or 25 mm) adds IP69K for high-pressure wash-down applications. Safety outputs are two PNP or NPN transistor outputs selectable by wiring, with functions such as interlock, EDM, pre-reset, PSDI, blanking, reduced resolution and muting/override. Up to 3 F3SG-SR segments can be cascaded (255 beams max.). With the F39-SGIT-IL3 Intelligent Tap, settings and monitoring are available from the SD Manager 3 PC software or mobile app, and sensor information can be passed to external devices via IO-Link.",
+  "description_th": "F3SG Series ประกอบด้วย safety light curtain รุ่น F3SG-SR และ safety multi-light beam รุ่น F3SG-PG ของ Omron ทุกรุ่นเป็น ESPE Type 4 ตาม IEC 61496-1 ระดับ PL e/Category 4 (EN ISO 13849-1) และ SIL 3 (IEC 61508) F3SG-SR มีแบบ Advanced (F3SG-4SRA) และแบบ Standard (F3SG-4SRB) ความสามารถในการตรวจจับ 14 mm (ป้องกันนิ้ว ความสูงป้องกัน 160 ถึง 2,000 mm), 25 mm (ป้องกันมือ 160 ถึง 2,480 mm), 45 mm (ป้องกันแขน/ขา 240 ถึง 1,520 mm) และ 85 mm (ป้องกันลำตัว 280 ถึง 920 mm) มีรุ่น Flexible height (-F) ปรับความสูงทีละ 40 mm สูงสุดถึง 1 m สำหรับการป้องกันนิ้วและมือ ส่วน F3SG-PG (F3SG-4PGA) มี 2, 3 หรือ 4 ลำแสง สำหรับ perimeter access guarding ระยะถึง 20 m, perimeter guarding ระยะไกลถึง 70 m และแบบ passive mirror ตัวเครื่องเป็นอะลูมิเนียมอัลลอย ป้องกันระดับ IP65, IP67 และ IP67G และรุ่น F3SG-SR-K (F3SG-4SRB-K ขนาด 14 หรือ 25 mm) ได้ระดับ IP69K สำหรับงานล้างด้วยน้ำแรงดันสูง เอาต์พุตความปลอดภัยเป็นทรานซิสเตอร์ 2 ช่อง เลือก PNP หรือ NPN ได้ด้วยการเดินสาย มีฟังก์ชัน interlock, EDM, pre-reset, PSDI, blanking, reduced resolution และ muting/override ต่อ F3SG-SR แบบ cascade ได้สูงสุด 3 ชุด (รวมไม่เกิน 255 ลำแสง) เมื่อใช้ร่วมกับ Intelligent Tap รุ่น F39-SGIT-IL3 สามารถตั้งค่าและตรวจสอบสถานะผ่านซอฟต์แวร์ SD Manager 3 บน PC หรือแอปมือถือ และส่งข้อมูลเซนเซอร์ไปยังอุปกรณ์ภายนอกผ่าน IO-Link",
+  "key_specs": [
+    {
+      "value": "Type 4",
+      "label_en": "ESPE type",
+      "label_th": "ประเภท ESPE",
+      "note_en": "PL e/Category 4, SIL 3",
+      "note_th": "PL e/Category 4, SIL 3"
+    },
+    {
+      "value": "14–85 mm",
+      "label_en": "Detection capability",
+      "label_th": "ความสามารถตรวจจับ",
+      "note_en": "F3SG-SR, finger to body protection",
+      "note_th": "F3SG-SR ป้องกันนิ้วถึงลำตัว"
+    },
+    {
+      "value": "70 m",
+      "label_en": "Operating range",
+      "label_th": "ระยะทำงาน",
+      "note_en": "F3SG-PG long range; F3SG-SR 20 m",
+      "note_th": "F3SG-PG ระยะไกล; F3SG-SR 20 m"
+    },
+    {
+      "value": "IP69K",
+      "label_en": "Protection",
+      "label_th": "ระดับการป้องกัน",
+      "note_en": "F3SG-SR-K; other models IP67/IP67G",
+      "note_th": "รุ่น F3SG-SR-K; รุ่นอื่น IP67/IP67G"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "shield-check",
+      "title_en": "Type 4 safety",
+      "title_th": "ความปลอดภัย Type 4",
+      "body_en": "PL e/Category 4 and SIL 3 to IEC 61508",
+      "body_th": "ระดับ PL e/Category 4 และ SIL 3 ตาม IEC 61508",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "hand-stop",
+      "title_en": "Finger to body",
+      "title_th": "ป้องกันนิ้วถึงลำตัว",
+      "body_en": "Detection capability options of 14, 25, 45 and 85 mm",
+      "body_th": "ความสามารถตรวจจับ 14, 25, 45 และ 85 mm",
+      "note_en": "F3SG-SR",
+      "note_th": "F3SG-SR",
+      "image": ""
+    },
+    {
+      "icon": "droplet",
+      "title_en": "Rugged housing",
+      "title_th": "ตัวเครื่องทนทาน",
+      "body_en": "IP65, IP67 and IP67G for harsh environments",
+      "body_th": "ป้องกันระดับ IP65, IP67 และ IP67G สำหรับสภาพแวดล้อมที่รุนแรง",
+      "note_en": "IP69K with F3SG-SR-K model",
+      "note_th": "IP69K ในรุ่น F3SG-SR-K",
+      "image": ""
+    },
+    {
+      "icon": "resize",
+      "title_en": "Flexible height",
+      "title_th": "Flexible height",
+      "body_en": "Protective heights in 40 mm steps up to 1 m",
+      "body_th": "เลือกความสูงป้องกันทีละ 40 mm สูงสุดถึง 1 m",
+      "note_en": "-F models, finger and hand protection",
+      "note_th": "รุ่น -F สำหรับป้องกันนิ้วและมือ",
+      "image": ""
+    },
+    {
+      "icon": "network",
+      "title_en": "IoT ready",
+      "title_th": "พร้อมสำหรับ IoT",
+      "body_en": "Passes sensor status to external devices via IO-Link",
+      "body_th": "ส่งข้อมูลสถานะเซนเซอร์ไปยังอุปกรณ์ภายนอกผ่าน IO-Link",
+      "note_en": "With F39-SGIT-IL3 Intelligent Tap",
+      "note_th": "ใช้ร่วมกับ Intelligent Tap รุ่น F39-SGIT-IL3",
+      "image": ""
+    },
+    {
+      "icon": "device-mobile",
+      "title_en": "SD Manager 3",
+      "title_th": "SD Manager 3",
+      "body_en": "Set up and monitor from PC or smartphone",
+      "body_th": "ตั้งค่าและตรวจสอบสถานะจาก PC หรือสมาร์ตโฟน",
+      "note_en": "Requires F39-SGIT-IL3 Intelligent Tap",
+      "note_th": "ต้องใช้ Intelligent Tap รุ่น F39-SGIT-IL3",
+      "image": ""
+    },
+    {
+      "icon": "arrows-left-right",
+      "title_en": "Perimeter guarding",
+      "title_th": "Perimeter guarding",
+      "body_en": "Multi-light beam, 2 to 4 beams, 70 m reach",
+      "body_th": "Multi-light beam 2 ถึง 4 ลำแสง ระยะสูงสุด 70 m",
+      "note_en": "F3SG-PG; 70 m with long range type",
+      "note_th": "F3SG-PG; 70 m เฉพาะแบบ long range",
+      "image": ""
+    },
+    {
+      "icon": "replace",
+      "title_en": "Easy retrofit",
+      "title_th": "เปลี่ยนรุ่นเดิมได้ง่าย",
+      "body_en": "Adapter brackets and cables for F3SJ, F3SG-RE, MS4800",
+      "body_th": "มี bracket และสายแปลงสำหรับแทน F3SJ, F3SG-RE, MS4800",
+      "note_en": "Sold separately",
+      "note_th": "ขายแยก",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Models",
+      "title_th": "รุ่น",
+      "rows": [
+        {
+          "label_en": "F3SG-4SRA",
+          "label_th": "F3SG-4SRA",
+          "value": "Safety light curtain, Advanced, 14/25/45/85 mm detection capability"
+        },
+        {
+          "label_en": "F3SG-4SRB",
+          "label_th": "F3SG-4SRB",
+          "value": "Safety light curtain, Standard, 14/25/45/85 mm detection capability"
+        },
+        {
+          "label_en": "F3SG-4SRB-K",
+          "label_th": "F3SG-4SRB-K",
+          "value": "Safety light curtain, IP69K model, 14/25 mm detection capability"
+        },
+        {
+          "label_en": "F3SG-4PGA",
+          "label_th": "F3SG-4PGA",
+          "value": "Safety multi-light beam, 2/3/4 beams, perimeter access, long range or passive mirror"
+        }
+      ]
+    },
+    {
+      "title_en": "General",
+      "title_th": "ทั่วไป",
+      "rows": [
+        {
+          "label_en": "Power supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง",
+          "value": "SELV/PELV 24 VDC ±20% (ripple p-p 10% max.)"
+        },
+        {
+          "label_en": "Safety outputs (OSSD)",
+          "label_th": "เอาต์พุตความปลอดภัย (OSSD)",
+          "value": "Two PNP or NPN transistor outputs, 300 mA max."
+        },
+        {
+          "label_en": "Operating range",
+          "label_th": "ระยะทำงาน",
+          "value": "F3SG-SR 0.3–20 m, F3SG-PG up to 70 m (depending on model)"
+        },
+        {
+          "label_en": "Ambient operating temperature",
+          "label_th": "อุณหภูมิใช้งาน",
+          "value": "−30–55°C (non-icing)"
+        }
+      ]
+    },
+    {
+      "title_en": "Safety",
+      "title_th": "ความปลอดภัย",
+      "rows": [
+        {
+          "label_en": "Type of ESPE",
+          "label_th": "ประเภท ESPE",
+          "value": "Type 4 (IEC 61496-1)"
+        },
+        {
+          "label_en": "PL / Safety category",
+          "label_th": "PL / Safety category",
+          "value": "PL e/Category 4 (EN ISO 13849-1:2015)"
+        },
+        {
+          "label_en": "SIL",
+          "label_th": "SIL",
+          "value": "SIL 3 (IEC 61508)"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Point-of-operation guarding (finger and hand protection)\nAccess and area guarding (arm/leg and body protection)\nPerimeter access guarding with multi-light beams\nHigh-pressure wash-down applications (IP69K model)",
+  "applications_th": "ป้องกันจุดทำงานของเครื่องจักร (ป้องกันนิ้วและมือ)\nป้องกันการเข้าพื้นที่อันตราย (ป้องกันแขน/ขาและลำตัว)\nป้องกันการเข้าพื้นที่รอบเครื่องจักรด้วย multi-light beam\nงานที่ล้างด้วยน้ำแรงดันสูง (รุ่น IP69K)",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Point-of-operation guarding (finger and hand protection)",
+      "title_th": "ป้องกันจุดทำงานของเครื่องจักร (ป้องกันนิ้วและมือ)"
+    },
+    {
+      "image": "",
+      "title_en": "Access and area guarding (arm/leg and body protection)",
+      "title_th": "ป้องกันการเข้าพื้นที่อันตราย (ป้องกันแขน/ขาและลำตัว)"
+    },
+    {
+      "image": "",
+      "title_en": "Perimeter access guarding with multi-light beams",
+      "title_th": "ป้องกันการเข้าพื้นที่รอบเครื่องจักรด้วย multi-light beam"
+    },
+    {
+      "image": "",
+      "title_en": "High-pressure wash-down applications (IP69K model)",
+      "title_th": "งานที่ล้างด้วยน้ำแรงดันสูง (รุ่น IP69K)"
+    }
+  ],
+  "catalog_url": "https://assets.omron.com/m/14f3c5635b2c7832/original/F3SG-SR-PG-Series-Datasheet.pdf",
+  "model_prefixes": "F3SG-",
+  "sources": [
+    {
+      "label": "F3SG-SR/PG Safety Light Curtain/Safety Multi-Light Beam datasheet (Cat. No. F1055I-E3-07A), p.1-108",
+      "url": "https://assets.omron.com/m/14f3c5635b2c7832/original/F3SG-SR-PG-Series-Datasheet.pdf"
+    },
+    {
+      "label": "F3SG-RA/RE Safety Light Curtains discontinuation notice (July 8, 2026)",
+      "url": "https://files.omron.eu/downloads/latest/discontinuation_notice/en/20260708_f3sg-ra_re_safety_light_curtains_discontinuation_notice_en.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Light source",
+        "label_th": "แหล่งกำเนิดแสง",
+        "value": "Infrared LEDs, 870 nm"
+      },
+      {
+        "label_en": "Effective aperture angle (EAA)",
+        "label_th": "มุมรับแสงใช้งาน (EAA)",
+        "value": "±2.5° max. at operating range of 3 m or greater (IEC 61496-2)"
+      },
+      {
+        "label_en": "Startup waiting time",
+        "label_th": "เวลารอเริ่มทำงาน",
+        "value": "3 s max."
+      },
+      {
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "SELV/PELV 24 VDC ±20% (ripple p-p 10% max.)"
+      },
+      {
+        "label_en": "Safety outputs (OSSD)",
+        "label_th": "เอาต์พุตความปลอดภัย (OSSD)",
+        "value": "Two PNP or NPN transistor outputs (selectable by power supply wiring), load current 300 mA max., residual voltage 2 V max., capacitive load 1 µF max., inductive load 2.2 H max."
+      },
+      {
+        "label_en": "Auxiliary output",
+        "label_th": "เอาต์พุตเสริม",
+        "value": "One PNP or NPN transistor output, load current 100 mA max., residual voltage 2 V max."
+      },
+      {
+        "label_en": "Output operation mode",
+        "label_th": "โหมดการทำงานของเอาต์พุต",
+        "value": "Safety output: Light-ON; auxiliary output: inverted safety output signal (default, configurable by SD Manager 3)"
+      },
+      {
+        "label_en": "Protective circuit",
+        "label_th": "วงจรป้องกัน",
+        "value": "Output short-circuit protection"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "20 MΩ min. (500 VDC megger)"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันฉนวน",
+        "value": "1,000 VAC, 50/60 Hz, 1 min"
+      },
+      {
+        "label_en": "Test function",
+        "label_th": "ฟังก์ชันทดสอบ",
+        "value": "Self-test (at power-on and during operation)"
+      },
+      {
+        "label_en": "Response time adjustment",
+        "label_th": "การปรับเวลาตอบสนอง",
+        "value": "Normal, ×2, ×4 and ×8 slow modes (selectable by SD Manager 3)"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating −30–55°C (non-icing), storage −30–70°C"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "Operating 35–85% (non-condensing), storage 35–95%"
+      },
+      {
+        "label_en": "Ambient illuminance",
+        "label_th": "ความสว่างแวดล้อม",
+        "value": "Incandescent lamp 3,000 lx max., sunlight 10,000 lx max. on receiver surface"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "10–55 Hz, multiple amplitude 0.7 mm, 20 sweeps for all 3 axes (IEC 61496-1)"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "100 m/s², 1,000 shocks for all 3 axes (IEC 61496-1)"
+      },
+      {
+        "label_en": "Pollution degree",
+        "label_th": "ระดับมลภาวะ",
+        "value": "3 (IEC 60664-1)"
+      },
+      {
+        "label_en": "Overvoltage category",
+        "label_th": "Overvoltage category",
+        "value": "II (IEC 60664-1)"
+      },
+      {
+        "label_en": "Type of ESPE",
+        "label_th": "ประเภท ESPE",
+        "value": "Type 4 (IEC 61496-1)"
+      },
+      {
+        "label_en": "PL / Safety category",
+        "label_th": "PL / Safety category",
+        "value": "PL e/Category 4 (EN ISO 13849-1:2015)"
+      },
+      {
+        "label_en": "PFHd",
+        "label_th": "PFHd",
+        "value": "1.1×10⁻⁸ max. (IEC 61508)"
+      },
+      {
+        "label_en": "Proof test interval",
+        "label_th": "ช่วงเวลา proof test",
+        "value": "Every 20 years (IEC 61508)"
+      },
+      {
+        "label_en": "SFF / HFT",
+        "label_th": "SFF / HFT",
+        "value": "SFF 99%, HFT 1, Type B (IEC 61508)"
+      },
+      {
+        "label_en": "SIL",
+        "label_th": "SIL",
+        "value": "SIL 3 (IEC 61508)"
+      },
+      {
+        "label_en": "Root cable extension",
+        "label_th": "ความยาวสายเพิ่มสูงสุด",
+        "value": "100 m max. between power supply and sensor"
+      }
+    ],
+    "columns": [
+      {
+        "key": "type",
+        "label_en": "Type",
+        "label_th": "ประเภท",
+        "unit": "",
+        "tab": "Detection",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "resolution",
+        "label_en": "Detection capability",
+        "label_th": "ความสามารถตรวจจับ",
+        "unit": "mm",
+        "tab": "Detection",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "beam_gap",
+        "label_en": "Beam gap",
+        "label_th": "ระยะห่างลำแสง",
+        "unit": "mm",
+        "tab": "Detection",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "beams",
+        "label_en": "Number of beams",
+        "label_th": "จำนวนลำแสง",
+        "unit": "",
+        "tab": "Detection",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "height",
+        "label_en": "Protective height / length",
+        "label_th": "ความสูงป้องกัน / ความยาว",
+        "unit": "mm",
+        "tab": "Detection",
+        "short_label_en": "Height / length (mm)",
+        "short_label_th": "ความสูง / ความยาว (mm)",
+        "align": "right"
+      },
+      {
+        "key": "range_long",
+        "label_en": "Operating range, Long",
+        "label_th": "ระยะทำงาน Long",
+        "unit": "m",
+        "tab": "Detection",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "range_short",
+        "label_en": "Operating range, Short",
+        "label_th": "ระยะทำงาน Short",
+        "unit": "m",
+        "tab": "Detection",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "response",
+        "label_en": "Response time ON to OFF",
+        "label_th": "เวลาตอบสนอง ON→OFF",
+        "unit": "ms",
+        "tab": "General",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "protection",
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "unit": "",
+        "tab": "General",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "housing",
+        "label_en": "Housing material",
+        "label_th": "วัสดุตัวเครื่อง",
+        "unit": "",
+        "tab": "General",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "cascade",
+        "label_en": "Cascade connection",
+        "label_th": "การต่อแบบ cascade",
+        "unit": "",
+        "tab": "General",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "interference",
+        "label_en": "Mutual interference prevention",
+        "label_th": "ป้องกันการรบกวนกันเอง",
+        "unit": "",
+        "tab": "General",
+        "short_label_en": "Interference prevention",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "connection",
+        "label_en": "Connection",
+        "label_th": "การต่อสาย",
+        "unit": "",
+        "tab": "General",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "F3SG-4SRA□□□□-14",
+        "base_model": "F3SG-4SRA",
+        "specs": {
+          "type": "Advanced, finger protection",
+          "resolution": "14",
+          "beam_gap": "10",
+          "beams": "15–199",
+          "height": "160–2,000",
+          "range_long": "0.3–10",
+          "range_short": "0.3–3",
+          "response": "8–18",
+          "protection": "IP65 / IP67 / IP67G",
+          "housing": "Aluminum alloy",
+          "cascade": "Up to 3 segments",
+          "interference": "Scan code: 2 sets; wired sync: 3 sets",
+          "connection": "Dedicated connector, cable sold separately"
+        }
+      },
+      {
+        "model_code": "F3SG-4SRA□□□□-25",
+        "base_model": "F3SG-4SRA",
+        "specs": {
+          "type": "Advanced, hand protection",
+          "resolution": "25",
+          "beam_gap": "20",
+          "beams": "8–124",
+          "height": "160–2,480",
+          "range_long": "0.3–20",
+          "range_short": "0.3–7",
+          "response": "8–13",
+          "protection": "IP65 / IP67 / IP67G",
+          "housing": "Aluminum alloy",
+          "cascade": "Up to 3 segments",
+          "interference": "Scan code: 2 sets; wired sync: 3 sets",
+          "connection": "Dedicated connector, cable sold separately"
+        }
+      },
+      {
+        "model_code": "F3SG-4SRA□□□□-45",
+        "base_model": "F3SG-4SRA",
+        "specs": {
+          "type": "Advanced, arm/leg protection",
+          "resolution": "45",
+          "beam_gap": "40",
+          "beams": "6–38",
+          "height": "240–1,520",
+          "range_long": "0.3–20",
+          "range_short": "0.3–7",
+          "response": "8",
+          "protection": "IP65 / IP67 / IP67G",
+          "housing": "Aluminum alloy",
+          "cascade": "Up to 3 segments",
+          "interference": "Scan code: 2 sets; wired sync: 3 sets",
+          "connection": "Dedicated connector, cable sold separately"
+        }
+      },
+      {
+        "model_code": "F3SG-4SRA□□□□-85",
+        "base_model": "F3SG-4SRA",
+        "specs": {
+          "type": "Advanced, body protection",
+          "resolution": "85",
+          "beam_gap": "80",
+          "beams": "4–12",
+          "height": "280–920",
+          "range_long": "0.3–20",
+          "range_short": "0.3–7",
+          "response": "8",
+          "protection": "IP65 / IP67 / IP67G",
+          "housing": "Aluminum alloy",
+          "cascade": "Up to 3 segments",
+          "interference": "Scan code: 2 sets; wired sync: 3 sets",
+          "connection": "Dedicated connector, cable sold separately"
+        }
+      },
+      {
+        "model_code": "F3SG-4SRB□□□□-14",
+        "base_model": "F3SG-4SRB",
+        "specs": {
+          "type": "Standard, finger protection",
+          "resolution": "14",
+          "beam_gap": "10",
+          "beams": "15–199",
+          "height": "160–2,000",
+          "range_long": "0.3–10",
+          "range_short": "0.3–3",
+          "response": "8–18",
+          "protection": "IP65 / IP67 / IP67G",
+          "housing": "Aluminum alloy",
+          "cascade": "Up to 3 segments",
+          "interference": "Scan code: 2 sets; wired sync: 3 sets",
+          "connection": "Dedicated connector, cable sold separately"
+        }
+      },
+      {
+        "model_code": "F3SG-4SRB□□□□-25",
+        "base_model": "F3SG-4SRB",
+        "specs": {
+          "type": "Standard, hand protection",
+          "resolution": "25",
+          "beam_gap": "20",
+          "beams": "8–124",
+          "height": "160–2,480",
+          "range_long": "0.3–20",
+          "range_short": "0.3–7",
+          "response": "8–13",
+          "protection": "IP65 / IP67 / IP67G",
+          "housing": "Aluminum alloy",
+          "cascade": "Up to 3 segments",
+          "interference": "Scan code: 2 sets; wired sync: 3 sets",
+          "connection": "Dedicated connector, cable sold separately"
+        }
+      },
+      {
+        "model_code": "F3SG-4SRB□□□□-45",
+        "base_model": "F3SG-4SRB",
+        "specs": {
+          "type": "Standard, arm/leg protection",
+          "resolution": "45",
+          "beam_gap": "40",
+          "beams": "6–38",
+          "height": "240–1,520",
+          "range_long": "0.3–20",
+          "range_short": "0.3–7",
+          "response": "8",
+          "protection": "IP65 / IP67 / IP67G",
+          "housing": "Aluminum alloy",
+          "cascade": "Up to 3 segments",
+          "interference": "Scan code: 2 sets; wired sync: 3 sets",
+          "connection": "Dedicated connector, cable sold separately"
+        }
+      },
+      {
+        "model_code": "F3SG-4SRB□□□□-85",
+        "base_model": "F3SG-4SRB",
+        "specs": {
+          "type": "Standard, body protection",
+          "resolution": "85",
+          "beam_gap": "80",
+          "beams": "4–12",
+          "height": "280–920",
+          "range_long": "0.3–20",
+          "range_short": "0.3–7",
+          "response": "8",
+          "protection": "IP65 / IP67 / IP67G",
+          "housing": "Aluminum alloy",
+          "cascade": "Up to 3 segments",
+          "interference": "Scan code: 2 sets; wired sync: 3 sets",
+          "connection": "Dedicated connector, cable sold separately"
+        }
+      },
+      {
+        "model_code": "F3SG-4SRB□□□□-14-K",
+        "base_model": "F3SG-4SRB-K",
+        "specs": {
+          "type": "Standard, finger protection",
+          "resolution": "14",
+          "beam_gap": "10",
+          "beams": "31–179",
+          "height": "320–1,800",
+          "range_long": "0.3–8",
+          "range_short": "0.3–2.4",
+          "response": "8–18",
+          "protection": "IP65 / IP67 / IP69K",
+          "housing": "Acrylic resin pipe with SUS316L cap",
+          "cascade": "Not available",
+          "interference": "Scan code fixed to Code A; wired sync: 3 sets",
+          "connection": "Integrated open-ended cable, 15 m"
+        }
+      },
+      {
+        "model_code": "F3SG-4SRB□□□□-25-K",
+        "base_model": "F3SG-4SRB-K",
+        "specs": {
+          "type": "Standard, hand protection",
+          "resolution": "25",
+          "beam_gap": "20",
+          "beams": "16–92",
+          "height": "320–1,840",
+          "range_long": "0.3–16",
+          "range_short": "0.3–5.6",
+          "response": "8–13",
+          "protection": "IP65 / IP67 / IP69K",
+          "housing": "Acrylic resin pipe with SUS316L cap",
+          "cascade": "Not available",
+          "interference": "Scan code fixed to Code A; wired sync: 3 sets",
+          "connection": "Integrated open-ended cable, 15 m"
+        }
+      },
+      {
+        "model_code": "F3SG-4PGA0670-2A",
+        "base_model": "F3SG-4PGA-A",
+        "specs": {
+          "type": "Perimeter access guarding",
+          "resolution": "30",
+          "beam_gap": "500",
+          "beams": "2",
+          "height": "670",
+          "range_long": "0.5–20",
+          "range_short": "–",
+          "response": "8",
+          "protection": "IP65 / IP67",
+          "housing": "Aluminum alloy",
+          "cascade": "Not available",
+          "interference": "Scan code: 2 sets; wired sync: 3 sets",
+          "connection": "Dedicated connector, cable sold separately"
+        }
+      },
+      {
+        "model_code": "F3SG-4PGA0970-3A",
+        "base_model": "F3SG-4PGA-A",
+        "specs": {
+          "type": "Perimeter access guarding",
+          "resolution": "30",
+          "beam_gap": "400",
+          "beams": "3",
+          "height": "970",
+          "range_long": "0.5–20",
+          "range_short": "–",
+          "response": "8",
+          "protection": "IP65 / IP67",
+          "housing": "Aluminum alloy",
+          "cascade": "Not available",
+          "interference": "Scan code: 2 sets; wired sync: 3 sets",
+          "connection": "Dedicated connector, cable sold separately"
+        }
+      },
+      {
+        "model_code": "F3SG-4PGA1070-4A",
+        "base_model": "F3SG-4PGA-A",
+        "specs": {
+          "type": "Perimeter access guarding",
+          "resolution": "30",
+          "beam_gap": "300",
+          "beams": "4",
+          "height": "1,070",
+          "range_long": "0.5–20",
+          "range_short": "–",
+          "response": "8",
+          "protection": "IP65 / IP67",
+          "housing": "Aluminum alloy",
+          "cascade": "Not available",
+          "interference": "Scan code: 2 sets; wired sync: 3 sets",
+          "connection": "Dedicated connector, cable sold separately"
+        }
+      },
+      {
+        "model_code": "F3SG-4PGA1370-4A",
+        "base_model": "F3SG-4PGA-A",
+        "specs": {
+          "type": "Perimeter access guarding",
+          "resolution": "30",
+          "beam_gap": "400",
+          "beams": "4",
+          "height": "1,370",
+          "range_long": "0.5–20",
+          "range_short": "–",
+          "response": "8",
+          "protection": "IP65 / IP67",
+          "housing": "Aluminum alloy",
+          "cascade": "Not available",
+          "interference": "Scan code: 2 sets; wired sync: 3 sets",
+          "connection": "Dedicated connector, cable sold separately"
+        }
+      },
+      {
+        "model_code": "F3SG-4PGA0670-2L",
+        "base_model": "F3SG-4PGA-L",
+        "specs": {
+          "type": "Perimeter guarding long range",
+          "resolution": "30",
+          "beam_gap": "500",
+          "beams": "2",
+          "height": "670",
+          "range_long": "20–70",
+          "range_short": "0.5–20",
+          "response": "8",
+          "protection": "IP65 / IP67",
+          "housing": "Aluminum alloy",
+          "cascade": "Not available",
+          "interference": "Scan code: 2 sets; wired sync: 3 sets",
+          "connection": "Dedicated connector, cable sold separately"
+        }
+      },
+      {
+        "model_code": "F3SG-4PGA0970-3L",
+        "base_model": "F3SG-4PGA-L",
+        "specs": {
+          "type": "Perimeter guarding long range",
+          "resolution": "30",
+          "beam_gap": "400",
+          "beams": "3",
+          "height": "970",
+          "range_long": "20–70",
+          "range_short": "0.5–20",
+          "response": "8",
+          "protection": "IP65 / IP67",
+          "housing": "Aluminum alloy",
+          "cascade": "Not available",
+          "interference": "Scan code: 2 sets; wired sync: 3 sets",
+          "connection": "Dedicated connector, cable sold separately"
+        }
+      },
+      {
+        "model_code": "F3SG-4PGA1070-4L",
+        "base_model": "F3SG-4PGA-L",
+        "specs": {
+          "type": "Perimeter guarding long range",
+          "resolution": "30",
+          "beam_gap": "300",
+          "beams": "4",
+          "height": "1,070",
+          "range_long": "20–70",
+          "range_short": "0.5–20",
+          "response": "8",
+          "protection": "IP65 / IP67",
+          "housing": "Aluminum alloy",
+          "cascade": "Not available",
+          "interference": "Scan code: 2 sets; wired sync: 3 sets",
+          "connection": "Dedicated connector, cable sold separately"
+        }
+      },
+      {
+        "model_code": "F3SG-4PGA1370-4L",
+        "base_model": "F3SG-4PGA-L",
+        "specs": {
+          "type": "Perimeter guarding long range",
+          "resolution": "30",
+          "beam_gap": "400",
+          "beams": "4",
+          "height": "1,370",
+          "range_long": "20–70",
+          "range_short": "0.5–20",
+          "response": "8",
+          "protection": "IP65 / IP67",
+          "housing": "Aluminum alloy",
+          "cascade": "Not available",
+          "interference": "Scan code: 2 sets; wired sync: 3 sets",
+          "connection": "Dedicated connector, cable sold separately"
+        }
+      },
+      {
+        "model_code": "F3SG-4PGA0670-2C",
+        "base_model": "F3SG-4PGA-C",
+        "specs": {
+          "type": "Perimeter guarding passive mirror",
+          "resolution": "30",
+          "beam_gap": "500",
+          "beams": "2",
+          "height": "670",
+          "range_long": "0.5–5",
+          "range_short": "–",
+          "response": "8",
+          "protection": "IP65 / IP67",
+          "housing": "Aluminum alloy",
+          "cascade": "Not available",
+          "interference": "Scan code: 2 sets; wired sync: 3 sets",
+          "connection": "Dedicated connector, cable sold separately"
+        }
+      },
+      {
+        "model_code": "F3SG-4PGA1070-4C",
+        "base_model": "F3SG-4PGA-C",
+        "specs": {
+          "type": "Perimeter guarding passive mirror",
+          "resolution": "30",
+          "beam_gap": "300",
+          "beams": "4",
+          "height": "1,070",
+          "range_long": "0.5–5",
+          "range_short": "–",
+          "response": "8",
+          "protection": "IP65 / IP67",
+          "housing": "Aluminum alloy",
+          "cascade": "Not available",
+          "interference": "Scan code: 2 sets; wired sync: 3 sets",
+          "connection": "Dedicated connector, cable sold separately"
+        }
+      },
+      {
+        "model_code": "F3SG-4PGA1370-4C",
+        "base_model": "F3SG-4PGA-C",
+        "specs": {
+          "type": "Perimeter guarding passive mirror",
+          "resolution": "30",
+          "beam_gap": "400",
+          "beams": "4",
+          "height": "1,370",
+          "range_long": "0.5–5",
+          "range_short": "–",
+          "response": "8",
+          "protection": "IP65 / IP67",
+          "housing": "Aluminum alloy",
+          "cascade": "Not available",
+          "interference": "Scan code: 2 sets; wired sync: 3 sets",
+          "connection": "Dedicated connector, cable sold separately"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "F39-LSGF",
+        "category_en": "Bracket",
+        "category_th": "Bracket",
+        "description_en": "Standard bracket (intermediate), side or back mounting, no beam alignment after mounting, 2 per set",
+        "description_th": "Bracket มาตรฐาน (ตัวกลาง) ติดด้านข้างหรือด้านหลัง ปรับแนวลำแสงหลังติดตั้งไม่ได้ 2 ชิ้นต่อชุด"
+      },
+      {
+        "model_code": "F39-LSGA",
+        "category_en": "Bracket",
+        "category_th": "Bracket",
+        "description_en": "Adjustable side-mount bracket (intermediate), ±15° adjustment, 2 per set",
+        "description_th": "Bracket ติดด้านข้างแบบปรับมุมได้ (ตัวกลาง) ปรับได้ ±15° 2 ชิ้นต่อชุด"
+      },
+      {
+        "model_code": "F39-LSGTB-SJ",
+        "category_en": "Bracket",
+        "category_th": "Bracket",
+        "description_en": "Adjustable top/bottom bracket, ±22.5°, adapter for replacing F3SJ or F3SN",
+        "description_th": "Bracket บน/ล่างแบบปรับมุมได้ ±22.5° สำหรับแทน F3SJ หรือ F3SN"
+      },
+      {
+        "model_code": "F39-LSGTB-RE",
+        "category_en": "Bracket",
+        "category_th": "Bracket",
+        "description_en": "Adjustable top/bottom bracket, ±22.5°, adapter for replacing F3SG-RA/RE",
+        "description_th": "Bracket บน/ล่างแบบปรับมุมได้ ±22.5° สำหรับแทน F3SG-RA/RE"
+      },
+      {
+        "model_code": "F39-LSGTB-MS",
+        "category_en": "Bracket",
+        "category_th": "Bracket",
+        "description_en": "Adjustable top/bottom bracket, ±22.5°, adapter for replacing MS4800 or F3SR",
+        "description_th": "Bracket บน/ล่างแบบปรับมุมได้ ±22.5° สำหรับแทน MS4800 หรือ F3SR"
+      },
+      {
+        "model_code": "F39-LSGTB-K",
+        "category_en": "Bracket",
+        "category_th": "Bracket",
+        "description_en": "Top/bottom bracket for F3SG-SR-K IP69K model, 360° mounting, 2 per set",
+        "description_th": "Bracket บน/ล่างสำหรับรุ่น IP69K F3SG-SR-K ติดตั้งได้รอบทิศ 360° 2 ชิ้นต่อชุด"
+      },
+      {
+        "model_code": "F39-JG□C-L",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Root-straight cable for emitter, open-ended 5 wires, 3/7/10 m",
+        "description_th": "สาย root-straight สำหรับตัวส่ง ปลายเปลือย 5 เส้น ยาว 3/7/10 m"
+      },
+      {
+        "model_code": "F39-JG□C-D",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Root-straight cable for receiver or F3SG-PG emitter/receiver/passive mirror, open-ended 8 wires, 3/7/10 m",
+        "description_th": "สาย root-straight สำหรับตัวรับ หรือตัวส่ง/รับ/passive mirror ของ F3SG-PG ปลายเปลือย 8 เส้น ยาว 3/7/10 m"
+      },
+      {
+        "model_code": "F39-JGR3K-L/-D",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Root-plug cable for extended, M12 connector, emitter (-L) / receiver (-D)",
+        "description_th": "สาย root-plug สำหรับต่อเพิ่ม หัว M12 ตัวส่ง (-L) / ตัวรับ (-D)"
+      },
+      {
+        "model_code": "F39-JG□A-L/-D",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Extended socket-straight cable, M12 socket to open end, 3/10 m",
+        "description_th": "สายต่อเพิ่มแบบ socket-straight หัว M12 ถึงปลายเปลือย ยาว 3/10 m"
+      },
+      {
+        "model_code": "F39-JG□B-L/-D",
+        "category_en": "Cable",
+        "category_th": "สายเคเบิล",
+        "description_en": "Extended plug-socket cable, M12 on both ends, 0.5–20 m",
+        "description_th": "สายต่อเพิ่มแบบ plug-socket หัว M12 ทั้งสองด้าน ยาว 0.5–20 m"
+      },
+      {
+        "model_code": "F39-JGR12L",
+        "category_en": "Cascading cable",
+        "category_th": "สาย cascade",
+        "description_en": "Side-by-side cascading cable, 12 cm, one each for emitter and receiver",
+        "description_th": "สาย cascade แบบติดข้างกัน ยาว 12 cm ชุดละ 2 เส้นสำหรับตัวส่งและตัวรับ"
+      },
+      {
+        "model_code": "F39-JGR3W",
+        "category_en": "Cascading cable",
+        "category_th": "สาย cascade",
+        "description_en": "Cascading cable for extended, 0.3 m, used with F39-JGR3K",
+        "description_th": "สาย cascade สำหรับต่อเพิ่ม ยาว 0.3 m ใช้ร่วมกับ F39-JGR3K"
+      },
+      {
+        "model_code": "F39-JGR3K-SJ",
+        "category_en": "Conversion cable",
+        "category_th": "สายแปลง",
+        "description_en": "Converts wiring of existing F3SJ-B/A, F3SR-B or F3SN, 0.3 m",
+        "description_th": "แปลงการเดินสายจาก F3SJ-B/A, F3SR-B หรือ F3SN เดิม ยาว 0.3 m"
+      },
+      {
+        "model_code": "F39-JGR3K-RE",
+        "category_en": "Conversion cable",
+        "category_th": "สายแปลง",
+        "description_en": "Converts wiring of existing F3SG-RE, 0.3 m",
+        "description_th": "แปลงการเดินสายจาก F3SG-RE เดิม ยาว 0.3 m"
+      },
+      {
+        "model_code": "F39-JGR3K-MS",
+        "category_en": "Conversion cable",
+        "category_th": "สายแปลง",
+        "description_en": "Converts wiring of existing MS4800, 0.3 m",
+        "description_th": "แปลงการเดินสายจาก MS4800 เดิม ยาว 0.3 m"
+      },
+      {
+        "model_code": "F39-SGIT-IL3",
+        "category_en": "Intelligent Tap",
+        "category_th": "Intelligent Tap",
+        "description_en": "Connects F3SG-SR/PG to SD Manager 3 and to external devices via IO-Link",
+        "description_th": "เชื่อม F3SG-SR/PG กับ SD Manager 3 และอุปกรณ์ภายนอกผ่าน IO-Link"
+      },
+      {
+        "model_code": "F39-SGBT",
+        "category_en": "Communication unit",
+        "category_th": "หน่วยสื่อสาร",
+        "description_en": "Bluetooth communication unit mounted on the Intelligent Tap",
+        "description_th": "หน่วยสื่อสาร Bluetooth ติดบน Intelligent Tap"
+      },
+      {
+        "model_code": "F39-LITF1",
+        "category_en": "Bracket",
+        "category_th": "Bracket",
+        "description_en": "Intelligent Tap bracket for DIN track in panel",
+        "description_th": "Bracket สำหรับติด Intelligent Tap บน DIN track ในตู้"
+      },
+      {
+        "model_code": "F39-GCNY2",
+        "category_en": "Connector",
+        "category_th": "ขั้วต่อ",
+        "description_en": "Y-joint plug/socket connector, 0.5 m",
+        "description_th": "ขั้วต่อ Y-joint plug/socket ยาว 0.5 m"
+      },
+      {
+        "model_code": "F39-GCNY3",
+        "category_en": "Connector",
+        "category_th": "ขั้วต่อ",
+        "description_en": "Reset switch connector, 0.5 m",
+        "description_th": "ขั้วต่อสำหรับสวิตช์ reset ยาว 0.5 m"
+      },
+      {
+        "model_code": "F39-GCN5",
+        "category_en": "Muting",
+        "category_th": "Muting",
+        "description_en": "Muting sensor connection box, PNP/NPN selection, 0.5 m",
+        "description_th": "กล่องต่อเซนเซอร์ muting เลือก PNP/NPN ได้ ยาว 0.5 m"
+      },
+      {
+        "model_code": "F39-LMAF1",
+        "category_en": "Muting",
+        "category_th": "Muting",
+        "description_en": "Muting sensor arm mounter bracket for F3SG-SR/PG, 280 mm length min.",
+        "description_th": "Bracket ติดแขนเซนเซอร์ muting สำหรับ F3SG-SR/PG ความยาวตัวเครื่อง 280 mm ขึ้นไป"
+      },
+      {
+        "model_code": "F39-FMA□□□T/R",
+        "category_en": "Muting",
+        "category_th": "Muting",
+        "description_en": "Muting sensor arm mounter, 150 or 400 mm, through-beam (T) or retroreflective (R)",
+        "description_th": "แขนติดเซนเซอร์ muting ยาว 150 หรือ 400 mm แบบ through-beam (T) หรือ retroreflective (R)"
+      },
+      {
+        "model_code": "F39-ST□□□□",
+        "category_en": "Floor mount column",
+        "category_th": "เสาตั้งพื้น",
+        "description_en": "Floor mount column, 990–2,270 mm",
+        "description_th": "เสาตั้งพื้น ความสูง 990–2,270 mm"
+      },
+      {
+        "model_code": "F39-SML□□□□",
+        "category_en": "Mirror column",
+        "category_th": "เสากระจก",
+        "description_en": "Mirror column, 990–1,950 mm",
+        "description_th": "เสากระจก ความสูง 990–1,950 mm"
+      }
+    ]
+  },
+  "_report": {
+    "status": "success",
+    "comparison_sources": [
+      {
+        "label": "F3SG-SR/PG datasheet (Cat. No. F1055I-E3-07A), p.3-4 (model legend), p.5-7 (ordering), p.8-20 (accessories), p.21-26 (ratings and specifications), p.71-76 (F3SG-SR-K), p.107 (standards)",
+        "url": "https://assets.omron.com/m/14f3c5635b2c7832/original/F3SG-SR-PG-Series-Datasheet.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description",
+        "text": "Whole text",
+        "why": "Summarized from datasheet F1055I-E3-07A p.1-7, 21-26, 71-75."
+      },
+      {
+        "field": "highlights",
+        "text": "All titles and bodies",
+        "why": "Condensed from feature bullets p.1, key features table p.1, SR-K p.71 and accessories p.8-20 (retrofit brackets/cables)."
+      },
+      {
+        "field": "applications / application_items",
+        "text": "Whole list",
+        "why": "Datasheet has no applications page; derived from protection classes (finger/hand/arm-leg/body), F3SG-PG perimeter guarding and SR-K 'high-pressure wash-down applications' (p.71)."
+      },
+      {
+        "field": "comparison.models",
+        "text": "F3SG-SR rows grouped by function × detection capability (F3SG-4SRA□□□□-14 etc.)",
+        "why": "Catalog lists ~190 SR/SR-K length variants (p.5-7, 72); rows grouped per SPECS rule 12 with ranges of beams/protective height taken from ordering tables and spec table p.21. Individual lengths and -F flexible height models are not listed separately; per-length response time, current consumption and weight (p.30-37, 76) not included."
+      },
+      {
+        "field": "comparison.models range_long / range_short / response (45 and 85 mm)",
+        "text": "0.3–20 m / 0.3–7 m / 8 ms",
+        "why": "Spec table p.21 prints one value spanning the 25/45/85 mm columns for operating range and one value spanning 45/85 mm for response time; assignment by column span."
+      },
+      {
+        "field": "comparison.models resolution (F3SG-PG)",
+        "text": "30",
+        "why": "p.22: 30-mm dia. is the minimum object detectable on any beam; definition differs from F3SG-SR detection capability."
+      },
+      {
+        "field": "comparison.models base_model",
+        "text": "F3SG-4SRB-K, F3SG-4PGA-A/-L/-C",
+        "why": "Grouping keys chosen by me from model legend p.4 and p.71, not Omron model codes."
+      },
+      {
+        "field": "comparison.common Auxiliary output",
+        "text": "One PNP or NPN transistor output",
+        "why": "Text extraction reads 'Two PNP or NPN transistor 1 outputs'; interpreted as one transistor output with PNP/NPN choice."
+      },
+      {
+        "field": "key_specs / spec_groups",
+        "text": "Summary values",
+        "why": "Condensed from spec tables p.21-26 and 73-75."
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models range_long / range_short",
+        "text": "45/85 mm SR uses 0.3–20 m / 0.3–7 m",
+        "why": "Value spans several columns in the spec table; confirm against PDF table.",
+        "source": "Datasheet F1055I-E3-07A p.21"
+      },
+      {
+        "field": "comparison.common Root cable extension",
+        "text": "100 m max.",
+        "why": "Applies to rated supply 24 VDC to +20% when Intelligent Tap is connected; F3SG-SR-K cable is integrated 15 m.",
+        "source": "Datasheet F1055I-E3-07A p.25, 75"
+      },
+      {
+        "field": "comparison.models protection (F3SG-PG)",
+        "text": "IP65, IP67",
+        "why": "PG spec table p.26 lists IP65 and IP67 only, while cover page p.1 mentions IP67G for the family; root cable for PG is IP67G when mated.",
+        "source": "Datasheet F1055I-E3-07A p.1, p.26"
+      },
+      {
+        "field": "key features table (Advanced vs Standard)",
+        "text": "Feature differences between F3SG-4SRA and F3SG-4SRB not put in comparison",
+        "why": "Feature availability table p.1 is scrambled in text extraction (column order unclear, e.g. Area Beam Indicator, warning zone); not used.",
+        "source": "Datasheet F1055I-E3-07A p.1"
+      },
+      {
+        "field": "discontinued status F3SG-RA / F3SG-RE",
+        "text": "F3SG-RA-14/-30, F3SG-RE14/RE30 discontinued",
+        "why": "Final order entry December 18, 2026, last shipping January 19, 2027; recommended replacements F3SG-SR-14 / F3SG-SR-25 (SRA/SRB). These F3SG-R models share prefix F3SG- and are not in the comparison.",
+        "source": "https://files.omron.eu/downloads/latest/discontinuation_notice/en/20260708_f3sg-ra_re_safety_light_curtains_discontinuation_notice_en.pdf"
+      },
+      {
+        "field": "catalog version",
+        "text": "Cat. No. F1055I-E3-07A (© 2021, Omron Americas)",
+        "why": "Newer F117-E1 / F118-E1 catalogs on fa.omron.co.jp returned 403; values may have been updated there.",
+        "source": "https://assets.omron.com/m/14f3c5635b2c7832/original/F3SG-SR-PG-Series-Datasheet.pdf"
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "label": "F3SG-SR/PG catalog F117-E1 (fa.omron.co.jp, 403)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/f3sg-sr_pg_f117-e1_1_9_csm1120108.pdf?id=3736"
+      },
+      {
+        "label": "F3SG-SR/PG catalog F118-E1 (fa.omron.co.jp, 403)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/cat/f3sg-sr_pg_f118-e1_1_6_csm1120109.pdf"
+      },
+      {
+        "label": "F3SG-SR discontinuation notice (fa.omron.co.jp, 403)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/closed/2022092c.pdf"
+      },
+      {
+        "label": "F3SG-R Series datasheet F094 (files.omron.eu, 29 MB > 10 MB)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/f094_f3sg-r_series_safety_light_curtain_datasheet_en.pdf"
+      }
+    ]
+  }
+}

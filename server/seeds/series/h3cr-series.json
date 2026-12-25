@@ -1,0 +1,1211 @@
+{
+  "name": "H3CR Series",
+  "slug": "h3cr-series",
+  "tagline": "DIN 48 × 48 mm analog timers: multifunctional, twin, star-delta and power OFF-delay types.",
+  "tagline_th": "ไทม์เมอร์อนาล็อกขนาด DIN 48 × 48 mm มีแบบมัลติฟังก์ชัน ทวินไทม์เมอร์ สตาร์-เดลต้า และหน่วงเวลาหลังตัดไฟ",
+  "description": "The H3CR is Omron's DIN 48 × 48 mm solid-state timer series, set by knob and selector switches. The H3CR-A is a multifunctional timer with eight operating modes on 11-pin models and five on 8-pin models, and a time range of 0.05 s to 300 h, or 0.1 s to 600 h on -301 models. The H3CR-F is a twin timer whose ON and OFF times are set independently, with flicker OFF start or flicker ON start. The H3CR-G is a star-delta timer with a star time of up to 120 s and a transfer time of up to 1 s. The H3CR-H is a power OFF-delay timer for up to 12 s (S-series) or 12 min (M-series). Outputs are 5 A relay contacts, or a 100 mA transistor on the H3CR-AS and H3CR-A8S. The timers plug into 8-pin or 11-pin sockets for DIN track, surface or flush mounting.",
+  "description_th": "H3CR คือไทม์เมอร์โซลิดสเตตขนาด DIN 48 × 48 mm ของ Omron ตั้งค่าด้วยลูกบิดและสวิตช์เลือก H3CR-A เป็นไทม์เมอร์มัลติฟังก์ชัน รุ่น 11 ขามี 8 โหมด รุ่น 8 ขามี 5 โหมด ตั้งเวลาได้ 0.05 s ถึง 300 h หรือ 0.1 s ถึง 600 h ในรุ่น -301 ส่วน H3CR-F เป็นทวินไทม์เมอร์ ตั้งเวลา ON และ OFF แยกกันได้ มีแบบ flicker OFF start และ flicker ON start H3CR-G เป็นไทม์เมอร์สตาร์-เดลต้า ตั้งเวลาสตาร์ได้สูงสุด 120 s และเวลาสลับสูงสุด 1 s H3CR-H เป็นไทม์เมอร์หน่วงเวลาหลังตัดไฟ สูงสุด 12 s (S-series) หรือ 12 นาที (M-series) เอาต์พุตเป็นหน้าสัมผัสรีเลย์ 5 A หรือทรานซิสเตอร์ 100 mA ในรุ่น H3CR-AS และ H3CR-A8S ใช้เสียบกับซ็อกเก็ต 8 ขาหรือ 11 ขา ติดตั้งบนราง DIN บนพื้นผิว หรือหน้าตู้",
+  "key_specs": [
+    {
+      "value": "0.05 s–300 h",
+      "label_en": "Time range",
+      "label_th": "ช่วงตั้งเวลา",
+      "note_en": "H3CR-A/-F; -301 models to 600 h",
+      "note_th": "H3CR-A/-F; รุ่น -301 ถึง 600 h"
+    },
+    {
+      "value": "Up to 8",
+      "label_en": "Operating modes",
+      "label_th": "โหมดการทำงาน",
+      "note_en": "H3CR-A 11-pin; 5 modes on 8-pin",
+      "note_th": "H3CR-A 11 ขา; รุ่น 8 ขามี 5 โหมด"
+    },
+    {
+      "value": "5 A",
+      "label_en": "Contact output",
+      "label_th": "เอาต์พุตหน้าสัมผัส",
+      "note_en": "250 VAC/30 VDC, resistive load",
+      "note_th": "250 VAC/30 VDC โหลดความต้านทาน"
+    },
+    {
+      "value": "48 × 48 mm",
+      "label_en": "Front size",
+      "label_th": "ขนาดหน้า",
+      "note_en": "DIN size",
+      "note_th": "ขนาดมาตรฐาน DIN"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "adjustments",
+      "title_en": "Multiple operating modes",
+      "title_th": "เลือกได้หลายโหมด",
+      "body_en": "One timer covers ON-delay, flicker, interval and one-shot",
+      "body_th": "เครื่องเดียวทำได้ทั้ง ON-delay, flicker, interval และ one-shot",
+      "note_en": "H3CR-A models",
+      "note_th": "รุ่น H3CR-A",
+      "image": ""
+    },
+    {
+      "icon": "clock",
+      "title_en": "Wide time range",
+      "title_th": "ช่วงเวลากว้าง",
+      "body_en": "Set times from 0.05 s up to 300 h",
+      "body_th": "ตั้งเวลาได้ตั้งแต่ 0.05 s ถึง 300 h",
+      "note_en": "H3CR-A and -F; -301 models from 0.1 s to 600 h",
+      "note_th": "H3CR-A และ -F; รุ่น -301 ตั้งได้ 0.1 s ถึง 600 h",
+      "image": ""
+    },
+    {
+      "icon": "repeat",
+      "title_en": "Twin timer",
+      "title_th": "ทวินไทม์เมอร์",
+      "body_en": "ON and OFF times are set independently",
+      "body_th": "ตั้งเวลา ON และ OFF แยกกันได้",
+      "note_en": "H3CR-F models",
+      "note_th": "รุ่น H3CR-F",
+      "image": ""
+    },
+    {
+      "icon": "circuit-motor",
+      "title_en": "Star-delta timing",
+      "title_th": "จับเวลาสตาร์-เดลต้า",
+      "body_en": "Star time to 120 s, transfer time to 1 s",
+      "body_th": "เวลาสตาร์สูงสุด 120 s เวลาสลับสูงสุด 1 s",
+      "note_en": "H3CR-G models",
+      "note_th": "รุ่น H3CR-G",
+      "image": ""
+    },
+    {
+      "icon": "power",
+      "title_en": "Power OFF-delay",
+      "title_th": "หน่วงเวลาหลังตัดไฟ",
+      "body_en": "Holds the output up to 12 min after power-off",
+      "body_th": "คงเอาต์พุตไว้ได้สูงสุด 12 นาทีหลังตัดไฟ",
+      "note_en": "H3CR-H M-series; S-series up to 12 s",
+      "note_th": "H3CR-H M-series; S-series สูงสุด 12 s",
+      "image": ""
+    },
+    {
+      "icon": "bolt",
+      "title_en": "AC/DC power supply",
+      "title_th": "ไฟเลี้ยง AC/DC",
+      "body_en": "Wide supply range means fewer models in stock",
+      "body_th": "ช่วงไฟเลี้ยงกว้าง ลดจำนวนรุ่นที่ต้องสต็อก",
+      "note_en": "H3CR-A; range depends on model",
+      "note_th": "H3CR-A; ช่วงแรงดันขึ้นกับรุ่น",
+      "image": ""
+    },
+    {
+      "icon": "list-check",
+      "title_en": "Easy sequence checks",
+      "title_th": "ตรวจลำดับง่าย",
+      "body_en": "Zero setting switches the output instantly",
+      "body_th": "ตั้งค่าเป็นศูนย์แล้วเอาต์พุตทำงานทันที",
+      "note_en": "H3CR-A and -F models",
+      "note_th": "รุ่น H3CR-A และ -F",
+      "image": ""
+    },
+    {
+      "icon": "certificate",
+      "title_en": "Safety standards",
+      "title_th": "มาตรฐานความปลอดภัย",
+      "body_en": "Approved to UL508 and CSA, conforms to EN61812-1",
+      "body_th": "ผ่าน UL508 และ CSA และเป็นไปตาม EN61812-1",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Timing",
+      "title_th": "การจับเวลา",
+      "rows": [
+        {
+          "label_en": "Time range",
+          "label_th": "ช่วงตั้งเวลา",
+          "value": "0.05 s to 300 h or 0.1 s to 600 h (H3CR-A), 0.05 s to 300 h (H3CR-F), 0.5 to 120 s (H3CR-G), 0.05 to 12 s or 0.05 to 12 min (H3CR-H)"
+        },
+        {
+          "label_en": "Accuracy of operating time",
+          "label_th": "ความแม่นยำของเวลาทำงาน",
+          "value": "±0.2% FS max. (±0.2% FS ±10 ms max. in the shortest ranges; star-delta models ±0.2% FS max.)"
+        },
+        {
+          "label_en": "Setting error",
+          "label_th": "ความคลาดเคลื่อนการตั้งค่า",
+          "value": "±5% FS ±50 ms max."
+        }
+      ]
+    },
+    {
+      "title_en": "Power supply and output",
+      "title_th": "ไฟเลี้ยงและเอาต์พุต",
+      "rows": [
+        {
+          "label_en": "Rated supply voltage",
+          "label_th": "แรงดันไฟเลี้ยงพิกัด",
+          "value": "100 to 240 VAC/100 to 125 VDC or 24 to 48 VAC/12 to 48 VDC (H3CR-A, -F); other voltages for H3CR-G and -H"
+        },
+        {
+          "label_en": "Contact output",
+          "label_th": "เอาต์พุตหน้าสัมผัส",
+          "value": "5 A at 250 VAC/30 VDC, resistive load"
+        },
+        {
+          "label_en": "Transistor output",
+          "label_th": "เอาต์พุตทรานซิสเตอร์",
+          "value": "100 mA max. at 30 VDC max. (H3CR-AS, -A8S)"
+        }
+      ]
+    },
+    {
+      "title_en": "Construction and environment",
+      "title_th": "โครงสร้างและสภาพแวดล้อม",
+      "rows": [
+        {
+          "label_en": "Front size",
+          "label_th": "ขนาดหน้า",
+          "value": "48 × 48 mm (DIN)"
+        },
+        {
+          "label_en": "Pins",
+          "label_th": "จำนวนขา",
+          "value": "8 or 11 (depending on model)"
+        },
+        {
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม",
+          "value": "Operating −10 to 55 °C, storage −25 to 65 °C (no icing)"
+        },
+        {
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน",
+          "value": "IP40 (panel surface)"
+        },
+        {
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน",
+          "value": "UL508 (surrounding air 0 to 40 °C), CSA C22.2 No.14, NK, Lloyds, CCC, EN61812-1, IEC60664-1 4 kV/2"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Lamp and buzzer alarms, cooling fans that run on after a lamp or heater is switched off, sorting products into boxes, filling liquid for a set time, star-delta motor starting",
+  "applications_th": "สัญญาณเตือนด้วยไฟและบัซเซอร์ พัดลมระบายความร้อนที่ทำงานต่อหลังปิดหลอดไฟหรือฮีตเตอร์ การแยกสินค้าลงกล่อง การเติมของเหลวตามเวลา การสตาร์ทมอเตอร์แบบสตาร์-เดลต้า",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Lamp and buzzer alarms",
+      "title_th": "สัญญาณเตือนด้วยไฟและบัซเซอร์"
+    },
+    {
+      "image": "",
+      "title_en": "Cooling fan run-on",
+      "title_th": "พัดลมระบายความร้อนทำงานต่อหลังปิดเครื่อง"
+    },
+    {
+      "image": "",
+      "title_en": "Sorting products into boxes",
+      "title_th": "แยกสินค้าลงกล่อง"
+    },
+    {
+      "image": "",
+      "title_en": "Timed liquid filling",
+      "title_th": "เติมของเหลวตามเวลา"
+    },
+    {
+      "image": "",
+      "title_en": "Star-delta motor starting",
+      "title_th": "สตาร์ทมอเตอร์แบบสตาร์-เดลต้า"
+    }
+  ],
+  "catalog_url": "https://www.ia.omron.com/data_pdf/cat/h3cr_l084-e1_3_6_csm1013792.pdf?id=1890",
+  "model_prefixes": "H3CR-",
+  "sources": [
+    {
+      "label": "H3CR Solid-state Timer datasheet (Cat. No. L084-E1-15), p.1-59",
+      "url": "https://www.ia.omron.com/data_pdf/cat/h3cr_l084-e1_3_6_csm1013792.pdf?id=1890"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Front size",
+        "label_th": "ขนาดหน้า",
+        "value": "48 × 48 mm (DIN)"
+      },
+      {
+        "label_en": "Mode codes, multifunctional models",
+        "label_th": "รหัสโหมด รุ่นมัลติฟังก์ชัน",
+        "value": "A: ON-delay, B: Flicker OFF start, B2: Flicker ON start, C: Signal ON/OFF-delay, D: Signal OFF-delay, E: Interval, G: Signal ON/OFF-delay, J: One-shot"
+      },
+      {
+        "label_en": "Star-delta transfer time, star-delta models",
+        "label_th": "เวลาสลับสตาร์-เดลต้า รุ่นสตาร์-เดลต้า",
+        "value": "0.05, 0.1, 0.25, 0.5, 0.75 or 1.0 s"
+      },
+      {
+        "label_en": "Accuracy of operating time",
+        "label_th": "ความแม่นยำของเวลาทำงาน",
+        "value": "±0.2% FS max. (±0.2% FS ±10 ms max. in the shortest ranges; star-delta models ±0.2% FS max.)"
+      },
+      {
+        "label_en": "Setting error",
+        "label_th": "ความคลาดเคลื่อนการตั้งค่า",
+        "value": "±5% FS ±50 ms max."
+      },
+      {
+        "label_en": "Operating voltage range",
+        "label_th": "ช่วงแรงดันใช้งาน",
+        "value": "85% to 110% of rated supply voltage (90% to 110% at 12 to 48 VDC on multifunctional models, at 12 VDC on twin models)"
+      },
+      {
+        "label_en": "Minimum applicable load, contact output",
+        "label_th": "โหลดต่ำสุด เอาต์พุตหน้าสัมผัส",
+        "value": "10 mA at 5 VDC (P reference value)"
+      },
+      {
+        "label_en": "Electrical life, contact output",
+        "label_th": "อายุทางไฟฟ้า เอาต์พุตหน้าสัมผัส",
+        "value": "100,000 operations min. (5 A at 250 VAC, resistive load)"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "100 MΩ min. at 500 VDC"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดัน",
+        "value": "2,000 VAC, 50/60 Hz for 1 min between output terminals and operating circuit (transistor output models 1,000 VAC)"
+      },
+      {
+        "label_en": "Vibration resistance, malfunction",
+        "label_th": "ทนการสั่น (ทำงานผิดพลาด)",
+        "value": "10 to 55 Hz, 0.5 mm single amplitude"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating −10 to 55 °C, storage −25 to 65 °C (no icing)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "Operating 35% to 85%"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP40 (panel surface)"
+      },
+      {
+        "label_en": "Case color",
+        "label_th": "สีตัวเครื่อง",
+        "value": "Light gray (Munsell 5Y7/1)"
+      },
+      {
+        "label_en": "Mounting",
+        "label_th": "การติดตั้ง",
+        "value": "DIN track, surface or flush mounting"
+      },
+      {
+        "label_en": "Standards",
+        "label_th": "มาตรฐาน",
+        "value": "UL508 (surrounding air 0 to 40 °C), CSA C22.2 No.14, NK, Lloyds, CCC, EN61812-1, IEC60664-1 4 kV/2"
+      }
+    ],
+    "columns": [
+      {
+        "key": "type",
+        "label_en": "Timer type",
+        "label_th": "ชนิดไทม์เมอร์",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "op",
+        "label_en": "Operating mode",
+        "label_th": "โหมดการทำงาน",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "input",
+        "label_en": "Input type",
+        "label_th": "ชนิดอินพุต",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "output",
+        "label_en": "Output",
+        "label_th": "เอาต์พุต",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "pins",
+        "label_en": "Pins",
+        "label_th": "จำนวนขา",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "range",
+        "label_en": "Time setting range",
+        "label_th": "ช่วงตั้งเวลา",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "supply",
+        "label_en": "Rated supply voltage",
+        "label_th": "แรงดันไฟเลี้ยงพิกัด",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "rating",
+        "label_en": "Output rating, resistive load",
+        "label_th": "พิกัดเอาต์พุต โหลดความต้านทาน",
+        "unit": "",
+        "tab": "Ratings",
+        "short_label_en": "Output rating, resistive",
+        "short_label_th": "พิกัดเอาต์พุต (ความต้านทาน)",
+        "align": "left"
+      },
+      {
+        "key": "va",
+        "label_en": "Power consumption at 240 VAC, approx.",
+        "label_th": "กำลังไฟที่ใช้ที่ 240 VAC โดยประมาณ",
+        "unit": "VA",
+        "tab": "Ratings",
+        "short_label_en": "Power at 240 VAC (VA)",
+        "short_label_th": "กำลังไฟที่ 240 VAC (VA)",
+        "align": "right"
+      },
+      {
+        "key": "w",
+        "label_en": "Power consumption at 24 VDC, approx.",
+        "label_th": "กำลังไฟที่ใช้ที่ 24 VDC โดยประมาณ",
+        "unit": "W",
+        "tab": "Ratings",
+        "short_label_en": "Power at 24 VDC (W)",
+        "short_label_th": "กำลังไฟที่ 24 VDC (W)",
+        "align": "right"
+      },
+      {
+        "key": "off",
+        "label_en": "Minimum power-opening time",
+        "label_th": "เวลาตัดไฟขั้นต่ำเพื่อรีเซ็ต",
+        "unit": "s",
+        "tab": "Ratings",
+        "short_label_en": "Min. power OFF time (s)",
+        "short_label_th": "เวลาตัดไฟขั้นต่ำ (s)",
+        "align": "right"
+      },
+      {
+        "key": "on",
+        "label_en": "Minimum power ON time",
+        "label_th": "เวลาจ่ายไฟขั้นต่ำ",
+        "unit": "s",
+        "tab": "Ratings",
+        "short_label_en": "Min. power ON time (s)",
+        "short_label_th": "เวลาจ่ายไฟขั้นต่ำ (s)",
+        "align": "right"
+      },
+      {
+        "key": "mech",
+        "label_en": "Mechanical life, minimum",
+        "label_th": "อายุทางกลขั้นต่ำ",
+        "unit": "million operations",
+        "tab": "Mechanical",
+        "short_label_en": "Mech. life (million)",
+        "short_label_th": "อายุทางกล (ล้านครั้ง)",
+        "align": "right"
+      },
+      {
+        "key": "shock",
+        "label_en": "Shock resistance, malfunction",
+        "label_th": "ทนแรงกระแทก (ทำงานผิดพลาด)",
+        "unit": "m/s²",
+        "tab": "Mechanical",
+        "short_label_en": "Shock, malfunction (m/s²)",
+        "short_label_th": "ทนแรงกระแทก (m/s²)",
+        "align": "right"
+      },
+      {
+        "key": "depth",
+        "label_en": "Depth behind panel, including pins",
+        "label_th": "ความลึกหลังหน้าแผงรวมขา",
+        "unit": "mm",
+        "tab": "Mechanical",
+        "short_label_en": "Depth behind panel (mm)",
+        "short_label_th": "ลึกหลังหน้าแผง (mm)",
+        "align": "right"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight, approx.",
+        "label_th": "น้ำหนักโดยประมาณ",
+        "unit": "g",
+        "tab": "Mechanical",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "H3CR-A",
+        "specs": {
+          "type": "Multifunctional",
+          "op": "A, B, B2, C, D, E, G, J",
+          "input": "No-voltage",
+          "output": "Relay, DPDT",
+          "pins": "11",
+          "range": "0.05 s–300 h",
+          "supply": "100–240 VAC/100–125 VDC, 24–48 VAC/12–48 VDC",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "2.0",
+          "w": "0.8",
+          "off": "0.1",
+          "on": "–",
+          "mech": "20",
+          "shock": "100",
+          "depth": "66.6",
+          "weight": "90"
+        }
+      },
+      {
+        "model_code": "H3CR-AP",
+        "specs": {
+          "type": "Multifunctional",
+          "op": "A, B, B2, C, D, E, G, J",
+          "input": "Voltage",
+          "output": "Relay, DPDT",
+          "pins": "11",
+          "range": "0.05 s–300 h",
+          "supply": "100–240 VAC/100–125 VDC, 24–48 VAC/12–48 VDC",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "2.5",
+          "w": "0.9",
+          "off": "0.1",
+          "on": "–",
+          "mech": "20",
+          "shock": "100",
+          "depth": "66.6",
+          "weight": "90"
+        }
+      },
+      {
+        "model_code": "H3CR-A-301",
+        "specs": {
+          "type": "Multifunctional",
+          "op": "A, B, B2, C, D, E, G, J",
+          "input": "No-voltage",
+          "output": "Relay, DPDT",
+          "pins": "11",
+          "range": "0.1 s–600 h",
+          "supply": "100–240 VAC/100–125 VDC, 24–48 VAC/12–48 VDC",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "–",
+          "w": "–",
+          "off": "0.1",
+          "on": "–",
+          "mech": "20",
+          "shock": "100",
+          "depth": "66.6",
+          "weight": "90"
+        }
+      },
+      {
+        "model_code": "H3CR-AS",
+        "specs": {
+          "type": "Multifunctional",
+          "op": "A, B, B2, C, D, E, G, J",
+          "input": "No-voltage",
+          "output": "Transistor, NPN/PNP",
+          "pins": "11",
+          "range": "0.05 s–300 h",
+          "supply": "24–48 VAC/12–48 VDC",
+          "rating": "100 mA max., 30 VDC max.",
+          "va": "–",
+          "w": "0.3",
+          "off": "0.1",
+          "on": "–",
+          "mech": "–",
+          "shock": "100",
+          "depth": "66.6",
+          "weight": "90"
+        }
+      },
+      {
+        "model_code": "H3CR-A8",
+        "specs": {
+          "type": "Multifunctional",
+          "op": "A, B, B2, E, J",
+          "input": "–",
+          "output": "Relay, DPDT",
+          "pins": "8",
+          "range": "0.05 s–300 h",
+          "supply": "100–240 VAC/100–125 VDC, 24–48 VAC/12–48 VDC",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "2.0",
+          "w": "0.8",
+          "off": "0.1",
+          "on": "–",
+          "mech": "20",
+          "shock": "100",
+          "depth": "66.6",
+          "weight": "90"
+        }
+      },
+      {
+        "model_code": "H3CR-A8-301",
+        "specs": {
+          "type": "Multifunctional",
+          "op": "A, B, B2, E, J",
+          "input": "–",
+          "output": "Relay, DPDT",
+          "pins": "8",
+          "range": "0.1 s–600 h",
+          "supply": "100–240 VAC/100–125 VDC, 24–48 VAC/12–48 VDC",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "–",
+          "w": "–",
+          "off": "0.1",
+          "on": "–",
+          "mech": "20",
+          "shock": "100",
+          "depth": "66.6",
+          "weight": "90"
+        }
+      },
+      {
+        "model_code": "H3CR-A8S",
+        "specs": {
+          "type": "Multifunctional",
+          "op": "A, B, B2, E, J",
+          "input": "–",
+          "output": "Transistor, NPN/PNP",
+          "pins": "8",
+          "range": "0.05 s–300 h",
+          "supply": "24–48 VAC/12–48 VDC",
+          "rating": "100 mA max., 30 VDC max.",
+          "va": "–",
+          "w": "0.3",
+          "off": "0.1",
+          "on": "–",
+          "mech": "–",
+          "shock": "100",
+          "depth": "66.6",
+          "weight": "90"
+        }
+      },
+      {
+        "model_code": "H3CR-A8E",
+        "specs": {
+          "type": "Multifunctional",
+          "op": "A, B, B2, E, J",
+          "input": "–",
+          "output": "Relay, SPDT + instantaneous SPDT",
+          "pins": "8",
+          "range": "0.05 s–300 h",
+          "supply": "100–240 VAC/100–125 VDC, 24–48 VAC/DC",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "2",
+          "w": "0.9",
+          "off": "0.1",
+          "on": "–",
+          "mech": "20",
+          "shock": "100",
+          "depth": "66.6",
+          "weight": "90"
+        }
+      },
+      {
+        "model_code": "H3CR-F",
+        "specs": {
+          "type": "Twin",
+          "op": "Flicker OFF start",
+          "input": "–",
+          "output": "Relay, DPDT",
+          "pins": "11",
+          "range": "0.05 s–300 h",
+          "supply": "100–240 VAC/100–125 VDC, 24–48 VAC/12–48 VDC",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "2.0",
+          "w": "0.8",
+          "off": "0.1",
+          "on": "–",
+          "mech": "20",
+          "shock": "98",
+          "depth": "66.6",
+          "weight": "100"
+        }
+      },
+      {
+        "model_code": "H3CR-FN",
+        "specs": {
+          "type": "Twin",
+          "op": "Flicker ON start",
+          "input": "–",
+          "output": "Relay, DPDT",
+          "pins": "11",
+          "range": "0.05 s–300 h",
+          "supply": "100–240 VAC/100–125 VDC, 24–48 VAC/12–48 VDC",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "2.0",
+          "w": "0.8",
+          "off": "0.1",
+          "on": "–",
+          "mech": "20",
+          "shock": "98",
+          "depth": "66.6",
+          "weight": "100"
+        }
+      },
+      {
+        "model_code": "H3CR-F8",
+        "specs": {
+          "type": "Twin",
+          "op": "Flicker OFF start",
+          "input": "–",
+          "output": "Relay, DPDT",
+          "pins": "8",
+          "range": "0.05 s–300 h",
+          "supply": "100–240 VAC/100–125 VDC, 24–48 VAC/12–48 VDC",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "2.0",
+          "w": "0.8",
+          "off": "0.1",
+          "on": "–",
+          "mech": "20",
+          "shock": "98",
+          "depth": "66.6",
+          "weight": "100"
+        }
+      },
+      {
+        "model_code": "H3CR-F8N",
+        "specs": {
+          "type": "Twin",
+          "op": "Flicker ON start",
+          "input": "–",
+          "output": "Relay, DPDT",
+          "pins": "8",
+          "range": "0.05 s–300 h",
+          "supply": "100–240 VAC/100–125 VDC, 24–48 VAC/12–48 VDC",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "2.0",
+          "w": "0.8",
+          "off": "0.1",
+          "on": "–",
+          "mech": "20",
+          "shock": "98",
+          "depth": "66.6",
+          "weight": "100"
+        }
+      },
+      {
+        "model_code": "H3CR-G8L",
+        "specs": {
+          "type": "Star-delta",
+          "op": "Time-limit operation, self-reset",
+          "input": "–",
+          "output": "Star SPST-NO, delta SPST-NO",
+          "pins": "8",
+          "range": "0.5–120 s",
+          "supply": "100–120 VAC, 200–240 VAC",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "12",
+          "w": "–",
+          "off": "0.5",
+          "on": "–",
+          "mech": "20",
+          "shock": "294",
+          "depth": "78",
+          "weight": "110"
+        }
+      },
+      {
+        "model_code": "H3CR-G8EL",
+        "specs": {
+          "type": "Star-delta",
+          "op": "Time-limit operation, self-reset",
+          "input": "–",
+          "output": "Star SPST-NO, delta SPST-NO, instantaneous SPST-NO",
+          "pins": "8",
+          "range": "0.5–120 s",
+          "supply": "100–120 VAC, 200–240 VAC",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "12",
+          "w": "–",
+          "off": "0.5",
+          "on": "–",
+          "mech": "20",
+          "shock": "294",
+          "depth": "78",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H3CR-H8L (S-series)",
+        "specs": {
+          "type": "Power OFF-delay",
+          "op": "Time-limit reset",
+          "input": "–",
+          "output": "Relay, DPDT",
+          "pins": "8",
+          "range": "0.05–12 s",
+          "supply": "100–120 VAC, 200–240 VAC, 24 VAC/DC, 48 VDC, 100–125 VDC",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "0.35",
+          "w": "1.0",
+          "off": "–",
+          "on": "0.1",
+          "mech": "10",
+          "shock": "98",
+          "depth": "78",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3CR-H8L (M-series)",
+        "specs": {
+          "type": "Power OFF-delay",
+          "op": "Time-limit reset",
+          "input": "–",
+          "output": "Relay, DPDT",
+          "pins": "8",
+          "range": "0.05–12 min",
+          "supply": "100–120 VAC, 200–240 VAC, 24 VAC/DC, 48 VDC, 100–125 VDC",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "0.35",
+          "w": "1.0",
+          "off": "–",
+          "on": "2",
+          "mech": "10",
+          "shock": "98",
+          "depth": "78",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3CR-H8RL (S-series)",
+        "specs": {
+          "type": "Power OFF-delay",
+          "op": "Time-limit reset, forced reset",
+          "input": "No-voltage",
+          "output": "Relay, SPDT",
+          "pins": "8",
+          "range": "0.05–12 s",
+          "supply": "100–120 VAC, 200–240 VAC, 24 VAC/DC, 48 VDC, 100–125 VDC",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "0.35",
+          "w": "1.0",
+          "off": "–",
+          "on": "0.1",
+          "mech": "10",
+          "shock": "98",
+          "depth": "78",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3CR-H8RL (M-series)",
+        "specs": {
+          "type": "Power OFF-delay",
+          "op": "Time-limit reset, forced reset",
+          "input": "No-voltage",
+          "output": "Relay, SPDT",
+          "pins": "8",
+          "range": "0.05–12 min",
+          "supply": "100–120 VAC, 200–240 VAC, 24 VAC/DC, 48 VDC, 100–125 VDC",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "0.35",
+          "w": "1.0",
+          "off": "–",
+          "on": "2",
+          "mech": "10",
+          "shock": "98",
+          "depth": "78",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3CR-HRL (S-series)",
+        "specs": {
+          "type": "Power OFF-delay",
+          "op": "Time-limit reset, forced reset",
+          "input": "No-voltage",
+          "output": "Relay, DPDT",
+          "pins": "11",
+          "range": "0.05–12 s",
+          "supply": "100–120 VAC, 200–240 VAC, 24 VAC/DC, 48 VDC, 100–125 VDC",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "0.35",
+          "w": "1.0",
+          "off": "–",
+          "on": "0.1",
+          "mech": "10",
+          "shock": "98",
+          "depth": "78",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3CR-HRL (M-series)",
+        "specs": {
+          "type": "Power OFF-delay",
+          "op": "Time-limit reset, forced reset",
+          "input": "No-voltage",
+          "output": "Relay, DPDT",
+          "pins": "11",
+          "range": "0.05–12 min",
+          "supply": "100–120 VAC, 200–240 VAC, 24 VAC/DC, 48 VDC, 100–125 VDC",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "0.35",
+          "w": "1.0",
+          "off": "–",
+          "on": "2",
+          "mech": "10",
+          "shock": "98",
+          "depth": "78",
+          "weight": "120"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "P2CF-11",
+        "category_en": "Front connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหน้า",
+        "description_en": "11-pin, DIN track mounting",
+        "description_th": "11 ขา ติดตั้งบนราง DIN"
+      },
+      {
+        "model_code": "P2CF-11-E",
+        "category_en": "Front connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหน้า",
+        "description_en": "11-pin, DIN track mounting, finger-safe",
+        "description_th": "11 ขา ติดตั้งบนราง DIN แบบ finger-safe"
+      },
+      {
+        "model_code": "P3GA-11",
+        "category_en": "Back connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหลัง",
+        "description_en": "11-pin, screw terminal",
+        "description_th": "11 ขา ขั้วสกรู"
+      },
+      {
+        "model_code": "PL11",
+        "category_en": "Back connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหลัง",
+        "description_en": "11-pin, solder terminal",
+        "description_th": "11 ขา ขั้วบัดกรี"
+      },
+      {
+        "model_code": "PL11-Q",
+        "category_en": "Back connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหลัง",
+        "description_en": "11-pin, wrapping terminal",
+        "description_th": "11 ขา ขั้วพันสาย"
+      },
+      {
+        "model_code": "PLE11-0",
+        "category_en": "Back connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหลัง",
+        "description_en": "11-pin, PCB terminal",
+        "description_th": "11 ขา ขั้ว PCB"
+      },
+      {
+        "model_code": "P2CF-08",
+        "category_en": "Front connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหน้า",
+        "description_en": "8-pin, DIN track mounting",
+        "description_th": "8 ขา ติดตั้งบนราง DIN"
+      },
+      {
+        "model_code": "P2CF-08-E",
+        "category_en": "Front connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหน้า",
+        "description_en": "8-pin, DIN track mounting, finger-safe",
+        "description_th": "8 ขา ติดตั้งบนราง DIN แบบ finger-safe"
+      },
+      {
+        "model_code": "PF085A",
+        "category_en": "Front connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหน้า",
+        "description_en": "8-pin, DIN track mounting",
+        "description_th": "8 ขา ติดตั้งบนราง DIN"
+      },
+      {
+        "model_code": "P3G-08",
+        "category_en": "Back connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหลัง",
+        "description_en": "8-pin, screw terminal",
+        "description_th": "8 ขา ขั้วสกรู"
+      },
+      {
+        "model_code": "PL08",
+        "category_en": "Back connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหลัง",
+        "description_en": "8-pin, solder terminal",
+        "description_th": "8 ขา ขั้วบัดกรี"
+      },
+      {
+        "model_code": "PL08-Q",
+        "category_en": "Back connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหลัง",
+        "description_en": "8-pin, wrapping terminal",
+        "description_th": "8 ขา ขั้วพันสาย"
+      },
+      {
+        "model_code": "PLE08-0",
+        "category_en": "Back connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหลัง",
+        "description_en": "8-pin, PCB terminal",
+        "description_th": "8 ขา ขั้ว PCB"
+      },
+      {
+        "model_code": "Y92A-48G",
+        "category_en": "Terminal cover",
+        "category_th": "ฝาครอบขั้วต่อ",
+        "description_en": "For P3G-08 and P3GA-11",
+        "description_th": "สำหรับ P3G-08 และ P3GA-11"
+      },
+      {
+        "model_code": "Y92F-30",
+        "category_en": "Flush mounting adapter",
+        "category_th": "อะแดปเตอร์ยึดหน้าตู้",
+        "description_en": "For all types",
+        "description_th": "สำหรับทุกชนิด"
+      },
+      {
+        "model_code": "Y92F-73",
+        "category_en": "Flush mounting adapter",
+        "category_th": "อะแดปเตอร์ยึดหน้าตู้",
+        "description_en": "For H3CR-A and H3CR-F",
+        "description_th": "สำหรับ H3CR-A และ H3CR-F"
+      },
+      {
+        "model_code": "Y92F-74",
+        "category_en": "Flush mounting adapter",
+        "category_th": "อะแดปเตอร์ยึดหน้าตู้",
+        "description_en": "For H3CR-A and H3CR-F",
+        "description_th": "สำหรับ H3CR-A และ H3CR-F"
+      },
+      {
+        "model_code": "Y92F-38",
+        "category_en": "Flush mounting adapter",
+        "category_th": "อะแดปเตอร์ยึดหน้าตู้",
+        "description_en": "For H3CR-A",
+        "description_th": "สำหรับ H3CR-A"
+      },
+      {
+        "model_code": "Y92F-70",
+        "category_en": "Flush mounting adapter",
+        "category_th": "อะแดปเตอร์ยึดหน้าตู้",
+        "description_en": "For H3CR-G and H3CR-H",
+        "description_th": "สำหรับ H3CR-G และ H3CR-H"
+      },
+      {
+        "model_code": "Y92F-71",
+        "category_en": "Flush mounting adapter",
+        "category_th": "อะแดปเตอร์ยึดหน้าตู้",
+        "description_en": "For H3CR-G and H3CR-H",
+        "description_th": "สำหรับ H3CR-G และ H3CR-H"
+      },
+      {
+        "model_code": "Y92A-48B",
+        "category_en": "Protective cover",
+        "category_th": "ฝาครอบป้องกัน",
+        "description_en": "Hard plastic",
+        "description_th": "พลาสติกแข็ง"
+      },
+      {
+        "model_code": "Y92H-8",
+        "category_en": "Hold-down clip",
+        "category_th": "คลิปยึด",
+        "description_en": "For PF085A socket, H3CR-A and H3CR-F, set of two",
+        "description_th": "สำหรับซ็อกเก็ต PF085A, H3CR-A และ H3CR-F ชุดละ 2 ตัว"
+      },
+      {
+        "model_code": "Y92H-7",
+        "category_en": "Hold-down clip",
+        "category_th": "คลิปยึด",
+        "description_en": "For PL08 or PL11 socket, H3CR-A and H3CR-F, set of two",
+        "description_th": "สำหรับซ็อกเก็ต PL08 หรือ PL11, H3CR-A และ H3CR-F ชุดละ 2 ตัว"
+      },
+      {
+        "model_code": "Y92H-2",
+        "category_en": "Hold-down clip",
+        "category_th": "คลิปยึด",
+        "description_en": "For PF085A socket, H3CR-G and H3CR-H",
+        "description_th": "สำหรับซ็อกเก็ต PF085A, H3CR-G และ H3CR-H"
+      },
+      {
+        "model_code": "Y92H-1",
+        "category_en": "Hold-down clip",
+        "category_th": "คลิปยึด",
+        "description_en": "For PL08 or PL11 socket, H3CR-G and H3CR-H",
+        "description_th": "สำหรับซ็อกเก็ต PL08 หรือ PL11, H3CR-G และ H3CR-H"
+      },
+      {
+        "model_code": "Y92S-27",
+        "category_en": "Setting ring and panel cover",
+        "category_th": "วงแหวนตั้งค่าและฝาหน้า",
+        "description_en": "Setting ring A, locks the set time, H3CR-A and H3CR-G",
+        "description_th": "วงแหวน A ล็อกเวลาที่ตั้ง, H3CR-A และ H3CR-G"
+      },
+      {
+        "model_code": "Y92S-28",
+        "category_en": "Setting ring and panel cover",
+        "category_th": "วงแหวนตั้งค่าและฝาหน้า",
+        "description_en": "Setting rings B and C, limit the setting range, H3CR-A and H3CR-G",
+        "description_th": "วงแหวน B และ C จำกัดช่วงตั้งเวลา, H3CR-A และ H3CR-G"
+      },
+      {
+        "model_code": "Y92P-48GL",
+        "category_en": "Setting ring and panel cover",
+        "category_th": "วงแหวนตั้งค่าและฝาหน้า",
+        "description_en": "Panel cover, light gray, used with a setting ring",
+        "description_th": "ฝาหน้าสีเทาอ่อน ใช้คู่กับวงแหวนตั้งค่า"
+      },
+      {
+        "model_code": "Y92P-48GB",
+        "category_en": "Setting ring and panel cover",
+        "category_th": "วงแหวนตั้งค่าและฝาหน้า",
+        "description_en": "Panel cover, black, used with a setting ring",
+        "description_th": "ฝาหน้าสีดำ ใช้คู่กับวงแหวนตั้งค่า"
+      }
+    ]
+  },
+  "_report": {
+    "status": "complete",
+    "comparison_sources": [
+      {
+        "label": "Cat. No. L084-E1-15 p.2-7, 18 (H3CR-A), p.26-29, 32 (H3CR-F), p.34-37, 40 (H3CR-G), p.42-45, 48-49 (H3CR-H), p.4, 27, 35, 43, 54-57 (accessories)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/h3cr_l084-e1_3_6_csm1013792.pdf?id=1890"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / highlights",
+        "text": "Whole text",
+        "why": "Summarized from L084-E1-15 p.1-7, 26-29, 34-37, 42-45."
+      },
+      {
+        "field": "spec_groups",
+        "text": "Whole section",
+        "why": "Summary of the comparison data."
+      },
+      {
+        "field": "series scope",
+        "text": "H3CR-A, -F, -G and -H in one series",
+        "why": "The catalog covers all four types as one H3CR series. H3CR-G and H3CR-H are single-function timers but are kept in Analog Timer."
+      },
+      {
+        "field": "comparison.models",
+        "text": "20 rows",
+        "why": "One row per model; supply voltages are ordering options in one cell. H3CR-H models are split into S-series and M-series because time range and minimum power ON time differ."
+      },
+      {
+        "field": "applications star-delta motor starting",
+        "text": "Star-delta motor starting",
+        "why": "The catalog calls the H3CR-G a star-delta timer but has no motor example; the other four applications come from p.20-22."
+      },
+      {
+        "field": "comparison depth",
+        "text": "66.6 / 78 mm",
+        "why": "Depth behind the panel flange including pins, read from the drawings (52.3 + 0.7 + 13.6 and 63.7 + 0.7 + 13.6). 78 is printed in brackets. The front part adds 15 mm, or 17.4 mm on H3CR-F."
+      }
+    ],
+    "review": [
+      {
+        "field": "table reading",
+        "text": "Models, outputs, accessories",
+        "why": "Tables on these pages come out of pdftotext with cells out of order; rows were matched by order and by the model number legend. Compare with the PDF by eye.",
+        "source": "L084-E1-15 p.3-7, 27-29, 35-37, 43-45"
+      },
+      {
+        "field": "revision",
+        "text": "E1-15 values used",
+        "why": "Omron Americas still serves the older L084-E1-7, which differs: H3CR-F power consumption is 10 VA at 240 VAC there and 2.0 VA in E1-15.",
+        "source": "L084-E1-15 p.28"
+      },
+      {
+        "field": "va / w H3CR-A-301, H3CR-A8-301",
+        "text": "–",
+        "why": "Power consumption is listed under H3CR-A/-A8; the -301 models are not named.",
+        "source": "L084-E1-15 p.6"
+      },
+      {
+        "field": "rating H3CR-A-301, H3CR-A8-301",
+        "text": "5 A, 250 VAC/30 VDC",
+        "why": "Control output is listed under H3CR-A/-A8/-AP without naming -301. The Omron Europe product page lists 5 A for the -301 models.",
+        "source": "L084-E1-15 p.6"
+      },
+      {
+        "field": "va / w",
+        "text": "Highest printed value per model",
+        "why": "Relay ON or output ON value. H3CR-AP value includes the input circuit current (note 4). H3CR-G values are at 240 VAC (200 to 240 VAC model); the 100 to 120 VAC model uses 6 VA.",
+        "source": "L084-E1-15 p.6, 28, 36, 44"
+      },
+      {
+        "field": "supply H3CR-A8E",
+        "text": "24–48 VAC/DC",
+        "why": "p.7 note 2 writes 24 to 48 VAC/12 to 48 VDC for the H3CR-A8E, while p.3 and p.6 give 24 to 48 VAC/VDC. p.3 value shown.",
+        "source": "L084-E1-15 p.3, 6 vs p.7"
+      },
+      {
+        "field": "mode codes C and G",
+        "text": "Both Signal ON/OFF-delay",
+        "why": "The catalog gives C and G the same name; the timing charts differ.",
+        "source": "L084-E1-15 p.3, 13-14"
+      },
+      {
+        "field": "H3CR-A-302 / H3CR-A8-302",
+        "text": "Not listed",
+        "why": "Low inrush current versions are only mentioned in a note, without ratings.",
+        "source": "L084-E1-15 p.6 note"
+      },
+      {
+        "field": "availability",
+        "text": "20 rows",
+        "why": "Omron Europe's H3CR page does not list some catalog models, for example H3CR-G8L and H3CR-H8RL. No discontinuation notice was found; check before selling.",
+        "source": "L084-E1-15 p.34, 42"
+      }
+    ],
+    "needs_manual_download": [],
+    "notes": ""
+  }
+}

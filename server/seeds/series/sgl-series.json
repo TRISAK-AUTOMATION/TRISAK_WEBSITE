@@ -1,0 +1,1303 @@
+{
+  "name": "SGL Series",
+  "slug": "sgl-series",
+  "tagline": "Yaskawa Linear Σ servomotors: coreless and iron-core moving coils for direct-drive linear axes with Sigma-7 SERVOPACKs.",
+  "tagline_th": "เซอร์โวมอเตอร์เชิงเส้น Linear Σ ของ Yaskawa แบบไม่มีแกนเหล็กและแบบแกนเหล็ก สำหรับแกนเชิงเส้นขับตรง ใช้คู่กับ SERVOPACK Sigma-7",
+  "description": "The SGL Series are Yaskawa Linear Σ servomotors for the Sigma-7 AC servo system. Each motor is a moving coil (SGL□W) running on a stationary magnetic way (SGL□M) and couples directly to the load, with no ball screw or belt. SGLG coreless motors (SGLGW/SGLGM) have no magnetic attraction and no cogging, with standard-force or high-force magnetic ways. SGLF motors with F-type iron cores (SGLFW2/SGLFM2 and SGLFW/SGLFM) give higher force; SGLFW2 is self-cooled or water-cooled. SGLT motors with T-type iron cores (SGLTW/SGLTM) balance the magnetic attraction on both sides. 200 V models cover 12.5 to 2,520 N rated force and up to 7,560 N maximum force, at speeds up to 5 m/s; SGLF and SGLT are also available for 400 V. Position feedback comes from a linear encoder, connected through a JZDP Serial Converter Unit where needed.",
+  "description_th": "SGL Series คือเซอร์โวมอเตอร์เชิงเส้น Linear Σ ของ Yaskawa สำหรับระบบเซอร์โว AC Sigma-7 มอเตอร์แต่ละตัวประกอบด้วย moving coil (SGL□W) ที่วิ่งบนรางแม่เหล็กอยู่กับที่ (SGL□M) และต่อกับโหลดโดยตรง ไม่ต้องใช้บอลสกรูหรือสายพาน มอเตอร์ SGLG แบบไม่มีแกนเหล็ก (SGLGW/SGLGM) ไม่มีแรงดูดแม่เหล็กและไม่มี cogging เลือกรางแม่เหล็กแบบแรงมาตรฐานหรือแรงสูงได้ มอเตอร์ SGLF แบบแกนเหล็ก F-type (SGLFW2/SGLFM2 และ SGLFW/SGLFM) ให้แรงสูงกว่า โดย SGLFW2 มีทั้งแบบระบายความร้อนเองและแบบระบายด้วยน้ำ มอเตอร์ SGLT แบบแกนเหล็ก T-type (SGLTW/SGLTM) หักล้างแรงดูดแม่เหล็กทั้งสองด้าน รุ่น 200 V มีแรงพิกัด 12.5 ถึง 2,520 N แรงสูงสุดถึง 7,560 N และความเร็วสูงสุด 5 m/s ส่วน SGLF และ SGLT มีรุ่น 400 V ด้วย การป้อนกลับตำแหน่งใช้ linear encoder ต่อผ่าน Serial Converter Unit JZDP เมื่อจำเป็น",
+  "key_specs": [
+    {
+      "value": "12.5–2,520 N",
+      "label_en": "Rated force",
+      "label_th": "แรงพิกัด",
+      "note_en": "200 V models; max. force up to 7,560 N",
+      "note_th": "รุ่น 200 V; แรงสูงสุดถึง 7,560 N"
+    },
+    {
+      "value": "5 m/s",
+      "label_en": "Maximum speed",
+      "label_th": "ความเร็วสูงสุด",
+      "note_en": "Depending on model",
+      "note_th": "ขึ้นกับรุ่น"
+    },
+    {
+      "value": "20 G",
+      "label_en": "Max. acceleration",
+      "label_th": "อัตราเร่งสูงสุด",
+      "note_en": "Linear motor itself, brochure figure",
+      "note_th": "ตัวมอเตอร์เชิงเส้น ตามโบรชัวร์"
+    },
+    {
+      "value": "3.1 kHz",
+      "label_en": "Speed response",
+      "label_th": "การตอบสนองความเร็ว",
+      "note_en": "With Sigma-7 SERVOPACK",
+      "note_th": "เมื่อใช้กับ SERVOPACK Sigma-7"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "arrows-left-right",
+      "title_en": "Direct drive",
+      "title_th": "ขับตรง",
+      "body_en": "Load mounts on the coil, no screws or belts",
+      "body_th": "โหลดยึดบน moving coil ไม่ต้องใช้สกรูหรือสายพาน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "rocket",
+      "title_en": "High speed",
+      "title_th": "ความเร็วสูง",
+      "body_en": "Up to 5 m/s and 20 G acceleration",
+      "body_th": "ความเร็วถึง 5 m/s และอัตราเร่ง 20 G",
+      "note_en": "Depending on model",
+      "note_th": "ขึ้นกับรุ่น",
+      "image": ""
+    },
+    {
+      "icon": "magnet",
+      "title_en": "No cogging",
+      "title_th": "ไม่มี cogging",
+      "body_en": "SGLG coreless motors have no magnetic attraction",
+      "body_th": "มอเตอร์ SGLG แบบไม่มีแกนเหล็กไม่มีแรงดูดแม่เหล็ก",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "stopwatch",
+      "title_en": "Short settling",
+      "title_th": "Settling สั้น",
+      "body_en": "Sigma-7 SERVOPACKs settle in under 4 ms",
+      "body_th": "SERVOPACK Sigma-7 ทำ settling ได้ภายใน 4 ms",
+      "note_en": "3.1 kHz speed frequency response",
+      "note_th": "speed frequency response 3.1 kHz",
+      "image": ""
+    },
+    {
+      "icon": "stack-2",
+      "title_en": "Multiple coils",
+      "title_th": "หลาย moving coil",
+      "body_en": "Several coils run independently on one magnetic way",
+      "body_th": "moving coil หลายตัววิ่งอิสระบนรางแม่เหล็กเดียวกัน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "circuit-motor",
+      "title_en": "Three motor types",
+      "title_th": "มอเตอร์ 3 แบบ",
+      "body_en": "Coreless, F-type or T-type iron core designs",
+      "body_th": "แบบไม่มีแกนเหล็ก แกนเหล็ก F-type หรือ T-type",
+      "note_en": "SGLG, SGLF, SGLT",
+      "note_th": "SGLG, SGLF, SGLT",
+      "image": ""
+    },
+    {
+      "icon": "snowflake",
+      "title_en": "Water cooling",
+      "title_th": "ระบายความร้อนด้วยน้ำ",
+      "body_en": "Water-cooled SGLFW2 coils give higher rated force",
+      "body_th": "SGLFW2 แบบระบายด้วยน้ำให้แรงพิกัดสูงขึ้น",
+      "note_en": "SGLFW2-90A200AL: 896 N vs 560 N self-cooled",
+      "note_th": "SGLFW2-90A200AL: 896 N เทียบกับ 560 N แบบระบายความร้อนเอง",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Coreless (SGLG)",
+      "title_th": "ไม่มีแกนเหล็ก (SGLG)",
+      "rows": [
+        {
+          "label_en": "Moving coil / magnetic way",
+          "label_th": "Moving coil / รางแม่เหล็ก",
+          "value": "SGLGW / SGLGM (standard-force) or SGLGM-□-M (high-force)"
+        },
+        {
+          "label_en": "Rated force",
+          "label_th": "แรงพิกัด",
+          "value": "12.5 to 750 N standard-force; 57 to 255 N high-force"
+        },
+        {
+          "label_en": "Magnetic attraction",
+          "label_th": "แรงดูดแม่เหล็ก",
+          "value": "0 N"
+        }
+      ]
+    },
+    {
+      "title_en": "F-type iron core (SGLF)",
+      "title_th": "แกนเหล็ก F-type (SGLF)",
+      "rows": [
+        {
+          "label_en": "Moving coil / magnetic way",
+          "label_th": "Moving coil / รางแม่เหล็ก",
+          "value": "SGLFW2 / SGLFM2, SGLFW / SGLFM"
+        },
+        {
+          "label_en": "Rated force",
+          "label_th": "แรงพิกัด",
+          "value": "SGLFW2 45 to 2,520 N; SGLFW 25 to 1,120 N (200 V)"
+        },
+        {
+          "label_en": "Cooling method",
+          "label_th": "วิธีระบายความร้อน",
+          "value": "Self-cooled; SGLFW2 also water-cooled"
+        }
+      ]
+    },
+    {
+      "title_en": "T-type iron core (SGLT)",
+      "title_th": "แกนเหล็ก T-type (SGLT)",
+      "rows": [
+        {
+          "label_en": "Moving coil / magnetic way",
+          "label_th": "Moving coil / รางแม่เหล็ก",
+          "value": "SGLTW / SGLTM"
+        },
+        {
+          "label_en": "Rated force",
+          "label_th": "แรงพิกัด",
+          "value": "130 to 2,000 N (200 V)"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Pick and place units",
+  "applications_th": "ชุด pick and place",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Pick and place units",
+      "title_th": "ชุด pick and place"
+    }
+  ],
+  "catalog_url": "https://www.yaskawa.eu.com/Global%20Assets/Downloads/Brochures_Catalogues/Servo_Drives/LinearMotors_Sigma/YEU_MuC_LinearMotors_EN_V6.pdf",
+  "model_prefixes": "SGLGW-, SGLGM-, SGLFW2-, SGLFM2-, SGLFW-, SGLFM-, SGLTW-, SGLTM-",
+  "sources": [
+    {
+      "label": "Linear Sigma-Series Linear Motors brochure (Yaskawa Europe, YEU_MuC_LinearMotors_EN_V6): features, product overview, model designations",
+      "url": "https://www.yaskawa.eu.com/Global%20Assets/Downloads/Brochures_Catalogues/Servo_Drives/LinearMotors_Sigma/YEU_MuC_LinearMotors_EN_V6.pdf"
+    },
+    {
+      "label": "Σ-7-Series Linear Servomotor Product Manual (SIEP S800001 37E, Jan 2025): ratings and specifications SGLG/SGLF/SGLT, combinations, serial converter units",
+      "url": "https://www.yaskawa.eu.com/_downloads/download_d5502"
+    },
+    {
+      "label": "Σ-7-Series Linear Servomotor with 400 V-Input Power Product Manual (SIEP S800001 81G): 400 V SGLF/SGLT models",
+      "url": "https://www.yaskawa.eu.com/_downloads/download_d5503"
+    },
+    {
+      "label": "Yaskawa Europe Linear Servo Motors pages",
+      "url": "https://www.yaskawa.eu.com/motion-control/linear-servomotors"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "_report": {
+    "status": "success",
+    "comparison_sources": [
+      {
+        "label": "Σ-7 Linear Servomotor Product Manual SIEP S800001 37E, sections 1.4, 3.2, 4.2, 4.3, 5.2, 9.1.4",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d5502"
+      },
+      {
+        "label": "Linear Sigma-Series brochure V6",
+        "url": "https://www.yaskawa.eu.com/Global%20Assets/Downloads/Brochures_Catalogues/Servo_Drives/LinearMotors_Sigma/YEU_MuC_LinearMotors_EN_V6.pdf"
+      }
+    ],
+    "source_files": [
+      {
+        "file": "YEU_MuC_LinearMotors_EN_V6.pdf (brochure)",
+        "url": "https://www.yaskawa.eu.com/Global%20Assets/Downloads/Brochures_Catalogues/Servo_Drives/LinearMotors_Sigma/YEU_MuC_LinearMotors_EN_V6.pdf",
+        "pages_used": "Features page (20 G, 5 m/s, no cogging GW, multiple coils on one track, 3.1 kHz / <4 ms settling), model designations"
+      },
+      {
+        "file": "download_d5502 (SIEP S800001 37E linear servomotor manual, 200 V)",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d5502",
+        "pages_used": "1.4 combinations; 3.2.1-3.2.6 SGLG; 4.2.1-4.2.4 SGLFW2; 4.3.1-4.3.2 SGLFW; 5.2.1-5.2.2 SGLT; 8.2 linear encoder makers; 9.1.4 JZDP serial converter units"
+      },
+      {
+        "file": "download_d5503 (SIEP S800001 81G 400 V manual)",
+        "url": "https://www.yaskawa.eu.com/_downloads/download_d5503",
+        "pages_used": "Model list only, to confirm 400 V SGLFW2/SGLFW/SGLTW versions"
+      }
+    ],
+    "discontinued": "No discontinuation notice in the documents. Yaskawa Europe lists SGLFW2 and SGLG under Linear Servo Motors; SGLFW and SGLTW are not listed on the EU pages but are in the current (Jan 2025) Σ-7 linear manual. is_legacy false.",
+    "empty_fields": [],
+    "needs_manual_download": [],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th / description",
+        "text": "Yaskawa Linear Σ servomotors ... couples directly to the load, with no ball screw or belt",
+        "why": "Editor summary from brochure features and manual ratings; 'no ball screw or belt' paraphrases brochure 'directly coupled to the load, compared to conventional drive/translation mechanisms'."
+      },
+      {
+        "field": "description",
+        "text": "SGLT ... balance the magnetic attraction on both sides",
+        "why": "Manual SGLT ratings show Magnetic Attraction 0 N with a separate 'Magnetic Attraction on One Side' value (800 to 11,400 N); wording is editor's."
+      },
+      {
+        "field": "highlights",
+        "text": "Direct drive, High speed, No cogging, Short settling, Multiple coils, Three motor types, Water cooling",
+        "why": "Shortened by editor from brochure feature text; Water cooling compares SGLFW2-90A200AL (896 N) with SGLFW2-90A200A1 (560 N) from manual 4.2.2/4.2.4."
+      },
+      {
+        "field": "key_specs Max. acceleration",
+        "text": "20 G",
+        "why": "Brochure only ('can reach astonishing 20 Gs of maximum acceleration'); not in manual ratings."
+      },
+      {
+        "field": "key_specs Rated force",
+        "text": "12.5–2,520 N",
+        "why": "Min/max of 200 V rated force in manual (SGLGW-30A050C 12.5 N, SGLFW2-1DA560A 2,520 N); 400 V models not included."
+      },
+      {
+        "field": "applications",
+        "text": "Pick and place units",
+        "why": "Only application named in brochure (pick & place settling-time example)."
+      },
+      {
+        "field": "comparison scope",
+        "text": "52 rows, 200 V models only",
+        "why": "400 V SGLFW2/SGLFW/SGLTW ratings are in SIEP S800001 81 and would push the table past ~60 rows; 400 V availability noted in common Power supply voltage."
+      },
+      {
+        "field": "comparison model_code SGLGW high-force rows",
+        "text": "SGLGW-40A140C + SGLGM-40□□□C-M etc.",
+        "why": "Same moving coil codes as standard-force rows; magnetic way SGLGM-□-M (high-force) added to keep rows unique."
+      },
+      {
+        "field": "comparison model_code SGLFW2-30A230A / -45A380A",
+        "text": "+ SGD7S-3R8A / -2R8A, + SGD7S-180A / -120A",
+        "why": "Manual lists two ratings for these coils depending on SERVOPACK (180 N/540 N with 3R8A, 170 N/500 N with 2R8A; 1,680 N with 180A, 1,500 N with 120A, section 1.4 and 4.2.2)."
+      },
+      {
+        "field": "comparison model_code suffix",
+        "text": "SGLFW2 codes without cooling digit except -90A200A1 / -90A200AL",
+        "why": "Manual ratings tables write 070A1 etc. (1 = self-cooled); combinations table writes SGLFW2-30A070A. Kept short form."
+      },
+      {
+        "field": "comparison: no SERVOPACK column",
+        "text": "Applicable SGD7S per model not in table",
+        "why": "pdftotext layout of the SERVOPACK rows merges cells (fewer values than models), so per-model mapping could not be read without guessing."
+      },
+      {
+        "field": "comparison accessories SGD7W / SGD7C",
+        "text": "smaller models only",
+        "why": "Combinations table shows SGD7W/SGD7C only for smaller coils ('-' for larger ones); wording by editor."
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison attraction SGLTW",
+        "text": "0 N for all SGLTW",
+        "why": "Manual 5.2.2: Magnetic Attraction 0 N (both sides cancel); one-side attraction 800–11,400 N not shown in table.",
+        "source": "SIEP S800001 37E, 5.2.2"
+      },
+      {
+        "field": "comparison SGLFW2-30A120A rated current",
+        "text": "1.5 Arms",
+        "why": "Rated force 90 N / force constant 64.5 N/Arms ≈ 1.4; value copied as printed (1.5).",
+        "source": "SIEP S800001 37E, 4.2.2"
+      }
+    ]
+  },
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "200 VAC (400 VAC SGLF/SGLT versions available)"
+      },
+      {
+        "label_en": "Time rating",
+        "label_th": "ลักษณะการใช้งาน",
+        "value": "Continuous"
+      },
+      {
+        "label_en": "Thermal class",
+        "label_th": "ระดับฉนวนความร้อน",
+        "value": "B"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "500 VDC, 10 MΩ min."
+      },
+      {
+        "label_en": "Withstand voltage",
+        "label_th": "แรงดันทนได้",
+        "value": "1,500 VAC for 1 minute"
+      },
+      {
+        "label_en": "Excitation",
+        "label_th": "การกระตุ้น",
+        "value": "Permanent magnet"
+      },
+      {
+        "label_en": "Protective structure",
+        "label_th": "โครงสร้างการป้องกัน",
+        "value": "IP00"
+      },
+      {
+        "label_en": "Surrounding air temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "0 to 40 °C, no freezing"
+      },
+      {
+        "label_en": "Surrounding air humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "20% to 80% RH, no condensation"
+      },
+      {
+        "label_en": "Altitude",
+        "label_th": "ความสูงจากระดับน้ำทะเล",
+        "value": "1,000 m or less"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "value": "196 m/s², 2 times"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ทนการสั่นสะเทือน",
+        "value": "49 m/s², vertical, side-to-side and front-to-back"
+      }
+    ],
+    "columns": [
+      {
+        "key": "type",
+        "label_en": "Motor type",
+        "label_th": "ประเภทมอเตอร์",
+        "unit": "",
+        "tab": "Force & speed",
+        "align": "left"
+      },
+      {
+        "key": "cooling",
+        "label_en": "Cooling method",
+        "label_th": "วิธีระบายความร้อน",
+        "unit": "",
+        "tab": "Force & speed",
+        "align": "left"
+      },
+      {
+        "key": "rated_force",
+        "label_en": "Rated force",
+        "label_th": "แรงพิกัด",
+        "unit": "N",
+        "tab": "Force & speed",
+        "align": "right"
+      },
+      {
+        "key": "peak_force",
+        "label_en": "Maximum force",
+        "label_th": "แรงสูงสุด",
+        "unit": "N",
+        "tab": "Force & speed",
+        "align": "right"
+      },
+      {
+        "key": "max_speed",
+        "label_en": "Maximum speed",
+        "label_th": "ความเร็วสูงสุด",
+        "unit": "m/s",
+        "tab": "Force & speed",
+        "align": "right"
+      },
+      {
+        "key": "rated_current",
+        "label_en": "Rated current",
+        "label_th": "กระแสพิกัด",
+        "unit": "Arms",
+        "tab": "Electrical & mechanical",
+        "align": "right"
+      },
+      {
+        "key": "peak_current",
+        "label_en": "Maximum current",
+        "label_th": "กระแสสูงสุด",
+        "unit": "Arms",
+        "tab": "Electrical & mechanical",
+        "align": "right"
+      },
+      {
+        "key": "force_const",
+        "label_en": "Force constant",
+        "label_th": "ค่าคงที่แรง",
+        "unit": "N/Arms",
+        "tab": "Electrical & mechanical",
+        "align": "right"
+      },
+      {
+        "key": "coil_mass",
+        "label_en": "Moving coil mass",
+        "label_th": "มวล moving coil",
+        "unit": "kg",
+        "tab": "Electrical & mechanical",
+        "align": "right"
+      },
+      {
+        "key": "attraction",
+        "label_en": "Magnetic attraction",
+        "label_th": "แรงดูดแม่เหล็ก",
+        "unit": "N",
+        "tab": "Electrical & mechanical",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "SGLGW-30A050C",
+        "specs": {
+          "type": "Coreless, standard-force way",
+          "cooling": "Self-cooled",
+          "rated_force": "12.5",
+          "peak_force": "40",
+          "max_speed": "5.0",
+          "rated_current": "0.51",
+          "peak_current": "1.6",
+          "force_const": "26.4",
+          "coil_mass": "0.10",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLGW-30A080C",
+        "specs": {
+          "type": "Coreless, standard-force way",
+          "cooling": "Self-cooled",
+          "rated_force": "25",
+          "peak_force": "80",
+          "max_speed": "5.0",
+          "rated_current": "0.79",
+          "peak_current": "2.5",
+          "force_const": "33.9",
+          "coil_mass": "0.15",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLGW-40A140C",
+        "specs": {
+          "type": "Coreless, standard-force way",
+          "cooling": "Self- or air-cooled",
+          "rated_force": "47",
+          "peak_force": "140",
+          "max_speed": "5.0",
+          "rated_current": "0.80",
+          "peak_current": "2.4",
+          "force_const": "61.5",
+          "coil_mass": "0.34",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLGW-40A253C",
+        "specs": {
+          "type": "Coreless, standard-force way",
+          "cooling": "Self- or air-cooled",
+          "rated_force": "93",
+          "peak_force": "280",
+          "max_speed": "5.0",
+          "rated_current": "1.6",
+          "peak_current": "4.9",
+          "force_const": "61.5",
+          "coil_mass": "0.60",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLGW-40A365C",
+        "specs": {
+          "type": "Coreless, standard-force way",
+          "cooling": "Self- or air-cooled",
+          "rated_force": "140",
+          "peak_force": "420",
+          "max_speed": "5.0",
+          "rated_current": "2.4",
+          "peak_current": "7.3",
+          "force_const": "61.5",
+          "coil_mass": "0.87",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLGW-60A140C",
+        "specs": {
+          "type": "Coreless, standard-force way",
+          "cooling": "Self- or air-cooled",
+          "rated_force": "70",
+          "peak_force": "220",
+          "max_speed": "4.8",
+          "rated_current": "1.2",
+          "peak_current": "3.5",
+          "force_const": "66.6",
+          "coil_mass": "0.42",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLGW-60A253C",
+        "specs": {
+          "type": "Coreless, standard-force way",
+          "cooling": "Self- or air-cooled",
+          "rated_force": "140",
+          "peak_force": "440",
+          "max_speed": "4.8",
+          "rated_current": "2.2",
+          "peak_current": "7.0",
+          "force_const": "66.6",
+          "coil_mass": "0.76",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLGW-60A365C",
+        "specs": {
+          "type": "Coreless, standard-force way",
+          "cooling": "Self- or air-cooled",
+          "rated_force": "210",
+          "peak_force": "660",
+          "max_speed": "4.8",
+          "rated_current": "3.3",
+          "peak_current": "10.5",
+          "force_const": "66.6",
+          "coil_mass": "1.1",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLGW-90A200C",
+        "specs": {
+          "type": "Coreless, standard-force way",
+          "cooling": "Self- or air-cooled",
+          "rated_force": "325",
+          "peak_force": "1,300",
+          "max_speed": "4.0",
+          "rated_current": "4.4",
+          "peak_current": "17.6",
+          "force_const": "78.0",
+          "coil_mass": "2.2",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLGW-90A370C",
+        "specs": {
+          "type": "Coreless, standard-force way",
+          "cooling": "Self- or air-cooled",
+          "rated_force": "550",
+          "peak_force": "2,200",
+          "max_speed": "4.0",
+          "rated_current": "7.5",
+          "peak_current": "30.0",
+          "force_const": "78.0",
+          "coil_mass": "3.6",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLGW-90A535C",
+        "specs": {
+          "type": "Coreless, standard-force way",
+          "cooling": "Self- or air-cooled",
+          "rated_force": "750",
+          "peak_force": "3,000",
+          "max_speed": "4.0",
+          "rated_current": "10.2",
+          "peak_current": "40.8",
+          "force_const": "78.0",
+          "coil_mass": "4.9",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLGW-40A140C + SGLGM-40□□□C-M",
+        "specs": {
+          "type": "Coreless, high-force way",
+          "cooling": "Self- or air-cooled",
+          "rated_force": "57",
+          "peak_force": "230",
+          "max_speed": "4.2",
+          "rated_current": "0.80",
+          "peak_current": "3.2",
+          "force_const": "76.0",
+          "coil_mass": "0.34",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLGW-40A253C + SGLGM-40□□□C-M",
+        "specs": {
+          "type": "Coreless, high-force way",
+          "cooling": "Self- or air-cooled",
+          "rated_force": "114",
+          "peak_force": "460",
+          "max_speed": "4.2",
+          "rated_current": "1.6",
+          "peak_current": "6.5",
+          "force_const": "76.0",
+          "coil_mass": "0.60",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLGW-40A365C + SGLGM-40□□□C-M",
+        "specs": {
+          "type": "Coreless, high-force way",
+          "cooling": "Self- or air-cooled",
+          "rated_force": "171",
+          "peak_force": "690",
+          "max_speed": "4.2",
+          "rated_current": "2.4",
+          "peak_current": "9.7",
+          "force_const": "76.0",
+          "coil_mass": "0.87",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLGW-60A140C + SGLGM-60□□□C-M",
+        "specs": {
+          "type": "Coreless, high-force way",
+          "cooling": "Self- or air-cooled",
+          "rated_force": "85",
+          "peak_force": "360",
+          "max_speed": "4.2",
+          "rated_current": "1.2",
+          "peak_current": "5.0",
+          "force_const": "77.4",
+          "coil_mass": "0.42",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLGW-60A253C + SGLGM-60□□□C-M",
+        "specs": {
+          "type": "Coreless, high-force way",
+          "cooling": "Self- or air-cooled",
+          "rated_force": "170",
+          "peak_force": "720",
+          "max_speed": "4.2",
+          "rated_current": "2.2",
+          "peak_current": "10.0",
+          "force_const": "77.4",
+          "coil_mass": "0.76",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLGW-60A365C + SGLGM-60□□□C-M",
+        "specs": {
+          "type": "Coreless, high-force way",
+          "cooling": "Self- or air-cooled",
+          "rated_force": "255",
+          "peak_force": "1,080",
+          "max_speed": "4.2",
+          "rated_current": "3.3",
+          "peak_current": "14.9",
+          "force_const": "77.4",
+          "coil_mass": "1.1",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLFW2-30A070A",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "45",
+          "peak_force": "135",
+          "max_speed": "5.0",
+          "rated_current": "1.4",
+          "peak_current": "5.3",
+          "force_const": "33.3",
+          "coil_mass": "0.50",
+          "attraction": "200"
+        }
+      },
+      {
+        "model_code": "SGLFW2-30A120A",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "90",
+          "peak_force": "270",
+          "max_speed": "5.0",
+          "rated_current": "1.5",
+          "peak_current": "5.2",
+          "force_const": "64.5",
+          "coil_mass": "0.90",
+          "attraction": "630"
+        }
+      },
+      {
+        "model_code": "SGLFW2-30A230A + SGD7S-3R8A",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "180",
+          "peak_force": "540",
+          "max_speed": "5.0",
+          "rated_current": "2.9",
+          "peak_current": "10.5",
+          "force_const": "64.5",
+          "coil_mass": "1.7",
+          "attraction": "1,260"
+        }
+      },
+      {
+        "model_code": "SGLFW2-30A230A + SGD7S-2R8A",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "170",
+          "peak_force": "500",
+          "max_speed": "5.0",
+          "rated_current": "2.8",
+          "peak_current": "9.3",
+          "force_const": "64.5",
+          "coil_mass": "1.7",
+          "attraction": "1,260"
+        }
+      },
+      {
+        "model_code": "SGLFW2-45A200A",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "280",
+          "peak_force": "840",
+          "max_speed": "4.5",
+          "rated_current": "4.4",
+          "peak_current": "16.4",
+          "force_const": "67.5",
+          "coil_mass": "2.9",
+          "attraction": "2,120"
+        }
+      },
+      {
+        "model_code": "SGLFW2-45A380A + SGD7S-180A",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "560",
+          "peak_force": "1,680",
+          "max_speed": "4.5",
+          "rated_current": "8.7",
+          "peak_current": "32.7",
+          "force_const": "67.5",
+          "coil_mass": "5.5",
+          "attraction": "4,240"
+        }
+      },
+      {
+        "model_code": "SGLFW2-45A380A + SGD7S-120A",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "560",
+          "peak_force": "1,500",
+          "max_speed": "4.5",
+          "rated_current": "8.7",
+          "peak_current": "27.5",
+          "force_const": "67.5",
+          "coil_mass": "5.5",
+          "attraction": "4,240"
+        }
+      },
+      {
+        "model_code": "SGLFW2-90A200A1",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "560",
+          "peak_force": "1,680",
+          "max_speed": "4.0",
+          "rated_current": "7.2",
+          "peak_current": "26.9",
+          "force_const": "82.0",
+          "coil_mass": "5.3",
+          "attraction": "4,240"
+        }
+      },
+      {
+        "model_code": "SGLFW2-90A200AL",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Water-cooled",
+          "rated_force": "896",
+          "peak_force": "1,680",
+          "max_speed": "4.0",
+          "rated_current": "11.5",
+          "peak_current": "26.9",
+          "force_const": "82.0",
+          "coil_mass": "6.1",
+          "attraction": "4,240"
+        }
+      },
+      {
+        "model_code": "SGLFW2-90A380A",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "1,120",
+          "peak_force": "3,360",
+          "max_speed": "4.0",
+          "rated_current": "14.4",
+          "peak_current": "53.9",
+          "force_const": "82.0",
+          "coil_mass": "10.1",
+          "attraction": "8,480"
+        }
+      },
+      {
+        "model_code": "SGLFW2-90A560A",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "1,680",
+          "peak_force": "5,040",
+          "max_speed": "4.0",
+          "rated_current": "21.6",
+          "peak_current": "80.8",
+          "force_const": "82.0",
+          "coil_mass": "14.9",
+          "attraction": "12,700"
+        }
+      },
+      {
+        "model_code": "SGLFW2-1DA380A",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "1,680",
+          "peak_force": "5,040",
+          "max_speed": "2.5",
+          "rated_current": "14.4",
+          "peak_current": "53.9",
+          "force_const": "123",
+          "coil_mass": "14.6",
+          "attraction": "12,700"
+        }
+      },
+      {
+        "model_code": "SGLFW2-1DA560A",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "2,520",
+          "peak_force": "7,560",
+          "max_speed": "2.5",
+          "rated_current": "21.6",
+          "peak_current": "80.8",
+          "force_const": "123",
+          "coil_mass": "21.5",
+          "attraction": "19,100"
+        }
+      },
+      {
+        "model_code": "SGLFW-20A090A",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "25",
+          "peak_force": "86",
+          "max_speed": "5.0",
+          "rated_current": "0.70",
+          "peak_current": "3.0",
+          "force_const": "36.0",
+          "coil_mass": "0.70",
+          "attraction": "310"
+        }
+      },
+      {
+        "model_code": "SGLFW-20A120A",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "40",
+          "peak_force": "125",
+          "max_speed": "5.0",
+          "rated_current": "0.80",
+          "peak_current": "2.9",
+          "force_const": "54.0",
+          "coil_mass": "0.90",
+          "attraction": "460"
+        }
+      },
+      {
+        "model_code": "SGLFW-35A120A",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "80",
+          "peak_force": "220",
+          "max_speed": "5.0",
+          "rated_current": "1.4",
+          "peak_current": "4.4",
+          "force_const": "62.4",
+          "coil_mass": "1.3",
+          "attraction": "810"
+        }
+      },
+      {
+        "model_code": "SGLFW-35A230A",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "160",
+          "peak_force": "440",
+          "max_speed": "5.0",
+          "rated_current": "2.8",
+          "peak_current": "8.8",
+          "force_const": "62.4",
+          "coil_mass": "2.3",
+          "attraction": "1,590"
+        }
+      },
+      {
+        "model_code": "SGLFW-50A200B",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "280",
+          "peak_force": "600",
+          "max_speed": "5.0",
+          "rated_current": "5.0",
+          "peak_current": "12.4",
+          "force_const": "60.2",
+          "coil_mass": "3.5",
+          "attraction": "1,650"
+        }
+      },
+      {
+        "model_code": "SGLFW-50A380B",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "560",
+          "peak_force": "1,200",
+          "max_speed": "5.0",
+          "rated_current": "10.0",
+          "peak_current": "25.0",
+          "force_const": "60.2",
+          "coil_mass": "6.9",
+          "attraction": "3,260"
+        }
+      },
+      {
+        "model_code": "SGLFW-1ZA200B",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "560",
+          "peak_force": "1,200",
+          "max_speed": "4.9",
+          "rated_current": "8.7",
+          "peak_current": "21.6",
+          "force_const": "69.0",
+          "coil_mass": "6.4",
+          "attraction": "3,300"
+        }
+      },
+      {
+        "model_code": "SGLFW-1ZA380B",
+        "specs": {
+          "type": "F-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "1,120",
+          "peak_force": "2,400",
+          "max_speed": "4.9",
+          "rated_current": "17.5",
+          "peak_current": "43.6",
+          "force_const": "69.0",
+          "coil_mass": "12",
+          "attraction": "6,520"
+        }
+      },
+      {
+        "model_code": "SGLTW-20A170A",
+        "specs": {
+          "type": "T-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "130",
+          "peak_force": "380",
+          "max_speed": "5.0",
+          "rated_current": "2.3",
+          "peak_current": "7.7",
+          "force_const": "61.0",
+          "coil_mass": "2.5",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLTW-20A320A",
+        "specs": {
+          "type": "T-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "250",
+          "peak_force": "760",
+          "max_speed": "5.0",
+          "rated_current": "4.4",
+          "peak_current": "15.4",
+          "force_const": "61.0",
+          "coil_mass": "4.6",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLTW-20A460A",
+        "specs": {
+          "type": "T-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "380",
+          "peak_force": "1,140",
+          "max_speed": "5.0",
+          "rated_current": "6.7",
+          "peak_current": "23.2",
+          "force_const": "61.0",
+          "coil_mass": "6.7",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLTW-35A170A",
+        "specs": {
+          "type": "T-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "220",
+          "peak_force": "660",
+          "max_speed": "5.0",
+          "rated_current": "3.5",
+          "peak_current": "12.1",
+          "force_const": "67.5",
+          "coil_mass": "3.7",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLTW-35A320A",
+        "specs": {
+          "type": "T-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "440",
+          "peak_force": "1,320",
+          "max_speed": "5.0",
+          "rated_current": "7.0",
+          "peak_current": "24.2",
+          "force_const": "67.5",
+          "coil_mass": "6.8",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLTW-35A460A",
+        "specs": {
+          "type": "T-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "670",
+          "peak_force": "2,000",
+          "max_speed": "5.0",
+          "rated_current": "10.7",
+          "peak_current": "36.7",
+          "force_const": "67.5",
+          "coil_mass": "10",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLTW-40A400B",
+        "specs": {
+          "type": "T-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "670",
+          "peak_force": "2,600",
+          "max_speed": "3.1",
+          "rated_current": "7.3",
+          "peak_current": "39.4",
+          "force_const": "99.1",
+          "coil_mass": "15",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLTW-40A600B",
+        "specs": {
+          "type": "T-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "1,000",
+          "peak_force": "4,000",
+          "max_speed": "3.1",
+          "rated_current": "10.9",
+          "peak_current": "60.6",
+          "force_const": "99.1",
+          "coil_mass": "23",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLTW-80A400B",
+        "specs": {
+          "type": "T-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "1,300",
+          "peak_force": "5,000",
+          "max_speed": "2.5",
+          "rated_current": "11.1",
+          "peak_current": "57.9",
+          "force_const": "126",
+          "coil_mass": "24",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLTW-80A600B",
+        "specs": {
+          "type": "T-type iron core",
+          "cooling": "Self-cooled",
+          "rated_force": "2,000",
+          "peak_force": "7,500",
+          "max_speed": "2.5",
+          "rated_current": "17.1",
+          "peak_current": "86.9",
+          "force_const": "126",
+          "coil_mass": "35",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLTW-35A170H",
+        "specs": {
+          "type": "T-type iron core, high-efficiency",
+          "cooling": "Self-cooled",
+          "rated_force": "300",
+          "peak_force": "600",
+          "max_speed": "4.8",
+          "rated_current": "5.1",
+          "peak_current": "11.9",
+          "force_const": "64.0",
+          "coil_mass": "4.9",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLTW-35A320H",
+        "specs": {
+          "type": "T-type iron core, high-efficiency",
+          "cooling": "Self-cooled",
+          "rated_force": "600",
+          "peak_force": "1,200",
+          "max_speed": "4.8",
+          "rated_current": "10.1",
+          "peak_current": "23.9",
+          "force_const": "64.0",
+          "coil_mass": "8.8",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLTW-50A170H",
+        "specs": {
+          "type": "T-type iron core, high-efficiency",
+          "cooling": "Self-cooled",
+          "rated_force": "450",
+          "peak_force": "900",
+          "max_speed": "3.2",
+          "rated_current": "5.1",
+          "peak_current": "11.8",
+          "force_const": "95.2",
+          "coil_mass": "6.0",
+          "attraction": "0"
+        }
+      },
+      {
+        "model_code": "SGLTW-50A320H",
+        "specs": {
+          "type": "T-type iron core, high-efficiency",
+          "cooling": "Self-cooled",
+          "rated_force": "900",
+          "peak_force": "1,800",
+          "max_speed": "3.1",
+          "rated_current": "10.2",
+          "peak_current": "23.6",
+          "force_const": "95.2",
+          "coil_mass": "11",
+          "attraction": "0"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "SGLGM",
+        "category_en": "Magnetic way",
+        "category_th": "รางแม่เหล็ก",
+        "description_en": "For SGLGW coreless coils; standard-force or high-force (-M)",
+        "description_th": "สำหรับ moving coil SGLGW แบบแรงมาตรฐานหรือแรงสูง (-M)"
+      },
+      {
+        "model_code": "SGLFM2",
+        "category_en": "Magnetic way",
+        "category_th": "รางแม่เหล็ก",
+        "description_en": "For SGLFW2 coils, magnets covered",
+        "description_th": "สำหรับ moving coil SGLFW2 แม่เหล็กมีฝาครอบ"
+      },
+      {
+        "model_code": "SGLFM",
+        "category_en": "Magnetic way",
+        "category_th": "รางแม่เหล็ก",
+        "description_en": "For SGLFW coils, magnet cover optional",
+        "description_th": "สำหรับ moving coil SGLFW เลือกฝาครอบแม่เหล็กได้"
+      },
+      {
+        "model_code": "SGLTM",
+        "category_en": "Magnetic way",
+        "category_th": "รางแม่เหล็ก",
+        "description_en": "For SGLTW coils",
+        "description_th": "สำหรับ moving coil SGLTW"
+      },
+      {
+        "model_code": "SGD7S",
+        "category_en": "SERVOPACK",
+        "category_th": "SERVOPACK",
+        "description_en": "Σ-7S single-axis, 200 V",
+        "description_th": "Σ-7S 1 แกน 200 V"
+      },
+      {
+        "model_code": "SGD7W",
+        "category_en": "SERVOPACK",
+        "category_th": "SERVOPACK",
+        "description_en": "Σ-7W dual-axis, smaller models only",
+        "description_th": "Σ-7W 2 แกน เฉพาะรุ่นเล็ก"
+      },
+      {
+        "model_code": "SGD7C",
+        "category_en": "SERVOPACK",
+        "category_th": "SERVOPACK",
+        "description_en": "Σ-7C dual-axis with built-in controller, smaller models only",
+        "description_th": "Σ-7C 2 แกน มีคอนโทรลเลอร์ในตัว เฉพาะรุ่นเล็ก"
+      },
+      {
+        "model_code": "JZDP-H00□",
+        "category_en": "Serial Converter Unit",
+        "category_th": "Serial Converter Unit",
+        "description_en": "For analog sine-wave linear encoders; 1/256 pitch, 250 kHz",
+        "description_th": "สำหรับ linear encoder สัญญาณ sine อนาล็อก ละเอียด 1/256 pitch, 250 kHz"
+      },
+      {
+        "model_code": "JZDP-J00□",
+        "category_en": "Serial Converter Unit",
+        "category_th": "Serial Converter Unit",
+        "description_en": "For analog sine-wave linear encoders; 1/4,096 pitch, 100 kHz",
+        "description_th": "สำหรับ linear encoder สัญญาณ sine อนาล็อก ละเอียด 1/4,096 pitch, 100 kHz"
+      }
+    ]
+  }
+}

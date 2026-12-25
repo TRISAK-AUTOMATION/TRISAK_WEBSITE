@@ -1,0 +1,572 @@
+{
+  "name": "G3MB Series",
+  "slug": "g3mb-series",
+  "tagline": "Subminiature 2 A solid state relay in a SIP package for PCB mounting (production ended March 2011).",
+  "tagline_th": "โซลิดสเตตรีเลย์ขนาดเล็กพิเศษ 2 A แบบ SIP สำหรับติดตั้งบน PCB (เลิกผลิตแล้วเมื่อมีนาคม 2011)",
+  "description": "G3MB is Omron's subminiature solid state relay in a SIP (single in-line) package for PCB mounting. It switches AC loads of up to 2 A at 75 to 264 VAC from a 5, 12 or 24 VDC input, with phototriac isolation and 2,500 VAC dielectric strength. The catalog lists a zero-crossing function and a snubber circuit for the series. The body measures 20.5 × 24.5 × 5.5 mm max. and suits high-density PCB layouts. Production of the G3MB ended in March 2011. Omron's recommended replacement was the G3MC, but the G3MC models it names also ended production in March 2022; the -EG models have no recommended replacement. On G3MB-202P(L)-4(-UTU) models the output terminal pitch is 5.08 mm, against 7.62 mm on the G3MC, so the mounting holes differ.",
+  "description_th": "G3MB คือโซลิดสเตตรีเลย์ขนาดเล็กพิเศษของ Omron ในแพ็กเกจ SIP (ขาเรียงแถวเดียว) สำหรับติดตั้งบน PCB ใช้สวิตช์โหลด AC ได้สูงสุด 2 A ที่ 75 ถึง 264 VAC ด้วยอินพุต 5, 12 หรือ 24 VDC แยกวงจรด้วย phototriac และทนแรงดัน 2,500 VAC แคตตาล็อกระบุว่าซีรีส์นี้มีฟังก์ชัน zero crossing และวงจร snubber ตัวเครื่องขนาดไม่เกิน 20.5 × 24.5 × 5.5 mm เหมาะกับแผงวงจรที่วางอุปกรณ์หนาแน่น G3MB เลิกผลิตแล้วตั้งแต่เดือนมีนาคม 2011 รุ่นทดแทนที่ Omron แนะนำคือ G3MC แต่รุ่น G3MC ที่ระบุไว้ก็เลิกผลิตแล้วเช่นกันในเดือนมีนาคม 2022 ส่วนรุ่น -EG ไม่มีรุ่นทดแทนที่แนะนำ รุ่น G3MB-202P(L)-4(-UTU) มีระยะขาเอาต์พุต 5.08 mm ขณะที่ G3MC เป็น 7.62 mm รูยึดบนแผงวงจรจึงไม่ตรงกัน",
+  "key_specs": [
+    {
+      "value": "2 A",
+      "label_en": "Max. switching current",
+      "label_th": "กระแสสวิตช์สูงสุด",
+      "note_en": "Catalog value for the series",
+      "note_th": "ค่าตามแคตตาล็อกของซีรีส์"
+    },
+    {
+      "value": "75–264 VAC",
+      "label_en": "Output voltage",
+      "label_th": "แรงดันเอาต์พุต",
+      "note_en": "",
+      "note_th": ""
+    },
+    {
+      "value": "5/12/24 VDC",
+      "label_en": "Input voltage",
+      "label_th": "แรงดันอินพุต",
+      "note_en": "Depending on model",
+      "note_th": "ขึ้นอยู่กับรุ่น"
+    },
+    {
+      "value": "2,500 VAC",
+      "label_en": "Dielectric strength",
+      "label_th": "ความทนแรงดัน",
+      "note_en": "Phototriac isolation",
+      "note_th": "แยกวงจรด้วย phototriac"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "dimensions",
+      "title_en": "Space-saving SIP",
+      "title_th": "SIP ประหยัดพื้นที่",
+      "body_en": "5.5 mm thick body suits high-density PCB layouts",
+      "body_th": "ตัวเครื่องหนา 5.5 mm เหมาะกับแผงวงจรที่วางอุปกรณ์หนาแน่น",
+      "note_en": "Max. 20.5 × 24.5 × 5.5 mm",
+      "note_th": "ขนาดไม่เกิน 20.5 × 24.5 × 5.5 mm",
+      "image": ""
+    },
+    {
+      "icon": "components",
+      "title_en": "Industry-standard footprint",
+      "title_th": "ฟุตพรินต์มาตรฐาน",
+      "body_en": "Pin layout follows the industry-standard SSR footprint",
+      "body_th": "ตำแหน่งขาเป็นไปตามฟุตพรินต์มาตรฐานอุตสาหกรรม",
+      "note_en": "Output terminal pitch depends on model",
+      "note_th": "ระยะขาเอาต์พุตขึ้นอยู่กับรุ่น",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "Phototriac isolation",
+      "title_th": "แยกวงจรด้วย phototriac",
+      "body_en": "Withstands 2,500 VAC dielectric strength",
+      "body_th": "ทนแรงดันได้ 2,500 VAC",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "wave-sine",
+      "title_en": "Zero crossing",
+      "title_th": "Zero crossing",
+      "body_en": "Zero-crossing function for AC load switching",
+      "body_th": "มีฟังก์ชัน zero crossing สำหรับสวิตช์โหลด AC",
+      "note_en": "Catalog value for the series; not broken down by model",
+      "note_th": "ค่าตามแคตตาล็อกของซีรีส์ ไม่ได้แยกตามรุ่น",
+      "image": ""
+    },
+    {
+      "icon": "circuit-capacitor",
+      "title_en": "Snubber circuit",
+      "title_th": "วงจร snubber",
+      "body_en": "Snubber circuit is included in the relay",
+      "body_th": "มีวงจร snubber ในตัวรีเลย์",
+      "note_en": "Catalog value for the series; not broken down by model",
+      "note_th": "ค่าตามแคตตาล็อกของซีรีส์ ไม่ได้แยกตามรุ่น",
+      "image": ""
+    },
+    {
+      "icon": "ruler-measure",
+      "title_en": "Two terminal pitches",
+      "title_th": "ระยะขา 2 แบบ",
+      "body_en": "Output terminals at 5.08 mm or 7.62 mm pitch",
+      "body_th": "ขาเอาต์พุตมีระยะ 5.08 mm หรือ 7.62 mm",
+      "note_en": "5.08 mm on G3MB-202P(L)-4(-UTU), 7.62 mm on G3MB-202P(L)(-UTU)",
+      "note_th": "5.08 mm ในรุ่น G3MB-202P(L)-4(-UTU), 7.62 mm ในรุ่น G3MB-202P(L)(-UTU)",
+      "image": ""
+    },
+    {
+      "icon": "certificate",
+      "title_en": "Safety approvals",
+      "title_th": "มาตรฐานความปลอดภัย",
+      "body_en": "Approved to UL, CSA and EN standards",
+      "body_th": "ผ่านการรับรอง UL, CSA และ EN",
+      "note_en": "EN approval by TÜV",
+      "note_th": "EN รับรองโดย TÜV",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Input and output",
+      "title_th": "อินพุตและเอาต์พุต",
+      "rows": [
+        {
+          "label_en": "Input voltage",
+          "label_th": "แรงดันอินพุต",
+          "value": "5, 12, 24 VDC (depending on model)"
+        },
+        {
+          "label_en": "Output voltage",
+          "label_th": "แรงดันเอาต์พุต",
+          "value": "75–264 VAC"
+        },
+        {
+          "label_en": "Max. switching current",
+          "label_th": "กระแสสวิตช์สูงสุด",
+          "value": "2 A"
+        },
+        {
+          "label_en": "Zero crossing",
+          "label_th": "Zero crossing",
+          "value": "Yes"
+        },
+        {
+          "label_en": "Snubber circuit",
+          "label_th": "วงจร snubber",
+          "value": "Yes"
+        }
+      ]
+    },
+    {
+      "title_en": "Insulation and life",
+      "title_th": "ฉนวนและอายุการใช้งาน",
+      "rows": [
+        {
+          "label_en": "Isolation",
+          "label_th": "การแยกวงจร",
+          "value": "Phototriac"
+        },
+        {
+          "label_en": "Dielectric strength",
+          "label_th": "ความทนแรงดัน",
+          "value": "2,500 VAC"
+        },
+        {
+          "label_en": "Life (MTTF)",
+          "label_th": "อายุการใช้งาน (MTTF)",
+          "value": "100,000 hours"
+        }
+      ]
+    },
+    {
+      "title_en": "Construction",
+      "title_th": "โครงสร้าง",
+      "rows": [
+        {
+          "label_en": "Dimensions (H × L × W)",
+          "label_th": "ขนาด (สูง × ยาว × กว้าง)",
+          "value": "20.5 × 24.5 × 5.5 mm max."
+        },
+        {
+          "label_en": "Mounting / terminals",
+          "label_th": "การติดตั้ง / ขั้วต่อ",
+          "value": "PCB / PCB"
+        },
+        {
+          "label_en": "Approved standards",
+          "label_th": "มาตรฐานที่รับรอง",
+          "value": "UL, CSA, EN (TÜV)"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [],
+  "catalog_url": "https://omronfs.omron.com/en_US/ecb/products/pdf/B97SBCCMSG30503.pdf",
+  "model_prefixes": "G3MB-",
+  "sources": [
+    {
+      "label": "Omron US Control Components Master Selection Guide (B97SBCCMSG30503) p.17",
+      "url": "https://omronfs.omron.com/en_US/ecb/products/pdf/B97SBCCMSG30503.pdf"
+    },
+    {
+      "label": "Omron Japan discontinuation notice 20091044 (1 March 2010), p.1-2 (Japanese)",
+      "url": "https://www.fa.omron.co.jp/data_pdf/closed/20091044.pdf"
+    },
+    {
+      "label": "Omron Japan discontinued products list, G3MB (Japanese)",
+      "url": "https://www.fa.omron.co.jp/product/closed/search?keyword=G3MB-"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": true,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Max. switching current",
+        "label_th": "กระแสสวิตช์สูงสุด",
+        "value": "2 A (catalog value for the series)"
+      },
+      {
+        "label_en": "Output voltage",
+        "label_th": "แรงดันเอาต์พุต",
+        "value": "75–264 VAC"
+      },
+      {
+        "label_en": "Isolation",
+        "label_th": "การแยกวงจร",
+        "value": "Phototriac"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดัน",
+        "value": "2,500 VAC"
+      },
+      {
+        "label_en": "Zero crossing",
+        "label_th": "Zero crossing",
+        "value": "Yes (catalog value for the series)"
+      },
+      {
+        "label_en": "Snubber circuit",
+        "label_th": "วงจร snubber",
+        "value": "Yes (catalog value for the series)"
+      },
+      {
+        "label_en": "Life (MTTF)",
+        "label_th": "อายุการใช้งาน (MTTF)",
+        "value": "100,000 hours"
+      },
+      {
+        "label_en": "Mounting / terminals",
+        "label_th": "การติดตั้ง / ขั้วต่อ",
+        "value": "PCB / PCB"
+      },
+      {
+        "label_en": "Dimensions (H × L × W)",
+        "label_th": "ขนาด (สูง × ยาว × กว้าง)",
+        "value": "20.5 × 24.5 × 5.5 mm max."
+      },
+      {
+        "label_en": "Approved standards",
+        "label_th": "มาตรฐานที่รับรอง",
+        "value": "UL, CSA, EN (TÜV)"
+      },
+      {
+        "label_en": "End of production",
+        "label_th": "สิ้นสุดการผลิต",
+        "value": "March 2011"
+      },
+      {
+        "label_en": "G3MC replacement status",
+        "label_th": "สถานะรุ่นทดแทน G3MC",
+        "value": "Production also ended, March 2022"
+      }
+    ],
+    "columns": [
+      {
+        "key": "input",
+        "label_en": "Input",
+        "label_th": "อินพุต",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "pitch",
+        "label_en": "Output pin pitch",
+        "label_th": "ระยะขาเอาต์พุต",
+        "unit": "mm",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "tuv",
+        "label_en": "TÜV version",
+        "label_th": "รุ่น TÜV",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "replacement",
+        "label_en": "Replacement",
+        "label_th": "รุ่นทดแทน",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "G3MB-102PL",
+        "base_model": "G3MB-102PL",
+        "specs": {
+          "input": "5, 12, 24 VDC",
+          "pitch": "–",
+          "tuv": "–",
+          "replacement": "G3MC-202PL"
+        }
+      },
+      {
+        "model_code": "G3MB-102PL-UTU",
+        "base_model": "G3MB-102PL",
+        "specs": {
+          "input": "5, 12, 24 VDC",
+          "pitch": "–",
+          "tuv": "Yes",
+          "replacement": "G3MC-202PL-VD"
+        }
+      },
+      {
+        "model_code": "G3MB-202P",
+        "base_model": "G3MB-202P",
+        "specs": {
+          "input": "5, 12, 24 VDC",
+          "pitch": "7.62",
+          "tuv": "–",
+          "replacement": "G3MC-202P"
+        }
+      },
+      {
+        "model_code": "G3MB-202P-UTU",
+        "base_model": "G3MB-202P",
+        "specs": {
+          "input": "5, 12, 24 VDC",
+          "pitch": "7.62",
+          "tuv": "Yes",
+          "replacement": "G3MC-202P-VD"
+        }
+      },
+      {
+        "model_code": "G3MB-202PL",
+        "base_model": "G3MB-202PL",
+        "specs": {
+          "input": "5, 12, 24 VDC",
+          "pitch": "7.62",
+          "tuv": "–",
+          "replacement": "G3MC-202PL"
+        }
+      },
+      {
+        "model_code": "G3MB-202PL-UTU",
+        "base_model": "G3MB-202PL",
+        "specs": {
+          "input": "5, 12, 24 VDC",
+          "pitch": "7.62",
+          "tuv": "Yes",
+          "replacement": "G3MC-202PL-VD"
+        }
+      },
+      {
+        "model_code": "G3MB-202P-4",
+        "base_model": "G3MB-202P-4",
+        "specs": {
+          "input": "5, 12, 24 VDC",
+          "pitch": "5.08",
+          "tuv": "–",
+          "replacement": "G3MC-202P"
+        }
+      },
+      {
+        "model_code": "G3MB-202P-4-UTU",
+        "base_model": "G3MB-202P-4",
+        "specs": {
+          "input": "5, 12, 24 VDC",
+          "pitch": "5.08",
+          "tuv": "Yes",
+          "replacement": "G3MC-202P-VD"
+        }
+      },
+      {
+        "model_code": "G3MB-202PL-4",
+        "base_model": "G3MB-202PL-4",
+        "specs": {
+          "input": "5, 12, 24 VDC",
+          "pitch": "5.08",
+          "tuv": "–",
+          "replacement": "G3MC-202PL"
+        }
+      },
+      {
+        "model_code": "G3MB-202PL-4-UTU",
+        "base_model": "G3MB-202PL-4",
+        "specs": {
+          "input": "5, 12, 24 VDC",
+          "pitch": "5.08",
+          "tuv": "Yes",
+          "replacement": "G3MC-202PL-VD"
+        }
+      },
+      {
+        "model_code": "G3MB-202PEG-4",
+        "base_model": "G3MB-202PEG-4",
+        "specs": {
+          "input": "DC20MA",
+          "pitch": "–",
+          "tuv": "–",
+          "replacement": "None"
+        }
+      },
+      {
+        "model_code": "G3MB-202PEG-4-UTU",
+        "base_model": "G3MB-202PEG-4",
+        "specs": {
+          "input": "DC20MA",
+          "pitch": "–",
+          "tuv": "Yes",
+          "replacement": "None"
+        }
+      },
+      {
+        "model_code": "G3MB-202PLEG-4",
+        "base_model": "G3MB-202PLEG-4",
+        "specs": {
+          "input": "DC20MA",
+          "pitch": "–",
+          "tuv": "–",
+          "replacement": "None"
+        }
+      },
+      {
+        "model_code": "G3MB-202PLEG-4-UTU",
+        "base_model": "G3MB-202PLEG-4",
+        "specs": {
+          "input": "DC20MA",
+          "pitch": "–",
+          "tuv": "Yes",
+          "replacement": "None"
+        }
+      }
+    ],
+    "accessories": []
+  },
+  "_report": {
+    "status": "partial",
+    "comparison_sources": [
+      {
+        "label": "Omron Japan discontinuation notice 20091044 (1 March 2010) p.1-2 (model list, replacements, terminal pitch, dimensions, approvals)",
+        "url": "https://www.fa.omron.co.jp/data_pdf/closed/20091044.pdf"
+      },
+      {
+        "label": "Omron US Control Components Master Selection Guide (B97SBCCMSG30503) p.17, G3MB column",
+        "url": "https://omronfs.omron.com/en_US/ecb/products/pdf/B97SBCCMSG30503.pdf"
+      },
+      {
+        "label": "fa.omron.co.jp closed-product search, keyword G3MB- (2 pages, 34 items: end dates, replacements)",
+        "url": "https://www.fa.omron.co.jp/product/closed/search?keyword=G3MB-"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / highlights / key_specs",
+        "text": "Whole text",
+        "why": "Summarized from Omron US Control Components Master Selection Guide (B97SBCCMSG30503) p.17 and Omron Japan discontinuation notice 20091044 (1 March 2010). 'Subminiature' is not wording from these sources; it describes the size."
+      },
+      {
+        "field": "spec_groups",
+        "text": "Whole section",
+        "why": "Summary of the comparison data."
+      },
+      {
+        "field": "description / highlights",
+        "text": "AC loads",
+        "why": "Read from the output voltage 75-264 VAC; the sources do not list load types."
+      },
+      {
+        "field": "description",
+        "text": "Mounting holes differ on -4 models",
+        "why": "The notice says the mounting dimensions of G3MB-202P(L)-4(-UTU) differ from G3MC; tied to the pitch difference 5.08 / 7.62 mm shown there."
+      },
+      {
+        "field": "highlights Industry-standard footprint",
+        "text": "Pin layout follows the industry-standard SSR footprint",
+        "why": "Catalog only says 'Industry standard footprint'."
+      },
+      {
+        "field": "highlights Snubber circuit",
+        "text": "Included in the relay",
+        "why": "Catalog only says 'Snubber circuit: Yes'."
+      },
+      {
+        "field": "comparison.models",
+        "text": "14 rows",
+        "why": "34 ordering items in the notice merged into one row per model; input voltages listed in the Input column."
+      },
+      {
+        "field": "comparison.columns tuv",
+        "text": "Yes on -UTU models",
+        "why": "The notice does not explain the suffix. -UTU models are replaced by G3MC -VD (VDE) models and G3MB is described as EN (TÜV) approved, so -UTU is read as the TÜV-approved version. '–' means not stated."
+      }
+    ],
+    "review": [
+      {
+        "field": "is_legacy",
+        "text": "Production ended March 2011; replacement G3MC (also ended March 2022)",
+        "why": "Series is discontinued. All 34 G3MB items show end of production March 2011; the page shows the G3MC replacements as ended March 2022, so no current replacement is named.",
+        "source": "Omron Japan discontinuation notice 20091044 (1 March 2010) p.1-2; fa.omron.co.jp closed-product search, keyword G3MB-"
+      },
+      {
+        "field": "comparison.models Input (-EG models)",
+        "text": "DC20MA",
+        "why": "Printed as part of the ordering code only. Probably an input current of 20 mA DC, but no source explains it, so it is shown as printed. The catalog input 5, 12, 24 VDC does not cover these models.",
+        "source": "Omron Japan discontinuation notice 20091044 (1 March 2010) p.1"
+      },
+      {
+        "field": "common Max. switching current",
+        "text": "2 A",
+        "why": "The catalog gives one value for the series and names no models. Whether it applies to G3MB-102PL(-UTU) is not confirmed.",
+        "source": "Omron US Control Components Master Selection Guide (B97SBCCMSG30503) p.17"
+      },
+      {
+        "field": "common Zero crossing / Snubber circuit",
+        "text": "Yes",
+        "why": "The catalog gives one value for the series. Models with and without L are not explained, so differences between models cannot be ruled out.",
+        "source": "Omron US Control Components Master Selection Guide (B97SBCCMSG30503) p.17"
+      },
+      {
+        "field": "comparison.models pitch",
+        "text": "– on G3MB-102PL(-UTU) and -EG models",
+        "why": "The notice gives 5.08 mm only for G3MB-202P(L)-4(-UTU) and 7.62 mm only for G3MB-202P(L)(-UTU).",
+        "source": "Omron Japan discontinuation notice 20091044 (1 March 2010) p.2"
+      },
+      {
+        "field": "common Dimensions",
+        "text": "20.5 × 24.5 × 5.5 mm max.",
+        "why": "The notice drawing (max. values) is for G3MB-202P(L)-4(-UTU); the catalog gives the same figures for the series without 'max.'. Applied to all models.",
+        "source": "Omron Japan discontinuation notice 20091044 (1 March 2010) p.2; Omron US Control Components Master Selection Guide (B97SBCCMSG30503) p.17"
+      },
+      {
+        "field": "common Approved standards / column TÜV version",
+        "text": "UL, CSA, EN (TÜV); Yes on -UTU, – on others",
+        "why": "Both sources list TÜV for the whole series, while the model codes suggest only -UTU models carry it.",
+        "source": "Omron Japan discontinuation notice 20091044 (1 March 2010) p.2; Omron US Control Components Master Selection Guide (B97SBCCMSG30503) p.17"
+      },
+      {
+        "field": "missing data",
+        "text": "Load current vs. temperature, leakage current, surge current, operating temperature, input current, meaning of suffixes L and EG, applications",
+        "why": "No G3MB datasheet found on Omron domains; left out.",
+        "source": "–"
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "label": "G3MB datasheet (guessed URL, returns 403; not confirmed to exist)",
+        "url": "https://omronfs.omron.com/en_US/ecb/products/pdf/en-g3mb.pdf"
+      }
+    ],
+    "discontinued": "All G3MB models: production ended March 2011 (Omron Japan discontinuation notice 20091044 (1 March 2010); confirmed on fa.omron.co.jp closed-product search, keyword G3MB-). Recommended replacement G3MC ended March 2022. G3MB-202PEG-4(-UTU) and G3MB-202PLEG-4(-UTU) have no recommended replacement.",
+    "notes": "catalog_url is a multi-product US selection guide, as no G3MB datasheet was found. Applications are empty because the sources list none."
+  }
+}

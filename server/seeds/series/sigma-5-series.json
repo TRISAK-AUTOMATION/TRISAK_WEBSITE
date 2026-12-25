@@ -1,0 +1,670 @@
+{
+  "name": "Sigma-5 Series",
+  "slug": "sigma-5-series",
+  "tagline": "Yaskawa Σ-V AC servo system: SGDV SERVOPACKs with rotary servo motors from 3.3 W to 55 kW and a 20-bit encoder.",
+  "tagline_th": "ระบบเซอร์โว AC Σ-V ของ Yaskawa ประกอบด้วย SERVOPACK SGDV และเซอร์โวมอเตอร์แบบหมุนตั้งแต่ 3.3 W ถึง 55 kW พร้อม encoder 20 บิต",
+  "description": "Sigma-5 (Σ-V) is a Yaskawa AC servo system made up of SGDV SERVOPACKs and matching servo motors. The rotary motors run from 3.3 W to 55 kW: SGMMV (low inertia, 3.3 to 30 W), SGMAV (low inertia, 50 W to 1 kW), SGMJV (medium inertia, 50 to 750 W), SGMEV (low and medium inertia, 100 W to 1.5 kW, IP67 optional), SGMSV (low inertia, from 1 kW), SGMGV (medium inertia, 300 W to 15 kW) and the Large Capacity SGMVV (22 to 55 kW). SGMCS direct drive motors drive loads without a gearbox. The motors use a 20-bit encoder (1,048,576 pulses per revolution), and the SERVOPACKs offer a 1.6 kHz speed loop response, 350% overload for 3 to 5 s, Safe Torque Off as standard and analog/pulse train, MECHATROLINK-II or MECHATROLINK-III references. Yaskawa lists SGMJV, SGMAV, SGMSV, SGMGV and SGMMV as legacy products: still available, but not intended for new applications. Yaskawa's Sigma-5 to Sigma-7 Transition Guide recommends SGM7J for SGMJV, SGM7A for SGMAV and SGMSV, SGM7G for SGMGV and SGD7S for SGDV.",
+  "description_th": "Sigma-5 (Σ-V) คือระบบเซอร์โว AC ของ Yaskawa ประกอบด้วย SERVOPACK SGDV และเซอร์โวมอเตอร์ที่ใช้คู่กัน มอเตอร์แบบหมุนมีตั้งแต่ 3.3 W ถึง 55 kW ได้แก่ SGMMV (low inertia, 3.3 ถึง 30 W), SGMAV (low inertia, 50 W ถึง 1 kW), SGMJV (medium inertia, 50 ถึง 750 W), SGMEV (low และ medium inertia, 100 W ถึง 1.5 kW, เลือก IP67 ได้), SGMSV (low inertia, ตั้งแต่ 1 kW), SGMGV (medium inertia, 300 W ถึง 15 kW) และ SGMVV รุ่น Large Capacity (22 ถึง 55 kW) ส่วนมอเตอร์ direct drive SGMCS ขับโหลดได้โดยไม่ต้องใช้เกียร์ มอเตอร์ใช้ encoder 20 บิต (1,048,576 พัลส์ต่อรอบ) และ SERVOPACK มี speed loop response 1.6 kHz รับโหลดเกิน 350% ได้ 3 ถึง 5 วินาที มี Safe Torque Off เป็นมาตรฐาน และรับคำสั่งแบบ analog/pulse train, MECHATROLINK-II หรือ MECHATROLINK-III ทาง Yaskawa ระบุว่า SGMJV, SGMAV, SGMSV, SGMGV และ SGMMV เป็นสินค้า legacy ยังสั่งซื้อได้ แต่ไม่แนะนำสำหรับงานใหม่ เอกสาร Sigma-5 to Sigma-7 Transition Guide ของ Yaskawa แนะนำให้ใช้ SGM7J แทน SGMJV, SGM7A แทน SGMAV และ SGMSV, SGM7G แทน SGMGV และ SGD7S แทน SGDV",
+  "key_specs": [
+    {
+      "value": "3.3 W–55 kW",
+      "label_en": "Rated output",
+      "label_th": "กำลังพิกัด",
+      "note_en": "Rotary motors, SGMMV to SGMVV",
+      "note_th": "มอเตอร์แบบหมุน SGMMV ถึง SGMVV"
+    },
+    {
+      "value": "20-bit",
+      "label_en": "Encoder resolution",
+      "label_th": "ความละเอียด encoder",
+      "note_en": "1,048,576 pulses per revolution",
+      "note_th": "1,048,576 พัลส์ต่อรอบ"
+    },
+    {
+      "value": "1.6 kHz",
+      "label_en": "Speed response",
+      "label_th": "Speed response",
+      "note_en": "Speed loop frequency response",
+      "note_th": "ความถี่ตอบสนองของ speed loop"
+    },
+    {
+      "value": "350%",
+      "label_en": "Overload",
+      "label_th": "โหลดเกิน",
+      "note_en": "For 3 to 5 s",
+      "note_th": "นาน 3 ถึง 5 วินาที"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "stack-2",
+      "title_en": "Wide power range",
+      "title_th": "ช่วงกำลังกว้าง",
+      "body_en": "Rotary motors from 3.3 W up to 55 kW",
+      "body_th": "มอเตอร์แบบหมุนตั้งแต่ 3.3 W ถึง 55 kW",
+      "note_en": "SGMMV to SGMVV Large Capacity",
+      "note_th": "SGMMV ถึง SGMVV รุ่น Large Capacity",
+      "image": ""
+    },
+    {
+      "icon": "target",
+      "title_en": "20-bit encoder",
+      "title_th": "Encoder 20 บิต",
+      "body_en": "1,048,576 pulses per revolution for precise positioning",
+      "body_th": "1,048,576 พัลส์ต่อรอบ กำหนดตำแหน่งได้แม่นยำ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "stopwatch",
+      "title_en": "Short settling time",
+      "title_th": "Settling time สั้น",
+      "body_en": "1.6 kHz speed loop settles in 0 to 4 ms",
+      "body_th": "Speed loop 1.6 kHz เข้าตำแหน่งได้ใน 0 ถึง 4 ms",
+      "note_en": "With one-parameter tuning",
+      "note_th": "เมื่อใช้ one-parameter tuning",
+      "image": ""
+    },
+    {
+      "icon": "wand",
+      "title_en": "Tuning-less function",
+      "title_th": "ฟังก์ชัน Tuning-less",
+      "body_en": "Runs without adjustment up to 20x load inertia",
+      "body_th": "ทำงานได้โดยไม่ต้องปรับจูน รองรับโหลด inertia สูงสุด 20 เท่า",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "wave-sine",
+      "title_en": "Vibration suppression",
+      "title_th": "ลดการสั่นสะเทือน",
+      "body_en": "Cuts vibration during motion and at standstill",
+      "body_th": "ลดการสั่นขณะเคลื่อนที่และขณะหยุด",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "Safe Torque Off",
+      "title_th": "Safe Torque Off",
+      "body_en": "Built into every SGDV SERVOPACK",
+      "body_th": "มีในตัว SERVOPACK SGDV ทุกรุ่น",
+      "note_en": "SS1, SS2 and SLS with SGDV-OSA01A module",
+      "note_th": "SS1, SS2 และ SLS เมื่อใช้โมดูล SGDV-OSA01A",
+      "image": ""
+    },
+    {
+      "icon": "network",
+      "title_en": "Command interfaces",
+      "title_th": "รูปแบบคำสั่ง",
+      "body_en": "Analog/pulse train, MECHATROLINK-II or MECHATROLINK-III references",
+      "body_th": "รับคำสั่ง analog/pulse train, MECHATROLINK-II หรือ MECHATROLINK-III",
+      "note_en": "Other networks via option modules",
+      "note_th": "เครือข่ายอื่นผ่านโมดูลเสริม",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Σ-V servo system",
+      "title_th": "ระบบเซอร์โว Σ-V",
+      "rows": [
+        {
+          "label_en": "Rotary servo motors",
+          "label_th": "เซอร์โวมอเตอร์แบบหมุน",
+          "value": "SGMMV, SGMAV, SGMJV, SGMEV, SGMSV, SGMGV, SGMVV; 3.3 W to 55 kW"
+        },
+        {
+          "label_en": "Direct drive motors",
+          "label_th": "มอเตอร์ direct drive",
+          "value": "SGMCS"
+        },
+        {
+          "label_en": "SERVOPACK",
+          "label_th": "SERVOPACK",
+          "value": "SGDV"
+        },
+        {
+          "label_en": "Encoder",
+          "label_th": "Encoder",
+          "value": "20-bit (1,048,576 pulses per revolution)"
+        },
+        {
+          "label_en": "Safety",
+          "label_th": "ความปลอดภัย",
+          "value": "STO standard; SS1, SS2, SLS with SGDV-OSA01A"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Gantries",
+      "title_th": "เครื่อง Gantry"
+    },
+    {
+      "image": "",
+      "title_en": "Pick and place",
+      "title_th": "งาน Pick and place"
+    }
+  ],
+  "catalog_url": "https://www.yaskawa.com/delegate/getAttachment?documentId=YEA-KAEPS80000042&cmd=documents&openNewTab=true&documentName=YEA-KAEPS80000042L.pdf",
+  "model_prefixes": "SGMMV-, SGMAV-, SGMJV-, SGMEV-, SGMSV-, SGMGV-, SGMVV-, SGDV-",
+  "sources": [
+    {
+      "label": "Yaskawa Europe Sigma-5 Series brochure (YEU_MuC_Sigma5-Series_FR_v1_0513, 05/2013, French), p.3-15",
+      "url": "https://www.yaskawa.eu.com/Global%20Assets/Downloads/Brochures_Catalogues/Servo_Drives/Sigma5_Series/Sigma5_Standard/YEU_MuC_Sigma5-Series_FR_v1_0513_web.pdf"
+    },
+    {
+      "label": "Sigma-5 to Sigma-7 Transition Guide (14H-001, 01/2014), p.1-13, 29",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=14H-001&cmd=documents&openNewTab=true&documentName=Sigma-5%20to%20Sigma-7%20Transition%20Guide.pdf"
+    },
+    {
+      "label": "Large Capacity Σ-V Series Product Catalog (YAI-KAEPS80000086 Rev A-1, 06/2013), p.2-4, 16-17",
+      "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=YEA-KAEPS80000086&cmd=documents&openNewTab=true&documentName=YEA-KAEPS80000086.pdf"
+    },
+    {
+      "label": "Yaskawa America product pages SGMJV, SGMAV, SGMSV, SGMGV, SGMMV, SGMVV (legacy status, ratings)",
+      "url": "https://www.yaskawa.com/products/motion/sigma-5-servo-products/rotary-servo-motors/sgmjv"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": true,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Compatible SERVOPACK",
+        "label_th": "SERVOPACK ที่ใช้ร่วมกัน",
+        "value": "Σ-V SGDV"
+      },
+      {
+        "label_en": "Speed loop frequency response",
+        "label_th": "ความถี่ตอบสนอง speed loop",
+        "value": "1.6 kHz"
+      },
+      {
+        "label_en": "Overload capacity",
+        "label_th": "พิกัดโหลดเกิน",
+        "value": "350% for 3 to 5 s"
+      },
+      {
+        "label_en": "SERVOPACK ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม SERVOPACK",
+        "value": "0 to 55 °C without derating"
+      },
+      {
+        "label_en": "Safety functions",
+        "label_th": "ฟังก์ชันความปลอดภัย",
+        "value": "STO built into all SGDV SERVOPACKs; SS1, SS2 and SLS with SGDV-OSA01A (IEC 61508 SIL2, EN ISO 13849-1 PL d)"
+      },
+      {
+        "label_en": "Reference interfaces",
+        "label_th": "รูปแบบคำสั่ง",
+        "value": "Analog voltage/pulse train, MECHATROLINK-II, MECHATROLINK-III"
+      },
+      {
+        "label_en": "Certifications",
+        "label_th": "มาตรฐานที่ผ่าน",
+        "value": "CE, cULus, RoHS"
+      },
+      {
+        "label_en": "Setup software",
+        "label_th": "ซอฟต์แวร์ตั้งค่า",
+        "value": "SigmaWin+"
+      }
+    ],
+    "columns": [
+      {
+        "key": "inertia",
+        "label_en": "Inertia",
+        "label_th": "Inertia",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "voltage",
+        "label_en": "Power supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "unit": "V",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "output",
+        "label_en": "Rated output",
+        "label_th": "กำลังพิกัด",
+        "unit": "kW",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "torque",
+        "label_en": "Rated torque",
+        "label_th": "แรงบิดพิกัด",
+        "unit": "Nm",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "peak_torque",
+        "label_en": "Instantaneous peak torque",
+        "label_th": "แรงบิดสูงสุดชั่วขณะ",
+        "unit": "Nm",
+        "tab": "",
+        "short_label_en": "Peak torque (Nm)",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "rated_speed",
+        "label_en": "Rated speed",
+        "label_th": "ความเร็วพิกัด",
+        "unit": "min-1",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "max_speed",
+        "label_en": "Max. speed",
+        "label_th": "ความเร็วสูงสุด",
+        "unit": "min-1",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "encoder",
+        "label_en": "Encoder",
+        "label_th": "Encoder",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "SGMMV",
+        "specs": {
+          "inertia": "Low",
+          "voltage": "–",
+          "output": "0.0033–0.03",
+          "torque": "0.0105–0.0955",
+          "peak_torque": "0.0263–0.286",
+          "rated_speed": "–",
+          "max_speed": "6,000",
+          "encoder": "–"
+        }
+      },
+      {
+        "model_code": "SGMAV",
+        "specs": {
+          "inertia": "Low",
+          "voltage": "200",
+          "output": "0.05–1.0",
+          "torque": "0.159–3.18",
+          "peak_torque": "0.477–9.55",
+          "rated_speed": "–",
+          "max_speed": "6,000",
+          "encoder": "20-bit"
+        }
+      },
+      {
+        "model_code": "SGMJV",
+        "specs": {
+          "inertia": "Medium",
+          "voltage": "200",
+          "output": "0.05–0.75",
+          "torque": "0.159–2.39",
+          "peak_torque": "0.557–8.36",
+          "rated_speed": "–",
+          "max_speed": "6,000",
+          "encoder": "–"
+        }
+      },
+      {
+        "model_code": "SGMEV",
+        "specs": {
+          "inertia": "Low and medium",
+          "voltage": "–",
+          "output": "0.1–1.5",
+          "torque": "0.318–4.77",
+          "peak_torque": "0.955–14.3",
+          "rated_speed": "–",
+          "max_speed": "5,000",
+          "encoder": "–"
+        }
+      },
+      {
+        "model_code": "SGMSV",
+        "specs": {
+          "inertia": "Low",
+          "voltage": "200 / 400",
+          "output": "1.0–5.0",
+          "torque": "3.18–15.8",
+          "peak_torque": "9.54–47.6",
+          "rated_speed": "–",
+          "max_speed": "6,000",
+          "encoder": "20-bit"
+        }
+      },
+      {
+        "model_code": "SGMGV",
+        "specs": {
+          "inertia": "Medium",
+          "voltage": "200 / 400",
+          "output": "0.3–15",
+          "torque": "1.96–95.4",
+          "peak_torque": "5.88–224",
+          "rated_speed": "–",
+          "max_speed": "3,000",
+          "encoder": "–"
+        }
+      },
+      {
+        "model_code": "SGMVV",
+        "specs": {
+          "inertia": "–",
+          "voltage": "200 / 400",
+          "output": "22–55",
+          "torque": "140–537",
+          "peak_torque": "350–1,182",
+          "rated_speed": "800 / 1,500",
+          "max_speed": "1,300–2,000",
+          "encoder": "20-bit"
+        }
+      },
+      {
+        "model_code": "SGMCS",
+        "specs": {
+          "inertia": "–",
+          "voltage": "–",
+          "output": "–",
+          "torque": "–",
+          "peak_torque": "6–600",
+          "rated_speed": "150–200",
+          "max_speed": "250–500",
+          "encoder": "–"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "SGDV-□□□□01A",
+        "category_en": "SERVOPACK",
+        "category_th": "SERVOPACK",
+        "description_en": "Analog voltage/pulse train reference",
+        "description_th": "รับคำสั่ง analog voltage/pulse train"
+      },
+      {
+        "model_code": "SGDV-□□□□11A",
+        "category_en": "SERVOPACK",
+        "category_th": "SERVOPACK",
+        "description_en": "MECHATROLINK-II communications reference",
+        "description_th": "รับคำสั่งผ่าน MECHATROLINK-II"
+      },
+      {
+        "model_code": "SGDV-□□□□21A",
+        "category_en": "SERVOPACK",
+        "category_th": "SERVOPACK",
+        "description_en": "MECHATROLINK-III communications reference",
+        "description_th": "รับคำสั่งผ่าน MECHATROLINK-III"
+      },
+      {
+        "model_code": "SGDV-COA",
+        "category_en": "Converter",
+        "category_th": "คอนเวอร์เตอร์",
+        "description_en": "Resistive regenerative converter for Large Capacity SGDV",
+        "description_th": "คอนเวอร์เตอร์แบบ resistive regenerative สำหรับ SGDV รุ่น Large Capacity"
+      },
+      {
+        "model_code": "SGDV-OSA01A",
+        "category_en": "Safety module",
+        "category_th": "โมดูลความปลอดภัย",
+        "description_en": "Adds SS1, SS2 and SLS safety functions",
+        "description_th": "เพิ่มฟังก์ชันความปลอดภัย SS1, SS2 และ SLS"
+      },
+      {
+        "model_code": "SGDV-OFA01A",
+        "category_en": "Fully-closed module",
+        "category_th": "โมดูล Fully-closed",
+        "description_en": "Fully-closed loop control option",
+        "description_th": "โมดูลเสริมสำหรับควบคุมแบบ fully-closed loop"
+      },
+      {
+        "model_code": "SGDV-OFB01A",
+        "category_en": "Feedback option",
+        "category_th": "โมดูลรับสัญญาณ feedback",
+        "description_en": "Sin/Cos and serial encoders (EnDat, Hiperface)",
+        "description_th": "encoder แบบ Sin/Cos และแบบ serial (EnDat, Hiperface)"
+      },
+      {
+        "model_code": "SGDV-OFB03A",
+        "category_en": "Feedback option",
+        "category_th": "โมดูลรับสัญญาณ feedback",
+        "description_en": "A quad B encoders",
+        "description_th": "encoder แบบ A quad B"
+      },
+      {
+        "model_code": "SGDV-OFB04A",
+        "category_en": "Feedback option",
+        "category_th": "โมดูลรับสัญญาณ feedback",
+        "description_en": "Resolver",
+        "description_th": "Resolver"
+      },
+      {
+        "model_code": "JUSP-OP05A-1-E",
+        "category_en": "Digital operator",
+        "category_th": "Digital operator",
+        "description_en": "Parameter setting and monitoring",
+        "description_th": "ตั้งค่าพารามิเตอร์และดูสถานะ"
+      },
+      {
+        "model_code": "MP2600iec",
+        "category_en": "Motion controller",
+        "category_th": "Motion controller",
+        "description_en": "Single-axis controller module, IEC 61131-3, EtherNet/IP and Modbus TCP",
+        "description_th": "โมดูลคอนโทรลเลอร์ 1 แกน IEC 61131-3 มี EtherNet/IP และ Modbus TCP"
+      }
+    ]
+  },
+  "_report": {
+    "status": "partial",
+    "family_name": "Sigma-5 = Σ-V (Yaskawa). FR brochure title 'Série Sigma-5'; transition guide 'Sigma-5 to Sigma-7'; yaskawa.com category 'Sigma-5 Servo Products'.",
+    "families_check": "All 8 DB motor families are listed as Σ-V/Sigma-5 motors in documents: SGMMV, SGMAV, SGMEV, SGMVV, SGMJV, SGMGV, SGMSV and SGMCS (FR brochure p.7 'Servomoteurs rotatifs' and direct drive section; SGMVV also yaskawa.com Sigma-5 page and Large Capacity Σ-V catalog). Note: SGMCS direct drive motors are also used with Σ-7 (see sgm.json); check overlap before linking. Transition guide also names SGMPS as a Σ-V motor (not in DB list).",
+    "source_files": [
+      {
+        "file": "YEU_MuC_Sigma5-Series_FR_v1_0513_web.pdf",
+        "revision": "YEU_MuC_Sigma5-Series_FR_v1_0513, printed May 2013, 5,076,085 bytes (French; no English edition found on yaskawa.eu.com)",
+        "url": "https://www.yaskawa.eu.com/Global%20Assets/Downloads/Brochures_Catalogues/Servo_Drives/Sigma5_Series/Sigma5_Standard/YEU_MuC_Sigma5-Series_FR_v1_0513_web.pdf",
+        "pages_used": "3 (3.3 W to 55 kW), 5 (five reasons: 1.6 kHz, 350% overload, 0-55 °C, STO, 20-bit 1,048,576 pulses, tuning), 6-7 (motor families, ranges, torques, speeds), 9 (gantry, pick & place), 10 (networks), 11 (OFB options), 12 (safety SIL2/PL d), 13 (MP2600iec), 14 (vibration suppression, tuning-less 20x inertia, settling times), 16 (CE, cULus, RoHS)"
+      },
+      {
+        "file": "Sigma-5 to Sigma-7 Transition Guide.pdf",
+        "revision": "14H-001, first version 7 Jan 2014, ~3 MB",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=14H-001&cmd=documents&openNewTab=true&documentName=Sigma-5%20to%20Sigma-7%20Transition%20Guide.pdf",
+        "pages_used": "1-3 (precautions, SGDV interface types, recommended replacements), 5-6 (replacement lists), 7-8 (encoder codes), 13 (SGMJV/SGMAV/SGMSV characteristics)"
+      },
+      {
+        "file": "YEA-KAEPS80000086.pdf",
+        "revision": "YAI-KAEPS80000086 Rev A-1, 6/15/2013, 8.7 MB",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=YEA-KAEPS80000086&cmd=documents&openNewTab=true&documentName=YEA-KAEPS80000086.pdf",
+        "pages_used": "2 (SGMVV/SGDV model designation, interface codes 01/11/21), 4 (SGMVV ratings, IP44, 20-bit), 16-17 (SGDV specs)"
+      },
+      {
+        "file": "yaskawa.com product pages (HTML, via WebFetch)",
+        "revision": "fetched 2026-12-21",
+        "url": "https://www.yaskawa.com/products/motion/sigma-5-servo-products/rotary-servo-motors/sgmjv",
+        "pages_used": "sgmjv, sgmav, sgmsv, sgmgv, sgmmv, sgmvv pages and sigma-5-servo-products overview (legacy statements, voltages, power ranges); sgmev page returned 404"
+      }
+    ],
+    "discontinued": [
+      {
+        "model": "SGMJV, SGMAV, SGMSV, SGMGV, SGMMV",
+        "text": "'The SG□□V is a legacy product and no longer promoted.' 'Legacy products can still be purchased, but are not intended for new applications.'",
+        "source": "yaskawa.com product pages sgmjv/sgmav/sgmsv/sgmgv/sgmmv"
+      },
+      {
+        "model": "SGDV / Σ-V motors",
+        "text": "Transition guide 14H-001 recommends SGM7J (SGMJV), SGM7A (SGMAV, SGMSV), SGM7P (SGMPS), SGM7G (SGMGV), SGD7S (SGDV).",
+        "source": "https://www.yaskawa.com/delegate/getAttachment?documentId=14H-001&cmd=documents&openNewTab=true&documentName=Sigma-5%20to%20Sigma-7%20Transition%20Guide.pdf"
+      }
+    ],
+    "empty_fields": [
+      "applications_en / applications_th",
+      "highlights[].image / application_items[].image",
+      "comparison: rated speed for all families except SGMVV and SGMCS; encoder for SGMMV, SGMJV, SGMEV, SGMGV, SGMCS; voltage for SGMMV, SGMEV, SGMCS; inertia for SGMVV, SGMCS; output and rated torque for SGMCS"
+    ],
+    "inferred": [
+      {
+        "field": "tagline / tagline_th",
+        "text": "Whole text",
+        "why": "Summarized from FR brochure p.3-7."
+      },
+      {
+        "field": "description / description_th",
+        "text": "Whole paragraph",
+        "why": "Summarized and translated from FR brochure p.3-14, transition guide p.2, LC catalog p.2 and yaskawa.com legacy statements."
+      },
+      {
+        "field": "highlights",
+        "text": "All titles and bodies",
+        "why": "Condensed and translated from FR brochure p.5, 10, 12, 14; title wording by editor."
+      },
+      {
+        "field": "key_specs",
+        "text": "3.3 W–55 kW, 20-bit, 1.6 kHz, 350%",
+        "why": "From FR brochure p.3, 5."
+      },
+      {
+        "field": "application_items",
+        "text": "Gantries, Pick and place",
+        "why": "Translated from FR brochure p.9 'Portique', 'Pick & Place' (third item 'Faisceau' unclear, left out)."
+      },
+      {
+        "field": "comparison.common Reference interfaces",
+        "text": "Analog voltage/pulse train, MECHATROLINK-II, MECHATROLINK-III",
+        "why": "Interface codes 01/11/21 from LC catalog p.2 and transition guide p.1 (SGDV-□□□A01A/A11A/A21A); assumed common to all SGDV."
+      },
+      {
+        "field": "comparison.common SERVOPACK ambient temperature / Overload / Speed loop",
+        "text": "0 to 55 °C, 350% 3-5 s, 1.6 kHz",
+        "why": "Translated from FR brochure p.5 family-wide claims."
+      },
+      {
+        "field": "comparison.models",
+        "text": "One row per motor family with ranges",
+        "why": "Rows = motor families by instruction; ranges from FR brochure p.7 (French decimal commas converted)."
+      },
+      {
+        "field": "comparison.accessories SGDV-□□□□01A/11A/21A",
+        "text": "Model code pattern",
+        "why": "Built from LC catalog model designation and transition guide SGDV-□□□A01A wording."
+      },
+      {
+        "field": "symbols lost in PDF text extraction",
+        "text": "é, °, ±, Σ, ×",
+        "why": "pdftotext output replacement characters; restored by editor."
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "label": "Σ-V Series Product Catalog YEA-KAEPS80000042 (rev L) — >10 MB (WebFetch limit exceeded); per-model ratings, encoders, voltages of SGMMV/SGMEV/SGMCS",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=YEA-KAEPS80000042&cmd=documents&openNewTab=true&documentName=YEA-KAEPS80000042L.pdf"
+      },
+      {
+        "label": "Σ-V Series User's Manual Design and Maintenance Rotary Motors SIEPS80000043 — returned login page",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPS80000043&cmd=documents&openNewTab=true&documentName=sieps80000043m_18_0.pdf"
+      }
+    ],
+    "comparison_sources": [
+      {
+        "label": "Sigma-5 brochure FR p.5-7",
+        "url": "https://www.yaskawa.eu.com/Global%20Assets/Downloads/Brochures_Catalogues/Servo_Drives/Sigma5_Series/Sigma5_Standard/YEU_MuC_Sigma5-Series_FR_v1_0513_web.pdf"
+      },
+      {
+        "label": "Large Capacity Σ-V catalog p.2-4",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=YEA-KAEPS80000086&cmd=documents&openNewTab=true&documentName=YEA-KAEPS80000086.pdf"
+      },
+      {
+        "label": "Transition guide 14H-001 p.1-13",
+        "url": "https://www.yaskawa.com/delegate/getAttachment?documentId=14H-001&cmd=documents&openNewTab=true&documentName=Sigma-5%20to%20Sigma-7%20Transition%20Guide.pdf"
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison.models[SGMSV].specs.output / torque / peak_torque",
+        "text": "1.0–5.0 kW, 3.18–15.8 Nm, 9.54–47.6 Nm",
+        "why": "FR brochure p.7 says SGMSV 1–5 kW; yaskawa.com SGMSV page says '1 - 7kW, low inertia' and lists SGMSV-40A/-50A/-70A (rated torque up to 22.3 Nm, peak up to 54 Nm). FR brochure value used; check catalog KAEPS80000042.",
+        "source": "FR brochure p.7 / https://www.yaskawa.com/products/motion/sigma-5-servo-products/rotary-servo-motors/sgmsv"
+      },
+      {
+        "field": "comparison.models[SGMVV].specs.inertia",
+        "text": "–",
+        "why": "FR brochure p.7 says SGMVV 'faible inertie' (low inertia); yaskawa.com Sigma-5 page says '22kW-55kW, Medium Intertia'. Left '–'.",
+        "source": "FR brochure p.7 / https://www.yaskawa.com/products/motion/sigma-5-servo-products"
+      },
+      {
+        "field": "comparison.models[SGMCS].specs",
+        "text": "peak 6–600 Nm, rated speed 150–200, max 250–500",
+        "why": "FR brochure p.7 direct drive columns are misaligned in text extraction; rated torque printed as '5 - 15,8' (small) and '15,8 - 200' (medium) which do not fit peak 6–105 Nm; rated torque left '–'. SGMCS also sold for Σ-7.",
+        "source": "FR brochure p.7"
+      },
+      {
+        "field": "comparison.models[SGMMV].specs.voltage",
+        "text": "–",
+        "why": "yaskawa.com SGMMV table lists 24/48 VDC models (SGMMV-□□E) under a '200 V Model' header, with footnote that only the 25 mm flange can be used with 200 VAC. Left '–'.",
+        "source": "https://www.yaskawa.com/products/motion/sigma-5-servo-products/rotary-servo-motors/sgmmv"
+      },
+      {
+        "field": "comparison.models[SGMVV].specs.max_speed",
+        "text": "1,300–2,000",
+        "why": "LC catalog p.4: 2000 min-1 for 1500 min-1 rated models, 1300 for 800 min-1 rated models; FR brochure p.7 says max 2000.",
+        "source": "YAI-KAEPS80000086 p.4"
+      },
+      {
+        "field": "comparison.models[*].specs.encoder",
+        "text": "20-bit for SGMAV, SGMSV, SGMVV only",
+        "why": "Transition guide p.8 model codes show 20-bit absolute/incremental for SGMAV/SGMSV; LC catalog p.4 for SGMVV. FR brochure p.5 says 20-bit (1,048,576 pulses) family-wide but other families not confirmed per model; SGMJV code table also lists 13-bit incremental.",
+        "source": "14H-001 p.7-8; FR p.5"
+      },
+      {
+        "field": "is_legacy",
+        "text": "true",
+        "why": "yaskawa.com marks SGMJV, SGMAV, SGMSV, SGMGV, SGMMV as legacy; no statement found for SGMVV, SGMEV (page 404) or SGMCS.",
+        "source": "yaskawa.com product pages"
+      },
+      {
+        "field": "catalog_url",
+        "text": "https://www.yaskawa.com/delegate/getAttachment?documentId=YEA-KAEPS80000042&cmd=documents&openNewTab=true&documentName=YEA-KAEPS80000042L.pdf",
+        "why": "Official Σ-V catalog linked from yaskawa.com product pages; WebFetch got a login page once and >10 MB another time. Consider FR brochure URL instead.",
+        "source": "https://www.yaskawa.com/delegate/getAttachment?documentId=YEA-KAEPS80000042&cmd=documents&openNewTab=true&documentName=YEA-KAEPS80000042L.pdf"
+      },
+      {
+        "field": "common Safety functions",
+        "text": "IEC 61508 SIL2, EN ISO 13849-1 PL d",
+        "why": "FR brochure p.12 table applies to SGDV-OSA01A safety functions; LC catalog p.16 states HWBB EN954 cat. 3, IEC61508 SIL2.",
+        "source": "FR p.12; YAI-KAEPS80000086 p.16"
+      }
+    ]
+  }
+}
