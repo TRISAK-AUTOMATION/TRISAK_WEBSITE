@@ -1,4 +1,4 @@
--- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124 exported 2026-12-25T08:53:36.688Z
+-- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125 exported 2026-12-25T09:26:57.399Z
 
 BEGIN;
 
@@ -1534,6 +1534,22 @@ Three-phase voltage asymmetry checks', 'แจ้งเตือนแรงด�
 ตรวจสอบแรงดัน 3 เฟสไม่สมดุล', NULL, true, NULL, 'K8AB-', '[{"url":"https://socialsolution.omron.com/aso/download/K8AB-VS_E.pdf","label":"K8AB-VS instruction manual, Japanese (9419051-1 E)"},{"url":"https://socialsolution.omron.com/aso/download/K8AB-VW_C.pdf","label":"K8AB-VW instruction manual, Japanese (9419052-0 C)"},{"url":"https://socialsolution.omron.com/aso/download/K8AB-PH_C.pdf","label":"K8AB-PH instruction manual, Japanese (9419054-6 C)"},{"url":"https://socialsolution.omron.com/aso/download/K8AB-PM_C.pdf","label":"K8AB-PM instruction manual, Japanese (9419056-2 C)"},{"url":"https://socialsolution.omron.com/aso/download/K8AB-PA_C.pdf","label":"K8AB-PA instruction manual, Japanese (9419053-8 C)"},{"url":"https://socialsolution.omron.com/aso/download/K8AB-PW_C.pdf","label":"K8AB-PW instruction manual, Japanese (9419057-0 C)"}]'::jsonb, '[{"image":"","title_en":"Overvoltage and undervoltage alarms","title_th":"แจ้งเตือนแรงดันเกินและแรงดันตก"},{"image":"","title_en":"Motor supply phase loss checks","title_th":"ตรวจสอบเฟสขาดของไฟเลี้ยงมอเตอร์"},{"image":"","title_en":"Phase sequence checks","title_th":"ตรวจสอบลำดับเฟส"},{"image":"","title_en":"Three-phase voltage asymmetry checks","title_th":"ตรวจสอบแรงดัน 3 เฟสไม่สมดุล"}]'::jsonb)
 ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
 
+INSERT INTO series (id, brand_id, category_id, name, slug, tagline, description, image_url, is_new, sort_order, is_active, updated_at, tagline_th, description_th, key_specs, highlights, spec_groups, applications_en, applications_th, catalog_url, is_legacy, replaced_by_id, model_prefixes, sources, application_items)
+VALUES (125, 1, 960, 'K8AK Series', 'k8ak-series', 'Single-phase current monitoring relays for overcurrent and undercurrent, 22.5 mm wide.', 'The K8AK current relays watch a single-phase load and switch an output when the current goes above or below the set limit. They are used to monitor current in industrial facilities and equipment.
+
+The K8AK-AS checks for overcurrent or undercurrent and has one relay output. The K8AK-AW checks two limits at the same time, with a separate setting and relay output for each. It can also use both limits on the same side, so that the first one works as a pre-alarm.
+
+Both types come in three input versions. Version 1 measures up to 500 mA. Version 2 measures up to 8 A (K8AK-AS2) or 5 A (K8AK-AW2) and also works with commercial current transformers (CTs). Version 3 measures 10 to 200 A through the Omron K8AC-CT200L CT, and it is the version to use for motor loads.', NULL, false, 0, true, '2026-12-25T09:26:44.817Z', 'รีเลย์ตรวจสอบกระแสเฟสเดียว สำหรับกระแสเกินและกระแสต่ำ ตัวเครื่องกว้าง 22.5 mm', 'รีเลย์กระแส K8AK ตรวจวัดกระแสของโหลดเฟสเดียว และสั่งงานเอาต์พุตเมื่อกระแสสูงหรือต่ำกว่าค่าที่ตั้งไว้ ใช้ตรวจสอบกระแสในโรงงานและเครื่องจักรอุตสาหกรรม
+
+K8AK-AS ตรวจกระแสเกินหรือกระแสต่ำอย่างใดอย่างหนึ่ง มีเอาต์พุตรีเลย์ 1 ชุด ส่วน K8AK-AW ตรวจสองขีดจำกัดพร้อมกัน โดยแยกการตั้งค่าและเอาต์พุตรีเลย์ของแต่ละขีดจำกัด และยังตั้งให้ทั้งสองขีดจำกัดอยู่ด้านเดียวกันได้ เพื่อใช้ค่าแรกเป็นการเตือนล่วงหน้า
+
+ทั้งสองแบบมีอินพุตให้เลือก 3 รุ่น รุ่น 1 วัดได้ถึง 500 mA รุ่น 2 วัดได้ถึง 8 A (K8AK-AS2) หรือ 5 A (K8AK-AW2) และใช้กับหม้อแปลงกระแส (CT) ทั่วไปได้ รุ่น 3 วัดได้ 10 ถึง 200 A ผ่าน CT ของ Omron รุ่น K8AC-CT200L และเป็นรุ่นที่ต้องใช้กับโหลดมอเตอร์', '[{"value":"2 mA–200 A","note_en":"Depending on model","note_th":"ขึ้นอยู่กับรุ่น","label_en":"Setting range","label_th":"ช่วงตั้งค่ากระแส"},{"value":"0.1–30 s","note_en":"Adjustable","note_th":"ปรับตั้งได้","label_en":"Operating time","label_th":"เวลาทำงาน"},{"value":"5 A","note_en":"250 VAC or 30 VDC, resistive load","note_th":"250 VAC หรือ 30 VDC โหลดตัวต้านทาน","label_en":"Relay output","label_th":"เอาต์พุตรีเลย์"},{"value":"22.5 mm","note_en":"DIN Track mounting","note_th":"ติดราง DIN","label_en":"Width","label_th":"ความกว้าง"}]'::jsonb, '[{"icon":"activity","image":"","body_en":"One relay watches overcurrent and undercurrent simultaneously","body_th":"รีเลย์ตัวเดียวตรวจทั้งกระแสเกินและกระแสต่ำ","note_en":"K8AK-AW","note_th":"K8AK-AW","title_en":"Two limits together","title_th":"ตรวจสองขีดจำกัดพร้อมกัน"},{"icon":"alert-triangle","image":"","body_en":"Warns at a first limit before the main alarm","body_th":"เตือนที่ขีดจำกัดแรกก่อนถึงการเตือนหลัก","note_en":"K8AK-AW","note_th":"K8AK-AW","title_en":"Pre-alarm mode","title_th":"โหมดเตือนล่วงหน้า"},{"icon":"gauge","image":"","body_en":"Measures small signals and loads up to 200 A","body_th":"วัดได้ตั้งแต่สัญญาณต่ำจนถึงโหลด 200 A","note_en":"Over 8 A needs the K8AC-CT200L","note_th":"เกิน 8 A ต้องใช้ K8AC-CT200L","title_en":"Wide current range","title_th":"ช่วงกระแสกว้าง"},{"icon":"stopwatch","image":"","body_en":"Ignores inrush current for up to 30 s","body_th":"ไม่เตือนจากกระแสกระชากได้นานถึง 30 s","note_en":"Overcurrent operation only","note_th":"เฉพาะการตรวจกระแสเกิน","title_en":"Startup lock","title_th":"ล็อกตอนเริ่มทำงาน"},{"icon":"refresh","image":"","body_en":"DIP switch sets manual or automatic resetting","body_th":"ตั้งรีเซ็ตเองหรืออัตโนมัติด้วย DIP switch","note_en":"","note_th":"","title_en":"Selectable reset","title_th":"เลือกวิธีรีเซ็ตได้"},{"icon":"bulb","image":"","body_en":"Show power, relay output and alarm state","body_th":"แสดงสถานะไฟเลี้ยง รีเลย์ และการเตือน","note_en":"","note_th":"","title_en":"Status LEDs","title_th":"ไฟ LED แสดงสถานะ"},{"icon":"shield","image":"","body_en":"Current inputs are separated from the power supply","body_th":"อินพุตกระแสแยกจากวงจรไฟเลี้ยง","note_en":"","note_th":"","title_en":"Isolated inputs","title_th":"อินพุตแยกวงจร"}]'::jsonb, '[{"rows":[{"value":"2 mA–200 A, depending on model","label_en":"Setting range","label_th":"ช่วงตั้งค่ากระแส"},{"value":"0.1–30 s","label_en":"Operating time","label_th":"เวลาทำงาน"},{"value":"0–30 s, overcurrent operation only","label_en":"Startup lock","label_th":"เวลาล็อกตอนเริ่มทำงาน"}],"title_en":"Monitoring","title_th":"การตรวจสอบ"},{"rows":[{"value":"1 or 2 SPDT contacts, 5 A at 250 VAC or 30 VDC","label_en":"Relay output","label_th":"เอาต์พุตรีเลย์"},{"value":"24 VAC/DC or 100–240 VAC","label_en":"Power supply","label_th":"ไฟเลี้ยง"},{"value":"22.5 × 90 × 100 mm (W × H × D)","label_en":"Size","label_th":"ขนาด"}],"title_en":"Output and mounting","title_th":"เอาต์พุตและการติดตั้ง"}]'::jsonb, 'Overload and idling checks on underwater pumps
+Detecting burnt-out light bulbs
+Motor overload monitoring', 'ตรวจสอบปั๊มจุ่มทำงานเกินกำลังหรือเดินตัวเปล่า
+ตรวจจับหลอดไฟขาด
+ตรวจสอบมอเตอร์ทำงานเกินกำลัง', 'https://files.omron.eu/downloads/latest/brochure/en/k8ak_k8ds_series_measuring_and_monitoring_relays_brochure_en.pdf?v=1677332028', false, NULL, 'K8AK-', '[{"url":"https://files.omron.eu/downloads/latest/datasheet/en/n179_k8ak-as_1-phase_current_relay_datasheet_en.pdf?v=2","label":"K8AK-AS datasheet (N179-E1-04)"},{"url":"https://files.omron.eu/downloads/latest/datasheet/en/n180_k8ak-aw_1-phase_overcurrent_undercurrent_relay_datasheet_en.pdf?v=1","label":"K8AK-AW datasheet (N180-E1-05)"},{"url":"https://files.omron.eu/downloads/latest/brochure/en/k8ak_k8ds_series_measuring_and_monitoring_relays_brochure_en.pdf?v=1677332028","label":"K8AK / K8DS brochure"}]'::jsonb, '[{"image":"","title_en":"Overload and idling checks on underwater pumps","title_th":"ตรวจสอบปั๊มจุ่มทำงานเกินกำลังหรือเดินตัวเปล่า"},{"image":"","title_en":"Detecting burnt-out light bulbs","title_th":"ตรวจจับหลอดไฟขาด"},{"image":"","title_en":"Motor overload monitoring","title_th":"ตรวจสอบมอเตอร์ทำงานเกินกำลัง"}]'::jsonb)
+ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
+
 SELECT setval(pg_get_serial_sequence('series', 'id'), GREATEST((SELECT max(id) FROM series), 1));
 
 UPDATE products SET series_id = 7 WHERE id IN (414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643) AND series_id IS NULL;
@@ -1568,7 +1584,7 @@ UPDATE products SET series_id = 84 WHERE id IN (1500, 1501, 1502, 1503, 1504, 15
 
 UPDATE products SET series_id = 86 WHERE id IN (1222, 1223, 1224, 1225, 1226) AND series_id IS NULL;
 
-DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124);
+DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125);
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (7, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '12 to 24 VDC ±10%, ripple (p-p) 10% max.', 0);
 
@@ -4668,7 +4684,65 @@ INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_orde
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (124, 'Applicable standards', 'มาตรฐาน', 'EN 60255-5/-6, EN 60664-1 (safety), EN 61326+A1 (EMC, industrial)', 15);
 
-DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124);
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Power supply', 'ไฟเลี้ยง', '24 VAC/DC or 100–240 VAC, chosen when ordering', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Power consumption', 'กำลังไฟฟ้า', '24 VAC/DC: 2.0 VA / 1.1 W max.; 100–240 VAC: 4.6 VA max.', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Allowable supply voltage', 'ช่วงไฟเลี้ยงที่ใช้ได้', '85–110% of rated voltage, 50/60 Hz ±5 Hz', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Operating value setting', 'การตั้งค่าทำงาน', '10–100% of the maximum of the setting range', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Operating time', 'เวลาทำงาน', '0.1–30 s', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Startup lock', 'เวลาล็อกตอนเริ่มทำงาน', '0–30 s, overcurrent operation only', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Reset method', 'วิธีรีเซ็ต', 'Manual or automatic (DIP switch); manual: turn off the supply for 1 s or longer', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Repeat accuracy', 'ความแม่นยำซ้ำ', 'Operating value: ±0.5% full scale; operating time: ±50 ms (at 25 °C, 65% RH)', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Relay rating', 'พิกัดรีเลย์', '5 A at 250 VAC or 30 VDC, resistive load; 1,250 VA / 150 W max.', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Minimum relay load', 'โหลดรีเลย์ต่ำสุด', '5 VDC, 10 mA (reference)', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Relay life', 'อายุรีเลย์', 'Mechanical: 10 million operations min.; electrical: 50,000 at 5 A, 100,000 at 3 A', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Indicators', 'ไฟแสดงสถานะ', 'Power (green), relay output (yellow), alarm (red)', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Switch-mode power supply loads', 'โหลดแหล่งจ่ายไฟสวิตชิ่ง', 'Cannot be monitored', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Operating temperature', 'อุณหภูมิใช้งาน', '-20 to 60 °C (no condensation or icing)', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Storage temperature', 'อุณหภูมิจัดเก็บ', '-25 to 65 °C (no condensation or icing)', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Operating humidity', 'ความชื้นใช้งาน', '25–85% (no condensation)', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Altitude', 'ระดับความสูง', '2,000 m max.', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Terminals', 'ขั้วต่อ', 'Screw terminals, 0.49–0.59 N·m; solid wire 2.5 mm², or AWG16 / AWG18 twisted wire with ferrules', 17);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Mounting', 'การติดตั้ง', 'DIN Track', 18);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Dimensions', 'ขนาด', '22.5 × 90 × 100 mm (W × H × D)', 19);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Weight', 'น้ำหนัก', 'Approx. 150 g', 20);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Case', 'ตัวเครื่อง', 'PC and ABS, UL 94 V-0', 21);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Insulation resistance', 'ความต้านทานฉนวน', '20 MΩ min.', 22);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Dielectric strength', 'ความทนแรงดันฉนวน', '2,000 VAC for 1 min', 23);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Noise immunity', 'ความทนสัญญาณรบกวน', '1,500 V at power supply terminals, common and normal mode', 24);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Vibration resistance', 'ความทนการสั่นสะเทือน', '10–55 Hz, 0.35 mm single amplitude, 10 sweeps of 5 min each in X, Y and Z directions', 25);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Shock resistance', 'ความทนแรงกระแทก', '100 m/s², 3 times each in 6 directions', 26);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Degree of protection', 'ระดับการป้องกัน', 'Terminals: IP20', 27);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (125, 'Applicable standards', 'มาตรฐาน', 'EN 60947-5-1 (safety and EMC), UL 508 (Recognition), CSA C22.2 No.14, KC, CCC GB/T 14048.5; units with lot number suffix HI have no CSA, KC or CCC', 28);
+
+DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125);
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (7, 'method', 'Sensing method', 'วิธีตรวจจับ', '', '', 0, '', '', 'left');
 
@@ -6752,7 +6826,31 @@ INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, 
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (124, 'lock', 'Startup lock', 'เวลาล็อกตอนเริ่มจ่ายไฟ', 's', 'Operation', 9, '', '', 'left');
 
-DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124);
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (125, 'function', 'Monitoring function', 'ฟังก์ชันตรวจสอบ', '', 'Input', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (125, 'setting', 'Setting ranges', 'ช่วงตั้งค่า', '', 'Input', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (125, 'terminals', 'Input terminal per range', 'ขั้วอินพุตของแต่ละช่วง', '', 'Input', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (125, 'current', 'Input current type', 'ชนิดกระแสอินพุต', '', 'Input', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (125, 'input', 'Connection', 'การต่ออินพุต', '', 'Input', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (125, 'impedance', 'Input impedance, approx.', 'อิมพีแดนซ์อินพุต (ประมาณ)', 'Ω', 'Input', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (125, 'overload', 'Overload capacity', 'ความทนโหลดเกิน', '', 'Input', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (125, 'motor', 'Motor loads', 'ใช้กับโหลดมอเตอร์', '', 'Input', 7, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (125, 'output', 'Relay output', 'เอาต์พุตรีเลย์', '', 'Operation', 8, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (125, 'drive', 'Relay operation', 'การทำงานของรีเลย์', '', 'Operation', 9, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (125, 'modes', 'Operating modes', 'โหมดการทำงาน', '', 'Operation', 10, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (125, 'hys', 'Reset hysteresis', 'ฮิสเทอรีซิสตอนรีเซ็ต', '', 'Operation', 11, '', '', 'left');
+
+DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125);
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-T61', '{"light":"Infrared LED (870 nm)","method":"Through-beam","output":"NPN","current":"35","distance":"15,000","response":"1"}'::jsonb, 0, 'E3Z-T61');
 
@@ -10934,7 +11032,19 @@ INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model)
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (124, 'K8AB-PW2', '{"pn":"220 / 230 / 240 / 277","pp":"380 / 400 / 415 / 480","lock":"1 or 5","time":"–","knobs":"Upper limit, lower limit, operating time","power":"45","output":"2 × SPDT","supply":"From the monitored input","setting":"–","function":"Over- and undervoltage (3-phase)"}'::jsonb, 12, 'K8AB-PW');
 
-DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124);
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (125, 'K8AK-AS1', '{"hys":"5–50% of operating value","drive":"Normally open or normally closed","input":"Direct","modes":"Overcurrent; undercurrent","motor":"No","output":"1 × SPDT","current":"DC or AC (45–65 Hz)","setting":"2–20 / 10–100 / 50–500 mA","function":"Over- or undercurrent","overload":"120% continuous, 150% for 1 s","impedance":"5 / 1 / 0.2","terminals":"I1 / I2 / I3"}'::jsonb, 0, 'K8AK-AS');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (125, 'K8AK-AS2', '{"hys":"5–50% of operating value","drive":"Normally open or normally closed","input":"Direct; commercial CT on 1 A and 5 A ranges","modes":"Overcurrent; undercurrent","motor":"No","output":"1 × SPDT","current":"DC or AC (45–65 Hz)","setting":"0.1–1 / 0.5–5 / 0.8–8 A","function":"Over- or undercurrent","overload":"120% continuous, 150% for 1 s","impedance":"0.12 / 0.02 / 0.02","terminals":"I1 / I2 / I3"}'::jsonb, 1, 'K8AK-AS');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (125, 'K8AK-AS3', '{"hys":"5–50% of operating value","drive":"Normally open or normally closed","input":"K8AC-CT200L only","modes":"Overcurrent; undercurrent","motor":"Yes","output":"1 × SPDT","current":"AC (45–65 Hz)","setting":"10–100 / 20–200 A","function":"Over- or undercurrent","overload":"120% continuous, 200% for 30 s, 600% for 1 s","impedance":"–","terminals":"I2 / I3"}'::jsonb, 2, 'K8AK-AS');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (125, 'K8AK-AW1', '{"hys":"5% of operating value, fixed","drive":"Normally closed","input":"Direct","modes":"Over/undercurrent; over/overcurrent; under/undercurrent","motor":"No","output":"2 × SPDT","current":"DC or AC (45–65 Hz)","setting":"2–20 / 10–100 / 50–500 mA","function":"Over- and undercurrent, together","overload":"120% continuous, 150% for 1 s","impedance":"5 / 1 / 0.2","terminals":"I1 / I2 / I3"}'::jsonb, 3, 'K8AK-AW');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (125, 'K8AK-AW2', '{"hys":"5% of operating value, fixed","drive":"Normally closed","input":"Direct or commercial CT","modes":"Over/undercurrent; over/overcurrent; under/undercurrent","motor":"No","output":"2 × SPDT","current":"DC or AC (45–65 Hz)","setting":"0.1–1 / 0.5–5 A","function":"Over- and undercurrent, together","overload":"120% continuous, 150% for 1 s","impedance":"0.12 / 0.02","terminals":"I1 / I2"}'::jsonb, 4, 'K8AK-AW');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (125, 'K8AK-AW3', '{"hys":"5% of operating value, fixed","drive":"Normally closed","input":"K8AC-CT200L only","modes":"Over/undercurrent; over/overcurrent; under/undercurrent","motor":"Yes","output":"2 × SPDT","current":"AC (45–65 Hz)","setting":"10–100 / 20–200 A","function":"Over- and undercurrent, together","overload":"120% continuous, 200% for 30 s, 600% for 1 s","impedance":"–","terminals":"I2 / I3"}'::jsonb, 5, 'K8AK-AW');
+
+DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-S65A', 'Slit', 'สลิต', 'Slit 0.5 mm dia., set for emitter and receiver (through-beam)', 'สลิต 0.5 mm dia. ชุดสำหรับตัวส่งและตัวรับ (Through-beam)', 0);
 
@@ -14005,5 +14115,7 @@ INSERT INTO series_accessories (series_id, model_code, category_en, category_th,
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (120, 'K32-P1', 'Accessory', 'อุปกรณ์เสริม', 'Rubber packing (one supplied with the meter)', 'ซีลยาง (มีให้มาพร้อมตัวเครื่อง)', 3);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (123, 'Y92A-D1A', 'Front cover', 'ฝาครอบด้านหน้า', 'Optional, sold separately', 'อุปกรณ์เสริม จำหน่ายแยก', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (125, 'K8AC-CT200L', 'Current transformer', 'หม้อแปลงกระแส (CT)', 'For K8AK-AS3 and K8AK-AW3, 10–100 A and 20–200 A AC ranges', 'สำหรับ K8AK-AS3 และ K8AK-AW3 ช่วง 10–100 A และ 20–200 A AC', 0);
 
 COMMIT;
