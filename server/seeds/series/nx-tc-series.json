@@ -1,0 +1,711 @@
+{
+  "name": "NX-TC Series",
+  "slug": "nx-tc-series",
+  "tagline": "NX I/O temperature control units with 2 or 4 PID loops in a 12 or 24 mm wide housing.",
+  "tagline_th": "ยูนิตควบคุมอุณหภูมิบน NX I/O มี PID 2 หรือ 4 ลูป ในตัวเครื่องกว้าง 12 หรือ 24 mm",
+  "description": "The NX-TC is Omron's temperature control unit for the NX I/O system. Each unit has 2 or 4 loops of built-in PID or ON/OFF control, so the controller needs no temperature control program. It connects to an NX-series CPU Unit, or to an EtherCAT or EtherNet/IP Coupler Unit. Every channel accepts a thermocouple, Pt100, JPt100 or Pt1000 sensor, and conversion takes 50 ms per unit. Models differ in output (voltage for driving an SSR, or linear current), control type (standard, or heating and cooling) and current transformer inputs for heater burnout and SSR failure detection. Adaptive control, automatic filter adjustment, water-cooling output adjustment and disturbance suppression are available depending on the model.",
+  "description_th": "NX-TC คือยูนิตควบคุมอุณหภูมิสำหรับระบบ NX I/O ของ Omron แต่ละยูนิตมีการควบคุมแบบ PID หรือ ON/OFF ในตัว 2 หรือ 4 ลูป จึงไม่ต้องเขียนโปรแกรมควบคุมอุณหภูมิในคอนโทรลเลอร์ ต่อกับ CPU Unit ซีรีส์ NX หรือ Coupler Unit แบบ EtherCAT หรือ EtherNet/IP ทุกช่องรับเทอร์โมคัปเปิล Pt100 JPt100 หรือ Pt1000 และใช้เวลาแปลงค่า 50 ms ต่อยูนิต แต่ละรุ่นต่างกันที่เอาต์พุต (แรงดันสำหรับขับ SSR หรือกระแสเชิงเส้น) ประเภทการควบคุม (มาตรฐาน หรือทำความร้อนและความเย็น) และอินพุต CT สำหรับตรวจจับฮีตเตอร์ขาดและ SSR เสีย มีฟังก์ชัน Adaptive control การปรับฟิลเตอร์อัตโนมัติ การปรับเอาต์พุตน้ำหล่อเย็น และ Disturbance suppression ขึ้นอยู่กับรุ่น",
+  "key_specs": [
+    {
+      "value": "2 / 4",
+      "label_en": "Control loops",
+      "label_th": "ลูปควบคุม",
+      "note_en": "Per unit, depending on model",
+      "note_th": "ต่อยูนิต ขึ้นอยู่กับรุ่น"
+    },
+    {
+      "value": "50 ms",
+      "label_en": "Conversion time",
+      "label_th": "เวลาแปลงค่า",
+      "note_en": "Per unit",
+      "note_th": "ต่อยูนิต"
+    },
+    {
+      "value": "0.1 °C",
+      "label_en": "Input resolution",
+      "label_th": "ความละเอียดอินพุต",
+      "note_en": "Maximum",
+      "note_th": "สูงสุด"
+    },
+    {
+      "value": "12 / 24 mm",
+      "label_en": "Unit width",
+      "label_th": "ความกว้างยูนิต",
+      "note_en": "2-loop / 4-loop models",
+      "note_th": "รุ่น 2 ลูป / 4 ลูป"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "adjustments",
+      "title_en": "Built-in PID",
+      "title_th": "PID ในตัว",
+      "body_en": "Runs temperature loops without a control program",
+      "body_th": "ควบคุมลูปอุณหภูมิได้โดยไม่ต้องเขียนโปรแกรม",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "temperature",
+      "title_en": "Multi-sensor input",
+      "title_th": "อินพุตหลายชนิด",
+      "body_en": "Accepts thermocouple, Pt100, JPt100 and Pt1000 sensors",
+      "body_th": "รับเทอร์โมคัปเปิล Pt100 JPt100 และ Pt1000",
+      "note_en": "Pt1000 from unit version 1.2",
+      "note_th": "Pt1000 ตั้งแต่ยูนิตเวอร์ชัน 1.2",
+      "image": ""
+    },
+    {
+      "icon": "refresh",
+      "title_en": "Adaptive control",
+      "title_th": "Adaptive control",
+      "body_en": "Keeps control performance as equipment and environment change",
+      "body_th": "รักษาสมรรถนะการควบคุมเมื่อเครื่องจักรหรือสภาพแวดล้อมเปลี่ยน",
+      "note_en": "Standard control models",
+      "note_th": "รุ่นควบคุมแบบมาตรฐาน",
+      "image": ""
+    },
+    {
+      "icon": "package",
+      "title_en": "Packaging machine functions",
+      "title_th": "ฟังก์ชันเครื่องบรรจุภัณฑ์",
+      "body_en": "Automatic filter adjustment suppresses periodic temperature variation",
+      "body_th": "ปรับฟิลเตอร์อัตโนมัติเพื่อลดอุณหภูมิที่แกว่งเป็นรอบ",
+      "note_en": "Standard control models",
+      "note_th": "รุ่นควบคุมแบบมาตรฐาน",
+      "image": ""
+    },
+    {
+      "icon": "droplet",
+      "title_en": "Water-cooling adjustment",
+      "title_th": "ปรับเอาต์พุตน้ำหล่อเย็น",
+      "body_en": "Reduces hunting caused by cooling water in extruders",
+      "body_th": "ลดการแกว่งของอุณหภูมิจากน้ำหล่อเย็นในเครื่องอัดรีด",
+      "note_en": "Heating/cooling control models",
+      "note_th": "รุ่นควบคุมร้อน/เย็น",
+      "image": ""
+    },
+    {
+      "icon": "activity",
+      "title_en": "Disturbance suppression",
+      "title_th": "Disturbance suppression",
+      "body_en": "Adds output before a predictable temperature change",
+      "body_th": "เพิ่มเอาต์พุตล่วงหน้าก่อนอุณหภูมิเปลี่ยนตามที่คาดไว้",
+      "note_en": "Standard control, unit version 1.2 or later",
+      "note_th": "รุ่นมาตรฐาน ยูนิตเวอร์ชัน 1.2 ขึ้นไป",
+      "image": ""
+    },
+    {
+      "icon": "flame",
+      "title_en": "Heater monitoring",
+      "title_th": "ตรวจสอบฮีตเตอร์",
+      "body_en": "Detects heater burnout and SSR failure",
+      "body_th": "ตรวจจับฮีตเตอร์ขาดและ SSR เสีย",
+      "note_en": "Models with CT input",
+      "note_th": "รุ่นที่มีอินพุต CT",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "Push-In Plus terminals",
+      "title_th": "ขั้วต่อ Push-In Plus",
+      "body_en": "Detachable screwless connector simplifies wiring and replacement",
+      "body_th": "ขั้วต่อถอดได้ ไม่ใช้สกรู เดินสายและเปลี่ยนยูนิตได้ง่าย",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Control and input",
+      "title_th": "การควบคุมและอินพุต",
+      "rows": [
+        {
+          "label_en": "Control loops",
+          "label_th": "ลูปควบคุม",
+          "value": "2 or 4 per unit"
+        },
+        {
+          "label_en": "Control method",
+          "label_th": "วิธีควบคุม",
+          "value": "PID or ON/OFF control"
+        },
+        {
+          "label_en": "Temperature input",
+          "label_th": "อินพุตอุณหภูมิ",
+          "value": "Thermocouple, Pt100, JPt100 or Pt1000"
+        },
+        {
+          "label_en": "Conversion time",
+          "label_th": "เวลาแปลงค่า",
+          "value": "50 ms per unit"
+        }
+      ]
+    },
+    {
+      "title_en": "Output and mounting",
+      "title_th": "เอาต์พุตและการติดตั้ง",
+      "rows": [
+        {
+          "label_en": "Control output",
+          "label_th": "เอาต์พุตควบคุม",
+          "value": "Voltage for driving SSR, or linear current"
+        },
+        {
+          "label_en": "Connection",
+          "label_th": "การเชื่อมต่อ",
+          "value": "NX-series CPU Unit, or EtherCAT or EtherNet/IP Coupler Unit"
+        },
+        {
+          "label_en": "Unit width",
+          "label_th": "ความกว้างยูนิต",
+          "value": "12 mm (2 loops) or 24 mm (4 loops)"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Packaging and flow wrapper sealing\nWater-cooled extruders",
+  "applications_th": "การซีลในเครื่องบรรจุภัณฑ์และเครื่อง flow wrapper\nเครื่องอัดรีดที่ใช้น้ำหล่อเย็น",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Packaging and flow wrapper sealing",
+      "title_th": "การซีลในเครื่องบรรจุภัณฑ์และเครื่อง flow wrapper"
+    },
+    {
+      "image": "",
+      "title_en": "Water-cooled extruders",
+      "title_th": "เครื่องอัดรีดที่ใช้น้ำหล่อเย็น"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/h229_nx-series_temperature_control_unit_-_nx-tc,_nx-htc_datasheet_en.pdf?v=1",
+  "model_prefixes": "",
+  "sources": [
+    {
+      "label": "NX-TC/NX-HTC datasheet (H229-E1-06), p.1-34",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/h229_nx-series_temperature_control_unit_-_nx-tc,_nx-htc_datasheet_en.pdf?v=1"
+    },
+    {
+      "label": "NX-TC/NX-HTC product page (Omron Europe)",
+      "url": "https://industrial.omron.eu/en/products/nx-tc-nx-htc"
+    },
+    {
+      "label": "NX-TC3405 product page (Omron Europe)",
+      "url": "https://industrial.omron.eu/en/products/NX-TC3405"
+    },
+    {
+      "label": "NX-TC2408 product page (Omron Europe)",
+      "url": "https://industrial.omron.eu/en/products/NX-TC2408"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Control method",
+        "label_th": "วิธีควบคุม",
+        "value": "PID or ON/OFF control"
+      },
+      {
+        "label_en": "Thermocouple input",
+        "label_th": "อินพุตเทอร์โมคัปเปิล",
+        "value": "K, J, T, E, L, U, N, R, S, B, C/W, PL II"
+      },
+      {
+        "label_en": "Resistance thermometer input",
+        "label_th": "อินพุต RTD",
+        "value": "Pt100, JPt100, Pt1000 (three-wire)"
+      },
+      {
+        "label_en": "Conversion time",
+        "label_th": "เวลาแปลงค่า",
+        "value": "50 ms per unit"
+      },
+      {
+        "label_en": "Input resolution",
+        "label_th": "ความละเอียดอินพุต",
+        "value": "0.1 °C max."
+      },
+      {
+        "label_en": "Cold junction compensation error",
+        "label_th": "ความคลาดเคลื่อนการชดเชยจุดเย็น",
+        "value": "±1.2 °C (depends on mounting, adjacent units and sensor type)"
+      },
+      {
+        "label_en": "Warm-up period",
+        "label_th": "เวลาอุ่นเครื่อง",
+        "value": "30 minutes"
+      },
+      {
+        "label_en": "I/O refreshing method",
+        "label_th": "วิธีรีเฟรช I/O",
+        "value": "Free-Run refreshing"
+      },
+      {
+        "label_en": "Rated I/O power supply",
+        "label_th": "ไฟเลี้ยง I/O",
+        "value": "24 VDC"
+      },
+      {
+        "label_en": "Connection terminal",
+        "label_th": "ขั้วต่อ",
+        "value": "Screwless clamping terminal block (Push-In Plus)"
+      },
+      {
+        "label_en": "Height × depth",
+        "label_th": "สูง × ลึก",
+        "value": "100 × 71 mm"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "20 MΩ min. between isolated circuits (at 100 VDC)"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันฉนวน",
+        "value": "510 VAC for 1 min between isolated circuits"
+      },
+      {
+        "label_en": "Ambient operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "0–55 °C"
+      },
+      {
+        "label_en": "Ambient operating humidity",
+        "label_th": "ความชื้นใช้งาน",
+        "value": "10–95% (no condensation or icing)"
+      },
+      {
+        "label_en": "Applicable standards",
+        "label_th": "มาตรฐาน",
+        "value": "cULus, EU: EN 61131-2, RCM, KC, NK, LR, BV, UKCA"
+      }
+    ],
+    "columns": [
+      {
+        "key": "loops",
+        "label_en": "Control loops",
+        "label_th": "ลูปควบคุม",
+        "unit": "",
+        "tab": "Control and outputs",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "control",
+        "label_en": "Control type",
+        "label_th": "ประเภทการควบคุม",
+        "unit": "",
+        "tab": "Control and outputs",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "output",
+        "label_en": "Control output",
+        "label_th": "เอาต์พุตควบคุม",
+        "unit": "",
+        "tab": "Control and outputs",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "rating",
+        "label_en": "Output signal",
+        "label_th": "สัญญาณเอาต์พุต",
+        "unit": "",
+        "tab": "Control and outputs",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "points",
+        "label_en": "Output points",
+        "label_th": "จำนวนเอาต์พุต",
+        "unit": "",
+        "tab": "Control and outputs",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "ct",
+        "label_en": "CT inputs",
+        "label_th": "อินพุต CT",
+        "unit": "",
+        "tab": "Control and outputs",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "load",
+        "label_en": "Max. load current per unit",
+        "label_th": "กระแสโหลดสูงสุดต่อยูนิต",
+        "unit": "mA",
+        "tab": "Control and outputs",
+        "short_label_en": "Max. load per unit (mA)",
+        "short_label_th": "โหลดสูงสุดต่อยูนิต (mA)",
+        "align": "right"
+      },
+      {
+        "key": "res",
+        "label_en": "Max. load resistance",
+        "label_th": "ความต้านทานโหลดสูงสุด",
+        "unit": "Ω",
+        "tab": "Control and outputs",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "width",
+        "label_en": "Width",
+        "label_th": "ความกว้าง",
+        "unit": "mm",
+        "tab": "Size and power",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "weight",
+        "label_en": "Max. weight",
+        "label_th": "น้ำหนักสูงสุด",
+        "unit": "g",
+        "tab": "Size and power",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "cpu",
+        "label_en": "Max. power on CPU Unit",
+        "label_th": "กำลังไฟสูงสุดบน CPU Unit",
+        "unit": "W",
+        "tab": "Size and power",
+        "short_label_en": "Power on CPU Unit (W)",
+        "short_label_th": "กำลังไฟบน CPU Unit (W)",
+        "align": "right"
+      },
+      {
+        "key": "coupler",
+        "label_en": "Max. power on Coupler Unit",
+        "label_th": "กำลังไฟสูงสุดบน Coupler Unit",
+        "unit": "W",
+        "tab": "Size and power",
+        "short_label_en": "Power on Coupler Unit (W)",
+        "short_label_th": "กำลังไฟบน Coupler Unit (W)",
+        "align": "right"
+      },
+      {
+        "key": "io",
+        "label_en": "Max. current from I/O power supply",
+        "label_th": "กระแสสูงสุดจากไฟเลี้ยง I/O",
+        "unit": "mA",
+        "tab": "Size and power",
+        "short_label_en": "I/O supply current (mA)",
+        "short_label_th": "กระแสไฟเลี้ยง I/O (mA)",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "NX-TC2405",
+        "base_model": "",
+        "specs": {
+          "loops": "2",
+          "control": "Standard",
+          "output": "Voltage (for SSR)",
+          "rating": "24 VDC PNP",
+          "points": "2",
+          "ct": "2",
+          "load": "42",
+          "res": "–",
+          "width": "12",
+          "weight": "75",
+          "cpu": "1.45",
+          "coupler": "1.10",
+          "io": "20"
+        }
+      },
+      {
+        "model_code": "NX-TC2406",
+        "base_model": "",
+        "specs": {
+          "loops": "2",
+          "control": "Standard",
+          "output": "Voltage (for SSR)",
+          "rating": "24 VDC PNP",
+          "points": "2",
+          "ct": "0",
+          "load": "42",
+          "res": "–",
+          "width": "12",
+          "weight": "75",
+          "cpu": "1.25",
+          "coupler": "0.95",
+          "io": "20"
+        }
+      },
+      {
+        "model_code": "NX-TC2407",
+        "base_model": "",
+        "specs": {
+          "loops": "2",
+          "control": "Heating/cooling",
+          "output": "Voltage (for SSR)",
+          "rating": "24 VDC PNP",
+          "points": "4",
+          "ct": "0",
+          "load": "84",
+          "res": "–",
+          "width": "12",
+          "weight": "75",
+          "cpu": "1.30",
+          "coupler": "1.00",
+          "io": "20"
+        }
+      },
+      {
+        "model_code": "NX-TC2408",
+        "base_model": "",
+        "specs": {
+          "loops": "2",
+          "control": "Standard",
+          "output": "Linear current",
+          "rating": "0–20 or 4–20 mA",
+          "points": "2",
+          "ct": "0",
+          "load": "–",
+          "res": "600",
+          "width": "12",
+          "weight": "75",
+          "cpu": "1.25",
+          "coupler": "0.95",
+          "io": "20"
+        }
+      },
+      {
+        "model_code": "NX-TC3405",
+        "base_model": "",
+        "specs": {
+          "loops": "4",
+          "control": "Standard",
+          "output": "Voltage (for SSR)",
+          "rating": "24 VDC PNP",
+          "points": "4",
+          "ct": "4",
+          "load": "84",
+          "res": "–",
+          "width": "24",
+          "weight": "140",
+          "cpu": "1.80",
+          "coupler": "1.35",
+          "io": "20"
+        }
+      },
+      {
+        "model_code": "NX-TC3406",
+        "base_model": "",
+        "specs": {
+          "loops": "4",
+          "control": "Standard",
+          "output": "Voltage (for SSR)",
+          "rating": "24 VDC PNP",
+          "points": "4",
+          "ct": "0",
+          "load": "84",
+          "res": "–",
+          "width": "24",
+          "weight": "140",
+          "cpu": "1.70",
+          "coupler": "1.25",
+          "io": "20"
+        }
+      },
+      {
+        "model_code": "NX-TC3407",
+        "base_model": "",
+        "specs": {
+          "loops": "4",
+          "control": "Heating/cooling",
+          "output": "Voltage (for SSR)",
+          "rating": "24 VDC PNP",
+          "points": "8",
+          "ct": "0",
+          "load": "168",
+          "res": "–",
+          "width": "24",
+          "weight": "140",
+          "cpu": "1.75",
+          "coupler": "1.30",
+          "io": "20"
+        }
+      },
+      {
+        "model_code": "NX-TC3408",
+        "base_model": "",
+        "specs": {
+          "loops": "4",
+          "control": "Standard",
+          "output": "Linear current",
+          "rating": "0–20 or 4–20 mA",
+          "points": "4",
+          "ct": "0",
+          "load": "–",
+          "res": "600",
+          "width": "24",
+          "weight": "140",
+          "cpu": "1.65",
+          "coupler": "1.25",
+          "io": "30"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "E54-CT1",
+        "category_en": "Current transformer (CT)",
+        "category_th": "หม้อแปลงกระแส (CT)",
+        "description_en": "Hole diameter 5.8 mm",
+        "description_th": "เส้นผ่านศูนย์กลางรู 5.8 mm"
+      },
+      {
+        "model_code": "E54-CT1L",
+        "category_en": "Current transformer (CT)",
+        "category_th": "หม้อแปลงกระแส (CT)",
+        "description_en": "Hole diameter 5.8 mm, lead wires included, for UL certification",
+        "description_th": "เส้นผ่านศูนย์กลางรู 5.8 mm มีสายในตัว ใช้เมื่อต้องการการรับรอง UL"
+      },
+      {
+        "model_code": "E54-CT3",
+        "category_en": "Current transformer (CT)",
+        "category_th": "หม้อแปลงกระแส (CT)",
+        "description_en": "Hole diameter 12.0 mm",
+        "description_th": "เส้นผ่านศูนย์กลางรู 12.0 mm"
+      },
+      {
+        "model_code": "E54-CT3L",
+        "category_en": "Current transformer (CT)",
+        "category_th": "หม้อแปลงกระแส (CT)",
+        "description_en": "Hole diameter 12.0 mm, lead wires included, for UL certification",
+        "description_th": "เส้นผ่านศูนย์กลางรู 12.0 mm มีสายในตัว ใช้เมื่อต้องการการรับรอง UL"
+      },
+      {
+        "model_code": "NX-AUX02",
+        "category_en": "Coding pins",
+        "category_th": "พินกันเสียบผิด",
+        "description_en": "For 10 units: 30 terminal block pins and 30 unit pins",
+        "description_th": "สำหรับ 10 ยูนิต: พินเทอร์มินอลบล็อก 30 ตัว และพินยูนิต 30 ตัว"
+      },
+      {
+        "model_code": "NX-TBA162",
+        "category_en": "Terminal block",
+        "category_th": "เทอร์มินอลบล็อก",
+        "description_en": "Spare connector",
+        "description_th": "ขั้วต่ออะไหล่"
+      },
+      {
+        "model_code": "NX-TBB162",
+        "category_en": "Terminal block",
+        "category_th": "เทอร์มินอลบล็อก",
+        "description_en": "Spare connector for the 4-loop models",
+        "description_th": "ขั้วต่ออะไหล่สำหรับรุ่น 4 ลูป"
+      }
+    ]
+  },
+  "_report": {
+    "status": "partial",
+    "comparison_sources": [
+      {
+        "label": "H229-E1-06 p.3-34",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/h229_nx-series_temperature_control_unit_-_nx-tc,_nx-htc_datasheet_en.pdf?v=1"
+      },
+      {
+        "label": "NX-TC3405 product page",
+        "url": "https://industrial.omron.eu/en/products/NX-TC3405"
+      },
+      {
+        "label": "NX-TC2408 product page",
+        "url": "https://industrial.omron.eu/en/products/NX-TC2408"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / highlights / key_specs",
+        "text": "Whole text",
+        "why": "Summarized from H229-E1-06 p.1-34."
+      },
+      {
+        "field": "spec_groups",
+        "text": "Whole section",
+        "why": "Summary of the comparison data."
+      },
+      {
+        "field": "applications_en / application_items",
+        "text": "Packaging and flow wrapper sealing; Water-cooled extruders",
+        "why": "Shortened from the product page and the feature list in H229 p.1."
+      }
+    ],
+    "review": [
+      {
+        "field": "model_prefixes",
+        "text": "(empty)",
+        "why": "Codes have no hyphen after NX-TC (NX-TC2405), so a prefix ending in \"-\" cannot match. While empty, future NX-TC products auto-link to NX Series, whose prefix is NX-.",
+        "source": "H229-E1-06 p.3-4; series id 9"
+      },
+      {
+        "field": "scope NX-HTC",
+        "text": "Not included",
+        "why": "The datasheet also covers NX-HTC (Advanced Temperature Control Units, 4 or 8 loops) from p.35 as a separate type. It has no rows here.",
+        "source": "H229-E1-06 p.35-57"
+      },
+      {
+        "field": "depth",
+        "text": "71 mm",
+        "why": "The specification tables give 71 mm (D). The dimension drawing also shows 80 mm, and the product pages give 80 mm.",
+        "source": "H229-E1-06 p.8-22 vs p.34; NX-TC3405 and NX-TC2408 product pages"
+      },
+      {
+        "field": "Pt1000 NX-TC2408",
+        "text": "Pt1000 in common specs",
+        "why": "The datasheet lists Pt1000 for all models (unit version 1.2 or later); the NX-TC2408 product page does not list it.",
+        "source": "H229-E1-06 p.14, p.24 vs NX-TC2408 product page"
+      },
+      {
+        "field": "res (NX-TC2408, NX-TC3408)",
+        "text": "600",
+        "why": "Above 350 Ω and up to 600 Ω, the SHT terminals must be shorted with a cable. This condition is not shown in the table.",
+        "source": "H229-E1-06 p.15, p.23"
+      },
+      {
+        "field": "cold junction compensation error",
+        "text": "±1.2 °C",
+        "why": "Valid for upright mounting beside other Temperature Control Units, or units of 1.5 W or less. Otherwise ±4.0 °C, not guaranteed above 3.9 W, with exceptions by sensor type.",
+        "source": "H229-E1-06 p.27"
+      },
+      {
+        "field": "accessories NX-TBA162 / NX-TBB162",
+        "text": "Spare connector",
+        "why": "Taken from the product pages, not in the datasheet. NX-TBB162 is listed for NX-TC3405 and applied to all 4-loop models.",
+        "source": "NX-TC3405 and NX-TC2408 product pages"
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "NX-series Temperature Control Units User's Manual (H228), 9.35 MB",
+        "url": "https://industrial.omron.eu/en/products/NX-TC3405",
+        "why": "Omron Europe requires a login. Not needed for the current fields."
+      }
+    ]
+  }
+}
