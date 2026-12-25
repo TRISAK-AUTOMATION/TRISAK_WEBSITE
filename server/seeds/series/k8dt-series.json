@@ -1,0 +1,1018 @@
+{
+  "name": "K8DT Series",
+  "slug": "k8dt-series",
+  "tagline": "Voltage and phase monitoring relays, 17.5 mm wide, with Push-In Plus terminals.",
+  "tagline_th": "รีเลย์ตรวจสอบแรงดันและเฟส กว้าง 17.5 mm พร้อมขั้วต่อ Push-In Plus",
+  "description": "The K8DT voltage relays watch a supply and switch an output when it leaves the set limits. They protect motors and other equipment in control panels from abnormal voltage, phase loss and wrong phase sequence.\n\nSingle-phase types K8DT-VS and K8DT-VW measure AC or DC from 1 to 600 V. The K8DT-VS checks for either overvoltage or undervoltage, and the K8DT-VW checks for both at once. Three-phase types cover phase sequence and phase loss (K8DT-PH), plus voltage limits (K8DT-PM), plus voltage limits and asymmetry (K8DT-PZ).\n\nEvery type comes with a relay or a transistor output. The body is 17.5 mm wide, and the Push-In Plus terminals take solid wires, stranded wires or ferrules.",
+  "description_th": "รีเลย์แรงดัน K8DT คอยตรวจสอบแหล่งจ่ายไฟและสั่งเอาต์พุตเมื่อแรงดันออกนอกค่าที่ตั้งไว้ ช่วยป้องกันมอเตอร์และอุปกรณ์อื่นในตู้ควบคุมจากแรงดันผิดปกติ เฟสขาด และลำดับเฟสผิด\n\nรุ่นเฟสเดียว K8DT-VS และ K8DT-VW วัดได้ทั้ง AC และ DC ตั้งแต่ 1 ถึง 600 V โดย K8DT-VS เลือกตรวจแรงดันเกินหรือแรงดันตกอย่างใดอย่างหนึ่ง ส่วน K8DT-VW ตรวจได้ทั้งสองอย่างพร้อมกัน รุ่น 3 เฟสมี K8DT-PH สำหรับลำดับเฟสและเฟสขาด K8DT-PM ที่เพิ่มการตรวจแรงดันเกินและตก และ K8DT-PZ ที่เพิ่มทั้งแรงดันและแรงดันไม่สมดุล\n\nทุกแบบเลือกเอาต์พุตรีเลย์หรือทรานซิสเตอร์ได้ ตัวเครื่องกว้าง 17.5 mm และขั้วต่อ Push-In Plus ใช้ได้กับสายแข็ง สายฝอย หรือสายที่ย้ำหางปลา",
+  "key_specs": [
+    {
+      "value": "17.5 mm",
+      "label_en": "Width",
+      "label_th": "ความกว้าง",
+      "note_en": "DIN Track or screw mounting",
+      "note_th": "ติดราง DIN หรือยึดสกรู"
+    },
+    {
+      "value": "1–600 V",
+      "label_en": "Single-phase setting",
+      "label_th": "ช่วงตั้งค่าเฟสเดียว",
+      "note_en": "AC/DC, depending on model",
+      "note_th": "AC/DC ขึ้นอยู่กับรุ่น"
+    },
+    {
+      "value": "200–480 VAC",
+      "label_en": "Three-phase input",
+      "label_th": "อินพุต 3 เฟส",
+      "note_en": "3-wire, depending on model",
+      "note_th": "3 สาย ขึ้นอยู่กับรุ่น"
+    },
+    {
+      "value": "0.1–30 s",
+      "label_en": "Operating time",
+      "label_th": "เวลาทำงาน",
+      "note_en": "Adjustable, except K8DT-PH",
+      "note_th": "ปรับได้ ยกเว้น K8DT-PH"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "arrow-autofit-width",
+      "title_en": "Slim body",
+      "title_th": "ตัวเครื่องบาง",
+      "body_en": "Takes only 17.5 mm of DIN Track width",
+      "body_th": "ใช้พื้นที่บนราง DIN กว้างเพียง 17.5 mm",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "Push-In Plus terminals",
+      "title_th": "ขั้วต่อ Push-In Plus",
+      "body_en": "Solid wires and ferrules go in without tools",
+      "body_th": "เสียบสายแข็งหรือสายย้ำหางปลาได้โดยไม่ต้องใช้เครื่องมือ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "toggle-left",
+      "title_en": "Transistor output option",
+      "title_th": "เลือกเอาต์พุตทรานซิสเตอร์ได้",
+      "body_en": "Switches small PLC input currents reliably",
+      "body_th": "สวิตช์กระแสต่ำของอินพุต PLC ได้แน่นอน",
+      "note_en": "Models with T in the suffix",
+      "note_th": "รุ่นที่มี T ในรหัสต่อท้าย",
+      "image": ""
+    },
+    {
+      "icon": "activity",
+      "title_en": "Two limits together",
+      "title_th": "ตรวจสองขีดจำกัดพร้อมกัน",
+      "body_en": "One relay watches overvoltage and undervoltage simultaneously",
+      "body_th": "รีเลย์ตัวเดียวตรวจทั้งแรงดันเกินและแรงดันตก",
+      "note_en": "K8DT-VW, K8DT-PM and K8DT-PZ",
+      "note_th": "K8DT-VW, K8DT-PM และ K8DT-PZ",
+      "image": ""
+    },
+    {
+      "icon": "engine",
+      "title_en": "Three-phase protection",
+      "title_th": "ป้องกันระบบ 3 เฟส",
+      "body_en": "Detects phase loss and wrong phase sequence for motors",
+      "body_th": "ตรวจจับเฟสขาดและลำดับเฟสผิดสำหรับมอเตอร์",
+      "note_en": "K8DT-PH, K8DT-PM and K8DT-PZ",
+      "note_th": "K8DT-PH, K8DT-PM และ K8DT-PZ",
+      "image": ""
+    },
+    {
+      "icon": "wave-sine",
+      "title_en": "Inverter noise resistance",
+      "title_th": "ทนสัญญาณรบกวนอินเวอร์เตอร์",
+      "body_en": "Switch-mode supply avoids heating from high-frequency noise",
+      "body_th": "แหล่งจ่ายแบบสวิตชิ่งไม่เกิดความร้อนจากสัญญาณรบกวนความถี่สูง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "certificate",
+      "title_en": "Safety approvals",
+      "title_th": "การรับรองความปลอดภัย",
+      "body_en": "UL 60947-5-1 listed, with CCC approval",
+      "body_th": "ผ่านการขึ้นทะเบียน UL 60947-5-1 และการรับรอง CCC",
+      "note_en": "LR marine approval on three-phase types",
+      "note_th": "รุ่น 3 เฟสผ่านมาตรฐานทางทะเล LR",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Monitoring",
+      "title_th": "การตรวจสอบ",
+      "rows": [
+        {
+          "label_en": "Single-phase setting range",
+          "label_th": "ช่วงตั้งค่าเฟสเดียว",
+          "value": "1–600 V AC/DC, depending on model"
+        },
+        {
+          "label_en": "Three-phase rated input",
+          "label_th": "อินพุตพิกัด 3 เฟส",
+          "value": "200–480 VAC, 3-wire, depending on model"
+        },
+        {
+          "label_en": "Operating time",
+          "label_th": "เวลาทำงาน",
+          "value": "0.1–30 s, adjustable (except K8DT-PH)"
+        }
+      ]
+    },
+    {
+      "title_en": "Output and mounting",
+      "title_th": "เอาต์พุตและการติดตั้ง",
+      "rows": [
+        {
+          "label_en": "Output",
+          "label_th": "เอาต์พุต",
+          "value": "Relay (SPDT) or transistor"
+        },
+        {
+          "label_en": "Relay rating",
+          "label_th": "พิกัดรีเลย์",
+          "value": "5 A at 250 VAC or 30 VDC, resistive load"
+        },
+        {
+          "label_en": "Size",
+          "label_th": "ขนาด",
+          "value": "17.5 × 90 × 90 mm (W × H × D)"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Overvoltage and undervoltage alarms\nMotor protection from phase loss\nPhase sequence checks\nFault signals to a PLC",
+  "applications_th": "แจ้งเตือนแรงดันเกินและแรงดันตก\nป้องกันมอเตอร์จากเฟสขาด\nตรวจสอบลำดับเฟส\nส่งสัญญาณความผิดปกติไปยัง PLC",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Overvoltage and undervoltage alarms",
+      "title_th": "แจ้งเตือนแรงดันเกินและแรงดันตก"
+    },
+    {
+      "image": "",
+      "title_en": "Motor protection from phase loss",
+      "title_th": "ป้องกันมอเตอร์จากเฟสขาด"
+    },
+    {
+      "image": "",
+      "title_en": "Phase sequence checks",
+      "title_th": "ตรวจสอบลำดับเฟส"
+    },
+    {
+      "image": "",
+      "title_en": "Fault signals to a PLC",
+      "title_th": "ส่งสัญญาณความผิดปกติไปยัง PLC"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/brochure/en/n210_k8dt_brochure_en.pdf?v=1718373370",
+  "model_prefixes": "K8DT-",
+  "sources": [
+    {
+      "label": "K8DT-VS datasheet (N203-E1-02)",
+      "url": "https://assets.omron.eu/downloads/latest/datasheet/en/n203_k8dt-vs_1-phase_voltage_relay_datasheet_en.pdf"
+    },
+    {
+      "label": "K8DT-VW datasheet (N204-E1-02)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/n204_k8dt-vw_1-phase_overvoltage_undervoltage_relay_datasheet_en.pdf?v=1"
+    },
+    {
+      "label": "K8DT-PH datasheet (N206-E1-02)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/n206_k8dt-ph_phase-sequence_phase-loss_relay_datasheet_en.pdf?v=1"
+    },
+    {
+      "label": "K8DT-PM datasheet (N207-E1-02)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/n207_k8dt-pm_3-phase_voltage_and_phase-sequence_phase-loss_relay_datasheet_en.pdf?v=1"
+    },
+    {
+      "label": "K8DT-PZ datasheet (N208-E1-02)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/n208_k8dt-pz_3-phase_voltage,_asymm.,_and_phase-seq._phase-loss_relay_datasheet_en.pdf?v=1"
+    },
+    {
+      "label": "K8DT brochure (N210)",
+      "url": "https://files.omron.eu/downloads/latest/brochure/en/n210_k8dt_brochure_en.pdf?v=1718373370"
+    },
+    {
+      "label": "K8DT-VS product page (Omron Europe)",
+      "url": "https://industrial.omron.eu/en/products/k8dt-vs"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Input impedance (single-phase types)",
+        "label_th": "อิมพีแดนซ์อินพุต (รุ่นเฟสเดียว)",
+        "value": "1–10 V: 120 kΩ; 3–30 V: 320 kΩ; 15–150 V: 1.6 MΩ; 20–200 V: 1.2 MΩ; 30–300 V: 1.7 MΩ; 60–600 V: 3.1 MΩ (approx.)"
+      },
+      {
+        "label_en": "Overload capacity (single-phase types)",
+        "label_th": "ความทนโหลดเกิน (รุ่นเฟสเดียว)",
+        "value": "115% of maximum input continuous, 125% for 10 s (up to 600 VAC)"
+      },
+      {
+        "label_en": "Overload capacity (three-phase types)",
+        "label_th": "ความทนโหลดเกิน (รุ่น 3 เฟส)",
+        "value": "528 V continuous"
+      },
+      {
+        "label_en": "Phase detection time (three-phase types)",
+        "label_th": "เวลาตรวจจับเฟส (รุ่น 3 เฟส)",
+        "value": "Phase sequence: 0.1 ±0.05 s; phase loss: 0.1 s max."
+      },
+      {
+        "label_en": "Repeat accuracy (types with settings)",
+        "label_th": "ความแม่นยำซ้ำ (รุ่นที่ตั้งค่าได้)",
+        "value": "Operating value: ±0.5% FS; operating time: ±50 ms (at 25 °C, 65% humidity, rated supply)"
+      },
+      {
+        "label_en": "Allowable supply voltage (single-phase types)",
+        "label_th": "ช่วงไฟเลี้ยงที่ใช้ได้ (รุ่นเฟสเดียว)",
+        "value": "85–110% of rated voltage"
+      },
+      {
+        "label_en": "Relay rating (relay models)",
+        "label_th": "พิกัดรีเลย์ (รุ่นรีเลย์)",
+        "value": "Resistive: 5 A at 250 VAC or 30 VDC; inductive: 1 A at 250 VAC, 0.2 A at 48 VDC; minimum load 5 VDC, 10 mA (reference)"
+      },
+      {
+        "label_en": "Relay life (relay models)",
+        "label_th": "อายุรีเลย์ (รุ่นรีเลย์)",
+        "value": "Mechanical: 10 million operations min.; electrical: 50,000 at 5 A, 100,000 at 3 A (250 VAC or 30 VDC)"
+      },
+      {
+        "label_en": "Transistor rating (transistor models)",
+        "label_th": "พิกัดทรานซิสเตอร์ (รุ่นทรานซิสเตอร์)",
+        "value": "24 VDC (26.4 VDC max.), 50 mA max."
+      },
+      {
+        "label_en": "Terminals",
+        "label_th": "ขั้วต่อ",
+        "value": "Push-In Plus; 0.25–1.5 mm² (AWG24–AWG16) stranded wires, solid wires or ferrules"
+      },
+      {
+        "label_en": "Mounting",
+        "label_th": "การติดตั้ง",
+        "value": "DIN Track or screws"
+      },
+      {
+        "label_en": "Dimensions",
+        "label_th": "ขนาด",
+        "value": "17.5 × 90 × 90 mm (W × H × D)"
+      },
+      {
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "value": "Approx. 100 g"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "Terminals: IP20"
+      },
+      {
+        "label_en": "Ambient operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "-20 to 60 °C, no condensation or icing"
+      },
+      {
+        "label_en": "Ambient operating humidity",
+        "label_th": "ความชื้นใช้งาน",
+        "value": "25–85% RH, no condensation"
+      },
+      {
+        "label_en": "Altitude",
+        "label_th": "ความสูงจากระดับน้ำทะเล",
+        "value": "2,000 m max."
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "20 MΩ min."
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันฉนวน",
+        "value": "2,000 VAC for 1 min"
+      },
+      {
+        "label_en": "Impulse withstand voltage",
+        "label_th": "ความทนแรงดันอิมพัลส์",
+        "value": "6 kV"
+      },
+      {
+        "label_en": "Noise immunity",
+        "label_th": "ความทนสัญญาณรบกวน",
+        "value": "1,500 V at power supply terminals (480 V with 24 VDC supply)"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ความทนการสั่นสะเทือน",
+        "value": "10–55 Hz, 0.35 mm single amplitude, 10 sweeps of 5 min each in X, Y and Z directions"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ความทนแรงกระแทก",
+        "value": "100 m/s², 3 times each in 6 directions"
+      },
+      {
+        "label_en": "Applicable standards",
+        "label_th": "มาตรฐาน",
+        "value": "EN 60947-5-1, UL 60947-5-1 (Listing), Korean Radio Waves Act, CCC (GB/T 14048.5)"
+      },
+      {
+        "label_en": "Marine approval (three-phase types)",
+        "label_th": "การรับรองทางทะเล (รุ่น 3 เฟส)",
+        "value": "LR (Category ENV1.2)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "function",
+        "label_en": "Monitoring function",
+        "label_th": "ฟังก์ชันตรวจสอบ",
+        "unit": "",
+        "tab": "Input",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "setting",
+        "label_en": "Setting range",
+        "label_th": "ช่วงตั้งค่า",
+        "unit": "V AC/DC",
+        "tab": "Input",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "rated",
+        "label_en": "Rated input, 3-phase",
+        "label_th": "อินพุตพิกัด 3 เฟส",
+        "unit": "VAC",
+        "tab": "Input",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "supply",
+        "label_en": "Power supply",
+        "label_th": "ไฟเลี้ยง",
+        "unit": "",
+        "tab": "Input",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "power",
+        "label_en": "Power consumption",
+        "label_th": "กำลังไฟฟ้า",
+        "unit": "",
+        "tab": "Input",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "output",
+        "label_en": "Output",
+        "label_th": "เอาต์พุต",
+        "unit": "",
+        "tab": "Operation",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "opvalue",
+        "label_en": "Operating value",
+        "label_th": "ค่าทำงาน",
+        "unit": "",
+        "tab": "Operation",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "hys",
+        "label_en": "Hysteresis",
+        "label_th": "ฮิสเทอรีซิส",
+        "unit": "",
+        "tab": "Operation",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "time",
+        "label_en": "Operating time setting",
+        "label_th": "เวลาทำงานที่ตั้งได้",
+        "unit": "s",
+        "tab": "Operation",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "lock",
+        "label_en": "Power ON lock",
+        "label_th": "Power ON lock",
+        "unit": "s",
+        "tab": "Operation",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "reset",
+        "label_en": "Reset method",
+        "label_th": "วิธีรีเซ็ต",
+        "unit": "",
+        "tab": "Operation",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "loss",
+        "label_en": "Phase loss level",
+        "label_th": "ระดับตรวจจับเฟสขาด",
+        "unit": "% of rated",
+        "tab": "Operation",
+        "short_label_en": "",
+        "short_label_th": "เฟสขาด (% ของพิกัด)",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "K8DT-VS2CD",
+        "base_model": "K8DT-VS2",
+        "specs": {
+          "function": "Over- or undervoltage",
+          "setting": "1–10 / 3–30 / 15–150",
+          "rated": "–",
+          "supply": "24 VAC/DC",
+          "power": "1.8 VA / 1 W max.",
+          "output": "Relay (SPDT)",
+          "opvalue": "10–100% of maximum setting",
+          "hys": "5–50% of operating value",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Manual or automatic",
+          "loss": "–"
+        }
+      },
+      {
+        "model_code": "K8DT-VS2TD",
+        "base_model": "K8DT-VS2",
+        "specs": {
+          "function": "Over- or undervoltage",
+          "setting": "1–10 / 3–30 / 15–150",
+          "rated": "–",
+          "supply": "24 VAC/DC",
+          "power": "1.8 VA / 1 W max.",
+          "output": "Transistor",
+          "opvalue": "10–100% of maximum setting",
+          "hys": "5–50% of operating value",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Manual or automatic",
+          "loss": "–"
+        }
+      },
+      {
+        "model_code": "K8DT-VS2CA",
+        "base_model": "K8DT-VS2",
+        "specs": {
+          "function": "Over- or undervoltage",
+          "setting": "1–10 / 3–30 / 15–150",
+          "rated": "–",
+          "supply": "100–240 VAC",
+          "power": "2.5 VA max.",
+          "output": "Relay (SPDT)",
+          "opvalue": "10–100% of maximum setting",
+          "hys": "5–50% of operating value",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Manual or automatic",
+          "loss": "–"
+        }
+      },
+      {
+        "model_code": "K8DT-VS2TA",
+        "base_model": "K8DT-VS2",
+        "specs": {
+          "function": "Over- or undervoltage",
+          "setting": "1–10 / 3–30 / 15–150",
+          "rated": "–",
+          "supply": "100–240 VAC",
+          "power": "2.5 VA max.",
+          "output": "Transistor",
+          "opvalue": "10–100% of maximum setting",
+          "hys": "5–50% of operating value",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Manual or automatic",
+          "loss": "–"
+        }
+      },
+      {
+        "model_code": "K8DT-VS3CD",
+        "base_model": "K8DT-VS3",
+        "specs": {
+          "function": "Over- or undervoltage",
+          "setting": "20–200 / 30–300 / 60–600",
+          "rated": "–",
+          "supply": "24 VAC/DC",
+          "power": "1.8 VA / 1 W max.",
+          "output": "Relay (SPDT)",
+          "opvalue": "10–100% of maximum setting",
+          "hys": "5–50% of operating value",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Manual or automatic",
+          "loss": "–"
+        }
+      },
+      {
+        "model_code": "K8DT-VS3TD",
+        "base_model": "K8DT-VS3",
+        "specs": {
+          "function": "Over- or undervoltage",
+          "setting": "20–200 / 30–300 / 60–600",
+          "rated": "–",
+          "supply": "24 VAC/DC",
+          "power": "1.8 VA / 1 W max.",
+          "output": "Transistor",
+          "opvalue": "10–100% of maximum setting",
+          "hys": "5–50% of operating value",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Manual or automatic",
+          "loss": "–"
+        }
+      },
+      {
+        "model_code": "K8DT-VS3CA",
+        "base_model": "K8DT-VS3",
+        "specs": {
+          "function": "Over- or undervoltage",
+          "setting": "20–200 / 30–300 / 60–600",
+          "rated": "–",
+          "supply": "100–240 VAC",
+          "power": "2.5 VA max.",
+          "output": "Relay (SPDT)",
+          "opvalue": "10–100% of maximum setting",
+          "hys": "5–50% of operating value",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Manual or automatic",
+          "loss": "–"
+        }
+      },
+      {
+        "model_code": "K8DT-VS3TA",
+        "base_model": "K8DT-VS3",
+        "specs": {
+          "function": "Over- or undervoltage",
+          "setting": "20–200 / 30–300 / 60–600",
+          "rated": "–",
+          "supply": "100–240 VAC",
+          "power": "2.5 VA max.",
+          "output": "Transistor",
+          "opvalue": "10–100% of maximum setting",
+          "hys": "5–50% of operating value",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Manual or automatic",
+          "loss": "–"
+        }
+      },
+      {
+        "model_code": "K8DT-VW2CD",
+        "base_model": "K8DT-VW2",
+        "specs": {
+          "function": "Over- and undervoltage",
+          "setting": "1–10 / 3–30 / 15–150",
+          "rated": "–",
+          "supply": "24 VAC/DC",
+          "power": "1.8 VA / 1 W max.",
+          "output": "Relay (SPDT)",
+          "opvalue": "10–100% of maximum setting",
+          "hys": "5% (fixed)",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Manual or automatic",
+          "loss": "–"
+        }
+      },
+      {
+        "model_code": "K8DT-VW2TD",
+        "base_model": "K8DT-VW2",
+        "specs": {
+          "function": "Over- and undervoltage",
+          "setting": "1–10 / 3–30 / 15–150",
+          "rated": "–",
+          "supply": "24 VAC/DC",
+          "power": "1.8 VA / 1 W max.",
+          "output": "Transistor",
+          "opvalue": "10–100% of maximum setting",
+          "hys": "5% (fixed)",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Manual or automatic",
+          "loss": "–"
+        }
+      },
+      {
+        "model_code": "K8DT-VW2CA",
+        "base_model": "K8DT-VW2",
+        "specs": {
+          "function": "Over- and undervoltage",
+          "setting": "1–10 / 3–30 / 15–150",
+          "rated": "–",
+          "supply": "100–240 VAC",
+          "power": "2.5 VA max.",
+          "output": "Relay (SPDT)",
+          "opvalue": "10–100% of maximum setting",
+          "hys": "5% (fixed)",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Manual or automatic",
+          "loss": "–"
+        }
+      },
+      {
+        "model_code": "K8DT-VW2TA",
+        "base_model": "K8DT-VW2",
+        "specs": {
+          "function": "Over- and undervoltage",
+          "setting": "1–10 / 3–30 / 15–150",
+          "rated": "–",
+          "supply": "100–240 VAC",
+          "power": "2.5 VA max.",
+          "output": "Transistor",
+          "opvalue": "10–100% of maximum setting",
+          "hys": "5% (fixed)",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Manual or automatic",
+          "loss": "–"
+        }
+      },
+      {
+        "model_code": "K8DT-VW3CD",
+        "base_model": "K8DT-VW3",
+        "specs": {
+          "function": "Over- and undervoltage",
+          "setting": "20–200 / 30–300 / 60–600",
+          "rated": "–",
+          "supply": "24 VAC/DC",
+          "power": "1.8 VA / 1 W max.",
+          "output": "Relay (SPDT)",
+          "opvalue": "10–100% of maximum setting",
+          "hys": "5% (fixed)",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Manual or automatic",
+          "loss": "–"
+        }
+      },
+      {
+        "model_code": "K8DT-VW3TD",
+        "base_model": "K8DT-VW3",
+        "specs": {
+          "function": "Over- and undervoltage",
+          "setting": "20–200 / 30–300 / 60–600",
+          "rated": "–",
+          "supply": "24 VAC/DC",
+          "power": "1.8 VA / 1 W max.",
+          "output": "Transistor",
+          "opvalue": "10–100% of maximum setting",
+          "hys": "5% (fixed)",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Manual or automatic",
+          "loss": "–"
+        }
+      },
+      {
+        "model_code": "K8DT-VW3CA",
+        "base_model": "K8DT-VW3",
+        "specs": {
+          "function": "Over- and undervoltage",
+          "setting": "20–200 / 30–300 / 60–600",
+          "rated": "–",
+          "supply": "100–240 VAC",
+          "power": "2.5 VA max.",
+          "output": "Relay (SPDT)",
+          "opvalue": "10–100% of maximum setting",
+          "hys": "5% (fixed)",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Manual or automatic",
+          "loss": "–"
+        }
+      },
+      {
+        "model_code": "K8DT-VW3TA",
+        "base_model": "K8DT-VW3",
+        "specs": {
+          "function": "Over- and undervoltage",
+          "setting": "20–200 / 30–300 / 60–600",
+          "rated": "–",
+          "supply": "100–240 VAC",
+          "power": "2.5 VA max.",
+          "output": "Transistor",
+          "opvalue": "10–100% of maximum setting",
+          "hys": "5% (fixed)",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Manual or automatic",
+          "loss": "–"
+        }
+      },
+      {
+        "model_code": "K8DT-PH1CN",
+        "base_model": "K8DT-PH1",
+        "specs": {
+          "function": "Phase sequence and loss",
+          "setting": "–",
+          "rated": "200–480",
+          "supply": "From the monitored input",
+          "power": "Approx. 2.6 VA",
+          "output": "Relay (SPDT)",
+          "opvalue": "Fixed",
+          "hys": "–",
+          "time": "–",
+          "lock": "–",
+          "reset": "Automatic",
+          "loss": "80 ±10"
+        }
+      },
+      {
+        "model_code": "K8DT-PH1TN",
+        "base_model": "K8DT-PH1",
+        "specs": {
+          "function": "Phase sequence and loss",
+          "setting": "–",
+          "rated": "200–480",
+          "supply": "From the monitored input",
+          "power": "Approx. 2.6 VA",
+          "output": "Transistor",
+          "opvalue": "Fixed",
+          "hys": "–",
+          "time": "–",
+          "lock": "–",
+          "reset": "Automatic",
+          "loss": "80 ±10"
+        }
+      },
+      {
+        "model_code": "K8DT-PM1CN",
+        "base_model": "K8DT-PM1",
+        "specs": {
+          "function": "Over-/undervoltage, phase sequence and loss",
+          "setting": "–",
+          "rated": "200 / 220 / 230 / 240",
+          "supply": "From the monitored input",
+          "power": "Approx. 1.7 VA",
+          "output": "Relay (SPDT)",
+          "opvalue": "-30 to 30% of rated input",
+          "hys": "5% (fixed)",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Automatic",
+          "loss": "Below 60"
+        }
+      },
+      {
+        "model_code": "K8DT-PM1TN",
+        "base_model": "K8DT-PM1",
+        "specs": {
+          "function": "Over-/undervoltage, phase sequence and loss",
+          "setting": "–",
+          "rated": "200 / 220 / 230 / 240",
+          "supply": "From the monitored input",
+          "power": "Approx. 1.7 VA",
+          "output": "Transistor",
+          "opvalue": "-30 to 30% of rated input",
+          "hys": "5% (fixed)",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Automatic",
+          "loss": "Below 60"
+        }
+      },
+      {
+        "model_code": "K8DT-PM2CN",
+        "base_model": "K8DT-PM2",
+        "specs": {
+          "function": "Over-/undervoltage, phase sequence and loss",
+          "setting": "–",
+          "rated": "380 / 400 / 415 / 480",
+          "supply": "From the monitored input",
+          "power": "Approx. 2.7 VA",
+          "output": "Relay (SPDT)",
+          "opvalue": "-30 to 30% of rated input",
+          "hys": "5% (fixed)",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Automatic",
+          "loss": "Below 60"
+        }
+      },
+      {
+        "model_code": "K8DT-PM2TN",
+        "base_model": "K8DT-PM2",
+        "specs": {
+          "function": "Over-/undervoltage, phase sequence and loss",
+          "setting": "–",
+          "rated": "380 / 400 / 415 / 480",
+          "supply": "From the monitored input",
+          "power": "Approx. 2.7 VA",
+          "output": "Transistor",
+          "opvalue": "-30 to 30% of rated input",
+          "hys": "5% (fixed)",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Automatic",
+          "loss": "Below 60"
+        }
+      },
+      {
+        "model_code": "K8DT-PZ1CN",
+        "base_model": "K8DT-PZ1",
+        "specs": {
+          "function": "Over-/undervoltage, asymmetry, phase sequence and loss",
+          "setting": "–",
+          "rated": "200 / 220 / 230 / 240",
+          "supply": "From the monitored input",
+          "power": "Approx. 1.7 VA",
+          "output": "Relay (SPDT)",
+          "opvalue": "Voltage 2–30%, asymmetry 5–22% of rated input",
+          "hys": "2% (fixed)",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Automatic",
+          "loss": "Below 60"
+        }
+      },
+      {
+        "model_code": "K8DT-PZ1TN",
+        "base_model": "K8DT-PZ1",
+        "specs": {
+          "function": "Over-/undervoltage, asymmetry, phase sequence and loss",
+          "setting": "–",
+          "rated": "200 / 220 / 230 / 240",
+          "supply": "From the monitored input",
+          "power": "Approx. 1.7 VA",
+          "output": "Transistor",
+          "opvalue": "Voltage 2–30%, asymmetry 5–22% of rated input",
+          "hys": "2% (fixed)",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Automatic",
+          "loss": "Below 60"
+        }
+      },
+      {
+        "model_code": "K8DT-PZ2CN",
+        "base_model": "K8DT-PZ2",
+        "specs": {
+          "function": "Over-/undervoltage, asymmetry, phase sequence and loss",
+          "setting": "–",
+          "rated": "380 / 400 / 415 / 480",
+          "supply": "From the monitored input",
+          "power": "Approx. 2.7 VA",
+          "output": "Relay (SPDT)",
+          "opvalue": "Voltage 2–30%, asymmetry 5–22% of rated input",
+          "hys": "2% (fixed)",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Automatic",
+          "loss": "Below 60"
+        }
+      },
+      {
+        "model_code": "K8DT-PZ2TN",
+        "base_model": "K8DT-PZ2",
+        "specs": {
+          "function": "Over-/undervoltage, asymmetry, phase sequence and loss",
+          "setting": "–",
+          "rated": "380 / 400 / 415 / 480",
+          "supply": "From the monitored input",
+          "power": "Approx. 2.7 VA",
+          "output": "Transistor",
+          "opvalue": "Voltage 2–30%, asymmetry 5–22% of rated input",
+          "hys": "2% (fixed)",
+          "time": "0.1–30",
+          "lock": "1 or 5",
+          "reset": "Automatic",
+          "loss": "Below 60"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "Y92A-D1A",
+        "category_en": "Front cover",
+        "category_th": "ฝาครอบด้านหน้า",
+        "description_en": "Optional, sold separately",
+        "description_th": "อุปกรณ์เสริม จำหน่ายแยก"
+      }
+    ]
+  },
+  "_report": {
+    "status": "success",
+    "comparison_sources": [
+      {
+        "label": "K8DT-VS datasheet (N203-E1-02)",
+        "url": "https://assets.omron.eu/downloads/latest/datasheet/en/n203_k8dt-vs_1-phase_voltage_relay_datasheet_en.pdf"
+      },
+      {
+        "label": "K8DT-VW datasheet (N204-E1-02)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/n204_k8dt-vw_1-phase_overvoltage_undervoltage_relay_datasheet_en.pdf?v=1"
+      },
+      {
+        "label": "K8DT-PH datasheet (N206-E1-02)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/n206_k8dt-ph_phase-sequence_phase-loss_relay_datasheet_en.pdf?v=1"
+      },
+      {
+        "label": "K8DT-PM datasheet (N207-E1-02)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/n207_k8dt-pm_3-phase_voltage_and_phase-sequence_phase-loss_relay_datasheet_en.pdf?v=1"
+      },
+      {
+        "label": "K8DT-PZ datasheet (N208-E1-02)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/n208_k8dt-pz_3-phase_voltage,_asymm.,_and_phase-seq._phase-loss_relay_datasheet_en.pdf?v=1"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / key_specs / highlights / spec_groups",
+        "text": "Whole text",
+        "why": "Summarized from N203, N204, N206, N207, N208 p.1-2 and the K8DT brochure N210 p.5-7."
+      },
+      {
+        "field": "applications_en / application_items",
+        "text": "Overvoltage and undervoltage alarms; Motor protection from phase loss; Phase sequence checks; Fault signals to a PLC",
+        "why": "The datasheets have no application list. Derived from the feature text (N203-N208 p.1) and brochure p.5-6."
+      }
+    ],
+    "review": [
+      {
+        "field": "scope",
+        "text": "K8DT-VS, VW, PH, PM, PZ only",
+        "why": "The K8DT family also has temperature (K8DT-TH) and water level (K8DT-LS) relays, which are not voltage types. The prefix K8DT- would also link those products to this series if they are added later.",
+        "source": "K8DT brochure N210 p.5"
+      },
+      {
+        "field": "setting VW",
+        "text": "K8DT-VW2 / K8DT-VW3 input ranges",
+        "why": "The input range table in the K8DT-VW datasheet prints the model names as K8AK-VW2 and K8AK-VW3. Taken as a printing mistake; the ordering table and the K8DT-VS datasheet give the same ranges.",
+        "source": "N204-E1-02 p.1"
+      },
+      {
+        "field": "phase loss during motor operation",
+        "text": "Not shown as a feature",
+        "why": "The feature lists of K8DT-PM and K8DT-PZ say phase loss is detected while the motor is operating, but their notes and Q&A say it is not. For K8DT-PH it depends on the motor load.",
+        "source": "N207-E1-02 p.1 vs p.3, Q&A; N208-E1-02 p.1 vs p.3; N206-E1-02 p.6"
+      },
+      {
+        "field": "three-phase dimensions",
+        "text": "17.5 × 90 × 90 mm (W × H × D)",
+        "why": "N206, N207 and N208 print the order as W×D×H, N203 and N204 as W×H×D. Height and depth are both 90 mm, so the value is the same.",
+        "source": "N203-N208 specification tables"
+      },
+      {
+        "field": "noise immunity",
+        "text": "480 V with 24 VDC supply",
+        "why": "The 480 V value is listed for common mode with 24 VDC supply on K8DT-VS and K8DT-VW only; the end of the sentence is split in the extracted text.",
+        "source": "N203-E1-02 p.3; N204-E1-02 p.2"
+      },
+      {
+        "field": "opvalue PH",
+        "text": "Fixed",
+        "why": "\"Fixed\" is our word: the K8DT-PH has no setting knob and lists only a phase loss detection level of 80% ±10%.",
+        "source": "N206-E1-02 p.2, p.4"
+      }
+    ],
+    "needs_manual_download": []
+  }
+}
