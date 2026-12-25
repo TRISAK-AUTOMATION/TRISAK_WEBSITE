@@ -1,4 +1,4 @@
--- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119 exported 2026-12-25T07:06:36.861Z
+-- series rows 7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121 exported 2026-12-25T08:21:48.301Z
 
 BEGIN;
 
@@ -1442,6 +1442,46 @@ Workpiece and people counting', 'ตรวจสอบสัญญาณแร�
 นับชิ้นงานและจำนวนคน', 'https://files.omron.eu/downloads/latest/datasheet/en/k3hb-x_process_indicator_datasheet_en.pdf?v=1', false, NULL, 'K3HB-', '[{"url":"https://files.omron.eu/downloads/latest/datasheet/en/k3hb-x_process_indicator_datasheet_en.pdf?v=1","label":"K3HB-X datasheet (CSM_K3HB-X_DS_E_13_1)"},{"url":"https://files.omron.eu/downloads/latest/datasheet/en/k3hb-h_temperature_indicator_datasheet_en.pdf?v=1","label":"K3HB-H datasheet (CSM_K3HB-H_DS_E_15_1)"},{"url":"https://files.omron.eu/downloads/latest/datasheet/en/k3hb-v_weighing_indicator_datasheet_en.pdf?v=1","label":"K3HB-V datasheet (CSM_K3HB-V_DS_E_12_1)"},{"url":"https://files.omron.eu/downloads/latest/datasheet/en/n131_k3hb-s_linear_sensor_indicator_datasheet_en.pdf?v=1","label":"K3HB-S datasheet (CSM_K3HB-S_DS_E_12_1)"},{"url":"https://files.omron.eu/downloads/latest/datasheet/en/k3hb-r_rotary_pulse_indicator_datasheet_en.pdf?v=1","label":"K3HB-R datasheet (CSM_K3HB-R_DS_E_17_1)"},{"url":"https://files.omron.eu/downloads/latest/datasheet/en/k3hb-p_timer_interval_indicator_datasheet_en.pdf?v=1782352722","label":"K3HB-P datasheet (CSM_K3HB-P_DS_E_17_1)"},{"url":"https://files.omron.eu/downloads/latest/datasheet/en/k3hb-c_up_down_counting_pulse_indicator_datasheet_en.pdf?v=2","label":"K3HB-C datasheet (CSM_K3HB-C_DS_E_18_1)"},{"url":"https://files.omron.eu/downloads/latest/datasheet/en/n135_k3hb-series_digital_indicators_(pulse_input_series)_datasheet_en.pdf?v=1","label":"K3HB pulse input series datasheet (N135)"},{"url":"https://industrial.omron.eu/en/products/k3hb-x","label":"K3HB-X product page (Omron Europe)"},{"url":"https://industrial.omron.eu/en/products/k3hb-v","label":"K3HB-V product page (Omron Europe)"},{"url":"https://industrial.omron.eu/en/products/k3hb-p","label":"K3HB-P product page (Omron Europe)"}]'::jsonb, '[{"image":"","title_en":"Voltage and current signal monitoring","title_th":"ตรวจสอบสัญญาณแรงดันและกระแส"},{"image":"","title_en":"Tank and load cell weighing","title_th":"ชั่งน้ำหนักถังและโหลดเซลล์"},{"image":"","title_en":"Conveyor and roller speed","title_th":"วัดความเร็วสายพานและลูกกลิ้ง"},{"image":"","title_en":"Workpiece passing time","title_th":"วัดเวลาที่ชิ้นงานเคลื่อนผ่าน"},{"image":"","title_en":"Workpiece and people counting","title_th":"นับชิ้นงานและจำนวนคน"}]'::jsonb)
 ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
 
+INSERT INTO series (id, brand_id, category_id, name, slug, tagline, description, image_url, is_new, sort_order, is_active, updated_at, tagline_th, description_th, key_specs, highlights, spec_groups, applications_en, applications_th, catalog_url, is_legacy, replaced_by_id, model_prefixes, sources, application_items)
+VALUES (120, 1, 956, 'K3MA Series', 'k3ma-series', '1/8 DIN panel meters for process, temperature and frequency/rate signals.', 'The K3MA is Omron''s family of 96 × 48 mm digital panel meters. Three types cover different signals: K3MA-J for DC voltage or current, K3MA-L for thermocouples and platinum-resistance thermometers, and K3MA-F for contact, open collector and voltage pulses.
+
+The backlit LCD shows 14.2 mm characters in red or green. Models with relay outputs can change the display color when the output turns ON. K3MA-J and K3MA-F have two relays and K3MA-L has one.
+
+The body is only 80 mm deep measured from the edge of the face plate, and the front is equivalent to IP66. Each model comes in a 100–240 VAC and a 24 VAC/VDC version.', NULL, false, 0, true, '2026-12-25T08:21:47.636Z', 'มิเตอร์ติดหน้าตู้ขนาด 1/8 DIN สำหรับสัญญาณโพรเซส อุณหภูมิ และความถี่/อัตรา', 'K3MA คือกลุ่มดิจิทัลมิเตอร์ติดหน้าตู้ขนาด 96 × 48 mm ของ Omron มี 3 ประเภทตามสัญญาณที่วัด ได้แก่ K3MA-J สำหรับแรงดันหรือกระแส DC, K3MA-L สำหรับเทอร์โมคัปเปิลและเทอร์โมมิเตอร์ชนิดความต้านทานแพลทินัม และ K3MA-F สำหรับพัลส์จากหน้าสัมผัส Open collector และแรงดัน
+
+จอ LCD มีไฟส่องหลัง ตัวอักษรสูง 14.2 mm แสดงเป็นสีแดงหรือเขียว รุ่นที่มีเอาต์พุตรีเลย์ตั้งให้จอเปลี่ยนสีเมื่อเอาต์พุตทำงานได้ โดย K3MA-J และ K3MA-F มีรีเลย์ 2 ตัว ส่วน K3MA-L มี 1 ตัว
+
+ตัวเครื่องลึกเพียง 80 mm วัดจากขอบหน้าปัด และด้านหน้ากันน้ำเทียบเท่า IP66 ทุกรุ่นมีทั้งแบบไฟเลี้ยง 100–240 VAC และ 24 VAC/VDC', '[{"value":"14.2 mm","note_en":"Backlit LCD, red/green","note_th":"จอ LCD มีไฟส่องหลัง สีแดง/เขียว","label_en":"Character height","label_th":"ความสูงตัวอักษร"},{"value":"±0.1% FS","note_en":"K3MA-J, K3MA-F · ±1 digit max.","note_th":"K3MA-J, K3MA-F · ±1 digit max.","label_en":"Accuracy","label_th":"ความแม่นยำ"},{"value":"80 mm","note_en":"From the edge of the face plate","note_th":"วัดจากขอบหน้าปัด","label_en":"Body depth","label_th":"ความลึกตัวเครื่อง"},{"value":"IP66","note_en":"Equivalent, NEMA 4X indoor use","note_th":"เทียบเท่า, NEMA 4X ใช้ในอาคาร","label_en":"Front protection","label_th":"การป้องกันด้านหน้า"}]'::jsonb, '[{"icon":"palette","image":"","body_en":"Switches between red and green when the output turns ON","body_th":"สลับสีแดงและเขียวเมื่อเอาต์พุตทำงาน","note_en":"Color switching needs a relay output model","note_th":"การสลับสีต้องใช้รุ่นที่มีเอาต์พุตรีเลย์","title_en":"Two-color display","title_th":"จอแสดงผล 2 สี"},{"icon":"category-2","image":"","body_en":"Covers process, temperature and frequency or rate signals","body_th":"ครอบคลุมสัญญาณโพรเซส อุณหภูมิ และความถี่หรืออัตรา","note_en":"","note_th":"","title_en":"Three meter types","title_th":"มิเตอร์ 3 ประเภท"},{"icon":"temperature","image":"","body_en":"Accepts ten thermocouple types plus Pt100 and JPt100","body_th":"รับเทอร์โมคัปเปิล 10 ชนิด รวมถึง Pt100 และ JPt100","note_en":"K3MA-L","note_th":"K3MA-L","title_en":"Wide sensor choice","title_th":"รองรับเซนเซอร์หลายชนิด"},{"icon":"math-function","image":"","body_en":"Converts input to real units using actual input values","body_th":"แปลงอินพุตเป็นหน่วยจริงโดยใช้ค่าอินพุตจริง","note_en":"K3MA-J and K3MA-F","note_th":"K3MA-J และ K3MA-F","title_en":"Scaling with teaching","title_th":"Scaling พร้อม Teaching"},{"icon":"wave-sine","image":"","body_en":"Averages 2, 4 or 8 readings to reduce display flicker","body_th":"เฉลี่ย 2, 4 หรือ 8 ค่า เพื่อลดการกะพริบของตัวเลข","note_en":"","note_th":"","title_en":"Average processing","title_th":"ประมวลผลค่าเฉลี่ย"},{"icon":"plug-connected","image":"","body_en":"Feeds external sensors with 12 VDC, up to 40 mA","body_th":"จ่ายไฟ 12 VDC สูงสุด 40 mA ให้เซนเซอร์ภายนอก","note_en":"K3MA-F","note_th":"K3MA-F","title_en":"Sensor power supply","title_th":"ไฟเลี้ยงเซนเซอร์"},{"icon":"ruler-2","image":"","body_en":"Measures only 80 mm from the face plate edge","body_th":"ลึกเพียง 80 mm จากขอบหน้าปัด","note_en":"","note_th":"","title_en":"Short body","title_th":"ตัวเครื่องสั้น"},{"icon":"shield-check","image":"","body_en":"NEMA 4X front panel, equivalent to IP66","body_th":"หน้าปัดตามมาตรฐาน NEMA 4X เทียบเท่า IP66","note_en":"Indoor use","note_th":"ใช้ในอาคาร","title_en":"Water-resistant front","title_th":"ด้านหน้ากันน้ำ"}]'::jsonb, '[{"rows":[{"value":"Process, temperature, frequency/rate","label_en":"Meter types","label_th":"ประเภท"},{"value":"Backlit LCD, 14.2 mm characters, red/green","label_en":"Display","label_th":"จอแสดงผล"},{"value":"5 digits (J, F); 4 digits (L)","label_en":"Digits","label_th":"จำนวนหลัก"},{"value":"250 ms (J); 500 ms (L)","label_en":"Sampling period","label_th":"คาบการสุ่มวัด"},{"value":"5 kHz max. (F)","label_en":"Pulse input","label_th":"อินพุตพัลส์"}],"title_en":"Input and display","title_th":"อินพุตและการแสดงผล"},{"rows":[{"value":"None, 2 × SPST-NO relay (J, F) or 1 × SPDT relay (L)","label_en":"Comparative output","label_th":"เอาต์พุตเปรียบเทียบ"},{"value":"100–240 VAC or 24 VAC/VDC","label_en":"Supply voltage","label_th":"แรงดันไฟเลี้ยง"},{"value":"96 × 48 mm, 80 mm deep from the edge of the face plate","label_en":"Size","label_th":"ขนาด"}],"title_en":"Outputs and mounting","title_th":"เอาต์พุตและการติดตั้ง"}]'::jsonb, 'Tank pressure and liquid level display
+Flow rate sensor display
+Industrial furnace temperature monitoring
+Generator motor bearing temperature
+Conveyor belt and motor speed', 'แสดงแรงดันและระดับของเหลวในถัง
+แสดงค่าจากเซนเซอร์วัดอัตราการไหล
+ตรวจสอบอุณหภูมิเตาอุตสาหกรรม
+ตรวจสอบอุณหภูมิแบริ่งมอเตอร์เครื่องกำเนิดไฟฟ้า
+วัดความเร็วสายพานและมอเตอร์', 'https://files.omron.eu/downloads/latest/brochure/en/k3ma_series_leaflet_en.pdf', false, NULL, 'K3MA-', '[{"url":"https://files.omron.eu/downloads/latest/brochure/en/k3ma_series_leaflet_en.pdf","label":"K3MA Series leaflet (SF2P)"},{"url":"https://files.omron.eu/downloads/latest/datasheet/en/k3ma-j_process_meter_datasheet_en.pdf","label":"K3MA-J datasheet (CSM_K3MA-J_DS_E_13_5)"},{"url":"https://files.omron.eu/downloads/latest/datasheet/en/k3ma-l_temperature_meter_datasheet_en.pdf","label":"K3MA-L datasheet (CSM_K3MA-L_DS_E_11_4)"},{"url":"https://files.omron.eu/downloads/latest/datasheet/en/k3ma-f_frequency_rate_meter_datasheet_en.pdf","label":"K3MA-F datasheet (CSM_K3MA-F_DS_E_14_4)"},{"url":"https://files.omron.eu/downloads/latest/datasheet/en/n107_k3ma-f_frequency_rate_meter_datasheet_en.pdf","label":"K3MA-F datasheet, older (N107-E1-03A)"},{"url":"https://files.omron.eu/downloads/latest/datasheet/en/n109_k3ma-l_temperature_meter_datasheet_en.pdf","label":"K3MA-L datasheet, older (N109-E1-04)"},{"url":"https://files.omron.eu/downloads/latest/manual/en/n106_k3ma_series_digital_panel_meters_users_manual_en.pdf","label":"K3MA Series user''s manual (N106-E1-04)"},{"url":"https://files.omron.eu/downloads/latest/brochure/en/k3ma_series_brochure_en.pdf","label":"K3MA Series brochure"},{"url":"https://industrial.omron.eu/en/products/k3ma-j","label":"K3MA-J product page (Omron Europe)"},{"url":"https://industrial.omron.eu/en/products/k3ma-l","label":"K3MA-L product page (Omron Europe)"},{"url":"https://industrial.omron.eu/en/products/k3ma-f","label":"K3MA-F product page (Omron Europe)"}]'::jsonb, '[{"image":"","title_en":"Tank pressure and liquid level display","title_th":"แสดงแรงดันและระดับของเหลวในถัง"},{"image":"","title_en":"Flow rate sensor display","title_th":"แสดงค่าจากเซนเซอร์วัดอัตราการไหล"},{"image":"","title_en":"Industrial furnace temperature monitoring","title_th":"ตรวจสอบอุณหภูมิเตาอุตสาหกรรม"},{"image":"","title_en":"Generator motor bearing temperature","title_th":"ตรวจสอบอุณหภูมิแบริ่งมอเตอร์เครื่องกำเนิดไฟฟ้า"},{"image":"","title_en":"Conveyor belt and motor speed","title_th":"วัดความเร็วสายพานและมอเตอร์"}]'::jsonb)
+ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
+
+INSERT INTO series (id, brand_id, category_id, name, slug, tagline, description, image_url, is_new, sort_order, is_active, updated_at, tagline_th, description_th, key_specs, highlights, spec_groups, applications_en, applications_th, catalog_url, is_legacy, replaced_by_id, model_prefixes, sources, application_items)
+VALUES (121, 1, 956, 'K3GN Series', 'k3gn-series', '1/32 DIN digital panel meter for DC signals, rotary pulses and PLC data.', 'The K3GN is Omron''s 48 × 24 mm digital panel meter for small equipment and control panels. One unit works as a process meter for DC voltage or current, as a tachometer for pulse input up to 5 kHz, or as a display for data sent from a PC or PLC over RS-485.
+
+The five-digit display can be set to red or green, or to change color with the comparative output status. Scaling, teaching and average processing are set with the front keys.
+
+Models differ by NPN or PNP pulse input, relay or transistor judgement outputs, and an optional RS-485 or linear output. All models run on 24 VDC, and the front panel is equivalent to IP66.', NULL, false, 0, true, '2026-12-25T08:21:47.636Z', 'ดิจิทัลพาเนลมิเตอร์ขนาด 1/32 DIN สำหรับสัญญาณ DC พัลส์การหมุน และข้อมูลจาก PLC', 'K3GN คือดิจิทัลพาเนลมิเตอร์ขนาด 48 × 24 mm ของ Omron สำหรับเครื่องจักรและตู้ควบคุมขนาดเล็ก เครื่องเดียวใช้เป็นโพรเซสมิเตอร์สำหรับแรงดันหรือกระแส DC เป็นเครื่องวัดรอบที่รับพัลส์ได้ถึง 5 kHz หรือเป็นจอแสดงข้อมูลที่ส่งมาจาก PC หรือ PLC ผ่าน RS-485
+
+จอแสดงผล 5 หลักตั้งเป็นสีแดงหรือเขียว หรือให้เปลี่ยนสีตามสถานะเอาต์พุตเปรียบเทียบได้ ตั้งค่า Scaling, Teaching และการเฉลี่ยค่าได้จากปุ่มด้านหน้า
+
+แต่ละรุ่นต่างกันที่อินพุตพัลส์แบบ NPN หรือ PNP เอาต์พุตตัดสินแบบรีเลย์หรือทรานซิสเตอร์ และตัวเลือก RS-485 หรือเอาต์พุตเชิงเส้น ทุกรุ่นใช้ไฟ 24 VDC และด้านหน้ากันน้ำเทียบเท่า IP66', '[{"value":"48 × 24 mm","note_en":"1/32 DIN","note_th":"1/32 DIN","label_en":"Front size","label_th":"ขนาดหน้าปัด"},{"value":"±0.1% FS","note_en":"±1 digit max., at 23 °C","note_th":"±1 หลัก สูงสุด ที่ 23 °C","label_en":"Accuracy","label_th":"ความแม่นยำ"},{"value":"5 kHz","note_en":"Maximum, open collector","note_th":"สูงสุด แบบ open collector","label_en":"Pulse input","label_th":"อินพุตพัลส์"},{"value":"IP66","note_en":"Equivalent, NEMA 4X indoor use","note_th":"เทียบเท่า, NEMA 4X ใช้ในอาคาร","label_en":"Front protection","label_th":"การป้องกันด้านหน้า"}]'::jsonb, '[{"icon":"category-2","image":"","body_en":"Works as process meter, tachometer or PC/PLC data display","body_th":"ใช้เป็นโพรเซสมิเตอร์ เครื่องวัดรอบ หรือจอแสดงข้อมูล PC/PLC","note_en":"PC/PLC data display needs an RS-485 model","note_th":"การแสดงข้อมูล PC/PLC ต้องใช้รุ่นที่มี RS-485","title_en":"Three meter functions","title_th":"ใช้งานได้ 3 แบบ"},{"icon":"dimensions","image":"","body_en":"Takes only 48 × 24 mm of panel space","body_th":"ใช้พื้นที่หน้าตู้เพียง 48 × 24 mm","note_en":"","note_th":"","title_en":"Compact front","title_th":"หน้าปัดขนาดเล็ก"},{"icon":"palette","image":"","body_en":"Switches between green and red with the output status","body_th":"สลับสีเขียวและแดงตามสถานะเอาต์พุต","note_en":"","note_th":"","title_en":"Color-change display","title_th":"จอเปลี่ยนสีได้"},{"icon":"math-function","image":"","body_en":"Converts inputs to display units using actual measured values","body_th":"แปลงอินพุตเป็นหน่วยที่ต้องการโดยใช้ค่าที่วัดจริง","note_en":"","note_th":"","title_en":"Scaling and teaching","title_th":"Scaling และ Teaching"},{"icon":"adjustments-horizontal","image":"","body_en":"Relay or transistor outputs, with RS-485 or linear output","body_th":"เอาต์พุตรีเลย์หรือทรานซิสเตอร์ พร้อม RS-485 หรือเอาต์พุตเชิงเส้น","note_en":"Depending on model","note_th":"ขึ้นอยู่กับรุ่น","title_en":"Selectable outputs","title_th":"เลือกเอาต์พุตได้"},{"icon":"alert-triangle","image":"","body_en":"Reverses relay operation for failsafe system design","body_th":"กลับการทำงานของรีเลย์เพื่อออกแบบระบบ Failsafe","note_en":"Models ending in -400","note_th":"รุ่นที่ลงท้ายด้วย -400","title_en":"Normally energized relays","title_th":"รีเลย์แบบ Normally energized"},{"icon":"shield-check","image":"","body_en":"NEMA 4X front panel, equivalent to IP66","body_th":"หน้าปัดตามมาตรฐาน NEMA 4X เทียบเท่า IP66","note_en":"Indoor use, not when gang-mounted","note_th":"ใช้ในอาคาร ไม่รวมการติดตั้งแบบเรียงชิดกัน","title_en":"Water-resistant front","title_th":"ด้านหน้ากันน้ำ"}]'::jsonb, '[{"rows":[{"value":"4–20 mA, 1–5 V, ±5 V, ±10 V","label_en":"Analog input","label_th":"อินพุตอนาล็อก"},{"value":"No-voltage contact 30 Hz max.; open collector 5 kHz max.","label_en":"Pulse input","label_th":"อินพุตพัลส์"},{"value":"5 digits, red/green, 7.0 mm character height","label_en":"Display","label_th":"จอแสดงผล"},{"value":"250 ms","label_en":"Sampling period","label_th":"คาบการสุ่มวัด"}],"title_en":"Input and display","title_th":"อินพุตและการแสดงผล"},{"rows":[{"value":"2 relay contacts or 3 transistors (NPN or PNP)","label_en":"Judgement output","label_th":"เอาต์พุตตัดสิน"},{"value":"None, RS-485, DC current or DC voltage","label_en":"Data output","label_th":"เอาต์พุตส่งข้อมูล"},{"value":"24 VDC","label_en":"Supply voltage","label_th":"แรงดันไฟเลี้ยง"},{"value":"48 × 24 mm, 80 mm deep behind the panel","label_en":"Size","label_th":"ขนาด"}],"title_en":"Outputs and mounting","title_th":"เอาต์พุตและการติดตั้ง"}]'::jsonb, 'Motor speed and load current
+Liquid level monitoring
+Tank pressure monitoring
+Dust exhaust monitoring
+PLC data display', 'ความเร็วรอบและกระแสโหลดของมอเตอร์
+ตรวจสอบระดับของเหลว
+ตรวจสอบแรงดันในถัง
+ตรวจสอบปริมาณฝุ่นจากเครื่องดูดฝุ่น
+แสดงข้อมูลจาก PLC', 'https://www.ia.omron.com/data_pdf/cat/k3gn_ds_e_7_2_csm253.pdf?id=576', false, NULL, 'K3GN-', '[{"url":"https://www.ia.omron.com/data_pdf/cat/k3gn_ds_e_7_2_csm253.pdf?id=576","label":"K3GN datasheet (CSM_K3GN_DS_E_7_2)"},{"url":"https://assets.omron.com/m/3190d82762b53a64/original/K3GN-Datasheet.pdf","label":"K3GN datasheet (CSM_K3GN_DS_E_3_1)"},{"url":"https://files.omron.eu/downloads/latest/datasheet/en/n101_k3gn_1_32_din_digital_panel_meter_datasheet_en.pdf","label":"K3GN datasheet (N101-E1-03)"},{"url":"https://files.omron.eu/downloads/latest/manual/en/n102_k3gn_users_manual_en.pdf","label":"K3GN user''s manual (N102-E1-05)"},{"url":"https://industrial.omron.eu/en/products/k3gn","label":"K3GN product page (Omron Europe)"}]'::jsonb, '[{"image":"","title_en":"Motor speed and load current","title_th":"ความเร็วรอบและกระแสโหลดของมอเตอร์"},{"image":"","title_en":"Liquid level monitoring","title_th":"ตรวจสอบระดับของเหลว"},{"image":"","title_en":"Tank pressure monitoring","title_th":"ตรวจสอบแรงดันในถัง"},{"image":"","title_en":"Dust exhaust monitoring","title_th":"ตรวจสอบปริมาณฝุ่นจากเครื่องดูดฝุ่น"},{"image":"","title_en":"PLC data display","title_th":"แสดงข้อมูลจาก PLC"}]'::jsonb)
+ON CONFLICT (id) DO UPDATE SET brand_id = EXCLUDED.brand_id, category_id = EXCLUDED.category_id, name = EXCLUDED.name, slug = EXCLUDED.slug, tagline = EXCLUDED.tagline, description = EXCLUDED.description, image_url = EXCLUDED.image_url, is_new = EXCLUDED.is_new, sort_order = EXCLUDED.sort_order, is_active = EXCLUDED.is_active, updated_at = EXCLUDED.updated_at, tagline_th = EXCLUDED.tagline_th, description_th = EXCLUDED.description_th, key_specs = EXCLUDED.key_specs, highlights = EXCLUDED.highlights, spec_groups = EXCLUDED.spec_groups, applications_en = EXCLUDED.applications_en, applications_th = EXCLUDED.applications_th, catalog_url = EXCLUDED.catalog_url, is_legacy = EXCLUDED.is_legacy, replaced_by_id = EXCLUDED.replaced_by_id, model_prefixes = EXCLUDED.model_prefixes, sources = EXCLUDED.sources, application_items = EXCLUDED.application_items;
+
 SELECT setval(pg_get_serial_sequence('series', 'id'), GREATEST((SELECT max(id) FROM series), 1));
 
 UPDATE products SET series_id = 7 WHERE id IN (414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643) AND series_id IS NULL;
@@ -1476,7 +1516,7 @@ UPDATE products SET series_id = 84 WHERE id IN (1500, 1501, 1502, 1503, 1504, 15
 
 UPDATE products SET series_id = 86 WHERE id IN (1222, 1223, 1224, 1225, 1226) AND series_id IS NULL;
 
-DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119);
+DELETE FROM series_common_specs WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121);
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (7, 'Power supply voltage', 'แรงดันไฟเลี้ยง', '12 to 24 VDC ±10%, ripple (p-p) 10% max.', 0);
 
@@ -4404,7 +4444,97 @@ INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_orde
 
 INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (119, 'Applicable standards', 'มาตรฐาน', 'UL 61010-1, EN/IEC 61010-1, EN 61326-1', 18);
 
-DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119);
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (120, 'Display', 'จอแสดงผล', 'Negative transmissive LCD (backlit), 7-segment, 14.2 mm characters', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (120, 'Supply voltage', 'แรงดันไฟเลี้ยง', '100–240 VAC or 24 VAC/VDC (state when ordering), 85–110% of rated voltage', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (120, 'Power consumption', 'กำลังไฟฟ้า', '6 VA max. (100–240 VAC); 4.5 VA / 4.5 W max. (24 VAC/VDC)', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (120, 'Relay contact rating (A2, C)', 'พิกัดหน้าสัมผัสรีเลย์ (A2, C)', '5 A at 250 VAC, 5 A at 30 VDC (resistive load); min. 10 mA at 5 VDC', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (120, 'Relay electrical life (A2, C)', 'อายุทางไฟฟ้าของรีเลย์ (A2, C)', '100,000 operations min.', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (120, 'Hold function', 'ฟังก์ชัน Hold', 'Max. hold, Min. hold', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (120, 'Average processing', 'การประมวลผลค่าเฉลี่ย', 'OFF / 2 / 4 / 8 times (simple average)', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (120, 'Front panel size', 'ขนาดหน้าปัด', '96 × 48 mm (1/8 DIN)', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (120, 'Depth', 'ความลึก', '80 mm from the edge of the face plate', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (120, 'Panel cutout', 'ช่องเจาะแผง', '92 (+0.5/0) × 45 (+0.5/0) mm, panel thickness 1–8 mm', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (120, 'Terminals', 'ขั้วต่อ', 'M3 screw', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (120, 'Degree of protection', 'ระดับการป้องกัน', 'Front: NEMA 4X indoor use (equivalent to IP66); rear case: IP20; terminals: IP00 + finger protection', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (120, 'Ambient operating temperature', 'อุณหภูมิใช้งาน', '-10 to 55 °C, no icing or condensation', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (120, 'Ambient operating humidity', 'ความชื้นใช้งาน', '25–85%, no condensation', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (120, 'Insulation resistance', 'ความต้านทานฉนวน', '20 MΩ min. (at 500 VDC)', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (120, 'Dielectric strength', 'ความทนแรงดันฉนวน', '2,000 VAC for 1 min between external terminals and case', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (120, 'Memory protection', 'การเก็บข้อมูล', 'EEPROM, 100,000 rewrites', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (120, 'Applicable standards', 'มาตรฐาน', 'UL 61010-1, CSA C22.2 No. 61010-1-04, EN 61010-1, EN 61326-1', 17);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Analog input', 'อินพุตอนาล็อก', '4–20 mA (60 Ω); 1–5 V, ±5 V, ±10 V (1 MΩ min.)', 0);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Pulse input signal', 'สัญญาณอินพุตพัลส์', 'No-voltage contact: 30 Hz max. (pulse width 16 ms min.); open collector: 5 kHz max. (pulse width 90 µs min.)', 1);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Accuracy', 'ความแม่นยำ', '±0.1% FS ±1 digit max. (4–20 mA, 1–5 V: at 23 ±3 °C; ±5 V, ±10 V, pulse: at 23 ±5 °C)', 2);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Sampling period', 'คาบการสุ่มวัด', '250 ms', 3);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Comparative output response', 'เวลาตอบสนองเอาต์พุตเปรียบเทียบ', '750 ms max. (transistor output)', 4);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Display', 'จอแสดงผล', 'Negative LCD (backlit), 7-segment, 7.0 mm character height, green/red', 5);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Display range', 'ช่วงแสดงผล', '-19,999 to 99,999', 6);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Control input', 'อินพุตควบคุม', 'Hold or forced zero (selectable), analog input only, 80 ms min.', 7);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Relay output (relay models)', 'เอาต์พุตรีเลย์ (รุ่นรีเลย์)', '30 VDC, 1 A resistive load; electrical life 100,000 operations min.', 8);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Transistor output (transistor models)', 'เอาต์พุตทรานซิสเตอร์ (รุ่นทรานซิสเตอร์)', '24 VDC, 50 mA max.; leakage current 100 µA max.', 9);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Linear output (L1, L2 models)', 'เอาต์พุตเชิงเส้น (รุ่น L1, L2)', 'Current: 500 Ω max.; voltage: 5 kΩ min.; resolution approx. 10,000; ±0.5% FS; response 750 ms max.', 10);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Communications (FLK models)', 'การสื่อสาร (รุ่น FLK)', 'RS-485 (2-wire, half-duplex), CompoWay/F, 1,200 / 2,400 / 4,800 / 9,600 / 19,200 bps', 11);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Supply voltage', 'แรงดันไฟเลี้ยง', '24 VDC, 85–110% of rated voltage', 12);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Power consumption', 'กำลังไฟฟ้า', '2.5 W max.', 13);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Front panel size', 'ขนาดหน้าปัด', '48 × 24 mm (1/32 DIN)', 14);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Depth behind panel', 'ความลึกหลังแผง', '80 mm', 15);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Panel cutout', 'ช่องเจาะแผง', '45 (+0.6/0) × 22.2 (+0.3/0) mm, panel thickness 1–5 mm', 16);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Weight', 'น้ำหนัก', 'Approx. 100 g (Main Unit only)', 17);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Degree of protection', 'ระดับการป้องกัน', 'Front: NEMA 4X indoor use (equivalent to IP66); rear case: IP20; terminals: IP00 + finger protection', 18);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Ambient operating temperature', 'อุณหภูมิใช้งาน', '-10 to 55 °C, no icing or condensation', 19);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Ambient operating humidity', 'ความชื้นใช้งาน', '25–85%', 20);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Insulation resistance', 'ความต้านทานฉนวน', '20 MΩ min. (at 500 VDC)', 21);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Dielectric strength', 'ความทนแรงดันฉนวน', '1,000 VAC for 1 min between external terminal and case', 22);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Vibration resistance', 'ความทนการสั่นสะเทือน', '10–55 Hz, 0.35 mm half amplitude, 10 min each in X, Y and Z directions', 23);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Memory protection', 'การเก็บข้อมูล', 'EEPROM, 100,000 rewrites', 24);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Applicable standards', 'มาตรฐาน', 'UL508, CSA C22.2 No. 61010-1, EN 61326-1', 25);
+
+INSERT INTO series_common_specs (series_id, label_en, label_th, value, sort_order) VALUES (121, 'Supplied accessories', 'อุปกรณ์ที่ให้มา', 'Rubber packing, fixture, operation manual', 26);
+
+DELETE FROM series_spec_columns WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121);
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (7, 'method', 'Sensing method', 'วิธีตรวจจับ', '', '', 0, '', '', 'left');
 
@@ -6406,7 +6536,45 @@ INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, 
 
 INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (119, 'event', 'Event inputs', 'อินพุต Event', '', 'Response and I/O', 9, '', '', 'left');
 
-DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119);
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (120, 'type', 'Meter type', 'ประเภท', '', 'Input and accuracy', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (120, 'input', 'Input', 'อินพุต', '', 'Input and accuracy', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (120, 'range', 'Measurement range', 'ช่วงการวัด', '', 'Input and accuracy', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (120, 'accuracy', 'Accuracy', 'ความแม่นยำ', '', 'Input and accuracy', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (120, 'display', 'Display range', 'ช่วงแสดงผล', '', 'Input and accuracy', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (120, 'sampling', 'Sampling period', 'คาบการสุ่มวัด', 'ms', 'Input and accuracy', 5, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (120, 'output', 'Comparative output', 'เอาต์พุตเปรียบเทียบ', '', 'Output and body', 6, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (120, 'inductive', 'Relay rating, inductive load', 'พิกัดรีเลย์ โหลด Inductive', '', 'Output and body', 7, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (120, 'delay', 'Comparative output delay', 'เวลาหน่วงเอาต์พุตเปรียบเทียบ', 'ms', 'Output and body', 8, 'Output delay (ms max.)', 'เวลาหน่วงเอาต์พุต (ms)', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (120, 'life', 'Relay mechanical life', 'อายุทางกลของรีเลย์', 'operations', 'Output and body', 9, 'Mechanical life (ops min.)', 'อายุทางกลรีเลย์ (ครั้ง)', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (120, 'color', 'Display color', 'สีจอแสดงผล', '', 'Output and body', 10, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (120, 'supply', 'Sensor power supply', 'ไฟเลี้ยงเซนเซอร์', '', 'Output and body', 11, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (120, 'weight', 'Weight (approx.)', 'น้ำหนักโดยประมาณ', 'g', 'Output and body', 12, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (121, 'pulse', 'Pulse input type', 'ชนิดอินพุตพัลส์', '', '', 0, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (121, 'judgement', 'Judgement output', 'เอาต์พุตตัดสิน', '', '', 1, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (121, 'relay', 'Relay operation', 'การทำงานของรีเลย์', '', '', 2, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (121, 'data', 'Data output', 'เอาต์พุตส่งข้อมูล', '', '', 3, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (121, 'pass', 'PASS output', 'เอาต์พุต PASS', '', '', 4, '', '', 'left');
+
+INSERT INTO series_spec_columns (series_id, key, label_en, label_th, unit, tab, sort_order, short_label_en, short_label_th, align) VALUES (121, 'shock', 'Shock resistance', 'ความทนแรงกระแทก', 'm/s²', '', 5, '', '', 'right');
+
+DELETE FROM series_models WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121);
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (7, 'E3Z-T61', '{"light":"Infrared LED (870 nm)","method":"Through-beam","output":"NPN","current":"35","distance":"15,000","response":"1"}'::jsonb, 0, 'E3Z-T61');
 
@@ -10466,7 +10634,51 @@ INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model)
 
 INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (119, 'K3HB-CNB', '{"comp":"1 (transistor), 10 (relay)","freq":"30 (F1), 25 (F2), 50 (F3)","type":"Up/down counting","event":"HOLD, RESET, BANK","input":"NPN open collector, no-voltage contact, voltage pulse","range":"F1, F2: ±2 gigacounts; F3: 0–4 gigacounts","linear":"10","supply":"12 VDC ±10%, 80 mA","accuracy":"–","sampling":"–"}'::jsonb, 11, '');
 
-DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119);
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (120, 'K3MA-J', '{"life":"–","type":"Process","color":"Red or green, fixed","delay":"–","input":"DC voltage or DC current","range":"0–5, 1–5, ±5, ±10 V; 0–20, 4–20 mA","output":"None","supply":"–","weight":"200","display":"-19,999 to 99,999","accuracy":"±0.1% FS ±1 digit max. at 23 ±3 °C (±5, ±10 V: 23 ±5 °C)","sampling":"250","inductive":"–"}'::jsonb, 0, 'K3MA-J');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (120, 'K3MA-J-A2', '{"life":"5,000,000","type":"Process","color":"Red, green, or switching with the output","delay":"750","input":"DC voltage or DC current","range":"0–5, 1–5, ±5, ±10 V; 0–20, 4–20 mA","output":"2 × relay, SPST-NO","supply":"–","weight":"200","display":"-19,999 to 99,999","accuracy":"±0.1% FS ±1 digit max. at 23 ±3 °C (±5, ±10 V: 23 ±5 °C)","sampling":"250","inductive":"1.5 A at 250 VAC, 1.5 A at 30 VDC"}'::jsonb, 1, 'K3MA-J');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (120, 'K3MA-L', '{"life":"–","type":"Temperature","color":"Red or green, fixed","delay":"–","input":"Pt100, JPt100; thermocouple K, J, T, E, L, U, N, R, S, B","range":"Pt100: -200–850 °C; JPt100: -199.9–500.0 °C; thermocouple: -200–1,800 °C","output":"None","supply":"–","weight":"200","display":"-1,999 to 9,999","accuracy":"±0.5% of indication or ±1 °C, whichever is greater, ±1 digit max. at 23 ±5 °C","sampling":"500","inductive":"–"}'::jsonb, 2, 'K3MA-L');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (120, 'K3MA-L-C', '{"life":"20,000,000","type":"Temperature","color":"Red, green, or switching with the output","delay":"1,000","input":"Pt100, JPt100; thermocouple K, J, T, E, L, U, N, R, S, B","range":"Pt100: -200–850 °C; JPt100: -199.9–500.0 °C; thermocouple: -200–1,800 °C","output":"1 × relay, SPDT","supply":"–","weight":"200","display":"-1,999 to 9,999","accuracy":"±0.5% of indication or ±1 °C, whichever is greater, ±1 digit max. at 23 ±5 °C","sampling":"500","inductive":"1.5 A at 250 VAC, 1.5 A at 30 VDC"}'::jsonb, 3, 'K3MA-L');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (120, 'K3MA-F', '{"life":"–","type":"Frequency/rate","color":"Red or green, fixed","delay":"–","input":"No-voltage contact, open collector (NPN/PNP), voltage pulse","range":"Contact: 0.05–30.00 Hz; open collector, voltage pulse: 0.05–5,000 Hz","output":"None","supply":"12 VDC ±10%, 0–40 mA","weight":"220","display":"-19,999 to 99,999","accuracy":"±0.1% FS ±1 digit max. at 23 ±5 °C","sampling":"–","inductive":"–"}'::jsonb, 4, 'K3MA-F');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (120, 'K3MA-F-A2', '{"life":"5,000,000","type":"Frequency/rate","color":"Red, green, or switching with the output","delay":"750","input":"No-voltage contact, open collector (NPN/PNP), voltage pulse","range":"Contact: 0.05–30.00 Hz; open collector, voltage pulse: 0.05–5,000 Hz","output":"2 × relay, SPST-NO","supply":"12 VDC ±10%, 0–40 mA","weight":"220","display":"-19,999 to 99,999","accuracy":"±0.1% FS ±1 digit max. at 23 ±5 °C","sampling":"–","inductive":"1 A at 250 VAC, 1 A at 30 VDC"}'::jsonb, 5, 'K3MA-F');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (121, 'K3GN-NDC', '{"data":"None","pass":"No","pulse":"NPN","relay":"Standard","shock":"100","judgement":"2 relay contacts (SPST-NO)"}'::jsonb, 0, 'K3GN-NDC');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (121, 'K3GN-NDC-FLK', '{"data":"RS-485","pass":"No","pulse":"NPN","relay":"Standard","shock":"100","judgement":"2 relay contacts (SPST-NO)"}'::jsonb, 1, 'K3GN-NDC');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (121, 'K3GN-NDC-L1', '{"data":"DC current: 0–20, 4–20 mA","pass":"No","pulse":"NPN","relay":"Standard","shock":"100","judgement":"2 relay contacts (SPST-NO)"}'::jsonb, 2, 'K3GN-NDC');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (121, 'K3GN-NDC-L2', '{"data":"DC voltage: 0–5, 1–5, 0–10 V","pass":"No","pulse":"NPN","relay":"Standard","shock":"100","judgement":"2 relay contacts (SPST-NO)"}'::jsonb, 3, 'K3GN-NDC');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (121, 'K3GN-NDC-400', '{"data":"None","pass":"No","pulse":"NPN","relay":"Normally energized","shock":"100","judgement":"2 relay contacts (SPST-NO)"}'::jsonb, 4, 'K3GN-NDC');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (121, 'K3GN-NDC-FLK-400', '{"data":"RS-485","pass":"No","pulse":"NPN","relay":"Normally energized","shock":"100","judgement":"2 relay contacts (SPST-NO)"}'::jsonb, 5, 'K3GN-NDC');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (121, 'K3GN-NDC-L1-400', '{"data":"DC current: 0–20, 4–20 mA","pass":"No","pulse":"NPN","relay":"Normally energized","shock":"100","judgement":"2 relay contacts (SPST-NO)"}'::jsonb, 6, 'K3GN-NDC');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (121, 'K3GN-NDC-L2-400', '{"data":"DC voltage: 0–5, 1–5, 0–10 V","pass":"No","pulse":"NPN","relay":"Normally energized","shock":"100","judgement":"2 relay contacts (SPST-NO)"}'::jsonb, 7, 'K3GN-NDC');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (121, 'K3GN-NDT1', '{"data":"None","pass":"Yes","pulse":"NPN","relay":"–","shock":"150","judgement":"3 transistors (NPN open collector)"}'::jsonb, 8, 'K3GN-NDT1');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (121, 'K3GN-NDT1-FLK', '{"data":"RS-485","pass":"Yes","pulse":"NPN","relay":"–","shock":"150","judgement":"3 transistors (NPN open collector)"}'::jsonb, 9, 'K3GN-NDT1');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (121, 'K3GN-NDT1-L1', '{"data":"DC current: 0–20, 4–20 mA","pass":"Yes","pulse":"NPN","relay":"–","shock":"150","judgement":"3 transistors (NPN open collector)"}'::jsonb, 10, 'K3GN-NDT1');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (121, 'K3GN-NDT1-L2', '{"data":"DC voltage: 0–5, 1–5, 0–10 V","pass":"Yes","pulse":"NPN","relay":"–","shock":"150","judgement":"3 transistors (NPN open collector)"}'::jsonb, 11, 'K3GN-NDT1');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (121, 'K3GN-PDC', '{"data":"None","pass":"No","pulse":"PNP","relay":"Standard","shock":"100","judgement":"2 relay contacts (SPST-NO)"}'::jsonb, 12, 'K3GN-PDC');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (121, 'K3GN-PDC-FLK', '{"data":"RS-485","pass":"No","pulse":"PNP","relay":"Standard","shock":"100","judgement":"2 relay contacts (SPST-NO)"}'::jsonb, 13, 'K3GN-PDC');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (121, 'K3GN-PDT2', '{"data":"None","pass":"Yes","pulse":"PNP","relay":"–","shock":"150","judgement":"3 transistors (PNP open collector)"}'::jsonb, 14, 'K3GN-PDT2');
+
+INSERT INTO series_models (series_id, model_code, specs, sort_order, base_model) VALUES (121, 'K3GN-PDT2-FLK', '{"data":"RS-485","pass":"Yes","pulse":"PNP","relay":"–","shock":"150","judgement":"3 transistors (PNP open collector)"}'::jsonb, 15, 'K3GN-PDT2');
+
+DELETE FROM series_accessories WHERE series_id IN (7, 8, 9, 11, 13, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (7, 'E39-S65A', 'Slit', 'สลิต', 'Slit 0.5 mm dia., set for emitter and receiver (through-beam)', 'สลิต 0.5 mm dia. ชุดสำหรับตัวส่งและตัวรับ (Through-beam)', 0);
 
@@ -13527,5 +13739,13 @@ INSERT INTO series_accessories (series_id, model_code, category_en, category_th,
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (119, 'Y92A-49N', 'Accessory', 'อุปกรณ์เสริม', 'Watertight cover', 'ฝาครอบกันน้ำ', 29);
 
 INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (119, 'K32-P1', 'Accessory', 'อุปกรณ์เสริม', 'Rubber packing (one supplied with the indicator)', 'ซีลยาง (มีให้มาพร้อมตัวเครื่อง)', 30);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (120, 'K32-49SC', 'Accessory', 'อุปกรณ์เสริม', 'Splash-proof soft cover', 'ฝาครอบแบบนิ่มกันน้ำกระเซ็น', 0);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (120, 'K32-49HC', 'Accessory', 'อุปกรณ์เสริม', 'Hard cover', 'ฝาครอบแบบแข็ง', 1);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (120, 'Y92A-49N', 'Accessory', 'อุปกรณ์เสริม', 'Watertight cover', 'ฝาครอบกันน้ำ', 2);
+
+INSERT INTO series_accessories (series_id, model_code, category_en, category_th, description_en, description_th, sort_order) VALUES (120, 'K32-P1', 'Accessory', 'อุปกรณ์เสริม', 'Rubber packing (one supplied with the meter)', 'ซีลยาง (มีให้มาพร้อมตัวเครื่อง)', 3);
 
 COMMIT;
