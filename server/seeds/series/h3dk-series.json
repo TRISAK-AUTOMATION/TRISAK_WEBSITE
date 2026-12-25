@@ -1,0 +1,944 @@
+{
+  "name": "H3DK Series",
+  "slug": "h3dk-series",
+  "tagline": "DIN track timers, 22.5 mm wide: multi-mode, twin, star-delta and power OFF-delay types.",
+  "tagline_th": "ไทม์เมอร์ติดราง DIN กว้าง 22.5 mm มีแบบหลายโหมด ทวินไทม์เมอร์ สตาร์-เดลต้า และหน่วงเวลาหลังตัดไฟ",
+  "description": "The H3DK is Omron's DIN track-mounted solid-state timer series in a 22.5 mm wide housing, set by dial and selector switches. The H3DK-M has eight operating modes and a start input, and the H3DK-S has four operating modes that start when power is turned on. The H3DK-F is a twin timer with separate ON and OFF times. These three types cover 0.1 s to 1,200 h in eight ranges. The H3DK-G is a star-delta timer with a star time of 1 to 120 s, and the H3DK-H is a power OFF-delay timer for up to 12 s (S series) or 120 s (L series). Most models run from 24 to 240 VAC/DC, with 12 VDC models in every type except the H3DK-H. The relay output is rated 5 A at 250 VAC, except on the 240 to 440 VAC star-delta model.",
+  "description_th": "H3DK คือไทม์เมอร์โซลิดสเตตแบบติดราง DIN ของ Omron ตัวเครื่องกว้าง 22.5 mm ตั้งค่าด้วยลูกบิดและสวิตช์เลือก H3DK-M มี 8 โหมดการทำงานพร้อมอินพุตสตาร์ท H3DK-S มี 4 โหมดซึ่งเริ่มจับเวลาเมื่อจ่ายไฟ H3DK-F เป็นทวินไทม์เมอร์ ตั้งเวลา ON และ OFF แยกกันได้ ทั้งสามแบบตั้งเวลาได้ 0.1 s ถึง 1,200 h แบ่งเป็น 8 ช่วง H3DK-G เป็นไทม์เมอร์สตาร์-เดลต้า ตั้งเวลาสตาร์ได้ 1 ถึง 120 s และ H3DK-H เป็นไทม์เมอร์หน่วงเวลาหลังตัดไฟ สูงสุด 12 s (S series) หรือ 120 s (L series) รุ่นส่วนใหญ่ใช้ไฟ 24 ถึง 240 VAC/DC และมีรุ่น 12 VDC ในทุกแบบยกเว้น H3DK-H เอาต์พุตรีเลย์ 5 A ที่ 250 VAC ยกเว้นรุ่นสตาร์-เดลต้าไฟ 240 ถึง 440 VAC",
+  "key_specs": [
+    {
+      "value": "22.5 mm",
+      "label_en": "Housing width",
+      "label_th": "ความกว้างตัวเครื่อง",
+      "note_en": "DIN track mounting",
+      "note_th": "ติดตั้งบนราง DIN"
+    },
+    {
+      "value": "0.1 s–1200 h",
+      "label_en": "Time range",
+      "label_th": "ช่วงตั้งเวลา",
+      "note_en": "H3DK-M, -S and -F",
+      "note_th": "H3DK-M, -S และ -F"
+    },
+    {
+      "value": "Up to 8",
+      "label_en": "Operating modes",
+      "label_th": "โหมดการทำงาน",
+      "note_en": "H3DK-M; 4 modes on H3DK-S",
+      "note_th": "H3DK-M; H3DK-S มี 4 โหมด"
+    },
+    {
+      "value": "5 A",
+      "label_en": "Contact output",
+      "label_th": "เอาต์พุตหน้าสัมผัส",
+      "note_en": "250 VAC/30 VDC, except H3DK-GE",
+      "note_th": "250 VAC/30 VDC ยกเว้น H3DK-GE"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "dimensions",
+      "title_en": "Slim housing",
+      "title_th": "ตัวเครื่องบาง",
+      "body_en": "Takes 22.5 mm of width on the DIN track",
+      "body_th": "ใช้ความกว้างบนราง DIN เพียง 22.5 mm",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "adjustments",
+      "title_en": "Multiple operating modes",
+      "title_th": "เลือกได้หลายโหมด",
+      "body_en": "ON-delay, flicker, interval and one-shot in one timer",
+      "body_th": "มี ON-delay, flicker, interval และ one-shot ในเครื่องเดียว",
+      "note_en": "H3DK-M and H3DK-S models",
+      "note_th": "รุ่น H3DK-M และ H3DK-S",
+      "image": ""
+    },
+    {
+      "icon": "clock",
+      "title_en": "Eight time ranges",
+      "title_th": "ช่วงเวลา 8 ช่วง",
+      "body_en": "Set times from 0.1 s up to 1,200 h",
+      "body_th": "ตั้งเวลาได้ตั้งแต่ 0.1 s ถึง 1,200 h",
+      "note_en": "H3DK-M, -S and -F models",
+      "note_th": "รุ่น H3DK-M, -S และ -F",
+      "image": ""
+    },
+    {
+      "icon": "bolt",
+      "title_en": "Wide supply range",
+      "title_th": "ไฟเลี้ยงช่วงกว้าง",
+      "body_en": "One model accepts 24 to 240 VAC/DC",
+      "body_th": "รุ่นเดียวรับไฟได้ 24 ถึง 240 VAC/DC",
+      "note_en": "Except H3DK-H; 12 VDC models also available",
+      "note_th": "ยกเว้น H3DK-H; มีรุ่น 12 VDC ให้เลือก",
+      "image": ""
+    },
+    {
+      "icon": "switch-horizontal",
+      "title_en": "Switchable relay output",
+      "title_th": "สลับการทำงานรีเลย์",
+      "body_en": "Second relay works as time-limit or instantaneous contact",
+      "body_th": "รีเลย์ตัวที่สองเลือกเป็นแบบหน่วงเวลาหรือทำงานทันทีได้",
+      "note_en": "H3DK-M2 and H3DK-S2 models",
+      "note_th": "รุ่น H3DK-M2 และ H3DK-S2",
+      "image": ""
+    },
+    {
+      "icon": "circuit-motor",
+      "title_en": "Star-delta timing",
+      "title_th": "จับเวลาสตาร์-เดลต้า",
+      "body_en": "Star time to 120 s, transfer time to 0.5 s",
+      "body_th": "เวลาสตาร์สูงสุด 120 s เวลาสลับสูงสุด 0.5 s",
+      "note_en": "H3DK-G models",
+      "note_th": "รุ่น H3DK-G",
+      "image": ""
+    },
+    {
+      "icon": "power",
+      "title_en": "Power OFF-delay",
+      "title_th": "หน่วงเวลาหลังตัดไฟ",
+      "body_en": "Holds the output up to 120 s after power-off",
+      "body_th": "คงเอาต์พุตไว้ได้สูงสุด 120 s หลังตัดไฟ",
+      "note_en": "H3DK-H L series; S series up to 12 s",
+      "note_th": "H3DK-H L series; S series สูงสุด 12 s",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "Finger-safe terminals",
+      "title_th": "ขั้วต่อกันนิ้วสัมผัส",
+      "body_en": "Terminal block and captive screws meet EN 50274",
+      "body_th": "ขั้วต่อและสกรูแบบไม่หลุดเป็นไปตาม EN 50274",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Timing",
+      "title_th": "การจับเวลา",
+      "rows": [
+        {
+          "label_en": "Time range",
+          "label_th": "ช่วงตั้งเวลา",
+          "value": "0.1 s to 1,200 h (H3DK-M, -S, -F), 1 to 120 s (H3DK-G), 0.1 to 12 s or 1 to 120 s (H3DK-H)"
+        },
+        {
+          "label_en": "Accuracy of operating time",
+          "label_th": "ความแม่นยำของเวลาทำงาน",
+          "value": "±1% FS max. (±1% ±10 ms max. at the 1.2 s range)"
+        },
+        {
+          "label_en": "Setting error",
+          "label_th": "ความคลาดเคลื่อนการตั้งค่า",
+          "value": "±10% FS ±0.05 s max."
+        }
+      ]
+    },
+    {
+      "title_en": "Power supply and output",
+      "title_th": "ไฟเลี้ยงและเอาต์พุต",
+      "rows": [
+        {
+          "label_en": "Rated supply voltage",
+          "label_th": "แรงดันไฟเลี้ยงพิกัด",
+          "value": "24 to 240 VAC/DC or 12 VDC (H3DK-M, -S, -F, -G), 240 to 440 VAC (H3DK-GE), 100 to 120 VAC, 200 to 240 VAC or 24 to 48 VAC/DC (H3DK-H)"
+        },
+        {
+          "label_en": "Contact output",
+          "label_th": "เอาต์พุตหน้าสัมผัส",
+          "value": "5 A at 250 VAC/30 VDC, resistive load (except H3DK-GE)"
+        }
+      ]
+    },
+    {
+      "title_en": "Construction and environment",
+      "title_th": "โครงสร้างและสภาพแวดล้อม",
+      "rows": [
+        {
+          "label_en": "Width × height",
+          "label_th": "กว้าง × สูง",
+          "value": "22.5 × 79 mm"
+        },
+        {
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม",
+          "value": "Operating −20 to 55 °C, storage −40 to 70 °C (no icing)"
+        },
+        {
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน",
+          "value": "IP30 (terminal block IP20)"
+        },
+        {
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน",
+          "value": "cURus (UL 508, CSA C22.2 No. 14) except H3DK-GE, EN 61812-1, EN 50274, CCC"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/l118_h3dk_solid-state_timers_datasheet_en.pdf?v=1",
+  "model_prefixes": "H3DK-",
+  "sources": [
+    {
+      "label": "H3DK Solid-state Timers datasheet (Cat. No. L118-E1-05), p.1-28",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/l118_h3dk_solid-state_timers_datasheet_en.pdf?v=1"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Width × height",
+        "label_th": "กว้าง × สูง",
+        "value": "22.5 × 79 mm"
+      },
+      {
+        "label_en": "Mounting",
+        "label_th": "การติดตั้ง",
+        "value": "DIN track"
+      },
+      {
+        "label_en": "Mode codes, multi-mode models",
+        "label_th": "รหัสโหมด รุ่นหลายโหมด",
+        "value": "A: ON-delay, B: Flicker OFF start, B2: Flicker ON start, C: Signal ON/OFF-delay, D: Signal OFF-delay, E: Interval, G: Signal ON/OFF-delay, J: One-shot"
+      },
+      {
+        "label_en": "DPDT output, multi-mode models",
+        "label_th": "เอาต์พุต DPDT รุ่นหลายโหมด",
+        "value": "Time-limit DPDT, or time-limit SPDT + instantaneous SPDT, selected by switch"
+      },
+      {
+        "label_en": "Star-delta transfer time, star-delta models",
+        "label_th": "เวลาสลับสตาร์-เดลต้า รุ่นสตาร์-เดลต้า",
+        "value": "0.05, 0.1, 0.25 or 0.5 s"
+      },
+      {
+        "label_en": "Contact rating, 240–440 VAC model",
+        "label_th": "พิกัดหน้าสัมผัส รุ่น 240–440 VAC",
+        "value": "Ith 2 A; 1.5 A at 120 VAC, 1 A at 240 VAC, 0.3 A at 440 VAC (AC-15)"
+      },
+      {
+        "label_en": "Allowable supply voltage",
+        "label_th": "ช่วงแรงดันไฟเลี้ยงที่ยอมรับได้",
+        "value": "85 to 110% of rated voltage (90 to 110% on 12 VDC models, 80 to 110% on the 240–440 VAC model)"
+      },
+      {
+        "label_en": "Power consumption conditions",
+        "label_th": "เงื่อนไขกำลังไฟที่ใช้",
+        "value": "AC at the highest rated voltage; DC at 24 VDC, or at 12 VDC on 12 VDC models"
+      },
+      {
+        "label_en": "Accuracy of operating time",
+        "label_th": "ความแม่นยำของเวลาทำงาน",
+        "value": "±1% FS max. (±1% ±10 ms max. at the 1.2 s range)"
+      },
+      {
+        "label_en": "Setting error",
+        "label_th": "ความคลาดเคลื่อนการตั้งค่า",
+        "value": "±10% FS ±0.05 s max."
+      },
+      {
+        "label_en": "Influence of voltage",
+        "label_th": "ผลจากแรงดัน",
+        "value": "±0.5% FS max. (±0.5% ±10 ms max. at the 1.2 s range)"
+      },
+      {
+        "label_en": "Influence of temperature",
+        "label_th": "ผลจากอุณหภูมิ",
+        "value": "±2% FS max. (±2% ±10 ms max. at the 1.2 s range)"
+      },
+      {
+        "label_en": "Mechanical life",
+        "label_th": "อายุการใช้งานทางกล",
+        "value": "10 million operations min."
+      },
+      {
+        "label_en": "Electrical life",
+        "label_th": "อายุการใช้งานทางไฟฟ้า",
+        "value": "100,000 operations min. (5 A at 250 VAC, resistive load; 0.3 A at 440 VAC on the 240–440 VAC model)"
+      },
+      {
+        "label_en": "Vibration resistance (malfunction)",
+        "label_th": "ความทนต่อการสั่นสะเทือน (ทำงานผิดพลาด)",
+        "value": "0.5 mm single amplitude, 10 to 55 Hz"
+      },
+      {
+        "label_en": "Shock resistance (malfunction)",
+        "label_th": "ความทนต่อแรงกระแทก (ทำงานผิดพลาด)",
+        "value": "100 m/s²"
+      },
+      {
+        "label_en": "Operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "−20 to 55 °C (no icing)"
+      },
+      {
+        "label_en": "Storage temperature",
+        "label_th": "อุณหภูมิเก็บรักษา",
+        "value": "−40 to 70 °C (no icing)"
+      },
+      {
+        "label_en": "Operating humidity",
+        "label_th": "ความชื้นใช้งาน",
+        "value": "25 to 85%"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP30 (terminal block IP20)"
+      },
+      {
+        "label_en": "Standards",
+        "label_th": "มาตรฐาน",
+        "value": "cURus (UL 508, CSA C22.2 No. 14) except the 240–440 VAC model, EN 61812-1, EN 50274, CCC"
+      }
+    ],
+    "columns": [
+      {
+        "key": "type",
+        "label_en": "Timer type",
+        "label_th": "ชนิดไทม์เมอร์",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "op",
+        "label_en": "Operating mode",
+        "label_th": "โหมดการทำงาน",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "input",
+        "label_en": "Start input",
+        "label_th": "อินพุตสตาร์ท",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "output",
+        "label_en": "Output",
+        "label_th": "เอาต์พุต",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "range",
+        "label_en": "Time range",
+        "label_th": "ช่วงตั้งเวลา",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "supply",
+        "label_en": "Supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "term",
+        "label_en": "Terminals",
+        "label_th": "จำนวนขั้วต่อ",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "rating",
+        "label_en": "Contact rating",
+        "label_th": "พิกัดหน้าสัมผัส",
+        "unit": "",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "va",
+        "label_en": "Power consumption, AC",
+        "label_th": "กำลังไฟที่ใช้ AC",
+        "unit": "VA",
+        "tab": "Electrical and size",
+        "short_label_en": "Power, AC (VA max.)",
+        "short_label_th": "กำลังไฟ AC (VA สูงสุด)",
+        "align": "right"
+      },
+      {
+        "key": "w",
+        "label_en": "Power consumption, DC",
+        "label_th": "กำลังไฟที่ใช้ DC",
+        "unit": "W",
+        "tab": "Electrical and size",
+        "short_label_en": "Power, DC (W max.)",
+        "short_label_th": "กำลังไฟ DC (W สูงสุด)",
+        "align": "right"
+      },
+      {
+        "key": "off",
+        "label_en": "Minimum power-OFF time",
+        "label_th": "เวลาตัดไฟขั้นต่ำ",
+        "unit": "s",
+        "tab": "Electrical and size",
+        "short_label_en": "Min. power-OFF time (s)",
+        "short_label_th": "เวลาตัดไฟขั้นต่ำ (s)",
+        "align": "right"
+      },
+      {
+        "key": "on",
+        "label_en": "Minimum power-ON time",
+        "label_th": "เวลาจ่ายไฟขั้นต่ำ",
+        "unit": "s",
+        "tab": "Electrical and size",
+        "short_label_en": "Min. power-ON time (s)",
+        "short_label_th": "เวลาจ่ายไฟขั้นต่ำ (s)",
+        "align": "right"
+      },
+      {
+        "key": "minload",
+        "label_en": "Minimum load at 5 VDC",
+        "label_th": "โหลดขั้นต่ำที่ 5 VDC",
+        "unit": "mA",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "depth",
+        "label_en": "Depth",
+        "label_th": "ความลึก",
+        "unit": "mm",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "unit": "g",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "H3DK-M1",
+        "specs": {
+          "type": "Multi-mode",
+          "op": "A, B, B2, C, D, E, G, J",
+          "input": "Voltage",
+          "output": "Relay, SPDT",
+          "range": "0.1 s–1,200 h",
+          "supply": "24–240 VAC/DC",
+          "term": "9",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "4.5",
+          "w": "1.1",
+          "off": "0.1",
+          "on": "–",
+          "minload": "10",
+          "depth": "100",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3DK-M1A",
+        "specs": {
+          "type": "Multi-mode",
+          "op": "A, B, B2, C, D, E, G, J",
+          "input": "Voltage",
+          "output": "Relay, SPDT",
+          "range": "0.1 s–1,200 h",
+          "supply": "12 VDC",
+          "term": "9",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "–",
+          "w": "0.6",
+          "off": "0.1",
+          "on": "–",
+          "minload": "10",
+          "depth": "100",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3DK-M2",
+        "specs": {
+          "type": "Multi-mode",
+          "op": "A, B, B2, C, D, E, G, J",
+          "input": "Voltage",
+          "output": "Relay, DPDT",
+          "range": "0.1 s–1,200 h",
+          "supply": "24–240 VAC/DC",
+          "term": "9",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "6.6",
+          "w": "1.2",
+          "off": "0.1",
+          "on": "–",
+          "minload": "10",
+          "depth": "100",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3DK-M2A",
+        "specs": {
+          "type": "Multi-mode",
+          "op": "A, B, B2, C, D, E, G, J",
+          "input": "Voltage",
+          "output": "Relay, DPDT",
+          "range": "0.1 s–1,200 h",
+          "supply": "12 VDC",
+          "term": "9",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "–",
+          "w": "0.9",
+          "off": "0.1",
+          "on": "–",
+          "minload": "10",
+          "depth": "100",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3DK-S1",
+        "specs": {
+          "type": "Multi-mode",
+          "op": "A, B2, E, J",
+          "input": "–",
+          "output": "Relay, SPDT",
+          "range": "0.1 s–1,200 h",
+          "supply": "24–240 VAC/DC",
+          "term": "6",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "4.5",
+          "w": "1.1",
+          "off": "0.1",
+          "on": "–",
+          "minload": "10",
+          "depth": "100",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3DK-S1A",
+        "specs": {
+          "type": "Multi-mode",
+          "op": "A, B2, E, J",
+          "input": "–",
+          "output": "Relay, SPDT",
+          "range": "0.1 s–1,200 h",
+          "supply": "12 VDC",
+          "term": "6",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "–",
+          "w": "0.6",
+          "off": "0.1",
+          "on": "–",
+          "minload": "10",
+          "depth": "100",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3DK-S2",
+        "specs": {
+          "type": "Multi-mode",
+          "op": "A, B2, E, J",
+          "input": "–",
+          "output": "Relay, DPDT",
+          "range": "0.1 s–1,200 h",
+          "supply": "24–240 VAC/DC",
+          "term": "6",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "6.6",
+          "w": "1.2",
+          "off": "0.1",
+          "on": "–",
+          "minload": "10",
+          "depth": "100",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3DK-S2A",
+        "specs": {
+          "type": "Multi-mode",
+          "op": "A, B2, E, J",
+          "input": "–",
+          "output": "Relay, DPDT",
+          "range": "0.1 s–1,200 h",
+          "supply": "12 VDC",
+          "term": "6",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "–",
+          "w": "0.9",
+          "off": "0.1",
+          "on": "–",
+          "minload": "10",
+          "depth": "100",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3DK-F",
+        "specs": {
+          "type": "Twin",
+          "op": "Flicker OFF start or flicker ON start",
+          "input": "–",
+          "output": "Relay, SPDT",
+          "range": "0.1 s–1,200 h",
+          "supply": "24–240 VAC/DC",
+          "term": "6",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "4.5",
+          "w": "1.1",
+          "off": "0.1",
+          "on": "–",
+          "minload": "10",
+          "depth": "100",
+          "weight": "110"
+        }
+      },
+      {
+        "model_code": "H3DK-FA",
+        "specs": {
+          "type": "Twin",
+          "op": "Flicker OFF start or flicker ON start",
+          "input": "–",
+          "output": "Relay, SPDT",
+          "range": "0.1 s–1,200 h",
+          "supply": "12 VDC",
+          "term": "6",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "–",
+          "w": "0.6",
+          "off": "0.1",
+          "on": "–",
+          "minload": "10",
+          "depth": "100",
+          "weight": "110"
+        }
+      },
+      {
+        "model_code": "H3DK-G",
+        "specs": {
+          "type": "Star-delta",
+          "op": "Star-delta",
+          "input": "–",
+          "output": "Relay, SPDT (star) + SPDT (delta)",
+          "range": "1–120 s",
+          "supply": "24–240 VAC/DC",
+          "term": "9",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "6.6",
+          "w": "1.2",
+          "off": "0.5",
+          "on": "–",
+          "minload": "10",
+          "depth": "100",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3DK-GA",
+        "specs": {
+          "type": "Star-delta",
+          "op": "Star-delta",
+          "input": "–",
+          "output": "Relay, SPDT (star) + SPDT (delta)",
+          "range": "1–120 s",
+          "supply": "12 VDC",
+          "term": "9",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "–",
+          "w": "0.9",
+          "off": "0.5",
+          "on": "–",
+          "minload": "10",
+          "depth": "100",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3DK-GE",
+        "specs": {
+          "type": "Star-delta",
+          "op": "Star-delta",
+          "input": "–",
+          "output": "Relay, SPDT (star) + SPDT (delta)",
+          "range": "1–120 s",
+          "supply": "240–440 VAC",
+          "term": "9",
+          "rating": "Ith 2 A",
+          "va": "34",
+          "w": "–",
+          "off": "0.5",
+          "on": "–",
+          "minload": "–",
+          "depth": "102",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3DK-HCS",
+        "specs": {
+          "type": "Power OFF-delay",
+          "op": "Power OFF-delay",
+          "input": "–",
+          "output": "Relay, SPDT",
+          "range": "0.1–12 s",
+          "supply": "100–120 VAC",
+          "term": "6",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "11.7",
+          "w": "–",
+          "off": "–",
+          "on": "0.1",
+          "minload": "100",
+          "depth": "100",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3DK-HCL",
+        "specs": {
+          "type": "Power OFF-delay",
+          "op": "Power OFF-delay",
+          "input": "–",
+          "output": "Relay, SPDT",
+          "range": "1–120 s",
+          "supply": "100–120 VAC",
+          "term": "6",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "11.7",
+          "w": "–",
+          "off": "–",
+          "on": "0.3",
+          "minload": "100",
+          "depth": "100",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3DK-HDS",
+        "specs": {
+          "type": "Power OFF-delay",
+          "op": "Power OFF-delay",
+          "input": "–",
+          "output": "Relay, SPDT",
+          "range": "0.1–12 s",
+          "supply": "200–240 VAC",
+          "term": "6",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "29.5",
+          "w": "–",
+          "off": "–",
+          "on": "0.1",
+          "minload": "100",
+          "depth": "100",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3DK-HDL",
+        "specs": {
+          "type": "Power OFF-delay",
+          "op": "Power OFF-delay",
+          "input": "–",
+          "output": "Relay, SPDT",
+          "range": "1–120 s",
+          "supply": "200–240 VAC",
+          "term": "6",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "29.5",
+          "w": "–",
+          "off": "–",
+          "on": "0.3",
+          "minload": "100",
+          "depth": "100",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3DK-HBS",
+        "specs": {
+          "type": "Power OFF-delay",
+          "op": "Power OFF-delay",
+          "input": "–",
+          "output": "Relay, SPDT",
+          "range": "0.1–12 s",
+          "supply": "24–48 VAC/DC",
+          "term": "6",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "1.2",
+          "w": "1.2",
+          "off": "–",
+          "on": "0.1",
+          "minload": "100",
+          "depth": "100",
+          "weight": "120"
+        }
+      },
+      {
+        "model_code": "H3DK-HBL",
+        "specs": {
+          "type": "Power OFF-delay",
+          "op": "Power OFF-delay",
+          "input": "–",
+          "output": "Relay, SPDT",
+          "range": "1–120 s",
+          "supply": "24–48 VAC/DC",
+          "term": "6",
+          "rating": "5 A, 250 VAC/30 VDC",
+          "va": "1.2",
+          "w": "1.2",
+          "off": "–",
+          "on": "0.3",
+          "minload": "100",
+          "depth": "100",
+          "weight": "120"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "PFP-50N",
+        "category_en": "Mounting track",
+        "category_th": "ราง DIN",
+        "description_en": "50 cm × 7.3 mm (length × height)",
+        "description_th": "50 cm × 7.3 mm (ยาว × สูง)"
+      },
+      {
+        "model_code": "PFP-100N",
+        "category_en": "Mounting track",
+        "category_th": "ราง DIN",
+        "description_en": "1 m × 7.3 mm (length × height)",
+        "description_th": "1 m × 7.3 mm (ยาว × สูง)"
+      },
+      {
+        "model_code": "PFP-100N2",
+        "category_en": "Mounting track",
+        "category_th": "ราง DIN",
+        "description_en": "1 m × 16 mm (length × height)",
+        "description_th": "1 m × 16 mm (ยาว × สูง)"
+      },
+      {
+        "model_code": "PFP-M",
+        "category_en": "End plate",
+        "category_th": "แผ่นปิดท้ายราง",
+        "description_en": "For DIN track",
+        "description_th": "สำหรับราง DIN"
+      },
+      {
+        "model_code": "PFP-S",
+        "category_en": "Spacer",
+        "category_th": "ตัวคั่น",
+        "description_en": "For DIN track",
+        "description_th": "สำหรับราง DIN"
+      }
+    ]
+  },
+  "_report": {
+    "status": "complete",
+    "comparison_sources": [
+      {
+        "label": "Cat. No. L118-E1-05 p.1-4, 6, 8 (H3DK-M/-S), p.11-14 (H3DK-F), p.15-19 (H3DK-G), p.21-24 (H3DK-H), p.27 (DC power), p.28 (accessories)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/l118_h3dk_solid-state_timers_datasheet_en.pdf?v=1"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / highlights",
+        "text": "Whole text",
+        "why": "Summarized from L118-E1-05 p.1-4, 11, 15, 21."
+      },
+      {
+        "field": "spec_groups",
+        "text": "Whole section",
+        "why": "Summary of the comparison data."
+      },
+      {
+        "field": "comparison.models",
+        "text": "19 rows",
+        "why": "One row per ordering code in the four List of Models tables (p.2, 11, 15, 21)."
+      }
+    ],
+    "review": [
+      {
+        "field": "category",
+        "text": "Digital Timer",
+        "why": "Placed in Digital Timer as requested, but the H3DK is set by dial and Omron Europe lists every H3DK model as Analog. Consider moving it to Analog Timer next to the H3CR.",
+        "source": "L118-E1-05 p.7; industrial.omron.eu/en/products/h3dk"
+      },
+      {
+        "field": "depth",
+        "text": "100 / 102 mm (H3DK-GE)",
+        "why": "Read from the dimension drawings as text, not checked by eye. The H3DK-GE drawing shows 102 and other models 100.",
+        "source": "L118-E1-05 p.8, 14, 19, 24"
+      },
+      {
+        "field": "minload H3DK-GE",
+        "text": "–",
+        "why": "No minimum applicable load is printed for the H3DK-GE.",
+        "source": "L118-E1-05 p.16"
+      },
+      {
+        "field": "va / w",
+        "text": "Highest printed value per model",
+        "why": "AC at 240 VAC (120, 48 or 440 VAC where that is the top of the range); DC values for 24 VDC come from the reference table on p.27. H3DK-M values include the input circuit.",
+        "source": "L118-E1-05 p.3, 11, 15, 21, 27"
+      },
+      {
+        "field": "standards CSA",
+        "text": "cURus (UL 508, CSA C22.2 No. 14)",
+        "why": "p.1 note 3 still says CSA was scheduled for April 2012, while the standards tables list cURus with CSA C22.2 No. 14.",
+        "source": "L118-E1-05 p.1 vs p.4, 12, 17, 22"
+      },
+      {
+        "field": "availability",
+        "text": "19 rows",
+        "why": "Omron Europe's product page lists 13 of the 19 codes; H3DK-S1A, -S2A, -FA, -GA, -HCS and -HCL are not listed there. Omron Japan's closed-product search has no H3DK entry. Check before selling.",
+        "source": "industrial.omron.eu/en/products/h3dk; fa.omron.co.jp closed-product search, keyword H3DK"
+      }
+    ],
+    "needs_manual_download": [],
+    "notes": ""
+  }
+}
