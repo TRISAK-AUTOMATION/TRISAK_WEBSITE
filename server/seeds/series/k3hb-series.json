@@ -1,0 +1,984 @@
+{
+  "name": "K3HB Series",
+  "slug": "k3hb-series",
+  "tagline": "1/8 DIN digital indicators for process, temperature, weighing, linear sensor and pulse signals.",
+  "tagline_th": "ดิจิทัลอินดิเคเตอร์ขนาด 1/8 DIN สำหรับสัญญาณโพรเซส อุณหภูมิ น้ำหนัก เซนเซอร์เชิงเส้น และพัลส์",
+  "description": "The K3HB is Omron's family of 96 × 48 mm digital panel indicators. Seven types cover different signals: K3HB-X for DC and AC voltage or current, K3HB-H for thermocouples and Pt100, K3HB-V for load cells, K3HB-S for linear sensors, K3HB-R for rotary pulses, K3HB-P for time intervals and K3HB-C for up/down counting. Every type shows five digits on a display that can change between red and green, and a position meter shows the operating trend. Outputs, communications and event inputs are added with optional boards, ordered separately or as a set with the base unit. The body is 95 mm deep behind the panel and the front is equivalent to IP66.",
+  "description_th": "K3HB คือกลุ่มดิจิทัลอินดิเคเตอร์ติดหน้าตู้ขนาด 96 × 48 mm ของ Omron มี 7 ประเภทตามสัญญาณที่วัด ได้แก่ K3HB-X สำหรับแรงดันหรือกระแส DC และ AC, K3HB-H สำหรับเทอร์โมคัปเปิลและ Pt100, K3HB-V สำหรับโหลดเซลล์, K3HB-S สำหรับเซนเซอร์เชิงเส้น, K3HB-R สำหรับพัลส์การหมุน, K3HB-P สำหรับวัดช่วงเวลา และ K3HB-C สำหรับนับขึ้น/ลง ทุกประเภทแสดงผล 5 หลักบนจอที่เปลี่ยนสีแดง/เขียวได้ และมี Position meter แสดงแนวโน้มการทำงาน เพิ่มเอาต์พุต การสื่อสาร และอินพุต Event ได้ด้วยบอร์ดเสริม ซึ่งสั่งแยกหรือสั่งเป็นชุดกับตัวเครื่องก็ได้ ตัวเครื่องลึก 95 mm หลังแผง และด้านหน้ากันน้ำเทียบเท่า IP66",
+  "key_specs": [
+    {
+      "value": "0.5 ms",
+      "label_en": "Fastest sampling",
+      "label_th": "การสุ่มวัดเร็วสุด",
+      "note_en": "K3HB-S, 1 input · 20 ms on X, H, V",
+      "note_th": "K3HB-S 1 อินพุต · รุ่น X, H, V 20 ms"
+    },
+    {
+      "value": "50 kHz",
+      "label_en": "Pulse input",
+      "label_th": "อินพุตพัลส์",
+      "note_en": "Maximum, depending on type and function",
+      "note_th": "สูงสุด ขึ้นอยู่กับประเภทและฟังก์ชัน"
+    },
+    {
+      "value": "5 digits",
+      "label_en": "Display",
+      "label_th": "จอแสดงผล",
+      "note_en": "-19,999 to 99,999, red/green",
+      "note_th": "-19,999 ถึง 99,999 สีแดง/เขียว"
+    },
+    {
+      "value": "IP66",
+      "label_en": "Front protection",
+      "label_th": "การป้องกันด้านหน้า",
+      "note_en": "Equivalent, NEMA 4X indoor use",
+      "note_th": "เทียบเท่า, NEMA 4X ใช้ในอาคาร"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "palette",
+      "title_en": "Color-change display",
+      "title_th": "จอเปลี่ยนสีได้",
+      "body_en": "Switches between red and green to show judgement results",
+      "body_th": "สลับสีแดงและเขียวเพื่อบอกผลการตัดสิน",
+      "note_en": "Result-based switching needs an output board",
+      "note_th": "การสลับสีตามผลต้องมีบอร์ดเอาต์พุต",
+      "image": ""
+    },
+    {
+      "icon": "gauge",
+      "title_en": "Position meter",
+      "title_th": "Position meter",
+      "body_en": "Bar display shows the operating trend at a glance",
+      "body_th": "แถบแสดงแนวโน้มการทำงานให้เห็นได้ทันที",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "category-2",
+      "title_en": "Seven indicator types",
+      "title_th": "อินดิเคเตอร์ 7 ประเภท",
+      "body_en": "Covers process, temperature, weighing, linear sensor and pulse signals",
+      "body_th": "ครอบคลุมสัญญาณโพรเซส อุณหภูมิ น้ำหนัก เซนเซอร์เชิงเส้น และพัลส์",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "stopwatch",
+      "title_en": "High-speed sampling",
+      "title_th": "สุ่มวัดความเร็วสูง",
+      "body_en": "Reads the analog input every 0.5 ms or 20 ms",
+      "body_th": "อ่านอินพุตอนาล็อกทุก 0.5 ms หรือ 20 ms",
+      "note_en": "0.5 ms on K3HB-S with one input",
+      "note_th": "0.5 ms สำหรับ K3HB-S แบบ 1 อินพุต",
+      "image": ""
+    },
+    {
+      "icon": "waveform",
+      "title_en": "Fast pulse measurement",
+      "title_th": "วัดพัลส์ความเร็วสูง",
+      "body_en": "Measures rotary encoder and ON/OFF pulses up to 50 kHz",
+      "body_th": "วัดพัลส์จาก Rotary encoder และ ON/OFF ได้ถึง 50 kHz",
+      "note_en": "K3HB-R, -P and -C, depending on function",
+      "note_th": "K3HB-R, -P และ -C ขึ้นอยู่กับฟังก์ชัน",
+      "image": ""
+    },
+    {
+      "icon": "puzzle",
+      "title_en": "Optional boards",
+      "title_th": "บอร์ดเสริม",
+      "body_en": "Adds relay, transistor, BCD, linear or serial outputs",
+      "body_th": "เพิ่มเอาต์พุตรีเลย์ ทรานซิสเตอร์ BCD เชิงเส้น หรือสื่อสารอนุกรม",
+      "note_en": "Some combinations are not possible",
+      "note_th": "บางชุดใช้ร่วมกันไม่ได้",
+      "image": ""
+    },
+    {
+      "icon": "ruler-2",
+      "title_en": "Short body",
+      "title_th": "ตัวเครื่องสั้น",
+      "body_en": "Needs only 95 mm of depth behind the panel",
+      "body_th": "ใช้ความลึกหลังแผงเพียง 95 mm",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "Water-resistant front",
+      "title_th": "ด้านหน้ากันน้ำ",
+      "body_en": "NEMA 4X front panel, equivalent to IP66",
+      "body_th": "หน้าปัดตามมาตรฐาน NEMA 4X เทียบเท่า IP66",
+      "note_en": "Indoor use",
+      "note_th": "ใช้ในอาคาร",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Input and display",
+      "title_th": "อินพุตและการแสดงผล",
+      "rows": [
+        {
+          "label_en": "Indicator types",
+          "label_th": "ประเภท",
+          "value": "Process, temperature, weighing, linear sensor, rotary pulse, time interval, up/down counting"
+        },
+        {
+          "label_en": "Display",
+          "label_th": "จอแสดงผล",
+          "value": "5 digits, PV red/green, SV green"
+        },
+        {
+          "label_en": "Sampling period",
+          "label_th": "คาบการสุ่มวัด",
+          "value": "20 ms (X, H, V); 0.5 ms or 1.0 ms (S)"
+        },
+        {
+          "label_en": "Pulse input",
+          "label_th": "อินพุตพัลส์",
+          "value": "50 kHz max. (R, P, C)"
+        }
+      ]
+    },
+    {
+      "title_en": "Outputs and mounting",
+      "title_th": "เอาต์พุตและการติดตั้ง",
+      "rows": [
+        {
+          "label_en": "Optional outputs",
+          "label_th": "เอาต์พุตเสริม",
+          "value": "Relay, transistor, BCD, linear current or voltage"
+        },
+        {
+          "label_en": "Optional communications",
+          "label_th": "การสื่อสารเสริม",
+          "value": "RS-232C or RS-485"
+        },
+        {
+          "label_en": "Supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง",
+          "value": "100–240 VAC or 24 VAC/VDC"
+        },
+        {
+          "label_en": "Size",
+          "label_th": "ขนาด",
+          "value": "96 × 48 mm, 95 mm deep behind the panel"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Voltage and current signal monitoring\nTank and load cell weighing\nConveyor and roller speed\nWorkpiece passing time\nWorkpiece and people counting",
+  "applications_th": "ตรวจสอบสัญญาณแรงดันและกระแส\nชั่งน้ำหนักถังและโหลดเซลล์\nวัดความเร็วสายพานและลูกกลิ้ง\nวัดเวลาที่ชิ้นงานเคลื่อนผ่าน\nนับชิ้นงานและจำนวนคน",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Voltage and current signal monitoring",
+      "title_th": "ตรวจสอบสัญญาณแรงดันและกระแส"
+    },
+    {
+      "image": "",
+      "title_en": "Tank and load cell weighing",
+      "title_th": "ชั่งน้ำหนักถังและโหลดเซลล์"
+    },
+    {
+      "image": "",
+      "title_en": "Conveyor and roller speed",
+      "title_th": "วัดความเร็วสายพานและลูกกลิ้ง"
+    },
+    {
+      "image": "",
+      "title_en": "Workpiece passing time",
+      "title_th": "วัดเวลาที่ชิ้นงานเคลื่อนผ่าน"
+    },
+    {
+      "image": "",
+      "title_en": "Workpiece and people counting",
+      "title_th": "นับชิ้นงานและจำนวนคน"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/k3hb-x_process_indicator_datasheet_en.pdf?v=1",
+  "model_prefixes": "K3HB-",
+  "sources": [
+    {
+      "label": "K3HB-X datasheet (CSM_K3HB-X_DS_E_13_1)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/k3hb-x_process_indicator_datasheet_en.pdf?v=1"
+    },
+    {
+      "label": "K3HB-H datasheet (CSM_K3HB-H_DS_E_15_1)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/k3hb-h_temperature_indicator_datasheet_en.pdf?v=1"
+    },
+    {
+      "label": "K3HB-V datasheet (CSM_K3HB-V_DS_E_12_1)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/k3hb-v_weighing_indicator_datasheet_en.pdf?v=1"
+    },
+    {
+      "label": "K3HB-S datasheet (CSM_K3HB-S_DS_E_12_1)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/n131_k3hb-s_linear_sensor_indicator_datasheet_en.pdf?v=1"
+    },
+    {
+      "label": "K3HB-R datasheet (CSM_K3HB-R_DS_E_17_1)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/k3hb-r_rotary_pulse_indicator_datasheet_en.pdf?v=1"
+    },
+    {
+      "label": "K3HB-P datasheet (CSM_K3HB-P_DS_E_17_1)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/k3hb-p_timer_interval_indicator_datasheet_en.pdf?v=1782352722"
+    },
+    {
+      "label": "K3HB-C datasheet (CSM_K3HB-C_DS_E_18_1)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/k3hb-c_up_down_counting_pulse_indicator_datasheet_en.pdf?v=2"
+    },
+    {
+      "label": "K3HB pulse input series datasheet (N135)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/n135_k3hb-series_digital_indicators_(pulse_input_series)_datasheet_en.pdf?v=1"
+    },
+    {
+      "label": "K3HB-X product page (Omron Europe)",
+      "url": "https://industrial.omron.eu/en/products/k3hb-x"
+    },
+    {
+      "label": "K3HB-V product page (Omron Europe)",
+      "url": "https://industrial.omron.eu/en/products/k3hb-v"
+    },
+    {
+      "label": "K3HB-P product page (Omron Europe)",
+      "url": "https://industrial.omron.eu/en/products/k3hb-p"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Display",
+        "label_th": "จอแสดงผล",
+        "value": "Negative LCD (backlit LED), 7-segment; PV 14.2 mm green/red, SV 4.9 mm green"
+      },
+      {
+        "label_en": "Display range",
+        "label_th": "ช่วงแสดงผล",
+        "value": "-19,999 to 99,999"
+      },
+      {
+        "label_en": "Supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "100–240 VAC or 24 VAC/VDC (state when ordering), 85–110% of rated voltage"
+      },
+      {
+        "label_en": "Power consumption",
+        "label_th": "กำลังไฟฟ้า",
+        "value": "18 VA max. (100–240 VAC); 11 VA / 7 W max. (24 VAC/VDC)"
+      },
+      {
+        "label_en": "Relay output (option)",
+        "label_th": "เอาต์พุตรีเลย์ (อุปกรณ์เสริม)",
+        "value": "250 VAC / 30 VDC, 5 A resistive load"
+      },
+      {
+        "label_en": "Transistor output (option)",
+        "label_th": "เอาต์พุตทรานซิสเตอร์ (อุปกรณ์เสริม)",
+        "value": "24 VDC, 50 mA max., NPN or PNP open collector"
+      },
+      {
+        "label_en": "Linear output (option)",
+        "label_th": "เอาต์พุตเชิงเส้น (อุปกรณ์เสริม)",
+        "value": "0–20, 4–20 mA (500 Ω max.); 0–5, 1–5, 0–10 V (5 kΩ min.); resolution approx. 10,000; ±0.5% FS"
+      },
+      {
+        "label_en": "Communications (option)",
+        "label_th": "การสื่อสาร (อุปกรณ์เสริม)",
+        "value": "RS-232C or RS-485, 9,600 / 19,200 / 38,400 bps"
+      },
+      {
+        "label_en": "Front panel size",
+        "label_th": "ขนาดหน้าปัด",
+        "value": "96 × 48 mm (1/8 DIN)"
+      },
+      {
+        "label_en": "Depth behind panel",
+        "label_th": "ความลึกหลังแผง",
+        "value": "95 mm"
+      },
+      {
+        "label_en": "Panel cutout",
+        "label_th": "ช่องเจาะแผง",
+        "value": "92 (+0.8/0) × 45 (+0.6/0) mm"
+      },
+      {
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "value": "Approx. 300 g (Base Unit only)"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "Front: NEMA 4X indoor use (equivalent to IP66); rear case: IP20; terminals: IP00 + finger protection"
+      },
+      {
+        "label_en": "Ambient operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "-10 to 55 °C (4-point relay output: 50 °C max.), no icing or condensation"
+      },
+      {
+        "label_en": "Ambient operating humidity",
+        "label_th": "ความชื้นใช้งาน",
+        "value": "25–85%"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "20 MΩ min. (at 500 VDC)"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันฉนวน",
+        "value": "2,300 VAC for 1 min between external terminals and case"
+      },
+      {
+        "label_en": "Memory protection",
+        "label_th": "การเก็บข้อมูล",
+        "value": "EEPROM, 100,000 rewrites"
+      },
+      {
+        "label_en": "Applicable standards",
+        "label_th": "มาตรฐาน",
+        "value": "UL 61010-1, EN/IEC 61010-1, EN 61326-1"
+      }
+    ],
+    "columns": [
+      {
+        "key": "type",
+        "label_en": "Indicator type",
+        "label_th": "ประเภท",
+        "unit": "",
+        "tab": "Input and accuracy",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "input",
+        "label_en": "Input",
+        "label_th": "อินพุต",
+        "unit": "",
+        "tab": "Input and accuracy",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "range",
+        "label_en": "Measurement range",
+        "label_th": "ช่วงการวัด",
+        "unit": "",
+        "tab": "Input and accuracy",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "freq",
+        "label_en": "Max. pulse frequency",
+        "label_th": "ความถี่พัลส์สูงสุด",
+        "unit": "kHz",
+        "tab": "Input and accuracy",
+        "short_label_en": "Max. pulse freq. (kHz)",
+        "short_label_th": "ความถี่พัลส์สูงสุด (kHz)",
+        "align": "left"
+      },
+      {
+        "key": "accuracy",
+        "label_en": "Accuracy at 23 ±5 °C",
+        "label_th": "ความแม่นยำที่ 23 ±5 °C",
+        "unit": "",
+        "tab": "Input and accuracy",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "sampling",
+        "label_en": "Sampling period",
+        "label_th": "คาบการสุ่มวัด",
+        "unit": "ms",
+        "tab": "Response and I/O",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "comp",
+        "label_en": "Comparative output response",
+        "label_th": "เวลาตอบสนองเอาต์พุตเปรียบเทียบ",
+        "unit": "ms",
+        "tab": "Response and I/O",
+        "short_label_en": "Comparative output (ms max.)",
+        "short_label_th": "เอาต์พุตเปรียบเทียบ (ms)",
+        "align": "left"
+      },
+      {
+        "key": "linear",
+        "label_en": "Linear output response",
+        "label_th": "เวลาตอบสนองเอาต์พุตเชิงเส้น",
+        "unit": "ms",
+        "tab": "Response and I/O",
+        "short_label_en": "Linear output (ms max.)",
+        "short_label_th": "เอาต์พุตเชิงเส้น (ms)",
+        "align": "left"
+      },
+      {
+        "key": "supply",
+        "label_en": "Sensor power supply",
+        "label_th": "ไฟเลี้ยงเซนเซอร์",
+        "unit": "",
+        "tab": "Response and I/O",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "event",
+        "label_en": "Event inputs",
+        "label_th": "อินพุต Event",
+        "unit": "",
+        "tab": "Response and I/O",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "K3HB-XVD",
+        "base_model": "",
+        "specs": {
+          "type": "Process",
+          "input": "DC voltage",
+          "range": "±1.9999, ±19.999, ±199.99 V; 1–5 V",
+          "freq": "–",
+          "accuracy": "±0.1% rdg ±1 digit",
+          "sampling": "20",
+          "comp": "100",
+          "linear": "150",
+          "supply": "12 VDC ±10%, 80 mA",
+          "event": "TIMING, S-TMR, HOLD, RESET, ZERO, BANK"
+        }
+      },
+      {
+        "model_code": "K3HB-XAD",
+        "base_model": "",
+        "specs": {
+          "type": "Process",
+          "input": "DC current",
+          "range": "±1.9999, ±19.999, ±199.99 mA; 4–20 mA",
+          "freq": "–",
+          "accuracy": "±0.1% rdg ±1 digit",
+          "sampling": "20",
+          "comp": "100",
+          "linear": "150",
+          "supply": "12 VDC ±10%, 80 mA",
+          "event": "TIMING, S-TMR, HOLD, RESET, ZERO, BANK"
+        }
+      },
+      {
+        "model_code": "K3HB-XVA",
+        "base_model": "",
+        "specs": {
+          "type": "Process",
+          "input": "AC voltage",
+          "range": "0–1.9999, 0–19.999, 0–199.99, 0–400.0 V",
+          "freq": "–",
+          "accuracy": "±0.3% rdg ±5 digits (199.99, 400 V); ±0.5% rdg ±10 digits (1.9999, 19.999 V)",
+          "sampling": "20",
+          "comp": "300",
+          "linear": "420",
+          "supply": "12 VDC ±10%, 80 mA",
+          "event": "TIMING, S-TMR, HOLD, RESET, ZERO, BANK"
+        }
+      },
+      {
+        "model_code": "K3HB-XAA",
+        "base_model": "",
+        "specs": {
+          "type": "Process",
+          "input": "AC current",
+          "range": "0–19.999, 0–199.99 mA; 0–1.9999, 0–10.000 A",
+          "freq": "–",
+          "accuracy": "±0.5% rdg ±20 digits (A ranges); ±0.5% rdg ±10 digits (mA ranges)",
+          "sampling": "20",
+          "comp": "300",
+          "linear": "420",
+          "supply": "12 VDC ±10%, 80 mA",
+          "event": "TIMING, S-TMR, HOLD, RESET, ZERO, BANK"
+        }
+      },
+      {
+        "model_code": "K3HB-HTA",
+        "base_model": "",
+        "specs": {
+          "type": "Temperature",
+          "input": "Pt100; thermocouple K, J, T, E, L, U, N, R, S, B, W",
+          "range": "Pt100: -200.0–850.0 °C; thermocouple: -200.0–2,300.0 °C",
+          "freq": "–",
+          "accuracy": "Pt100: ±0.2% PV or ±0.8 °C; thermocouple: ±0.3% PV or ±1 °C (larger value, ±1 digit)",
+          "sampling": "20",
+          "comp": "120 (Pt100), 180 (thermocouple)",
+          "linear": "170 (Pt100), 230 (thermocouple)",
+          "supply": "12 VDC ±10%, 80 mA",
+          "event": "TIMING, S-TMR, HOLD, RESET, BANK"
+        }
+      },
+      {
+        "model_code": "K3HB-VLC",
+        "base_model": "",
+        "specs": {
+          "type": "Weighing",
+          "input": "Load cell (DC low voltage)",
+          "range": "0–19.999, 0–199.99, ±100.00, ±199.99 mV",
+          "freq": "–",
+          "accuracy": "±0.1% rdg ±1 to ±5 digits (by range)",
+          "sampling": "20",
+          "comp": "100",
+          "linear": "150",
+          "supply": "10 VDC or 5 VDC ±5%, 100 mA",
+          "event": "TIMING, S-TMR, HOLD, RESET, ZERO, BANK"
+        }
+      },
+      {
+        "model_code": "K3HB-SSD",
+        "base_model": "",
+        "specs": {
+          "type": "Linear sensor",
+          "input": "DC voltage or current, 1 or 2 inputs",
+          "range": "0–20, 4–20 mA; 0–5, 1–5, ±5, ±10 V",
+          "freq": "–",
+          "accuracy": "1 input: ±0.1% FS ±1 digit; 2 inputs: ±0.2% FS ±1 digit",
+          "sampling": "0.5 (1 input), 1.0 (2 inputs)",
+          "comp": "ON 1 / OFF 1.5 (1 input); ON 2 / OFF 2.5 (2 inputs)",
+          "linear": "51 (1 input), 52 (2 inputs)",
+          "supply": "12 VDC ±10%, 80 mA",
+          "event": "TIMING, S-TMR, HOLD, RESET, ZERO, BANK"
+        }
+      },
+      {
+        "model_code": "K3HB-RNB",
+        "base_model": "",
+        "specs": {
+          "type": "Rotary pulse",
+          "input": "NPN open collector, no-voltage contact, voltage pulse",
+          "range": "0.5 mHz–50 kHz",
+          "freq": "50",
+          "accuracy": "F1, F6: ±0.006% rdg ±1 digit; F2–F5: ±0.02% rdg ±1 digit",
+          "sampling": "–",
+          "comp": "100",
+          "linear": "110",
+          "supply": "12 VDC ±10%, 80 mA",
+          "event": "S-TMR, HOLD, RESET, BANK"
+        }
+      },
+      {
+        "model_code": "K3HB-RPB",
+        "base_model": "",
+        "specs": {
+          "type": "Rotary pulse",
+          "input": "PNP open collector",
+          "range": "0.5 mHz–50 kHz",
+          "freq": "50",
+          "accuracy": "F1, F6: ±0.006% rdg ±1 digit; F2–F5: ±0.02% rdg ±1 digit",
+          "sampling": "–",
+          "comp": "100",
+          "linear": "110",
+          "supply": "12 VDC ±10%, 80 mA",
+          "event": "S-TMR, HOLD, RESET, BANK"
+        }
+      },
+      {
+        "model_code": "K3HB-PNB",
+        "base_model": "",
+        "specs": {
+          "type": "Time interval",
+          "input": "NPN open collector, no-voltage contact, voltage pulse",
+          "range": "10 ms–3,200 s (F2: 20 ms–3,200 s); F5, F6: 0–4 gigacounts",
+          "freq": "50 (F1–F4), 30 (F5, F6)",
+          "accuracy": "±0.08% rdg ±1 digit",
+          "sampling": "–",
+          "comp": "2",
+          "linear": "10",
+          "supply": "12 VDC ±10%, 80 mA",
+          "event": "HOLD, RESET, BANK"
+        }
+      },
+      {
+        "model_code": "K3HB-PPB",
+        "base_model": "",
+        "specs": {
+          "type": "Time interval",
+          "input": "PNP open collector",
+          "range": "10 ms–3,200 s (F2: 20 ms–3,200 s); F5, F6: 0–4 gigacounts",
+          "freq": "50 (F1–F4), 30 (F5, F6)",
+          "accuracy": "±0.08% rdg ±1 digit",
+          "sampling": "–",
+          "comp": "2",
+          "linear": "10",
+          "supply": "12 VDC ±10%, 80 mA",
+          "event": "HOLD, RESET, BANK"
+        }
+      },
+      {
+        "model_code": "K3HB-CNB",
+        "base_model": "",
+        "specs": {
+          "type": "Up/down counting",
+          "input": "NPN open collector, no-voltage contact, voltage pulse",
+          "range": "F1, F2: ±2 gigacounts; F3: 0–4 gigacounts",
+          "freq": "30 (F1), 25 (F2), 50 (F3)",
+          "accuracy": "–",
+          "sampling": "–",
+          "comp": "1 (transistor), 10 (relay)",
+          "linear": "10",
+          "supply": "12 VDC ±10%, 80 mA",
+          "event": "HOLD, RESET, BANK"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "K33-CPA",
+        "category_en": "Sensor power supply/output board",
+        "category_th": "บอร์ดไฟเลี้ยงเซนเซอร์/เอาต์พุต",
+        "description_en": "PASS relay output (SPDT) + sensor power supply 12 VDC 80 mA; for all types except K3HB-V",
+        "description_th": "เอาต์พุตรีเลย์ PASS (SPDT) + ไฟเลี้ยงเซนเซอร์ 12 VDC 80 mA สำหรับ ทุกประเภทยกเว้น K3HB-V"
+      },
+      {
+        "model_code": "K33-L1A",
+        "category_en": "Sensor power supply/output board",
+        "category_th": "บอร์ดไฟเลี้ยงเซนเซอร์/เอาต์พุต",
+        "description_en": "Linear current output + sensor power supply 12 VDC 80 mA; for all types except K3HB-V",
+        "description_th": "เอาต์พุตกระแสเชิงเส้น + ไฟเลี้ยงเซนเซอร์ 12 VDC 80 mA สำหรับ ทุกประเภทยกเว้น K3HB-V"
+      },
+      {
+        "model_code": "K33-L2A",
+        "category_en": "Sensor power supply/output board",
+        "category_th": "บอร์ดไฟเลี้ยงเซนเซอร์/เอาต์พุต",
+        "description_en": "Linear voltage output + sensor power supply 12 VDC 80 mA; for all types except K3HB-V",
+        "description_th": "เอาต์พุตแรงดันเชิงเส้น + ไฟเลี้ยงเซนเซอร์ 12 VDC 80 mA สำหรับ ทุกประเภทยกเว้น K3HB-V"
+      },
+      {
+        "model_code": "K33-A",
+        "category_en": "Sensor power supply/output board",
+        "category_th": "บอร์ดไฟเลี้ยงเซนเซอร์/เอาต์พุต",
+        "description_en": "Sensor power supply only, 12 VDC 80 mA; for all types except K3HB-V",
+        "description_th": "ไฟเลี้ยงเซนเซอร์อย่างเดียว 12 VDC 80 mA สำหรับ ทุกประเภทยกเว้น K3HB-V"
+      },
+      {
+        "model_code": "K33-FLK1A",
+        "category_en": "Sensor power supply/output board",
+        "category_th": "บอร์ดไฟเลี้ยงเซนเซอร์/เอาต์พุต",
+        "description_en": "RS-232C communications + sensor power supply 12 VDC 80 mA; for all types except K3HB-V",
+        "description_th": "การสื่อสาร RS-232C + ไฟเลี้ยงเซนเซอร์ 12 VDC 80 mA สำหรับ ทุกประเภทยกเว้น K3HB-V"
+      },
+      {
+        "model_code": "K33-FLK3A",
+        "category_en": "Sensor power supply/output board",
+        "category_th": "บอร์ดไฟเลี้ยงเซนเซอร์/เอาต์พุต",
+        "description_en": "RS-485 communications + sensor power supply 12 VDC 80 mA; for all types except K3HB-V",
+        "description_th": "การสื่อสาร RS-485 + ไฟเลี้ยงเซนเซอร์ 12 VDC 80 mA สำหรับ ทุกประเภทยกเว้น K3HB-V"
+      },
+      {
+        "model_code": "K33-CPB",
+        "category_en": "Sensor power supply/output board",
+        "category_th": "บอร์ดไฟเลี้ยงเซนเซอร์/เอาต์พุต",
+        "description_en": "PASS relay output (SPDT) + sensor power supply 10 VDC 100 mA; for K3HB-V",
+        "description_th": "เอาต์พุตรีเลย์ PASS (SPDT) + ไฟเลี้ยงเซนเซอร์ 10 VDC 100 mA สำหรับ K3HB-V"
+      },
+      {
+        "model_code": "K33-L1B",
+        "category_en": "Sensor power supply/output board",
+        "category_th": "บอร์ดไฟเลี้ยงเซนเซอร์/เอาต์พุต",
+        "description_en": "Linear current output + sensor power supply 10 VDC 100 mA; for K3HB-V",
+        "description_th": "เอาต์พุตกระแสเชิงเส้น + ไฟเลี้ยงเซนเซอร์ 10 VDC 100 mA สำหรับ K3HB-V"
+      },
+      {
+        "model_code": "K33-L2B",
+        "category_en": "Sensor power supply/output board",
+        "category_th": "บอร์ดไฟเลี้ยงเซนเซอร์/เอาต์พุต",
+        "description_en": "Linear voltage output + sensor power supply 10 VDC 100 mA; for K3HB-V",
+        "description_th": "เอาต์พุตแรงดันเชิงเส้น + ไฟเลี้ยงเซนเซอร์ 10 VDC 100 mA สำหรับ K3HB-V"
+      },
+      {
+        "model_code": "K33-B",
+        "category_en": "Sensor power supply/output board",
+        "category_th": "บอร์ดไฟเลี้ยงเซนเซอร์/เอาต์พุต",
+        "description_en": "Sensor power supply only, 10 VDC 100 mA; for K3HB-V",
+        "description_th": "ไฟเลี้ยงเซนเซอร์อย่างเดียว 10 VDC 100 mA สำหรับ K3HB-V"
+      },
+      {
+        "model_code": "K33-FLK1B",
+        "category_en": "Sensor power supply/output board",
+        "category_th": "บอร์ดไฟเลี้ยงเซนเซอร์/เอาต์พุต",
+        "description_en": "RS-232C communications + sensor power supply 10 VDC 100 mA; for K3HB-V",
+        "description_th": "การสื่อสาร RS-232C + ไฟเลี้ยงเซนเซอร์ 10 VDC 100 mA สำหรับ K3HB-V"
+      },
+      {
+        "model_code": "K33-FLK3B",
+        "category_en": "Sensor power supply/output board",
+        "category_th": "บอร์ดไฟเลี้ยงเซนเซอร์/เอาต์พุต",
+        "description_en": "RS-485 communications + sensor power supply 10 VDC 100 mA; for K3HB-V",
+        "description_th": "การสื่อสาร RS-485 + ไฟเลี้ยงเซนเซอร์ 10 VDC 100 mA สำหรับ K3HB-V"
+      },
+      {
+        "model_code": "K33-CPE",
+        "category_en": "Sensor power supply/output board",
+        "category_th": "บอร์ดไฟเลี้ยงเซนเซอร์/เอาต์พุต",
+        "description_en": "PASS relay output (SPDT) + sensor power supply 5 VDC 100 mA; for K3HB-V",
+        "description_th": "เอาต์พุตรีเลย์ PASS (SPDT) + ไฟเลี้ยงเซนเซอร์ 5 VDC 100 mA สำหรับ K3HB-V"
+      },
+      {
+        "model_code": "K33-L1E",
+        "category_en": "Sensor power supply/output board",
+        "category_th": "บอร์ดไฟเลี้ยงเซนเซอร์/เอาต์พุต",
+        "description_en": "Linear current output + sensor power supply 5 VDC 100 mA; for K3HB-V",
+        "description_th": "เอาต์พุตกระแสเชิงเส้น + ไฟเลี้ยงเซนเซอร์ 5 VDC 100 mA สำหรับ K3HB-V"
+      },
+      {
+        "model_code": "K33-L2E",
+        "category_en": "Sensor power supply/output board",
+        "category_th": "บอร์ดไฟเลี้ยงเซนเซอร์/เอาต์พุต",
+        "description_en": "Linear voltage output + sensor power supply 5 VDC 100 mA; for K3HB-V",
+        "description_th": "เอาต์พุตแรงดันเชิงเส้น + ไฟเลี้ยงเซนเซอร์ 5 VDC 100 mA สำหรับ K3HB-V"
+      },
+      {
+        "model_code": "K33-E",
+        "category_en": "Sensor power supply/output board",
+        "category_th": "บอร์ดไฟเลี้ยงเซนเซอร์/เอาต์พุต",
+        "description_en": "Sensor power supply only, 5 VDC 100 mA; for K3HB-V",
+        "description_th": "ไฟเลี้ยงเซนเซอร์อย่างเดียว 5 VDC 100 mA สำหรับ K3HB-V"
+      },
+      {
+        "model_code": "K33-FLK1E",
+        "category_en": "Sensor power supply/output board",
+        "category_th": "บอร์ดไฟเลี้ยงเซนเซอร์/เอาต์พุต",
+        "description_en": "RS-232C communications + sensor power supply 5 VDC 100 mA; for K3HB-V",
+        "description_th": "การสื่อสาร RS-232C + ไฟเลี้ยงเซนเซอร์ 5 VDC 100 mA สำหรับ K3HB-V"
+      },
+      {
+        "model_code": "K33-FLK3E",
+        "category_en": "Sensor power supply/output board",
+        "category_th": "บอร์ดไฟเลี้ยงเซนเซอร์/เอาต์พุต",
+        "description_en": "RS-485 communications + sensor power supply 5 VDC 100 mA; for K3HB-V",
+        "description_th": "การสื่อสาร RS-485 + ไฟเลี้ยงเซนเซอร์ 5 VDC 100 mA สำหรับ K3HB-V"
+      },
+      {
+        "model_code": "K34-C1",
+        "category_en": "Relay/transistor output board",
+        "category_th": "บอร์ดเอาต์พุตรีเลย์/ทรานซิสเตอร์",
+        "description_en": "Relay, H/L (SPDT each); not for K3HB-C",
+        "description_th": "รีเลย์ H/L (SPDT) ใช้กับ K3HB-C ไม่ได้"
+      },
+      {
+        "model_code": "K34-C2",
+        "category_en": "Relay/transistor output board",
+        "category_th": "บอร์ดเอาต์พุตรีเลย์/ทรานซิสเตอร์",
+        "description_en": "Relay, HH/H/LL/L (SPST-NO each)",
+        "description_th": "รีเลย์ HH/H/LL/L (SPST-NO)"
+      },
+      {
+        "model_code": "K34-T1",
+        "category_en": "Relay/transistor output board",
+        "category_th": "บอร์ดเอาต์พุตรีเลย์/ทรานซิสเตอร์",
+        "description_en": "NPN open collector, HH/H/PASS/L/LL",
+        "description_th": "NPN open collector, HH/H/PASS/L/LL"
+      },
+      {
+        "model_code": "K34-T2",
+        "category_en": "Relay/transistor output board",
+        "category_th": "บอร์ดเอาต์พุตรีเลย์/ทรานซิสเตอร์",
+        "description_en": "PNP open collector, HH/H/PASS/L/LL",
+        "description_th": "PNP open collector, HH/H/PASS/L/LL"
+      },
+      {
+        "model_code": "K34-BCD",
+        "category_en": "Relay/transistor output board",
+        "category_th": "บอร์ดเอาต์พุตรีเลย์/ทรานซิสเตอร์",
+        "description_en": "BCD output + NPN transistor output; cannot be combined with communications",
+        "description_th": "เอาต์พุต BCD + ทรานซิสเตอร์ NPN ใช้ร่วมกับบอร์ดสื่อสารไม่ได้"
+      },
+      {
+        "model_code": "K35-1",
+        "category_en": "Event input board",
+        "category_th": "บอร์ดอินพุต Event",
+        "description_en": "5 inputs (M3 terminal block), NPN open collector",
+        "description_th": "5 อินพุต (ขั้วต่อ M3), NPN open collector"
+      },
+      {
+        "model_code": "K35-2",
+        "category_en": "Event input board",
+        "category_th": "บอร์ดอินพุต Event",
+        "description_en": "8 inputs (10-pin MIL connector), NPN open collector",
+        "description_th": "8 อินพุต (คอนเนกเตอร์ MIL 10 ขา), NPN open collector"
+      },
+      {
+        "model_code": "K35-3",
+        "category_en": "Event input board",
+        "category_th": "บอร์ดอินพุต Event",
+        "description_en": "5 inputs (M3 terminal block), PNP open collector",
+        "description_th": "5 อินพุต (ขั้วต่อ M3), PNP open collector"
+      },
+      {
+        "model_code": "K35-4",
+        "category_en": "Event input board",
+        "category_th": "บอร์ดอินพุต Event",
+        "description_en": "8 inputs (10-pin MIL connector), PNP open collector",
+        "description_th": "8 อินพุต (คอนเนกเตอร์ MIL 10 ขา), PNP open collector"
+      },
+      {
+        "model_code": "K32-DICN",
+        "category_en": "Accessory",
+        "category_th": "อุปกรณ์เสริม",
+        "description_en": "Special cable for event inputs, with 8-pin connector",
+        "description_th": "สายเฉพาะสำหรับอินพุต Event พร้อมคอนเนกเตอร์ 8 ขา"
+      },
+      {
+        "model_code": "K32-BCD",
+        "category_en": "Accessory",
+        "category_th": "อุปกรณ์เสริม",
+        "description_en": "Special BCD output cable",
+        "description_th": "สายเฉพาะสำหรับเอาต์พุต BCD"
+      },
+      {
+        "model_code": "Y92A-49N",
+        "category_en": "Accessory",
+        "category_th": "อุปกรณ์เสริม",
+        "description_en": "Watertight cover",
+        "description_th": "ฝาครอบกันน้ำ"
+      },
+      {
+        "model_code": "K32-P1",
+        "category_en": "Accessory",
+        "category_th": "อุปกรณ์เสริม",
+        "description_en": "Rubber packing (one supplied with the indicator)",
+        "description_th": "ซีลยาง (มีให้มาพร้อมตัวเครื่อง)"
+      }
+    ]
+  },
+  "_report": {
+    "status": "partial",
+    "comparison_sources": [
+      {
+        "label": "K3HB-X datasheet (CSM_K3HB-X_DS_E_13_1)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/k3hb-x_process_indicator_datasheet_en.pdf?v=1"
+      },
+      {
+        "label": "K3HB-H datasheet (CSM_K3HB-H_DS_E_15_1)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/k3hb-h_temperature_indicator_datasheet_en.pdf?v=1"
+      },
+      {
+        "label": "K3HB-V datasheet (CSM_K3HB-V_DS_E_12_1)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/k3hb-v_weighing_indicator_datasheet_en.pdf?v=1"
+      },
+      {
+        "label": "K3HB-S datasheet (CSM_K3HB-S_DS_E_12_1)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/n131_k3hb-s_linear_sensor_indicator_datasheet_en.pdf?v=1"
+      },
+      {
+        "label": "K3HB-R datasheet (CSM_K3HB-R_DS_E_17_1)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/k3hb-r_rotary_pulse_indicator_datasheet_en.pdf?v=1"
+      },
+      {
+        "label": "K3HB-P datasheet (CSM_K3HB-P_DS_E_17_1)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/k3hb-p_timer_interval_indicator_datasheet_en.pdf?v=1782352722"
+      },
+      {
+        "label": "K3HB-C datasheet (CSM_K3HB-C_DS_E_18_1)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/k3hb-c_up_down_counting_pulse_indicator_datasheet_en.pdf?v=2"
+      },
+      {
+        "label": "K3HB pulse input series datasheet (N135)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/n135_k3hb-series_digital_indicators_(pulse_input_series)_datasheet_en.pdf?v=1"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / highlights / key_specs / spec_groups",
+        "text": "Whole text",
+        "why": "Summarized from the seven datasheets, p.1-3."
+      },
+      {
+        "field": "applications_en / application_items",
+        "text": "Voltage and current signal monitoring; Tank and load cell weighing; Conveyor and roller speed; Workpiece passing time; Workpiece and people counting",
+        "why": "Shortened from the operation images in the datasheets and the K3HB-V product page."
+      },
+      {
+        "field": "comparison models",
+        "text": "12 base units",
+        "why": "The two supply voltages and the optional board combinations share one row per input code (SPECS.md rule 12)."
+      }
+    ],
+    "review": [
+      {
+        "field": "category_id",
+        "text": "Process Meter",
+        "why": "One series holds all seven K3HB types, but only K3HB-X is named Process Indicator. The other types could also fit the Digital Indicator category.",
+        "source": "K3HB-X/-H/-V/-S/-R/-P/-C datasheets p.1"
+      },
+      {
+        "field": "scope K3HB-CPB",
+        "text": "Not included",
+        "why": "The K3HB-C datasheet (DS_E_18_1) lists only the NB (NPN) input code. N135 and the Omron Europe K3HB-P page also list K3HB-CPB (PNP).",
+        "source": "CSM_K3HB-C_DS_E_18_1 p.1 vs N135 p.15; industrial.omron.eu/en/products/k3hb-p"
+      },
+      {
+        "field": "communications DeviceNet",
+        "text": "RS-232C or RS-485",
+        "why": "N135 and the Omron Europe pages list DeviceNet as an option. The newer datasheets have no DeviceNet code in the model number legend, so it is left out.",
+        "source": "N135 p.1-2 vs K3HB-X/-H/-V/-S/-R/-P/-C datasheets p.1"
+      },
+      {
+        "field": "accuracy (K3HB-XVA, K3HB-XAA, K3HB-VLC)",
+        "text": "See table",
+        "why": "Accuracy is lower at 10% or less of the maximum input, and differs by range. Only the main values are shown.",
+        "source": "CSM_K3HB-X_DS_E_13_1 p.4; CSM_K3HB-V_DS_E_12_1 p.4"
+      },
+      {
+        "field": "accuracy (K3HB-HTA)",
+        "text": "Thermocouple: ±0.3% PV or ±1 °C",
+        "why": "Other values apply to K, T, N at -100 °C or less, U, L, B, R, S and W (note 1).",
+        "source": "CSM_K3HB-H_DS_E_15_1 p.3"
+      },
+      {
+        "field": "range (K3HB-HTA)",
+        "text": "-200.0–2,300.0 °C",
+        "why": "Combined span of all thermocouple types. Each type has its own range.",
+        "source": "CSM_K3HB-H_DS_E_15_1 p.4"
+      },
+      {
+        "field": "K3HB-XVA UL",
+        "text": "0–400.0 V",
+        "why": "UL conformity applies only to 0-150 VAC input. K3HB-XAD and K3HB-XAA must not be used to measure commercial power supplies.",
+        "source": "CSM_K3HB-X_DS_E_13_1 p.4 note 4"
+      },
+      {
+        "field": "comp (K3HB-SSD)",
+        "text": "ON 1 / OFF 1.5",
+        "why": "Transistor outputs. Relay outputs add 15 ms.",
+        "source": "CSM_K3HB-S_DS_E_12_1 p.3-4"
+      },
+      {
+        "field": "applicable standards",
+        "text": "UL 61010-1, EN/IEC 61010-1, EN 61326-1",
+        "why": "Only the standards common to all types. All types except K3HB-H also list 61010-2-030. Models with relay output C2 are cURus certified.",
+        "source": "K3HB-X/-H/-V/-S/-R/-P/-C datasheets p.3"
+      },
+      {
+        "field": "product status",
+        "text": "Shown as current",
+        "why": "www.ia.omron.com returned 403 (access denied), so production status there was not checked. The Omron Europe pages list the products without a discontinued notice.",
+        "source": "industrial.omron.eu product pages"
+      }
+    ],
+    "needs_manual_download": []
+  }
+}
