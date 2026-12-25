@@ -5,7 +5,7 @@ import Breadcrumb from "../../components/Breadcrumb.jsx";
 import Reveal from "../../components/Reveal.jsx";
 import { SeriesVisual } from "../../components/SeriesCard.jsx";
 import GuideHighlights from "../../components/GuideHighlights.jsx";
-import { GuideComparison, GuideFigures, GuideSources, GuideSpecs } from "../../components/GuideSections.jsx";
+import { GuideAbout, GuideComparison, GuideFigures, GuideSources, GuideSpecs } from "../../components/GuideSections.jsx";
 import SeriesRow from "../../components/SeriesRow.jsx";
 import { useLanguage } from "../../i18n/LanguageContext.jsx";
 import { fill, seriesHref, tx, typeHref } from "../../utils/guide.js";
@@ -111,17 +111,7 @@ export default function SeriesGuide() {
 
       <GuideFigures keySpecs={keySpecs} />
 
-      {description && (
-        <section className="guide-about">
-          <div className="container">
-            <Reveal className="guide-about__text">
-              {description.split(/\n{2,}/).map((p, i) => (
-                <p key={i}>{p}</p>
-              ))}
-            </Reveal>
-          </div>
-        </section>
-      )}
+      <GuideAbout name={s.name} text={description} />
 
       <GuideHighlights highlights={s.highlights} />
 

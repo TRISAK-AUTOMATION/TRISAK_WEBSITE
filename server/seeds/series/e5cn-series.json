@@ -1,0 +1,1262 @@
+{
+  "name": "E5CN Series",
+  "slug": "e5cn-series",
+  "tagline": "DIN 48 × 48 mm basic digital temperature controllers with terminal block or plug-in connection.",
+  "tagline_th": "ตัวควบคุมอุณหภูมิดิจิทัลรุ่นพื้นฐาน ขนาด DIN 48 × 48 mm แบบขั้วสกรูหรือแบบเสียบซ็อกเก็ต",
+  "description": "The E5CN is Omron's DIN 48 × 48 mm basic digital temperature controller. Models take either thermocouple, platinum resistance and infrared sensor inputs or analog current and voltage inputs, and control with ON/OFF or 2-PID control for heating, cooling or both.\n\nControl output 1 is a relay, a voltage output for driving an SSR, a current output or, on 100 to 240 VAC terminal block models, a long-life relay; every model has two auxiliary relay outputs. Terminal block models accept one option unit that adds event inputs, RS-485 communications, a second control output or heater burnout and SSR failure detection. E5CN-U models plug into an 11-pin socket and do not take option units.\n\nOmron Japan lists the basic E5CN and E5CN-U as discontinued products and suggests the E5CC and E5CC-U as replacements. The advanced E5CN-H and programmable E5CN-HT are separate related types and are not in the table.",
+  "description_th": "E5CN คือตัวควบคุมอุณหภูมิดิจิทัลรุ่นพื้นฐานขนาด DIN 48 × 48 mm ของ Omron มีรุ่นที่รับเทอร์โมคัปเปิล แพลทินัม (Pt) และเซนเซอร์อินฟราเรด กับรุ่นที่รับอินพุตอนาล็อกแบบกระแสและแรงดัน ควบคุมแบบ ON/OFF หรือ 2-PID ใช้ได้ทั้งงานทำความร้อน ทำความเย็น หรือทั้งสองอย่าง\n\nเอาต์พุตควบคุม 1 เป็นรีเลย์ แรงดันสำหรับขับ SSR กระแส หรือรีเลย์อายุยาวในรุ่นขั้วสกรูไฟ 100 ถึง 240 VAC ทุกรุ่นมีเอาต์พุตเสริมแบบรีเลย์ 2 จุด รุ่นขั้วสกรูใส่ออปชันยูนิตได้ 1 ตัว เพื่อเพิ่มอินพุตอีเวนต์ การสื่อสาร RS-485 เอาต์พุตควบคุม 2 หรือการตรวจจับฮีตเตอร์ขาดและ SSR เสีย รุ่น E5CN-U เสียบกับซ็อกเก็ต 11 ขา และใส่ออปชันยูนิตไม่ได้\n\nOmron ญี่ปุ่นระบุว่า E5CN และ E5CN-U รุ่นพื้นฐานเป็นสินค้าเลิกผลิต และแนะนำ E5CC และ E5CC-U เป็นรุ่นทดแทน ส่วน E5CN-H (รุ่น Advanced) และ E5CN-HT (รุ่นตั้งโปรแกรมได้) เป็นสินค้าแยกอีกประเภท ไม่อยู่ในตารางนี้",
+  "key_specs": [
+    {
+      "value": "±0.3% PV",
+      "label_en": "Thermocouple accuracy",
+      "label_th": "ความแม่นยำเทอร์โมคัปเปิล",
+      "note_en": "Or ±1 °C; plug-in ±1% or ±2 °C",
+      "note_th": "หรือ ±1 °C; รุ่นเสียบ ±1% หรือ ±2 °C"
+    },
+    {
+      "value": "250 ms",
+      "label_en": "Sampling period",
+      "label_th": "คาบการสุ่มค่า",
+      "note_en": "All models",
+      "note_th": "ทุกรุ่น"
+    },
+    {
+      "value": "48 × 48 mm",
+      "label_en": "Front size",
+      "label_th": "ขนาดหน้า",
+      "note_en": "1/16 DIN",
+      "note_th": "ขนาด 1/16 DIN"
+    },
+    {
+      "value": "IP66",
+      "label_en": "Front protection",
+      "label_th": "การป้องกันหน้าเครื่อง",
+      "note_en": "Terminal block models; plug-in IP50",
+      "note_th": "รุ่นขั้วสกรู; รุ่นเสียบซ็อกเก็ต IP50"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "temperature",
+      "title_en": "Universal sensor input",
+      "title_th": "อินพุตเซนเซอร์หลายชนิด",
+      "body_en": "One model accepts thermocouple, platinum and infrared sensors",
+      "body_th": "รุ่นเดียวรับเทอร์โมคัปเปิล แพลทินัม และเซนเซอร์อินฟราเรดได้",
+      "note_en": "Models with temperature input",
+      "note_th": "รุ่นอินพุตอุณหภูมิ",
+      "image": ""
+    },
+    {
+      "icon": "target",
+      "title_en": "2-PID control",
+      "title_th": "ควบคุมแบบ 2-PID",
+      "body_en": "Auto-tuning and self-tuning set the control constants",
+      "body_th": "Auto-tuning และ Self-tuning ช่วยหาค่าคงที่การควบคุม",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "puzzle",
+      "title_en": "Add-on option units",
+      "title_th": "เพิ่มออปชันยูนิตได้",
+      "body_en": "Adds event inputs, RS-485 or a second control output",
+      "body_th": "เพิ่มอินพุตอีเวนต์ RS-485 หรือเอาต์พุตควบคุม 2",
+      "note_en": "One unit, terminal block models only",
+      "note_th": "ใส่ได้ 1 ตัว เฉพาะรุ่นขั้วสกรู",
+      "image": ""
+    },
+    {
+      "icon": "flame",
+      "title_en": "Heater fault detection",
+      "title_th": "ตรวจจับฮีตเตอร์ผิดปกติ",
+      "body_en": "Detects heater burnout, SSR failure and heater overcurrent",
+      "body_th": "ตรวจจับฮีตเตอร์ขาด SSR เสีย และกระแสฮีตเตอร์เกิน",
+      "note_en": "With option unit and current transformer",
+      "note_th": "เมื่อใช้ออปชันยูนิตและหม้อแปลงกระแส",
+      "image": ""
+    },
+    {
+      "icon": "chart-bar",
+      "title_en": "Output ON/OFF counter",
+      "title_th": "ตัวนับเอาต์พุต ON/OFF",
+      "body_en": "Counts control output operations for preventive relay maintenance",
+      "body_th": "นับการทำงานของเอาต์พุตควบคุม ช่วยวางแผนบำรุงรักษารีเลย์",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "eye",
+      "title_en": "PV/SV status display",
+      "title_th": "แสดงสถานะ PV/SV",
+      "body_en": "Alternates PV or SV with run, manual and alarm status",
+      "body_th": "สลับแสดง PV หรือ SV กับสถานะการทำงานและอะลาร์ม",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "plug-connected",
+      "title_en": "Plug-in models",
+      "title_th": "รุ่นเสียบซ็อกเก็ต",
+      "body_en": "Mounts in an 11-pin front- or back-connecting socket",
+      "body_th": "เสียบกับซ็อกเก็ต 11 ขา แบบต่อด้านหน้าหรือด้านหลัง",
+      "note_en": "E5CN-U models",
+      "note_th": "รุ่น E5CN-U",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Input and control",
+      "title_th": "อินพุตและการควบคุม",
+      "rows": [
+        {
+          "label_en": "Temperature input",
+          "label_th": "อินพุตอุณหภูมิ",
+          "value": "K, J, T, E, L, U, N, R, S, B, W, PL II, Pt100, JPt100, infrared sensor, 0 to 50 mV"
+        },
+        {
+          "label_en": "Analog input",
+          "label_th": "อินพุตอนาล็อก",
+          "value": "4 to 20 mA, 0 to 20 mA, 1 to 5 V, 0 to 5 V, 0 to 10 V"
+        },
+        {
+          "label_en": "Control method",
+          "label_th": "วิธีควบคุม",
+          "value": "ON/OFF or 2-PID with auto-tuning"
+        },
+        {
+          "label_en": "Sampling period",
+          "label_th": "คาบการสุ่มค่า",
+          "value": "250 ms"
+        }
+      ]
+    },
+    {
+      "title_en": "Power supply and output",
+      "title_th": "ไฟเลี้ยงและเอาต์พุต",
+      "rows": [
+        {
+          "label_en": "Supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง",
+          "value": "100 to 240 VAC or 24 VAC/DC"
+        },
+        {
+          "label_en": "Relay output",
+          "label_th": "เอาต์พุตรีเลย์",
+          "value": "3 A at 250 VAC, resistive load"
+        },
+        {
+          "label_en": "Voltage output (for SSR)",
+          "label_th": "เอาต์พุตแรงดัน (สำหรับ SSR)",
+          "value": "12 VDC ±15% (PNP), 21 mA max."
+        },
+        {
+          "label_en": "Current output",
+          "label_th": "เอาต์พุตกระแส",
+          "value": "4 to 20 mA DC or 0 to 20 mA DC, 600 Ω max."
+        },
+        {
+          "label_en": "Auxiliary outputs",
+          "label_th": "เอาต์พุตเสริม",
+          "value": "2 relays, SPST-NO, 3 A at 250 VAC"
+        }
+      ]
+    },
+    {
+      "title_en": "Construction and environment",
+      "title_th": "โครงสร้างและสภาพแวดล้อม",
+      "rows": [
+        {
+          "label_en": "Front size",
+          "label_th": "ขนาดหน้า",
+          "value": "48 × 48 mm (1/16 DIN)"
+        },
+        {
+          "label_en": "Operating temperature",
+          "label_th": "อุณหภูมิใช้งาน",
+          "value": "−10 to 55 °C (no condensation or icing)"
+        },
+        {
+          "label_en": "Front protection",
+          "label_th": "การป้องกันหน้าเครื่อง",
+          "value": "IP66 (terminal block models), IP50 (plug-in models)"
+        },
+        {
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน",
+          "value": "UL 61010-1, CSA C22.2 No. 1010-1, EN 61010-1, EN 61326"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [],
+  "catalog_url": "https://assets.omron.eu/downloads/latest/datasheet/en/h04e_e5cn(-u)_basic-type_digital_temperature_controller_datasheet_en.pdf",
+  "model_prefixes": "E5CN-",
+  "sources": [
+    {
+      "label": "E5CN/E5CN-U Basic-type Digital Temperature Controller datasheet (H04E-EN-01), p.1-14",
+      "url": "https://assets.omron.eu/downloads/latest/datasheet/en/h04e_e5cn(-u)_basic-type_digital_temperature_controller_datasheet_en.pdf"
+    },
+    {
+      "label": "Omron Japan FAQ: replacement for E5CN-R2TU AC100-240 (discontinued product)",
+      "url": "https://faq.fa.omron.co.jp/tech/s/article/faq000082754"
+    },
+    {
+      "label": "Omron Japan FAQ: replacement for E5CN-R2T AC100-240 (discontinued product)",
+      "url": "https://faq.fa.omron.co.jp/tech/s/article/faq000080985"
+    },
+    {
+      "label": "Omron discontinuation notice E5AN-H, E5EN-H, E5CN-H and accessories, 1 September 2025",
+      "url": "https://files.omron.eu/downloads/latest/discontinuation_notice/en/e5an-h,_e5en-h,_e5cn-h_and_accessories_discontinuation_notice_en.pdf?v=1"
+    },
+    {
+      "label": "Omron discontinuation notice E5AN-HT, E5EN-HT, E5CN-HT, 2024",
+      "url": "https://assets.omron.eu/downloads/latest/discontinuation_notice/en/e5_n-ht_series_discontinuation_notice_en.pdf?v=1"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": true,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Front size",
+        "label_th": "ขนาดหน้า",
+        "value": "48 × 48 mm (1/16 DIN)"
+      },
+      {
+        "label_en": "Panel cutout",
+        "label_th": "ขนาดช่องเจาะหน้าตู้",
+        "value": "45 × 45 mm (+0.6/0), panel thickness 1 to 5 mm"
+      },
+      {
+        "label_en": "Auxiliary outputs",
+        "label_th": "เอาต์พุตเสริม",
+        "value": "2 relays, SPST-NO, 3 A at 250 VAC (resistive load), electrical life 100,000 operations"
+      },
+      {
+        "label_en": "Control method",
+        "label_th": "วิธีควบคุม",
+        "value": "ON/OFF or 2-PID (with auto-tuning); heating, cooling or heating and cooling"
+      },
+      {
+        "label_en": "Temperature input sensors",
+        "label_th": "เซนเซอร์อินพุตอุณหภูมิ",
+        "value": "K, J, T, E, L, U, N, R, S, B, W, PL II, Pt100, JPt100, infrared sensor, 0 to 50 mV; temperature input models"
+      },
+      {
+        "label_en": "Analog input ranges",
+        "label_th": "ช่วงอินพุตอนาล็อก",
+        "value": "4 to 20 mA, 0 to 20 mA, 1 to 5 V, 0 to 5 V, 0 to 10 V; analog input models"
+      },
+      {
+        "label_en": "Accuracy reading",
+        "label_th": "การอ่านค่าความแม่นยำ",
+        "value": "% of indicated value or °C, whichever is greater, ±1 digit max.; analog input ±1 digit max.; some thermocouple ranges differ"
+      },
+      {
+        "label_en": "Input sampling period",
+        "label_th": "คาบการสุ่มอินพุต",
+        "value": "250 ms"
+      },
+      {
+        "label_en": "Set points",
+        "label_th": "จำนวนค่าตั้ง",
+        "value": "Up to 4 (SP0 to SP3)"
+      },
+      {
+        "label_en": "Display",
+        "label_th": "การแสดงผล",
+        "value": "11-segment digital display; PV 11 mm, SV 6.5 mm high"
+      },
+      {
+        "label_en": "Alarm types",
+        "label_th": "ชนิดอะลาร์ม",
+        "value": "13 types, ON and OFF delays 0 to 999 s"
+      },
+      {
+        "label_en": "Operating voltage range",
+        "label_th": "ช่วงแรงดันใช้งาน",
+        "value": "85 to 110% of rated supply voltage"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "20 MΩ min. (at 500 VDC)"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันไฟฟ้า",
+        "value": "2,300 VAC, 50 or 60 Hz for 1 min"
+      },
+      {
+        "label_en": "Vibration resistance (malfunction)",
+        "label_th": "ความทนต่อการสั่นสะเทือน (ทำงานผิดพลาด)",
+        "value": "10 to 55 Hz, 20 m/s², 10 min each in X, Y and Z directions"
+      },
+      {
+        "label_en": "Shock resistance (malfunction)",
+        "label_th": "ความทนต่อแรงกระแทก (ทำงานผิดพลาด)",
+        "value": "100 m/s², 3 times each in X, Y and Z directions"
+      },
+      {
+        "label_en": "Operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "−10 to 55 °C (no condensation or icing)"
+      },
+      {
+        "label_en": "Storage temperature",
+        "label_th": "อุณหภูมิเก็บรักษา",
+        "value": "−25 to 65 °C (no condensation or icing)"
+      },
+      {
+        "label_en": "Operating humidity",
+        "label_th": "ความชื้นใช้งาน",
+        "value": "25 to 85%"
+      },
+      {
+        "label_en": "Case and terminal protection",
+        "label_th": "การป้องกันตัวเครื่องและขั้วต่อ",
+        "value": "Rear case IP20, terminals IP00"
+      },
+      {
+        "label_en": "Memory protection",
+        "label_th": "การสำรองข้อมูล",
+        "value": "Non-volatile memory, 1,000,000 writes"
+      },
+      {
+        "label_en": "Standards",
+        "label_th": "มาตรฐาน",
+        "value": "UL 61010-1, CSA C22.2 No. 1010-1, EN 61010-1 (pollution degree 2, overcurrent category II), EN 61326"
+      },
+      {
+        "label_en": "Case color",
+        "label_th": "สีตัวเครื่อง",
+        "value": "Black"
+      }
+    ],
+    "columns": [
+      {
+        "key": "input",
+        "label_en": "Input type",
+        "label_th": "ชนิดอินพุต",
+        "unit": "",
+        "tab": "Outputs and functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "acc",
+        "label_en": "Indication accuracy",
+        "label_th": "ความแม่นยำการแสดงผล",
+        "unit": "",
+        "tab": "Outputs and functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "output",
+        "label_en": "Control output 1",
+        "label_th": "เอาต์พุตควบคุม 1",
+        "unit": "",
+        "tab": "Outputs and functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "output2",
+        "label_en": "Control output 2",
+        "label_th": "เอาต์พุตควบคุม 2",
+        "unit": "",
+        "tab": "Outputs and functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "hb",
+        "label_en": "Heater burnout / SSR failure",
+        "label_th": "ฮีตเตอร์ขาด / SSR เสีย",
+        "unit": "",
+        "tab": "Outputs and functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "comm",
+        "label_en": "Communications",
+        "label_th": "การสื่อสาร",
+        "unit": "",
+        "tab": "Outputs and functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "ev",
+        "label_en": "Event inputs",
+        "label_th": "อินพุตอีเวนต์",
+        "unit": "",
+        "tab": "Outputs and functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "supply",
+        "label_en": "Supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "unit": "",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "va",
+        "label_en": "Power consumption",
+        "label_th": "กำลังไฟที่ใช้",
+        "unit": "",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "rating",
+        "label_en": "Control output rating",
+        "label_th": "พิกัดเอาต์พุตควบคุม",
+        "unit": "",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "life",
+        "label_en": "Contact life",
+        "label_th": "อายุหน้าสัมผัส",
+        "unit": "operations",
+        "tab": "Electrical and size",
+        "short_label_en": "Contact life (operations)",
+        "short_label_th": "อายุหน้าสัมผัส (ครั้ง)",
+        "align": "right"
+      },
+      {
+        "key": "conn",
+        "label_en": "Terminal type",
+        "label_th": "ชนิดขั้วต่อ",
+        "unit": "",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "depth",
+        "label_en": "Body depth",
+        "label_th": "ความลึกตัวเครื่อง",
+        "unit": "mm",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "unit": "g",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "prot",
+        "label_en": "Front protection",
+        "label_th": "การป้องกันหน้าเครื่อง",
+        "unit": "",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "E5CN-R2MT-500",
+        "specs": {
+          "input": "Thermocouple, Pt, IR sensor, 0–50 mV",
+          "acc": "TC ±0.3% or ±1 °C, Pt ±0.2% or ±0.8 °C",
+          "output": "Relay, SPST-NO",
+          "output2": "Option unit, voltage (for SSR)",
+          "hb": "Option unit",
+          "comm": "Option unit, RS-485",
+          "ev": "Option unit, 2 inputs",
+          "supply": "100–240 VAC",
+          "va": "7.5 VA",
+          "rating": "3 A, 250 VAC",
+          "life": "100,000",
+          "conn": "Screw terminals, M3.5",
+          "depth": "78",
+          "weight": "150",
+          "prot": "IP66"
+        }
+      },
+      {
+        "model_code": "E5CN-Q2MT-500",
+        "specs": {
+          "input": "Thermocouple, Pt, IR sensor, 0–50 mV",
+          "acc": "TC ±0.3% or ±1 °C, Pt ±0.2% or ±0.8 °C",
+          "output": "Voltage (for SSR), PNP",
+          "output2": "Option unit, voltage (for SSR)",
+          "hb": "Option unit",
+          "comm": "Option unit, RS-485",
+          "ev": "Option unit, 2 inputs",
+          "supply": "100–240 VAC",
+          "va": "7.5 VA",
+          "rating": "12 VDC ±15%, 21 mA max.",
+          "life": "–",
+          "conn": "Screw terminals, M3.5",
+          "depth": "78",
+          "weight": "150",
+          "prot": "IP66"
+        }
+      },
+      {
+        "model_code": "E5CN-C2MT-500",
+        "specs": {
+          "input": "Thermocouple, Pt, IR sensor, 0–50 mV",
+          "acc": "TC ±0.3% or ±1 °C, Pt ±0.2% or ±0.8 °C",
+          "output": "Current",
+          "output2": "Option unit, voltage (for SSR)",
+          "hb": "Option unit",
+          "comm": "Option unit, RS-485",
+          "ev": "Option unit, 2 inputs",
+          "supply": "100–240 VAC",
+          "va": "7.5 VA",
+          "rating": "4–20/0–20 mA DC, 600 Ω max.",
+          "life": "–",
+          "conn": "Screw terminals, M3.5",
+          "depth": "78",
+          "weight": "150",
+          "prot": "IP66"
+        }
+      },
+      {
+        "model_code": "E5CN-Y2MT-500",
+        "specs": {
+          "input": "Thermocouple, Pt, IR sensor, 0–50 mV",
+          "acc": "TC ±0.3% or ±1 °C, Pt ±0.2% or ±0.8 °C",
+          "output": "Long-life relay, SPST-NO",
+          "output2": "Option unit, voltage (for SSR)",
+          "hb": "Option unit",
+          "comm": "Option unit, RS-485",
+          "ev": "Option unit, 2 inputs",
+          "supply": "100–240 VAC",
+          "va": "7.5 VA",
+          "rating": "3 A, 75–250 VAC",
+          "life": "1,000,000",
+          "conn": "Screw terminals, M3.5",
+          "depth": "78",
+          "weight": "150",
+          "prot": "IP66"
+        }
+      },
+      {
+        "model_code": "E5CN-R2MTD-500",
+        "specs": {
+          "input": "Thermocouple, Pt, IR sensor, 0–50 mV",
+          "acc": "TC ±0.3% or ±1 °C, Pt ±0.2% or ±0.8 °C",
+          "output": "Relay, SPST-NO",
+          "output2": "Option unit, voltage (for SSR)",
+          "hb": "Option unit",
+          "comm": "Option unit, RS-485",
+          "ev": "Option unit, 2 inputs",
+          "supply": "24 VAC/DC",
+          "va": "5 VA/3 W",
+          "rating": "3 A, 250 VAC",
+          "life": "100,000",
+          "conn": "Screw terminals, M3.5",
+          "depth": "78",
+          "weight": "150",
+          "prot": "IP66"
+        }
+      },
+      {
+        "model_code": "E5CN-Q2MTD-500",
+        "specs": {
+          "input": "Thermocouple, Pt, IR sensor, 0–50 mV",
+          "acc": "TC ±0.3% or ±1 °C, Pt ±0.2% or ±0.8 °C",
+          "output": "Voltage (for SSR), PNP",
+          "output2": "Option unit, voltage (for SSR)",
+          "hb": "Option unit",
+          "comm": "Option unit, RS-485",
+          "ev": "Option unit, 2 inputs",
+          "supply": "24 VAC/DC",
+          "va": "5 VA/3 W",
+          "rating": "12 VDC ±15%, 21 mA max.",
+          "life": "–",
+          "conn": "Screw terminals, M3.5",
+          "depth": "78",
+          "weight": "150",
+          "prot": "IP66"
+        }
+      },
+      {
+        "model_code": "E5CN-C2MTD-500",
+        "specs": {
+          "input": "Thermocouple, Pt, IR sensor, 0–50 mV",
+          "acc": "TC ±0.3% or ±1 °C, Pt ±0.2% or ±0.8 °C",
+          "output": "Current",
+          "output2": "Option unit, voltage (for SSR)",
+          "hb": "Option unit",
+          "comm": "Option unit, RS-485",
+          "ev": "Option unit, 2 inputs",
+          "supply": "24 VAC/DC",
+          "va": "5 VA/3 W",
+          "rating": "4–20/0–20 mA DC, 600 Ω max.",
+          "life": "–",
+          "conn": "Screw terminals, M3.5",
+          "depth": "78",
+          "weight": "150",
+          "prot": "IP66"
+        }
+      },
+      {
+        "model_code": "E5CN-R2ML-500",
+        "specs": {
+          "input": "Analog current/voltage",
+          "acc": "±0.2% FS",
+          "output": "Relay, SPST-NO",
+          "output2": "Option unit, voltage (for SSR)",
+          "hb": "Option unit",
+          "comm": "Option unit, RS-485",
+          "ev": "Option unit, 2 inputs",
+          "supply": "100–240 VAC",
+          "va": "7.5 VA",
+          "rating": "3 A, 250 VAC",
+          "life": "100,000",
+          "conn": "Screw terminals, M3.5",
+          "depth": "78",
+          "weight": "150",
+          "prot": "IP66"
+        }
+      },
+      {
+        "model_code": "E5CN-Q2ML-500",
+        "specs": {
+          "input": "Analog current/voltage",
+          "acc": "±0.2% FS",
+          "output": "Voltage (for SSR), PNP",
+          "output2": "Option unit, voltage (for SSR)",
+          "hb": "Option unit",
+          "comm": "Option unit, RS-485",
+          "ev": "Option unit, 2 inputs",
+          "supply": "100–240 VAC",
+          "va": "7.5 VA",
+          "rating": "12 VDC ±15%, 21 mA max.",
+          "life": "–",
+          "conn": "Screw terminals, M3.5",
+          "depth": "78",
+          "weight": "150",
+          "prot": "IP66"
+        }
+      },
+      {
+        "model_code": "E5CN-C2ML-500",
+        "specs": {
+          "input": "Analog current/voltage",
+          "acc": "±0.2% FS",
+          "output": "Current",
+          "output2": "Option unit, voltage (for SSR)",
+          "hb": "Option unit",
+          "comm": "Option unit, RS-485",
+          "ev": "Option unit, 2 inputs",
+          "supply": "100–240 VAC",
+          "va": "7.5 VA",
+          "rating": "4–20/0–20 mA DC, 600 Ω max.",
+          "life": "–",
+          "conn": "Screw terminals, M3.5",
+          "depth": "78",
+          "weight": "150",
+          "prot": "IP66"
+        }
+      },
+      {
+        "model_code": "E5CN-Y2ML-500",
+        "specs": {
+          "input": "Analog current/voltage",
+          "acc": "±0.2% FS",
+          "output": "Long-life relay, SPST-NO",
+          "output2": "Option unit, voltage (for SSR)",
+          "hb": "Option unit",
+          "comm": "Option unit, RS-485",
+          "ev": "Option unit, 2 inputs",
+          "supply": "100–240 VAC",
+          "va": "7.5 VA",
+          "rating": "3 A, 75–250 VAC",
+          "life": "1,000,000",
+          "conn": "Screw terminals, M3.5",
+          "depth": "78",
+          "weight": "150",
+          "prot": "IP66"
+        }
+      },
+      {
+        "model_code": "E5CN-R2MLD-500",
+        "specs": {
+          "input": "Analog current/voltage",
+          "acc": "±0.2% FS",
+          "output": "Relay, SPST-NO",
+          "output2": "Option unit, voltage (for SSR)",
+          "hb": "Option unit",
+          "comm": "Option unit, RS-485",
+          "ev": "Option unit, 2 inputs",
+          "supply": "24 VAC/DC",
+          "va": "5 VA/3 W",
+          "rating": "3 A, 250 VAC",
+          "life": "100,000",
+          "conn": "Screw terminals, M3.5",
+          "depth": "78",
+          "weight": "150",
+          "prot": "IP66"
+        }
+      },
+      {
+        "model_code": "E5CN-Q2MLD-500",
+        "specs": {
+          "input": "Analog current/voltage",
+          "acc": "±0.2% FS",
+          "output": "Voltage (for SSR), PNP",
+          "output2": "Option unit, voltage (for SSR)",
+          "hb": "Option unit",
+          "comm": "Option unit, RS-485",
+          "ev": "Option unit, 2 inputs",
+          "supply": "24 VAC/DC",
+          "va": "5 VA/3 W",
+          "rating": "12 VDC ±15%, 21 mA max.",
+          "life": "–",
+          "conn": "Screw terminals, M3.5",
+          "depth": "78",
+          "weight": "150",
+          "prot": "IP66"
+        }
+      },
+      {
+        "model_code": "E5CN-C2MLD-500",
+        "specs": {
+          "input": "Analog current/voltage",
+          "acc": "±0.2% FS",
+          "output": "Current",
+          "output2": "Option unit, voltage (for SSR)",
+          "hb": "Option unit",
+          "comm": "Option unit, RS-485",
+          "ev": "Option unit, 2 inputs",
+          "supply": "24 VAC/DC",
+          "va": "5 VA/3 W",
+          "rating": "4–20/0–20 mA DC, 600 Ω max.",
+          "life": "–",
+          "conn": "Screw terminals, M3.5",
+          "depth": "78",
+          "weight": "150",
+          "prot": "IP66"
+        }
+      },
+      {
+        "model_code": "E5CN-R2TU",
+        "specs": {
+          "input": "Thermocouple, Pt, IR sensor, 0–50 mV",
+          "acc": "TC ±1% or ±2 °C, Pt ±0.2% or ±0.8 °C",
+          "output": "Relay, SPDT",
+          "output2": "–",
+          "hb": "–",
+          "comm": "–",
+          "ev": "–",
+          "supply": "100–240 VAC",
+          "va": "6 VA",
+          "rating": "3 A, 250 VAC",
+          "life": "100,000",
+          "conn": "11-pin plug-in",
+          "depth": "70.5",
+          "weight": "110",
+          "prot": "IP50"
+        }
+      },
+      {
+        "model_code": "E5CN-Q2TU",
+        "specs": {
+          "input": "Thermocouple, Pt, IR sensor, 0–50 mV",
+          "acc": "TC ±1% or ±2 °C, Pt ±0.2% or ±0.8 °C",
+          "output": "Voltage (for SSR), PNP",
+          "output2": "–",
+          "hb": "–",
+          "comm": "–",
+          "ev": "–",
+          "supply": "100–240 VAC",
+          "va": "6 VA",
+          "rating": "12 VDC ±15%, 21 mA max.",
+          "life": "–",
+          "conn": "11-pin plug-in",
+          "depth": "70.5",
+          "weight": "110",
+          "prot": "IP50"
+        }
+      },
+      {
+        "model_code": "E5CN-C2TU",
+        "specs": {
+          "input": "Thermocouple, Pt, IR sensor, 0–50 mV",
+          "acc": "TC ±1% or ±2 °C, Pt ±0.2% or ±0.8 °C",
+          "output": "Current",
+          "output2": "–",
+          "hb": "–",
+          "comm": "–",
+          "ev": "–",
+          "supply": "100–240 VAC",
+          "va": "6 VA",
+          "rating": "4–20/0–20 mA DC, 600 Ω max.",
+          "life": "–",
+          "conn": "11-pin plug-in",
+          "depth": "70.5",
+          "weight": "110",
+          "prot": "IP50"
+        }
+      },
+      {
+        "model_code": "E5CN-R2LU",
+        "specs": {
+          "input": "Analog current/voltage",
+          "acc": "±0.2% FS",
+          "output": "Relay, SPDT",
+          "output2": "–",
+          "hb": "–",
+          "comm": "–",
+          "ev": "–",
+          "supply": "100–240 VAC",
+          "va": "6 VA",
+          "rating": "3 A, 250 VAC",
+          "life": "100,000",
+          "conn": "11-pin plug-in",
+          "depth": "70.5",
+          "weight": "110",
+          "prot": "IP50"
+        }
+      },
+      {
+        "model_code": "E5CN-Q2LU",
+        "specs": {
+          "input": "Analog current/voltage",
+          "acc": "±0.2% FS",
+          "output": "Voltage (for SSR), PNP",
+          "output2": "–",
+          "hb": "–",
+          "comm": "–",
+          "ev": "–",
+          "supply": "100–240 VAC",
+          "va": "6 VA",
+          "rating": "12 VDC ±15%, 21 mA max.",
+          "life": "–",
+          "conn": "11-pin plug-in",
+          "depth": "70.5",
+          "weight": "110",
+          "prot": "IP50"
+        }
+      },
+      {
+        "model_code": "E5CN-C2LU",
+        "specs": {
+          "input": "Analog current/voltage",
+          "acc": "±0.2% FS",
+          "output": "Current",
+          "output2": "–",
+          "hb": "–",
+          "comm": "–",
+          "ev": "–",
+          "supply": "100–240 VAC",
+          "va": "6 VA",
+          "rating": "4–20/0–20 mA DC, 600 Ω max.",
+          "life": "–",
+          "conn": "11-pin plug-in",
+          "depth": "70.5",
+          "weight": "110",
+          "prot": "IP50"
+        }
+      },
+      {
+        "model_code": "E5CN-R2TDU",
+        "specs": {
+          "input": "Thermocouple, Pt, IR sensor, 0–50 mV",
+          "acc": "TC ±1% or ±2 °C, Pt ±0.2% or ±0.8 °C",
+          "output": "Relay, SPDT",
+          "output2": "–",
+          "hb": "–",
+          "comm": "–",
+          "ev": "–",
+          "supply": "24 VAC/DC",
+          "va": "3 VA/2 W",
+          "rating": "3 A, 250 VAC",
+          "life": "100,000",
+          "conn": "11-pin plug-in",
+          "depth": "70.5",
+          "weight": "110",
+          "prot": "IP50"
+        }
+      },
+      {
+        "model_code": "E5CN-Q2TDU",
+        "specs": {
+          "input": "Thermocouple, Pt, IR sensor, 0–50 mV",
+          "acc": "TC ±1% or ±2 °C, Pt ±0.2% or ±0.8 °C",
+          "output": "Voltage (for SSR), PNP",
+          "output2": "–",
+          "hb": "–",
+          "comm": "–",
+          "ev": "–",
+          "supply": "24 VAC/DC",
+          "va": "3 VA/2 W",
+          "rating": "12 VDC ±15%, 21 mA max.",
+          "life": "–",
+          "conn": "11-pin plug-in",
+          "depth": "70.5",
+          "weight": "110",
+          "prot": "IP50"
+        }
+      },
+      {
+        "model_code": "E5CN-C2TDU",
+        "specs": {
+          "input": "Thermocouple, Pt, IR sensor, 0–50 mV",
+          "acc": "TC ±1% or ±2 °C, Pt ±0.2% or ±0.8 °C",
+          "output": "Current",
+          "output2": "–",
+          "hb": "–",
+          "comm": "–",
+          "ev": "–",
+          "supply": "24 VAC/DC",
+          "va": "4 VA/2 W",
+          "rating": "4–20/0–20 mA DC, 600 Ω max.",
+          "life": "–",
+          "conn": "11-pin plug-in",
+          "depth": "70.5",
+          "weight": "110",
+          "prot": "IP50"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "E53-CNBN2",
+        "category_en": "Option unit",
+        "category_th": "ออปชันยูนิต",
+        "description_en": "2 event inputs",
+        "description_th": "อินพุตอีเวนต์ 2 จุด"
+      },
+      {
+        "model_code": "E53-CNQBN2",
+        "category_en": "Option unit",
+        "category_th": "ออปชันยูนิต",
+        "description_en": "2 event inputs + control output 2 (voltage for SSR)",
+        "description_th": "อินพุตอีเวนต์ 2 จุด + เอาต์พุตควบคุม 2 (แรงดันสำหรับ SSR)"
+      },
+      {
+        "model_code": "E53-CNHBN2",
+        "category_en": "Option unit",
+        "category_th": "ออปชันยูนิต",
+        "description_en": "2 event inputs + heater burnout, SSR failure and heater overcurrent detection",
+        "description_th": "อินพุตอีเวนต์ 2 จุด + ตรวจจับฮีตเตอร์ขาด SSR เสีย และกระแสฮีตเตอร์เกิน"
+      },
+      {
+        "model_code": "E53-CNPBN2",
+        "category_en": "Option unit",
+        "category_th": "ออปชันยูนิต",
+        "description_en": "2 event inputs + power supply for ES1B sensor",
+        "description_th": "อินพุตอีเวนต์ 2 จุด + ไฟเลี้ยงเซนเซอร์ ES1B"
+      },
+      {
+        "model_code": "E53-CN03N2",
+        "category_en": "Option unit",
+        "category_th": "ออปชันยูนิต",
+        "description_en": "RS-485",
+        "description_th": "RS-485"
+      },
+      {
+        "model_code": "E53-CNQ03N2",
+        "category_en": "Option unit",
+        "category_th": "ออปชันยูนิต",
+        "description_en": "RS-485 + control output 2 (voltage for SSR)",
+        "description_th": "RS-485 + เอาต์พุตควบคุม 2 (แรงดันสำหรับ SSR)"
+      },
+      {
+        "model_code": "E53-CNH03N2",
+        "category_en": "Option unit",
+        "category_th": "ออปชันยูนิต",
+        "description_en": "RS-485 + heater burnout, SSR failure and heater overcurrent detection",
+        "description_th": "RS-485 + ตรวจจับฮีตเตอร์ขาด SSR เสีย และกระแสฮีตเตอร์เกิน"
+      },
+      {
+        "model_code": "E53-CNHH03N2",
+        "category_en": "Option unit",
+        "category_th": "ออปชันยูนิต",
+        "description_en": "RS-485 + 3-phase heater burnout, SSR failure and heater overcurrent detection",
+        "description_th": "RS-485 + ตรวจจับฮีตเตอร์ขาด SSR เสีย และกระแสฮีตเตอร์เกิน แบบ 3 เฟส"
+      },
+      {
+        "model_code": "E53-CNP03N2",
+        "category_en": "Option unit",
+        "category_th": "ออปชันยูนิต",
+        "description_en": "RS-485 + power supply for ES1B sensor",
+        "description_th": "RS-485 + ไฟเลี้ยงเซนเซอร์ ES1B"
+      },
+      {
+        "model_code": "E53-CNQHN2",
+        "category_en": "Option unit",
+        "category_th": "ออปชันยูนิต",
+        "description_en": "Heater burnout, SSR failure and heater overcurrent detection + control output 2 (voltage for SSR)",
+        "description_th": "ตรวจจับฮีตเตอร์ขาด SSR เสีย และกระแสฮีตเตอร์เกิน + เอาต์พุตควบคุม 2 (แรงดันสำหรับ SSR)"
+      },
+      {
+        "model_code": "E53-CNQHHN2",
+        "category_en": "Option unit",
+        "category_th": "ออปชันยูนิต",
+        "description_en": "3-phase heater burnout, SSR failure and heater overcurrent detection + control output 2 (voltage for SSR)",
+        "description_th": "ตรวจจับฮีตเตอร์ขาด SSR เสีย และกระแสฮีตเตอร์เกิน แบบ 3 เฟส + เอาต์พุตควบคุม 2 (แรงดันสำหรับ SSR)"
+      },
+      {
+        "model_code": "E53-CNPHN2",
+        "category_en": "Option unit",
+        "category_th": "ออปชันยูนิต",
+        "description_en": "Heater burnout, SSR failure and heater overcurrent detection + power supply for ES1B sensor",
+        "description_th": "ตรวจจับฮีตเตอร์ขาด SSR เสีย และกระแสฮีตเตอร์เกิน + ไฟเลี้ยงเซนเซอร์ ES1B"
+      },
+      {
+        "model_code": "E54-CT1",
+        "category_en": "Current transformer",
+        "category_th": "หม้อแปลงกระแส",
+        "description_en": "5.8 mm hole, 50 A max. continuous heater current",
+        "description_th": "รู 5.8 mm กระแสฮีตเตอร์ต่อเนื่องสูงสุด 50 A"
+      },
+      {
+        "model_code": "E54-CT3",
+        "category_en": "Current transformer",
+        "category_th": "หม้อแปลงกระแส",
+        "description_en": "12 mm hole; controller limit is 50 A",
+        "description_th": "รู 12 mm; ขีดจำกัดของตัวควบคุมคือ 50 A"
+      },
+      {
+        "model_code": "E58-CIFQ1",
+        "category_en": "USB-serial conversion cable",
+        "category_th": "สายแปลง USB-Serial",
+        "description_en": "Connects the setup tool port to a computer",
+        "description_th": "ต่อพอร์ต Setup Tool เข้ากับคอมพิวเตอร์"
+      },
+      {
+        "model_code": "EST2-2C-MV4",
+        "category_en": "Support software",
+        "category_th": "ซอฟต์แวร์ตั้งค่า",
+        "description_en": "CX-Thermo",
+        "description_th": "CX-Thermo"
+      },
+      {
+        "model_code": "E53-COV17",
+        "category_en": "Terminal cover",
+        "category_th": "ฝาครอบขั้วต่อ",
+        "description_en": "For terminal block models; included with -500 models",
+        "description_th": "สำหรับรุ่นขั้วสกรู; มีมาให้กับรุ่นลงท้าย -500"
+      },
+      {
+        "model_code": "Y92S-29",
+        "category_en": "Waterproof packing",
+        "category_th": "ปะเก็นกันน้ำ",
+        "description_en": "For IP66; included with terminal block models",
+        "description_th": "สำหรับ IP66; มีมาให้กับรุ่นขั้วสกรู"
+      },
+      {
+        "model_code": "Y92F-45",
+        "category_en": "Mounting adapter",
+        "category_th": "อะแดปเตอร์ติดตั้ง",
+        "description_en": "For 72 × 72 mm cutouts made for E5B; terminal block models",
+        "description_th": "สำหรับช่องเจาะเดิม 72 × 72 mm ของ E5B; ใช้กับรุ่นขั้วสกรู"
+      },
+      {
+        "model_code": "P2CF-11",
+        "category_en": "Front-connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหน้า",
+        "description_en": "11-pin, for plug-in models",
+        "description_th": "11 ขา สำหรับรุ่นเสียบซ็อกเก็ต"
+      },
+      {
+        "model_code": "P2CF-11-E",
+        "category_en": "Front-connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหน้า",
+        "description_en": "11-pin, finger protection, for plug-in models",
+        "description_th": "11 ขา แบบป้องกันนิ้วสัมผัส สำหรับรุ่นเสียบซ็อกเก็ต"
+      },
+      {
+        "model_code": "P3GA-11",
+        "category_en": "Back-connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหลัง",
+        "description_en": "11-pin, for plug-in models",
+        "description_th": "11 ขา สำหรับรุ่นเสียบซ็อกเก็ต"
+      },
+      {
+        "model_code": "Y92A-48G",
+        "category_en": "Terminal cover",
+        "category_th": "ฝาครอบขั้วต่อ",
+        "description_en": "Finger protection cover for P3GA-11",
+        "description_th": "ฝาครอบป้องกันนิ้วสัมผัสสำหรับ P3GA-11"
+      }
+    ]
+  },
+  "_report": {
+    "status": "complete",
+    "comparison_sources": [
+      {
+        "label": "H04E-EN-01 p.2-13",
+        "url": "https://assets.omron.eu/downloads/latest/datasheet/en/h04e_e5cn(-u)_basic-type_digital_temperature_controller_datasheet_en.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / highlights / key_specs",
+        "text": "Whole text",
+        "why": "Summarized from H04E p.1-9, 11 and the two Omron Japan FAQ pages."
+      },
+      {
+        "field": "spec_groups",
+        "text": "Whole section",
+        "why": "Summary of the comparison data."
+      },
+      {
+        "field": "comparison.models",
+        "text": "23 rows (14 terminal block, 9 plug-in)",
+        "why": "One row per code on p.3-4. The orderable code adds the supply voltage, e.g. E5CN-R2MT-500 AC100-240 or E5CN-R2MTD-500 AC/DC24."
+      },
+      {
+        "field": "comparison output2 / hb / comm / ev",
+        "text": "\"Option unit\" on terminal block models, \"–\" on E5CN-U",
+        "why": "The functions come from separately ordered E53-CN units, one per controller; p.3 says option units cannot be used on plug-in models."
+      }
+    ],
+    "review": [
+      {
+        "field": "is_legacy",
+        "text": "true, no date on the site",
+        "why": "Omron Japan marks E5CN-R2TU AC100-240 and E5CN-R2T AC100-240 as discontinued products (生産終了品), replacements E5CC-RW2AUM-000 and E5CC-RX2ASM-000. Neither page gives a date, and neither names the European -500 codes in the table, so legacy status for those codes is inferred from the same basic type. No Omron Europe notice for the basic E5CN was found.",
+        "source": "https://faq.fa.omron.co.jp/tech/s/article/faq000082754 ; https://faq.fa.omron.co.jp/tech/s/article/faq000080985"
+      },
+      {
+        "field": "discontinuation date",
+        "text": "(left out)",
+        "why": "Search result text for Omron pages gives the end of March 2017 for E5□N, but the documents could not be opened (403), so the date is unverified.",
+        "source": "https://www.fa.omron.co.jp/data_pdf/closed/e5cn_e5cn-u_2.pdf (not opened)"
+      },
+      {
+        "field": "replacement series",
+        "text": "E5CC / E5CC-U",
+        "why": "Generalized from two model-level replacements. Omron lists differences: shorter body, PV color red to white, some input type numbers changed; on E5CN-R2T also M3.5 to M3 terminal screws, changed terminal layout and no 0–50 mV input.",
+        "source": "https://faq.fa.omron.co.jp/tech/s/article/faq000082754 ; https://faq.fa.omron.co.jp/tech/s/article/faq000080985"
+      },
+      {
+        "field": "related type E5CN-H (no rows)",
+        "text": "Final orders end of March 2027, final shipments end of June 2027",
+        "why": "Advanced type under the same prefix, being discontinued. Replacement: E5CD-H series. Notice is marked European only.",
+        "source": "Omron notice 20250514_DOP_00001, 1 September 2025, p.1"
+      },
+      {
+        "field": "related type E5CN-HT (no rows)",
+        "text": "Final orders end of March 2025, final shipments end of June 2025",
+        "why": "Programmable type under the same prefix, discontinued. Replacement: E5CC-T series; E5CN-HTV2M-500 and E5CN-HTV2MD-500 have no recommended replacement.",
+        "source": "Omron notice 20240109_DOP_00004, 2024, p.1-2"
+      },
+      {
+        "field": "model_prefixes",
+        "text": "E5CN-",
+        "why": "The prefix also matches E5CN-H and E5CN-HT products, which are separate types with no rows here. Check linked products.",
+        "source": "H04E p.2; notices 20250514_DOP_00001 and 20240109_DOP_00004"
+      },
+      {
+        "field": "accessories E53-CN…N2 option units",
+        "text": "Listed as accessories",
+        "why": "Nine of the 12 units (all except E53-CNPBN2, E53-CNP03N2 and E53-CNPHN2) are in the E5CN-H notice: final orders end of March 2028, final shipments end of June 2028. The three P units are not found in it.",
+        "source": "Omron notice 20250514_DOP_00001 p.1, 10-11; H04E p.3"
+      },
+      {
+        "field": "accessories Y92S-29",
+        "text": "Listed as accessory",
+        "why": "The H7CX review entry records it as discontinued and replaced by Y92S-P6 (notice 2023087C(2)). Not re-opened for this series.",
+        "source": "h7cx-series.json _report.review"
+      },
+      {
+        "field": "option unit compatibility",
+        "text": "Applies to all terminal block rows",
+        "why": "N2 option units fit only controllers produced after January 2008 (box marked N6).",
+        "source": "H04E p.2, 3"
+      },
+      {
+        "field": "acc",
+        "text": "TC ±0.3% or ±1 °C (E5CN), ±1% or ±2 °C (E5CN-U)",
+        "why": "Exceptions by thermocouple type and range (K, T, N, U, L, B, R, S, W, PL II) are in footnote 1 and not shown in the table.",
+        "source": "H04E p.9"
+      },
+      {
+        "field": "va",
+        "text": "7.5 VA; 5 VA/3 W; 6 VA; 3 VA/2 W; 4 VA/2 W",
+        "why": "Maximum values. The datasheet also gives 3.0 VA for E5CN-R2T at 100 VAC and 2.7 VA for E5CN-R2TD at 24 VAC.",
+        "source": "H04E p.6"
+      },
+      {
+        "field": "rating current output on E5CN-U",
+        "text": "4–20/0–20 mA DC, 600 Ω max.",
+        "why": "The ratings table labels the current output row E5CN only; the E5CN-U wiring diagram gives the same values.",
+        "source": "H04E p.6 vs p.11"
+      },
+      {
+        "field": "depth",
+        "text": "78 / 70.5 mm",
+        "why": "Case depth behind the panel, read from the dimension drawings as text. The front adds 6 mm; the socket pins on E5CN-U add 14.2 mm.",
+        "source": "H04E p.3, 12"
+      },
+      {
+        "field": "case color",
+        "text": "Black",
+        "why": "The model legend also has W (silver, contact Omron), with no ordering codes, so there are no rows for it.",
+        "source": "H04E p.2"
+      },
+      {
+        "field": "E5CN-U standards",
+        "text": "UL 61010-1",
+        "why": "E5CN-U is UL listed only when used with the P2CF-11 socket.",
+        "source": "H04E p.9 note 7"
+      },
+      {
+        "field": "applications",
+        "text": "(empty)",
+        "why": "The datasheet has no application list.",
+        "source": "H04E"
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "Omron Japan discontinuation notice E5CN / E5CN-U",
+        "url": "https://www.fa.omron.co.jp/data_pdf/closed/e5cn_e5cn-u_2.pdf",
+        "why": "Site answers 403 to automated requests; should give the final order date and replacements for the basic type."
+      },
+      {
+        "file": "Operation for E5@N/E5@N-H/E5@N-HT",
+        "url": "https://www.ia.omron.com/data_pdf/cat/e5_n_e5_n-h_e5_n-ht_operation_tg_e_4_4_csm1375.pdf?id=1946",
+        "why": "Not opened: the site answered 403 on another catalog PDF. Search text says E5@N was discontinued at the end of March 2017."
+      }
+    ],
+    "notes": "E5CN basic type is legacy according to Omron Japan. The CX-One catalog PDF on www.ia.omron.com answered 403 and was not read."
+  }
+}

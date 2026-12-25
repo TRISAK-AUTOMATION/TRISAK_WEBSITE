@@ -1,0 +1,744 @@
+{
+  "name": "K3GN Series",
+  "slug": "k3gn-series",
+  "tagline": "1/32 DIN digital panel meter for DC signals, rotary pulses and PLC data.",
+  "tagline_th": "ดิจิทัลพาเนลมิเตอร์ขนาด 1/32 DIN สำหรับสัญญาณ DC พัลส์การหมุน และข้อมูลจาก PLC",
+  "description": "The K3GN is Omron's 48 × 24 mm digital panel meter for small equipment and control panels. One unit works as a process meter for DC voltage or current, as a tachometer for pulse input up to 5 kHz, or as a display for data sent from a PC or PLC over RS-485.\n\nThe five-digit display can be set to red or green, or to change color with the comparative output status. Scaling, teaching and average processing are set with the front keys.\n\nModels differ by NPN or PNP pulse input, relay or transistor judgement outputs, and an optional RS-485 or linear output. All models run on 24 VDC, and the front panel is equivalent to IP66.",
+  "description_th": "K3GN คือดิจิทัลพาเนลมิเตอร์ขนาด 48 × 24 mm ของ Omron สำหรับเครื่องจักรและตู้ควบคุมขนาดเล็ก เครื่องเดียวใช้เป็นโพรเซสมิเตอร์สำหรับแรงดันหรือกระแส DC เป็นเครื่องวัดรอบที่รับพัลส์ได้ถึง 5 kHz หรือเป็นจอแสดงข้อมูลที่ส่งมาจาก PC หรือ PLC ผ่าน RS-485\n\nจอแสดงผล 5 หลักตั้งเป็นสีแดงหรือเขียว หรือให้เปลี่ยนสีตามสถานะเอาต์พุตเปรียบเทียบได้ ตั้งค่า Scaling, Teaching และการเฉลี่ยค่าได้จากปุ่มด้านหน้า\n\nแต่ละรุ่นต่างกันที่อินพุตพัลส์แบบ NPN หรือ PNP เอาต์พุตตัดสินแบบรีเลย์หรือทรานซิสเตอร์ และตัวเลือก RS-485 หรือเอาต์พุตเชิงเส้น ทุกรุ่นใช้ไฟ 24 VDC และด้านหน้ากันน้ำเทียบเท่า IP66",
+  "key_specs": [
+    {
+      "value": "48 × 24 mm",
+      "label_en": "Front size",
+      "label_th": "ขนาดหน้าปัด",
+      "note_en": "1/32 DIN",
+      "note_th": "1/32 DIN"
+    },
+    {
+      "value": "±0.1% FS",
+      "label_en": "Accuracy",
+      "label_th": "ความแม่นยำ",
+      "note_en": "±1 digit max., at 23 °C",
+      "note_th": "±1 หลัก สูงสุด ที่ 23 °C"
+    },
+    {
+      "value": "5 kHz",
+      "label_en": "Pulse input",
+      "label_th": "อินพุตพัลส์",
+      "note_en": "Maximum, open collector",
+      "note_th": "สูงสุด แบบ open collector"
+    },
+    {
+      "value": "IP66",
+      "label_en": "Front protection",
+      "label_th": "การป้องกันด้านหน้า",
+      "note_en": "Equivalent, NEMA 4X indoor use",
+      "note_th": "เทียบเท่า, NEMA 4X ใช้ในอาคาร"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "category-2",
+      "title_en": "Three meter functions",
+      "title_th": "ใช้งานได้ 3 แบบ",
+      "body_en": "Works as process meter, tachometer or PC/PLC data display",
+      "body_th": "ใช้เป็นโพรเซสมิเตอร์ เครื่องวัดรอบ หรือจอแสดงข้อมูล PC/PLC",
+      "note_en": "PC/PLC data display needs an RS-485 model",
+      "note_th": "การแสดงข้อมูล PC/PLC ต้องใช้รุ่นที่มี RS-485",
+      "image": ""
+    },
+    {
+      "icon": "dimensions",
+      "title_en": "Compact front",
+      "title_th": "หน้าปัดขนาดเล็ก",
+      "body_en": "Takes only 48 × 24 mm of panel space",
+      "body_th": "ใช้พื้นที่หน้าตู้เพียง 48 × 24 mm",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "palette",
+      "title_en": "Color-change display",
+      "title_th": "จอเปลี่ยนสีได้",
+      "body_en": "Switches between green and red with the output status",
+      "body_th": "สลับสีเขียวและแดงตามสถานะเอาต์พุต",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "math-function",
+      "title_en": "Scaling and teaching",
+      "title_th": "Scaling และ Teaching",
+      "body_en": "Converts inputs to display units using actual measured values",
+      "body_th": "แปลงอินพุตเป็นหน่วยที่ต้องการโดยใช้ค่าที่วัดจริง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "adjustments-horizontal",
+      "title_en": "Selectable outputs",
+      "title_th": "เลือกเอาต์พุตได้",
+      "body_en": "Relay or transistor outputs, with RS-485 or linear output",
+      "body_th": "เอาต์พุตรีเลย์หรือทรานซิสเตอร์ พร้อม RS-485 หรือเอาต์พุตเชิงเส้น",
+      "note_en": "Depending on model",
+      "note_th": "ขึ้นอยู่กับรุ่น",
+      "image": ""
+    },
+    {
+      "icon": "alert-triangle",
+      "title_en": "Normally energized relays",
+      "title_th": "รีเลย์แบบ Normally energized",
+      "body_en": "Reverses relay operation for failsafe system design",
+      "body_th": "กลับการทำงานของรีเลย์เพื่อออกแบบระบบ Failsafe",
+      "note_en": "Models ending in -400",
+      "note_th": "รุ่นที่ลงท้ายด้วย -400",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "Water-resistant front",
+      "title_th": "ด้านหน้ากันน้ำ",
+      "body_en": "NEMA 4X front panel, equivalent to IP66",
+      "body_th": "หน้าปัดตามมาตรฐาน NEMA 4X เทียบเท่า IP66",
+      "note_en": "Indoor use, not when gang-mounted",
+      "note_th": "ใช้ในอาคาร ไม่รวมการติดตั้งแบบเรียงชิดกัน",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Input and display",
+      "title_th": "อินพุตและการแสดงผล",
+      "rows": [
+        {
+          "label_en": "Analog input",
+          "label_th": "อินพุตอนาล็อก",
+          "value": "4–20 mA, 1–5 V, ±5 V, ±10 V"
+        },
+        {
+          "label_en": "Pulse input",
+          "label_th": "อินพุตพัลส์",
+          "value": "No-voltage contact 30 Hz max.; open collector 5 kHz max."
+        },
+        {
+          "label_en": "Display",
+          "label_th": "จอแสดงผล",
+          "value": "5 digits, red/green, 7.0 mm character height"
+        },
+        {
+          "label_en": "Sampling period",
+          "label_th": "คาบการสุ่มวัด",
+          "value": "250 ms"
+        }
+      ]
+    },
+    {
+      "title_en": "Outputs and mounting",
+      "title_th": "เอาต์พุตและการติดตั้ง",
+      "rows": [
+        {
+          "label_en": "Judgement output",
+          "label_th": "เอาต์พุตตัดสิน",
+          "value": "2 relay contacts or 3 transistors (NPN or PNP)"
+        },
+        {
+          "label_en": "Data output",
+          "label_th": "เอาต์พุตส่งข้อมูล",
+          "value": "None, RS-485, DC current or DC voltage"
+        },
+        {
+          "label_en": "Supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง",
+          "value": "24 VDC"
+        },
+        {
+          "label_en": "Size",
+          "label_th": "ขนาด",
+          "value": "48 × 24 mm, 80 mm deep behind the panel"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Motor speed and load current\nLiquid level monitoring\nTank pressure monitoring\nDust exhaust monitoring\nPLC data display",
+  "applications_th": "ความเร็วรอบและกระแสโหลดของมอเตอร์\nตรวจสอบระดับของเหลว\nตรวจสอบแรงดันในถัง\nตรวจสอบปริมาณฝุ่นจากเครื่องดูดฝุ่น\nแสดงข้อมูลจาก PLC",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Motor speed and load current",
+      "title_th": "ความเร็วรอบและกระแสโหลดของมอเตอร์"
+    },
+    {
+      "image": "",
+      "title_en": "Liquid level monitoring",
+      "title_th": "ตรวจสอบระดับของเหลว"
+    },
+    {
+      "image": "",
+      "title_en": "Tank pressure monitoring",
+      "title_th": "ตรวจสอบแรงดันในถัง"
+    },
+    {
+      "image": "",
+      "title_en": "Dust exhaust monitoring",
+      "title_th": "ตรวจสอบปริมาณฝุ่นจากเครื่องดูดฝุ่น"
+    },
+    {
+      "image": "",
+      "title_en": "PLC data display",
+      "title_th": "แสดงข้อมูลจาก PLC"
+    }
+  ],
+  "catalog_url": "https://www.ia.omron.com/data_pdf/cat/k3gn_ds_e_7_2_csm253.pdf?id=576",
+  "model_prefixes": "K3GN-",
+  "sources": [
+    {
+      "label": "K3GN datasheet (CSM_K3GN_DS_E_7_2)",
+      "url": "https://www.ia.omron.com/data_pdf/cat/k3gn_ds_e_7_2_csm253.pdf?id=576"
+    },
+    {
+      "label": "K3GN datasheet (CSM_K3GN_DS_E_3_1)",
+      "url": "https://assets.omron.com/m/3190d82762b53a64/original/K3GN-Datasheet.pdf"
+    },
+    {
+      "label": "K3GN datasheet (N101-E1-03)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/n101_k3gn_1_32_din_digital_panel_meter_datasheet_en.pdf"
+    },
+    {
+      "label": "K3GN user's manual (N102-E1-05)",
+      "url": "https://files.omron.eu/downloads/latest/manual/en/n102_k3gn_users_manual_en.pdf"
+    },
+    {
+      "label": "K3GN product page (Omron Europe)",
+      "url": "https://industrial.omron.eu/en/products/k3gn"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Analog input",
+        "label_th": "อินพุตอนาล็อก",
+        "value": "4–20 mA (60 Ω); 1–5 V, ±5 V, ±10 V (1 MΩ min.)"
+      },
+      {
+        "label_en": "Pulse input signal",
+        "label_th": "สัญญาณอินพุตพัลส์",
+        "value": "No-voltage contact: 30 Hz max. (pulse width 16 ms min.); open collector: 5 kHz max. (pulse width 90 µs min.)"
+      },
+      {
+        "label_en": "Accuracy",
+        "label_th": "ความแม่นยำ",
+        "value": "±0.1% FS ±1 digit max. (4–20 mA, 1–5 V: at 23 ±3 °C; ±5 V, ±10 V, pulse: at 23 ±5 °C)"
+      },
+      {
+        "label_en": "Sampling period",
+        "label_th": "คาบการสุ่มวัด",
+        "value": "250 ms"
+      },
+      {
+        "label_en": "Comparative output response",
+        "label_th": "เวลาตอบสนองเอาต์พุตเปรียบเทียบ",
+        "value": "750 ms max. (transistor output)"
+      },
+      {
+        "label_en": "Display",
+        "label_th": "จอแสดงผล",
+        "value": "Negative LCD (backlit), 7-segment, 7.0 mm character height, green/red"
+      },
+      {
+        "label_en": "Display range",
+        "label_th": "ช่วงแสดงผล",
+        "value": "-19,999 to 99,999"
+      },
+      {
+        "label_en": "Control input",
+        "label_th": "อินพุตควบคุม",
+        "value": "Hold or forced zero (selectable), analog input only, 80 ms min."
+      },
+      {
+        "label_en": "Relay output (relay models)",
+        "label_th": "เอาต์พุตรีเลย์ (รุ่นรีเลย์)",
+        "value": "30 VDC, 1 A resistive load; electrical life 100,000 operations min."
+      },
+      {
+        "label_en": "Transistor output (transistor models)",
+        "label_th": "เอาต์พุตทรานซิสเตอร์ (รุ่นทรานซิสเตอร์)",
+        "value": "24 VDC, 50 mA max.; leakage current 100 µA max."
+      },
+      {
+        "label_en": "Linear output (L1, L2 models)",
+        "label_th": "เอาต์พุตเชิงเส้น (รุ่น L1, L2)",
+        "value": "Current: 500 Ω max.; voltage: 5 kΩ min.; resolution approx. 10,000; ±0.5% FS; response 750 ms max."
+      },
+      {
+        "label_en": "Communications (FLK models)",
+        "label_th": "การสื่อสาร (รุ่น FLK)",
+        "value": "RS-485 (2-wire, half-duplex), CompoWay/F, 1,200 / 2,400 / 4,800 / 9,600 / 19,200 bps"
+      },
+      {
+        "label_en": "Supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "value": "24 VDC, 85–110% of rated voltage"
+      },
+      {
+        "label_en": "Power consumption",
+        "label_th": "กำลังไฟฟ้า",
+        "value": "2.5 W max."
+      },
+      {
+        "label_en": "Front panel size",
+        "label_th": "ขนาดหน้าปัด",
+        "value": "48 × 24 mm (1/32 DIN)"
+      },
+      {
+        "label_en": "Depth behind panel",
+        "label_th": "ความลึกหลังแผง",
+        "value": "80 mm"
+      },
+      {
+        "label_en": "Panel cutout",
+        "label_th": "ช่องเจาะแผง",
+        "value": "45 (+0.6/0) × 22.2 (+0.3/0) mm, panel thickness 1–5 mm"
+      },
+      {
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "value": "Approx. 100 g (Main Unit only)"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "Front: NEMA 4X indoor use (equivalent to IP66); rear case: IP20; terminals: IP00 + finger protection"
+      },
+      {
+        "label_en": "Ambient operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "-10 to 55 °C, no icing or condensation"
+      },
+      {
+        "label_en": "Ambient operating humidity",
+        "label_th": "ความชื้นใช้งาน",
+        "value": "25–85%"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "20 MΩ min. (at 500 VDC)"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันฉนวน",
+        "value": "1,000 VAC for 1 min between external terminal and case"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ความทนการสั่นสะเทือน",
+        "value": "10–55 Hz, 0.35 mm half amplitude, 10 min each in X, Y and Z directions"
+      },
+      {
+        "label_en": "Memory protection",
+        "label_th": "การเก็บข้อมูล",
+        "value": "EEPROM, 100,000 rewrites"
+      },
+      {
+        "label_en": "Applicable standards",
+        "label_th": "มาตรฐาน",
+        "value": "UL508, CSA C22.2 No. 61010-1, EN 61326-1"
+      },
+      {
+        "label_en": "Supplied accessories",
+        "label_th": "อุปกรณ์ที่ให้มา",
+        "value": "Rubber packing, fixture, operation manual"
+      }
+    ],
+    "columns": [
+      {
+        "key": "pulse",
+        "label_en": "Pulse input type",
+        "label_th": "ชนิดอินพุตพัลส์",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "judgement",
+        "label_en": "Judgement output",
+        "label_th": "เอาต์พุตตัดสิน",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "relay",
+        "label_en": "Relay operation",
+        "label_th": "การทำงานของรีเลย์",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "data",
+        "label_en": "Data output",
+        "label_th": "เอาต์พุตส่งข้อมูล",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "pass",
+        "label_en": "PASS output",
+        "label_th": "เอาต์พุต PASS",
+        "unit": "",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "shock",
+        "label_en": "Shock resistance",
+        "label_th": "ความทนแรงกระแทก",
+        "unit": "m/s²",
+        "tab": "",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "K3GN-NDC",
+        "base_model": "K3GN-NDC",
+        "specs": {
+          "pulse": "NPN",
+          "judgement": "2 relay contacts (SPST-NO)",
+          "relay": "Standard",
+          "data": "None",
+          "pass": "No",
+          "shock": "100"
+        }
+      },
+      {
+        "model_code": "K3GN-NDC-FLK",
+        "base_model": "K3GN-NDC",
+        "specs": {
+          "pulse": "NPN",
+          "judgement": "2 relay contacts (SPST-NO)",
+          "relay": "Standard",
+          "data": "RS-485",
+          "pass": "No",
+          "shock": "100"
+        }
+      },
+      {
+        "model_code": "K3GN-NDC-L1",
+        "base_model": "K3GN-NDC",
+        "specs": {
+          "pulse": "NPN",
+          "judgement": "2 relay contacts (SPST-NO)",
+          "relay": "Standard",
+          "data": "DC current: 0–20, 4–20 mA",
+          "pass": "No",
+          "shock": "100"
+        }
+      },
+      {
+        "model_code": "K3GN-NDC-L2",
+        "base_model": "K3GN-NDC",
+        "specs": {
+          "pulse": "NPN",
+          "judgement": "2 relay contacts (SPST-NO)",
+          "relay": "Standard",
+          "data": "DC voltage: 0–5, 1–5, 0–10 V",
+          "pass": "No",
+          "shock": "100"
+        }
+      },
+      {
+        "model_code": "K3GN-NDC-400",
+        "base_model": "K3GN-NDC",
+        "specs": {
+          "pulse": "NPN",
+          "judgement": "2 relay contacts (SPST-NO)",
+          "relay": "Normally energized",
+          "data": "None",
+          "pass": "No",
+          "shock": "100"
+        }
+      },
+      {
+        "model_code": "K3GN-NDC-FLK-400",
+        "base_model": "K3GN-NDC",
+        "specs": {
+          "pulse": "NPN",
+          "judgement": "2 relay contacts (SPST-NO)",
+          "relay": "Normally energized",
+          "data": "RS-485",
+          "pass": "No",
+          "shock": "100"
+        }
+      },
+      {
+        "model_code": "K3GN-NDC-L1-400",
+        "base_model": "K3GN-NDC",
+        "specs": {
+          "pulse": "NPN",
+          "judgement": "2 relay contacts (SPST-NO)",
+          "relay": "Normally energized",
+          "data": "DC current: 0–20, 4–20 mA",
+          "pass": "No",
+          "shock": "100"
+        }
+      },
+      {
+        "model_code": "K3GN-NDC-L2-400",
+        "base_model": "K3GN-NDC",
+        "specs": {
+          "pulse": "NPN",
+          "judgement": "2 relay contacts (SPST-NO)",
+          "relay": "Normally energized",
+          "data": "DC voltage: 0–5, 1–5, 0–10 V",
+          "pass": "No",
+          "shock": "100"
+        }
+      },
+      {
+        "model_code": "K3GN-NDT1",
+        "base_model": "K3GN-NDT1",
+        "specs": {
+          "pulse": "NPN",
+          "judgement": "3 transistors (NPN open collector)",
+          "relay": "–",
+          "data": "None",
+          "pass": "Yes",
+          "shock": "150"
+        }
+      },
+      {
+        "model_code": "K3GN-NDT1-FLK",
+        "base_model": "K3GN-NDT1",
+        "specs": {
+          "pulse": "NPN",
+          "judgement": "3 transistors (NPN open collector)",
+          "relay": "–",
+          "data": "RS-485",
+          "pass": "Yes",
+          "shock": "150"
+        }
+      },
+      {
+        "model_code": "K3GN-NDT1-L1",
+        "base_model": "K3GN-NDT1",
+        "specs": {
+          "pulse": "NPN",
+          "judgement": "3 transistors (NPN open collector)",
+          "relay": "–",
+          "data": "DC current: 0–20, 4–20 mA",
+          "pass": "Yes",
+          "shock": "150"
+        }
+      },
+      {
+        "model_code": "K3GN-NDT1-L2",
+        "base_model": "K3GN-NDT1",
+        "specs": {
+          "pulse": "NPN",
+          "judgement": "3 transistors (NPN open collector)",
+          "relay": "–",
+          "data": "DC voltage: 0–5, 1–5, 0–10 V",
+          "pass": "Yes",
+          "shock": "150"
+        }
+      },
+      {
+        "model_code": "K3GN-PDC",
+        "base_model": "K3GN-PDC",
+        "specs": {
+          "pulse": "PNP",
+          "judgement": "2 relay contacts (SPST-NO)",
+          "relay": "Standard",
+          "data": "None",
+          "pass": "No",
+          "shock": "100"
+        }
+      },
+      {
+        "model_code": "K3GN-PDC-FLK",
+        "base_model": "K3GN-PDC",
+        "specs": {
+          "pulse": "PNP",
+          "judgement": "2 relay contacts (SPST-NO)",
+          "relay": "Standard",
+          "data": "RS-485",
+          "pass": "No",
+          "shock": "100"
+        }
+      },
+      {
+        "model_code": "K3GN-PDT2",
+        "base_model": "K3GN-PDT2",
+        "specs": {
+          "pulse": "PNP",
+          "judgement": "3 transistors (PNP open collector)",
+          "relay": "–",
+          "data": "None",
+          "pass": "Yes",
+          "shock": "150"
+        }
+      },
+      {
+        "model_code": "K3GN-PDT2-FLK",
+        "base_model": "K3GN-PDT2",
+        "specs": {
+          "pulse": "PNP",
+          "judgement": "3 transistors (PNP open collector)",
+          "relay": "–",
+          "data": "RS-485",
+          "pass": "Yes",
+          "shock": "150"
+        }
+      }
+    ],
+    "accessories": []
+  },
+  "_report": {
+    "status": "success",
+    "comparison_sources": [
+      {
+        "label": "K3GN datasheet (CSM_K3GN_DS_E_7_2)",
+        "url": "https://www.ia.omron.com/data_pdf/cat/k3gn_ds_e_7_2_csm253.pdf?id=576"
+      },
+      {
+        "label": "K3GN datasheet (CSM_K3GN_DS_E_3_1)",
+        "url": "https://assets.omron.com/m/3190d82762b53a64/original/K3GN-Datasheet.pdf"
+      },
+      {
+        "label": "K3GN datasheet (N101-E1-03)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/n101_k3gn_1_32_din_digital_panel_meter_datasheet_en.pdf"
+      },
+      {
+        "label": "K3GN user's manual (N102-E1-05)",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/n102_k3gn_users_manual_en.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / highlights / key_specs / spec_groups",
+        "text": "Whole text",
+        "why": "Summarized from CSM_K3GN_DS_E_7_2 p.1-5, 15-16. The three functions (process meter, tachometer, PC/PLC data display) come from N101-E1-03 p.1 (K-7)."
+      },
+      {
+        "field": "applications_en / application_items",
+        "text": "Motor speed and load current; Liquid level monitoring; Tank pressure monitoring; Dust exhaust monitoring; PLC data display",
+        "why": "Shortened from the application examples in N101-E1-03 (K-17, K-18) and N102-E1-05 chapter 3."
+      },
+      {
+        "field": "comparison relay",
+        "text": "Standard",
+        "why": "The datasheet names only the -400 models (Normally energized). \"Standard\" is our word for the other relay models."
+      },
+      {
+        "field": "comparison pass",
+        "text": "Yes on transistor models, No on relay models",
+        "why": "From the terminal arrangement and the PASS output note (transistor output models only), CSM_K3GN_DS_E_7_2 p.6, p.10."
+      },
+      {
+        "field": "comparison model codes",
+        "text": "16 models, codes without \"24 VDC\"",
+        "why": "The full order code ends with the supply voltage, for example K3GN-NDC 24 VDC. 24 VDC is the only supply voltage, so it is in the common specs."
+      }
+    ],
+    "review": [
+      {
+        "field": "depth",
+        "text": "80 mm behind the panel",
+        "why": "Total depth is 82 mm (2 mm front) in DS_E_7_2 and 83 mm (3 mm front) in DS_E_3_1, N101 and N102. The depth behind the panel is 80 mm in all of them, so only that value is shown.",
+        "source": "CSM_K3GN_DS_E_7_2 p.1, p.16 vs CSM_K3GN_DS_E_3_1 p.1 and N101-E1-03 p.1 (K-7)"
+      },
+      {
+        "field": "comparison models",
+        "text": "16 models",
+        "why": "DS_E_7_2, DS_E_3_1 and N102-E1-05 list 16 models. N101-E1-03 lists 8 (no L1, L2 or -400 models). The Omron Europe page lists 4: K3GN-NDC, K3GN-NDC-FLK, K3GN-PDC, K3GN-PDT2. Check availability before quoting the others.",
+        "source": "CSM_K3GN_DS_E_7_2 p.2 vs N101-E1-03 p.2 (K-8); industrial.omron.eu/en/products/k3gn"
+      },
+      {
+        "field": "scope K3GN-NL",
+        "text": "Not included",
+        "why": "The setting pages mention K3GN-NL@ (microvoltage input, ±199.9 mV / ±19.99 mV), but no K3GN-NL model is in the model number legend or the list of models.",
+        "source": "CSM_K3GN_DS_E_7_2 p.9, p.13 vs p.1-2"
+      },
+      {
+        "field": "analog input",
+        "text": "4–20 mA, 1–5 V, ±5 V, ±10 V",
+        "why": "N101 and N102 also list 0-20 mA and 0-5 V as input ranges. DS_E_7_2 lists only 4-20 mA and 1-5 V, although its range chart starts at 0.00 mA and 0.000 V.",
+        "source": "CSM_K3GN_DS_E_7_2 p.3 vs N101-E1-03 p.4 (K-10), N102-E1-05 p.140"
+      },
+      {
+        "field": "accuracy",
+        "text": "4–20 mA, 1–5 V: at 23 ±3 °C; ±5 V, ±10 V, pulse: at 23 ±5 °C",
+        "why": "The cell borders in the DS_E_7_2 table could not be seen in the extracted text. The temperature per range is taken from N101 and N102, which state it row by row.",
+        "source": "CSM_K3GN_DS_E_7_2 p.3; N101-E1-03 p.4 (K-10), N102-E1-05 p.140"
+      },
+      {
+        "field": "pulse input, lower limit",
+        "text": "Only the maximum frequency is shown",
+        "why": "The lower limit of the 5 kHz range differs: 0.05 Hz (DS_E_7_2 p.3 chart), 0 Hz (DS_E_7_2 p.9, N101 K-10), 0.1 Hz (N102 p.140).",
+        "source": "CSM_K3GN_DS_E_7_2 p.3, p.9; N101-E1-03 p.4 (K-10); N102-E1-05 p.140"
+      },
+      {
+        "field": "applicable standards",
+        "text": "UL508, CSA C22.2 No. 61010-1, EN 61326-1",
+        "why": "DS_E_3_1 lists CSA C22.2 No. 142. N101 lists UL508, CSA22.2 and EN61010-1. The newest datasheet is used.",
+        "source": "CSM_K3GN_DS_E_7_2 p.3 vs CSM_K3GN_DS_E_3_1 p.3, N101-E1-03 p.2 (K-8)"
+      },
+      {
+        "field": "vibration resistance",
+        "text": "10–55 Hz, 0.35 mm half amplitude",
+        "why": "DS_E_3_1 gives 50 m/s² instead of an amplitude. N101 gives 9.8 m/s² (malfunction) and 19.6 m/s² (destruction).",
+        "source": "CSM_K3GN_DS_E_7_2 p.3 vs CSM_K3GN_DS_E_3_1 p.3, N101-E1-03 p.2 (K-8)"
+      },
+      {
+        "field": "shock resistance",
+        "text": "100 (relay), 150 (transistor) m/s²",
+        "why": "N101 and N102 give malfunction values of 98 m/s² (relay) and 196 m/s² (transistor).",
+        "source": "CSM_K3GN_DS_E_7_2 p.3 vs N101-E1-03 p.2 (K-8), N102-E1-05 p.138"
+      },
+      {
+        "field": "degree of protection, terminals",
+        "text": "IP00 + finger protection",
+        "why": "N101 and N102 give IP20 for the terminals.",
+        "source": "CSM_K3GN_DS_E_7_2 p.3 vs N101-E1-03 p.3 (K-9), N102-E1-05 p.141"
+      },
+      {
+        "field": "linear output accuracy",
+        "text": "±0.5% FS",
+        "why": "For voltage output at 1 V or less the error is ±0.15 V, with no output at 0 V or less. DS_E_7_2 prints the voltage value as \"±0.5 full scale\" without the % sign; N102 prints ±0.5% of F.S.",
+        "source": "CSM_K3GN_DS_E_7_2 p.4; N102-E1-05 p.139"
+      },
+      {
+        "field": "communications protocol",
+        "text": "CompoWay/F",
+        "why": "The protocol name is only in the manual, not in the datasheets.",
+        "source": "N102-E1-05 chapter 7, p.98"
+      },
+      {
+        "field": "accessories",
+        "text": "None listed",
+        "why": "No separately sold accessory with a model number is in the four documents. Rubber packing, fixture and manual are supplied with the unit.",
+        "source": "CSM_K3GN_DS_E_7_2 p.2"
+      }
+    ],
+    "needs_manual_download": []
+  }
+}

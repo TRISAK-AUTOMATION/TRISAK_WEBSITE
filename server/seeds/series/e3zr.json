@@ -3,8 +3,8 @@
   "slug": "e3zr",
   "tagline": "Photoelectric sensors that withstand cutting oil to reduce failures caused by ingress of cutting oil.",
   "tagline_th": "เซนเซอร์โฟโตอิเล็กทริกที่ทนน้ำมันตัดกลึง ลดความเสียหายจากน้ำมันตัดกลึงซึมเข้าตัวเซนเซอร์",
-  "description": "The E3ZR-C oil-resistant photoelectric sensors use fluororesin cables that strongly resist cutting oil and sealing methods that prevent gaps at joints, blocking the ingress of cutting oil. Degree of protection is IP67 (IEC 60529) and IP67G (JIS C 0920 Annex 1). Through-beam, retro-reflective with MSR function and diffuse-reflective models are available, with NPN or PNP output, pre-wired (2 m) or M12 Smartclick pre-wired connector (0.3 m).",
-  "description_th": "เซนเซอร์โฟโตอิเล็กทริกทนน้ำมัน E3ZR-C ใช้สายเคเบิลฟลูออโรเรซินที่ทนน้ำมันตัดกลึงได้ดี และวิธีซีลที่ไม่เหลือช่องว่างตามรอยต่อ ป้องกันน้ำมันตัดกลึงซึมเข้า ระดับการป้องกัน IP67 (IEC 60529) และ IP67G (JIS C 0920 Annex 1) มีรุ่นแบบ Through-beam, Retro-reflective พร้อมฟังก์ชัน MSR และ Diffuse-reflective เอาต์พุต NPN หรือ PNP แบบสายต่อสำเร็จ (2 m) หรือคอนเนกเตอร์ M12 Smartclick พร้อมสาย (0.3 m)",
+  "description": "The E3ZR-C oil-resistant photoelectric sensors use fluororesin cables that strongly resist cutting oil and sealing methods that prevent gaps at joints, blocking the ingress of cutting oil. Degree of protection is IP67 (IEC 60529) and IP67G (JIS C 0920 Annex 1).\n\nThrough-beam, retro-reflective with MSR function and diffuse-reflective models are available, with NPN or PNP output, pre-wired (2 m) or M12 Smartclick pre-wired connector (0.3 m).",
+  "description_th": "เซนเซอร์โฟโตอิเล็กทริกทนน้ำมัน E3ZR-C ใช้สายเคเบิลฟลูออโรเรซินที่ทนน้ำมันตัดกลึงได้ดี และวิธีซีลที่ไม่เหลือช่องว่างตามรอยต่อ ป้องกันน้ำมันตัดกลึงซึมเข้า ระดับการป้องกัน IP67 (IEC 60529) และ IP67G (JIS C 0920 Annex 1)\n\nมีรุ่นแบบ Through-beam, Retro-reflective พร้อมฟังก์ชัน MSR และ Diffuse-reflective เอาต์พุต NPN หรือ PNP แบบสายต่อสำเร็จ (2 m) หรือคอนเนกเตอร์ M12 Smartclick พร้อมสาย (0.3 m)",
   "key_specs": [
     {
       "value": "30 m",
