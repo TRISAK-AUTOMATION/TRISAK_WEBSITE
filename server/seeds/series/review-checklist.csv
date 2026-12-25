@@ -2400,3 +2400,22 @@ Power supplies",From 'Application Examples' K013-E1-24 p.1; J226 has no list.,"K
 2026-12-25,K3GN Series,k3gn-series,อนุมาน,comparison model codes,"16 models, codes without ""24 VDC""","The full order code ends with the supply voltage, for example K3GN-NDC 24 VDC. 24 VDC is the only supply voltage, so it is in the common specs.",K3GN datasheet (CSM_K3GN_DS_E_7_2); K3GN datasheet (CSM_K3GN_DS_E_3_1); K3GN datasheet (N101-E1-03); K3GN user's manual (N102-E1-05),ยังไม่ตรวจ
 2026-12-25,K3GN Series,k3gn-series,ข้อมูลขาด,products.series_id,ผูกสินค้าได้ 0 รายการ,ไม่มีสินค้า K3GN ในฐานข้อมูล,-,ยังไม่ตรวจ
 2026-12-25,K3GN Series,k3gn-series,รูป,image_url,(ว่าง),ยังไม่มีรูป series,-,ยังไม่ตรวจ
+2026-12-25,K3NX Series,k3nx-series,อนุมาน,tagline,"Digital panel meter for DC voltage and current signals, with RS-232C, RS-422 or RS-485 communications.",สรุปจาก FAQ ทั้งข้อความ,"Omron FAQ00754, FAQ00760, FAQ00769 (ia.omron.com)",ยังไม่ตรวจ
+2026-12-25,K3NX Series,k3nx-series,อนุมาน,description,"The K3NX is an Omron digital panel meter that reads a DC voltage or current signal and scales it for display. With a shunt it can also show large DC currents, such as 1,000 A.
+
+It exchanges data with a host computer over RS-232C, RS-422 or RS-485, using CompoWay/F or a protocol based on Omron's Host Link. Up to 32 devices, including the host, can share one RS-422 or RS-485 line of up to 500 m.
+
+The K3NX is a discontinued series. Omron recommends the K3HB-X as a current process indicator for voltage and current signals.",สรุปจาก FAQ ทั้งข้อความ,"Omron FAQ00754, FAQ00760, FAQ00769 (ia.omron.com)",ยังไม่ตรวจ
+2026-12-25,K3NX Series,k3nx-series,อนุมาน,key_specs,RS-485 Serial interface; 32 devices Multi-drop; 500 m Cable length; 10 Ω Input resistance,เลือกและย่อจาก FAQ,"Omron FAQ00754, FAQ00760, FAQ00769 (ia.omron.com)",ยังไม่ตรวจ
+2026-12-25,K3NX Series,k3nx-series,อนุมาน,highlights,Serial communications; Multi-drop wiring; Two protocols; Broadcast commands; Display scaling; Low input resistance,ย่อจาก FAQ,"Omron FAQ00754, FAQ00760, FAQ00769 (ia.omron.com)",ยังไม่ตรวจ
+2026-12-25,K3NX Series,k3nx-series,อนุมาน,spec_groups,Communications; Input,สรุปจาก FAQ,"Omron FAQ00754, FAQ00760, FAQ00769 (ia.omron.com)",ยังไม่ตรวจ
+2026-12-25,K3NX Series,k3nx-series,อนุมาน,application_items,High DC current measurement with a shunt; 4–20 mA sensor display; Sending readings to a host computer,ย่อจากตัวอย่างใน FAQ,"Omron FAQ00754, FAQ00760, FAQ00769 (ia.omron.com)",ยังไม่ตรวจ
+2026-12-25,K3NX Series,k3nx-series,เลิกผลิต,is_legacy,true,Discontinued: seen only in search results for fa.omron.co.jp (order end 2006/03). The page itself returns 403. The date is not shown on the site.,https://www.fa.omron.co.jp/products/family/577/,ยังไม่ตรวจ
+2026-12-25,K3NX Series,k3nx-series,ไม่แน่ใจ,category,Communication Meter,"Set as requested. Omron calls the K3NX a process meter, and search results describe RS-232C/RS-422/RS-485 as optional output boards.",N084-E1-1B (search result only),ยังไม่ตรวจ
+2026-12-25,K3NX Series,k3nx-series,ไม่แน่ใจ,K3HB-X recommendation,Omron recommends the K3HB-X,K3HB-X is under Recommended Products on the FAQ pages. It is not stated there as a one-to-one replacement for each K3NX model.,"FAQ00760, FAQ00769",ยังไม่ตรวจ
+2026-12-25,K3NX Series,k3nx-series,ไม่แน่ใจ,RS-485 connection,1:1 or 1:N; 32 devices max. including host; 500 m total,"The RS-485 paragraph of the FAQ begins ""The RS-422 connection configuration is"". Taken as a typing mistake for RS-485.",FAQ00769,ยังไม่ตรวจ
+2026-12-25,K3NX Series,k3nx-series,ข้อมูลขาด,spec_groups,(ไม่มีค่า),ไม่มีช่วงอินพุต ความแม่นยำ จอแสดงผล ไฟเลี้ยง ขนาด และชนิดเอาต์พุต เพราะเปิด datasheet ไม่ได้,N084-E1-1B,ยังไม่ตรวจ
+2026-12-25,K3NX Series,k3nx-series,ข้อมูลขาด,catalog_url,(ว่าง),ไม่มีลิงก์ PDF ที่เปิดได้,-,ยังไม่ตรวจ
+2026-12-25,K3NX Series,k3nx-series,ข้อมูลขาด,products.series_id,ผูกสินค้าได้ 0 รายการ,ไม่มีสินค้า K3NX ในฐานข้อมูล,-,ยังไม่ตรวจ
+2026-12-25,K3NX Series,k3nx-series,ไฟล์ขาด,comparison,,"ยังไม่มีตารางเทียบรุ่น: No datasheet could be opened, so there are no confirmed per-model values.",https://edata.omron.com.au/eData/DPMs/N084-E1-1B.pdf ; https://edata.omron.com.au/eData/DPMs/N096-E1-1.pdf ; https://www.fa.omron.co.jp/products/family/577/,ยังไม่ตรวจ
+2026-12-25,K3NX Series,k3nx-series,รูป,image_url,(ว่าง),ยังไม่มีรูป series,-,ยังไม่ตรวจ
