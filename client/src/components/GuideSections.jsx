@@ -248,14 +248,15 @@ export function GuideComparison({ comparison }) {
 
 /**
  * Table box without a scrollbar of its own: the table is as long as its rows and
- * scrolls with the page. Its header sticks under the menu bar (CSS sticky); while
- * the box scrolls sideways (phones) sticky cannot follow the page, so the header
- * is moved by --head-y instead. A shadow shows on a side that can still scroll.
+ * scrolls with the page. Its header sticks under the menu bar (CSS sticky). Only a
+ * table wider than the box (is-sideways) becomes a sideways scroll box; sticky
+ * cannot follow the page in there, so the header is moved by --head-y instead.
+ * A shadow shows on a side that can still scroll.
  */
 function ScrollTable({ label, children, deps }) {
   const ref = useRef(null);
   const frame = useRef(null);
-  const [edge, setEdge] = useState({ left: false, right: false, col: 0 });
+  const [edge, setEdge] = useState({ sideways: false, left: false, right: false, col: 0 });
   useEffect(() => {
     const el = ref.current;
     const update = () => {
@@ -263,6 +264,7 @@ function ScrollTable({ label, children, deps }) {
       const sideways = el.scrollWidth > el.clientWidth + 1;
       // col: width of the sticky Model column, so the left shadow starts after it
       setEdge({
+        sideways,
         left: el.scrollLeft > 0,
         right: el.scrollLeft + el.clientWidth < el.scrollWidth - 1,
         col: el.querySelector("tbody th")?.offsetWidth || 0,
@@ -275,7 +277,6 @@ function ScrollTable({ label, children, deps }) {
         y = Math.max(0, Math.min(menu - box.top, box.height - headH));
       }
       frame.current?.style.setProperty("--head-y", `${y}px`);
-      frame.current?.classList.toggle("is-sideways", sideways);
     };
     update();
     el.addEventListener("scroll", update, { passive: true });
@@ -290,7 +291,7 @@ function ScrollTable({ label, children, deps }) {
   return (
     <div
       ref={frame}
-      className={`guide-compare__frame${edge.left ? " more-left" : ""}${edge.right ? " more-right" : ""}`}
+      className={`guide-compare__frame${edge.sideways ? " is-sideways" : ""}${edge.left ? " more-left" : ""}${edge.right ? " more-right" : ""}`}
       style={{ "--model-col": `${edge.col}px` }}
     >
       <div className="guide-compare__scroll" ref={ref} tabIndex={0} role="region" aria-label={label}>

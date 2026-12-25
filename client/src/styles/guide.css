@@ -1077,15 +1077,9 @@
 }
 
 /* overflow-x only when it has to scroll: a scroll box would stop the header sticking to the page */
-.guide-compare__scroll {
+.guide-compare__frame.is-sideways .guide-compare__scroll {
   overflow-x: auto;
   overflow-y: hidden;
-}
-
-@media (min-width: 1280px) {
-  .guide-compare__scroll {
-    overflow: visible;
-  }
 }
 
 .guide-compare__table {
@@ -1108,6 +1102,12 @@
 .guide-compare__table td {
   white-space: nowrap;
   color: #0b1b3f;
+}
+
+/* long descriptions wrap instead of making the table scroll sideways */
+.guide-compare__table--acc td:last-child {
+  min-width: 260px;
+  white-space: normal;
 }
 
 /* spec columns 100-140px, Model 140-160px; headers wrap (2 lines max: short_label ≤ 30 characters) */
@@ -1155,7 +1155,7 @@
   background: #eef2fb;
 }
 
-/* phones: the box scrolls sideways, so sticky cannot follow the page; ScrollTable moves the header instead */
+/* table wider than the box: it scrolls sideways, so sticky cannot follow the page; ScrollTable moves the header instead */
 .guide-compare__frame.is-sideways thead th {
   top: 0;
   transform: translateY(var(--head-y, 0));
