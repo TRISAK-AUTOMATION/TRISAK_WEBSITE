@@ -1,0 +1,1045 @@
+{
+  "name": "E5AC Series",
+  "slug": "e5ac-series",
+  "tagline": "96 × 96 mm (1/4 DIN) digital temperature controllers with four auxiliary outputs and screw terminals.",
+  "tagline_th": "เครื่องควบคุมอุณหภูมิดิจิทัลขนาด 96 × 96 mm (1/4 DIN) มีเอาต์พุตเสริม 4 จุด และขั้วต่อแบบสกรู",
+  "description": "The E5AC is Omron's 96 × 96 mm digital temperature controller in the E5_C family. It runs ON/OFF or 2-PID control with auto-tuning and self-tuning, and samples the input every 50 ms. One input accepts thermocouples, platinum resistance thermometers, infrared temperature sensors, current or voltage. The control output is a relay, a voltage pulse for driving an SSR, or a linear current; models with two relay control outputs and position-proportional models are also available. All listed models have four auxiliary relay outputs and screw terminals. Depending on the option code, they add heater burnout and SSR failure detection, RS-485 communications, up to six event inputs, a remote SP input and a transfer output. Supply is 100 to 240 VAC or 24 VAC/DC.",
+  "description_th": "E5AC คือเครื่องควบคุมอุณหภูมิดิจิทัลขนาด 96 × 96 mm ในตระกูล E5_C ของ Omron ควบคุมแบบ ON/OFF หรือ 2-PID พร้อม auto-tuning และ self-tuning อ่านค่าอินพุตทุก 50 ms อินพุตเดียวรับได้ทั้งเทอร์โมคัปเปิล Pt100/JPt100 เซนเซอร์อุณหภูมิอินฟราเรด กระแส และแรงดัน เอาต์พุตควบคุมเป็นรีเลย์ พัลส์แรงดันสำหรับขับ SSR หรือกระแสเชิงเส้น และมีรุ่นรีเลย์ควบคุม 2 เอาต์พุตกับรุ่น position-proportional ให้เลือก ทุกรุ่นในตารางมีเอาต์พุตเสริมแบบรีเลย์ 4 จุด และขั้วต่อแบบสกรู รหัสออปชันกำหนดฟังก์ชันเพิ่ม ได้แก่ การตรวจจับฮีตเตอร์ขาดและ SSR เสีย การสื่อสาร RS-485 อินพุตอีเวนต์สูงสุด 6 จุด อินพุต Remote SP และเอาต์พุตส่งต่อค่า ใช้ไฟเลี้ยง 100 ถึง 240 VAC หรือ 24 VAC/DC",
+  "key_specs": [
+    {
+      "value": "96 × 96 mm",
+      "label_en": "Front size",
+      "label_th": "ขนาดหน้า",
+      "note_en": "1/4 DIN",
+      "note_th": "1/4 DIN"
+    },
+    {
+      "value": "50 ms",
+      "label_en": "Sampling period",
+      "label_th": "รอบการอ่านค่า",
+      "note_en": "",
+      "note_th": ""
+    },
+    {
+      "value": "4",
+      "label_en": "Auxiliary outputs",
+      "label_th": "เอาต์พุตเสริม",
+      "note_en": "Relay, 2 A at 250 VAC",
+      "note_th": "รีเลย์ 2 A ที่ 250 VAC"
+    },
+    {
+      "value": "IP66",
+      "label_en": "Front protection",
+      "label_th": "การป้องกันหน้าเครื่อง",
+      "note_en": "Rear case IP20, terminals IP00",
+      "note_th": "ตัวเครื่องด้านหลัง IP20 ขั้วต่อ IP00"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "temperature",
+      "title_en": "Universal input",
+      "title_th": "อินพุตหลายชนิด",
+      "body_en": "Accepts thermocouple, Pt100, infrared sensor, current or voltage",
+      "body_th": "รับเทอร์โมคัปเปิล Pt100 เซนเซอร์อินฟราเรด กระแส หรือแรงดัน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "adjustments",
+      "title_en": "Auto-tuning and self-tuning",
+      "title_th": "Auto-tuning และ self-tuning",
+      "body_en": "Tunes 2-PID control with 40% or 100% output limit",
+      "body_th": "ปรับค่า 2-PID ให้ โดยเลือกจำกัดเอาต์พุต 40% หรือ 100%",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "flame",
+      "title_en": "Heater monitoring",
+      "title_th": "ตรวจสอบฮีตเตอร์",
+      "body_en": "Detects heater burnout and SSR failure",
+      "body_th": "ตรวจจับฮีตเตอร์ขาดและ SSR เสีย",
+      "note_en": "Option codes 009, 010 and 011",
+      "note_th": "รหัสออปชัน 009, 010 และ 011",
+      "image": ""
+    },
+    {
+      "icon": "list",
+      "title_en": "Eight set points",
+      "title_th": "ค่าตั้ง 8 ชุด",
+      "body_en": "Switch by event input, key or serial communications",
+      "body_th": "สลับด้วยอินพุตอีเวนต์ ปุ่ม หรือการสื่อสาร",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "network",
+      "title_en": "Programless communications",
+      "title_th": "สื่อสารโดยไม่ต้องเขียนโปรแกรม",
+      "body_en": "Exchanges data with a PLC without programming communications",
+      "body_th": "แลกเปลี่ยนข้อมูลกับ PLC โดยอัตโนมัติ",
+      "note_en": "Models with RS-485",
+      "note_th": "รุ่นที่มี RS-485",
+      "image": ""
+    },
+    {
+      "icon": "switch-horizontal",
+      "title_en": "Position-proportional models",
+      "title_th": "รุ่น position-proportional",
+      "body_en": "Use two relay control outputs",
+      "body_th": "ใช้เอาต์พุตควบคุมแบบรีเลย์ 2 จุด",
+      "note_en": "E5AC-PR models",
+      "note_th": "รุ่น E5AC-PR",
+      "image": ""
+    },
+    {
+      "icon": "usb",
+      "title_en": "USB setup",
+      "title_th": "ตั้งค่าผ่าน USB",
+      "body_en": "CX-Thermo sets parameters without a separate power supply",
+      "body_th": "CX-Thermo ตั้งพารามิเตอร์ได้โดยไม่ต้องต่อไฟเลี้ยงแยก",
+      "note_en": "Cable and software sold separately",
+      "note_th": "สายและซอฟต์แวร์จำหน่ายแยก",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Control and input",
+      "title_th": "การควบคุมและอินพุต",
+      "rows": [
+        {
+          "label_en": "Control method",
+          "label_th": "วิธีควบคุม",
+          "value": "ON/OFF or 2-PID control with auto-tuning"
+        },
+        {
+          "label_en": "Temperature input",
+          "label_th": "อินพุตอุณหภูมิ",
+          "value": "Thermocouple, Pt100/JPt100 or infrared sensor (ES1B)"
+        },
+        {
+          "label_en": "Analog input",
+          "label_th": "อินพุตอนาล็อก",
+          "value": "4 to 20 mA, 0 to 20 mA, 1 to 5 V, 0 to 5 V or 0 to 10 V"
+        },
+        {
+          "label_en": "Sampling period",
+          "label_th": "รอบการอ่านค่า",
+          "value": "50 ms"
+        }
+      ]
+    },
+    {
+      "title_en": "Outputs and power supply",
+      "title_th": "เอาต์พุตและไฟเลี้ยง",
+      "rows": [
+        {
+          "label_en": "Control output",
+          "label_th": "เอาต์พุตควบคุม",
+          "value": "Relay, voltage pulse or linear current"
+        },
+        {
+          "label_en": "Auxiliary outputs",
+          "label_th": "เอาต์พุตเสริม",
+          "value": "4 relay outputs, 2 A at 250 VAC"
+        },
+        {
+          "label_en": "Supply voltage",
+          "label_th": "แรงดันไฟเลี้ยง",
+          "value": "100 to 240 VAC or 24 VAC/DC"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [],
+  "catalog_url": "https://files.omron.eu/downloads/latest/brochure/en/e5_c_brochure_en.pdf?v=4",
+  "model_prefixes": "E5AC-",
+  "sources": [
+    {
+      "label": "E5_C Digital temperature and process controllers brochure, p.6-14 (printed)",
+      "url": "https://files.omron.eu/downloads/latest/brochure/en/e5_c_brochure_en.pdf?v=4"
+    },
+    {
+      "label": "E5_C Communications Manual (H175-E1-17), Precautions p.8-10, Section 1",
+      "url": "https://files.omron.eu/downloads/latest/manual/en/h175_e5_c_communications_manual_en.pdf?v=1"
+    },
+    {
+      "label": "E5AC-RX4A5M-010 product page, OMRON Europe",
+      "url": "https://industrial.omron.eu/en/products/E5AC-RX4A5M-010"
+    },
+    {
+      "label": "E5AC-RR4A5M-000 product page, OMRON Europe",
+      "url": "https://industrial.omron.eu/en/products/E5AC-RR4A5M-000"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Front size",
+        "label_th": "ขนาดหน้า",
+        "value": "96 × 96 mm (1/4 DIN)"
+      },
+      {
+        "label_en": "Terminal type",
+        "label_th": "ชนิดขั้วต่อ",
+        "value": "Screw"
+      },
+      {
+        "label_en": "Auxiliary outputs",
+        "label_th": "เอาต์พุตเสริม",
+        "value": "4 relay outputs (N.O.), 2 A at 250 VAC, resistive load"
+      },
+      {
+        "label_en": "Control method",
+        "label_th": "วิธีควบคุม",
+        "value": "ON/OFF control or 2-PID control (with auto-tuning)"
+      },
+      {
+        "label_en": "Thermocouple input",
+        "label_th": "อินพุตเทอร์โมคัปเปิล",
+        "value": "K, J, T, E, L, U, N, R, S, B, W or PL II"
+      },
+      {
+        "label_en": "Resistance thermometer input",
+        "label_th": "อินพุต RTD",
+        "value": "Pt100 or JPt100"
+      },
+      {
+        "label_en": "Infrared sensor input (ES1B)",
+        "label_th": "อินพุตเซนเซอร์อินฟราเรด (ES1B)",
+        "value": "10 to 70 °C, 60 to 120 °C, 115 to 165 °C or 140 to 260 °C"
+      },
+      {
+        "label_en": "Analog input",
+        "label_th": "อินพุตอนาล็อก",
+        "value": "4 to 20 mA, 0 to 20 mA, 1 to 5 V, 0 to 5 V or 0 to 10 V"
+      },
+      {
+        "label_en": "Accuracy, thermocouple",
+        "label_th": "ความแม่นยำ เทอร์โมคัปเปิล",
+        "value": "±0.3% of indicated value or ±1 °C, whichever is greater, ±1 digit max."
+      },
+      {
+        "label_en": "Accuracy, resistance thermometer",
+        "label_th": "ความแม่นยำ RTD",
+        "value": "±0.2% of indicated value or ±0.8 °C, whichever is greater, ±1 digit max."
+      },
+      {
+        "label_en": "Accuracy, analog input",
+        "label_th": "ความแม่นยำ อินพุตอนาล็อก",
+        "value": "±0.2% FS ±1 digit max."
+      },
+      {
+        "label_en": "Accuracy, CT input",
+        "label_th": "ความแม่นยำ อินพุต CT",
+        "value": "±5% FS ±1 digit max.; models with heater burnout detection"
+      },
+      {
+        "label_en": "Sampling period",
+        "label_th": "รอบการอ่านค่า",
+        "value": "50 ms"
+      },
+      {
+        "label_en": "Set points",
+        "label_th": "จำนวนค่าตั้ง",
+        "value": "Up to 8 (SP0 to SP7)"
+      },
+      {
+        "label_en": "Display",
+        "label_th": "การแสดงผล",
+        "value": "11-segment digital display and individual indicators"
+      },
+      {
+        "label_en": "Output life",
+        "label_th": "อายุเอาต์พุตรีเลย์",
+        "value": "Electrical 100,000 operations; relay outputs"
+      },
+      {
+        "label_en": "Linear current output load",
+        "label_th": "โหลดเอาต์พุตกระแสเชิงเส้น",
+        "value": "500 Ω max., resolution approx. 10,000; linear current models"
+      },
+      {
+        "label_en": "RS-485 communications",
+        "label_th": "การสื่อสาร RS-485",
+        "value": "2-wire, half-duplex, 9,600 to 57,600 bps, CompoWay/F or Modbus; models with RS-485"
+      },
+      {
+        "label_en": "Allowable supply voltage",
+        "label_th": "ช่วงแรงดันไฟเลี้ยงที่ยอมรับได้",
+        "value": "85 to 110% of rated voltage"
+      },
+      {
+        "label_en": "Front protection",
+        "label_th": "การป้องกันหน้าเครื่อง",
+        "value": "IP66 (rear case IP20, terminals IP00)"
+      },
+      {
+        "label_en": "Operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "−10 to 55 °C (no condensation or icing)"
+      },
+      {
+        "label_en": "Operating humidity",
+        "label_th": "ความชื้นใช้งาน",
+        "value": "25 to 85%"
+      },
+      {
+        "label_en": "Storage temperature",
+        "label_th": "อุณหภูมิเก็บรักษา",
+        "value": "−25 to 65 °C (no condensation or icing)"
+      },
+      {
+        "label_en": "Recommended wire",
+        "label_th": "สายไฟที่แนะนำ",
+        "value": "AWG24 to AWG18 (0.21 to 0.82 mm²), copper, stranded or solid"
+      },
+      {
+        "label_en": "Crimp terminal",
+        "label_th": "หางปลา",
+        "value": "M3, width 5.8 mm max."
+      }
+    ],
+    "columns": [
+      {
+        "key": "output",
+        "label_en": "Control output 1",
+        "label_th": "เอาต์พุตควบคุม 1",
+        "unit": "",
+        "tab": "Outputs and functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "output2",
+        "label_en": "Control output 2",
+        "label_th": "เอาต์พุตควบคุม 2",
+        "unit": "",
+        "tab": "Outputs and functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "ctrl",
+        "label_en": "Control type",
+        "label_th": "ประเภทการควบคุม",
+        "unit": "",
+        "tab": "Outputs and functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "hb",
+        "label_en": "Heater burnout / SSR failure",
+        "label_th": "ฮีตเตอร์ขาด / SSR เสีย",
+        "unit": "",
+        "tab": "Outputs and functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "comm",
+        "label_en": "Communications",
+        "label_th": "การสื่อสาร",
+        "unit": "",
+        "tab": "Outputs and functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "ev",
+        "label_en": "Event inputs",
+        "label_th": "อินพุตอีเวนต์",
+        "unit": "",
+        "tab": "Outputs and functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "rsp",
+        "label_en": "Remote SP input",
+        "label_th": "อินพุต Remote SP",
+        "unit": "",
+        "tab": "Outputs and functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "tr",
+        "label_en": "Transfer output",
+        "label_th": "เอาต์พุตส่งต่อค่า",
+        "unit": "",
+        "tab": "Outputs and functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "supply",
+        "label_en": "Supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "unit": "",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "va",
+        "label_en": "Power consumption",
+        "label_th": "กำลังไฟที่ใช้",
+        "unit": "",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "rating",
+        "label_en": "Control output rating",
+        "label_th": "พิกัดเอาต์พุตควบคุม",
+        "unit": "",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "E5AC-RX4A5M-000",
+        "specs": {
+          "output": "Relay",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "No",
+          "comm": "No",
+          "ev": "0",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "100–240 VAC",
+          "va": "9.0 VA max.",
+          "rating": "5 A, 250 VAC"
+        }
+      },
+      {
+        "model_code": "E5AC-RX4A5M-009",
+        "specs": {
+          "output": "Relay",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "3-phase heaters",
+          "comm": "RS-485",
+          "ev": "2",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "100–240 VAC",
+          "va": "9.0 VA max.",
+          "rating": "5 A, 250 VAC"
+        }
+      },
+      {
+        "model_code": "E5AC-RX4A5M-010",
+        "specs": {
+          "output": "Relay",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "1-phase heaters",
+          "comm": "No",
+          "ev": "4",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "100–240 VAC",
+          "va": "9.0 VA max.",
+          "rating": "5 A, 250 VAC"
+        }
+      },
+      {
+        "model_code": "E5AC-RX4A5M-011",
+        "specs": {
+          "output": "Relay",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "1-phase heaters",
+          "comm": "No",
+          "ev": "6",
+          "rsp": "Yes",
+          "tr": "Yes",
+          "supply": "100–240 VAC",
+          "va": "9.0 VA max.",
+          "rating": "5 A, 250 VAC"
+        }
+      },
+      {
+        "model_code": "E5AC-RX4D5M-000",
+        "specs": {
+          "output": "Relay",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "No",
+          "comm": "No",
+          "ev": "0",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "24 VAC/DC",
+          "va": "5.6 VA (AC) / 3.4 W (DC) max.",
+          "rating": "5 A, 250 VAC"
+        }
+      },
+      {
+        "model_code": "E5AC-RX4D5M-009",
+        "specs": {
+          "output": "Relay",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "3-phase heaters",
+          "comm": "RS-485",
+          "ev": "2",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "24 VAC/DC",
+          "va": "5.6 VA (AC) / 3.4 W (DC) max.",
+          "rating": "5 A, 250 VAC"
+        }
+      },
+      {
+        "model_code": "E5AC-RX4D5M-010",
+        "specs": {
+          "output": "Relay",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "1-phase heaters",
+          "comm": "No",
+          "ev": "4",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "24 VAC/DC",
+          "va": "5.6 VA (AC) / 3.4 W (DC) max.",
+          "rating": "5 A, 250 VAC"
+        }
+      },
+      {
+        "model_code": "E5AC-RX4D5M-011",
+        "specs": {
+          "output": "Relay",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "1-phase heaters",
+          "comm": "No",
+          "ev": "6",
+          "rsp": "Yes",
+          "tr": "Yes",
+          "supply": "24 VAC/DC",
+          "va": "5.6 VA (AC) / 3.4 W (DC) max.",
+          "rating": "5 A, 250 VAC"
+        }
+      },
+      {
+        "model_code": "E5AC-QX4A5M-000",
+        "specs": {
+          "output": "Voltage pulse",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "No",
+          "comm": "No",
+          "ev": "0",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "100–240 VAC",
+          "va": "9.0 VA max.",
+          "rating": "12 VDC, 40 mA max."
+        }
+      },
+      {
+        "model_code": "E5AC-QX4A5M-009",
+        "specs": {
+          "output": "Voltage pulse",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "3-phase heaters",
+          "comm": "RS-485",
+          "ev": "2",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "100–240 VAC",
+          "va": "9.0 VA max.",
+          "rating": "12 VDC, 40 mA max."
+        }
+      },
+      {
+        "model_code": "E5AC-QX4A5M-010",
+        "specs": {
+          "output": "Voltage pulse",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "1-phase heaters",
+          "comm": "No",
+          "ev": "4",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "100–240 VAC",
+          "va": "9.0 VA max.",
+          "rating": "12 VDC, 40 mA max."
+        }
+      },
+      {
+        "model_code": "E5AC-QX4A5M-011",
+        "specs": {
+          "output": "Voltage pulse",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "1-phase heaters",
+          "comm": "No",
+          "ev": "6",
+          "rsp": "Yes",
+          "tr": "Yes",
+          "supply": "100–240 VAC",
+          "va": "9.0 VA max.",
+          "rating": "12 VDC, 40 mA max."
+        }
+      },
+      {
+        "model_code": "E5AC-QX4D5M-000",
+        "specs": {
+          "output": "Voltage pulse",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "No",
+          "comm": "No",
+          "ev": "0",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "24 VAC/DC",
+          "va": "5.6 VA (AC) / 3.4 W (DC) max.",
+          "rating": "12 VDC, 40 mA max."
+        }
+      },
+      {
+        "model_code": "E5AC-QX4D5M-009",
+        "specs": {
+          "output": "Voltage pulse",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "3-phase heaters",
+          "comm": "RS-485",
+          "ev": "2",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "24 VAC/DC",
+          "va": "5.6 VA (AC) / 3.4 W (DC) max.",
+          "rating": "12 VDC, 40 mA max."
+        }
+      },
+      {
+        "model_code": "E5AC-QX4D5M-010",
+        "specs": {
+          "output": "Voltage pulse",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "1-phase heaters",
+          "comm": "No",
+          "ev": "4",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "24 VAC/DC",
+          "va": "5.6 VA (AC) / 3.4 W (DC) max.",
+          "rating": "12 VDC, 40 mA max."
+        }
+      },
+      {
+        "model_code": "E5AC-QX4D5M-011",
+        "specs": {
+          "output": "Voltage pulse",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "1-phase heaters",
+          "comm": "No",
+          "ev": "6",
+          "rsp": "Yes",
+          "tr": "Yes",
+          "supply": "24 VAC/DC",
+          "va": "5.6 VA (AC) / 3.4 W (DC) max.",
+          "rating": "12 VDC, 40 mA max."
+        }
+      },
+      {
+        "model_code": "E5AC-CX4A5M-000",
+        "specs": {
+          "output": "Linear current",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "No",
+          "comm": "No",
+          "ev": "0",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "100–240 VAC",
+          "va": "9.0 VA max.",
+          "rating": "4–20 or 0–20 mA DC"
+        }
+      },
+      {
+        "model_code": "E5AC-CX4A5M-004",
+        "specs": {
+          "output": "Linear current",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "No",
+          "comm": "RS-485",
+          "ev": "2",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "100–240 VAC",
+          "va": "9.0 VA max.",
+          "rating": "4–20 or 0–20 mA DC"
+        }
+      },
+      {
+        "model_code": "E5AC-CX4A5M-014",
+        "specs": {
+          "output": "Linear current",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "No",
+          "comm": "RS-485",
+          "ev": "4",
+          "rsp": "Yes",
+          "tr": "Yes",
+          "supply": "100–240 VAC",
+          "va": "9.0 VA max.",
+          "rating": "4–20 or 0–20 mA DC"
+        }
+      },
+      {
+        "model_code": "E5AC-CX4D5M-000",
+        "specs": {
+          "output": "Linear current",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "No",
+          "comm": "No",
+          "ev": "0",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "24 VAC/DC",
+          "va": "5.6 VA (AC) / 3.4 W (DC) max.",
+          "rating": "4–20 or 0–20 mA DC"
+        }
+      },
+      {
+        "model_code": "E5AC-CX4D5M-004",
+        "specs": {
+          "output": "Linear current",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "No",
+          "comm": "RS-485",
+          "ev": "2",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "24 VAC/DC",
+          "va": "5.6 VA (AC) / 3.4 W (DC) max.",
+          "rating": "4–20 or 0–20 mA DC"
+        }
+      },
+      {
+        "model_code": "E5AC-CX4D5M-014",
+        "specs": {
+          "output": "Linear current",
+          "output2": "None",
+          "ctrl": "Standard",
+          "hb": "No",
+          "comm": "RS-485",
+          "ev": "4",
+          "rsp": "Yes",
+          "tr": "Yes",
+          "supply": "24 VAC/DC",
+          "va": "5.6 VA (AC) / 3.4 W (DC) max.",
+          "rating": "4–20 or 0–20 mA DC"
+        }
+      },
+      {
+        "model_code": "E5AC-RR4A5M-000",
+        "specs": {
+          "output": "Relay",
+          "output2": "Relay",
+          "ctrl": "Standard",
+          "hb": "No",
+          "comm": "No",
+          "ev": "0",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "100–240 VAC",
+          "va": "9.0 VA max.",
+          "rating": "5 A, 250 VAC"
+        }
+      },
+      {
+        "model_code": "E5AC-PR4A5M-000",
+        "specs": {
+          "output": "Relay",
+          "output2": "Relay",
+          "ctrl": "Position-proportional",
+          "hb": "No",
+          "comm": "No",
+          "ev": "0",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "100–240 VAC",
+          "va": "9.0 VA max.",
+          "rating": "–"
+        }
+      },
+      {
+        "model_code": "E5AC-PR4A5M-004",
+        "specs": {
+          "output": "Relay",
+          "output2": "Relay",
+          "ctrl": "Position-proportional",
+          "hb": "No",
+          "comm": "RS-485",
+          "ev": "2",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "100–240 VAC",
+          "va": "9.0 VA max.",
+          "rating": "–"
+        }
+      },
+      {
+        "model_code": "E5AC-PR4A5M-014",
+        "specs": {
+          "output": "Relay",
+          "output2": "Relay",
+          "ctrl": "Position-proportional",
+          "hb": "No",
+          "comm": "RS-485",
+          "ev": "4",
+          "rsp": "Yes",
+          "tr": "Yes",
+          "supply": "100–240 VAC",
+          "va": "9.0 VA max.",
+          "rating": "–"
+        }
+      },
+      {
+        "model_code": "E5AC-PR4D5M-000",
+        "specs": {
+          "output": "Relay",
+          "output2": "Relay",
+          "ctrl": "Position-proportional",
+          "hb": "No",
+          "comm": "No",
+          "ev": "0",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "24 VAC/DC",
+          "va": "5.6 VA (AC) / 3.4 W (DC) max.",
+          "rating": "–"
+        }
+      },
+      {
+        "model_code": "E5AC-PR4D5M-004",
+        "specs": {
+          "output": "Relay",
+          "output2": "Relay",
+          "ctrl": "Position-proportional",
+          "hb": "No",
+          "comm": "RS-485",
+          "ev": "2",
+          "rsp": "No",
+          "tr": "No",
+          "supply": "24 VAC/DC",
+          "va": "5.6 VA (AC) / 3.4 W (DC) max.",
+          "rating": "–"
+        }
+      },
+      {
+        "model_code": "E5AC-PR4D5M-014",
+        "specs": {
+          "output": "Relay",
+          "output2": "Relay",
+          "ctrl": "Position-proportional",
+          "hb": "No",
+          "comm": "RS-485",
+          "ev": "4",
+          "rsp": "Yes",
+          "tr": "Yes",
+          "supply": "24 VAC/DC",
+          "va": "5.6 VA (AC) / 3.4 W (DC) max.",
+          "rating": "–"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "E54-CT1",
+        "category_en": "Current transformer",
+        "category_th": "หม้อแปลงกระแส (CT)",
+        "description_en": "For heater burnout detection, 5.8 mm hole diameter",
+        "description_th": "สำหรับตรวจจับฮีตเตอร์ขาด รูเส้นผ่านศูนย์กลาง 5.8 mm"
+      },
+      {
+        "model_code": "E58-CIFQ2",
+        "category_en": "USB communication cable",
+        "category_th": "สายสื่อสาร USB",
+        "description_en": "Connects the controller to a PC for setup",
+        "description_th": "ต่อเครื่องควบคุมกับ PC เพื่อตั้งค่า"
+      },
+      {
+        "model_code": "E58-CIFQ2-E",
+        "category_en": "USB cable adapter head",
+        "category_th": "หัวแปลงสาย USB",
+        "description_en": "Replaces the head of E58-CIFQ2 to fit the E5AC",
+        "description_th": "ใช้เปลี่ยนหัวของ E58-CIFQ2 ให้ต่อกับ E5AC ได้"
+      },
+      {
+        "model_code": "EST2-2C-MV4",
+        "category_en": "Setup software",
+        "category_th": "ซอฟต์แวร์ตั้งค่า",
+        "description_en": "CX-Thermo configuration and tuning software for PC",
+        "description_th": "CX-Thermo ซอฟต์แวร์ตั้งค่าและจูนบน PC"
+      }
+    ]
+  },
+  "_report": {
+    "status": "partial",
+    "comparison_sources": [
+      {
+        "label": "E5_C brochure p.11 (order codes), p.12 (specifications), p.14 (USB cable)",
+        "url": "https://files.omron.eu/downloads/latest/brochure/en/e5_c_brochure_en.pdf?v=4"
+      },
+      {
+        "label": "H175-E1-17 p.8-10 (wiring), Section 1-1-2 (communications)",
+        "url": "https://files.omron.eu/downloads/latest/manual/en/h175_e5_c_communications_manual_en.pdf?v=1"
+      },
+      {
+        "label": "E5AC-RX4A5M-000 product page",
+        "url": "https://industrial.omron.eu/en/products/E5AC-RX4A5M-000"
+      },
+      {
+        "label": "E5AC-RX4A5M-010 product page",
+        "url": "https://industrial.omron.eu/en/products/E5AC-RX4A5M-010"
+      },
+      {
+        "label": "E5AC-QX4A5M-000 product page",
+        "url": "https://industrial.omron.eu/en/products/E5AC-QX4A5M-000"
+      },
+      {
+        "label": "E5AC-CX4A5M-000 product page",
+        "url": "https://industrial.omron.eu/en/products/E5AC-CX4A5M-000"
+      },
+      {
+        "label": "E5AC-RR4A5M-000 product page",
+        "url": "https://industrial.omron.eu/en/products/E5AC-RR4A5M-000"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / highlights",
+        "text": "Whole text",
+        "why": "Summarized from the brochure p.6-14 and H175."
+      },
+      {
+        "field": "spec_groups",
+        "text": "Whole section",
+        "why": "Summary of the comparison data."
+      },
+      {
+        "field": "comparison.models codes",
+        "text": "28 codes E5AC-RX/QX/CX/PR4□5M-□□□",
+        "why": "The brochure prints one table for E5EC and E5AC with codes such as E5_C-RX4A5M-009 and says to replace \"_\" with \"A\" for E5AC. The codes were built that way."
+      },
+      {
+        "field": "comparison option columns",
+        "text": "No / 0 / None",
+        "why": "Set where the option description does not name the function."
+      }
+    ],
+    "review": [
+      {
+        "field": "model_prefixes",
+        "text": "E5AC-",
+        "why": "The prefix also matches the programmable E5AC-T products, which are a separate Omron series and have no rows here.",
+        "source": "E5_C brochure p.8 (E5_C-T Programmer column)"
+      },
+      {
+        "field": "model codes without a product page",
+        "text": "Codes other than RX4A5M-000, RX4A5M-010, QX4A5M-000, CX4A5M-000, RR4A5M-000",
+        "why": "Omron Europe answered 404 on the E5AC page of 14 of the other brochure codes that were tried. They appear only in the shared E5EC/E5AC order table, so availability for E5AC is not confirmed.",
+        "source": "E5_C brochure p.11; industrial.omron.eu product pages"
+      },
+      {
+        "field": "missing model codes",
+        "text": "Codes in the ASM and -8□□ style are not in the table",
+        "why": "H175 names E5AC-PR□-8□□ models, but no document that could be opened lists their full codes or options. Needed from the E5_C datasheet (H177) or user's manual (H174).",
+        "source": "H175-E1-17 p.13 (revision history)"
+      },
+      {
+        "field": "body depth",
+        "text": "Not shown",
+        "why": "The brochure disagrees: 60 mm on p.6 and in the lineup table on p.8, but 64 mm (96 × 96 × 64) in the specification table on p.12.",
+        "source": "E5_C brochure p.6, p.8 vs p.12"
+      },
+      {
+        "field": "rating, position-proportional models",
+        "text": "–",
+        "why": "The brochure gives one relay rating (5 A, 250 VAC) and does not say whether it applies to the position-proportional relay outputs.",
+        "source": "E5_C brochure p.12"
+      },
+      {
+        "field": "rating E5AC-RR4A5M-000",
+        "text": "5 A, 250 VAC",
+        "why": "General E5AC relay output rating from the brochure; the product page gives no rating for the model with two relay control outputs.",
+        "source": "E5_C brochure p.12; E5AC-RR4A5M-000 product page"
+      },
+      {
+        "field": "thermocouple types",
+        "text": "W",
+        "why": "The brochure writes W; the product pages write C (WRe5-26). The brochure wording is shown.",
+        "source": "E5_C brochure p.12; E5AC-RX4A5M-000 product page"
+      },
+      {
+        "field": "accessories E58-CIFQ2",
+        "text": "Listed for E5AC",
+        "why": "The brochure lists it for E5AC, with E58-CIFQ2-E as the exchange head. The product page text of the cable names only E5CB, E5CC and E5EC.",
+        "source": "E5_C brochure p.11, p.14; E5AC-RX4A5M-010 product page"
+      },
+      {
+        "field": "weight, panel cutout, character height",
+        "text": "Not shown",
+        "why": "No value for E5AC in the documents that could be opened.",
+        "source": "–"
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "file": "E5_C User's Manual (H174), 15 MB",
+        "url": "https://assets.omron.eu/downloads/latest/manual/en/h174_e5_c_-_digital_temperature_controllers_users_manual_en.pdf?v=9",
+        "why": "Over 10 MB. Has the E5AC model number legend, dimensions, weight and position-proportional output ratings."
+      },
+      {
+        "file": "E5_C/E5_C-T datasheet (H177), 41 MB",
+        "url": "https://industrial.omron.eu/en/products/e5-c",
+        "why": "Over 10 MB. Needed for the full E5AC model list."
+      }
+    ],
+    "notes": "Brochure page numbers are the printed ones."
+  }
+}
