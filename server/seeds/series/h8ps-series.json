@@ -1,0 +1,886 @@
+{
+  "name": "H8PS Series",
+  "slug": "h8ps-series",
+  "tagline": "Compact cam positioners with 8, 16 or 32 outputs, set by encoder angle.",
+  "tagline_th": "Cam positioner ขนาดเล็ก มี 8, 16 หรือ 32 เอาต์พุต ทำงานตามมุมของ encoder",
+  "description": "The H8PS cam positioner reads the angle of a rotating machine from a dedicated absolute encoder and turns its outputs on and off at the angles you set. It does the job of mechanical cams and switches when timing the parts of an automatic machine.\n\nModels have 8, 16 or 32 cam outputs in a 96 × 96 mm panel size, with NPN or PNP transistor outputs. They come for flush mounting, or for surface and DIN Track mounting. Each cam can switch on and off up to 10 times per turn.\n\nThe 16- and 32-output models also store eight cam programs for different products and can be programmed from a computer over USB. The H8PS works only with the matching Omron E6CP, E6C3 and E6F absolute encoders, which are ordered separately.",
+  "description_th": "H8PS เป็น cam positioner ที่อ่านมุมของเครื่องจักรที่หมุนจาก absolute encoder เฉพาะรุ่น แล้วเปิดปิดเอาต์พุตตามมุมที่ตั้งไว้ ใช้แทนลูกเบี้ยวและสวิตช์แบบกลไกในการกำหนดจังหวะของเครื่องจักรอัตโนมัติ\n\nมีรุ่น 8, 16 และ 32 เอาต์พุต ในขนาดหน้า 96 × 96 mm เลือกเอาต์พุตทรานซิสเตอร์แบบ NPN หรือ PNP ได้ และมีทั้งแบบฝังหน้าตู้ กับแบบติดผิวหรือราง DIN แต่ละ cam เปิดปิดได้สูงสุด 10 ครั้งต่อรอบ\n\nรุ่น 16 และ 32 เอาต์พุตเก็บโปรแกรมได้ 8 ชุดสำหรับผลิตภัณฑ์ต่างกัน และตั้งโปรแกรมจากคอมพิวเตอร์ผ่าน USB ได้ H8PS ใช้ได้กับ absolute encoder ของ Omron รุ่น E6CP, E6C3 และ E6F ที่กำหนดเท่านั้น ซึ่งต้องสั่งซื้อแยก",
+  "key_specs": [
+    {
+      "value": "8 / 16 / 32",
+      "label_en": "Cam outputs",
+      "label_th": "จำนวนเอาต์พุต",
+      "note_en": "Depending on model",
+      "note_th": "ขึ้นอยู่กับรุ่น"
+    },
+    {
+      "value": "1,600 r/min",
+      "label_en": "Maximum speed",
+      "label_th": "ความเร็วสูงสุด",
+      "note_en": "At 256 or 360 resolution",
+      "note_th": "ที่ความละเอียด 256 หรือ 360"
+    },
+    {
+      "value": "0.5°",
+      "label_en": "Setting unit",
+      "label_th": "หน่วยตั้งค่ามุม",
+      "note_en": "At 720 resolution, otherwise 1°",
+      "note_th": "ที่ความละเอียด 720 นอกนั้น 1°"
+    },
+    {
+      "value": "96 × 96 mm",
+      "label_en": "Panel size",
+      "label_th": "ขนาดหน้า",
+      "note_en": "1/4 DIN",
+      "note_th": "1/4 DIN"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "ruler-measure",
+      "title_en": "Fine angle settings",
+      "title_th": "ตั้งมุมได้ละเอียด",
+      "body_en": "Sets cam switching points in 0.5° steps",
+      "body_th": "ตั้งจุดเปิดปิดของ cam ได้ทีละ 0.5°",
+      "note_en": "With a 720-resolution encoder",
+      "note_th": "เมื่อใช้ encoder ความละเอียด 720",
+      "image": ""
+    },
+    {
+      "icon": "gauge",
+      "title_en": "High-speed operation",
+      "title_th": "ทำงานที่ความเร็วสูง",
+      "body_en": "Follows machine rotation at up to 1,600 r/min",
+      "body_th": "ตามการหมุนของเครื่องได้ถึง 1,600 r/min",
+      "note_en": "256 or 360 resolution, E6C3 or E6F encoder",
+      "note_th": "ความละเอียด 256 หรือ 360 กับ encoder E6C3 หรือ E6F",
+      "image": ""
+    },
+    {
+      "icon": "clock-bolt",
+      "title_en": "Advance angle compensation",
+      "title_th": "ชดเชยมุมล่วงหน้า",
+      "body_en": "Switches outputs earlier as speed rises to offset delays",
+      "body_th": "เลื่อนมุมเอาต์พุตตามความเร็วเพื่อชดเชยความหน่วง",
+      "note_en": "Up to 7 cam outputs",
+      "note_th": "สูงสุด 7 เอาต์พุต",
+      "image": ""
+    },
+    {
+      "icon": "stack-2",
+      "title_en": "Eight program banks",
+      "title_th": "เก็บโปรแกรม 8 ชุด",
+      "body_en": "Changes the whole cam program for a new product",
+      "body_th": "สลับโปรแกรม cam ทั้งชุดเมื่อเปลี่ยนผลิตภัณฑ์",
+      "note_en": "16- and 32-output models",
+      "note_th": "รุ่น 16 และ 32 เอาต์พุต",
+      "image": ""
+    },
+    {
+      "icon": "alert-triangle",
+      "title_en": "Speed alarm",
+      "title_th": "เตือนความเร็ว",
+      "body_en": "Signals when speed passes an upper or lower limit",
+      "body_th": "ส่งสัญญาณเมื่อความเร็วเกินขีดจำกัดบนหรือล่าง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "waveform",
+      "title_en": "Pulse output",
+      "title_th": "เอาต์พุตพัลส์",
+      "body_en": "Sends timing pulses to a PLC or rotation meter",
+      "body_th": "ส่งพัลส์จังหวะไปยัง PLC หรือมิเตอร์วัดรอบ",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "link",
+      "title_en": "Shared encoder",
+      "title_th": "ใช้ encoder ร่วมกัน",
+      "body_en": "Two units on one encoder give 64 outputs",
+      "body_th": "สองเครื่องต่อ encoder ตัวเดียว ได้ 64 เอาต์พุต",
+      "note_en": "32-output models with Y92C-30 adapter",
+      "note_th": "รุ่น 32 เอาต์พุต กับอะแดปเตอร์ Y92C-30",
+      "image": ""
+    },
+    {
+      "icon": "usb",
+      "title_en": "PC programming",
+      "title_th": "ตั้งโปรแกรมจากคอมพิวเตอร์",
+      "body_en": "Copies, saves and prints cam programs over USB",
+      "body_th": "คัดลอก บันทึก และพิมพ์โปรแกรมผ่าน USB",
+      "note_en": "16- and 32-output models, optional software",
+      "note_th": "รุ่น 16 และ 32 เอาต์พุต ต้องใช้ซอฟต์แวร์เสริม",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Cam control",
+      "title_th": "การควบคุม cam",
+      "rows": [
+        {
+          "label_en": "Cam outputs",
+          "label_th": "จำนวนเอาต์พุต",
+          "value": "8, 16 or 32, NPN or PNP open collector"
+        },
+        {
+          "label_en": "Setting unit",
+          "label_th": "หน่วยตั้งค่ามุม",
+          "value": "0.5° at 720 resolution, 1° at 256 or 360"
+        },
+        {
+          "label_en": "Maximum speed",
+          "label_th": "ความเร็วสูงสุด",
+          "value": "1,600 r/min at 256 or 360 resolution, 800 r/min at 720"
+        }
+      ]
+    },
+    {
+      "title_en": "Power and mounting",
+      "title_th": "ไฟเลี้ยงและการติดตั้ง",
+      "rows": [
+        {
+          "label_en": "Power supply",
+          "label_th": "ไฟเลี้ยง",
+          "value": "24 VDC"
+        },
+        {
+          "label_en": "Mounting",
+          "label_th": "การติดตั้ง",
+          "value": "Flush, or surface and DIN Track"
+        },
+        {
+          "label_en": "Panel size",
+          "label_th": "ขนาดหน้า",
+          "value": "96 × 96 mm (1/4 DIN)"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Operation timing on automatic machines\nLines that switch between several products\nMachine speed monitoring with limit alarms",
+  "applications_th": "ควบคุมจังหวะการทำงานของเครื่องจักรอัตโนมัติ\nสายการผลิตที่สลับทำหลายผลิตภัณฑ์\nตรวจสอบความเร็วเครื่องจักรพร้อมเตือนเมื่อเกินขีดจำกัด",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Operation timing on automatic machines",
+      "title_th": "ควบคุมจังหวะการทำงานของเครื่องจักรอัตโนมัติ"
+    },
+    {
+      "image": "",
+      "title_en": "Lines that switch between several products",
+      "title_th": "สายการผลิตที่สลับทำหลายผลิตภัณฑ์"
+    },
+    {
+      "image": "",
+      "title_en": "Machine speed monitoring with limit alarms",
+      "title_th": "ตรวจสอบความเร็วเครื่องจักรพร้อมเตือนเมื่อเกินขีดจำกัด"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/m075_h8ps_cam_positioner_datasheet_en.pdf?v=1",
+  "model_prefixes": "H8PS-",
+  "sources": [
+    {
+      "label": "H8PS datasheet (CSM_H8PS_DS_E_6_4)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/m075_h8ps_cam_positioner_datasheet_en.pdf?v=1"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": true,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Power supply",
+        "label_th": "ไฟเลี้ยง",
+        "value": "24 VDC (85–110%)"
+      },
+      {
+        "label_en": "Encoder input",
+        "label_th": "อินพุต encoder",
+        "value": "Dedicated absolute encoder, 256, 360 or 720 resolution"
+      },
+      {
+        "label_en": "Setting unit",
+        "label_th": "หน่วยตั้งค่ามุม",
+        "value": "0.5° at 720 resolution; 1° at 256 or 360"
+      },
+      {
+        "label_en": "Cam output precision",
+        "label_th": "ความแม่นยำของเอาต์พุต cam",
+        "value": "2° max. with a 256-resolution encoder"
+      },
+      {
+        "label_en": "Maximum speed",
+        "label_th": "ความเร็วสูงสุด",
+        "value": "256 or 360 resolution: 1,600 r/min; 720 resolution: 800 r/min; E6CP encoder: 1,000 r/min"
+      },
+      {
+        "label_en": "Maximum speed with ADV on 4 or more cams",
+        "label_th": "ความเร็วสูงสุดเมื่อใช้ ADV ตั้งแต่ 4 cam",
+        "value": "256 or 360 resolution: 1,200 r/min; 720 resolution: 600 r/min"
+      },
+      {
+        "label_en": "Encoder cable extension",
+        "label_th": "ระยะต่อสาย encoder",
+        "value": "100 m max. up to 330 r/min; 52 m or 12 m max. at higher speeds"
+      },
+      {
+        "label_en": "Output response time",
+        "label_th": "เวลาตอบสนองเอาต์พุต",
+        "value": "0.3 ms max."
+      },
+      {
+        "label_en": "Cam and RUN output current",
+        "label_th": "กระแสเอาต์พุต cam และ RUN",
+        "value": "100 mA max. each, 1.6 A max. in total; residual voltage 2 VDC max."
+      },
+      {
+        "label_en": "Other outputs",
+        "label_th": "เอาต์พุตอื่น",
+        "value": "1 RUN output, 1 pulse output (30 mA max.)"
+      },
+      {
+        "label_en": "Advance angle compensation (ADV)",
+        "label_th": "การชดเชยมุมล่วงหน้า (ADV)",
+        "value": "Set individually for 7 cam outputs"
+      },
+      {
+        "label_en": "Display",
+        "label_th": "จอแสดงผล",
+        "value": "7-segment negative transmissive LCD; main 11 mm red, sub 5.5 mm green"
+      },
+      {
+        "label_en": "Memory backup",
+        "label_th": "การเก็บข้อมูล",
+        "value": "EEPROM, 100,000 overwrites min., 10 years min."
+      },
+      {
+        "label_en": "Operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "-10 to 55 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Storage temperature",
+        "label_th": "อุณหภูมิจัดเก็บ",
+        "value": "-25 to 65 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Operating humidity",
+        "label_th": "ความชื้นใช้งาน",
+        "value": "25–85%"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "Panel surface: IP40; rear case: IP20"
+      },
+      {
+        "label_en": "Panel size",
+        "label_th": "ขนาดหน้า",
+        "value": "96 × 96 mm (1/4 DIN)"
+      },
+      {
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "value": "Approx. 300 g (main unit only)"
+      },
+      {
+        "label_en": "Case color",
+        "label_th": "สีตัวเครื่อง",
+        "value": "Light gray (Munsell 5Y7/1)"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "100 MΩ min. (at 500 VDC)"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันฉนวน",
+        "value": "1,000 VAC for 1 min (terminals to metal parts); 500 VAC for 1 min (to USB and output connector)"
+      },
+      {
+        "label_en": "Noise immunity",
+        "label_th": "ความทนสัญญาณรบกวน",
+        "value": "±480 V between power terminals, ±600 V between input terminals"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ความทนการสั่นสะเทือน",
+        "value": "Malfunction: 10–55 Hz, 0.5 mm single amplitude, 10 min each in 3 directions"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ความทนแรงกระแทก",
+        "value": "Malfunction: 200 m/s², 3 times each in 6 directions"
+      },
+      {
+        "label_en": "Applicable standards",
+        "label_th": "มาตรฐาน",
+        "value": "cULus (Listing): UL 508 / CSA C22.2 No. 14; EMC: EN 61326"
+      }
+    ],
+    "columns": [
+      {
+        "key": "outputs",
+        "label_en": "Cam outputs",
+        "label_th": "จำนวนเอาต์พุต cam",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "type",
+        "label_en": "Output type",
+        "label_th": "ชนิดเอาต์พุต",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "mount",
+        "label_en": "Mounting",
+        "label_th": "การติดตั้ง",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "banks",
+        "label_en": "Program banks",
+        "label_th": "จำนวนชุดโปรแกรม",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "steps",
+        "label_en": "ON/OFF steps",
+        "label_th": "จำนวน step เปิดปิด",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "software",
+        "label_en": "Support software",
+        "label_th": "ใช้ซอฟต์แวร์ตั้งค่า",
+        "unit": "",
+        "tab": "Configuration",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "inputs",
+        "label_en": "External inputs",
+        "label_th": "อินพุตภายนอก",
+        "unit": "",
+        "tab": "Electrical",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "conn",
+        "label_en": "Cam output wiring",
+        "label_th": "การต่อเอาต์พุต cam",
+        "unit": "",
+        "tab": "Electrical",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "volt",
+        "label_en": "Output voltage, max.",
+        "label_th": "แรงดันเอาต์พุตสูงสุด",
+        "unit": "VDC",
+        "tab": "Electrical",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "resid",
+        "label_en": "Pulse output residual voltage, max.",
+        "label_th": "แรงดันตกค้างเอาต์พุตพัลส์",
+        "unit": "VDC",
+        "tab": "Electrical",
+        "short_label_en": "Pulse residual, max. (VDC)",
+        "short_label_th": "แรงดันตกค้างพัลส์ (VDC)",
+        "align": "right"
+      },
+      {
+        "key": "power",
+        "label_en": "Power use, approx.",
+        "label_th": "กำลังไฟฟ้า (ประมาณ)",
+        "unit": "W",
+        "tab": "Electrical",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "H8PS-8B",
+        "base_model": "H8PS-8B",
+        "specs": {
+          "outputs": "8",
+          "type": "NPN open collector",
+          "mount": "Flush",
+          "banks": "None",
+          "steps": "10 per cam",
+          "inputs": "None",
+          "conn": "Screw terminals",
+          "software": "No",
+          "power": "4.5",
+          "volt": "30",
+          "resid": "0.5"
+        }
+      },
+      {
+        "model_code": "H8PS-8BP",
+        "base_model": "H8PS-8B",
+        "specs": {
+          "outputs": "8",
+          "type": "PNP open collector",
+          "mount": "Flush",
+          "banks": "None",
+          "steps": "10 per cam",
+          "inputs": "None",
+          "conn": "Screw terminals",
+          "software": "No",
+          "power": "4.5",
+          "volt": "30",
+          "resid": "2"
+        }
+      },
+      {
+        "model_code": "H8PS-8BF",
+        "base_model": "H8PS-8B",
+        "specs": {
+          "outputs": "8",
+          "type": "NPN open collector",
+          "mount": "Surface or DIN Track",
+          "banks": "None",
+          "steps": "10 per cam",
+          "inputs": "None",
+          "conn": "Screw terminals",
+          "software": "No",
+          "power": "4.5",
+          "volt": "30",
+          "resid": "0.5"
+        }
+      },
+      {
+        "model_code": "H8PS-8BFP",
+        "base_model": "H8PS-8B",
+        "specs": {
+          "outputs": "8",
+          "type": "PNP open collector",
+          "mount": "Surface or DIN Track",
+          "banks": "None",
+          "steps": "10 per cam",
+          "inputs": "None",
+          "conn": "Screw terminals",
+          "software": "No",
+          "power": "4.5",
+          "volt": "30",
+          "resid": "2"
+        }
+      },
+      {
+        "model_code": "H8PS-16B",
+        "base_model": "H8PS-16B",
+        "specs": {
+          "outputs": "16",
+          "type": "NPN open collector",
+          "mount": "Flush",
+          "banks": "8",
+          "steps": "10 per cam",
+          "inputs": "Bank 1/2/4, origin, start",
+          "conn": "Connector",
+          "software": "Yes",
+          "power": "6.0",
+          "volt": "30",
+          "resid": "0.5"
+        }
+      },
+      {
+        "model_code": "H8PS-16BP",
+        "base_model": "H8PS-16B",
+        "specs": {
+          "outputs": "16",
+          "type": "PNP open collector",
+          "mount": "Flush",
+          "banks": "8",
+          "steps": "10 per cam",
+          "inputs": "Bank 1/2/4, origin, start",
+          "conn": "Connector",
+          "software": "Yes",
+          "power": "6.0",
+          "volt": "26.4",
+          "resid": "2"
+        }
+      },
+      {
+        "model_code": "H8PS-16BF",
+        "base_model": "H8PS-16B",
+        "specs": {
+          "outputs": "16",
+          "type": "NPN open collector",
+          "mount": "Surface or DIN Track",
+          "banks": "8",
+          "steps": "10 per cam",
+          "inputs": "Bank 1/2/4, origin, start",
+          "conn": "Connector",
+          "software": "Yes",
+          "power": "6.0",
+          "volt": "30",
+          "resid": "0.5"
+        }
+      },
+      {
+        "model_code": "H8PS-16BFP",
+        "base_model": "H8PS-16B",
+        "specs": {
+          "outputs": "16",
+          "type": "PNP open collector",
+          "mount": "Surface or DIN Track",
+          "banks": "8",
+          "steps": "10 per cam",
+          "inputs": "Bank 1/2/4, origin, start",
+          "conn": "Connector",
+          "software": "Yes",
+          "power": "6.0",
+          "volt": "26.4",
+          "resid": "2"
+        }
+      },
+      {
+        "model_code": "H8PS-32B",
+        "base_model": "H8PS-32B",
+        "specs": {
+          "outputs": "32",
+          "type": "NPN open collector",
+          "mount": "Flush",
+          "banks": "8",
+          "steps": "10 per cam, 160 in total",
+          "inputs": "Bank 1/2/4, origin, start",
+          "conn": "Connector",
+          "software": "Yes",
+          "power": "6.0",
+          "volt": "30",
+          "resid": "0.5"
+        }
+      },
+      {
+        "model_code": "H8PS-32BP",
+        "base_model": "H8PS-32B",
+        "specs": {
+          "outputs": "32",
+          "type": "PNP open collector",
+          "mount": "Flush",
+          "banks": "8",
+          "steps": "10 per cam, 160 in total",
+          "inputs": "Bank 1/2/4, origin, start",
+          "conn": "Connector",
+          "software": "Yes",
+          "power": "6.0",
+          "volt": "26.4",
+          "resid": "2"
+        }
+      },
+      {
+        "model_code": "H8PS-32BF",
+        "base_model": "H8PS-32B",
+        "specs": {
+          "outputs": "32",
+          "type": "NPN open collector",
+          "mount": "Surface or DIN Track",
+          "banks": "8",
+          "steps": "10 per cam, 160 in total",
+          "inputs": "Bank 1/2/4, origin, start",
+          "conn": "Connector",
+          "software": "Yes",
+          "power": "6.0",
+          "volt": "30",
+          "resid": "0.5"
+        }
+      },
+      {
+        "model_code": "H8PS-32BFP",
+        "base_model": "H8PS-32B",
+        "specs": {
+          "outputs": "32",
+          "type": "PNP open collector",
+          "mount": "Surface or DIN Track",
+          "banks": "8",
+          "steps": "10 per cam, 160 in total",
+          "inputs": "Bank 1/2/4, origin, start",
+          "conn": "Connector",
+          "software": "Yes",
+          "power": "6.0",
+          "volt": "26.4",
+          "resid": "2"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "E6CP-AG5C-C 256P/R 2M",
+        "category_en": "Absolute encoder",
+        "category_th": "Absolute encoder",
+        "description_en": "Economy type, 256 resolution, 2 m cable, 1,000 r/min max.",
+        "description_th": "รุ่นประหยัด ความละเอียด 256 สาย 2 m สูงสุด 1,000 r/min"
+      },
+      {
+        "model_code": "E6C3-AG5C-C 256P/R 1M",
+        "category_en": "Absolute encoder",
+        "category_th": "Absolute encoder",
+        "description_en": "Standard type, 256 resolution, 1 m cable",
+        "description_th": "รุ่นมาตรฐาน ความละเอียด 256 สาย 1 m"
+      },
+      {
+        "model_code": "E6C3-AG5C-C 256P/R 2M",
+        "category_en": "Absolute encoder",
+        "category_th": "Absolute encoder",
+        "description_en": "Standard type, 256 resolution, 2 m cable",
+        "description_th": "รุ่นมาตรฐาน ความละเอียด 256 สาย 2 m"
+      },
+      {
+        "model_code": "E6C3-AG5C-C 360P/R 2M",
+        "category_en": "Absolute encoder",
+        "category_th": "Absolute encoder",
+        "description_en": "Standard type, 360 resolution, 2 m cable",
+        "description_th": "รุ่นมาตรฐาน ความละเอียด 360 สาย 2 m"
+      },
+      {
+        "model_code": "E6C3-AG5C-C 720P/R 2M",
+        "category_en": "Absolute encoder",
+        "category_th": "Absolute encoder",
+        "description_en": "Standard type, 720 resolution, 2 m cable",
+        "description_th": "รุ่นมาตรฐาน ความละเอียด 720 สาย 2 m"
+      },
+      {
+        "model_code": "E6F-AG5C-C 256P/R 2M",
+        "category_en": "Absolute encoder",
+        "category_th": "Absolute encoder",
+        "description_en": "Rigid type, 256 resolution, 2 m cable",
+        "description_th": "รุ่นแข็งแรง ความละเอียด 256 สาย 2 m"
+      },
+      {
+        "model_code": "E6F-AG5C-C 360P/R 2M",
+        "category_en": "Absolute encoder",
+        "category_th": "Absolute encoder",
+        "description_en": "Rigid type, 360 resolution, 2 m cable",
+        "description_th": "รุ่นแข็งแรง ความละเอียด 360 สาย 2 m"
+      },
+      {
+        "model_code": "E6F-AG5C-C 720P/R 2M",
+        "category_en": "Absolute encoder",
+        "category_th": "Absolute encoder",
+        "description_en": "Rigid type, 720 resolution, 2 m cable",
+        "description_th": "รุ่นแข็งแรง ความละเอียด 720 สาย 2 m"
+      },
+      {
+        "model_code": "E69-DF5",
+        "category_en": "Encoder extension cable",
+        "category_th": "สายต่อ encoder",
+        "description_en": "5 m, for E6CP, E6C3 and E6F",
+        "description_th": "5 m สำหรับ E6CP, E6C3 และ E6F"
+      },
+      {
+        "model_code": "E69-C06B",
+        "category_en": "Shaft coupling",
+        "category_th": "คัปปลิงเพลา",
+        "description_en": "For E6CP, 6 mm shaft",
+        "description_th": "สำหรับ E6CP เพลา 6 mm"
+      },
+      {
+        "model_code": "E69-C08B",
+        "category_en": "Shaft coupling",
+        "category_th": "คัปปลิงเพลา",
+        "description_en": "For E6C3, 8 mm shaft",
+        "description_th": "สำหรับ E6C3 เพลา 8 mm"
+      },
+      {
+        "model_code": "E69-C10B",
+        "category_en": "Shaft coupling",
+        "category_th": "คัปปลิงเพลา",
+        "description_en": "For E6F, 10 mm shaft",
+        "description_th": "สำหรับ E6F เพลา 10 mm"
+      },
+      {
+        "model_code": "Y92C-30",
+        "category_en": "Parallel input adapter",
+        "category_th": "อะแดปเตอร์ต่อขนาน",
+        "description_en": "Lets two units share one encoder; do not mix units from before and after April 2004",
+        "description_th": "ให้ H8PS สองเครื่องใช้ encoder ร่วมกัน ห้ามใช้เครื่องก่อนและหลังเมษายน 2004 ปนกัน"
+      },
+      {
+        "model_code": "Y92S-41-200",
+        "category_en": "Output cable",
+        "category_th": "สายเอาต์พุต",
+        "description_en": "Discrete wires, 2 m, for 16- and 32-output models",
+        "description_th": "แบบสายแยก 2 m สำหรับรุ่น 16 และ 32 เอาต์พุต"
+      },
+      {
+        "model_code": "E5ZE-CBL200",
+        "category_en": "Output cable",
+        "category_th": "สายเอาต์พุต",
+        "description_en": "Connector type, 2 m, for 16- and 32-output models",
+        "description_th": "แบบมีคอนเนกเตอร์ 2 m สำหรับรุ่น 16 และ 32 เอาต์พุต"
+      },
+      {
+        "model_code": "H8PS-SOFT-V1",
+        "category_en": "Support software",
+        "category_th": "ซอฟต์แวร์ตั้งค่า",
+        "description_en": "CD-ROM for Windows 7, 8 and 8.1 (32-bit)",
+        "description_th": "CD-ROM สำหรับ Windows 7, 8 และ 8.1 (32-bit)"
+      },
+      {
+        "model_code": "Y92A-96B",
+        "category_en": "Protective cover",
+        "category_th": "ฝาครอบป้องกัน",
+        "description_en": "Keeps out dust and prevents accidental key presses",
+        "description_th": "กันฝุ่นและป้องกันการกดปุ่มโดยไม่ตั้งใจ"
+      },
+      {
+        "model_code": "Y92A-96N",
+        "category_en": "Watertight cover",
+        "category_th": "ฝาครอบกันน้ำ",
+        "description_en": "IP66 and NEMA 4 (indoor use), for flush mounting",
+        "description_th": "IP66 และ NEMA 4 (ใช้ในอาคาร) สำหรับแบบฝังหน้าตู้"
+      },
+      {
+        "model_code": "Y92F-91",
+        "category_en": "Track mounting base",
+        "category_th": "ฐานติดราง",
+        "description_en": "For mounting surface models on DIN Track",
+        "description_th": "สำหรับติดรุ่นแบบติดผิวบนราง DIN"
+      },
+      {
+        "model_code": "PFP-50N",
+        "category_en": "Mounting track",
+        "category_th": "ราง DIN",
+        "description_en": "50 cm × 7.3 mm",
+        "description_th": "50 cm × 7.3 mm"
+      },
+      {
+        "model_code": "PFP-100N",
+        "category_en": "Mounting track",
+        "category_th": "ราง DIN",
+        "description_en": "1 m × 7.3 mm",
+        "description_th": "1 m × 7.3 mm"
+      },
+      {
+        "model_code": "PFP-100N2",
+        "category_en": "Mounting track",
+        "category_th": "ราง DIN",
+        "description_en": "1 m × 16 mm",
+        "description_th": "1 m × 16 mm"
+      },
+      {
+        "model_code": "PFP-M",
+        "category_en": "End plate",
+        "category_th": "แผ่นปิดปลายราง",
+        "description_en": "For DIN Track",
+        "description_th": "สำหรับราง DIN"
+      },
+      {
+        "model_code": "PFP-S",
+        "category_en": "Spacer",
+        "category_th": "ตัวเว้นระยะ",
+        "description_en": "For DIN Track",
+        "description_th": "สำหรับราง DIN"
+      }
+    ]
+  },
+  "_report": {
+    "status": "success",
+    "comparison_sources": [
+      {
+        "label": "H8PS datasheet (CSM_H8PS_DS_E_6_4)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/m075_h8ps_cam_positioner_datasheet_en.pdf?v=1"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / key_specs / highlights / spec_groups",
+        "text": "Whole text",
+        "why": "Summarized from the datasheet."
+      },
+      {
+        "field": "description",
+        "text": "It does the job of mechanical cams and switches",
+        "why": "Not stated in the datasheet."
+      },
+      {
+        "field": "applications",
+        "text": "Operation timing on automatic machines; Lines that switch between several products; Machine speed monitoring with limit alarms",
+        "why": "Automatic machines is in the encoder section (p.15); the other two are derived from the bank and speed alarm functions."
+      }
+    ],
+    "review": [
+      {
+        "field": "is_legacy",
+        "text": "true",
+        "why": "Discontinued March 2025: seen only in search results for omron.com.au, industrial.omron.eu and automation.omron.com. The pages themselves could not be opened (403, 404, empty). No replacement was found. The date is not shown on the site.",
+        "source": "https://www.omron.com.au/products/family/236/lineup.html"
+      },
+      {
+        "field": "models mounting / output type",
+        "text": "12 rows",
+        "why": "The ordering table rows are out of line in the extracted text. Codes were matched with the model number legend (F = surface or track mounting, P = PNP).",
+        "source": "CSM_H8PS_DS_E_6_4 p.2"
+      },
+      {
+        "field": "software 8-output",
+        "text": "No",
+        "why": "The functions table shows --- for support software settings on 8-output models, but page 1 does not limit USB programming to certain models.",
+        "source": "CSM_H8PS_DS_E_6_4 p.1, p.5"
+      },
+      {
+        "field": "shared encoder",
+        "text": "64 outputs",
+        "why": "64 outputs means two 32-output units with the Y92C-30.",
+        "source": "CSM_H8PS_DS_E_6_4 p.1-2"
+      },
+      {
+        "field": "insulation resistance unit",
+        "text": "100 MΩ min.",
+        "why": "The ohm sign is lost in the extracted text. The unit is taken from the row name.",
+        "source": "CSM_H8PS_DS_E_6_4 p.4"
+      },
+      {
+        "field": "accessories PFP",
+        "text": "PFP-M end plate, PFP-S spacer",
+        "why": "The rows are out of line in the extracted text and were matched in order.",
+        "source": "CSM_H8PS_DS_E_6_4 p.2"
+      },
+      {
+        "field": "dimensions",
+        "text": "Panel size only",
+        "why": "Depth and surface-model outline are in the drawings, which could not be read reliably from the extracted text.",
+        "source": "CSM_H8PS_DS_E_6_4 p.12"
+      }
+    ],
+    "needs_manual_download": []
+  }
+}

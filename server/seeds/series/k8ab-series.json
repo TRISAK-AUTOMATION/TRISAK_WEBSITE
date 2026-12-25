@@ -1,0 +1,719 @@
+{
+  "name": "K8AB Series",
+  "slug": "k8ab-series",
+  "tagline": "Voltage and phase monitoring relays in a 22.5 mm wide case (discontinued).",
+  "tagline_th": "รีเลย์ตรวจสอบแรงดันและเฟส ตัวเครื่องกว้าง 22.5 mm (เลิกผลิตแล้ว)",
+  "description": "The K8AB voltage relays measure a supply and give a relay alarm when the voltage or the phases are not normal. Six types share the same 22.5 mm wide case.\n\nSingle-phase types K8AB-VS and K8AB-VW measure AC or DC from 6 mV to 600 V. The K8AB-VS checks for overvoltage or undervoltage, and the K8AB-VW checks for both. Three-phase types cover phase sequence and phase loss (K8AB-PH), voltage limits (K8AB-PW), voltage limits with phase protection (K8AB-PM), and asymmetry with phase protection (K8AB-PA).\n\nThe K8AB is a discontinued series. This page is a reference for equipment that still uses it.",
+  "description_th": "รีเลย์แรงดัน K8AB วัดแรงดันของแหล่งจ่ายไฟและส่งสัญญาณเตือนผ่านรีเลย์เมื่อแรงดันหรือเฟสผิดปกติ มี 6 แบบในตัวเครื่องกว้าง 22.5 mm เท่ากัน\n\nรุ่นเฟสเดียว K8AB-VS และ K8AB-VW วัดได้ทั้ง AC และ DC ตั้งแต่ 6 mV ถึง 600 V โดย K8AB-VS ตรวจแรงดันเกินหรือแรงดันตก ส่วน K8AB-VW ตรวจทั้งสองอย่าง รุ่น 3 เฟสมี K8AB-PH สำหรับลำดับเฟสและเฟสขาด K8AB-PW สำหรับแรงดันเกินและตก K8AB-PM ที่ตรวจแรงดันพร้อมป้องกันเฟส และ K8AB-PA ที่ตรวจแรงดันไม่สมดุลพร้อมป้องกันเฟส\n\nK8AB เลิกผลิตแล้ว หน้านี้ใช้เป็นข้อมูลอ้างอิงสำหรับเครื่องจักรที่ยังใช้งานอยู่",
+  "key_specs": [
+    {
+      "value": "22.5 mm",
+      "label_en": "Width",
+      "label_th": "ความกว้าง",
+      "note_en": "DIN Track or screw mounting",
+      "note_th": "ติดราง DIN หรือยึดสกรู"
+    },
+    {
+      "value": "6 mV–600 V",
+      "label_en": "Single-phase setting",
+      "label_th": "ช่วงตั้งค่าเฟสเดียว",
+      "note_en": "AC/DC, depending on model",
+      "note_th": "AC/DC ขึ้นอยู่กับรุ่น"
+    },
+    {
+      "value": "200–500 VAC",
+      "label_en": "Three-phase input",
+      "label_th": "อินพุต 3 เฟส",
+      "note_en": "Phase-to-phase, depending on model",
+      "note_th": "ระหว่างเฟส ขึ้นอยู่กับรุ่น"
+    },
+    {
+      "value": "6 A",
+      "label_en": "Relay output",
+      "label_th": "เอาต์พุตรีเลย์",
+      "note_en": "250 VAC or 30 VDC, resistive load",
+      "note_th": "250 VAC หรือ 30 VDC โหลดตัวต้านทาน"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "category-2",
+      "title_en": "Six monitoring types",
+      "title_th": "6 แบบการตรวจสอบ",
+      "body_en": "Covers voltage limits, asymmetry, phase sequence and phase loss",
+      "body_th": "ครอบคลุมแรงดัน ความไม่สมดุล ลำดับเฟส และเฟสขาด",
+      "note_en": "Depending on model",
+      "note_th": "ขึ้นอยู่กับรุ่น",
+      "image": ""
+    },
+    {
+      "icon": "activity",
+      "title_en": "Millivolt inputs",
+      "title_th": "อินพุตระดับมิลลิโวลต์",
+      "body_en": "Measures signals as low as 6 mV",
+      "body_th": "วัดสัญญาณได้ต่ำถึง 6 mV",
+      "note_en": "K8AB-VS1 and K8AB-VW1",
+      "note_th": "K8AB-VS1 และ K8AB-VW1",
+      "image": ""
+    },
+    {
+      "icon": "arrows-left-right",
+      "title_en": "Separate limit outputs",
+      "title_th": "เอาต์พุตแยกตามขีดจำกัด",
+      "body_en": "Upper and lower limits each switch their own relay",
+      "body_th": "ขีดจำกัดบนและล่างมีรีเลย์แยกกัน",
+      "note_en": "K8AB-VW, K8AB-PM and K8AB-PW",
+      "note_th": "K8AB-VW, K8AB-PM และ K8AB-PW",
+      "image": ""
+    },
+    {
+      "icon": "switch-horizontal",
+      "title_en": "Selectable supply voltage",
+      "title_th": "เลือกแรงดันระบบได้",
+      "body_en": "DIP switches set the rated three-phase voltage",
+      "body_th": "ตั้งแรงดันพิกัด 3 เฟสด้วย DIP switch",
+      "note_en": "K8AB-PM, K8AB-PA and K8AB-PW",
+      "note_th": "K8AB-PM, K8AB-PA และ K8AB-PW",
+      "image": ""
+    },
+    {
+      "icon": "stopwatch",
+      "title_en": "Startup lock",
+      "title_th": "ล็อกตอนเริ่มจ่ายไฟ",
+      "body_en": "Blocks alarms for 1 or 5 s after startup",
+      "body_th": "หน่วงการเตือน 1 หรือ 5 s หลังจ่ายไฟ",
+      "note_en": "Except K8AB-PH",
+      "note_th": "ยกเว้น K8AB-PH",
+      "image": ""
+    },
+    {
+      "icon": "bulb",
+      "title_en": "Status LEDs",
+      "title_th": "ไฟ LED แสดงสถานะ",
+      "body_en": "Show power, relay output and alarm state",
+      "body_th": "แสดงสถานะไฟเลี้ยง รีเลย์ และการเตือน",
+      "note_en": "No alarm LED on K8AB-PH",
+      "note_th": "K8AB-PH ไม่มี LED แสดงการเตือน",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Monitoring",
+      "title_th": "การตรวจสอบ",
+      "rows": [
+        {
+          "label_en": "Single-phase setting range",
+          "label_th": "ช่วงตั้งค่าเฟสเดียว",
+          "value": "6 mV–600 V AC/DC, depending on model"
+        },
+        {
+          "label_en": "Three-phase input",
+          "label_th": "อินพุต 3 เฟส",
+          "value": "200–500 VAC phase-to-phase, depending on model"
+        },
+        {
+          "label_en": "Startup lock",
+          "label_th": "เวลาล็อกตอนเริ่มจ่ายไฟ",
+          "value": "1 or 5 s (except K8AB-PH)"
+        }
+      ]
+    },
+    {
+      "title_en": "Output and mounting",
+      "title_th": "เอาต์พุตและการติดตั้ง",
+      "rows": [
+        {
+          "label_en": "Relay output",
+          "label_th": "เอาต์พุตรีเลย์",
+          "value": "1 or 2 SPDT contacts, 6 A at 250 VAC or 30 VDC"
+        },
+        {
+          "label_en": "Size",
+          "label_th": "ขนาด",
+          "value": "22.5 × 90 × 100 mm (W × H × D)"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Overvoltage and undervoltage alarms\nMotor supply phase loss checks\nPhase sequence checks\nThree-phase voltage asymmetry checks",
+  "applications_th": "แจ้งเตือนแรงดันเกินและแรงดันตก\nตรวจสอบเฟสขาดของไฟเลี้ยงมอเตอร์\nตรวจสอบลำดับเฟส\nตรวจสอบแรงดัน 3 เฟสไม่สมดุล",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Overvoltage and undervoltage alarms",
+      "title_th": "แจ้งเตือนแรงดันเกินและแรงดันตก"
+    },
+    {
+      "image": "",
+      "title_en": "Motor supply phase loss checks",
+      "title_th": "ตรวจสอบเฟสขาดของไฟเลี้ยงมอเตอร์"
+    },
+    {
+      "image": "",
+      "title_en": "Phase sequence checks",
+      "title_th": "ตรวจสอบลำดับเฟส"
+    },
+    {
+      "image": "",
+      "title_en": "Three-phase voltage asymmetry checks",
+      "title_th": "ตรวจสอบแรงดัน 3 เฟสไม่สมดุล"
+    }
+  ],
+  "catalog_url": "",
+  "model_prefixes": "K8AB-",
+  "sources": [
+    {
+      "label": "K8AB-VS instruction manual, Japanese (9419051-1 E)",
+      "url": "https://socialsolution.omron.com/aso/download/K8AB-VS_E.pdf"
+    },
+    {
+      "label": "K8AB-VW instruction manual, Japanese (9419052-0 C)",
+      "url": "https://socialsolution.omron.com/aso/download/K8AB-VW_C.pdf"
+    },
+    {
+      "label": "K8AB-PH instruction manual, Japanese (9419054-6 C)",
+      "url": "https://socialsolution.omron.com/aso/download/K8AB-PH_C.pdf"
+    },
+    {
+      "label": "K8AB-PM instruction manual, Japanese (9419056-2 C)",
+      "url": "https://socialsolution.omron.com/aso/download/K8AB-PM_C.pdf"
+    },
+    {
+      "label": "K8AB-PA instruction manual, Japanese (9419053-8 C)",
+      "url": "https://socialsolution.omron.com/aso/download/K8AB-PA_C.pdf"
+    },
+    {
+      "label": "K8AB-PW instruction manual, Japanese (9419057-0 C)",
+      "url": "https://socialsolution.omron.com/aso/download/K8AB-PW_C.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": true,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Input impedance (single-phase types)",
+        "label_th": "อิมพีแดนซ์อินพุต (รุ่นเฟสเดียว)",
+        "value": "mV ranges: 9 kΩ min.; 1–150 V ranges: 100 kΩ min.; 20–600 V ranges: 1 MΩ min."
+      },
+      {
+        "label_en": "Overload capacity",
+        "label_th": "ความทนโหลดเกิน",
+        "value": "115% of maximum input continuous, 125% for 10 s"
+      },
+      {
+        "label_en": "Allowable supply voltage (single-phase types)",
+        "label_th": "ช่วงไฟเลี้ยงที่ใช้ได้ (รุ่นเฟสเดียว)",
+        "value": "85–110% of rated voltage"
+      },
+      {
+        "label_en": "Relay rating",
+        "label_th": "พิกัดรีเลย์",
+        "value": "6 A at 250 VAC or 30 VDC, resistive load; 1,500 VA / 180 W max."
+      },
+      {
+        "label_en": "Minimum relay load",
+        "label_th": "โหลดรีเลย์ต่ำสุด",
+        "value": "5 VDC, 10 mA (reference)"
+      },
+      {
+        "label_en": "Relay life",
+        "label_th": "อายุรีเลย์",
+        "value": "Mechanical: 10 million operations min.; electrical: make 50,000, break 30,000 (at 20 °C)"
+      },
+      {
+        "label_en": "Terminals",
+        "label_th": "ขั้วต่อ",
+        "value": "Screw terminals, 0.49 N·m; recommended wire AWG18 or AWG16 with ferrules"
+      },
+      {
+        "label_en": "Mounting",
+        "label_th": "การติดตั้ง",
+        "value": "DIN Track or screws"
+      },
+      {
+        "label_en": "Dimensions",
+        "label_th": "ขนาด",
+        "value": "22.5 × 90 × 100 mm (W × H × D)"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "20 MΩ min. (at 500 V)"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันฉนวน",
+        "value": "2,000 V for 1 min between all external terminals and case"
+      },
+      {
+        "label_en": "Noise immunity",
+        "label_th": "ความทนสัญญาณรบกวน",
+        "value": "±1,500 V at power supply terminals, normal and common mode"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ความทนการสั่นสะเทือน",
+        "value": "10–55 Hz, 50 m/s², 10 sweeps of 5 min each in X, Y and Z directions"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ความทนแรงกระแทก",
+        "value": "150 m/s² (relay contacts: 100 m/s²), 3 times each in 6 directions"
+      },
+      {
+        "label_en": "Installation environment",
+        "label_th": "สภาพแวดล้อมการติดตั้ง",
+        "value": "Installation category III, pollution degree 2"
+      },
+      {
+        "label_en": "Applicable standards",
+        "label_th": "มาตรฐาน",
+        "value": "EN 60255-5/-6, EN 60664-1 (safety), EN 61326+A1 (EMC, industrial)"
+      }
+    ],
+    "columns": [
+      {
+        "key": "function",
+        "label_en": "Monitoring function",
+        "label_th": "ฟังก์ชันตรวจสอบ",
+        "unit": "",
+        "tab": "Input",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "setting",
+        "label_en": "Setting range, AC/DC",
+        "label_th": "ช่วงตั้งค่า AC/DC",
+        "unit": "",
+        "tab": "Input",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "pp",
+        "label_en": "Phase-to-phase input",
+        "label_th": "อินพุตระหว่างเฟส",
+        "unit": "VAC",
+        "tab": "Input",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "pn",
+        "label_en": "Phase-to-neutral input",
+        "label_th": "อินพุตเฟสกับนิวทรัล",
+        "unit": "VAC",
+        "tab": "Input",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "supply",
+        "label_en": "Power supply",
+        "label_th": "ไฟเลี้ยง",
+        "unit": "",
+        "tab": "Input",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "power",
+        "label_en": "Power consumption",
+        "label_th": "กำลังไฟฟ้า",
+        "unit": "VA max.",
+        "tab": "Input",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "output",
+        "label_en": "Relay output",
+        "label_th": "เอาต์พุตรีเลย์",
+        "unit": "",
+        "tab": "Operation",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "knobs",
+        "label_en": "Settings",
+        "label_th": "ค่าที่ตั้งได้",
+        "unit": "",
+        "tab": "Operation",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "time",
+        "label_en": "Operating time",
+        "label_th": "เวลาทำงาน",
+        "unit": "s",
+        "tab": "Operation",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "lock",
+        "label_en": "Startup lock",
+        "label_th": "เวลาล็อกตอนเริ่มจ่ายไฟ",
+        "unit": "s",
+        "tab": "Operation",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "K8AB-VS1",
+        "base_model": "K8AB-VS",
+        "specs": {
+          "function": "Over- or undervoltage",
+          "setting": "6–60 / 10–100 / 30–300 mV",
+          "pp": "–",
+          "pn": "–",
+          "supply": "24 VAC/DC, 100/115 VAC or 200/230 VAC",
+          "power": "5",
+          "output": "1 × SPDT",
+          "knobs": "Operating value 10–100%, hysteresis 5–50%",
+          "time": "0.1–30",
+          "lock": "1 or 5"
+        }
+      },
+      {
+        "model_code": "K8AB-VS2",
+        "base_model": "K8AB-VS",
+        "specs": {
+          "function": "Over- or undervoltage",
+          "setting": "1–10 / 3–30 / 15–150 V",
+          "pp": "–",
+          "pn": "–",
+          "supply": "24 VAC/DC, 100/115 VAC or 200/230 VAC",
+          "power": "5",
+          "output": "1 × SPDT",
+          "knobs": "Operating value 10–100%, hysteresis 5–50%",
+          "time": "0.1–30",
+          "lock": "1 or 5"
+        }
+      },
+      {
+        "model_code": "K8AB-VS3",
+        "base_model": "K8AB-VS",
+        "specs": {
+          "function": "Over- or undervoltage",
+          "setting": "20–200 / 30–300 / 60–600 V",
+          "pp": "–",
+          "pn": "–",
+          "supply": "24 VAC/DC, 100/115 VAC or 200/230 VAC",
+          "power": "5",
+          "output": "1 × SPDT",
+          "knobs": "Operating value 10–100%, hysteresis 5–50%",
+          "time": "0.1–30",
+          "lock": "1 or 5"
+        }
+      },
+      {
+        "model_code": "K8AB-VW1",
+        "base_model": "K8AB-VW",
+        "specs": {
+          "function": "Over- and undervoltage",
+          "setting": "6–60 / 10–100 / 30–300 mV",
+          "pp": "–",
+          "pn": "–",
+          "supply": "24 VDC, 24 VAC, 100/115 VAC or 200/230 VAC",
+          "power": "5",
+          "output": "2 × SPDT",
+          "knobs": "Two operating values, 10–100% each",
+          "time": "0.1–30",
+          "lock": "1 or 5"
+        }
+      },
+      {
+        "model_code": "K8AB-VW2",
+        "base_model": "K8AB-VW",
+        "specs": {
+          "function": "Over- and undervoltage",
+          "setting": "1–10 / 3–30 / 15–150 V",
+          "pp": "–",
+          "pn": "–",
+          "supply": "24 VDC, 24 VAC, 100/115 VAC or 200/230 VAC",
+          "power": "5",
+          "output": "2 × SPDT",
+          "knobs": "Two operating values, 10–100% each",
+          "time": "0.1–30",
+          "lock": "1 or 5"
+        }
+      },
+      {
+        "model_code": "K8AB-VW3",
+        "base_model": "K8AB-VW",
+        "specs": {
+          "function": "Over- and undervoltage",
+          "setting": "20–200 / 30–300 / 60–600 V",
+          "pp": "–",
+          "pn": "–",
+          "supply": "24 VDC, 24 VAC, 100/115 VAC or 200/230 VAC",
+          "power": "5",
+          "output": "2 × SPDT",
+          "knobs": "Two operating values, 10–100% each",
+          "time": "0.1–30",
+          "lock": "1 or 5"
+        }
+      },
+      {
+        "model_code": "K8AB-PH1",
+        "base_model": "K8AB-PH",
+        "specs": {
+          "function": "Phase sequence and loss",
+          "setting": "–",
+          "pp": "200–500",
+          "pn": "–",
+          "supply": "From the monitored input",
+          "power": "25",
+          "output": "1 × SPDT",
+          "knobs": "None",
+          "time": "–",
+          "lock": "–"
+        }
+      },
+      {
+        "model_code": "K8AB-PM1",
+        "base_model": "K8AB-PM",
+        "specs": {
+          "function": "Over-/undervoltage, phase sequence and loss",
+          "setting": "–",
+          "pp": "200 / 220 / 230 / 240",
+          "pn": "115 / 127 / 133 / 138",
+          "supply": "From the monitored input",
+          "power": "25",
+          "output": "2 × SPDT",
+          "knobs": "Upper limit, lower limit, operating time",
+          "time": "–",
+          "lock": "1 or 5"
+        }
+      },
+      {
+        "model_code": "K8AB-PM2",
+        "base_model": "K8AB-PM",
+        "specs": {
+          "function": "Over-/undervoltage, phase sequence and loss",
+          "setting": "–",
+          "pp": "380 / 400 / 415 / 480",
+          "pn": "220 / 230 / 240 / 277",
+          "supply": "From the monitored input",
+          "power": "45",
+          "output": "2 × SPDT",
+          "knobs": "Upper limit, lower limit, operating time",
+          "time": "–",
+          "lock": "1 or 5"
+        }
+      },
+      {
+        "model_code": "K8AB-PA1",
+        "base_model": "K8AB-PA",
+        "specs": {
+          "function": "Asymmetry, phase sequence and loss",
+          "setting": "–",
+          "pp": "200 / 220 / 230 / 240",
+          "pn": "115 / 127 / 133 / 138",
+          "supply": "From the monitored input",
+          "power": "25",
+          "output": "1 × SPDT",
+          "knobs": "Asymmetry 2–22%, operating time",
+          "time": "–",
+          "lock": "1 or 5"
+        }
+      },
+      {
+        "model_code": "K8AB-PA2",
+        "base_model": "K8AB-PA",
+        "specs": {
+          "function": "Asymmetry, phase sequence and loss",
+          "setting": "–",
+          "pp": "380 / 400 / 415 / 480",
+          "pn": "220 / 230 / 240 / 277",
+          "supply": "From the monitored input",
+          "power": "45",
+          "output": "1 × SPDT",
+          "knobs": "Asymmetry 2–22%, operating time",
+          "time": "–",
+          "lock": "1 or 5"
+        }
+      },
+      {
+        "model_code": "K8AB-PW1",
+        "base_model": "K8AB-PW",
+        "specs": {
+          "function": "Over- and undervoltage (3-phase)",
+          "setting": "–",
+          "pp": "200 / 220 / 230 / 240",
+          "pn": "115 / 127 / 133 / 138",
+          "supply": "From the monitored input",
+          "power": "25",
+          "output": "2 × SPDT",
+          "knobs": "Upper limit, lower limit, operating time",
+          "time": "–",
+          "lock": "1 or 5"
+        }
+      },
+      {
+        "model_code": "K8AB-PW2",
+        "base_model": "K8AB-PW",
+        "specs": {
+          "function": "Over- and undervoltage (3-phase)",
+          "setting": "–",
+          "pp": "380 / 400 / 415 / 480",
+          "pn": "220 / 230 / 240 / 277",
+          "supply": "From the monitored input",
+          "power": "45",
+          "output": "2 × SPDT",
+          "knobs": "Upper limit, lower limit, operating time",
+          "time": "–",
+          "lock": "1 or 5"
+        }
+      }
+    ],
+    "accessories": []
+  },
+  "_report": {
+    "status": "partial",
+    "comparison_sources": [
+      {
+        "label": "K8AB-VS instruction manual, Japanese (9419051-1 E)",
+        "url": "https://socialsolution.omron.com/aso/download/K8AB-VS_E.pdf"
+      },
+      {
+        "label": "K8AB-VW instruction manual, Japanese (9419052-0 C)",
+        "url": "https://socialsolution.omron.com/aso/download/K8AB-VW_C.pdf"
+      },
+      {
+        "label": "K8AB-PH instruction manual, Japanese (9419054-6 C)",
+        "url": "https://socialsolution.omron.com/aso/download/K8AB-PH_C.pdf"
+      },
+      {
+        "label": "K8AB-PM instruction manual, Japanese (9419056-2 C)",
+        "url": "https://socialsolution.omron.com/aso/download/K8AB-PM_C.pdf"
+      },
+      {
+        "label": "K8AB-PA instruction manual, Japanese (9419053-8 C)",
+        "url": "https://socialsolution.omron.com/aso/download/K8AB-PA_C.pdf"
+      },
+      {
+        "label": "K8AB-PW instruction manual, Japanese (9419057-0 C)",
+        "url": "https://socialsolution.omron.com/aso/download/K8AB-PW_C.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / key_specs / highlights / spec_groups",
+        "text": "Whole text",
+        "why": "Summarized and translated from the six Japanese instruction manuals (1 page each)."
+      },
+      {
+        "field": "applications_en / application_items",
+        "text": "Overvoltage and undervoltage alarms; Motor supply phase loss checks; Phase sequence checks; Three-phase voltage asymmetry checks",
+        "why": "The manuals have no application list. Derived from the monitoring functions."
+      }
+    ],
+    "review": [
+      {
+        "field": "discontinued",
+        "text": "is_legacy = true",
+        "why": "Discontinued March 2015: seen only in search results for omron.com.au. The page itself returns 403. The date is not shown on the site.",
+        "source": "https://www.omron.com.au/products/family/1610/lineup.html"
+      },
+      {
+        "field": "replacement",
+        "text": "No replacement shown",
+        "why": "A search result for the Omron Japan notice names K8AK-VS2 / K8AK-VS3 for K8AB-VS2-J / VS3-J and none for VS1-J, with different ratings. The PDF returns 403. The K8AK is not in the database, and no source says the K8DT replaces the K8AB.",
+        "source": "https://www.fa.omron.co.jp/data_pdf/closed/2013045c.pdf (search result only)"
+      },
+      {
+        "field": "scope",
+        "text": "K8AB-VS, VW, PH, PM, PA, PW only",
+        "why": "The K8AB family also has other types, such as K8AB-AS (current) and K8AB-TH (temperature). The prefix K8AB- would also link those products to this voltage series if they are added later.",
+        "source": "https://socialsolution.omron.com/aso/download/index_J.html"
+      },
+      {
+        "field": "setting VW2",
+        "text": "1–10 / 3–30 / 15–150 V",
+        "why": "The K8AB-VW manual prints 3-10 V for the middle range. 3-30 V is shown because the K8AB-VS manual and search results for the omron.com.au CAD page give 3-30 V.",
+        "source": "9419052-0 C vs 9419051-1 E"
+      },
+      {
+        "field": "pn (PM1, PA1, PW1)",
+        "text": "115 / 127 / 133 / 138 VAC",
+        "why": "The ratings table of the same manual prints 139 V; its DIP switch table prints 138 V. Search results for omron.com.au also give 138 V.",
+        "source": "9419056-2 C, 9419053-8 C, 9419057-0 C"
+      },
+      {
+        "field": "pn (PM2, PA2, PW2)",
+        "text": "220 / 230 / 240 / 277 VAC",
+        "why": "The ratings table of the same manual prints 219 and 231 V; its DIP switch table prints 220 and 230 V. Search results for omron.com.au also give 220 and 230 V.",
+        "source": "9419056-2 C, 9419053-8 C, 9419057-0 C"
+      },
+      {
+        "field": "supply VW",
+        "text": "24 VDC, 24 VAC, 100/115 VAC or 200/230 VAC",
+        "why": "This is the older K8AB-VW manual (24 VDC and 24 VAC as separate versions). The index page links the newer revision to the same file. Later units may have one 24 VAC/DC version, like the K8AB-VS.",
+        "source": "9419052-0 C"
+      },
+      {
+        "field": "power VS, VW",
+        "text": "5 VA max.",
+        "why": "Highest value over the supply versions. K8AB-VS: 24 V 5 VA/1 W, 100/115 V 4 VA, 200/230 V 5 VA. K8AB-VW: 24 VDC 1 W, 24 VAC 4 VA, 100/115 V 4 VA, 200/230 V 5 VA.",
+        "source": "9419051-1 E, 9419052-0 C"
+      },
+      {
+        "field": "time (PM, PA, PW)",
+        "text": "–",
+        "why": "These types have an operating time knob, but the manuals do not give its range. The setting ranges of the upper and lower limits are also not given.",
+        "source": "9419056-2 C, 9419053-8 C, 9419057-0 C"
+      },
+      {
+        "field": "model K8AB-PH1",
+        "text": "K8AB-PH1",
+        "why": "The manual names only K8AB-PH. The code K8AB-PH1 comes from search results for the K8AB catalog N141-E1-01.",
+        "source": "9419054-6 C; N141-E1-01 (search result only)"
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "label": "K8AB series catalog (N141-E1-01), host does not resolve",
+        "url": "https://edata.omron.com.au/eData/LVSG/N141-E1-01.pdf"
+      },
+      {
+        "label": "K8AB leaflet (N140-E1-02), host does not resolve",
+        "url": "https://edata.omron.com.au/eData/LVSG/N140-E1-02.pdf"
+      },
+      {
+        "label": "K8AB-PM datasheet (N146-E1-02), host does not resolve",
+        "url": "https://edata.omron.com.au/eData/LVSG/N146-E1-02.pdf"
+      },
+      {
+        "label": "K8AB-PA datasheet (N147-E1-02), host does not resolve",
+        "url": "https://edata.omron.com.au/eData/LVSG/N147-E1-02.pdf"
+      },
+      {
+        "label": "K8AB specifications page, 403",
+        "url": "https://www.omron.com.au/products/family/1610/specification.html"
+      },
+      {
+        "label": "Discontinuation notice 2013045c (Japanese), 403",
+        "url": "https://www.fa.omron.co.jp/data_pdf/closed/2013045c.pdf"
+      }
+    ]
+  }
+}

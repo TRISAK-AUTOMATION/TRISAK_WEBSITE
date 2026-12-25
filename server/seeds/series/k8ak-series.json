@@ -1,0 +1,650 @@
+{
+  "name": "K8AK Series",
+  "slug": "k8ak-series",
+  "tagline": "Single-phase current monitoring relays for overcurrent and undercurrent, 22.5 mm wide.",
+  "tagline_th": "รีเลย์ตรวจสอบกระแสเฟสเดียว สำหรับกระแสเกินและกระแสต่ำ ตัวเครื่องกว้าง 22.5 mm",
+  "description": "The K8AK current relays watch a single-phase load and switch an output when the current goes above or below the set limit. They are used to monitor current in industrial facilities and equipment.\n\nThe K8AK-AS checks for overcurrent or undercurrent and has one relay output. The K8AK-AW checks two limits at the same time, with a separate setting and relay output for each. It can also use both limits on the same side, so that the first one works as a pre-alarm.\n\nBoth types come in three input versions. Version 1 measures up to 500 mA. Version 2 measures up to 8 A (K8AK-AS2) or 5 A (K8AK-AW2) and also works with commercial current transformers (CTs). Version 3 measures 10 to 200 A through the Omron K8AC-CT200L CT, and it is the version to use for motor loads.",
+  "description_th": "รีเลย์กระแส K8AK ตรวจวัดกระแสของโหลดเฟสเดียว และสั่งงานเอาต์พุตเมื่อกระแสสูงหรือต่ำกว่าค่าที่ตั้งไว้ ใช้ตรวจสอบกระแสในโรงงานและเครื่องจักรอุตสาหกรรม\n\nK8AK-AS ตรวจกระแสเกินหรือกระแสต่ำอย่างใดอย่างหนึ่ง มีเอาต์พุตรีเลย์ 1 ชุด ส่วน K8AK-AW ตรวจสองขีดจำกัดพร้อมกัน โดยแยกการตั้งค่าและเอาต์พุตรีเลย์ของแต่ละขีดจำกัด และยังตั้งให้ทั้งสองขีดจำกัดอยู่ด้านเดียวกันได้ เพื่อใช้ค่าแรกเป็นการเตือนล่วงหน้า\n\nทั้งสองแบบมีอินพุตให้เลือก 3 รุ่น รุ่น 1 วัดได้ถึง 500 mA รุ่น 2 วัดได้ถึง 8 A (K8AK-AS2) หรือ 5 A (K8AK-AW2) และใช้กับหม้อแปลงกระแส (CT) ทั่วไปได้ รุ่น 3 วัดได้ 10 ถึง 200 A ผ่าน CT ของ Omron รุ่น K8AC-CT200L และเป็นรุ่นที่ต้องใช้กับโหลดมอเตอร์",
+  "key_specs": [
+    {
+      "value": "2 mA–200 A",
+      "label_en": "Setting range",
+      "label_th": "ช่วงตั้งค่ากระแส",
+      "note_en": "Depending on model",
+      "note_th": "ขึ้นอยู่กับรุ่น"
+    },
+    {
+      "value": "0.1–30 s",
+      "label_en": "Operating time",
+      "label_th": "เวลาทำงาน",
+      "note_en": "Adjustable",
+      "note_th": "ปรับตั้งได้"
+    },
+    {
+      "value": "5 A",
+      "label_en": "Relay output",
+      "label_th": "เอาต์พุตรีเลย์",
+      "note_en": "250 VAC or 30 VDC, resistive load",
+      "note_th": "250 VAC หรือ 30 VDC โหลดตัวต้านทาน"
+    },
+    {
+      "value": "22.5 mm",
+      "label_en": "Width",
+      "label_th": "ความกว้าง",
+      "note_en": "DIN Track mounting",
+      "note_th": "ติดราง DIN"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "activity",
+      "title_en": "Two limits together",
+      "title_th": "ตรวจสองขีดจำกัดพร้อมกัน",
+      "body_en": "One relay watches overcurrent and undercurrent simultaneously",
+      "body_th": "รีเลย์ตัวเดียวตรวจทั้งกระแสเกินและกระแสต่ำ",
+      "note_en": "K8AK-AW",
+      "note_th": "K8AK-AW",
+      "image": ""
+    },
+    {
+      "icon": "alert-triangle",
+      "title_en": "Pre-alarm mode",
+      "title_th": "โหมดเตือนล่วงหน้า",
+      "body_en": "Warns at a first limit before the main alarm",
+      "body_th": "เตือนที่ขีดจำกัดแรกก่อนถึงการเตือนหลัก",
+      "note_en": "K8AK-AW",
+      "note_th": "K8AK-AW",
+      "image": ""
+    },
+    {
+      "icon": "gauge",
+      "title_en": "Wide current range",
+      "title_th": "ช่วงกระแสกว้าง",
+      "body_en": "Measures small signals and loads up to 200 A",
+      "body_th": "วัดได้ตั้งแต่สัญญาณต่ำจนถึงโหลด 200 A",
+      "note_en": "Over 8 A needs the K8AC-CT200L",
+      "note_th": "เกิน 8 A ต้องใช้ K8AC-CT200L",
+      "image": ""
+    },
+    {
+      "icon": "stopwatch",
+      "title_en": "Startup lock",
+      "title_th": "ล็อกตอนเริ่มทำงาน",
+      "body_en": "Ignores inrush current for up to 30 s",
+      "body_th": "ไม่เตือนจากกระแสกระชากได้นานถึง 30 s",
+      "note_en": "Overcurrent operation only",
+      "note_th": "เฉพาะการตรวจกระแสเกิน",
+      "image": ""
+    },
+    {
+      "icon": "refresh",
+      "title_en": "Selectable reset",
+      "title_th": "เลือกวิธีรีเซ็ตได้",
+      "body_en": "DIP switch sets manual or automatic resetting",
+      "body_th": "ตั้งรีเซ็ตเองหรืออัตโนมัติด้วย DIP switch",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "bulb",
+      "title_en": "Status LEDs",
+      "title_th": "ไฟ LED แสดงสถานะ",
+      "body_en": "Show power, relay output and alarm state",
+      "body_th": "แสดงสถานะไฟเลี้ยง รีเลย์ และการเตือน",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "shield",
+      "title_en": "Isolated inputs",
+      "title_th": "อินพุตแยกวงจร",
+      "body_en": "Current inputs are separated from the power supply",
+      "body_th": "อินพุตกระแสแยกจากวงจรไฟเลี้ยง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Monitoring",
+      "title_th": "การตรวจสอบ",
+      "rows": [
+        {
+          "label_en": "Setting range",
+          "label_th": "ช่วงตั้งค่ากระแส",
+          "value": "2 mA–200 A, depending on model"
+        },
+        {
+          "label_en": "Operating time",
+          "label_th": "เวลาทำงาน",
+          "value": "0.1–30 s"
+        },
+        {
+          "label_en": "Startup lock",
+          "label_th": "เวลาล็อกตอนเริ่มทำงาน",
+          "value": "0–30 s, overcurrent operation only"
+        }
+      ]
+    },
+    {
+      "title_en": "Output and mounting",
+      "title_th": "เอาต์พุตและการติดตั้ง",
+      "rows": [
+        {
+          "label_en": "Relay output",
+          "label_th": "เอาต์พุตรีเลย์",
+          "value": "1 or 2 SPDT contacts, 5 A at 250 VAC or 30 VDC"
+        },
+        {
+          "label_en": "Power supply",
+          "label_th": "ไฟเลี้ยง",
+          "value": "24 VAC/DC or 100–240 VAC"
+        },
+        {
+          "label_en": "Size",
+          "label_th": "ขนาด",
+          "value": "22.5 × 90 × 100 mm (W × H × D)"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Overload and idling checks on underwater pumps\nDetecting burnt-out light bulbs\nMotor overload monitoring",
+  "applications_th": "ตรวจสอบปั๊มจุ่มทำงานเกินกำลังหรือเดินตัวเปล่า\nตรวจจับหลอดไฟขาด\nตรวจสอบมอเตอร์ทำงานเกินกำลัง",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Overload and idling checks on underwater pumps",
+      "title_th": "ตรวจสอบปั๊มจุ่มทำงานเกินกำลังหรือเดินตัวเปล่า"
+    },
+    {
+      "image": "",
+      "title_en": "Detecting burnt-out light bulbs",
+      "title_th": "ตรวจจับหลอดไฟขาด"
+    },
+    {
+      "image": "",
+      "title_en": "Motor overload monitoring",
+      "title_th": "ตรวจสอบมอเตอร์ทำงานเกินกำลัง"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/brochure/en/k8ak_k8ds_series_measuring_and_monitoring_relays_brochure_en.pdf?v=1677332028",
+  "model_prefixes": "K8AK-",
+  "sources": [
+    {
+      "label": "K8AK-AS datasheet (N179-E1-04)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/n179_k8ak-as_1-phase_current_relay_datasheet_en.pdf?v=2"
+    },
+    {
+      "label": "K8AK-AW datasheet (N180-E1-05)",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/n180_k8ak-aw_1-phase_overcurrent_undercurrent_relay_datasheet_en.pdf?v=1"
+    },
+    {
+      "label": "K8AK / K8DS brochure",
+      "url": "https://files.omron.eu/downloads/latest/brochure/en/k8ak_k8ds_series_measuring_and_monitoring_relays_brochure_en.pdf?v=1677332028"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Power supply",
+        "label_th": "ไฟเลี้ยง",
+        "value": "24 VAC/DC or 100–240 VAC, chosen when ordering"
+      },
+      {
+        "label_en": "Power consumption",
+        "label_th": "กำลังไฟฟ้า",
+        "value": "24 VAC/DC: 2.0 VA / 1.1 W max.; 100–240 VAC: 4.6 VA max."
+      },
+      {
+        "label_en": "Allowable supply voltage",
+        "label_th": "ช่วงไฟเลี้ยงที่ใช้ได้",
+        "value": "85–110% of rated voltage, 50/60 Hz ±5 Hz"
+      },
+      {
+        "label_en": "Operating value setting",
+        "label_th": "การตั้งค่าทำงาน",
+        "value": "10–100% of the maximum of the setting range"
+      },
+      {
+        "label_en": "Operating time",
+        "label_th": "เวลาทำงาน",
+        "value": "0.1–30 s"
+      },
+      {
+        "label_en": "Startup lock",
+        "label_th": "เวลาล็อกตอนเริ่มทำงาน",
+        "value": "0–30 s, overcurrent operation only"
+      },
+      {
+        "label_en": "Reset method",
+        "label_th": "วิธีรีเซ็ต",
+        "value": "Manual or automatic (DIP switch); manual: turn off the supply for 1 s or longer"
+      },
+      {
+        "label_en": "Repeat accuracy",
+        "label_th": "ความแม่นยำซ้ำ",
+        "value": "Operating value: ±0.5% full scale; operating time: ±50 ms (at 25 °C, 65% RH)"
+      },
+      {
+        "label_en": "Relay rating",
+        "label_th": "พิกัดรีเลย์",
+        "value": "5 A at 250 VAC or 30 VDC, resistive load; 1,250 VA / 150 W max."
+      },
+      {
+        "label_en": "Minimum relay load",
+        "label_th": "โหลดรีเลย์ต่ำสุด",
+        "value": "5 VDC, 10 mA (reference)"
+      },
+      {
+        "label_en": "Relay life",
+        "label_th": "อายุรีเลย์",
+        "value": "Mechanical: 10 million operations min.; electrical: 50,000 at 5 A, 100,000 at 3 A"
+      },
+      {
+        "label_en": "Indicators",
+        "label_th": "ไฟแสดงสถานะ",
+        "value": "Power (green), relay output (yellow), alarm (red)"
+      },
+      {
+        "label_en": "Switch-mode power supply loads",
+        "label_th": "โหลดแหล่งจ่ายไฟสวิตชิ่ง",
+        "value": "Cannot be monitored"
+      },
+      {
+        "label_en": "Operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "-20 to 60 °C (no condensation or icing)"
+      },
+      {
+        "label_en": "Storage temperature",
+        "label_th": "อุณหภูมิจัดเก็บ",
+        "value": "-25 to 65 °C (no condensation or icing)"
+      },
+      {
+        "label_en": "Operating humidity",
+        "label_th": "ความชื้นใช้งาน",
+        "value": "25–85% (no condensation)"
+      },
+      {
+        "label_en": "Altitude",
+        "label_th": "ระดับความสูง",
+        "value": "2,000 m max."
+      },
+      {
+        "label_en": "Terminals",
+        "label_th": "ขั้วต่อ",
+        "value": "Screw terminals, 0.49–0.59 N·m; solid wire 2.5 mm², or AWG16 / AWG18 twisted wire with ferrules"
+      },
+      {
+        "label_en": "Mounting",
+        "label_th": "การติดตั้ง",
+        "value": "DIN Track"
+      },
+      {
+        "label_en": "Dimensions",
+        "label_th": "ขนาด",
+        "value": "22.5 × 90 × 100 mm (W × H × D)"
+      },
+      {
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "value": "Approx. 150 g"
+      },
+      {
+        "label_en": "Case",
+        "label_th": "ตัวเครื่อง",
+        "value": "PC and ABS, UL 94 V-0"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "20 MΩ min."
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดันฉนวน",
+        "value": "2,000 VAC for 1 min"
+      },
+      {
+        "label_en": "Noise immunity",
+        "label_th": "ความทนสัญญาณรบกวน",
+        "value": "1,500 V at power supply terminals, common and normal mode"
+      },
+      {
+        "label_en": "Vibration resistance",
+        "label_th": "ความทนการสั่นสะเทือน",
+        "value": "10–55 Hz, 0.35 mm single amplitude, 10 sweeps of 5 min each in X, Y and Z directions"
+      },
+      {
+        "label_en": "Shock resistance",
+        "label_th": "ความทนแรงกระแทก",
+        "value": "100 m/s², 3 times each in 6 directions"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "Terminals: IP20"
+      },
+      {
+        "label_en": "Applicable standards",
+        "label_th": "มาตรฐาน",
+        "value": "EN 60947-5-1 (safety and EMC), UL 508 (Recognition), CSA C22.2 No.14, KC, CCC GB/T 14048.5; units with lot number suffix HI have no CSA, KC or CCC"
+      }
+    ],
+    "columns": [
+      {
+        "key": "function",
+        "label_en": "Monitoring function",
+        "label_th": "ฟังก์ชันตรวจสอบ",
+        "unit": "",
+        "tab": "Input",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "setting",
+        "label_en": "Setting ranges",
+        "label_th": "ช่วงตั้งค่า",
+        "unit": "",
+        "tab": "Input",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "terminals",
+        "label_en": "Input terminal per range",
+        "label_th": "ขั้วอินพุตของแต่ละช่วง",
+        "unit": "",
+        "tab": "Input",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "current",
+        "label_en": "Input current type",
+        "label_th": "ชนิดกระแสอินพุต",
+        "unit": "",
+        "tab": "Input",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "input",
+        "label_en": "Connection",
+        "label_th": "การต่ออินพุต",
+        "unit": "",
+        "tab": "Input",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "impedance",
+        "label_en": "Input impedance, approx.",
+        "label_th": "อิมพีแดนซ์อินพุต (ประมาณ)",
+        "unit": "Ω",
+        "tab": "Input",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "overload",
+        "label_en": "Overload capacity",
+        "label_th": "ความทนโหลดเกิน",
+        "unit": "",
+        "tab": "Input",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "motor",
+        "label_en": "Motor loads",
+        "label_th": "ใช้กับโหลดมอเตอร์",
+        "unit": "",
+        "tab": "Input",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "output",
+        "label_en": "Relay output",
+        "label_th": "เอาต์พุตรีเลย์",
+        "unit": "",
+        "tab": "Operation",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "drive",
+        "label_en": "Relay operation",
+        "label_th": "การทำงานของรีเลย์",
+        "unit": "",
+        "tab": "Operation",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "modes",
+        "label_en": "Operating modes",
+        "label_th": "โหมดการทำงาน",
+        "unit": "",
+        "tab": "Operation",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "hys",
+        "label_en": "Reset hysteresis",
+        "label_th": "ฮิสเทอรีซิสตอนรีเซ็ต",
+        "unit": "",
+        "tab": "Operation",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "K8AK-AS1",
+        "base_model": "K8AK-AS",
+        "specs": {
+          "function": "Over- or undercurrent",
+          "setting": "2–20 / 10–100 / 50–500 mA",
+          "terminals": "I1 / I2 / I3",
+          "current": "DC or AC (45–65 Hz)",
+          "input": "Direct",
+          "impedance": "5 / 1 / 0.2",
+          "overload": "120% continuous, 150% for 1 s",
+          "motor": "No",
+          "output": "1 × SPDT",
+          "drive": "Normally open or normally closed",
+          "modes": "Overcurrent; undercurrent",
+          "hys": "5–50% of operating value"
+        }
+      },
+      {
+        "model_code": "K8AK-AS2",
+        "base_model": "K8AK-AS",
+        "specs": {
+          "function": "Over- or undercurrent",
+          "setting": "0.1–1 / 0.5–5 / 0.8–8 A",
+          "terminals": "I1 / I2 / I3",
+          "current": "DC or AC (45–65 Hz)",
+          "input": "Direct; commercial CT on 1 A and 5 A ranges",
+          "impedance": "0.12 / 0.02 / 0.02",
+          "overload": "120% continuous, 150% for 1 s",
+          "motor": "No",
+          "output": "1 × SPDT",
+          "drive": "Normally open or normally closed",
+          "modes": "Overcurrent; undercurrent",
+          "hys": "5–50% of operating value"
+        }
+      },
+      {
+        "model_code": "K8AK-AS3",
+        "base_model": "K8AK-AS",
+        "specs": {
+          "function": "Over- or undercurrent",
+          "setting": "10–100 / 20–200 A",
+          "terminals": "I2 / I3",
+          "current": "AC (45–65 Hz)",
+          "input": "K8AC-CT200L only",
+          "impedance": "–",
+          "overload": "120% continuous, 200% for 30 s, 600% for 1 s",
+          "motor": "Yes",
+          "output": "1 × SPDT",
+          "drive": "Normally open or normally closed",
+          "modes": "Overcurrent; undercurrent",
+          "hys": "5–50% of operating value"
+        }
+      },
+      {
+        "model_code": "K8AK-AW1",
+        "base_model": "K8AK-AW",
+        "specs": {
+          "function": "Over- and undercurrent, together",
+          "setting": "2–20 / 10–100 / 50–500 mA",
+          "terminals": "I1 / I2 / I3",
+          "current": "DC or AC (45–65 Hz)",
+          "input": "Direct",
+          "impedance": "5 / 1 / 0.2",
+          "overload": "120% continuous, 150% for 1 s",
+          "motor": "No",
+          "output": "2 × SPDT",
+          "drive": "Normally closed",
+          "modes": "Over/undercurrent; over/overcurrent; under/undercurrent",
+          "hys": "5% of operating value, fixed"
+        }
+      },
+      {
+        "model_code": "K8AK-AW2",
+        "base_model": "K8AK-AW",
+        "specs": {
+          "function": "Over- and undercurrent, together",
+          "setting": "0.1–1 / 0.5–5 A",
+          "terminals": "I1 / I2",
+          "current": "DC or AC (45–65 Hz)",
+          "input": "Direct or commercial CT",
+          "impedance": "0.12 / 0.02",
+          "overload": "120% continuous, 150% for 1 s",
+          "motor": "No",
+          "output": "2 × SPDT",
+          "drive": "Normally closed",
+          "modes": "Over/undercurrent; over/overcurrent; under/undercurrent",
+          "hys": "5% of operating value, fixed"
+        }
+      },
+      {
+        "model_code": "K8AK-AW3",
+        "base_model": "K8AK-AW",
+        "specs": {
+          "function": "Over- and undercurrent, together",
+          "setting": "10–100 / 20–200 A",
+          "terminals": "I2 / I3",
+          "current": "AC (45–65 Hz)",
+          "input": "K8AC-CT200L only",
+          "impedance": "–",
+          "overload": "120% continuous, 200% for 30 s, 600% for 1 s",
+          "motor": "Yes",
+          "output": "2 × SPDT",
+          "drive": "Normally closed",
+          "modes": "Over/undercurrent; over/overcurrent; under/undercurrent",
+          "hys": "5% of operating value, fixed"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "K8AC-CT200L",
+        "category_en": "Current transformer",
+        "category_th": "หม้อแปลงกระแส (CT)",
+        "description_en": "For K8AK-AS3 and K8AK-AW3, 10–100 A and 20–200 A AC ranges",
+        "description_th": "สำหรับ K8AK-AS3 และ K8AK-AW3 ช่วง 10–100 A และ 20–200 A AC"
+      }
+    ]
+  },
+  "_report": {
+    "status": "success",
+    "comparison_sources": [
+      {
+        "label": "K8AK-AS datasheet (N179-E1-04)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/n179_k8ak-as_1-phase_current_relay_datasheet_en.pdf?v=2"
+      },
+      {
+        "label": "K8AK-AW datasheet (N180-E1-05)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/n180_k8ak-aw_1-phase_overcurrent_undercurrent_relay_datasheet_en.pdf?v=1"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / key_specs / highlights / spec_groups",
+        "text": "Whole text",
+        "why": "Summarized from the two datasheets."
+      },
+      {
+        "field": "applications",
+        "text": "Motor overload monitoring",
+        "why": "Taken from the motor Q&A in the datasheets, not from an application list. The pump and light bulb uses are in the brochure."
+      },
+      {
+        "field": "models",
+        "text": "6 rows, one per input version",
+        "why": "Each has a 24 VAC/DC and a 100-240 VAC version (12 order codes). The supply is in the common specs."
+      }
+    ],
+    "review": [
+      {
+        "field": "scope",
+        "text": "K8AK-AS and K8AK-AW only",
+        "why": "The K8AK family also has voltage, phase, temperature and water level relays (VS, VW, PH, PM, PA, PW, TH, TS, PT, LS). The prefix K8AK- would also link those products to this current series if they are added later.",
+        "source": "K8AK / K8DS brochure product list"
+      },
+      {
+        "field": "input AS2",
+        "text": "Commercial CT on 1 A and 5 A ranges",
+        "why": "The datasheet table is split in the extracted text. The ratings list marks only the 1 A and 5 A ranges as compatible with commercially available CTs, so the 8 A range is taken as direct input only.",
+        "source": "N179-E1-04 p.2"
+      },
+      {
+        "field": "impedance",
+        "text": "5 / 1 / 0.2 Ω; 0.12 / 0.02 / 0.02 Ω",
+        "why": "The ohm sign is lost in the extracted text. The unit is taken as Ω from the row name and the listed load (0.5 VA at 1 A).",
+        "source": "N179-E1-04 p.2; N180-E1-05 p.2"
+      },
+      {
+        "field": "startup lock range",
+        "text": "0–30 s",
+        "why": "The ratings table gives 0 to 30 s. The motor example in the Q&A of the same datasheet gives 0.1 to 30 s.",
+        "source": "N179-E1-04 p.2 vs p.9"
+      },
+      {
+        "field": "drive AW",
+        "text": "Normally closed",
+        "why": "The ratings table says normally closed operation. On this relay the contacts 11-14 and 21-24 conduct while the current is normal.",
+        "source": "N180-E1-05 p.3, p.8"
+      },
+      {
+        "field": "motor",
+        "text": "Yes / No",
+        "why": "From the Q&A: versions 1 and 2 cannot be used with motor loads; version 3 with the K8AC-CT200L is to be used.",
+        "source": "N179-E1-04 p.9; N180-E1-05 p.12"
+      }
+    ],
+    "needs_manual_download": []
+  }
+}

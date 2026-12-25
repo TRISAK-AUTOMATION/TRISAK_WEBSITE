@@ -5,7 +5,7 @@
 
 | แบรนด์ | `brands.slug` | `brand_id` | โดเมนเอกสารที่ใช้ได้ |
 |---|---|---|---|
-| Omron | `omron` | 1 | omron.com, files.omron.eu, assets.omron.com, fa.omron.co.jp |
+| Omron | `omron` | 1 | omron.com, files.omron.eu, assets.omron.com, fa.omron.co.jp, omron.com.au |
 | Yaskawa | `yaskawa` | 2 | yaskawa.co.jp, yaskawa.com, yaskawa.eu.com, yaskawa-global.com, e-mechatronics.com |
 
 ## ขั้นที่ 1 — สำรวจ (ยังไม่แก้อะไร)

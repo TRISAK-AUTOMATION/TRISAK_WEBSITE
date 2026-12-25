@@ -1,0 +1,242 @@
+{
+  "name": "K3NX Series",
+  "slug": "k3nx-series",
+  "tagline": "Digital panel meter for DC voltage and current signals, with RS-232C, RS-422 or RS-485 communications.",
+  "tagline_th": "ดิจิทัลพาเนลมิเตอร์สำหรับสัญญาณแรงดันและกระแส DC พร้อมการสื่อสาร RS-232C, RS-422 หรือ RS-485",
+  "description": "The K3NX is an Omron digital panel meter that reads a DC voltage or current signal and scales it for display. With a shunt it can also show large DC currents, such as 1,000 A.\n\nIt exchanges data with a host computer over RS-232C, RS-422 or RS-485, using CompoWay/F or a protocol based on Omron's Host Link. Up to 32 devices, including the host, can share one RS-422 or RS-485 line of up to 500 m.\n\nThe K3NX is a discontinued series. Omron recommends the K3HB-X as a current process indicator for voltage and current signals.",
+  "description_th": "K3NX คือดิจิทัลพาเนลมิเตอร์ของ Omron ที่อ่านสัญญาณแรงดันหรือกระแส DC แล้วปรับสเกลเป็นค่าที่ต้องการแสดง เมื่อใช้ร่วมกับ Shunt ยังแสดงค่ากระแส DC สูงๆ เช่น 1,000 A ได้\n\nรับส่งข้อมูลกับคอมพิวเตอร์ผ่าน RS-232C, RS-422 หรือ RS-485 ด้วยโปรโตคอล CompoWay/F หรือโปรโตคอลตามแบบ Host Link ของ Omron สาย RS-422 หรือ RS-485 หนึ่งเส้นยาวรวมได้ถึง 500 m และต่ออุปกรณ์ได้สูงสุด 32 ตัวรวมคอมพิวเตอร์\n\nK3NX เลิกผลิตแล้ว Omron แนะนำ K3HB-X เป็นอินดิเคเตอร์รุ่นปัจจุบันสำหรับสัญญาณแรงดันและกระแส",
+  "key_specs": [
+    {
+      "value": "RS-485",
+      "label_en": "Serial interface",
+      "label_th": "พอร์ตสื่อสาร",
+      "note_en": "Also RS-232C and RS-422",
+      "note_th": "มี RS-232C และ RS-422 ด้วย"
+    },
+    {
+      "value": "32 devices",
+      "label_en": "Multi-drop",
+      "label_th": "ต่อร่วมสาย",
+      "note_en": "Maximum, including the host computer",
+      "note_th": "สูงสุด รวมคอมพิวเตอร์"
+    },
+    {
+      "value": "500 m",
+      "label_en": "Cable length",
+      "label_th": "ความยาวสาย",
+      "note_en": "Total, RS-422 / RS-485",
+      "note_th": "ความยาวรวม RS-422 / RS-485"
+    },
+    {
+      "value": "10 Ω",
+      "label_en": "Input resistance",
+      "label_th": "ความต้านทานอินพุต",
+      "note_en": "4–20 mA input",
+      "note_th": "อินพุต 4–20 mA"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "plug-connected",
+      "title_en": "Serial communications",
+      "title_th": "การสื่อสารแบบอนุกรม",
+      "body_en": "Links to a host computer over RS-232C, RS-422 or RS-485",
+      "body_th": "เชื่อมต่อคอมพิวเตอร์ผ่าน RS-232C, RS-422 หรือ RS-485",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "network",
+      "title_en": "Multi-drop wiring",
+      "title_th": "ต่อหลายเครื่องร่วมสาย",
+      "body_en": "Puts up to 32 devices on one communications line",
+      "body_th": "ต่ออุปกรณ์ได้สูงสุด 32 ตัวบนสายสื่อสารเส้นเดียว",
+      "note_en": "RS-485, or RS-422 with K3SC; includes the host",
+      "note_th": "RS-485 หรือ RS-422 ที่ใช้ K3SC นับรวมคอมพิวเตอร์",
+      "image": ""
+    },
+    {
+      "icon": "messages",
+      "title_en": "Two protocols",
+      "title_th": "โปรโตคอล 2 แบบ",
+      "body_en": "Supports CompoWay/F and a protocol based on Host Link",
+      "body_th": "รองรับ CompoWay/F และโปรโตคอลตามแบบ Host Link",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "broadcast",
+      "title_en": "Broadcast commands",
+      "title_th": "คำสั่งแบบ Broadcast",
+      "body_en": "Sends one command to every meter at once",
+      "body_th": "ส่งคำสั่งเดียวถึงมิเตอร์ทุกเครื่องพร้อมกัน",
+      "note_en": "CompoWay/F; meters do not reply",
+      "note_th": "CompoWay/F มิเตอร์จะไม่ตอบกลับ",
+      "image": ""
+    },
+    {
+      "icon": "math-function",
+      "title_en": "Display scaling",
+      "title_th": "ปรับสเกลค่าที่แสดง",
+      "body_en": "Converts the input signal to the value you need",
+      "body_th": "แปลงสัญญาณอินพุตเป็นค่าที่ต้องการแสดง",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "circuit-resistor",
+      "title_en": "Low input resistance",
+      "title_th": "ความต้านทานอินพุตต่ำ",
+      "body_en": "Lets two meters read one 4–20 mA sensor",
+      "body_th": "ให้มิเตอร์ 2 เครื่องอ่านเซนเซอร์ 4–20 mA ตัวเดียวกัน",
+      "note_en": "Sensor load resistance 20 Ω or higher",
+      "note_th": "เซนเซอร์ต้องรับโหลดได้ 20 Ω ขึ้นไป",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Communications",
+      "title_th": "การสื่อสาร",
+      "rows": [
+        {
+          "label_en": "Interface",
+          "label_th": "พอร์ตสื่อสาร",
+          "value": "RS-232C, RS-422 or RS-485"
+        },
+        {
+          "label_en": "Protocol",
+          "label_th": "โปรโตคอล",
+          "value": "CompoWay/F; Host Link-based protocol"
+        },
+        {
+          "label_en": "RS-232C connection",
+          "label_th": "การต่อ RS-232C",
+          "value": "1:1, 15 m max."
+        },
+        {
+          "label_en": "RS-422 connection",
+          "label_th": "การต่อ RS-422",
+          "value": "1:1, or 1:N with K3SC; 32 devices max. including host; 500 m total"
+        },
+        {
+          "label_en": "RS-485 connection",
+          "label_th": "การต่อ RS-485",
+          "value": "1:1 or 1:N; 32 devices max. including host; 500 m total"
+        },
+        {
+          "label_en": "Cable",
+          "label_th": "สายสื่อสาร",
+          "value": "Shielded twisted pair, 28 AWG or thicker"
+        }
+      ]
+    },
+    {
+      "title_en": "Input",
+      "title_th": "อินพุต",
+      "rows": [
+        {
+          "label_en": "Input signal",
+          "label_th": "สัญญาณอินพุต",
+          "value": "DC voltage or DC current"
+        },
+        {
+          "label_en": "Input resistance",
+          "label_th": "ความต้านทานอินพุต",
+          "value": "10 Ω (4–20 mA input)"
+        }
+      ]
+    }
+  ],
+  "applications_en": "High DC current measurement with a shunt\n4–20 mA sensor display\nSending readings to a host computer",
+  "applications_th": "วัดกระแส DC สูงผ่าน Shunt\nแสดงค่าจากเซนเซอร์ 4–20 mA\nส่งค่าที่วัดไปยังคอมพิวเตอร์",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "High DC current measurement with a shunt",
+      "title_th": "วัดกระแส DC สูงผ่าน Shunt"
+    },
+    {
+      "image": "",
+      "title_en": "4–20 mA sensor display",
+      "title_th": "แสดงค่าจากเซนเซอร์ 4–20 mA"
+    },
+    {
+      "image": "",
+      "title_en": "Sending readings to a host computer",
+      "title_th": "ส่งค่าที่วัดไปยังคอมพิวเตอร์"
+    }
+  ],
+  "catalog_url": "",
+  "model_prefixes": "K3NX-",
+  "sources": [
+    {
+      "label": "Omron FAQ00769: serial communications with K3NX and other K3N meters",
+      "url": "https://www.ia.omron.com/support/faq/answer/62/faq00769/index.html"
+    },
+    {
+      "label": "Omron FAQ00754: connecting a 4–20 mA sensor to two K3NX meters",
+      "url": "https://www.ia.omron.com/support/faq/answer/62/faq00754/index.html"
+    },
+    {
+      "label": "Omron FAQ00760: measuring 1,000 A DC with a K3NX",
+      "url": "https://www.ia.omron.com/support/faq/answer/62/faq00760/index.html"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": true,
+  "_report": {
+    "status": "partial",
+    "comparison_skip": "No datasheet could be opened, so there are no confirmed per-model values.",
+    "inferred": [
+      {
+        "field": "tagline / description / key_specs / highlights / spec_groups / application_items",
+        "text": "Whole text",
+        "why": "Summarized from Omron FAQ00754, FAQ00760 and FAQ00769."
+      }
+    ],
+    "review": [
+      {
+        "field": "discontinued",
+        "text": "Discontinued (March 2006)",
+        "why": "Discontinued: seen only in search results for fa.omron.co.jp (order end 2006/03). The page itself returns 403. The date is not shown on the site.",
+        "source": "https://www.fa.omron.co.jp/products/family/577/"
+      },
+      {
+        "field": "category",
+        "text": "Communication Meter",
+        "why": "Set as requested. Omron calls the K3NX a process meter, and search results describe RS-232C/RS-422/RS-485 as optional output boards.",
+        "source": "N084-E1-1B (search result only)"
+      },
+      {
+        "field": "K3HB-X recommendation",
+        "text": "Omron recommends the K3HB-X",
+        "why": "K3HB-X is under Recommended Products on the FAQ pages. It is not stated there as a one-to-one replacement for each K3NX model.",
+        "source": "FAQ00760, FAQ00769"
+      },
+      {
+        "field": "RS-485 connection",
+        "text": "1:1 or 1:N; 32 devices max. including host; 500 m total",
+        "why": "The RS-485 paragraph of the FAQ begins \"The RS-422 connection configuration is\". Taken as a typing mistake for RS-485.",
+        "source": "FAQ00769"
+      }
+    ],
+    "needs_manual_download": [
+      {
+        "label": "K3NX datasheet (N084-E1-1B), host no longer resolves",
+        "url": "https://edata.omron.com.au/eData/DPMs/N084-E1-1B.pdf"
+      },
+      {
+        "label": "K3N communication manual (N096-E1-1), host no longer resolves",
+        "url": "https://edata.omron.com.au/eData/DPMs/N096-E1-1.pdf"
+      },
+      {
+        "label": "K3NX product page, 403",
+        "url": "https://www.fa.omron.co.jp/products/family/577/"
+      }
+    ]
+  }
+}
