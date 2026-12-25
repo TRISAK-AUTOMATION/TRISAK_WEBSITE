@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import Reveal from "./Reveal.jsx";
 import KeepHyphens from "./KeepHyphens.jsx";
 import { useLanguage } from "../i18n/LanguageContext.jsx";
-import { tk } from "../utils/guide.js";
+import { fill, tk } from "../utils/guide.js";
 import { productHref } from "../utils/productAvailability.js";
 
 // Sections shared by the series page (SeriesGuide.jsx) and the product page
@@ -31,6 +31,26 @@ export function GuideFigures({ keySpecs }) {
           ))}
         </dl>
       </div>
+    </section>
+  );
+}
+
+/** Overview text: heading on the left, text on the right. A blank line starts a new paragraph. */
+export function GuideAbout({ name, text }) {
+  const { t } = useLanguage();
+  if (!text) return null;
+  return (
+    <section className="guide-about" aria-labelledby="guide-about-title">
+      <Reveal className="container guide-about__grid">
+        <h2 className="guide-section-title" id="guide-about-title">
+          <KeepHyphens text={fill(t("guide.about"), { name })} />
+        </h2>
+        <div className="guide-about__text">
+          {text.split(/\n{2,}/).map((p, i) => (
+            <p key={i}><KeepHyphens text={p} /></p>
+          ))}
+        </div>
+      </Reveal>
     </section>
   );
 }

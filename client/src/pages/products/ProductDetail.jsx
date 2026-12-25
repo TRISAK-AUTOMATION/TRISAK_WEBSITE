@@ -8,7 +8,7 @@ import Reveal from "../../components/Reveal.jsx";
 import KeepHyphens from "../../components/KeepHyphens.jsx";
 import { SeriesVisual } from "../../components/SeriesCard.jsx";
 import GuideHighlights from "../../components/GuideHighlights.jsx";
-import { GuideComparison, GuideFigures, GuideSources, GuideSpecs } from "../../components/GuideSections.jsx";
+import { GuideAbout, GuideComparison, GuideFigures, GuideSources, GuideSpecs } from "../../components/GuideSections.jsx";
 import { productHref } from "../../utils/productAvailability.js";
 import { useLanguage } from "../../i18n/LanguageContext.jsx";
 import { categoryBreadcrumbItems } from "../../utils/categoryBreadcrumb.js";
@@ -198,17 +198,7 @@ export default function ProductDetail() {
 
       <GuideFigures keySpecs={guide.keySpecs} />
 
-      {description && (
-        <section className="guide-about">
-          <div className="container">
-            <Reveal className="guide-about__text">
-              {description.split(/\n{2,}/).map((para, i) => (
-                <p key={i}>{para}</p>
-              ))}
-            </Reveal>
-          </div>
-        </section>
-      )}
+      <GuideAbout name={heading} text={description} />
 
       <GuideHighlights highlights={highlights} />
 

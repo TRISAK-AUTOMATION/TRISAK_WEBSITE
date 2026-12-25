@@ -495,13 +495,35 @@
   padding: clamp(24px, 4vw, 48px) 0;
 }
 
+/* halves: the text starts at the middle rule of the key figures above */
+.guide-about__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.guide-about__grid .guide-section-title {
+  margin: 0;
+  padding-right: clamp(24px, 4vw, 56px);
+  line-height: 1.25;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+
+.guide-about__text {
+  padding-left: clamp(16px, 2vw, 24px);
+}
+
 .guide-about__text p {
-  margin: 0 0 16px;
+  margin: 0;
   max-width: 720px;
   font-size: clamp(1.02rem, 1.3vw, 1.12rem);
   line-height: 1.8;
   color: #2a3558;
   text-wrap: pretty;
+}
+
+.guide-about__text p + p {
+  margin-top: 16px;
 }
 
 .guide-section-title {
@@ -765,8 +787,15 @@
     grid-column: 2;
   }
   .guide-series__hero,
+  .guide-about__grid,
   .guide-feature {
     grid-template-columns: 1fr;
+  }
+  .guide-about__grid {
+    gap: 16px;
+  }
+  .guide-about__text {
+    padding-left: 0;
   }
   .guide-series__visual {
     order: -1;
