@@ -1,0 +1,1539 @@
+{
+  "name": "H7CX Series",
+  "slug": "h7cx-series",
+  "tagline": "DIN 48 × 48 mm multifunction preset counters and tachometers with a 4- or 6-digit LCD.",
+  "tagline_th": "เคาน์เตอร์ตั้งค่าได้และทาโคมิเตอร์หลายฟังก์ชัน ขนาด DIN 48 × 48 mm จอ LCD 4 หรือ 6 หลัก",
+  "description": "The H7CX is Omron's DIN 48 × 48 mm digital counter and tachometer series. H7CX-A models are preset counters: 1-stage types also work as a total and preset counter, and 2-stage types add batch, dual and twin counter functions. The 6-digit H7CX-AW and H7CX-AU models can also be switched to a tachometer. H7CX-R models are tachometers only, with one input and output or two of each. Counting speed is 30 Hz or 10 kHz, inputs switch between NPN and PNP, and outputs are 3 A relay contacts, a 100 mA transistor or both. Models with screw terminals have a present value display in red, green or orange; H7CX-A11 and H7CX-R11 models plug into an 11-pin socket. The series is discontinued: Omron took final orders at the end of March 2023 and recommends the H7CC series as the replacement.",
+  "description_th": "H7CX คือเคาน์เตอร์ดิจิทัลและทาโคมิเตอร์ขนาด DIN 48 × 48 mm ของ Omron รุ่น H7CX-A เป็นเคาน์เตอร์ตั้งค่าได้ รุ่น 1 ระดับใช้เป็นเคาน์เตอร์ยอดรวมพร้อมตั้งค่าได้ด้วย ส่วนรุ่น 2 ระดับเพิ่มฟังก์ชันนับแบตช์ ดูอัลเคาน์เตอร์ และทวินเคาน์เตอร์ รุ่น 6 หลัก H7CX-AW และ H7CX-AU สลับเป็นทาโคมิเตอร์ได้ รุ่น H7CX-R เป็นทาโคมิเตอร์อย่างเดียว มีแบบ 1 อินพุต 1 เอาต์พุต และแบบ 2 อินพุต 2 เอาต์พุต ความเร็วการนับ 30 Hz หรือ 10 kHz อินพุตสลับ NPN/PNP ได้ เอาต์พุตเป็นหน้าสัมผัสรีเลย์ 3 A ทรานซิสเตอร์ 100 mA หรือทั้งสองแบบ รุ่นขั้วสกรูเลือกสีค่าปัจจุบันได้เป็นแดง เขียว หรือส้ม รุ่น H7CX-A11 และ H7CX-R11 เสียบกับซ็อกเก็ต 11 ขา ซีรีส์นี้เลิกผลิตแล้ว Omron ปิดรับคำสั่งซื้อสิ้นเดือนมีนาคม 2023 และแนะนำ H7CC series เป็นรุ่นทดแทน",
+  "key_specs": [
+    {
+      "value": "10 kHz",
+      "label_en": "Counting speed",
+      "label_th": "ความเร็วการนับ",
+      "note_en": "Switchable to 30 Hz; 5 kHz on R11W",
+      "note_th": "สลับเป็น 30 Hz ได้; รุ่น R11W 5 kHz"
+    },
+    {
+      "value": "48 × 48 mm",
+      "label_en": "Front size",
+      "label_th": "ขนาดหน้า",
+      "note_en": "DIN size",
+      "note_th": "ขนาดมาตรฐาน DIN"
+    },
+    {
+      "value": "12 mm",
+      "label_en": "Character height",
+      "label_th": "ความสูงตัวเลข",
+      "note_en": "4-digit models; 10 mm on 6-digit",
+      "note_th": "รุ่น 4 หลัก; รุ่น 6 หลัก 10 mm"
+    },
+    {
+      "value": "IP66",
+      "label_en": "Panel protection",
+      "label_th": "การป้องกันหน้าตู้",
+      "note_en": "With Y92S-29 waterproof packing",
+      "note_th": "เมื่อใช้ปะเก็นกันน้ำ Y92S-29"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "numbers",
+      "title_en": "Multiple counter functions",
+      "title_th": "เคาน์เตอร์หลายฟังก์ชัน",
+      "body_en": "Preset, total, batch, dual and twin counting",
+      "body_th": "นับแบบตั้งค่า ยอดรวม แบตช์ ดูอัล และทวิน",
+      "note_en": "Depending on model",
+      "note_th": "ขึ้นกับรุ่น",
+      "image": ""
+    },
+    {
+      "icon": "gauge",
+      "title_en": "Tachometer function",
+      "title_th": "ฟังก์ชันทาโคมิเตอร์",
+      "body_en": "Two inputs give differential, ratio and error ratio measurement",
+      "body_th": "ใช้ 2 อินพุตวัดผลต่าง อัตราส่วน และอัตราความคลาดเคลื่อนได้",
+      "note_en": "H7CX-AW and H7CX-AU models",
+      "note_th": "รุ่น H7CX-AW และ H7CX-AU",
+      "image": ""
+    },
+    {
+      "icon": "palette",
+      "title_en": "Color-change display",
+      "title_th": "จอเปลี่ยนสีได้",
+      "body_en": "Red, green or orange shows output status from afar",
+      "body_th": "สีแดง เขียว หรือส้ม บอกสถานะเอาต์พุตได้จากระยะไกล",
+      "note_en": "Models with screw terminals",
+      "note_th": "รุ่นขั้วสกรู",
+      "image": ""
+    },
+    {
+      "icon": "ruler-2",
+      "title_en": "Short body",
+      "title_th": "ตัวเครื่องสั้น",
+      "body_en": "Body depth from 59 mm suits thinner control panels",
+      "body_th": "ตัวเครื่องลึกเริ่มต้น 59 mm เหมาะกับตู้ควบคุมที่บาง",
+      "note_en": "12 to 24 VDC models with screw terminals",
+      "note_th": "รุ่น 12 ถึง 24 VDC แบบขั้วสกรู",
+      "image": ""
+    },
+    {
+      "icon": "switch-horizontal",
+      "title_en": "NPN/PNP input",
+      "title_th": "อินพุต NPN/PNP",
+      "body_en": "Switchable input also accepts DC two-wire sensors",
+      "body_th": "สลับชนิดอินพุตได้ และต่อเซนเซอร์ DC แบบ 2 สายได้",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "lock",
+      "title_en": "Setting protection",
+      "title_th": "ป้องกันการตั้งค่า",
+      "body_en": "Key protection and set value limit prevent setting mistakes",
+      "body_th": "ล็อกปุ่มและจำกัดค่าตั้ง ช่วยป้องกันการตั้งผิด",
+      "note_en": "Set value limit on H7CX-A models",
+      "note_th": "การจำกัดค่าตั้งมีในรุ่น H7CX-A",
+      "image": ""
+    },
+    {
+      "icon": "chart-bar",
+      "title_en": "Output counter",
+      "title_th": "ตัวนับเอาต์พุต",
+      "body_en": "Counts output operations to help plan replacement",
+      "body_th": "นับจำนวนครั้งที่เอาต์พุตทำงาน ช่วยวางแผนเปลี่ยนอุปกรณ์",
+      "note_en": "Counted in units of 1,000 operations",
+      "note_th": "นับเป็นหน่วย 1,000 ครั้ง",
+      "image": ""
+    },
+    {
+      "icon": "droplet",
+      "title_en": "Water-resistant front",
+      "title_th": "หน้าเครื่องกันน้ำ",
+      "body_en": "IP66 on the panel surface",
+      "body_th": "หน้าตู้ได้ระดับ IP66",
+      "note_en": "With Y92S-29 waterproof packing",
+      "note_th": "เมื่อใช้ปะเก็นกันน้ำ Y92S-29",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Counting and display",
+      "title_th": "การนับและการแสดงผล",
+      "rows": [
+        {
+          "label_en": "Maximum counting speed",
+          "label_th": "ความเร็วการนับสูงสุด",
+          "value": "30 Hz or 10 kHz, selectable (30 Hz or 5 kHz on H7CX-R11W)"
+        },
+        {
+          "label_en": "Input modes",
+          "label_th": "โหมดอินพุต",
+          "value": "Increment, decrement, increment/decrement (H7CX-A models)"
+        },
+        {
+          "label_en": "Display",
+          "label_th": "การแสดงผล",
+          "value": "7-segment negative transmissive LCD, 4 or 6 digits"
+        }
+      ]
+    },
+    {
+      "title_en": "Power supply and output",
+      "title_th": "ไฟเลี้ยงและเอาต์พุต",
+      "rows": [
+        {
+          "label_en": "Rated supply voltage",
+          "label_th": "แรงดันไฟเลี้ยงพิกัด",
+          "value": "100 to 240 VAC, 24 VAC/12 to 24 VDC or 12 to 24 VDC"
+        },
+        {
+          "label_en": "Contact output",
+          "label_th": "เอาต์พุตหน้าสัมผัส",
+          "value": "3 A at 250 VAC/30 VDC, resistive load"
+        },
+        {
+          "label_en": "Transistor output",
+          "label_th": "เอาต์พุตทรานซิสเตอร์",
+          "value": "NPN open collector, 100 mA at 30 VDC"
+        }
+      ]
+    },
+    {
+      "title_en": "Construction and environment",
+      "title_th": "โครงสร้างและสภาพแวดล้อม",
+      "rows": [
+        {
+          "label_en": "Front size",
+          "label_th": "ขนาดหน้า",
+          "value": "48 × 48 mm (DIN)"
+        },
+        {
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม",
+          "value": "Operating −10 to 55 °C, storage −25 to 70 °C (no icing or condensation)"
+        },
+        {
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน",
+          "value": "IP66 (panel surface, with Y92S-29 packing)"
+        },
+        {
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน",
+          "value": "UL508, CSA C22.2 No. 14, EN 61010-1"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Monitoring rotation speed, line speed and flow rate, batch counting, replacing AMD-S motion detectors",
+  "applications_th": "ตรวจสอบความเร็วรอบ ความเร็วสายการผลิต และอัตราการไหล การนับแบตช์ การใช้แทน Motion Detector รุ่น AMD-S",
+  "application_items": [
+    {
+      "image": "",
+      "title_en": "Rotation and speed monitoring",
+      "title_th": "ตรวจสอบความเร็วรอบและความเร็ว"
+    },
+    {
+      "image": "",
+      "title_en": "Flow rate monitoring",
+      "title_th": "ตรวจสอบอัตราการไหล"
+    },
+    {
+      "image": "",
+      "title_en": "Batch counting",
+      "title_th": "นับจำนวนแบตช์"
+    },
+    {
+      "image": "",
+      "title_en": "Replacing AMD-S motion detectors",
+      "title_th": "ใช้แทน Motion Detector รุ่น AMD-S"
+    }
+  ],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/m079_h7cx-_-n_multifunction_counter_tachometer_datasheet_en.pdf?v=1",
+  "model_prefixes": "H7CX-",
+  "sources": [
+    {
+      "label": "H7CX-□-N Multifunction Counter/Tachometer datasheet (M079), p.1-14, 22-25, 37-42, 52-53",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/m079_h7cx-_-n_multifunction_counter_tachometer_datasheet_en.pdf?v=1"
+    },
+    {
+      "label": "Omron discontinuation notice No. 2021061CE, 1 September 2021",
+      "url": "https://assets.omron.eu/downloads/latest/discontinuation_notice/en/2021061_h7cx_discontinuation_notice_en.pdf?v=2"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": true,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Front size",
+        "label_th": "ขนาดหน้า",
+        "value": "48 × 48 mm (DIN)"
+      },
+      {
+        "label_en": "Panel cutout",
+        "label_th": "ขนาดช่องเจาะหน้าตู้",
+        "value": "45 × 45 mm (+0.6/0), panel thickness 1 to 5 mm"
+      },
+      {
+        "label_en": "Counter input modes",
+        "label_th": "โหมดอินพุตเคาน์เตอร์",
+        "value": "Increment, decrement, UP/DOWN A (command), UP/DOWN B (individual), UP/DOWN C (quadrature); preset counter models"
+      },
+      {
+        "label_en": "One-shot output time",
+        "label_th": "เวลาเอาต์พุต one-shot",
+        "value": "0.01 to 99.99 s; preset counter models"
+      },
+      {
+        "label_en": "Tachometer accuracy",
+        "label_th": "ความแม่นยำทาโคมิเตอร์",
+        "value": "±0.1% FS ±1 digit max. at 23 ±5 °C; models with tachometer function"
+      },
+      {
+        "label_en": "Input type",
+        "label_th": "ชนิดอินพุต",
+        "value": "No-voltage (NPN) or voltage (PNP), switchable"
+      },
+      {
+        "label_en": "Voltage input level",
+        "label_th": "ระดับแรงดันอินพุต",
+        "value": "High 4.5 to 30 VDC, low 0 to 2 VDC"
+      },
+      {
+        "label_en": "Allowable supply voltage",
+        "label_th": "ช่วงแรงดันไฟเลี้ยงที่ยอมรับได้",
+        "value": "85 to 110% of rated voltage (90 to 110% at 12 to 24 VDC)"
+      },
+      {
+        "label_en": "Sensor waiting time",
+        "label_th": "เวลารอเซนเซอร์",
+        "value": "290 ms max."
+      },
+      {
+        "label_en": "Decimal point adjustment",
+        "label_th": "การตั้งจุดทศนิยม",
+        "value": "Rightmost 3 digits"
+      },
+      {
+        "label_en": "Set value display",
+        "label_th": "การแสดงค่าตั้ง",
+        "value": "6 mm high, green"
+      },
+      {
+        "label_en": "Memory backup",
+        "label_th": "การสำรองข้อมูล",
+        "value": "EEPROM, 100,000 overwrites min., 10 years min."
+      },
+      {
+        "label_en": "Contact life",
+        "label_th": "อายุหน้าสัมผัส",
+        "value": "Mechanical 10,000,000 operations min., electrical 100,000 operations min. (3 A at 250 VAC, resistive load); contact output models"
+      },
+      {
+        "label_en": "Vibration resistance (malfunction)",
+        "label_th": "ความทนต่อการสั่นสะเทือน (ทำงานผิดพลาด)",
+        "value": "0.35 mm single amplitude, 10 to 55 Hz"
+      },
+      {
+        "label_en": "Shock resistance (malfunction)",
+        "label_th": "ความทนต่อแรงกระแทก (ทำงานผิดพลาด)",
+        "value": "100 m/s²"
+      },
+      {
+        "label_en": "Operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "−10 to 55 °C, or −10 to 50 °C when mounted side by side (no icing or condensation)"
+      },
+      {
+        "label_en": "Storage temperature",
+        "label_th": "อุณหภูมิเก็บรักษา",
+        "value": "−25 to 70 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Operating humidity",
+        "label_th": "ความชื้นใช้งาน",
+        "value": "25 to 85%"
+      },
+      {
+        "label_en": "Degree of protection",
+        "label_th": "ระดับการป้องกัน",
+        "value": "IP66 (panel surface, with waterproof packing)"
+      },
+      {
+        "label_en": "Standards",
+        "label_th": "มาตรฐาน",
+        "value": "UL508, CSA C22.2 No. 14, EN 61010-1 (pollution degree 2, overvoltage category II)"
+      },
+      {
+        "label_en": "Case color",
+        "label_th": "สีตัวเครื่อง",
+        "value": "Black (N1.5)"
+      },
+      {
+        "label_en": "Availability",
+        "label_th": "สถานะการจำหน่าย",
+        "value": "Discontinued: final orders end of March 2023, final shipments end of June 2023"
+      }
+    ],
+    "columns": [
+      {
+        "key": "func",
+        "label_en": "Function",
+        "label_th": "ฟังก์ชัน",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "stage",
+        "label_en": "Settings",
+        "label_th": "จำนวนระดับตั้งค่า",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "conf",
+        "label_en": "Counter configurations",
+        "label_th": "รูปแบบเคาน์เตอร์",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "sig",
+        "label_en": "Input signals",
+        "label_th": "สัญญาณอินพุต",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "omode",
+        "label_en": "Output modes",
+        "label_th": "โหมดเอาต์พุต",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "output",
+        "label_en": "Output",
+        "label_th": "เอาต์พุต",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "conn",
+        "label_en": "External connection",
+        "label_th": "การต่อสาย",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "mount",
+        "label_en": "Mounting",
+        "label_th": "การติดตั้ง",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "speed",
+        "label_en": "Max. counting speed",
+        "label_th": "ความเร็วการนับสูงสุด",
+        "unit": "",
+        "tab": "Counting and display",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "range",
+        "label_en": "Display range",
+        "label_th": "ช่วงการแสดงผล",
+        "unit": "",
+        "tab": "Counting and display",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "pre",
+        "label_en": "Prescale value",
+        "label_th": "ค่าพรีสเกล",
+        "unit": "",
+        "tab": "Counting and display",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "digits",
+        "label_en": "Digits",
+        "label_th": "จำนวนหลัก",
+        "unit": "",
+        "tab": "Counting and display",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "color",
+        "label_en": "Present value color",
+        "label_th": "สีค่าปัจจุบัน",
+        "unit": "",
+        "tab": "Counting and display",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "height",
+        "label_en": "Present value height",
+        "label_th": "ความสูงตัวเลขค่าปัจจุบัน",
+        "unit": "mm",
+        "tab": "Counting and display",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "supply",
+        "label_en": "Supply voltage",
+        "label_th": "แรงดันไฟเลี้ยง",
+        "unit": "",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "va",
+        "label_en": "Power consumption, AC",
+        "label_th": "กำลังไฟที่ใช้ AC",
+        "unit": "VA",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "w",
+        "label_en": "Power consumption, DC",
+        "label_th": "กำลังไฟที่ใช้ DC",
+        "unit": "W",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "rating",
+        "label_en": "Output rating",
+        "label_th": "พิกัดเอาต์พุต",
+        "unit": "",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "ext",
+        "label_en": "Sensor power supply",
+        "label_th": "ไฟเลี้ยงเซนเซอร์",
+        "unit": "",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "depth",
+        "label_en": "Body depth",
+        "label_th": "ความลึกตัวเครื่อง",
+        "unit": "mm",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "unit": "g",
+        "tab": "Electrical and size",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "H7CX-A114-N",
+        "specs": {
+          "func": "Preset counter",
+          "stage": "1-stage",
+          "conf": "1-stage, total and preset",
+          "sig": "CP1, CP2, reset, total reset",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L",
+          "output": "Relay, SPDT",
+          "conn": "11-pin socket",
+          "mount": "Flush or surface",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−999 to 9,999",
+          "pre": "0.001–9.999",
+          "digits": "4",
+          "color": "Red",
+          "height": "12",
+          "supply": "100–240 VAC",
+          "va": "9.4",
+          "w": "–",
+          "rating": "3 A, 250 VAC/30 VDC",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "63.7",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-A114S-N",
+        "specs": {
+          "func": "Preset counter",
+          "stage": "1-stage",
+          "conf": "1-stage, total and preset",
+          "sig": "CP1, CP2, reset, total reset",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L",
+          "output": "Transistor, SPST",
+          "conn": "11-pin socket",
+          "mount": "Flush or surface",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−999 to 9,999",
+          "pre": "0.001–9.999",
+          "digits": "4",
+          "color": "Red",
+          "height": "12",
+          "supply": "100–240 VAC",
+          "va": "9.4",
+          "w": "–",
+          "rating": "100 mA, 30 VDC max.",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "63.7",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-A114D1-N",
+        "specs": {
+          "func": "Preset counter",
+          "stage": "1-stage",
+          "conf": "1-stage, total and preset",
+          "sig": "CP1, CP2, reset, total reset",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L",
+          "output": "Relay, SPDT",
+          "conn": "11-pin socket",
+          "mount": "Flush or surface",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−999 to 9,999",
+          "pre": "0.001–9.999",
+          "digits": "4",
+          "color": "Red",
+          "height": "12",
+          "supply": "24 VAC/12–24 VDC",
+          "va": "7.2",
+          "w": "4.7",
+          "rating": "3 A, 250 VAC/30 VDC",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "63.7",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-A11-N",
+        "specs": {
+          "func": "Preset counter",
+          "stage": "1-stage",
+          "conf": "1-stage, total and preset",
+          "sig": "CP1, CP2, reset, total reset",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L",
+          "output": "Relay, SPDT",
+          "conn": "11-pin socket",
+          "mount": "Flush or surface",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−99,999 to 999,999",
+          "pre": "0.001–99.999",
+          "digits": "6",
+          "color": "Red",
+          "height": "10",
+          "supply": "100–240 VAC",
+          "va": "9.4",
+          "w": "–",
+          "rating": "3 A, 250 VAC/30 VDC",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "63.7",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-A11S-N",
+        "specs": {
+          "func": "Preset counter",
+          "stage": "1-stage",
+          "conf": "1-stage, total and preset",
+          "sig": "CP1, CP2, reset, total reset",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L",
+          "output": "Transistor, SPST",
+          "conn": "11-pin socket",
+          "mount": "Flush or surface",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−99,999 to 999,999",
+          "pre": "0.001–99.999",
+          "digits": "6",
+          "color": "Red",
+          "height": "10",
+          "supply": "100–240 VAC",
+          "va": "9.4",
+          "w": "–",
+          "rating": "100 mA, 30 VDC max.",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "63.7",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-A11D1-N",
+        "specs": {
+          "func": "Preset counter",
+          "stage": "1-stage",
+          "conf": "1-stage, total and preset",
+          "sig": "CP1, CP2, reset, total reset",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L",
+          "output": "Relay, SPDT",
+          "conn": "11-pin socket",
+          "mount": "Flush or surface",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−99,999 to 999,999",
+          "pre": "0.001–99.999",
+          "digits": "6",
+          "color": "Red",
+          "height": "10",
+          "supply": "24 VAC/12–24 VDC",
+          "va": "7.2",
+          "w": "4.7",
+          "rating": "3 A, 250 VAC/30 VDC",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "63.7",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-A11SD1-N",
+        "specs": {
+          "func": "Preset counter",
+          "stage": "1-stage",
+          "conf": "1-stage, total and preset",
+          "sig": "CP1, CP2, reset, total reset",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L",
+          "output": "Transistor, SPST",
+          "conn": "11-pin socket",
+          "mount": "Flush or surface",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−99,999 to 999,999",
+          "pre": "0.001–99.999",
+          "digits": "6",
+          "color": "Red",
+          "height": "10",
+          "supply": "24 VAC/12–24 VDC",
+          "va": "7.2",
+          "w": "4.7",
+          "rating": "100 mA, 30 VDC max.",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "63.7",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-A4-N",
+        "specs": {
+          "func": "Preset counter",
+          "stage": "1-stage",
+          "conf": "1-stage, total and preset",
+          "sig": "CP1, CP2, reset, total reset",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L",
+          "output": "Relay, SPDT",
+          "conn": "Screw terminals",
+          "mount": "Flush",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−999 to 9,999",
+          "pre": "0.001–9.999",
+          "digits": "4",
+          "color": "Red, green or orange",
+          "height": "12",
+          "supply": "100–240 VAC",
+          "va": "9.4",
+          "w": "–",
+          "rating": "3 A, 250 VAC/30 VDC",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "78",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-A4S-N",
+        "specs": {
+          "func": "Preset counter",
+          "stage": "1-stage",
+          "conf": "1-stage, total and preset",
+          "sig": "CP1, CP2, reset, total reset",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L",
+          "output": "Transistor, SPST",
+          "conn": "Screw terminals",
+          "mount": "Flush",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−999 to 9,999",
+          "pre": "0.001–9.999",
+          "digits": "4",
+          "color": "Red, green or orange",
+          "height": "12",
+          "supply": "100–240 VAC",
+          "va": "9.4",
+          "w": "–",
+          "rating": "100 mA, 30 VDC max.",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "78",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-A4D-N",
+        "specs": {
+          "func": "Preset counter",
+          "stage": "1-stage",
+          "conf": "1-stage, total and preset",
+          "sig": "CP1, CP2, reset, total reset",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L",
+          "output": "Relay, SPDT",
+          "conn": "Screw terminals",
+          "mount": "Flush",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−999 to 9,999",
+          "pre": "0.001–9.999",
+          "digits": "4",
+          "color": "Red, green or orange",
+          "height": "12",
+          "supply": "12–24 VDC",
+          "va": "–",
+          "w": "3.7",
+          "rating": "3 A, 250 VAC/30 VDC",
+          "ext": "No",
+          "depth": "59",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-A4SD-N",
+        "specs": {
+          "func": "Preset counter",
+          "stage": "1-stage",
+          "conf": "1-stage, total and preset",
+          "sig": "CP1, CP2, reset, total reset",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L",
+          "output": "Transistor, SPST",
+          "conn": "Screw terminals",
+          "mount": "Flush",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−999 to 9,999",
+          "pre": "0.001–9.999",
+          "digits": "4",
+          "color": "Red, green or orange",
+          "height": "12",
+          "supply": "12–24 VDC",
+          "va": "–",
+          "w": "3.7",
+          "rating": "100 mA, 30 VDC max.",
+          "ext": "No",
+          "depth": "59",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-A-N",
+        "specs": {
+          "func": "Preset counter",
+          "stage": "1-stage",
+          "conf": "1-stage, total and preset",
+          "sig": "CP1, CP2, reset, total reset",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L",
+          "output": "Relay, SPDT",
+          "conn": "Screw terminals",
+          "mount": "Flush",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−99,999 to 999,999",
+          "pre": "0.001–99.999",
+          "digits": "6",
+          "color": "Red, green or orange",
+          "height": "10",
+          "supply": "100–240 VAC",
+          "va": "9.4",
+          "w": "–",
+          "rating": "3 A, 250 VAC/30 VDC",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "78",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-AS-N",
+        "specs": {
+          "func": "Preset counter",
+          "stage": "1-stage",
+          "conf": "1-stage, total and preset",
+          "sig": "CP1, CP2, reset, total reset",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L",
+          "output": "Transistor, SPST",
+          "conn": "Screw terminals",
+          "mount": "Flush",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−99,999 to 999,999",
+          "pre": "0.001–99.999",
+          "digits": "6",
+          "color": "Red, green or orange",
+          "height": "10",
+          "supply": "100–240 VAC",
+          "va": "9.4",
+          "w": "–",
+          "rating": "100 mA, 30 VDC max.",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "78",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-AD-N",
+        "specs": {
+          "func": "Preset counter",
+          "stage": "1-stage",
+          "conf": "1-stage, total and preset",
+          "sig": "CP1, CP2, reset, total reset",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L",
+          "output": "Relay, SPDT",
+          "conn": "Screw terminals",
+          "mount": "Flush",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−99,999 to 999,999",
+          "pre": "0.001–99.999",
+          "digits": "6",
+          "color": "Red, green or orange",
+          "height": "10",
+          "supply": "12–24 VDC",
+          "va": "–",
+          "w": "3.7",
+          "rating": "3 A, 250 VAC/30 VDC",
+          "ext": "No",
+          "depth": "59",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-ASD-N",
+        "specs": {
+          "func": "Preset counter",
+          "stage": "1-stage",
+          "conf": "1-stage, total and preset",
+          "sig": "CP1, CP2, reset, total reset",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L",
+          "output": "Transistor, SPST",
+          "conn": "Screw terminals",
+          "mount": "Flush",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−99,999 to 999,999",
+          "pre": "0.001–99.999",
+          "digits": "6",
+          "color": "Red, green or orange",
+          "height": "10",
+          "supply": "12–24 VDC",
+          "va": "–",
+          "w": "3.7",
+          "rating": "100 mA, 30 VDC max.",
+          "ext": "No",
+          "depth": "59",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-A4W-N",
+        "specs": {
+          "func": "Preset counter",
+          "stage": "2-stage",
+          "conf": "1-stage, 2-stage, total and preset, batch, dual, twin",
+          "sig": "CP1, CP2, reset 1, reset 2",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L · H",
+          "output": "Relay, SPST + SPDT",
+          "conn": "Screw terminals",
+          "mount": "Flush",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−999 to 9,999",
+          "pre": "0.001–9.999",
+          "digits": "4",
+          "color": "Red, green or orange",
+          "height": "12",
+          "supply": "100–240 VAC",
+          "va": "9.4",
+          "w": "–",
+          "rating": "3 A, 250 VAC/30 VDC",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "78",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-A4WSD-N",
+        "specs": {
+          "func": "Preset counter",
+          "stage": "2-stage",
+          "conf": "1-stage, 2-stage, total and preset, batch, dual, twin",
+          "sig": "CP1, CP2, reset 1, reset 2",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L · H",
+          "output": "Transistor, DPST",
+          "conn": "Screw terminals",
+          "mount": "Flush",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−999 to 9,999",
+          "pre": "0.001–9.999",
+          "digits": "4",
+          "color": "Red, green or orange",
+          "height": "12",
+          "supply": "12–24 VDC",
+          "va": "–",
+          "w": "3.7",
+          "rating": "100 mA, 30 VDC max.",
+          "ext": "No",
+          "depth": "59",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-AW-N",
+        "specs": {
+          "func": "Preset counter/tachometer",
+          "stage": "2-stage",
+          "conf": "1-stage, 2-stage, total and preset, batch, dual, twin",
+          "sig": "CP1, CP2, reset 1, reset 2",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L · H",
+          "output": "Relay, SPST + SPDT",
+          "conn": "Screw terminals",
+          "mount": "Flush",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−99,999 to 999,999",
+          "pre": "0.001–99.999",
+          "digits": "6",
+          "color": "Red, green or orange",
+          "height": "10",
+          "supply": "100–240 VAC",
+          "va": "9.4",
+          "w": "–",
+          "rating": "3 A, 250 VAC/30 VDC",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "78",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-AWS-N",
+        "specs": {
+          "func": "Preset counter/tachometer",
+          "stage": "2-stage",
+          "conf": "1-stage, 2-stage, total and preset, batch, dual, twin",
+          "sig": "CP1, CP2, reset 1, reset 2",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L · H",
+          "output": "Transistor, DPST",
+          "conn": "Screw terminals",
+          "mount": "Flush",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−99,999 to 999,999",
+          "pre": "0.001–99.999",
+          "digits": "6",
+          "color": "Red, green or orange",
+          "height": "10",
+          "supply": "100–240 VAC",
+          "va": "9.4",
+          "w": "–",
+          "rating": "100 mA, 30 VDC max.",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "78",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-AWD1-N",
+        "specs": {
+          "func": "Preset counter/tachometer",
+          "stage": "2-stage",
+          "conf": "1-stage, 2-stage, total and preset, batch, dual, twin",
+          "sig": "CP1, CP2, reset 1, reset 2",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L · H",
+          "output": "Relay, SPST + SPDT",
+          "conn": "Screw terminals",
+          "mount": "Flush",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−99,999 to 999,999",
+          "pre": "0.001–99.999",
+          "digits": "6",
+          "color": "Red, green or orange",
+          "height": "10",
+          "supply": "24 VAC/12–24 VDC",
+          "va": "7.2",
+          "w": "4.7",
+          "rating": "3 A, 250 VAC/30 VDC",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "78",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-AWSD1-N",
+        "specs": {
+          "func": "Preset counter/tachometer",
+          "stage": "2-stage",
+          "conf": "1-stage, 2-stage, total and preset, batch, dual, twin",
+          "sig": "CP1, CP2, reset 1, reset 2",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L · H",
+          "output": "Transistor, DPST",
+          "conn": "Screw terminals",
+          "mount": "Flush",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−99,999 to 999,999",
+          "pre": "0.001–99.999",
+          "digits": "6",
+          "color": "Red, green or orange",
+          "height": "10",
+          "supply": "24 VAC/12–24 VDC",
+          "va": "7.2",
+          "w": "4.7",
+          "rating": "100 mA, 30 VDC max.",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "78",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-AWSD-N",
+        "specs": {
+          "func": "Preset counter/tachometer",
+          "stage": "2-stage",
+          "conf": "1-stage, 2-stage, total and preset, batch, dual, twin",
+          "sig": "CP1, CP2, reset 1, reset 2",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L · H",
+          "output": "Transistor, DPST",
+          "conn": "Screw terminals",
+          "mount": "Flush",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−99,999 to 999,999",
+          "pre": "0.001–99.999",
+          "digits": "6",
+          "color": "Red, green or orange",
+          "height": "10",
+          "supply": "12–24 VDC",
+          "va": "–",
+          "w": "3.7",
+          "rating": "100 mA, 30 VDC max.",
+          "ext": "No",
+          "depth": "59",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-AU-N",
+        "specs": {
+          "func": "Preset counter/tachometer",
+          "stage": "2-stage, factory-set to 1-stage",
+          "conf": "1-stage, 2-stage, total and preset, batch, dual, twin",
+          "sig": "CP1, CP2, reset 1, reset 2",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L · H",
+          "output": "Relay SPDT + transistor SPST",
+          "conn": "Screw terminals",
+          "mount": "Flush",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−99,999 to 999,999",
+          "pre": "0.001–99.999",
+          "digits": "6",
+          "color": "Red, green or orange",
+          "height": "10",
+          "supply": "100–240 VAC",
+          "va": "9.4",
+          "w": "–",
+          "rating": "3 A contact, 100 mA transistor",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "78",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-AUD1-N",
+        "specs": {
+          "func": "Preset counter/tachometer",
+          "stage": "2-stage, factory-set to 1-stage",
+          "conf": "1-stage, 2-stage, total and preset, batch, dual, twin",
+          "sig": "CP1, CP2, reset 1, reset 2",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L · H",
+          "output": "Relay SPDT + transistor SPST",
+          "conn": "Screw terminals",
+          "mount": "Flush",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−99,999 to 999,999",
+          "pre": "0.001–99.999",
+          "digits": "6",
+          "color": "Red, green or orange",
+          "height": "10",
+          "supply": "24 VAC/12–24 VDC",
+          "va": "7.2",
+          "w": "4.7",
+          "rating": "3 A contact, 100 mA transistor",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "78",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-AUSD1-N",
+        "specs": {
+          "func": "Preset counter/tachometer",
+          "stage": "2-stage, factory-set to 1-stage",
+          "conf": "1-stage, 2-stage, total and preset, batch, dual, twin",
+          "sig": "CP1, CP2, reset 1, reset 2",
+          "omode": "N · F · C · R · K-1 · P · Q · A · K-2 · D · L · H",
+          "output": "Transistor, DPST",
+          "conn": "Screw terminals",
+          "mount": "Flush",
+          "speed": "30 Hz or 10 kHz",
+          "range": "−99,999 to 999,999",
+          "pre": "0.001–99.999",
+          "digits": "6",
+          "color": "Red, green or orange",
+          "height": "10",
+          "supply": "24 VAC/12–24 VDC",
+          "va": "7.2",
+          "w": "4.7",
+          "rating": "100 mA, 30 VDC max.",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "78",
+          "weight": "130"
+        }
+      },
+      {
+        "model_code": "H7CX-R11-N",
+        "specs": {
+          "func": "Tachometer",
+          "stage": "1-stage",
+          "conf": "–",
+          "sig": "Count, hold",
+          "omode": "HI-LO · AREA · HI-HI · LO-LO",
+          "output": "Relay, SPDT",
+          "conn": "11-pin socket",
+          "mount": "Flush or surface",
+          "speed": "30 Hz or 10 kHz",
+          "range": "0–999,999",
+          "pre": "0.001–99.999",
+          "digits": "6",
+          "color": "Red",
+          "height": "10",
+          "supply": "100–240 VAC",
+          "va": "9.4",
+          "w": "–",
+          "rating": "3 A, 250 VAC/30 VDC",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "63.7",
+          "weight": "110"
+        }
+      },
+      {
+        "model_code": "H7CX-R11D1-N",
+        "specs": {
+          "func": "Tachometer",
+          "stage": "1-stage",
+          "conf": "–",
+          "sig": "Count, hold",
+          "omode": "HI-LO · AREA · HI-HI · LO-LO",
+          "output": "Relay, SPDT",
+          "conn": "11-pin socket",
+          "mount": "Flush or surface",
+          "speed": "30 Hz or 10 kHz",
+          "range": "0–999,999",
+          "pre": "0.001–99.999",
+          "digits": "6",
+          "color": "Red",
+          "height": "10",
+          "supply": "24 VAC/12–24 VDC",
+          "va": "7.2",
+          "w": "4.7",
+          "rating": "3 A, 250 VAC/30 VDC",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "63.7",
+          "weight": "110"
+        }
+      },
+      {
+        "model_code": "H7CX-R11W-N",
+        "specs": {
+          "func": "Tachometer",
+          "stage": "1-stage, 2 inputs/outputs",
+          "conf": "–",
+          "sig": "Count 1, count 2",
+          "omode": "HI-HI · LO-LO",
+          "output": "Relay, SPDT + SPST",
+          "conn": "11-pin socket",
+          "mount": "Flush or surface",
+          "speed": "30 Hz or 5 kHz",
+          "range": "0–999,999",
+          "pre": "0.001–99.999",
+          "digits": "6",
+          "color": "Red",
+          "height": "10",
+          "supply": "100–240 VAC",
+          "va": "9.4",
+          "w": "–",
+          "rating": "3 A, 250 VAC/30 VDC",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "63.7",
+          "weight": "110"
+        }
+      },
+      {
+        "model_code": "H7CX-R11WD1-N",
+        "specs": {
+          "func": "Tachometer",
+          "stage": "1-stage, 2 inputs/outputs",
+          "conf": "–",
+          "sig": "Count 1, count 2",
+          "omode": "HI-HI · LO-LO",
+          "output": "Relay, SPDT + SPST",
+          "conn": "11-pin socket",
+          "mount": "Flush or surface",
+          "speed": "30 Hz or 5 kHz",
+          "range": "0–999,999",
+          "pre": "0.001–99.999",
+          "digits": "6",
+          "color": "Red",
+          "height": "10",
+          "supply": "24 VAC/12–24 VDC",
+          "va": "7.2",
+          "w": "4.7",
+          "rating": "3 A, 250 VAC/30 VDC",
+          "ext": "12 VDC ±10%, 100 mA",
+          "depth": "63.7",
+          "weight": "110"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "P2CF-11",
+        "category_en": "Front connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหน้า",
+        "description_en": "11-pin, for H7CX-A11 and H7CX-R11 models",
+        "description_th": "11 ขา สำหรับรุ่น H7CX-A11 และ H7CX-R11"
+      },
+      {
+        "model_code": "P2CF-11-E",
+        "category_en": "Front connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหน้า",
+        "description_en": "11-pin, finger-safe, for H7CX-A11 and H7CX-R11 models",
+        "description_th": "11 ขา แบบ finger-safe สำหรับรุ่น H7CX-A11 และ H7CX-R11"
+      },
+      {
+        "model_code": "P3GA-11",
+        "category_en": "Back connecting socket",
+        "category_th": "ซ็อกเก็ตต่อด้านหลัง",
+        "description_en": "11-pin, for H7CX-A11 and H7CX-R11 models",
+        "description_th": "11 ขา สำหรับรุ่น H7CX-A11 และ H7CX-R11"
+      },
+      {
+        "model_code": "Y92A-48G",
+        "category_en": "Terminal cover",
+        "category_th": "ฝาครอบขั้วต่อ",
+        "description_en": "Finger-safe cover for P3GA-11",
+        "description_th": "ฝาครอบ finger-safe สำหรับ P3GA-11"
+      },
+      {
+        "model_code": "Y92F-30",
+        "category_en": "Flush mounting adapter",
+        "category_th": "อะแดปเตอร์ติดตั้งหน้าตู้",
+        "description_en": "Included with screw terminal models",
+        "description_th": "มีมาให้กับรุ่นขั้วสกรู"
+      },
+      {
+        "model_code": "Y92F-45",
+        "category_en": "Flush mounting adapter",
+        "category_th": "อะแดปเตอร์ติดตั้งหน้าตู้",
+        "description_en": "For cutouts made for DIN 72 × 72 mm devices",
+        "description_th": "สำหรับช่องเจาะเดิมของอุปกรณ์ DIN 72 × 72 mm"
+      },
+      {
+        "model_code": "Y92S-29",
+        "category_en": "Waterproof packing",
+        "category_th": "ปะเก็นกันน้ำ",
+        "description_en": "For IP66; included with screw terminal models",
+        "description_th": "สำหรับ IP66; มีมาให้กับรุ่นขั้วสกรู"
+      },
+      {
+        "model_code": "Y92A-48F1",
+        "category_en": "Soft cover",
+        "category_th": "ฝาครอบแบบนิ่ม",
+        "description_en": "Protects against oil, equivalent to IP54",
+        "description_th": "ป้องกันน้ำมัน เทียบเท่า IP54"
+      },
+      {
+        "model_code": "Y92A-48",
+        "category_en": "Hard cover",
+        "category_th": "ฝาครอบแบบแข็ง",
+        "description_en": "Front cover",
+        "description_th": "ฝาครอบด้านหน้า"
+      },
+      {
+        "model_code": "Y92P-CXC4G",
+        "category_en": "Front panel",
+        "category_th": "แผงหน้า",
+        "description_en": "Light gray, for 4-digit preset counter models",
+        "description_th": "สีเทาอ่อน สำหรับเคาน์เตอร์รุ่น 4 หลัก"
+      },
+      {
+        "model_code": "Y92P-CXC4S",
+        "category_en": "Front panel",
+        "category_th": "แผงหน้า",
+        "description_en": "White, for 4-digit preset counter models",
+        "description_th": "สีขาว สำหรับเคาน์เตอร์รุ่น 4 หลัก"
+      },
+      {
+        "model_code": "Y92P-CXC4B",
+        "category_en": "Front panel",
+        "category_th": "แผงหน้า",
+        "description_en": "Black, for 4-digit preset counter models",
+        "description_th": "สีดำ สำหรับเคาน์เตอร์รุ่น 4 หลัก"
+      },
+      {
+        "model_code": "Y92P-CXC6G",
+        "category_en": "Front panel",
+        "category_th": "แผงหน้า",
+        "description_en": "Light gray, for 6-digit preset counter models",
+        "description_th": "สีเทาอ่อน สำหรับเคาน์เตอร์รุ่น 6 หลัก"
+      },
+      {
+        "model_code": "Y92P-CXC6S",
+        "category_en": "Front panel",
+        "category_th": "แผงหน้า",
+        "description_en": "White, for 6-digit preset counter models",
+        "description_th": "สีขาว สำหรับเคาน์เตอร์รุ่น 6 หลัก"
+      },
+      {
+        "model_code": "Y92P-CXC6B",
+        "category_en": "Front panel",
+        "category_th": "แผงหน้า",
+        "description_en": "Black, for 6-digit preset counter models",
+        "description_th": "สีดำ สำหรับเคาน์เตอร์รุ่น 6 หลัก"
+      },
+      {
+        "model_code": "PFP-50N",
+        "category_en": "Mounting track",
+        "category_th": "ราง DIN",
+        "description_en": "50 cm × 7.3 mm (length × height)",
+        "description_th": "50 cm × 7.3 mm (ยาว × สูง)"
+      },
+      {
+        "model_code": "PFP-100N",
+        "category_en": "Mounting track",
+        "category_th": "ราง DIN",
+        "description_en": "1 m × 7.3 mm (length × height)",
+        "description_th": "1 m × 7.3 mm (ยาว × สูง)"
+      },
+      {
+        "model_code": "PFP-100N2",
+        "category_en": "Mounting track",
+        "category_th": "ราง DIN",
+        "description_en": "1 m × 16 mm (length × height)",
+        "description_th": "1 m × 16 mm (ยาว × สูง)"
+      },
+      {
+        "model_code": "PFP-M",
+        "category_en": "End plate",
+        "category_th": "แผ่นปิดท้ายราง",
+        "description_en": "For DIN track",
+        "description_th": "สำหรับราง DIN"
+      },
+      {
+        "model_code": "PFP-S",
+        "category_en": "Spacer",
+        "category_th": "ตัวคั่น",
+        "description_en": "For DIN track",
+        "description_th": "สำหรับราง DIN"
+      }
+    ]
+  },
+  "_report": {
+    "status": "complete",
+    "comparison_sources": [
+      {
+        "label": "M079 p.2-14 (H7CX-A), p.37-42 (H7CX-R)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/m079_h7cx-_-n_multifunction_counter_tachometer_datasheet_en.pdf?v=1"
+      },
+      {
+        "label": "Discontinuation notice No. 2021061CE p.1-11",
+        "url": "https://assets.omron.eu/downloads/latest/discontinuation_notice/en/2021061_h7cx_discontinuation_notice_en.pdf?v=2"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / highlights",
+        "text": "Whole text",
+        "why": "Summarized from M079 p.1-5, 37 and the discontinuation notice."
+      },
+      {
+        "field": "spec_groups",
+        "text": "Whole section",
+        "why": "Summary of the comparison data."
+      },
+      {
+        "field": "applications",
+        "text": "Four items",
+        "why": "The datasheet has no application list; taken from feature text on p.2, 37 and the AMD-S replacement section."
+      },
+      {
+        "field": "comparison.models",
+        "text": "29 rows",
+        "why": "One row per ordering code on p.3."
+      }
+    ],
+    "review": [
+      {
+        "field": "is_legacy",
+        "text": "Final orders end of March 2023, final shipments end of June 2023",
+        "why": "Series is discontinued. The notice names H7CC as the replacement; H7CC is not a series on the site yet, so replaced_by is empty.",
+        "source": "Omron notice No. 2021061CE p.1-2"
+      },
+      {
+        "field": "accessories Y92P-CXC, Y92S-29",
+        "text": "Still listed as accessories",
+        "why": "The Y92P-CXC front panels are discontinued in the same notice with no replacement. Y92S-29 is discontinued in notice No. 2023087C(2) and replaced by Y92S-P6.",
+        "source": "Omron notice No. 2021061CE p.1-2; https://www.fa.omron.co.jp/data_pdf/closed/2023087c_2.pdf"
+      },
+      {
+        "field": "accessories front panel codes",
+        "text": "Y92P-CXC4G … CXC6B",
+        "why": "M079 p.4 and the notice print Y92P-CXC, but p.12 prints some of the same panels as Y92P-CXT (CXT4B, CXT6G, CXT6S, CXT6B). The CXC codes are shown.",
+        "source": "M079 p.4 vs p.12"
+      },
+      {
+        "field": "degree of protection",
+        "text": "IP66",
+        "why": "The UL508 enclosure type is left out because the pages differ: Type 4X (indoors) for H7CX-A, Type 4 (indoors) for H7CX-R.",
+        "source": "M079 p.5 vs p.37"
+      },
+      {
+        "field": "ext models without sensor supply",
+        "text": "No on the 12–24 VDC only models",
+        "why": "The note says \"except for H7CX-A@D models\"; read as supply code D (12 to 24 VDC), not D1.",
+        "source": "M079 p.5, 3"
+      },
+      {
+        "field": "speed",
+        "text": "30 Hz or 10 kHz",
+        "why": "On H7CX-AW/-AU used as a tachometer with two inputs the maximum is 5 kHz.",
+        "source": "M079 p.5, 6, 37"
+      },
+      {
+        "field": "depth",
+        "text": "78 / 59 / 63.7 mm",
+        "why": "Case depth behind the panel flange, read from the dimension drawings as text. The front adds 6 mm and socket pins add 14.4 mm.",
+        "source": "M079 p.1, 10, 11, 41"
+      },
+      {
+        "field": "models H7CX-R11D1-N-301, H7CX-R11-N-302",
+        "text": "(not listed)",
+        "why": "These two special codes appear only in the discontinuation notice (discontinued, replaced by H7CC-R11D / H7CC-R11), not in the datasheet, so they have no row.",
+        "source": "Omron notice No. 2021061CE p.1-2"
+      }
+    ],
+    "needs_manual_download": [],
+    "notes": ""
+  }
+}

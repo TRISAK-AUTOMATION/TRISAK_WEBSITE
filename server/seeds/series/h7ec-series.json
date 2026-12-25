@@ -1,0 +1,737 @@
+{
+  "name": "H7EC Series",
+  "slug": "h7ec-series",
+  "tagline": "Compact 8-digit total counters that run on a built-in battery, for DIN 48 × 24 mm panels.",
+  "tagline_th": "เคาน์เตอร์นับยอดรวม 8 หลักขนาดเล็ก ทำงานด้วยแบตเตอรี่ในตัว สำหรับหน้าตู้ขนาด DIN 48 × 24 mm",
+  "description": "The H7EC is Omron's compact self-powered total counter, the count version of the H7E family. It counts up from 0 to 99,999,999 on an 8-digit LCD with 8.6 mm characters. Panel models run on a replaceable built-in lithium battery and take a no-voltage input, a PNP/NPN DC voltage input or an AC/DC multi-voltage input of 24 to 240 V, in a light gray or black case. H7EC-NV-H and H7EC-NV-BH add a backlight that needs 24 VDC. Maximum counting speed is switchable between 30 Hz and 1 kHz, or fixed at 20 Hz on AC/DC multi-voltage models. H7EC-NP and H7EC-NLP mount on a printed circuit board and use an external 3 VDC supply.",
+  "description_th": "H7EC คือเคาน์เตอร์นับยอดรวมขนาดเล็กแบบไม่ต้องต่อไฟเลี้ยงของ Omron เป็นรุ่นนับจำนวนในตระกูล H7E นับขึ้นตั้งแต่ 0 ถึง 99,999,999 แสดงผลบนจอ LCD 8 หลัก ตัวเลขสูง 8.6 mm รุ่นติดหน้าตู้ทำงานด้วยแบตเตอรี่ลิเธียมในตัวที่เปลี่ยนได้ เลือกอินพุตได้ทั้งแบบไม่มีแรงดัน แบบแรงดัน DC PNP/NPN และแบบ AC/DC 24 ถึง 240 V มีตัวเครื่องสีเทาอ่อนและสีดำ รุ่น H7EC-NV-H และ H7EC-NV-BH มีไฟแบ็กไลต์ซึ่งต้องใช้ไฟ 24 VDC ความเร็วการนับสูงสุดสลับได้ระหว่าง 30 Hz กับ 1 kHz ส่วนรุ่นอินพุต AC/DC นับได้ 20 Hz รุ่น H7EC-NP และ H7EC-NLP ติดตั้งบนแผ่นวงจรพิมพ์และใช้ไฟเลี้ยงภายนอก 3 VDC",
+  "key_specs": [
+    {
+      "value": "8 digits",
+      "label_en": "Count display",
+      "label_th": "จอแสดงค่านับ",
+      "note_en": "0 to 99,999,999",
+      "note_th": "0 ถึง 99,999,999"
+    },
+    {
+      "value": "1 kHz",
+      "label_en": "Counting speed",
+      "label_th": "ความเร็วการนับ",
+      "note_en": "Switchable to 30 Hz; depends on model",
+      "note_th": "สลับเป็น 30 Hz ได้; ขึ้นกับรุ่น"
+    },
+    {
+      "value": "7 years",
+      "label_en": "Battery life",
+      "label_th": "อายุแบตเตอรี่",
+      "note_en": "Reference value, at 25 °C",
+      "note_th": "ค่าอ้างอิง ที่ 25 °C"
+    },
+    {
+      "value": "IP66",
+      "label_en": "Panel protection",
+      "label_th": "การป้องกันหน้าตู้",
+      "note_en": "Front panel, panel models",
+      "note_th": "ด้านหน้า รุ่นติดหน้าตู้"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "battery",
+      "title_en": "Built-in battery",
+      "title_th": "แบตเตอรี่ในตัว",
+      "body_en": "Counts without wiring a separate power supply",
+      "body_th": "นับได้โดยไม่ต้องเดินไฟเลี้ยงแยก",
+      "note_en": "Panel models; backlight needs 24 VDC",
+      "note_th": "รุ่นติดหน้าตู้; แบ็กไลต์ต้องใช้ 24 VDC",
+      "image": ""
+    },
+    {
+      "icon": "eye",
+      "title_en": "Large LCD",
+      "title_th": "จอ LCD ใหญ่",
+      "body_en": "Characters 8.6 mm high are easy to read",
+      "body_th": "ตัวเลขสูง 8.6 mm อ่านง่าย",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "bulb",
+      "title_en": "Backlit models",
+      "title_th": "รุ่นมีแบ็กไลต์",
+      "body_en": "Backlight improves visibility in dimly lit places",
+      "body_th": "แบ็กไลต์ช่วยให้มองเห็นชัดในที่แสงน้อย",
+      "note_en": "H7EC-NV-H and H7EC-NV-BH",
+      "note_th": "รุ่น H7EC-NV-H และ H7EC-NV-BH",
+      "image": ""
+    },
+    {
+      "icon": "plug",
+      "title_en": "Three input types",
+      "title_th": "อินพุต 3 แบบ",
+      "body_en": "No-voltage, PNP/NPN DC or 24 to 240 VAC/VDC",
+      "body_th": "ไม่มีแรงดัน, DC PNP/NPN หรือ 24 ถึง 240 VAC/VDC",
+      "note_en": "Depending on model",
+      "note_th": "ขึ้นกับรุ่น",
+      "image": ""
+    },
+    {
+      "icon": "lock",
+      "title_en": "Key-protect switch",
+      "title_th": "สวิตช์ล็อกปุ่ม",
+      "body_en": "Prevents resetting the count by mistake",
+      "body_th": "ป้องกันการรีเซ็ตค่านับโดยไม่ตั้งใจ",
+      "note_en": "Panel models",
+      "note_th": "รุ่นติดหน้าตู้",
+      "image": ""
+    },
+    {
+      "icon": "ruler-2",
+      "title_en": "Short body",
+      "title_th": "ตัวเครื่องสั้น",
+      "body_en": "All panel models are 48.5 mm deep",
+      "body_th": "รุ่นติดหน้าตู้ทุกรุ่นลึก 48.5 mm",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "recycle",
+      "title_en": "Replaceable battery",
+      "title_th": "เปลี่ยนแบตเตอรี่ได้",
+      "body_en": "Change the lithium battery and reuse the counter",
+      "body_th": "เปลี่ยนแบตเตอรี่ลิเธียมแล้วใช้เครื่องเดิมต่อได้",
+      "note_en": "Panel models",
+      "note_th": "รุ่นติดหน้าตู้",
+      "image": ""
+    },
+    {
+      "icon": "cpu",
+      "title_en": "PCB mounting",
+      "title_th": "ติดตั้งบนแผ่นวงจร",
+      "body_en": "Models for circuit boards run on 3 VDC",
+      "body_th": "รุ่นสำหรับแผ่นวงจรใช้ไฟ 3 VDC",
+      "note_en": "H7EC-NP and H7EC-NLP",
+      "note_th": "รุ่น H7EC-NP และ H7EC-NLP",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Counting and display",
+      "title_th": "การนับและการแสดงผล",
+      "rows": [
+        {
+          "label_en": "Counting range",
+          "label_th": "ช่วงการนับ",
+          "value": "0 to 99,999,999"
+        },
+        {
+          "label_en": "Maximum counting speed",
+          "label_th": "ความเร็วการนับสูงสุด",
+          "value": "30 Hz or 1 kHz, 20 Hz on AC/DC multi-voltage input models"
+        },
+        {
+          "label_en": "Display",
+          "label_th": "การแสดงผล",
+          "value": "7-segment LCD, 8 digits, 8.6 mm high, backlight on H7EC-NV-H and H7EC-NV-BH"
+        }
+      ]
+    },
+    {
+      "title_en": "Power supply and input",
+      "title_th": "ไฟเลี้ยงและอินพุต",
+      "rows": [
+        {
+          "label_en": "Power supply",
+          "label_th": "ไฟเลี้ยง",
+          "value": "Built-in battery (panel models), 3 VDC external (PCB models)"
+        },
+        {
+          "label_en": "Count input",
+          "label_th": "อินพุตนับ",
+          "value": "No-voltage, 4.5 to 30 VDC (PNP/NPN) or 24 to 240 VAC/VDC"
+        }
+      ]
+    },
+    {
+      "title_en": "Construction and environment",
+      "title_th": "โครงสร้างและสภาพแวดล้อม",
+      "rows": [
+        {
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิแวดล้อม",
+          "value": "Operating −10 to 55 °C, storage −25 to 65 °C (no icing or condensation)"
+        },
+        {
+          "label_en": "Degree of protection",
+          "label_th": "ระดับการป้องกัน",
+          "value": "Front panel IP66, NEMA 4; terminal block IP20 (panel models)"
+        },
+        {
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน",
+          "value": "UL863, CSA C22.2 No. 14"
+        }
+      ]
+    }
+  ],
+  "applications_en": "",
+  "applications_th": "",
+  "application_items": [],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/new_h7e_self-powered_totalizer_datasheet_en.pdf",
+  "model_prefixes": "H7EC-",
+  "sources": [
+    {
+      "label": "New H7E Self-powered Totalizer datasheet (CSM_H7E_-N_DS_E_9_6), p.1-8, 22-26",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/new_h7e_self-powered_totalizer_datasheet_en.pdf"
+    },
+    {
+      "label": "Omron Japan product page, H7EC-N (ratings, sales status)",
+      "url": "https://www.fa.omron.co.jp/product/item/H7EC-N/en/"
+    },
+    {
+      "label": "Omron Europe H7EC product page",
+      "url": "https://industrial.omron.eu/en/products/h7ec"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Counting range",
+        "label_th": "ช่วงการนับ",
+        "value": "0 to 99,999,999 (8 digits)"
+      },
+      {
+        "label_en": "Counting direction",
+        "label_th": "ทิศทางการนับ",
+        "value": "Up"
+      },
+      {
+        "label_en": "Display",
+        "label_th": "การแสดงผล",
+        "value": "7-segment LCD, 8.6 mm high, zero suppression"
+      },
+      {
+        "label_en": "ON/OFF ratio at max. speed",
+        "label_th": "อัตราส่วน ON/OFF ที่ความเร็วสูงสุด",
+        "value": "1:1"
+      },
+      {
+        "label_en": "No-voltage input level",
+        "label_th": "ระดับอินพุตไม่มีแรงดัน",
+        "value": "Short-circuit impedance 10 kΩ max., residual voltage 0.5 V max., open impedance 750 kΩ min.; no-voltage input models"
+      },
+      {
+        "label_en": "External reset signal width",
+        "label_th": "ความกว้างสัญญาณรีเซ็ตภายนอก",
+        "value": "20 ms min."
+      },
+      {
+        "label_en": "Panel cutout",
+        "label_th": "ขนาดช่องเจาะหน้าตู้",
+        "value": "45 × 22.2 mm (+0.5/0), panel thickness 1 to 5 mm; panel models"
+      },
+      {
+        "label_en": "Battery life",
+        "label_th": "อายุแบตเตอรี่",
+        "value": "7 years min. with continuous input at 25 °C (reference value); models with built-in battery"
+      },
+      {
+        "label_en": "Vibration resistance (malfunction)",
+        "label_th": "ความทนต่อการสั่นสะเทือน (ทำงานผิดพลาด)",
+        "value": "0.15 mm single amplitude, 10 to 55 Hz"
+      },
+      {
+        "label_en": "Shock resistance (malfunction)",
+        "label_th": "ความทนต่อแรงกระแทก (ทำงานผิดพลาด)",
+        "value": "200 m/s²"
+      },
+      {
+        "label_en": "Static immunity (malfunction)",
+        "label_th": "ความทนต่อไฟฟ้าสถิต (ทำงานผิดพลาด)",
+        "value": "±8 kV"
+      },
+      {
+        "label_en": "Operating temperature",
+        "label_th": "อุณหภูมิใช้งาน",
+        "value": "−10 to 55 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Storage temperature",
+        "label_th": "อุณหภูมิเก็บรักษา",
+        "value": "−25 to 65 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Operating humidity",
+        "label_th": "ความชื้นใช้งาน",
+        "value": "25 to 85%"
+      }
+    ],
+    "columns": [
+      {
+        "key": "mount",
+        "label_en": "Mounting",
+        "label_th": "การติดตั้ง",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "input",
+        "label_en": "Count input",
+        "label_th": "อินพุตนับ",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "level",
+        "label_en": "Input voltage level",
+        "label_th": "ระดับแรงดันอินพุต",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "speed",
+        "label_en": "Max. counting speed",
+        "label_th": "ความเร็วการนับสูงสุด",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "pulse",
+        "label_en": "Min. signal width",
+        "label_th": "ความกว้างสัญญาณขั้นต่ำ",
+        "unit": "ms",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "reset",
+        "label_en": "Reset",
+        "label_th": "การรีเซ็ต",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "lock",
+        "label_en": "Key-protect switch",
+        "label_th": "สวิตช์ล็อกปุ่ม",
+        "unit": "",
+        "tab": "Functions",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "power",
+        "label_en": "Power supply",
+        "label_th": "ไฟเลี้ยง",
+        "unit": "",
+        "tab": "Construction",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "back",
+        "label_en": "Backlight",
+        "label_th": "แบ็กไลต์",
+        "unit": "",
+        "tab": "Construction",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "ccolor",
+        "label_en": "Case color",
+        "label_th": "สีตัวเครื่อง",
+        "unit": "",
+        "tab": "Construction",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "conn",
+        "label_en": "External connection",
+        "label_th": "การต่อสาย",
+        "unit": "",
+        "tab": "Construction",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "ip",
+        "label_en": "Front protection",
+        "label_th": "การป้องกันด้านหน้า",
+        "unit": "",
+        "tab": "Construction",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "std",
+        "label_en": "Standards",
+        "label_th": "มาตรฐาน",
+        "unit": "",
+        "tab": "Construction",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "depth",
+        "label_en": "Body depth",
+        "label_th": "ความลึกตัวเครื่อง",
+        "unit": "mm",
+        "tab": "Construction",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight",
+        "label_th": "น้ำหนัก",
+        "unit": "g",
+        "tab": "Construction",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "H7EC-NV-H",
+        "specs": {
+          "mount": "Flush",
+          "input": "PNP/NPN DC voltage",
+          "level": "High 4.5–30 VDC, low 0–2 VDC",
+          "speed": "30 Hz or 1 kHz",
+          "pulse": "16.7 or 0.5",
+          "reset": "External, manual",
+          "lock": "Yes",
+          "back": "Yes",
+          "ccolor": "Light gray",
+          "power": "Built-in battery; 24 VDC for backlight",
+          "conn": "Screw terminals",
+          "ip": "IP66 / NEMA 4",
+          "std": "UL863 / CSA C22.2 No. 14 / Lloyds / EN 61010-1",
+          "depth": "48.5",
+          "weight": "65"
+        }
+      },
+      {
+        "model_code": "H7EC-NV-BH",
+        "specs": {
+          "mount": "Flush",
+          "input": "PNP/NPN DC voltage",
+          "level": "High 4.5–30 VDC, low 0–2 VDC",
+          "speed": "30 Hz or 1 kHz",
+          "pulse": "16.7 or 0.5",
+          "reset": "External, manual",
+          "lock": "Yes",
+          "back": "Yes",
+          "ccolor": "Black",
+          "power": "Built-in battery; 24 VDC for backlight",
+          "conn": "Screw terminals",
+          "ip": "IP66 / NEMA 4",
+          "std": "UL863 / CSA C22.2 No. 14 / Lloyds / EN 61010-1",
+          "depth": "48.5",
+          "weight": "65"
+        }
+      },
+      {
+        "model_code": "H7EC-NV",
+        "specs": {
+          "mount": "Flush",
+          "input": "PNP/NPN DC voltage",
+          "level": "High 4.5–30 VDC, low 0–2 VDC",
+          "speed": "30 Hz or 1 kHz",
+          "pulse": "16.7 or 0.5",
+          "reset": "External, manual",
+          "lock": "Yes",
+          "back": "No",
+          "ccolor": "Light gray",
+          "power": "Built-in battery",
+          "conn": "Screw terminals",
+          "ip": "IP66 / NEMA 4",
+          "std": "UL863 / CSA C22.2 No. 14 / Lloyds / EN 61010-1",
+          "depth": "48.5",
+          "weight": "60"
+        }
+      },
+      {
+        "model_code": "H7EC-NV-B",
+        "specs": {
+          "mount": "Flush",
+          "input": "PNP/NPN DC voltage",
+          "level": "High 4.5–30 VDC, low 0–2 VDC",
+          "speed": "30 Hz or 1 kHz",
+          "pulse": "16.7 or 0.5",
+          "reset": "External, manual",
+          "lock": "Yes",
+          "back": "No",
+          "ccolor": "Black",
+          "power": "Built-in battery",
+          "conn": "Screw terminals",
+          "ip": "IP66 / NEMA 4",
+          "std": "UL863 / CSA C22.2 No. 14 / Lloyds / EN 61010-1",
+          "depth": "48.5",
+          "weight": "60"
+        }
+      },
+      {
+        "model_code": "H7EC-NFV",
+        "specs": {
+          "mount": "Flush",
+          "input": "AC/DC multi-voltage",
+          "level": "High 24–240 VAC/VDC, low 0–2.4 VAC/VDC",
+          "speed": "20 Hz",
+          "pulse": "25",
+          "reset": "External, manual",
+          "lock": "Yes",
+          "back": "No",
+          "ccolor": "Light gray",
+          "power": "Built-in battery",
+          "conn": "Screw terminals",
+          "ip": "IP66 / NEMA 4",
+          "std": "UL863 / CSA C22.2 No. 14 / Lloyds / EN 61010-1",
+          "depth": "48.5",
+          "weight": "60"
+        }
+      },
+      {
+        "model_code": "H7EC-NFV-B",
+        "specs": {
+          "mount": "Flush",
+          "input": "AC/DC multi-voltage",
+          "level": "High 24–240 VAC/VDC, low 0–2.4 VAC/VDC",
+          "speed": "20 Hz",
+          "pulse": "25",
+          "reset": "External, manual",
+          "lock": "Yes",
+          "back": "No",
+          "ccolor": "Black",
+          "power": "Built-in battery",
+          "conn": "Screw terminals",
+          "ip": "IP66 / NEMA 4",
+          "std": "UL863 / CSA C22.2 No. 14 / Lloyds / EN 61010-1",
+          "depth": "48.5",
+          "weight": "60"
+        }
+      },
+      {
+        "model_code": "H7EC-N",
+        "specs": {
+          "mount": "Flush",
+          "input": "No-voltage",
+          "level": "–",
+          "speed": "30 Hz or 1 kHz",
+          "pulse": "16.7 or 0.5",
+          "reset": "External, manual",
+          "lock": "Yes",
+          "back": "No",
+          "ccolor": "Light gray",
+          "power": "Built-in battery",
+          "conn": "Screw terminals",
+          "ip": "IP66 / NEMA 4",
+          "std": "UL863 / CSA C22.2 No. 14 / Lloyds / EN 61010-1",
+          "depth": "48.5",
+          "weight": "60"
+        }
+      },
+      {
+        "model_code": "H7EC-N-B",
+        "specs": {
+          "mount": "Flush",
+          "input": "No-voltage",
+          "level": "–",
+          "speed": "30 Hz or 1 kHz",
+          "pulse": "16.7 or 0.5",
+          "reset": "External, manual",
+          "lock": "Yes",
+          "back": "No",
+          "ccolor": "Black",
+          "power": "Built-in battery",
+          "conn": "Screw terminals",
+          "ip": "IP66 / NEMA 4",
+          "std": "UL863 / CSA C22.2 No. 14 / Lloyds / EN 61010-1",
+          "depth": "48.5",
+          "weight": "60"
+        }
+      },
+      {
+        "model_code": "H7EC-NP",
+        "specs": {
+          "mount": "PCB or 28-pin socket",
+          "input": "No-voltage",
+          "level": "–",
+          "speed": "1 kHz",
+          "pulse": "0.5",
+          "reset": "External, power-OFF",
+          "lock": "No",
+          "back": "No",
+          "ccolor": "Transparent",
+          "power": "3 VDC external",
+          "conn": "DIP terminals",
+          "ip": "–",
+          "std": "UL863 / CSA C22.2 No. 14",
+          "depth": "–",
+          "weight": "20"
+        }
+      },
+      {
+        "model_code": "H7EC-NLP",
+        "specs": {
+          "mount": "PCB or 28-pin socket",
+          "input": "No-voltage",
+          "level": "–",
+          "speed": "30 Hz",
+          "pulse": "16.7",
+          "reset": "External, power-OFF",
+          "lock": "No",
+          "back": "No",
+          "ccolor": "Transparent",
+          "power": "3 VDC external",
+          "conn": "DIP terminals",
+          "ip": "–",
+          "std": "UL863 / CSA C22.2 No. 14",
+          "depth": "–",
+          "weight": "20"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "Y92F-34",
+        "category_en": "Flush mounting bracket",
+        "category_th": "แบร็กเก็ตติดตั้งหน้าตู้",
+        "description_en": "Included with panel models",
+        "description_th": "มีมาให้กับรุ่นติดหน้าตู้"
+      },
+      {
+        "model_code": "Y92F-35",
+        "category_en": "Flush mounting bracket",
+        "category_th": "แบร็กเก็ตติดตั้งหน้าตู้",
+        "description_en": "Compact type",
+        "description_th": "แบบขนาดเล็ก"
+      },
+      {
+        "model_code": "Y92S-32",
+        "category_en": "Waterproof packing",
+        "category_th": "ปะเก็นกันน้ำ",
+        "description_en": "Included with panel models",
+        "description_th": "มีมาให้กับรุ่นติดหน้าตู้"
+      },
+      {
+        "model_code": "Y92S-36",
+        "category_en": "Lithium battery",
+        "category_th": "แบตเตอรี่ลิเธียม",
+        "description_en": "Replacement for the built-in battery",
+        "description_th": "ใช้เปลี่ยนแทนแบตเตอรี่ในตัว"
+      },
+      {
+        "model_code": "Y92S-37",
+        "category_en": "Wire-wrap terminal",
+        "category_th": "ขั้วต่อแบบพันสาย",
+        "description_en": "Set of two terminals",
+        "description_th": "ชุดละ 2 ขั้ว"
+      },
+      {
+        "model_code": "XR2A-2801-N",
+        "category_en": "Connecting socket",
+        "category_th": "ซ็อกเก็ต",
+        "description_en": "28-pin, for PCB models",
+        "description_th": "28 ขา สำหรับรุ่นติดแผ่นวงจร"
+      }
+    ]
+  },
+  "_report": {
+    "status": "complete",
+    "comparison_sources": [
+      {
+        "label": "CSM_H7E_-N_DS_E_9_6 p.1-4, 8 (H7EC), p.22-23 (PCB models)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/new_h7e_self-powered_totalizer_datasheet_en.pdf"
+      },
+      {
+        "label": "Omron Japan product pages of the 10 codes, 25 December 2026",
+        "url": "https://www.fa.omron.co.jp/product/item/H7EC-N/en/"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / highlights",
+        "text": "Whole text",
+        "why": "Summarized from CSM_H7E_-N_DS_E_9_6 p.1-4, 22-23."
+      },
+      {
+        "field": "spec_groups",
+        "text": "Whole section",
+        "why": "Summary of the comparison data."
+      },
+      {
+        "field": "comparison.models",
+        "text": "10 rows",
+        "why": "One row per H7EC ordering code on p.2 and 22."
+      }
+    ],
+    "review": [
+      {
+        "field": "scope",
+        "text": "H7EC models only",
+        "why": "The datasheet also covers the H7ET time counter and H7ER tachometer; they are left out because the series is H7EC.",
+        "source": "CSM_H7E_-N_DS_E_9_6 p.1, 9, 16"
+      },
+      {
+        "field": "availability",
+        "text": "10 rows",
+        "why": "Omron Japan's product pages show all 10 codes on sale on 25 December 2026. Omron Europe's H7EC page lists only the 8 panel models, not H7EC-NP or H7EC-NLP.",
+        "source": "fa.omron.co.jp product pages; industrial.omron.eu/en/products/h7ec"
+      },
+      {
+        "field": "panel cutout",
+        "text": "45 × 22.2 mm (+0.5/0)",
+        "why": "Read from the drawing as text, not checked by eye.",
+        "source": "CSM_H7E_-N_DS_E_9_6 p.8"
+      },
+      {
+        "field": "depth / ip PCB models",
+        "text": "–",
+        "why": "No body depth or protection rating is printed for H7EC-NP and H7EC-NLP; the 48.5 mm \"all models\" on p.1 is read as the panel models.",
+        "source": "CSM_H7E_-N_DS_E_9_6 p.1, 23, 26"
+      },
+      {
+        "field": "ip",
+        "text": "IP66 / NEMA 4",
+        "why": "Omron Japan also gives UL Type 4X (indoors); the datasheet does not print it.",
+        "source": "CSM_H7E_-N_DS_E_9_6 p.4 vs fa.omron.co.jp H7EC-N page"
+      }
+    ],
+    "needs_manual_download": [],
+    "notes": ""
+  }
+}
