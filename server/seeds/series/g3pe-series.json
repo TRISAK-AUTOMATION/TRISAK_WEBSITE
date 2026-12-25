@@ -1,0 +1,1851 @@
+{
+  "name": "G3PE Series",
+  "slug": "g3pe-series",
+  "tagline": "Slim three-phase solid state contactor for 15 to 45 A heater loads, with a built-in or external heat sink.",
+  "tagline_th": "โซลิดสเตตคอนแทกเตอร์ 3 เฟสทรงบาง สำหรับโหลดฮีตเตอร์ 15 ถึง 45 A มีทั้งรุ่น heat sink ในตัวและรุ่นใช้ heat sink ภายนอก",
+  "description": "The three-phase G3PE is Omron's slim solid state contactor for heaters. Models switch 15, 25, 35 or 45 A at 100 to 240 VAC or 200 to 480 VAC, from a 12 to 24 VDC input, and have a zero cross function and a yellow operation indicator. The 15 A and 25 A ratings apply at 40 °C, the 35 A and 45 A ratings at 25 °C. Each rating comes with three or two switching elements, and in three forms: DIN track mounting with built-in heat sink (-3N, -2N), screw mounting with built-in heat sink (-3, -2), or for an externally attached heat sink (-3H, -2H). Surge pass protection protects the output elements from surge voltage; because of this circuit, the G3PE cannot be used for motor loads. Models conform to UL, CSA and EN standards.",
+  "description_th": "G3PE รุ่น 3 เฟส คือโซลิดสเตตคอนแทกเตอร์ทรงบางของ Omron สำหรับฮีตเตอร์ รับโหลด 15, 25, 35 หรือ 45 A ที่ 100 ถึง 240 VAC หรือ 200 ถึง 480 VAC ใช้อินพุต 12 ถึง 24 VDC มีฟังก์ชัน zero cross และไฟแสดงการทำงานสีเหลือง พิกัด 15 A และ 25 A ใช้ที่ 40 °C ส่วน 35 A และ 45 A ใช้ที่ 25 °C แต่ละพิกัดมีแบบ 3 element และ 2 element และมี 3 รูปแบบ คือ ติดตั้งบนราง DIN พร้อม heat sink ในตัว (-3N, -2N) ยึดด้วยสกรูพร้อม heat sink ในตัว (-3, -2) และแบบใช้ heat sink ภายนอก (-3H, -2H) วงจร surge pass ช่วยป้องกัน element เอาต์พุตจากแรงดันกระชาก และเพราะวงจรนี้จึงใช้ G3PE กับโหลดมอเตอร์ไม่ได้ ตัวรุ่นเป็นไปตามมาตรฐาน UL, CSA และ EN",
+  "key_specs": [
+    {
+      "value": "15–45 A",
+      "label_en": "Rated load current",
+      "label_th": "กระแสโหลดพิกัด",
+      "note_en": "15/25 A at 40 °C, 35/45 A at 25 °C",
+      "note_th": "15/25 A ที่ 40 °C, 35/45 A ที่ 25 °C"
+    },
+    {
+      "value": "100–480 VAC",
+      "label_en": "Load voltage",
+      "label_th": "แรงดันโหลด",
+      "note_en": "100–240 or 200–480 VAC by model",
+      "note_th": "100–240 หรือ 200–480 VAC ตามรุ่น"
+    },
+    {
+      "value": "12–24 VDC",
+      "label_en": "Input voltage",
+      "label_th": "แรงดันอินพุต",
+      "note_en": "10 mA max. at 24 VDC",
+      "note_th": "สูงสุด 10 mA ที่ 24 VDC"
+    },
+    {
+      "value": "−30–80 °C",
+      "label_en": "Operating temperature",
+      "label_th": "อุณหภูมิใช้งาน",
+      "note_en": "Load current depends on temperature",
+      "note_th": "กระแสโหลดขึ้นกับอุณหภูมิ"
+    }
+  ],
+  "highlights": [
+    {
+      "icon": "flame",
+      "title_en": "Three-phase heaters",
+      "title_th": "ฮีตเตอร์ 3 เฟส",
+      "body_en": "Switches heater loads from 15 to 45 A",
+      "body_th": "ตัดต่อโหลดฮีตเตอร์ 15 ถึง 45 A",
+      "note_en": "Not for motor loads",
+      "note_th": "ใช้กับโหลดมอเตอร์ไม่ได้",
+      "image": ""
+    },
+    {
+      "icon": "temperature",
+      "title_en": "Built-in heat sink",
+      "title_th": "Heat sink ในตัว",
+      "body_en": "Slim body with the heat sink already fitted",
+      "body_th": "ตัวเครื่องทรงบาง ติด heat sink มาให้แล้ว",
+      "note_en": "-3H and -2H models use an external heat sink",
+      "note_th": "รุ่น -3H และ -2H ใช้ heat sink ภายนอก",
+      "image": ""
+    },
+    {
+      "icon": "tool",
+      "title_en": "DIN track mounting",
+      "title_th": "ติดตั้งบนราง DIN",
+      "body_en": "Reduces installation work",
+      "body_th": "ลดงานติดตั้ง",
+      "note_en": "-3N and -2N models, on TR35-15Fe track",
+      "note_th": "รุ่น -3N และ -2N ใช้กับราง TR35-15Fe",
+      "image": ""
+    },
+    {
+      "icon": "shield-check",
+      "title_en": "Surge pass protection",
+      "title_th": "ป้องกันไฟกระชาก",
+      "body_en": "Protects the output elements from surge voltage",
+      "body_th": "ป้องกัน element เอาต์พุตจากแรงดันกระชาก",
+      "note_en": "30 kV min., reference value under Omron test conditions",
+      "note_th": "30 kV ขึ้นไป เป็นค่าอ้างอิงตามเงื่อนไขทดสอบของ Omron",
+      "image": ""
+    },
+    {
+      "icon": "wave-sine",
+      "title_en": "Zero cross function",
+      "title_th": "ฟังก์ชัน zero cross",
+      "body_en": "Built into every three-phase model",
+      "body_th": "มีในรุ่น 3 เฟสทุกรุ่น",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "bolt",
+      "title_en": "Two voltage classes",
+      "title_th": "แรงดันโหลด 2 ช่วง",
+      "body_en": "For 100–240 VAC or 200–480 VAC loads",
+      "body_th": "สำหรับโหลด 100–240 VAC หรือ 200–480 VAC",
+      "note_en": "Selected by model",
+      "note_th": "เลือกตามรุ่น",
+      "image": ""
+    },
+    {
+      "icon": "components",
+      "title_en": "Element options",
+      "title_th": "เลือกจำนวน element",
+      "body_en": "Three or two elements at every current rating",
+      "body_th": "มีแบบ 3 และ 2 element ในทุกพิกัดกระแส",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    },
+    {
+      "icon": "certificate",
+      "title_en": "Safety standards",
+      "title_th": "มาตรฐานความปลอดภัย",
+      "body_en": "Certified to UL508, CSA22.2 No.14 and EN60947-4-3",
+      "body_th": "ผ่านมาตรฐาน UL508, CSA22.2 No.14 และ EN60947-4-3",
+      "note_en": "",
+      "note_th": "",
+      "image": ""
+    }
+  ],
+  "spec_groups": [
+    {
+      "title_en": "Output",
+      "title_th": "เอาต์พุต",
+      "rows": [
+        {
+          "label_en": "Rated load voltage",
+          "label_th": "แรงดันโหลดพิกัด",
+          "value": "100 to 240 VAC or 200 to 480 VAC (depending on model)"
+        },
+        {
+          "label_en": "Rated load current",
+          "label_th": "กระแสโหลดพิกัด",
+          "value": "15 or 25 A at 40 °C, 35 or 45 A at 25 °C (depending on model)"
+        },
+        {
+          "label_en": "Minimum load current",
+          "label_th": "กระแสโหลดต่ำสุด",
+          "value": "0.2 or 0.5 A (depending on model)"
+        },
+        {
+          "label_en": "Inrush current resistance",
+          "label_th": "ความทนกระแสกระชาก",
+          "value": "150, 220 or 440 A peak (60 Hz, 1 cycle)"
+        },
+        {
+          "label_en": "Output ON voltage drop",
+          "label_th": "แรงดันตกคร่อมขณะ ON",
+          "value": "1.6 or 1.8 V (RMS) max. (depending on model)"
+        }
+      ]
+    },
+    {
+      "title_en": "Input",
+      "title_th": "อินพุต",
+      "rows": [
+        {
+          "label_en": "Rated input voltage",
+          "label_th": "แรงดันอินพุตพิกัด",
+          "value": "12 to 24 VDC"
+        },
+        {
+          "label_en": "Operating voltage",
+          "label_th": "ช่วงแรงดันใช้งาน",
+          "value": "9.6 to 30 VDC"
+        },
+        {
+          "label_en": "Input current",
+          "label_th": "กระแสอินพุต",
+          "value": "10 mA max. (24 VDC)"
+        }
+      ]
+    },
+    {
+      "title_en": "Insulation and environment",
+      "title_th": "ฉนวนและสภาพแวดล้อม",
+      "rows": [
+        {
+          "label_en": "Dielectric strength",
+          "label_th": "ความทนแรงดัน",
+          "value": "2,500 VAC, 50/60 Hz for 1 min"
+        },
+        {
+          "label_en": "Insulation resistance",
+          "label_th": "ความต้านทานฉนวน",
+          "value": "100 MΩ min. at 500 VDC"
+        },
+        {
+          "label_en": "Ambient temperature",
+          "label_th": "อุณหภูมิใช้งาน",
+          "value": "−30 to 80 °C"
+        },
+        {
+          "label_en": "Standards",
+          "label_th": "มาตรฐาน",
+          "value": "UL508, CSA22.2 No.14, EN60947-4-3"
+        }
+      ]
+    }
+  ],
+  "applications_en": "Three-phase heaters",
+  "applications_th": "ฮีตเตอร์ 3 เฟส",
+  "application_items": [],
+  "catalog_url": "https://files.omron.eu/downloads/latest/datasheet/en/j174_g3pe_solid_state_relays_contactors_for_heaters_datasheet_en.pdf",
+  "model_prefixes": "G3PE-215B-, G3PE-225B-, G3PE-235B-, G3PE-245B-, G3PE-515B-, G3PE-525B-, G3PE-535B-, G3PE-545B-",
+  "sources": [
+    {
+      "label": "G3PE Solid State Relays / Contactors for Heaters datasheet (Cat. No. J174-E1-03), p.6-21",
+      "url": "https://files.omron.eu/downloads/latest/datasheet/en/j174_g3pe_solid_state_relays_contactors_for_heaters_datasheet_en.pdf"
+    }
+  ],
+  "is_new": false,
+  "is_legacy": false,
+  "comparison": {
+    "common": [
+      {
+        "label_en": "Phases",
+        "label_th": "จำนวนเฟส",
+        "value": "Three-phase"
+      },
+      {
+        "label_en": "Rated input voltage",
+        "label_th": "แรงดันอินพุตพิกัด",
+        "value": "12 to 24 VDC"
+      },
+      {
+        "label_en": "Operating input voltage",
+        "label_th": "ช่วงแรงดันอินพุตใช้งาน",
+        "value": "9.6 to 30 VDC"
+      },
+      {
+        "label_en": "Input current",
+        "label_th": "กระแสอินพุต",
+        "value": "10 mA max. (24 VDC)"
+      },
+      {
+        "label_en": "Must operate voltage",
+        "label_th": "แรงดันทำงาน",
+        "value": "9.6 VDC max."
+      },
+      {
+        "label_en": "Must release voltage",
+        "label_th": "แรงดันปล่อย",
+        "value": "1 VDC min."
+      },
+      {
+        "label_en": "Isolation",
+        "label_th": "การแยกวงจร",
+        "value": "Phototriac"
+      },
+      {
+        "label_en": "Zero cross function",
+        "label_th": "ฟังก์ชัน zero cross",
+        "value": "Yes"
+      },
+      {
+        "label_en": "Operation indicator",
+        "label_th": "ไฟแสดงการทำงาน",
+        "value": "Yellow LED"
+      },
+      {
+        "label_en": "Operate time",
+        "label_th": "เวลาทำงาน",
+        "value": "1/2 load cycle + 1 ms max."
+      },
+      {
+        "label_en": "Release time",
+        "label_th": "เวลาปล่อย",
+        "value": "1/2 load cycle + 1 ms max."
+      },
+      {
+        "label_en": "Leakage on phase S, two-element models",
+        "label_th": "กระแสรั่วเฟส S รุ่น 2 element",
+        "value": "Approx. √3 times larger"
+      },
+      {
+        "label_en": "Insulation resistance",
+        "label_th": "ความต้านทานฉนวน",
+        "value": "100 MΩ min. at 500 VDC"
+      },
+      {
+        "label_en": "Dielectric strength",
+        "label_th": "ความทนแรงดัน",
+        "value": "2,500 VAC, 50/60 Hz for 1 min"
+      },
+      {
+        "label_en": "Ambient temperature",
+        "label_th": "อุณหภูมิแวดล้อม",
+        "value": "Operating −30 to 80 °C, storage −30 to 100 °C (no icing or condensation)"
+      },
+      {
+        "label_en": "Ambient humidity",
+        "label_th": "ความชื้นแวดล้อม",
+        "value": "Operating 45% to 85%"
+      },
+      {
+        "label_en": "Load restriction",
+        "label_th": "ข้อจำกัดของโหลด",
+        "value": "Cannot be used for motor loads"
+      },
+      {
+        "label_en": "Horizontal mounting",
+        "label_th": "การติดตั้งแนวนอน",
+        "value": "Keep the load current at 50% of the rated load current"
+      },
+      {
+        "label_en": "Input terminals",
+        "label_th": "ขั้วอินพุต",
+        "value": "M3.5 screw, 0.59 to 1.18 N·m"
+      },
+      {
+        "label_en": "Output terminal tightening torque",
+        "label_th": "แรงบิดขันขั้วเอาต์พุต",
+        "value": "M4: 0.98 to 1.47 N·m; M5: 1.57 to 2.45 N·m"
+      },
+      {
+        "label_en": "Standards",
+        "label_th": "มาตรฐาน",
+        "value": "UL508, CSA22.2 No.14, EN60947-4-3"
+      }
+    ],
+    "columns": [
+      {
+        "key": "load_v",
+        "label_en": "Rated load voltage",
+        "label_th": "แรงดันโหลดพิกัด",
+        "unit": "",
+        "tab": "Load",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "load_range",
+        "label_en": "Operating load voltage",
+        "label_th": "ช่วงแรงดันโหลดใช้งาน",
+        "unit": "",
+        "tab": "Load",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "i_rated",
+        "label_en": "Rated load current",
+        "label_th": "กระแสโหลดพิกัด",
+        "unit": "A",
+        "tab": "Load",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "i_temp",
+        "label_en": "Current rated at ambient",
+        "label_th": "อุณหภูมิอ้างอิงของกระแส",
+        "unit": "°C",
+        "tab": "Load",
+        "short_label_en": "Rated at ambient (°C)",
+        "short_label_th": "ที่อุณหภูมิ (°C)",
+        "align": "right"
+      },
+      {
+        "key": "i_min",
+        "label_en": "Minimum load current",
+        "label_th": "กระแสโหลดต่ำสุด",
+        "unit": "A",
+        "tab": "Load",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "inrush",
+        "label_en": "Inrush current resistance, 60 Hz, 1 cycle (peak)",
+        "label_th": "ทนกระแสกระชาก 60 Hz 1 ไซเคิล (peak)",
+        "unit": "A",
+        "tab": "Load",
+        "short_label_en": "Inrush, 60 Hz 1 cycle (A)",
+        "short_label_th": "กระชาก 60 Hz 1 ไซเคิล (A)",
+        "align": "right"
+      },
+      {
+        "key": "i2t",
+        "label_en": "Permissible I²t (reference value)",
+        "label_th": "I²t ที่ยอมรับได้ (ค่าอ้างอิง)",
+        "unit": "A²s",
+        "tab": "Load",
+        "short_label_en": "I²t, reference (A²s)",
+        "short_label_th": "I²t ค่าอ้างอิง (A²s)",
+        "align": "right"
+      },
+      {
+        "key": "kw",
+        "label_en": "Applicable resistive load, AC1 class",
+        "label_th": "โหลดความต้านทาน AC1",
+        "unit": "kW",
+        "tab": "Load",
+        "short_label_en": "Resistive load, AC1 (kW)",
+        "short_label_th": "โหลดความต้านทาน AC1 (kW)",
+        "align": "right"
+      },
+      {
+        "key": "elements",
+        "label_en": "Switching elements",
+        "label_th": "จำนวน element",
+        "unit": "",
+        "tab": "Construction",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "mount",
+        "label_en": "Mounting",
+        "label_th": "การติดตั้ง",
+        "unit": "",
+        "tab": "Construction",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "sink",
+        "label_en": "Heat sink",
+        "label_th": "Heat sink",
+        "unit": "",
+        "tab": "Construction",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "screw",
+        "label_en": "Output terminal screw",
+        "label_th": "สกรูขั้วเอาต์พุต",
+        "unit": "",
+        "tab": "Construction",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      },
+      {
+        "key": "dims",
+        "label_en": "Dimensions, W × H × D, max.",
+        "label_th": "ขนาด กว้าง × สูง × ลึก สูงสุด",
+        "unit": "mm",
+        "tab": "Construction",
+        "short_label_en": "W × H × D, max. (mm)",
+        "short_label_th": "ก × ส × ล สูงสุด (mm)",
+        "align": "left"
+      },
+      {
+        "key": "holes",
+        "label_en": "Mounting hole pitch, W × H",
+        "label_th": "ระยะรูยึด กว้าง × สูง",
+        "unit": "mm",
+        "tab": "Construction",
+        "short_label_en": "Hole pitch, W × H (mm)",
+        "short_label_th": "ระยะรูยึด ก × ส (mm)",
+        "align": "left"
+      },
+      {
+        "key": "weight",
+        "label_en": "Weight, approx.",
+        "label_th": "น้ำหนักโดยประมาณ",
+        "unit": "kg",
+        "tab": "Construction",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "drop",
+        "label_en": "Output ON voltage drop (RMS), max.",
+        "label_th": "แรงดันตกคร่อมขณะ ON (RMS) สูงสุด",
+        "unit": "V",
+        "tab": "Characteristics",
+        "short_label_en": "ON voltage drop, max. (V)",
+        "short_label_th": "แรงดันตกขณะ ON สูงสุด (V)",
+        "align": "right"
+      },
+      {
+        "key": "leak",
+        "label_en": "Leakage current, max.",
+        "label_th": "กระแสรั่วสูงสุด",
+        "unit": "mA",
+        "tab": "Characteristics",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "right"
+      },
+      {
+        "key": "vib",
+        "label_en": "Vibration, 10–55–10 Hz, single amplitude",
+        "label_th": "ทนการสั่น 10–55–10 Hz single amplitude",
+        "unit": "mm",
+        "tab": "Characteristics",
+        "short_label_en": "Vibration amplitude (mm)",
+        "short_label_th": "แอมพลิจูดการสั่น (mm)",
+        "align": "left"
+      },
+      {
+        "key": "shock",
+        "label_en": "Shock resistance",
+        "label_th": "ทนแรงกระแทก",
+        "unit": "m/s²",
+        "tab": "Characteristics",
+        "short_label_en": "",
+        "short_label_th": "",
+        "align": "left"
+      }
+    ],
+    "models": [
+      {
+        "model_code": "G3PE-215B-3N",
+        "base_model": "G3PE-215B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "15",
+          "i_temp": "40",
+          "i_min": "0.2",
+          "inrush": "150",
+          "i2t": "121",
+          "kw": "5.1 (200 VAC)",
+          "elements": "3",
+          "mount": "DIN track",
+          "sink": "Built-in",
+          "screw": "M4",
+          "dims": "80 × 100 × 155",
+          "holes": "64 × 90",
+          "weight": "1.25",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.175",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-215B-2N",
+        "base_model": "G3PE-215B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "15",
+          "i_temp": "40",
+          "i_min": "0.2",
+          "inrush": "150",
+          "i2t": "121",
+          "kw": "5.1 (200 VAC)",
+          "elements": "2",
+          "mount": "DIN track",
+          "sink": "Built-in",
+          "screw": "M4",
+          "dims": "80 × 100 × 155",
+          "holes": "64 × 90",
+          "weight": "1.25",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.175",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-215B-3",
+        "base_model": "G3PE-215B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "15",
+          "i_temp": "40",
+          "i_min": "0.2",
+          "inrush": "150",
+          "i2t": "121",
+          "kw": "5.1 (200 VAC)",
+          "elements": "3",
+          "mount": "Screw",
+          "sink": "Built-in",
+          "screw": "M4",
+          "dims": "110.5 × 84.5 × 105",
+          "holes": "100 × 60",
+          "weight": "1.25",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.375",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-215B-2",
+        "base_model": "G3PE-215B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "15",
+          "i_temp": "40",
+          "i_min": "0.2",
+          "inrush": "150",
+          "i2t": "121",
+          "kw": "5.1 (200 VAC)",
+          "elements": "2",
+          "mount": "Screw or DIN track",
+          "sink": "Built-in",
+          "screw": "M4",
+          "dims": "80 × 100 × 90",
+          "holes": "50 × 90",
+          "weight": "1.25",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.375 (DIN track: 0.175)",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-215B-3H",
+        "base_model": "G3PE-215B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "15",
+          "i_temp": "40",
+          "i_min": "0.2",
+          "inrush": "150",
+          "i2t": "121",
+          "kw": "–",
+          "elements": "3",
+          "mount": "On external heat sink",
+          "sink": "External",
+          "screw": "M4",
+          "dims": "80 × 84.5 × 35",
+          "holes": "68 × 68",
+          "weight": "0.3",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.375",
+          "shock": "294"
+        }
+      },
+      {
+        "model_code": "G3PE-215B-2H",
+        "base_model": "G3PE-215B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "15",
+          "i_temp": "40",
+          "i_min": "0.2",
+          "inrush": "150",
+          "i2t": "121",
+          "kw": "–",
+          "elements": "2",
+          "mount": "On external heat sink",
+          "sink": "External",
+          "screw": "M4",
+          "dims": "80 × 84.5 × 35",
+          "holes": "68 × 68",
+          "weight": "0.3",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.375",
+          "shock": "294"
+        }
+      },
+      {
+        "model_code": "G3PE-225B-3N",
+        "base_model": "G3PE-225B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "25",
+          "i_temp": "40",
+          "i_min": "0.2",
+          "inrush": "220",
+          "i2t": "260",
+          "kw": "8.6 (200 VAC)",
+          "elements": "3",
+          "mount": "DIN track",
+          "sink": "Built-in",
+          "screw": "M4",
+          "dims": "80 × 120 × 155",
+          "holes": "64 × 110",
+          "weight": "1.45",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.175",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-225B-2N",
+        "base_model": "G3PE-225B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "25",
+          "i_temp": "40",
+          "i_min": "0.2",
+          "inrush": "220",
+          "i2t": "260",
+          "kw": "8.6 (200 VAC)",
+          "elements": "2",
+          "mount": "DIN track",
+          "sink": "Built-in",
+          "screw": "M4",
+          "dims": "80 × 100 × 155",
+          "holes": "64 × 90",
+          "weight": "1.25",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.175",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-225B-3",
+        "base_model": "G3PE-225B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "25",
+          "i_temp": "40",
+          "i_min": "0.2",
+          "inrush": "220",
+          "i2t": "260",
+          "kw": "8.6 (200 VAC)",
+          "elements": "3",
+          "mount": "Screw",
+          "sink": "Built-in",
+          "screw": "M4",
+          "dims": "110.5 × 110.5 × 105",
+          "holes": "100 × 90",
+          "weight": "1.45",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.375",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-225B-2",
+        "base_model": "G3PE-225B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "25",
+          "i_temp": "40",
+          "i_min": "0.2",
+          "inrush": "220",
+          "i2t": "260",
+          "kw": "8.6 (200 VAC)",
+          "elements": "2",
+          "mount": "Screw",
+          "sink": "Built-in",
+          "screw": "M4",
+          "dims": "110.5 × 84.5 × 105",
+          "holes": "100 × 60",
+          "weight": "1.25",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.375",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-225B-3H",
+        "base_model": "G3PE-225B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "25",
+          "i_temp": "40",
+          "i_min": "0.2",
+          "inrush": "220",
+          "i2t": "260",
+          "kw": "–",
+          "elements": "3",
+          "mount": "On external heat sink",
+          "sink": "External",
+          "screw": "M4",
+          "dims": "80 × 84.5 × 35",
+          "holes": "68 × 68",
+          "weight": "0.3",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.375",
+          "shock": "294"
+        }
+      },
+      {
+        "model_code": "G3PE-225B-2H",
+        "base_model": "G3PE-225B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "25",
+          "i_temp": "40",
+          "i_min": "0.2",
+          "inrush": "220",
+          "i2t": "260",
+          "kw": "–",
+          "elements": "2",
+          "mount": "On external heat sink",
+          "sink": "External",
+          "screw": "M4",
+          "dims": "80 × 84.5 × 35",
+          "holes": "68 × 68",
+          "weight": "0.3",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.375",
+          "shock": "294"
+        }
+      },
+      {
+        "model_code": "G3PE-235B-3N",
+        "base_model": "G3PE-235B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "35",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "12.1 (200 VAC)",
+          "elements": "3",
+          "mount": "DIN track",
+          "sink": "Built-in",
+          "screw": "M5",
+          "dims": "80 × 140 × 155",
+          "holes": "64 × 130",
+          "weight": "1.65",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.175",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-235B-2N",
+        "base_model": "G3PE-235B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "35",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "12.1 (200 VAC)",
+          "elements": "2",
+          "mount": "DIN track",
+          "sink": "Built-in",
+          "screw": "M5",
+          "dims": "80 × 120 × 155",
+          "holes": "64 × 110",
+          "weight": "1.45",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.175",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-235B-3",
+        "base_model": "G3PE-235B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "35",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "12.1 (200 VAC)",
+          "elements": "3",
+          "mount": "Screw",
+          "sink": "Built-in",
+          "screw": "M5",
+          "dims": "130.5 × 130.5 × 105",
+          "holes": "120 × 90",
+          "weight": "1.65",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.375",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-235B-2",
+        "base_model": "G3PE-235B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "35",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "12.1 (200 VAC)",
+          "elements": "2",
+          "mount": "Screw",
+          "sink": "Built-in",
+          "screw": "M5",
+          "dims": "110.5 × 110.5 × 105",
+          "holes": "100 × 90",
+          "weight": "1.45",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.375",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-235B-3H",
+        "base_model": "G3PE-235B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "35",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "–",
+          "elements": "3",
+          "mount": "On external heat sink",
+          "sink": "External",
+          "screw": "M5",
+          "dims": "80 × 84.5 × 35",
+          "holes": "68 × 68",
+          "weight": "0.3",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.375",
+          "shock": "294"
+        }
+      },
+      {
+        "model_code": "G3PE-235B-2H",
+        "base_model": "G3PE-235B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "35",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "–",
+          "elements": "2",
+          "mount": "On external heat sink",
+          "sink": "External",
+          "screw": "M5",
+          "dims": "80 × 84.5 × 35",
+          "holes": "68 × 68",
+          "weight": "0.3",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.375",
+          "shock": "294"
+        }
+      },
+      {
+        "model_code": "G3PE-245B-3N",
+        "base_model": "G3PE-245B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "45",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "15.5 (200 VAC)",
+          "elements": "3",
+          "mount": "DIN track",
+          "sink": "Built-in",
+          "screw": "M5",
+          "dims": "110 × 140 × 155",
+          "holes": "64 × 130",
+          "weight": "2.0",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.175",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-245B-2N",
+        "base_model": "G3PE-245B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "45",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "15.5 (200 VAC)",
+          "elements": "2",
+          "mount": "DIN track",
+          "sink": "Built-in",
+          "screw": "M5",
+          "dims": "80 × 140 × 155",
+          "holes": "64 × 130",
+          "weight": "1.65",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.175",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-245B-3",
+        "base_model": "G3PE-245B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "45",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "15.5 (200 VAC)",
+          "elements": "3",
+          "mount": "Screw",
+          "sink": "Built-in",
+          "screw": "M5",
+          "dims": "130.5 × 190.5 × 105",
+          "holes": "120 × 150",
+          "weight": "2.0",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.375",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-245B-2",
+        "base_model": "G3PE-245B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "45",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "15.5 (200 VAC)",
+          "elements": "2",
+          "mount": "Screw",
+          "sink": "Built-in",
+          "screw": "M5",
+          "dims": "130.5 × 130.5 × 105",
+          "holes": "120 × 90",
+          "weight": "1.65",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.375",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-245B-3H",
+        "base_model": "G3PE-245B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "45",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "–",
+          "elements": "3",
+          "mount": "On external heat sink",
+          "sink": "External",
+          "screw": "M5",
+          "dims": "80 × 84.5 × 35",
+          "holes": "68 × 68",
+          "weight": "0.3",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.375",
+          "shock": "294"
+        }
+      },
+      {
+        "model_code": "G3PE-245B-2H",
+        "base_model": "G3PE-245B",
+        "specs": {
+          "load_v": "100–240 VAC",
+          "load_range": "75–264 VAC",
+          "i_rated": "45",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "–",
+          "elements": "2",
+          "mount": "On external heat sink",
+          "sink": "External",
+          "screw": "M5",
+          "dims": "80 × 84.5 × 35",
+          "holes": "68 × 68",
+          "weight": "0.3",
+          "drop": "1.6",
+          "leak": "10 (200 VAC)",
+          "vib": "0.375",
+          "shock": "294"
+        }
+      },
+      {
+        "model_code": "G3PE-515B-3N",
+        "base_model": "G3PE-515B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "15",
+          "i_temp": "40",
+          "i_min": "0.5",
+          "inrush": "220",
+          "i2t": "260",
+          "kw": "12.5 (480 VAC)",
+          "elements": "3",
+          "mount": "DIN track",
+          "sink": "Built-in",
+          "screw": "M4",
+          "dims": "80 × 100 × 155",
+          "holes": "64 × 90",
+          "weight": "1.25",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.175",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-515B-2N",
+        "base_model": "G3PE-515B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "15",
+          "i_temp": "40",
+          "i_min": "0.5",
+          "inrush": "220",
+          "i2t": "260",
+          "kw": "12.5 (480 VAC)",
+          "elements": "2",
+          "mount": "DIN track",
+          "sink": "Built-in",
+          "screw": "M4",
+          "dims": "80 × 100 × 155",
+          "holes": "64 × 90",
+          "weight": "1.25",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.175",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-515B-3",
+        "base_model": "G3PE-515B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "15",
+          "i_temp": "40",
+          "i_min": "0.5",
+          "inrush": "220",
+          "i2t": "260",
+          "kw": "12.5 (480 VAC)",
+          "elements": "3",
+          "mount": "Screw",
+          "sink": "Built-in",
+          "screw": "M4",
+          "dims": "110.5 × 84.5 × 105",
+          "holes": "100 × 60",
+          "weight": "1.25",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.375",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-515B-2",
+        "base_model": "G3PE-515B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "15",
+          "i_temp": "40",
+          "i_min": "0.5",
+          "inrush": "220",
+          "i2t": "260",
+          "kw": "12.5 (480 VAC)",
+          "elements": "2",
+          "mount": "Screw or DIN track",
+          "sink": "Built-in",
+          "screw": "M4",
+          "dims": "80 × 100 × 90",
+          "holes": "50 × 90",
+          "weight": "1.25",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.375 (DIN track: 0.175)",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-515B-3H",
+        "base_model": "G3PE-515B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "15",
+          "i_temp": "40",
+          "i_min": "0.5",
+          "inrush": "220",
+          "i2t": "260",
+          "kw": "–",
+          "elements": "3",
+          "mount": "On external heat sink",
+          "sink": "External",
+          "screw": "M4",
+          "dims": "80 × 84.5 × 35",
+          "holes": "68 × 68",
+          "weight": "0.3",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.375",
+          "shock": "294"
+        }
+      },
+      {
+        "model_code": "G3PE-515B-2H",
+        "base_model": "G3PE-515B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "15",
+          "i_temp": "40",
+          "i_min": "0.5",
+          "inrush": "220",
+          "i2t": "260",
+          "kw": "–",
+          "elements": "2",
+          "mount": "On external heat sink",
+          "sink": "External",
+          "screw": "M4",
+          "dims": "80 × 84.5 × 35",
+          "holes": "68 × 68",
+          "weight": "0.3",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.375",
+          "shock": "294"
+        }
+      },
+      {
+        "model_code": "G3PE-525B-3N",
+        "base_model": "G3PE-525B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "25",
+          "i_temp": "40",
+          "i_min": "0.5",
+          "inrush": "220",
+          "i2t": "260",
+          "kw": "20.7 (480 VAC)",
+          "elements": "3",
+          "mount": "DIN track",
+          "sink": "Built-in",
+          "screw": "M4",
+          "dims": "80 × 120 × 155",
+          "holes": "64 × 110",
+          "weight": "1.45",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.175",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-525B-2N",
+        "base_model": "G3PE-525B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "25",
+          "i_temp": "40",
+          "i_min": "0.5",
+          "inrush": "220",
+          "i2t": "260",
+          "kw": "20.7 (480 VAC)",
+          "elements": "2",
+          "mount": "DIN track",
+          "sink": "Built-in",
+          "screw": "M4",
+          "dims": "80 × 100 × 155",
+          "holes": "64 × 90",
+          "weight": "1.25",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.175",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-525B-3",
+        "base_model": "G3PE-525B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "25",
+          "i_temp": "40",
+          "i_min": "0.5",
+          "inrush": "220",
+          "i2t": "260",
+          "kw": "20.7 (480 VAC)",
+          "elements": "3",
+          "mount": "Screw",
+          "sink": "Built-in",
+          "screw": "M4",
+          "dims": "110.5 × 110.5 × 105",
+          "holes": "100 × 90",
+          "weight": "1.45",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.375",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-525B-2",
+        "base_model": "G3PE-525B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "25",
+          "i_temp": "40",
+          "i_min": "0.5",
+          "inrush": "220",
+          "i2t": "260",
+          "kw": "20.7 (480 VAC)",
+          "elements": "2",
+          "mount": "Screw",
+          "sink": "Built-in",
+          "screw": "M4",
+          "dims": "110.5 × 84.5 × 105",
+          "holes": "100 × 60",
+          "weight": "1.25",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.375",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-525B-3H",
+        "base_model": "G3PE-525B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "25",
+          "i_temp": "40",
+          "i_min": "0.5",
+          "inrush": "220",
+          "i2t": "260",
+          "kw": "–",
+          "elements": "3",
+          "mount": "On external heat sink",
+          "sink": "External",
+          "screw": "M4",
+          "dims": "80 × 84.5 × 35",
+          "holes": "68 × 68",
+          "weight": "0.3",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.375",
+          "shock": "294"
+        }
+      },
+      {
+        "model_code": "G3PE-525B-2H",
+        "base_model": "G3PE-525B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "25",
+          "i_temp": "40",
+          "i_min": "0.5",
+          "inrush": "220",
+          "i2t": "260",
+          "kw": "–",
+          "elements": "2",
+          "mount": "On external heat sink",
+          "sink": "External",
+          "screw": "M4",
+          "dims": "80 × 84.5 × 35",
+          "holes": "68 × 68",
+          "weight": "0.3",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.375",
+          "shock": "294"
+        }
+      },
+      {
+        "model_code": "G3PE-535B-3N",
+        "base_model": "G3PE-535B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "35",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "29.0 (480 VAC)",
+          "elements": "3",
+          "mount": "DIN track",
+          "sink": "Built-in",
+          "screw": "M5",
+          "dims": "80 × 140 × 155",
+          "holes": "64 × 130",
+          "weight": "1.65",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.175",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-535B-2N",
+        "base_model": "G3PE-535B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "35",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "29.0 (480 VAC)",
+          "elements": "2",
+          "mount": "DIN track",
+          "sink": "Built-in",
+          "screw": "M5",
+          "dims": "80 × 120 × 155",
+          "holes": "64 × 110",
+          "weight": "1.45",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.175",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-535B-3",
+        "base_model": "G3PE-535B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "35",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "29.0 (480 VAC)",
+          "elements": "3",
+          "mount": "Screw",
+          "sink": "Built-in",
+          "screw": "M5",
+          "dims": "130.5 × 130.5 × 105",
+          "holes": "120 × 90",
+          "weight": "1.65",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.375",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-535B-2",
+        "base_model": "G3PE-535B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "35",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "29.0 (480 VAC)",
+          "elements": "2",
+          "mount": "Screw",
+          "sink": "Built-in",
+          "screw": "M5",
+          "dims": "110.5 × 110.5 × 105",
+          "holes": "100 × 90",
+          "weight": "1.45",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.375",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-535B-3H",
+        "base_model": "G3PE-535B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "35",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "–",
+          "elements": "3",
+          "mount": "On external heat sink",
+          "sink": "External",
+          "screw": "M5",
+          "dims": "80 × 84.5 × 35",
+          "holes": "68 × 68",
+          "weight": "0.3",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.375",
+          "shock": "294"
+        }
+      },
+      {
+        "model_code": "G3PE-535B-2H",
+        "base_model": "G3PE-535B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "35",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "–",
+          "elements": "2",
+          "mount": "On external heat sink",
+          "sink": "External",
+          "screw": "M5",
+          "dims": "80 × 84.5 × 35",
+          "holes": "68 × 68",
+          "weight": "0.3",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.375",
+          "shock": "294"
+        }
+      },
+      {
+        "model_code": "G3PE-545B-3N",
+        "base_model": "G3PE-545B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "45",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "37.4 (480 VAC)",
+          "elements": "3",
+          "mount": "DIN track",
+          "sink": "Built-in",
+          "screw": "M5",
+          "dims": "110 × 140 × 155",
+          "holes": "64 × 130",
+          "weight": "2.0",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.175",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-545B-2N",
+        "base_model": "G3PE-545B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "45",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "37.4 (480 VAC)",
+          "elements": "2",
+          "mount": "DIN track",
+          "sink": "Built-in",
+          "screw": "M5",
+          "dims": "80 × 140 × 155",
+          "holes": "64 × 130",
+          "weight": "1.65",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.175",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-545B-3",
+        "base_model": "G3PE-545B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "45",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "37.4 (480 VAC)",
+          "elements": "3",
+          "mount": "Screw",
+          "sink": "Built-in",
+          "screw": "M5",
+          "dims": "130.5 × 190.5 × 105",
+          "holes": "120 × 150",
+          "weight": "2.0",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.375",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-545B-2",
+        "base_model": "G3PE-545B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "45",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "37.4 (480 VAC)",
+          "elements": "2",
+          "mount": "Screw",
+          "sink": "Built-in",
+          "screw": "M5",
+          "dims": "130.5 × 130.5 × 105",
+          "holes": "120 × 90",
+          "weight": "1.65",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.375",
+          "shock": "294 (reverse mounting: 98)"
+        }
+      },
+      {
+        "model_code": "G3PE-545B-3H",
+        "base_model": "G3PE-545B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "45",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "–",
+          "elements": "3",
+          "mount": "On external heat sink",
+          "sink": "External",
+          "screw": "M5",
+          "dims": "80 × 84.5 × 35",
+          "holes": "68 × 68",
+          "weight": "0.3",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.375",
+          "shock": "294"
+        }
+      },
+      {
+        "model_code": "G3PE-545B-2H",
+        "base_model": "G3PE-545B",
+        "specs": {
+          "load_v": "200–480 VAC",
+          "load_range": "180–528 VAC",
+          "i_rated": "45",
+          "i_temp": "25",
+          "i_min": "0.5",
+          "inrush": "440",
+          "i2t": "1,260",
+          "kw": "–",
+          "elements": "2",
+          "mount": "On external heat sink",
+          "sink": "External",
+          "screw": "M5",
+          "dims": "80 × 84.5 × 35",
+          "holes": "68 × 68",
+          "weight": "0.3",
+          "drop": "1.8",
+          "leak": "20 (480 VAC)",
+          "vib": "0.375",
+          "shock": "294"
+        }
+      }
+    ],
+    "accessories": [
+      {
+        "model_code": "Y92B-P50",
+        "category_en": "Heat sink",
+        "category_th": "Heat sink",
+        "description_en": "For G3PE-215B-2H, G3PE-515B-2H; Rth 1.67 °C/W, approx. 450 g; mounts to DIN track",
+        "description_th": "สำหรับ G3PE-215B-2H, G3PE-515B-2H; Rth 1.67 °C/W น้ำหนักประมาณ 450 g; ติดตั้งบนราง DIN ได้"
+      },
+      {
+        "model_code": "Y92B-P100",
+        "category_en": "Heat sink",
+        "category_th": "Heat sink",
+        "description_en": "For G3PE-215B-3H, G3PE-225B-2H, G3PE-515B-3H, G3PE-525B-2H; Rth 1.01 °C/W, approx. 450 g",
+        "description_th": "สำหรับ G3PE-215B-3H, G3PE-225B-2H, G3PE-515B-3H, G3PE-525B-2H; Rth 1.01 °C/W น้ำหนักประมาณ 450 g"
+      },
+      {
+        "model_code": "Y92B-P150",
+        "category_en": "Heat sink",
+        "category_th": "Heat sink",
+        "description_en": "For G3PE-225B-3H, G3PE-235B-2H, G3PE-525B-3H, G3PE-535B-2H; Rth 0.63 °C/W, approx. 600 g",
+        "description_th": "สำหรับ G3PE-225B-3H, G3PE-235B-2H, G3PE-525B-3H, G3PE-535B-2H; Rth 0.63 °C/W น้ำหนักประมาณ 600 g"
+      },
+      {
+        "model_code": "Y92B-P200",
+        "category_en": "Heat sink",
+        "category_th": "Heat sink",
+        "description_en": "For G3PE-235B-3H, G3PE-245B-2H, G3PE-535B-3H, G3PE-545B-2H; Rth 0.43 °C/W, approx. 850 g",
+        "description_th": "สำหรับ G3PE-235B-3H, G3PE-245B-2H, G3PE-535B-3H, G3PE-545B-2H; Rth 0.43 °C/W น้ำหนักประมาณ 850 g"
+      },
+      {
+        "model_code": "Y92B-P250",
+        "category_en": "Heat sink",
+        "category_th": "Heat sink",
+        "description_en": "For G3PE-245B-3H, G3PE-545B-3H; Rth 0.36 °C/W, approx. 1,200 g",
+        "description_th": "สำหรับ G3PE-245B-3H, G3PE-545B-3H; Rth 0.36 °C/W น้ำหนักประมาณ 1,200 g"
+      }
+    ]
+  },
+  "_report": {
+    "status": "complete",
+    "comparison_sources": [
+      {
+        "label": "Cat. No. J174-E1-03 p.6-7 (list of models, heat sinks), p.8 (ratings), p.9 (characteristics, weight), p.10-11 (load current curves, Rth), p.12-17 (dimensions, heat sink matching), p.18-20 (precautions)",
+        "url": "https://files.omron.eu/downloads/latest/datasheet/en/j174_g3pe_solid_state_relays_contactors_for_heaters_datasheet_en.pdf"
+      }
+    ],
+    "inferred": [
+      {
+        "field": "tagline / description / highlights",
+        "text": "Whole text",
+        "why": "Summarized from J174-E1-03 p.6-9 and p.18."
+      },
+      {
+        "field": "spec_groups",
+        "text": "Whole section",
+        "why": "Summary of the comparison data."
+      },
+      {
+        "field": "key_specs",
+        "text": "100–480 VAC",
+        "why": "Joined range: 100–240 VAC and 200–480 VAC are separate model groups."
+      },
+      {
+        "field": "series scope",
+        "text": "Three-phase models only",
+        "why": "The same datasheet (p.1-5) also covers single-phase G3PE (G3PE-215B, G3PE-215BL etc.). They are left out because this series is in Three Phase SSR."
+      },
+      {
+        "field": "model_prefixes",
+        "text": "8 prefixes, G3PE-215B- to G3PE-545B-",
+        "why": "G3PE- alone would also catch single-phase models, which have no hyphen after B. Input voltage is added when ordering (DC12-24)."
+      },
+      {
+        "field": "applications",
+        "text": "Three-phase heaters",
+        "why": "Taken from the datasheet title and feature text; there is no application list."
+      },
+      {
+        "field": "comparison dims",
+        "text": "W × H × D",
+        "why": "Depth is our sum of the drawing values: contactor 35 mm max. + heat sink 120, 55 or 70 mm max. (p.12-16). H of models with an external heat sink is with terminal cover."
+      }
+    ],
+    "review": [
+      {
+        "field": "comparison i_temp / rated load current",
+        "text": "15 and 25 A at 40 °C, 35 and 45 A at 25 °C",
+        "why": "Conflict: p.8 rates 35 A and 45 A models at 25 °C, but p.21 says the rated current of the G3PE is measured at an ambient temperature of 40 °C. p.8 values shown.",
+        "source": "J174-E1-03 p.8 vs p.21"
+      },
+      {
+        "field": "comparison weight, built-in heat sink",
+        "text": "Same weight for DIN track and screw models",
+        "why": "p.9 prints one weight for both types ('3(N)', '2(N)') although the heat sinks differ, e.g. 1.25 kg for G3PE-215B-2 while the similar size Y92B-P50 (450 g) plus contactor (300 g) is 0.75 kg. Screw model weights need checking.",
+        "source": "J174-E1-03 p.9"
+      },
+      {
+        "field": "comparison i_rated -3H / -2H models",
+        "text": "15 to 45 A",
+        "why": "Depends on the heat sink that is mounted and on ambient temperature (p.8 note); not the current without a heat sink, which is only given as curves on p.10.",
+        "source": "J174-E1-03 p.8, p.10"
+      },
+      {
+        "field": "comparison kw -3H / -2H models",
+        "text": "–",
+        "why": "p.8 gives no value and refers to the curves on p.10.",
+        "source": "J174-E1-03 p.8"
+      },
+      {
+        "field": "comparison model G3PE-225B-3H",
+        "text": "G3PE-225B-3H",
+        "why": "p.8 prints G3PE-225B-3HH; p.7, p.9 and p.16 print G3PE-225B-3H. Read as a misprint.",
+        "source": "J174-E1-03 p.8 vs p.7"
+      },
+      {
+        "field": "comparison mount G3PE-215B-2 / G3PE-515B-2",
+        "text": "Screw or DIN track",
+        "why": "Listed under screw mounting, with note *3 'DIN Track or Screw mounting'. Vibration resistance for both mountings is shown in one cell.",
+        "source": "J174-E1-03 p.6, p.9, p.14"
+      },
+      {
+        "field": "comparison Rth (junction/SSR back surface)",
+        "text": "Not listed",
+        "why": "p.11 gives it only for G3PE-215B-3H (1.05 °C/W) and G3PE-225B-3H, 235B-3H, 245B-3H (0.57 °C/W); no column added.",
+        "source": "J174-E1-03 p.11"
+      },
+      {
+        "field": "comparison elements",
+        "text": "3 or 2",
+        "why": "p.6 calls this 'Number of poles'; p.9 and p.19 say 2-element / 3-element. On 2-element models L2 and T2 are connected internally, so that phase is not switched and the output stays live.",
+        "source": "J174-E1-03 p.6, p.9, p.19"
+      }
+    ],
+    "needs_manual_download": [],
+    "notes": "Cat. No. J174-E1-03, printed date code 1021 (0808), copyright 2008-2021."
+  }
+}
